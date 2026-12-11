@@ -1,0 +1,7 @@
+theorem pure_A_formula (x : ℤ) (j : ℕ) (hl : legal (List.replicate j .A) x) :
+    (3:ℤ)^j*(eval (List.replicate j .A) x+1)=(2:ℤ)^j*(x+1) := by
+  sorry -- induction, exact divisibility
+
+theorem headroom (w : Word) (hx : oddPos x) (hl : legal w x) :
+    (2:ℤ)^xCount w*(x+1) ≤ (3:ℤ)^xCount w*(eval w x+1) := by
+  sorry -- each A gives equality, C and V give a weaker inequality

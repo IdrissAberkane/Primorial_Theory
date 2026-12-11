@@ -1,0 +1,2 @@
+def clock (B Q u n : Nat) : Nat := ((List.range n).foldl (fun x _ => (B*x+Q-1)%Q) u)%Q
+example : ((List.range 15).map (clock 16 15 1)).eraseDups.length = 15 := by native_decide

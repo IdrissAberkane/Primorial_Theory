@@ -1,0 +1,6 @@
+open ACVHarvest
+
+example (j : ℚ) : C (V (C (7+18*j))) = 49+128*j := by
+  unfold C V; ring
+example (j : ℚ) : A (C (31+18*j)) = 27+16*j := by
+  unfold A C; ring

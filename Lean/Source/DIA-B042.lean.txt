@@ -1,0 +1,7 @@
+theorem cube_common_submass (W B wr D ε : ℝ)
+    (hW : 0 < W) (hD : 1 ≤ D) (he : 0 ≤ ε ∧ ε ≤ 1)
+    (hB : 0 ≤ B ∧ B ≤ W) (hmin : W ≤ D*B)
+    (hcolor : wr ≤ B*(1/3+2*ε/3)+(W-B)) :
+    wr/W ≤ 1/3+(2/3)*(1-(1-ε)/D) := by
+  sorry -- divide by W,D; use B/W ≥ 1/D and 0 ≤ 1−ε
+-- Substitute ε = 2^(−m) using L40.

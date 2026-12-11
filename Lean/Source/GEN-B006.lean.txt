@@ -1,0 +1,1 @@
+example : ((List.range 5).map (fun n => n*n%5)).eraseDups.length = 3 := by native_decide

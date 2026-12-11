@@ -1,0 +1,3 @@
+example : (4^18 : ℕ)%109 = 1 := by native_decide
+example : (Finset.range 18).filter (fun n => (4^n : ℕ)%109=1) = {0} := by native_decide
+example : (Finset.range 9).image (fun n => (4*n)%9) = Finset.range 9 := by native_decide

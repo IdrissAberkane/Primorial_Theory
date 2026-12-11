@@ -1,0 +1,2 @@
+example : (1/15 : ℚ)*(15/16)=1/16 := by norm_num
+example : (∑ j ∈ Finset.range 16, (1/16 : ℚ)) = 1 := by norm_num

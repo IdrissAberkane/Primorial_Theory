@@ -1,0 +1,6 @@
+theorem representative_dominance (w : Word) (hx : oddPos x) (hy : oddPos y)
+    (hxy : x<y) (hl : legal w y) (r : ℕ)
+    (hmod : Int.ModEq ((3:ℤ)^(xCount w+r)) x y) :
+    legal w x ∧ eval w x < eval w y ∧
+      Int.ModEq ((3:ℤ)^r) (eval w x) (eval w y) := by
+  sorry -- use L02 and positive affine slope

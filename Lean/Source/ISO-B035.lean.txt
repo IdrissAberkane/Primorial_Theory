@@ -1,0 +1,5 @@
+def den16 (j : ℕ) := if j<8 then 3 else if j<15 then 5 else 1
+def rem16 (j : ℕ) := (16-(den16 j*j)%16)%16
+def parent16 (y : ℕ) := (den16 (y%16)*y+rem16 (y%16))/16
+example : (Finset.range 1000).filter (fun y => y≥2 ∧ ¬ parent16 y<y) = ∅ := by native_decide
+example (y d r B : ℕ) (hy : 2≤y) (hB : 2*d≤B) (hr : r<B) : d*y+r<B*y := by nlinarith

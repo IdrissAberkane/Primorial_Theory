@@ -1,0 +1,6 @@
+theorem balanced_submass_bound (W B wr : ℝ)
+    (hW : 0<W) (hB : 0≤B ∧ B≤W)
+    (hlo : B/3 ≤ wr) (hhi : wr ≤ B/3+(W-B))
+    (hcov : 39*W ≤ 40*B) : wr/W ≤ 7/20 := by
+  apply (div_le_iff₀ hW).2
+  linarith

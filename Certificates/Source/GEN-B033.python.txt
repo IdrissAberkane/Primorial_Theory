@@ -1,0 +1,35 @@
+from math import gcd
+from collections import Counter
+from fractions import Fraction
+P=30030
+F=[int(gcd(i,P)==1) for i in range(P)]
+assert sum(F)==5760
+assert sum(F[14:170])==33
+for H in (156,169,390,1000):
+    n=sum(F[:H]); c=Counter()
+    for i in range(P):
+        c[n]+=1
+        n+=F[(i+H)%P]-F[i]
+    mean=Fraction(H*sum(F),P)
+    assert sum(c.values())==P
+    assert sum(k*v for k,v in c.items())==P*mean
+    var=sum(Fraction(k*k*v,P) for k,v in c.items())-mean**2
+    print(H, sorted(c.items()), mean, var)
+for Q in (3,9,15,45,75,225):
+    B=4 if Q in (3,9) else 16
+    for u in range(Q):
+        seen=set(); x=u
+        for _ in range(Q):
+            seen.add(x); x=(B*x-1)%Q
+        assert len(seen)==Q and x==u
+for y in range(1,10001):
+    j=y%16; D=3 if j<8 else 5 if j<15 else 1
+    d=(-D*j)%16; z=(D*y+d)//16
+    assert (16*z-d)//D==y and (16*z-d)%D==0
+    assert z==1 if y==1 else 1<=z<y
+for M,T in ((5,2),(7,3),(13,6),(19,9),(109,18)):
+    assert pow(4,T,M)==1 and all(pow(4,i,M)!=1 for i in range(1,T))
+assert Fraction(11,21)==Fraction(1,2)+Fraction(2,21)/4
+assert Fraction(8,21)==Fraction(1,4)+Fraction(11,21)/4
+assert Fraction(2,21)==Fraction(8,21)/4
+print('All checks passed.')

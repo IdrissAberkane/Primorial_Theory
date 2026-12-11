@@ -1,0 +1,7 @@
+-- Weighted Abel identity for partial sums A_j, with decreasing w_j.
+-- Mechanize the identity by Finset.sum_range_sub and induction on N.
+theorem pushforward_l1_bound {α β : Type*} [Fintype α] [Fintype β]
+    [DecidableEq β] (f : α → β) (p q : α → ℝ) :
+    (∑ b : β, |∑ a : α, if f a=b then p a-q a else 0|)
+      ≤ ∑ a : α, |p a-q a| := by
+  sorry -- abs_sum_le_sum_abs and sum_comm

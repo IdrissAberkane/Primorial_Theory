@@ -1,0 +1,1 @@
+example (v m c d lam : ℝ) (h : v ≤ 2*m) : -d+2*v+c-m*lam ≤ -d+4*m+c-m*lam := by linarith

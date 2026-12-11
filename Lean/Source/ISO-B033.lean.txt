@@ -1,0 +1,2 @@
+example : (16:ℕ)%3=1 ∧ 16%5=1 := by decide
+example : (Finset.range 15).image (fun n => (16*n+14)%15) = Finset.range 15 := by native_decide

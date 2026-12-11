@@ -1,0 +1,8 @@
+-- Define Haar by residue counts on a finite set of distinct endpoints.
+def isHaar (P : Finset ℤ) (q : ℕ) : Prop :=
+  ∀ a : Fin q, (P.filter (fun y => y % (q:ℤ)=a.val)).card*q=P.card
+-- Construct q copies for each prescribed AC-pattern using the final
+-- exchange from L13. Count pattern choices with Nat.choose k c.
+theorem haar_pascal_count (k r : ℕ) :
+    ∑ c ∈ Finset.range (k+1), (3^r)*Nat.choose k c = 3^r*2^k := by
+  sorry -- binomial theorem

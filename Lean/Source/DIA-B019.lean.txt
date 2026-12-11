@@ -1,0 +1,7 @@
+-- In a cycle-free tree, use an equal-length finite family of addresses.
+-- For each fixed pattern extend using pascalBlock.
+-- The map on residues within each leastWait class is bijective.
+theorem inherited_multiplicity (m s c : ℕ) :
+    (m*3^s)*Nat.choose s c = m*(3^s*Nat.choose s c) := by ring
+-- The arithmetic identity is only the final count; mechanize the
+-- residue-bijection and injectivity hypotheses as described above.

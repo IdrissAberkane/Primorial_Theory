@@ -1,0 +1,6 @@
+open ACVHarvest
+
+example : word 1 "VAVVAAAVC" = some 81 := by native_decide
+example : word 81 "VCCC" = some 769 := by native_decide
+example : word 769 "VAAAA" = some 607 := by native_decide
+example : (14,41) ∈ rootSpec 4 5 4 := by native_decide

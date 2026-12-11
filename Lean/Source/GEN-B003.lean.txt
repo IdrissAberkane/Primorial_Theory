@@ -1,0 +1,2 @@
+example (y : Nat) (h : 2 ≤ y) : (y+1)/2 < y := by omega
+example : ((List.range 15).map (fun n => (n%3,n%5))).eraseDups.length = 15 := by native_decide

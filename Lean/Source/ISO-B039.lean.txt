@@ -1,0 +1,2 @@
+example : (Finset.range 5).image (fun n => n*n%5) = {0,1,4} := by native_decide
+example (a s x : ℝ) (h : a≤s) (hx : 0≤x) : (a-s)*x≤0 := by nlinarith

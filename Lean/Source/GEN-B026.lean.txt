@@ -1,0 +1,1 @@
+example (u : ℚ) (h : 1 ≤ u) : 3*u ≤ 4*u-1 ∧ 4*u-1 ≤ 4*u := by constructor <;> linarith

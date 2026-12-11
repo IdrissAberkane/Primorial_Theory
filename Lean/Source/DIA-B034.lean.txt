@@ -1,0 +1,8 @@
+-- Formalize κ with WithTop ℕ and U_k as a summable indicator-weighted sum.
+-- Use parent uniqueness to partition D_(k+1) into X births with V tails.
+-- Apply the exact geometric tail and the two active color bounds.
+theorem weighted_bound (U UA UC a c factor p : ℝ)
+    (ha : 0≤a) (hc : 0≤c) (hf : 0≤factor)
+    (hA : UA≤p*U) (hC : UC≤p*U) :
+    factor*(a*UA+c*UC) ≤ factor*(a+c)*p*U := by
+  sorry -- monotonic multiplication and ring

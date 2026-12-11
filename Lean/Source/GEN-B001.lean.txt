@@ -1,0 +1,2 @@
+example (j Q : ℝ) : 4*j*(Q-j) ≤ Q^2 := by nlinarith [sq_nonneg (2*j-Q)]
+example : ((List.range 15).map (fun n => (7+2*n)%15)).eraseDups.length = 15 := by native_decide

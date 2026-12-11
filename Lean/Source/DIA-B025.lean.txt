@@ -1,0 +1,6 @@
+-- Encode each history by List (ℕ × ℕ) with first entries ≥ 1.
+-- Count compositions of s and E−s independently with stars and bars.
+-- For the cylinder proof use coprimality of 3^s and 2^b:
+theorem mirror_history_coprime (s b : ℕ) : Nat.Coprime (3^s) (2^b) := by
+  sorry
+-- Build the affine ancestor progression inductively using modular inverses.

@@ -1,0 +1,7 @@
+theorem piano_phase (w : Word) (hl : legal w x) (t : ℤ) :
+    Int.ModEq 3 (eval w (x+(3:ℤ)^xCount w*t))
+      (eval w x+(-1:ℤ)^aCount w*t) := by
+  sorry -- affine_lift, parity of eCount
+-- For ζ a primitive third root, sum the squared norm of
+-- ζ^t*Zp + ζ^(−t)*Zm over t : Fin 3. Orthogonality cancels cross terms.
+-- The tail multiplier is (1-q)/(1-q*ζ); square its complex norm.

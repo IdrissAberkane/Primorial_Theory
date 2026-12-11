@@ -1,0 +1,13 @@
+open scoped BigOperators
+-- Define compoundZ from L15 over ℚ; use distinct positions and feasibility.
+def switchSum {m : ℕ} (z : ℝ) (δ : Fin m → ℝ)
+    (J : Fin m → Bool) : ℝ :=
+  z + ∑ i : Fin m, if J i then δ i else 0
+
+theorem exchange_powerset_factor {m : ℕ} (u : Fin m → ℂ) :
+    (∑ J : Fin m → Bool, ∏ i : Fin m, if J i then u i else 1)
+    = ∏ i : Fin m, (1+u i) := by
+  sorry -- L15's finite distributivity identity
+-- Prove additive Z by expanding compoundZ at the shifted vector;
+-- only the selected coordinate term changes. The L15 valuation proves
+-- δ_i/3 is an integer unit mod 3. Apply the factor identity to ξ^σ_i.

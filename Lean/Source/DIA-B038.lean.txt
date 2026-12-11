@@ -1,0 +1,7 @@
+def band (n : ℕ) : Finset ℕ :=
+  (Finset.Ico (2^(n-1)) (2^n)).filter (fun y => y%2=1)
+theorem ambient_below (n : ℕ) (hn : 3≤n) :
+    ((band n).filter (fun y => parent (y:ℤ) < (2:ℤ)^(n-1))).card
+      = (2^(n-2)+2)/3 := by
+  sorry -- count V and C progressions, split n=3 and n≥4
+-- Prove the same formula for parent y ≥ 2^n, then subtract.

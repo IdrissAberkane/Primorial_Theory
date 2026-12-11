@@ -1,0 +1,4 @@
+open ACVHarvest
+
+example (v : Nat) : (3/4 : ℚ)/(1-3/4) *
+    ((1/4)/(1-3/4))^v = 3 := by norm_num

@@ -1,0 +1,1 @@
+example (f g : Nat → Nat) (x : Nat) : (g ∘ f) x = g (f x) := rfl

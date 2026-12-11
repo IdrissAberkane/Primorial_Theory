@@ -1,0 +1,5 @@
+open ACVHarvest
+
+example : ((List.range 18).map (fun b => 2^b % 27)).eraseDups.length = 18 := by
+  native_decide
+example : (2^18 : Nat) % 27 = 1 := by native_decide

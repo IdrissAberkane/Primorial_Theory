@@ -1,0 +1,2 @@
+example (t f : ℝ) (hf : 0 ≤ f) : 0 ≤ f*(t^2) := by positivity
+example : ((1-(3/100 : ℚ))/(1+3/100))^2 = 9409/10609 := by norm_num

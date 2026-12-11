@@ -1,0 +1,8 @@
+open ACVHarvest
+
+example (u : ℚ) (h : 1 ≤ u) : 3*u ≤ vu u := by
+  unfold vu; linarith
+example (u : ℚ) (h : 1 ≤ u) : u ≤ cu u := by
+  unfold cu; linarith
+example (u r : Nat) (h : 0 < u) (hd : 3^r ∣ u) : 3^r ≤ u :=
+  Nat.le_of_dvd h hd

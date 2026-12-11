@@ -1,0 +1,6 @@
+theorem A_target (w : Word) (hl : legal w x) (j : ℕ) :
+    legal (w++List.replicate j .A) x ↔
+    (3:ℤ)^j ∣ (eval w x+1) := by
+  sorry -- pure_A_formula and L02
+example : eval [.C,.A,.A,.A,.A] 121 = 31 := by native_decide
+example : eval [.V,.A,.A,.A,.A,.A] 121 = 63 := by native_decide

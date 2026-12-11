@@ -1,0 +1,57 @@
+import Mathlib
+
+namespace ACVHarvest
+
+-- Words are applied left to right. u = (x+1)/2.
+-- spec lists (numerator exponent, terminal u mod 3^r), with multiplicity.
+-- Fuel decreases at every letter; k+v is a sufficient fuel budget.
+def spec (r : Nat) : Nat → Nat → Nat → Nat → List (Nat × Nat)
+  | fuel, k, v, a =>
+    if k = 0 then [(0, a % (3^r))]
+    else match fuel with
+    | 0 => []
+    | f+1 =>
+      let q := 3^(k+r)
+      let b := a % q
+      let xs := if b % 3 = 0 then
+        (spec r f (k-1) v (2*b/3)).map (fun p => (p.1+1,p.2))
+      else if b % 3 = 1 then
+        (spec r f (k-1) v ((4*b-1)/3)).map (fun p => (p.1+2,p.2))
+      else []
+      let vs := if v = 0 then [] else
+        (spec r f k (v-1) ((4*b+q-1)%q)).map (fun p => (p.1+2,p.2))
+      xs ++ vs
+
+def rootSpec (r k v : Nat) : List (Nat × Nat) :=
+  if k = 0 then [(0,1 % 3^r)]
+  else if v = 0 then []
+  else (spec r (k+v-1) k (v-1) 3).map (fun p => (p.1+2,p.2))
+
+def A (x : ℚ) : ℚ := (2*x-1)/3
+def C (x : ℚ) : ℚ := (4*x-1)/3
+def V (x : ℚ) : ℚ := 4*x+1
+def Sg (x : ℚ) : ℚ := 2*x+1
+
+def au (u : ℚ) : ℚ := 2*u/3
+def cu (u : ℚ) : ℚ := (4*u-1)/3
+def vu (u : ℚ) : ℚ := 4*u-1
+
+def abc (x : Nat) : Nat := x % 3
+
+def act (x : Nat) (l : Char) : Nat :=
+  if l = 'A' then (2*x-1)/3
+  else if l = 'C' then (4*x-1)/3
+  else 4*x+1
+
+def legal (x : Nat) (l : Char) : Bool :=
+  if l = 'A' then x%3 == 2
+  else if l = 'C' then x%3 == 1 && x != 1
+  else l == 'V'
+
+def run : Nat → List Char → Option Nat
+  | x, [] => some x
+  | x, l::ls => if legal x l then run (act x l) ls else none
+
+def word (x : Nat) (w : String) : Option Nat := run x w.toList
+
+end ACVHarvest

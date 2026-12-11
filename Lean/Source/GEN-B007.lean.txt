@@ -1,0 +1,2 @@
+example : (2*3*5*7*11*13 : Nat) = 30030 := by norm_num
+example : (1*2*4*6*10*12 : Nat) = 5760 := by norm_num

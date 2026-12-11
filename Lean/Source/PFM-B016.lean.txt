@@ -1,0 +1,8 @@
+open ACVHarvest
+
+example (x b m q : ℚ) (hq : q ≠ 0) :
+    A ((m*x+b)/q) = (2*m*x+2*b-q)/(3*q) := by
+  unfold A; field_simp; ring
+example (x b m q : ℚ) (hq : q ≠ 0) :
+    V ((m*x+b)/q) = (4*m*x+4*b+q)/q := by
+  unfold V; field_simp; ring

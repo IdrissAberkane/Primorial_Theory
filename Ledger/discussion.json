@@ -1,0 +1,506 @@
+{
+  "ARC.S01.00": {
+    "section": "01",
+    "heading": "Opening assessment of the compendium",
+    "role": "reconstruction",
+    "fragment_sha256": "23543ff4b556b771c1acdad6e9a0073aa4ada8402070ab868fd37cf69877b973"
+  },
+  "ARC.S01.01": {
+    "section": "01",
+    "heading": "Assessment of the theory of coprime mixingness",
+    "role": "reconstruction",
+    "fragment_sha256": "55ba008eaaf786117baadf2472ee3283f1a5ed1c0a2d5bdca0afe25b45099f60"
+  },
+  "ARC.S02.00": {
+    "section": "02",
+    "heading": "General Primorial addendum",
+    "role": "reconstruction",
+    "fragment_sha256": "38cffcdd94b6a6076a703adb677ae1b695aeda75e0f9ad90e366beca3734bd84"
+  },
+  "ARC.S03.00": {
+    "section": "03",
+    "heading": "Primorial tensor and multiscale stirring",
+    "role": "discussion",
+    "fragment_sha256": "f78e2f5b936372d98f0aed02ec5cb497fb9e92fa53d69e13a380f68e8edcb459"
+  },
+  "ARC.S03.01": {
+    "section": "03",
+    "heading": "A theory of multiscale stirring on the Primorial tensor",
+    "role": "discussion",
+    "fragment_sha256": "dd7f0fd05ec424f0e322e949e80577608ac60468ab2c00161ad728ff97d23683"
+  },
+  "ARC.S03.02": {
+    "section": "03",
+    "heading": "I. The Primorial tensor as an arithmetic object",
+    "role": "discussion",
+    "fragment_sha256": "f85724e548745bae46e0c73fa1b3efbfc3d35f74d077e1db425858bdaa758878"
+  },
+  "ARC.S03.03": {
+    "section": "03",
+    "heading": "II. The Boolean lattice of subprimorials and its local mirrors",
+    "role": "discussion",
+    "fragment_sha256": "9a148d8ce7691cbbadd31c8e0801cc0b7f6cb4d51421330243890d6ded330cc0"
+  },
+  "ARC.S03.04": {
+    "section": "03",
+    "heading": "The independent prime reflections",
+    "role": "discussion",
+    "fragment_sha256": "fe9218524d1543cac9da7939d5f2c0309f9834cc96897718e8e0e57cf523b4f2"
+  },
+  "ARC.S03.05": {
+    "section": "03",
+    "heading": "A first theorem about imperfect mirror symmetry",
+    "role": "discussion",
+    "fragment_sha256": "c4a3d5c20c3476fbcf15ae3378a038e3c6d297725ffd5b006d9fd4cde40200ce"
+  },
+  "ARC.S03.06": {
+    "section": "03",
+    "heading": "III. Peano as a multidimensional vector field",
+    "role": "discussion",
+    "fragment_sha256": "9ef93090de33d4235888eba109232a6424e86ab6862bcd5f274fb88d08b1f864"
+  },
+  "ARC.S03.07": {
+    "section": "03",
+    "heading": "IV. The fundamental boundary equation",
+    "role": "discussion",
+    "fragment_sha256": "20d138ece7c4f12911592494933bb91ec611c36ff5144c0340599ff099600cb9"
+  },
+  "ARC.S03.08": {
+    "section": "03",
+    "heading": "V. A first multiscale stirring theorem",
+    "role": "discussion",
+    "fragment_sha256": "d15f3de88f5554f84a9206a7fde31f785f02c2a3660ecc067e58c7c8c77619ee"
+  },
+  "ARC.S03.09": {
+    "section": "03",
+    "heading": "Application to the interval from $p$ to $p^2$",
+    "role": "discussion",
+    "fragment_sha256": "a52c15daf305188ac244e34ff6abcdb225bb0728d50854d742a4308ec7a030c0"
+  },
+  "ARC.S03.10": {
+    "section": "03",
+    "heading": "VI. A new result: simultaneous mixingness across all spectral orders",
+    "role": "discussion",
+    "fragment_sha256": "b85c3f9d3531e8d880462126f3de7df6c30be24e2f8652110771626aaabda297"
+  },
+  "ARC.S03.11": {
+    "section": "03",
+    "heading": "Exact spectral energy theorem",
+    "role": "discussion",
+    "fragment_sha256": "0cc6d3bc59e5365dc732631ba4acc3c84148c5a8499f5d8dd57ef59713b6e8ca"
+  },
+  "ARC.S03.12": {
+    "section": "03",
+    "heading": "The Boolean-lattice refinement",
+    "role": "discussion",
+    "fragment_sha256": "905c98c61b5f54c43d62d2cb73b7b6dc8e8ac18b262bfa650c5696f18926cb29"
+  },
+  "ARC.S03.13": {
+    "section": "03",
+    "heading": "VII. How to import the actual Hypercube machinery",
+    "role": "discussion",
+    "fragment_sha256": "06cbd6958b3286129497f8beda374f459ca1a98cfd16b54325628d7df6220d81"
+  },
+  "ARC.S03.14": {
+    "section": "03",
+    "heading": "VIII. How the multidimensional Baker theorem enters quantitatively",
+    "role": "discussion",
+    "fragment_sha256": "46d01b0c72a9adc870fee33bcf3161c2e7834b08cad246a80519c111d9919b17"
+  },
+  "ARC.S03.15": {
+    "section": "03",
+    "heading": "Finite-window Baker regeneration",
+    "role": "discussion",
+    "fragment_sha256": "889fe0b96447b6a25d40b1053afd4f3de9ff4a1f0248fd41dceaddf80f7d82c7"
+  },
+  "ARC.S03.16": {
+    "section": "03",
+    "heading": "IX. Research roadmap — prompt by prompt (initial version)",
+    "role": "historical outline",
+    "fragment_sha256": "de18005ceecf99f1b5ec858da979540f99c9c6d2feff0b7aaca0f5ea6788128e"
+  },
+  "ARC.S03.17": {
+    "section": "03",
+    "heading": "X. Overall mathematical appraisal",
+    "role": "discussion",
+    "fragment_sha256": "5bab13339e73c06dfb9eff67116aa0a0ef88a034de3ac5ee4241146b7745d535"
+  },
+  "ARC.S04.00": {
+    "section": "04",
+    "heading": "Recursive spirality and its conservation",
+    "role": "discussion",
+    "fragment_sha256": "2ae8e4cc892e2d6e9f41c984c090e529875147c9da149082e047d102c5606e7f"
+  },
+  "ARC.S04.01": {
+    "section": "04",
+    "heading": "1. The recursive spirality spectrum",
+    "role": "discussion",
+    "fragment_sha256": "7c74d28edd93439f485d487fa8eee312f3bdc95897c0c2e05186618935d70e7d"
+  },
+  "ARC.S04.02": {
+    "section": "04",
+    "heading": "2. There is an orientation conservation law: quadratic reciprocity",
+    "role": "discussion",
+    "fragment_sha256": "01aa84e353ed10230ea0c6b2335790432eb5ebba5eceea68f866ffc93e672f2d"
+  },
+  "ARC.S04.03": {
+    "section": "04",
+    "heading": "3. Adding a prime redistributes mixingness — an exact new theorem",
+    "role": "discussion",
+    "fragment_sha256": "40b8f25bcde4bbe7a2c97bc39311bfdb37136161649fbd0424767fd0a2595ade"
+  },
+  "ARC.S04.04": {
+    "section": "04",
+    "heading": "4. Even the incomplete stirring is exactly controlled",
+    "role": "discussion",
+    "fragment_sha256": "b3b64b0c41859f13797baa77edae6ea48fe6d4cca821e8a66039648ac62d3be8"
+  },
+  "ARC.S04.05": {
+    "section": "04",
+    "heading": "5. The recursive Primorial Baker geometry",
+    "role": "discussion",
+    "fragment_sha256": "66d49bc095801e74666e01671253d4a08136f4b0eea52f2b21b02f8994ade191"
+  },
+  "ARC.S05.00": {
+    "section": "05",
+    "heading": "Hereditary arithmetic self-similarity and Gödel numbering",
+    "role": "discussion",
+    "fragment_sha256": "ccb2bc18f4e7645cd0d55a7fc355ec8de2d7dcb0149b517c4e1fb7976d7e2952"
+  },
+  "ARC.S05.01": {
+    "section": "05",
+    "heading": "1. From the Boolean hypercube to the infinite divisor lattice",
+    "role": "discussion",
+    "fragment_sha256": "7197d1775636f801c1d2305b80b44a0cc9745b0d38cda31fb0c88355e46f1b3a"
+  },
+  "ARC.S05.02": {
+    "section": "05",
+    "heading": "2. The fundamental self-similarity theorem of word legality",
+    "role": "discussion",
+    "fragment_sha256": "6483a29d7a82e297d8f9565ad1c1c499eab72f7eb7080acd760de179f83e18f4"
+  },
+  "ARC.S05.03": {
+    "section": "05",
+    "heading": "3. ACV generates an exact ternary Cantor fractal",
+    "role": "discussion",
+    "fragment_sha256": "6456aa2a8c54916aaa075247a9c754f2f7edf2e0538e72d92db8fa4af71525fd"
+  },
+  "ARC.S05.04": {
+    "section": "05",
+    "heading": "4. Vertical mixing makes every embedded word accessible",
+    "role": "discussion",
+    "fragment_sha256": "450567dd2123ebbcf954da2bb990737018c10c1b855a441316c39df7878d17d1"
+  },
+  "ARC.S05.05": {
+    "section": "05",
+    "heading": "5. Arithmetic Gödel numbering",
+    "role": "discussion",
+    "fragment_sha256": "1359191d1f4bd40693935769de3644f8682761ea0e2276ee98ac36de6b66a437"
+  },
+  "ARC.S05.06": {
+    "section": "05",
+    "heading": "6. The generalized Primorial fractal",
+    "role": "discussion",
+    "fragment_sha256": "cdc6a917973f0b75ae3ccd8db6e69d38acf2abcef2f31e81fee4dc3de5cd59fd"
+  },
+  "ARC.S05.07": {
+    "section": "05",
+    "heading": "7. A conservation law for embedded arithmetic information",
+    "role": "discussion",
+    "fragment_sha256": "d090c859b8eafc256a35c4de79da37178c3f4dd3052c49d8abdb80333e268aa2"
+  },
+  "ARC.S05.08": {
+    "section": "05",
+    "heading": "The emerging structure of the theory",
+    "role": "discussion",
+    "fragment_sha256": "6d4c235a06117e45db263aa988aea1084de3776a5adccbb3f4b2169650d89fa5"
+  },
+  "ARC.S06.00": {
+    "section": "06",
+    "heading": "Revised 14-prompt roadmap and the hereditary embedding theorem",
+    "role": "historical outline",
+    "fragment_sha256": "ed8e946e69d2b6c909014a9d8c9817f35b2b2e1709a410a351b7abe2757b717d"
+  },
+  "ARC.S06.01": {
+    "section": "06",
+    "heading": "Revised research roadmap",
+    "role": "historical outline",
+    "fragment_sha256": "318df4874bf688153fae140c40c849d72017ccf98534377518a50abea90cdc40"
+  },
+  "ARC.S06.02": {
+    "section": "06",
+    "heading": "Phase I — Establish the recursive geometry",
+    "role": "historical outline",
+    "fragment_sha256": "bfc32263596afcab2bbb45a1586d91fd5e83ec0f02a80e828ba2ff1a7fc679d2"
+  },
+  "ARC.S06.03": {
+    "section": "06",
+    "heading": "Phase II — Establish the dynamics",
+    "role": "historical outline",
+    "fragment_sha256": "8f0d79a5db7a01fc3fc618c15d8f6258a89c02a5cada7fc5d44ae4ba1a8a33d8"
+  },
+  "ARC.S06.04": {
+    "section": "06",
+    "heading": "Phase III — Establish the conservation of mixingness",
+    "role": "historical outline",
+    "fragment_sha256": "fdfc83427189e05326adf615f8d7980c0c7a1a6490236539fbb078dddc73da0f"
+  },
+  "ARC.S06.05": {
+    "section": "06",
+    "heading": "Phase IV — Apply the entire theory to continuous intervals",
+    "role": "historical outline",
+    "fragment_sha256": "927474ea56404046d39d21312d925f402ee4eb19042f798104b883c0f9e9bb68"
+  },
+  "ARC.S06.06": {
+    "section": "06",
+    "heading": "What's next: the hereditary arithmetic embedding theorem",
+    "role": "discussion",
+    "fragment_sha256": "0670019474c8a637692bb5fbc28a8fab25df3117a23c0bcdebe743ac72ee383e"
+  },
+  "ARC.S06.07": {
+    "section": "06",
+    "heading": "The next prompt",
+    "role": "discussion",
+    "fragment_sha256": "638965f10d82d0b1c86f7a68fa6e5dc4fb7f06d99233347bb51834fae366089f"
+  },
+  "ARC.S07.00": {
+    "section": "07",
+    "heading": "Chinese Central Theorem: the atom of Haarness",
+    "role": "discussion",
+    "fragment_sha256": "0e7bb291debaa9b683b6737f9b5d35dd00959c506da305684df03b35e8114879"
+  },
+  "ARC.S07.01": {
+    "section": "07",
+    "heading": "The Chinese Central Theorem",
+    "role": "discussion",
+    "fragment_sha256": "b54110f08017d11caa9be84236a79b8aa622ccc2be7ebdc799b284b71c0fda99"
+  },
+  "ARC.S07.02": {
+    "section": "07",
+    "heading": "1. The CRT overshoot principle",
+    "role": "discussion",
+    "fragment_sha256": "41be18563ca398cc71a409ee498a16c2b6b6603dd08b5d968e5e2e17451d4cc5"
+  },
+  "ARC.S07.03": {
+    "section": "07",
+    "heading": "2. The stronger Chinese Central Theorem is true",
+    "role": "CCT audit required",
+    "fragment_sha256": "fc3407f686b940e025ddfcb3b1bb7507103be6bcac6b5a6e3c4a214c71799b9e"
+  },
+  "ARC.S07.04": {
+    "section": "07",
+    "heading": "3. Proof of the quantitative theorem",
+    "role": "CCT audit required",
+    "fragment_sha256": "00fc2a83dcf32df873e86a06eebc34632c618e7d42b6a25db9927e1a2d4cfef5"
+  },
+  "ARC.S07.05": {
+    "section": "07",
+    "heading": "4. Why this is an atom of Haarness",
+    "role": "discussion",
+    "fragment_sha256": "1aa0a5a3113be405eef4dc4ce7a78e8bafd2680e90ed5d3bac532083fdd63148"
+  },
+  "ARC.S07.06": {
+    "section": "07",
+    "heading": "5. Its place in the theory",
+    "role": "discussion",
+    "fragment_sha256": "a9b2ad58d15e39cb579ddf343f076a26a81028ccd0fc1d15a3e2b974e0660137"
+  },
+  "ARC.S08.00": {
+    "section": "08",
+    "heading": "CCT–Pascal–Gauss–Green correspondence",
+    "role": "discussion",
+    "fragment_sha256": "bc2e5265f6d6fe016742bd999b51736be8991dbe6c2cf02377dcd16cf6cc411d"
+  },
+  "ARC.S08.01": {
+    "section": "08",
+    "heading": "1. The CCT as a confined Pascal trajectory",
+    "role": "CCT audit required",
+    "fragment_sha256": "37ae635018a0d78ec6d7d7f76a4ce92724e00d29577f955dfd0e7bbeefaff374"
+  },
+  "ARC.S08.02": {
+    "section": "08",
+    "heading": "2. Pascal's triangle is the exact path integral of spin",
+    "role": "discussion",
+    "fragment_sha256": "a895cbfef93e3fcf76056177c726e31904493c2b59ad9d1176245d302776d8a7"
+  },
+  "ARC.S08.03": {
+    "section": "08",
+    "heading": "The principle of least action",
+    "role": "discussion",
+    "fragment_sha256": "d3f94e2b10a27ae635a6a54191492a7ad56aa412f00f983dce22555868be4e14"
+  },
+  "ARC.S08.04": {
+    "section": "08",
+    "heading": "3. Integrating the CCT in both directions",
+    "role": "check conditional steps",
+    "fragment_sha256": "d0805cdc91c27ba688b72f4b50af3c0feed661bcc34e468c8d5fd98cc29c1060"
+  },
+  "ARC.S08.05": {
+    "section": "08",
+    "heading": "4. The double-boundary theorem",
+    "role": "check conditional steps",
+    "fragment_sha256": "45075b219b705722f6d0a70479dd8d1064b7b9ca85eeee2f161ca0161b9123c0"
+  },
+  "ARC.S08.06": {
+    "section": "08",
+    "heading": "5. Gauss–Green: the CCT as a genuine discrete vorticity",
+    "role": "check conditional steps",
+    "fragment_sha256": "a40475b6a3909e843a7cd1749a53941edd0b1ea50b62440077180e0be245a491"
+  },
+  "ARC.S08.07": {
+    "section": "08",
+    "heading": "6. The CCT compounds across the divisor hypercube",
+    "role": "check conditional steps",
+    "fragment_sha256": "85c3cbdc6868e5e36c6f00cd76d0be85f7e950cedd996eb1ac0ce30c46081639"
+  },
+  "ARC.S08.08": {
+    "section": "08",
+    "heading": "7. The emerging conservation principle",
+    "role": "discussion",
+    "fragment_sha256": "5c81cca19ec701e4419ed42d14fc5d779bcc4607465c1c53a0e205bd6484b6dd"
+  },
+  "ARC.S09.00": {
+    "section": "09",
+    "heading": "Noetherian arithmetic calculus",
+    "role": "discussion",
+    "fragment_sha256": "bd5769a4831d766d90b43e3f4619fbb8dd91c2e2835fa0abe8d2f65c4659b186"
+  },
+  "ARC.S09.01": {
+    "section": "09",
+    "heading": "1. The dictionary of arithmetic conservation laws",
+    "role": "discussion",
+    "fragment_sha256": "24bc8766bc99dc06254f70408116ec7fbdea80cb7db34cc9f8bc519647e47b2d"
+  },
+  "ARC.S09.02": {
+    "section": "09",
+    "heading": "2. A fundamental discrete Noether identity",
+    "role": "discussion",
+    "fragment_sha256": "047a391cedd51c5abe8507bcbe1b0a740568eba2cf94c27368ef9714f9c51d2d"
+  },
+  "ARC.S09.03": {
+    "section": "09",
+    "heading": "3. The Noether–Hypercube decomposition",
+    "role": "discussion",
+    "fragment_sha256": "75096edf4b5cf3164cf5a1c99959a6fbc9cd7d1a574e25c96d3158180a82c673"
+  },
+  "ARC.S09.04": {
+    "section": "09",
+    "heading": "4. Baker geometry as a conservation of arithmetic volume",
+    "role": "discussion",
+    "fragment_sha256": "bf34d33811c9a32ee3aec5686f4ba8d92ba66f992a622e0ac74a53b4bc5845b1"
+  },
+  "ARC.S09.05": {
+    "section": "09",
+    "heading": "5. The gauge symmetry of arithmetic path integrals",
+    "role": "discussion",
+    "fragment_sha256": "c0e03b0267d291ec0da52838125a9a705e59760b85985c9c012a67604a598bef"
+  },
+  "ARC.S09.06": {
+    "section": "09",
+    "heading": "6. The CCT as a spin-neutrality law",
+    "role": "discussion",
+    "fragment_sha256": "4d7fe223479de56d260b9a3fa0738730a52028d62878615ddde8e2839f2261e6"
+  },
+  "ARC.S09.07": {
+    "section": "09",
+    "heading": "7. A Noetherian theory of Haarness",
+    "role": "discussion",
+    "fragment_sha256": "00a66ddd4339e6a4e11d33f9987a1e35bf53aec6a86fee81b2926587bd4ac7cb"
+  },
+  "ARC.S09.08": {
+    "section": "09",
+    "heading": "The intellectual identity of the theory",
+    "role": "discussion",
+    "fragment_sha256": "e1f65c81ea0a698dc8ebd1b2b4f55f5d5ad6c175badd81b9a326694909b7aa29"
+  },
+  "ARC.S10.00": {
+    "section": "10",
+    "heading": "Primorial Theory, μ-arithmetic and arithmodynamics",
+    "role": "discussion",
+    "fragment_sha256": "833a4f0af1e39160f7f12ae8994acc33403c039a89bf2a1c0e58670a55e0db3f"
+  },
+  "ARC.S10.01": {
+    "section": "10",
+    "heading": "1. μ-arithmetic: the generalization of Peano arithmetic",
+    "role": "discussion",
+    "fragment_sha256": "e6f2d7636051eecd07f7cf7e2cd2dbe1d5a5c3df3b92b9f434d819b07c524070"
+  },
+  "ARC.S10.02": {
+    "section": "10",
+    "heading": "2. The first principle of arithmodynamics — CRT equilibrium",
+    "role": "discussion",
+    "fragment_sha256": "9c7491ef6fe3546216761a6b99b3c9f50806787d81fa8da684bda1a1b44a2968"
+  },
+  "ARC.S10.03": {
+    "section": "10",
+    "heading": "3. The second principle — entropy growth through refinement",
+    "role": "discussion",
+    "fragment_sha256": "c7c5bec04f2e4ec008c636d803c765d266c1e1beaca804243215d5c664e1286c"
+  },
+  "ARC.S10.04": {
+    "section": "10",
+    "heading": "4. An exact law of irreversible arithmetic mixing",
+    "role": "discussion",
+    "fragment_sha256": "3b7fbfac4529c3e039a7d670c9fad3c81b62e1a1944faafee72cba75c1ac9d8d"
+  },
+  "ARC.S10.05": {
+    "section": "10",
+    "heading": "5. Pascal and Muhammad as arithmodynamic transformations",
+    "role": "discussion",
+    "fragment_sha256": "eb5422930f1c0b4a2bcb78a2f64bd07e7b703c9ede064659d4498df90226e1b0"
+  },
+  "ARC.S10.06": {
+    "section": "10",
+    "heading": "6. The arithmodynamic partition function",
+    "role": "discussion",
+    "fragment_sha256": "73bc2709fdf23896fea800b010add581ddcfb4836c4819e8b725b3810efb2941"
+  },
+  "ARC.S10.07": {
+    "section": "10",
+    "heading": "7. The unified architecture of Primorial Theory",
+    "role": "discussion",
+    "fragment_sha256": "dbd684dbc3dd99d5cfa37008e3e3fbbab860396c948efaccdba7af28b76933c2"
+  },
+  "ARC.S11.00": {
+    "section": "11",
+    "heading": "Diophantine potential and relative arithmetic complexity",
+    "role": "discussion",
+    "fragment_sha256": "d76e69a4f974d683658e4b44aa1db6927a31bd5f1d345ff46249093287d13900"
+  },
+  "ARC.S11.01": {
+    "section": "11",
+    "heading": "1. The inversion of complexity between SG and ACV",
+    "role": "discussion",
+    "fragment_sha256": "245462d8fba3b3c38cf9a693adc821bb5f2cbcc1e541b87e54d753ce540fd6de"
+  },
+  "ARC.S11.02": {
+    "section": "11",
+    "heading": "2. Muhammad reveals the complementary rigidity",
+    "role": "discussion",
+    "fragment_sha256": "c0103ee4c302d97ad63b765b3b02b2338d443c7445faf542341977cdc42e9920"
+  },
+  "ARC.S11.03": {
+    "section": "11",
+    "heading": "3. The Diophantine atlas of an integer",
+    "role": "discussion",
+    "fragment_sha256": "bd0ab539c06eeb0a396058ba52a864a4c5c4e0f82bdffcacd53c8576cd8e4c9d"
+  },
+  "ARC.S11.04": {
+    "section": "11",
+    "heading": "4. A new notion: relative arithmetic dimensionality",
+    "role": "discussion",
+    "fragment_sha256": "85f9ca8366e16f547e7c57a8d761ba2916ab81136de7b5f080877c50048dd6f2"
+  },
+  "ARC.S11.05": {
+    "section": "11",
+    "heading": "5. Arithmetic transformations as changes of description",
+    "role": "discussion",
+    "fragment_sha256": "6fc576562e6636556d5bdfee2f54192ad55f42f8443f861600e600be793a49d7"
+  },
+  "ARC.S11.06": {
+    "section": "11",
+    "heading": "6. The deepest ambition of Primorial Theory",
+    "role": "discussion",
+    "fragment_sha256": "cadff062318bc4376f97c8cf97438c7a4f75d749693f2cd956e497c6361d9827"
+  }
+}

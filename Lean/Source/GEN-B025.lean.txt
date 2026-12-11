@@ -1,0 +1,1 @@
+example : (List.range 5).foldl (fun s j => s+(j+1)*(13-3*j)) 0 = 75 := by native_decide

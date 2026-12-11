@@ -1,0 +1,1 @@
+example (a b c : ℚ) : (a-b)+(b-c)=a-c := by ring

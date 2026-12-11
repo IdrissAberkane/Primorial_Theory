@@ -1,0 +1,9 @@
+def Q (s : ℝ) := (Real.rpow (3/2:ℝ) s + Real.rpow (3/4:ℝ) s) /
+    (3*(1-Real.rpow 4 (-s)))
+-- Define K_g as a nonnegative tsum over words with g X's, beginning
+-- with X, with arbitrary terminal V-padding. For g=0 use 1.
+-- Show finiteness via the unrestricted formal geometric sum.
+-- Prove the conditional average by decomposing at the g-th X and
+-- its terminal gap, then using affine_lift on the three next trits.
+theorem reference_subcritical (s : ℝ) (hs : 1<s ∧ s<2) : Q s < 1 := by
+  sorry -- strict convexity of the displayed exponential sum

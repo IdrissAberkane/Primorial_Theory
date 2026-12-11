@@ -1,0 +1,5 @@
+open ACVHarvest
+
+-- The actual u=304 has b=4 and m=19; z=1539 ≡3.
+example : (3^4*19 : Nat) % 4 = 3 := by native_decide
+example : (3^4*19+1 : Nat) / 4 = 385 := by native_decide

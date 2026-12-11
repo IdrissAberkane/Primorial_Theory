@@ -1,0 +1,1 @@
+example : ((List.range 156).filter (fun i => Nat.gcd (i+14) 30030 == 1)).length = 33 := by native_decide

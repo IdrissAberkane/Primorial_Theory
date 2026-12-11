@@ -1,0 +1,8 @@
+open ACVHarvest
+
+example (u m : ℚ) (h : 4*u-1 = 81*m) :
+    au (au (au (cu u))) = 8*m := by
+  unfold au cu; linarith
+example (u m : ℚ) (h : 4*u-1 = 81*m) :
+    au (au (au (au (vu u)))) = 16*m := by
+  unfold au vu; linarith

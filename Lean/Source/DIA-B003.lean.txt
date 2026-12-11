@@ -1,0 +1,7 @@
+theorem affine_word (w : Word) : ∃ c : ℤ, ∀ x : ℚ,
+  evalQ w x = ((2:ℚ)^eCount w*x+c)/(3:ℚ)^xCount w := by
+  sorry -- induction on w using append
+
+theorem legal_cylinder (w : Word) : ∃! a : Fin (3^xCount w),
+    ∀ x : ℤ, oddPos x → (legal w x ↔ x % (3:ℤ)^xCount w = a.val) := by
+  sorry

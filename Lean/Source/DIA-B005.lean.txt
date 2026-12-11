@@ -1,0 +1,9 @@
+theorem affine_lift (w : Word) (hx : legal w x) (j : ℤ) :
+    legal w (x + (3:ℤ)^xCount w*j) ∧
+    eval w (x+(3:ℤ)^xCount w*j) = eval w x+(2:ℤ)^eCount w*j := by
+  sorry -- legality is integral affine evaluation
+
+theorem smallest_binary_rep (w : Word) (hm : oddPos m)
+    (hl : legal w m) (hmin : m < 2*(3:ℤ)^xCount w) :
+    0 < eval w m ∧ eval w m < 2*(2:ℤ)^eCount w := by
+  sorry

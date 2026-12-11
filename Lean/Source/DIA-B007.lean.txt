@@ -1,0 +1,6 @@
+theorem nested_lift (w : Word) (hw : pureX w)
+    (ht : legal w ((V^[t]) 1)) (s j : ℕ) :
+    Int.ModEq ((3:ℤ)^(s+1))
+      (eval w ((V^[t+3^xCount w*(j+3^s)]) 1))
+      (eval w ((V^[t+3^xCount w*j]) 1) + (-1:ℤ)^aCount w * 3^s) := by
+  sorry -- V_iter_Z and affine_lift

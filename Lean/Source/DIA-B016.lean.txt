@@ -1,0 +1,8 @@
+-- Represent each cumulative V-position by a function on Fin k.
+-- Define the right-hand expression of L15 over ℚ and prove it by
+-- induction on the X-pattern (append one X and a V gap).
+theorem exchange_cube_factor (m : ℕ) (u : Fin m → ℂ) :
+    (∑ e : Fin m → Bool, ∏ i : Fin m, if e i then u i else 1)
+      = ∏ i : Fin m, (1+u i) := by
+  sorry -- finite distributivity / induction on m
+-- For u i = ζ^(δ i), δ i ∈ {1,2}, take norms and divide by 2^m.

@@ -1,0 +1,6 @@
+open ACVHarvest
+
+-- Linear histogram subtraction and the residual normalization.
+example (H W p q : ℚ) (h : H-W ≠ 0) :
+    (H*p-W*q)/(H-W)-p = W/(H-W)*(p-q) := by
+  field_simp; ring

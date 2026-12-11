@@ -1,0 +1,7 @@
+open ACVHarvest
+
+-- Clearing denominators in the generating-function identity.
+example (z : ℚ) :
+  2*(1+z+z^2) = 2*(1-z-z^2) + 4*z*(1+z) := by ring
+example : (4 * Nat.fib 20 + 2 : Nat) = 27062 := by native_decide
+example : (4 * Nat.fib 40 + 2 : Nat) = 409336622 := by native_decide

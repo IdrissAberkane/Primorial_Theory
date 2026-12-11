@@ -1,0 +1,10 @@
+def leastWait (l : Letter) (y : ℤ) : ℕ :=
+  (((if l = .A then 2 else 1) - y) % 3).toNat
+def pascalBlock (l : Letter) (y : ℤ) : Word :=
+  vs (leastWait l y) ++ [l] ++ vs (2-leastWait l y)
+theorem block_legal (hl : l ≠ .V) (hy : oddPos y) :
+    legal (pascalBlock l y) y ∧ xCount (pascalBlock l y)=1 ∧
+    (pascalBlock l y).count .V=2 := by
+  sorry -- three residue cases
+-- Recursively concatenate pascalBlock at the current endpoint.
+-- Recover the given pattern by filtering out V; use unique ancestry.

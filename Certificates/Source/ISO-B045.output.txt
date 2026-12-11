@@ -1,0 +1,9 @@
+All exact finite certificates passed.
+27 phase count totals: [4, 49, 77, 153, 220, 344, 662, 1155]
+2-V partial-renewal ABC counts: [(2, 2, 2), (3, 2, 2), (3, 2, 3), (3, 3, 3)]
+Stationary ABC: 11/21 2/21 8/21
+P, survivors: 30030 5760
+H= 156 range= (26, 33) mean= 29.92207792207792 sd= 1.2095972961981085 exact variance= 338320/231231
+H= 169 range= (27, 37) mean= 32.41558441558441 sd= 1.2642199035317119 exact variance= 1847827/1156155
+H= 390 range= (71, 78) mean= 74.8051948051948 sd= 1.1665556715725611 exact variance= 524452/385385
+H= 1000 range= (187, 197) mean= 191.80819180819182 sd= 1.4121774848052575 exact variance= 29973536/15030015

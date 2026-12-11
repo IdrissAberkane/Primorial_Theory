@@ -1,0 +1,1 @@
+example (u : Nat) : u%2=0 ∨ u%4=1 ∨ u%4=3 := by omega

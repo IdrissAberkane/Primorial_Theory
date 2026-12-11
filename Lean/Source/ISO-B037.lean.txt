@@ -1,0 +1,2 @@
+example : (Finset.range 15).image (fun n => (n%3,n%5)) |>.card = 15 := by native_decide
+example : (2*3*5*7*11*13 : ℕ)=30030 := by norm_num

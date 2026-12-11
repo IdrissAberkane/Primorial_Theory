@@ -1,0 +1,2 @@
+example : ((1- (2/100 : ℚ))/(1+2/100))^2 = (49/51)^2 := by norm_num
+example (s : ℝ) (h : 0≤s) : 0≤(1+s)^2 := by positivity

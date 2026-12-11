@@ -1,0 +1,24 @@
+open ACVDiagonals
+open scoped BigOperators
+def extraBudget (m : ℕ) : ℕ := ∑ j ∈ Finset.range m, 3^(j+1)
+def doubleBudget (d m : ℕ) : ℕ := 2*d+extraBudget m
+
+theorem extraBudget_closed (m : ℕ) :
+    2*extraBudget m = 3^(m+1)-3 := by
+  sorry -- induction on m; avoid integer division by using 2*sum
+
+-- Use L01's unique-address assumption on the specified root.
+def uniqueAddresses (x : ℤ) : Prop :=
+  ∀ u v : Word, legal u x → legal v x → eval u x = eval v x → u=v
+
+theorem double_powerset_card (x : ℤ) (d m : ℕ)
+    (hx : oddPos x) (hu : uniqueAddresses x) (hd : 1≤d) (hm : m≤d) :
+    ∃ P : Finset ℤ, P.card = 2^(d+m) ∧
+      ∀ y ∈ P, ∃ w : Word, legal w x ∧ eval w x=y ∧
+        xCount w=d ∧ w.count .V=doubleBudget d m := by
+  sorry -- build baseline by least waits after reserved P_i;
+        -- prove ordering for every bit vector; apply L40 and unique addresses;
+        -- injectively map (Fin d → Bool) × (Fin m → Bool) into ℤ
+-- In the same construction, filter outer vectors by c C-decisions:
+-- card = 2^m * Nat.choose d c; apply the common cube Fourier bound
+-- and a triangle inequality to the finite disjoint union.

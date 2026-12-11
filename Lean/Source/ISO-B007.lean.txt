@@ -1,0 +1,2 @@
+example (k v : ℕ) : 2^k * Nat.choose (k+v) v ≥ 0 := by omega
+example : (∑ v ∈ Finset.range 4, 8 * Nat.choose (2+v) v) = 160 := by native_decide

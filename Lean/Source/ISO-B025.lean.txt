@@ -1,0 +1,2 @@
+example : (3:ℕ)*(10+1)/(6*1) = 5 := by norm_num
+example (m k : ℝ) (hm : 0<m+1) : 1+k/(m+1)=(m+1+k)/(m+1) := by field_simp

@@ -1,0 +1,17 @@
+def diagonal(d, r, x=1):
+    q = 3**(d+r)
+    z = x % q
+    rows = []
+    for t in range(q):
+        y, m, word = z, q, ''
+        for _ in range(d):
+            c = y % 3
+            if c == 0:
+                break
+            word += 'C' if c == 1 else 'A'
+            m //= 3
+            y = (((4 if c == 1 else 2)*y-1)//3) % m
+        if len(word) == d:
+            rows.append((t, word, y))
+        z = (4*z+1) % q
+    return rows

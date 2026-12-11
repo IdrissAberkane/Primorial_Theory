@@ -1,0 +1,1 @@
+example (r m k : Nat) (h : k ≤ m) : r+k ≤ r+m := by omega

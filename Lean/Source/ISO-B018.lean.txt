@@ -1,0 +1,2 @@
+example : 3^(2+3) = (243:ℕ) := by norm_num
+example (a : ℤ) (h : a % 9 = 3) : (2*a) % 9 = 6 := by omega

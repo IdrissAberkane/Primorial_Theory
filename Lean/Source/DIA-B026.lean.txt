@@ -1,0 +1,5 @@
+theorem V_weight (hs : 1<s) (hy : oddPos y) :
+    wt s (V y) = Real.rpow 4 (-s) * wt s y := by
+  sorry -- Z(V y)=4 Z(y); positive-base Real.rpow_mul
+-- For X, use Z(X y)=b_X*(Z(y)−1)/3 on legal inputs.
+-- Apply rpow_mul and induction to get the product over X-launches.

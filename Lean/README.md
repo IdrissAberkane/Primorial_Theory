@@ -1,0 +1,44 @@
+# Lean verification
+
+The imported text in `Source/` records the authors’ proposed snippets, including preambles and examples. Its presence carries no compiler status. A separate [checked unit](Checked/Boundary.lean) exercises the verification process on the boundary law from GEN §P01 and ISO §r38.
+
+## Reproduce offline
+
+From the project directory, with Python 3 and Lean 4.36.0 already installed, run
+
+```sh
+python3 Lean/check.py
+python3 Certificates/boundary.py
+```
+
+The first command uses the [toolchain pin](lean-toolchain), reads local elan installations or a standalone Lean compiler, and checks each standalone file below `Checked/` with warnings as errors. To select a specific installed compiler, set `LEAN_BIN` to the absolute path of the actual Lean executable. The unit imports only Lean's bundled `Std`. The checks require neither a Mathlib checkout nor a network connection. The second command uses only the Python standard library.
+
+The equivalent direct command with the pinned compiler already selected is
+
+```sh
+cd Lean
+lean -DwarningAsError=true Checked/Boundary.lean
+```
+
+## Verification record · 12 December 2026
+
+Compiler 4.36.0, commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`. All three declarations in the namespace `Primorial.Boundary` compiled. Each declaration reports its axioms via `#print axioms`.
+
+| Declaration | Exact scope | Axioms reported |
+| --- | --- | --- |
+| `balanced_error` | For natural m, Q, j, the scaled expression at H = mQ + j reduces to 2j(Q − j), with natural subtraction. | `propext` |
+| `boundary_bound` | For natural j ≤ Q, 4j(Q − j) ≤ Q². | `propext`, `Classical.choice`, `Quot.sound` |
+| `cycle_15` | The 15 residues of 7 + 2n modulo 15 for 0 ≤ n < 15 are distinct. | None |
+
+For Q, H positive and H = mQ + j with 0 ≤ j < Q, suppose j cells have count m + 1 and Q − j cells have count m. Then twice HQ times the total variation distance from uniform is the integer expression used in `scaledError`. The verification covers the simplification and bound once those counts are supplied. It leaves the general progression permutation, the link from a probability distribution to that expression, and the optimality argument to the source proof. The finite permutation example is a direct adaptation of GEN §P01 with `decide` in place of `native_decide`.
+
+An independent [finite test](../Certificates/boundary.py) built histograms for every divisor Q of 30, all offsets and unit steps modulo Q, and 1 ≤ H ≤ 3Q + 1. It passed **29,226 cases**. The nonunit control Q = H = 6, d = 2 gives TV = 1/2 as expected.
+
+| File at initialization | SHA-256 |
+| --- | --- |
+| `Lean/Checked/Boundary.lean` | `5663b31a294774d847f23acac5ae00921f3a96c6b38d33dee1b81249b0453530` |
+| `Certificates/boundary.py` | `c6cd778107679afa74cf71e96e9d3248ab804e6764e4404d645c3d6fa51ec6fc` |
+
+## Adding a verification
+
+Preserve the imported copy. Put each adaptation in its own namespaced file under `Checked/`, document the exact theorem and source ID, and include an axiom report for each claim. Review the mathematical scope and axiom lists by hand. Record the compiler, any dependency revisions, the exact file hash and any unformalized hypotheses in the audit. A numerical test or a compiled algebraic subclaim alone cannot certify a chapter.

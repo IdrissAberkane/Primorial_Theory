@@ -1,0 +1,4 @@
+open ACVHarvest
+
+example : (1/2 : ℚ) + 1/4 + 1/4 = 1 := by norm_num
+example (k : Nat) : (((1/2 : ℚ)+1/4)/(1-1/4))^k = 1 := by norm_num

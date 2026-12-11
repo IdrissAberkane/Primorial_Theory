@@ -1,0 +1,1 @@
+example : ((List.range 6).flatMap (fun i => (List.range 6).map (fun j => (2*i+3*j)%6))).eraseDups.length = 6 := by native_decide

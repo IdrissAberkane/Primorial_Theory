@@ -1,0 +1,6 @@
+open ACVHarvest
+
+example (u : Nat) (h1 : 0 < u) (h2 : u ≤ 27)
+    (h3 : u % 27 = 16) : u = 16 := by omega
+example (u : Nat) (h1 : 0 < u) (h2 : u ≤ 24)
+    (h3 : u % 27 = 14) : u = 14 := by omega

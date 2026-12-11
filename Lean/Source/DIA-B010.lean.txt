@@ -1,0 +1,15 @@
+theorem AS_comm (h : x%3=2) : A (S x) = S (A x) := by
+  simp [A,S] at *
+  omega
+theorem CG_comm (h : x%3=1) : C (G x) = G (C x) := by
+  simp [C,G] at *
+  omega
+theorem polar_pair (h : u%3=1) : A (V u) = S (C u) := by
+  simp [A,V,S,C] at *
+  omega
+
+theorem polar_pincer (hℓ : 1 ≤ ℓ) (h : 2*u+1=(3:ℤ)^ℓ*M)
+    (hu : oddPos u) :
+    eval (.C :: List.replicate (ℓ-1) .A) u = (2:ℤ)^ℓ*M-1 ∧
+    eval (.V :: List.replicate ℓ .A) u = (2:ℤ)^(ℓ+1)*M-1 := by
+  sorry -- induction using 3*(A x+1)=2*(x+1)

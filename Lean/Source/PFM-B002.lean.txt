@@ -1,0 +1,5 @@
+open ACVHarvest
+
+-- The first V of a prefix may be moved to a different position.
+example : rootSpec 3 35 7 = [] := by native_decide
+example : (rootSpec 3 35 8).length = 6 := by native_decide

@@ -1,0 +1,2270 @@
+[
+  {
+    "section": "01",
+    "tex": "d"
+  },
+  {
+    "section": "01",
+    "tex": "m"
+  },
+  {
+    "section": "01",
+    "tex": "2^{d+m}"
+  },
+  {
+    "section": "01",
+    "tex": "2^m\\binom dc"
+  },
+  {
+    "section": "01",
+    "tex": "c"
+  },
+  {
+    "section": "01",
+    "tex": "T=2d+\\sum_{j=1}^m3^j=2d+\\frac{3^{m+1}-3}{2}."
+  },
+  {
+    "section": "01",
+    "tex": "\\mathcal F_s\\le e^{s/9}2^{-m}d^{s/9}."
+  },
+  {
+    "section": "01",
+    "tex": "s=9/8"
+  },
+  {
+    "section": "01",
+    "tex": "m=\\lceil(\\log_2d)/3\\rceil"
+  },
+  {
+    "section": "01",
+    "tex": "\\mathcal F_{9/8}\\le e^{1/8}d^{-5/24},\\qquad T-2d=O(d^{\\log_2(3)/3})."
+  },
+  {
+    "section": "01",
+    "tex": "(I-\\xi X-\\nu V)^{-1}=\\sum_{k\\ge0}(R_V\\xi X)^kR_V=\\sum_{v\\ge0}(R_X\\nu V)^vR_X,"
+  },
+  {
+    "section": "01",
+    "tex": "R_V=(I-\\nu V)^{-1}"
+  },
+  {
+    "section": "01",
+    "tex": "R_X=(I-\\xi X)^{-1}"
+  },
+  {
+    "section": "01",
+    "tex": "M(k,v,c)=3^{-k}\\binom{k+v-1}{v}\\binom{k}{c},\\qquad M(k,v)=\\binom{k+v-1}{v}(2/3)^k,"
+  },
+  {
+    "section": "01",
+    "tex": "\\sum_{k\\ge1}M(k,v)=2\\cdot3^v"
+  },
+  {
+    "section": "01",
+    "tex": "B=v-3^{r+1}\\ge0"
+  },
+  {
+    "section": "01",
+    "tex": "4F_B+2(-1)^B"
+  },
+  {
+    "section": "01",
+    "tex": "2^k\\binom{m+k-1}{k-1}"
+  },
+  {
+    "section": "01",
+    "tex": "v\\ge3^{r+1}+2(k-1)+3m"
+  },
+  {
+    "section": "01",
+    "tex": "w(u)=(2^eu-d)/3^k"
+  },
+  {
+    "section": "01",
+    "tex": "3^k"
+  },
+  {
+    "section": "01",
+    "tex": "2^e"
+  },
+  {
+    "section": "01",
+    "tex": "J_w=3^k/2^e=2^{-h(w)}"
+  },
+  {
+    "section": "01",
+    "tex": "v_3(y_i-y_j)=v_3(i-j)"
+  },
+  {
+    "section": "02",
+    "tex": "w(u)=\\frac{b^eu-d}{D},\\qquad J_w=\\frac D{b^e},\\qquad h=e\\log_2b-\\sum_i k_i\\log_2p_i."
+  },
+  {
+    "section": "02",
+    "tex": "V_B(u)=Bu-1"
+  },
+  {
+    "section": "02",
+    "tex": "v_q(V_B^i u-V_B^j u)=v_q(i-j)"
+  },
+  {
+    "section": "02",
+    "tex": "D"
+  },
+  {
+    "section": "02",
+    "tex": "M_p=\\prod_{5\\le q\\le p}q"
+  },
+  {
+    "section": "02",
+    "tex": "\\operatorname{ord}_{M_p}(4)=\\operatorname{lcm}_{5\\le q\\le p}\\operatorname{ord}_{q}(4),\\qquad\nv_3(\\operatorname{ord}_{M_p}(4))\\le\\lfloor\\log_3(p-1)\\rfloor."
+  },
+  {
+    "section": "02",
+    "tex": "M_p"
+  },
+  {
+    "section": "03",
+    "tex": "n\\mapsto n+1"
+  },
+  {
+    "section": "03",
+    "tex": "\\mathcal P_p=\\{q:q\\text{ prime},\\ q\\leq p\\},\\qquad P=\\prod_{q\\in\\mathcal P_p}q."
+  },
+  {
+    "section": "03",
+    "tex": "n"
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{\\Sigma_p(n)=(n\\bmod q)_{q\\in\\mathcal P_p}.}"
+  },
+  {
+    "section": "03",
+    "tex": "\\mathcal T_p=\\bigotimes_{q\\leq p}\\mathbb Z/q\\mathbb Z,"
+  },
+  {
+    "section": "03",
+    "tex": "\\mathbb Z/P\\mathbb Z\\longleftrightarrow\\prod_{q\\leq p}\\mathbb Z/q\\mathbb Z."
+  },
+  {
+    "section": "03",
+    "tex": "\\pi(p)"
+  },
+  {
+    "section": "03",
+    "tex": "P"
+  },
+  {
+    "section": "03",
+    "tex": "\\log P=\\sum_{q\\leq p}\\log q\\sim p,\\qquad\\pi(p)\\sim\\frac p{\\log p}."
+  },
+  {
+    "section": "03",
+    "tex": "P"
+  },
+  {
+    "section": "03",
+    "tex": "\\mathcal T_{p,\\mathbf r}=\\prod_{q\\leq p}\\mathbb Z/q^{r_q}\\mathbb Z."
+  },
+  {
+    "section": "03",
+    "tex": "2^{\\pi(p)}"
+  },
+  {
+    "section": "03",
+    "tex": "S\\subseteq\\mathcal P_p"
+  },
+  {
+    "section": "03",
+    "tex": "Q_S=\\prod_{q\\in S}q."
+  },
+  {
+    "section": "03",
+    "tex": "Q_{S^c}=\\frac P{Q_S}."
+  },
+  {
+    "section": "03",
+    "tex": "q\\mid P"
+  },
+  {
+    "section": "03",
+    "tex": "e_q=\\frac Pq\\left(\\frac Pq\\right)^{-1}\\pmod q,"
+  },
+  {
+    "section": "03",
+    "tex": "P"
+  },
+  {
+    "section": "03",
+    "tex": "e_q\\equiv1\\pmod q,\\qquad e_q\\equiv0\\pmod r\\quad(r\\ne q)."
+  },
+  {
+    "section": "03",
+    "tex": "e_q^2=e_q,\\qquad e_qe_r=0,\\qquad\\sum_{q\\mid P}e_q=1"
+  },
+  {
+    "section": "03",
+    "tex": "P"
+  },
+  {
+    "section": "03",
+    "tex": "S"
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{R_S(n)=n-2\\sum_{q\\in S}e_qn\\pmod P.}"
+  },
+  {
+    "section": "03",
+    "tex": "S"
+  },
+  {
+    "section": "03",
+    "tex": "R_SR_T=R_{S\\triangle T}."
+  },
+  {
+    "section": "03",
+    "tex": "R_{\\mathcal P_p}(n)=-n\\pmod P."
+  },
+  {
+    "section": "03",
+    "tex": "I"
+  },
+  {
+    "section": "03",
+    "tex": "L"
+  },
+  {
+    "section": "03",
+    "tex": "I"
+  },
+  {
+    "section": "03",
+    "tex": "Q"
+  },
+  {
+    "section": "03",
+    "tex": "P/Q"
+  },
+  {
+    "section": "03",
+    "tex": "L\\leq P/Q"
+  },
+  {
+    "section": "03",
+    "tex": "I"
+  },
+  {
+    "section": "03",
+    "tex": "P/Q"
+  },
+  {
+    "section": "03",
+    "tex": "Q"
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{\\mathrm{TV}(\\mu_I,R_{S*}\\mu_I)\\geq1-\\frac1Q-\\frac1L.}"
+  },
+  {
+    "section": "03",
+    "tex": "T_qf(n)=f(n+e_q)."
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{T_{\\mathrm{Peano}}=\\prod_{q\\mid P}T_q.}"
+  },
+  {
+    "section": "03",
+    "tex": "\\nabla_q=T_q-I"
+  },
+  {
+    "section": "03",
+    "tex": "T_{\\mathrm{Peano}}=\\prod_{q\\mid P}(I+\\nabla_q)"
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{\\nabla_{\\mathrm{Peano}}=\\sum_{\\varnothing\\ne S\\subseteq\\mathcal P_p}\\prod_{q\\in S}\\nabla_q.}"
+  },
+  {
+    "section": "03",
+    "tex": "\\binom{\\pi(p)}k"
+  },
+  {
+    "section": "03",
+    "tex": "k"
+  },
+  {
+    "section": "03",
+    "tex": "\\mathcal R=\\left(I-\\nu\\mathcal V-\\sum_q\\xi_q\\mathcal X_q\\right)^{-1}."
+  },
+  {
+    "section": "03",
+    "tex": "I=\\{a,a+1,\\ldots,a+L-1\\}"
+  },
+  {
+    "section": "03",
+    "tex": "\\mu_{a,L}=\\frac1L\\sum_{j=0}^{L-1}\\delta_{\\Sigma_p(a+j)}."
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{(I-T_*)\\mu_{a,L}=\\frac{\\delta_a-\\delta_{a+L}}L.}"
+  },
+  {
+    "section": "03",
+    "tex": "f"
+  },
+  {
+    "section": "03",
+    "tex": "f=g-g\\circ T"
+  },
+  {
+    "section": "03",
+    "tex": "\\frac1L\\sum_{n\\in I}f(n)=\\frac{g(a)-g(a+L)}L."
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{\\left|\\frac1L\\sum_{n\\in I}f(n)\\right|\\leq\\frac{\\operatorname{osc}(g)}L.}"
+  },
+  {
+    "section": "03",
+    "tex": "E_Q(L)=\\frac{j(Q-j)}{LQ},\\qquad j=L\\bmod Q."
+  },
+  {
+    "section": "03",
+    "tex": "E_Q(L)\\leq Q/(4L)"
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{\\mathscr E_p(L)=\\left(E_{Q_S}(L)\\right)_{S\\subseteq\\mathcal P_p}.}"
+  },
+  {
+    "section": "03",
+    "tex": "h(S)=\\log Q_S=\\sum_{q\\in S}\\log q."
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{E_{Q_S}(L)\\leq\\tfrac14e^{h(S)-\\log L}.}"
+  },
+  {
+    "section": "03",
+    "tex": "\\eta>0"
+  },
+  {
+    "section": "03",
+    "tex": "h(S)\\leq\\log L-\\eta"
+  },
+  {
+    "section": "03",
+    "tex": "E_{Q_S}(L)\\leq\\tfrac14e^{-\\eta}"
+  },
+  {
+    "section": "03",
+    "tex": "p"
+  },
+  {
+    "section": "03",
+    "tex": "p^2"
+  },
+  {
+    "section": "03",
+    "tex": "(p,p^2]"
+  },
+  {
+    "section": "03",
+    "tex": "L=p^2-p"
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{\\max_{q\\leq p} E_q(L)\\leq\\frac1{4(p-1)}.}"
+  },
+  {
+    "section": "03",
+    "tex": "\\frac LP\\sim\\frac{p^2}{e^{(1+o(1))p}}\\longrightarrow0."
+  },
+  {
+    "section": "03",
+    "tex": "p"
+  },
+  {
+    "section": "03",
+    "tex": "3-2\\sqrt2\\approx17.16\\%"
+  },
+  {
+    "section": "03",
+    "tex": "p"
+  },
+  {
+    "section": "03",
+    "tex": "p^3"
+  },
+  {
+    "section": "03",
+    "tex": "1-L/P"
+  },
+  {
+    "section": "03",
+    "tex": "L\\leq P"
+  },
+  {
+    "section": "03",
+    "tex": "Q"
+  },
+  {
+    "section": "03",
+    "tex": "\\chi_\\ell(n)=e^{2\\pi i\\ell n/Q}"
+  },
+  {
+    "section": "03",
+    "tex": "\\widehat\\mu_{a,L}(\\ell)=\\frac1L\\sum_{n=a}^{a+L-1}e^{2\\pi i\\ell n/Q}."
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{|\\widehat\\mu_{a,L}(\\ell)|=\\frac{|\\sin(\\pi L\\ell/Q)|}{L|\\sin(\\pi\\ell/Q)|}.}"
+  },
+  {
+    "section": "03",
+    "tex": "j=L\\bmod Q"
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{\\sum_{\\ell=1}^{Q-1}|\\widehat\\mu_{a,L}(\\ell)|^2=\\frac{j(Q-j)}{L^2}.}"
+  },
+  {
+    "section": "03",
+    "tex": "\\lfloor L/Q\\rfloor"
+  },
+  {
+    "section": "03",
+    "tex": "\\lceil L/Q\\rceil"
+  },
+  {
+    "section": "03",
+    "tex": "L\\leq P"
+  },
+  {
+    "section": "03",
+    "tex": "\\sum_{\\ell=1}^{P-1}|\\widehat\\mu_{a,L}(\\ell)|^2=\\frac PL-1."
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{\\frac1{P-1}\\sum_{\\ell=1}^{P-1}|\\widehat\\mu(\\ell)|^2\\leq\\frac1L.}"
+  },
+  {
+    "section": "03",
+    "tex": "1/L"
+  },
+  {
+    "section": "03",
+    "tex": "\\varepsilon"
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{\\frac1{L\\varepsilon^2}.}"
+  },
+  {
+    "section": "03",
+    "tex": "L"
+  },
+  {
+    "section": "03",
+    "tex": "S"
+  },
+  {
+    "section": "03",
+    "tex": "\\varphi(Q_S)=\\prod_{q\\in S}(q-1)"
+  },
+  {
+    "section": "03",
+    "tex": "\\mathcal A(S)"
+  },
+  {
+    "section": "03",
+    "tex": "\\sum_{\\varnothing\\ne T\\subseteq S}\\mathcal A(T)=\\frac{j_S(Q_S-j_S)}{L^2}."
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{\\mathcal A(S)=\\frac1{L^2}\\sum_{T\\subseteq S}(-1)^{|S|-|T|}j_T(Q_T-j_T).}"
+  },
+  {
+    "section": "03",
+    "tex": "\\frac{\\mathcal A(S)}{\\varphi(Q_S)}\\leq\\frac{Q_S}{L\\varphi(Q_S)}\\leq\\frac{P}{L\\varphi(P)}."
+  },
+  {
+    "section": "03",
+    "tex": "\\frac P{\\varphi(P)}\\sim e^\\gamma\\log p,"
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{\\frac{\\mathcal A(S)}{\\varphi(Q_S)}\\leq\\frac{(e^\\gamma+o(1))\\log p}{L}.}"
+  },
+  {
+    "section": "03",
+    "tex": "L=p^2-p"
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{O\\left(\\frac{\\sqrt{\\log p}}p\\right).}"
+  },
+  {
+    "section": "03",
+    "tex": "2^m"
+  },
+  {
+    "section": "03",
+    "tex": "n=a+\\sum_{j=0}^{m-1}\\epsilon_j2^j,\\qquad \\epsilon_j\\in\\{0,1\\}."
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{\\widehat\\mu(\\chi)=\\chi(a)\\prod_{j=0}^{m-1}\\frac{1+\\chi(2^j)}2.}"
+  },
+  {
+    "section": "03",
+    "tex": "|\\widehat\\mu(\\chi)|=\\prod_{j=0}^{m-1}\\left|\\cos\\left(\\frac{\\pi\\ell2^j}{Q}\\right)\\right|."
+  },
+  {
+    "section": "03",
+    "tex": "1/2"
+  },
+  {
+    "section": "03",
+    "tex": "b_1,\\ldots,b_m"
+  },
+  {
+    "section": "03",
+    "tex": "d_j=\\prod_{i<j}b_i,\\qquad N=\\prod_{i=1}^m b_i."
+  },
+  {
+    "section": "03",
+    "tex": "N"
+  },
+  {
+    "section": "03",
+    "tex": "n=a+\\sum_{j=1}^m t_jd_j,\\qquad 0\\leq t_j<b_j."
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{\\widehat\\mu(\\chi)=\\chi(a)\\prod_{j=1}^m\\left(\\frac1{b_j}\\sum_{t=0}^{b_j-1}\\chi(td_j)\\right).}"
+  },
+  {
+    "section": "03",
+    "tex": "J_w=\\frac{D_w}{b^{e_w}}."
+  },
+  {
+    "section": "03",
+    "tex": "D_w"
+  },
+  {
+    "section": "03",
+    "tex": "b^{e_w}"
+  },
+  {
+    "section": "03",
+    "tex": "L"
+  },
+  {
+    "section": "03",
+    "tex": "w(n)=\\frac{b^en-d}{D}."
+  },
+  {
+    "section": "03",
+    "tex": "D"
+  },
+  {
+    "section": "03",
+    "tex": "N_w"
+  },
+  {
+    "section": "03",
+    "tex": "\\left|N_w-\\frac LD\\right|<1."
+  },
+  {
+    "section": "03",
+    "tex": "b^e"
+  },
+  {
+    "section": "03",
+    "tex": "Q"
+  },
+  {
+    "section": "03",
+    "tex": "b"
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{E_Q(N_w)\\leq\\frac Q{4N_w}.}"
+  },
+  {
+    "section": "03",
+    "tex": "D"
+  },
+  {
+    "section": "03",
+    "tex": "E_Q(N_w)\\lesssim\\frac{DQ}{4L}."
+  },
+  {
+    "section": "03",
+    "tex": "\\mathcal W"
+  },
+  {
+    "section": "03",
+    "tex": "J_w"
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{E_{\\mathrm{Baker}}\\leq\\frac QL\\sum_{w\\in\\mathcal W}\\frac{D_w}{b^{e_w}},}"
+  },
+  {
+    "section": "03",
+    "tex": "L/(D_wQ)"
+  },
+  {
+    "section": "03",
+    "tex": "J_w/L"
+  },
+  {
+    "section": "03",
+    "tex": "\\sum_w b^{-e_w}=1"
+  },
+  {
+    "section": "03",
+    "tex": "\\boxed{E_{\\mathrm{Baker}}\\leq\\frac QL\\,\\mathbb E_{\\rm carrier}[D_w].}"
+  },
+  {
+    "section": "03",
+    "tex": "B\\equiv1\\pmod P"
+  },
+  {
+    "section": "03",
+    "tex": "B\\geq P+1"
+  },
+  {
+    "section": "03",
+    "tex": "B>1"
+  },
+  {
+    "section": "03",
+    "tex": "L\\gg p"
+  },
+  {
+    "section": "03",
+    "tex": "p/(4L)"
+  },
+  {
+    "section": "03",
+    "tex": "Q_S/(4L)"
+  },
+  {
+    "section": "03",
+    "tex": "O(\\sqrt{\\log p/L})"
+  },
+  {
+    "section": "03",
+    "tex": "(p,p^2]"
+  },
+  {
+    "section": "03",
+    "tex": "e^\\gamma/2\\approx0.890536"
+  },
+  {
+    "section": "04",
+    "tex": "2\\equiv-1\\pmod3,\\qquad4\\equiv+1\\pmod3."
+  },
+  {
+    "section": "04",
+    "tex": "r,q"
+  },
+  {
+    "section": "04",
+    "tex": "\\sigma_q(r)=\\begin{cases}r\\bmod q,&r\\bmod q\\leq q/2,\\\\(r\\bmod q)-q,&\\text{otherwise}.\\end{cases}"
+  },
+  {
+    "section": "04",
+    "tex": "r"
+  },
+  {
+    "section": "04",
+    "tex": "q"
+  },
+  {
+    "section": "04",
+    "tex": "r"
+  },
+  {
+    "section": "04",
+    "tex": "\\boxed{\\mathcal S_P(r)=(\\sigma_q(r))_{q\\mid P}.}"
+  },
+  {
+    "section": "04",
+    "tex": "r\\bmod q,\\quad r\\bmod q^2,\\quad r\\bmod q^3,\\ldots"
+  },
+  {
+    "section": "04",
+    "tex": "r"
+  },
+  {
+    "section": "04",
+    "tex": "q"
+  },
+  {
+    "section": "04",
+    "tex": "v_q(ri-rj)=v_q(i-j)."
+  },
+  {
+    "section": "04",
+    "tex": "q"
+  },
+  {
+    "section": "04",
+    "tex": "q"
+  },
+  {
+    "section": "04",
+    "tex": "r"
+  },
+  {
+    "section": "04",
+    "tex": "\\{\\pm1\\},\\{\\pm2\\},\\ldots,\\{\\pm(q-1)/2\\}"
+  },
+  {
+    "section": "04",
+    "tex": "N_q(r)"
+  },
+  {
+    "section": "04",
+    "tex": "\\epsilon_q(r)=(-1)^{N_q(r)}."
+  },
+  {
+    "section": "04",
+    "tex": "\\boxed{\\epsilon_q(rs)=\\epsilon_q(r)\\epsilon_q(s).}"
+  },
+  {
+    "section": "04",
+    "tex": "q=3"
+  },
+  {
+    "section": "04",
+    "tex": "\\epsilon_3(2)=-1,\\qquad\\epsilon_3(4)=+1."
+  },
+  {
+    "section": "04",
+    "tex": "\\boxed{\\epsilon_q(r)\\epsilon_r(q)=(-1)^{\\frac{q-1}{2}\\frac{r-1}{2}}.}"
+  },
+  {
+    "section": "04",
+    "tex": "1\\bmod4"
+  },
+  {
+    "section": "04",
+    "tex": "1\\bmod4"
+  },
+  {
+    "section": "04",
+    "tex": "3\\bmod4"
+  },
+  {
+    "section": "04",
+    "tex": "3\\bmod4"
+  },
+  {
+    "section": "04",
+    "tex": "P\\longmapsto P'=rP"
+  },
+  {
+    "section": "04",
+    "tex": "r"
+  },
+  {
+    "section": "04",
+    "tex": "\\chi"
+  },
+  {
+    "section": "04",
+    "tex": "r"
+  },
+  {
+    "section": "04",
+    "tex": "\\chi_\\ell(n)=\\chi(n)e^{2\\pi i\\ell n/r},\\qquad0\\leq\\ell<r."
+  },
+  {
+    "section": "04",
+    "tex": "L=rM"
+  },
+  {
+    "section": "04",
+    "tex": "n=a+rt+j,\\qquad0\\leq t<M,\\quad0\\leq j<r."
+  },
+  {
+    "section": "04",
+    "tex": "\\widehat\\mu_{a,rM}(\\chi_\\ell)=\\chi_\\ell(a)\\underbrace{\\frac1M\\sum_{t=0}^{M-1}\\chi(rt)}_{\\text{inherited stirring}}\\underbrace{\\frac1r\\sum_{j=0}^{r-1}\\chi(j)e^{2\\pi i\\ell j/r}}_{\\text{new prime stirring}}."
+  },
+  {
+    "section": "04",
+    "tex": "\\boxed{\\sum_{\\ell=0}^{r-1}|\\widehat\\mu_{a,rM}(\\chi_\\ell)|^2=|\\widehat\\mu_{0,M}(\\chi^r)|^2.}"
+  },
+  {
+    "section": "04",
+    "tex": "\\boxed{\\operatorname{RMS}_{\\ell}|\\widehat\\mu_{a,rM}(\\chi_\\ell)|=\\frac{|\\widehat\\mu_{0,M}(\\chi^r)|}{\\sqrt r}.}"
+  },
+  {
+    "section": "04",
+    "tex": "r"
+  },
+  {
+    "section": "04",
+    "tex": "L=rM+j,\\quad0\\leq j<r"
+  },
+  {
+    "section": "04",
+    "tex": "B_m=\\frac1m\\sum_{t=0}^{m-1}\\chi(rt)."
+  },
+  {
+    "section": "04",
+    "tex": "\\boxed{\\begin{aligned}\\sum_{\\ell=0}^{r-1}|\\widehat\\mu(\\chi_\\ell)|^2=\\frac r{L^2}\\big[&(r-j)M^2|B_M|^2\\\\&+j(M+1)^2|B_{M+1}|^2\\big].\\end{aligned}}"
+  },
+  {
+    "section": "04",
+    "tex": "M"
+  },
+  {
+    "section": "04",
+    "tex": "M+1"
+  },
+  {
+    "section": "04",
+    "tex": "\\frac1r\\left(1+\\frac{r^2}{4L^2}\\right)"
+  },
+  {
+    "section": "04",
+    "tex": "r"
+  },
+  {
+    "section": "04",
+    "tex": "r\\leq p"
+  },
+  {
+    "section": "04",
+    "tex": "O(p^2/L^2)"
+  },
+  {
+    "section": "04",
+    "tex": "L\\gg p"
+  },
+  {
+    "section": "05",
+    "tex": "D=\\prod_{q\\leq p}q^{k_q}."
+  },
+  {
+    "section": "05",
+    "tex": "\\mathbf k=(k_2,k_3,k_5,\\ldots,k_p)"
+  },
+  {
+    "section": "05",
+    "tex": "k_q\\in\\{0,1\\}"
+  },
+  {
+    "section": "05",
+    "tex": "\\boxed{\\mathcal L_p=\\mathbb N_0^{\\pi(p)}.}"
+  },
+  {
+    "section": "05",
+    "tex": "q^k\\mapsto q^{k+1}"
+  },
+  {
+    "section": "05",
+    "tex": "D\\mapsto Dr"
+  },
+  {
+    "section": "05",
+    "tex": "r"
+  },
+  {
+    "section": "05",
+    "tex": "w(x)=\\frac{b^ex-d}{D_w},\\qquad D_w=\\prod_q q^{k_q(w)},"
+  },
+  {
+    "section": "05",
+    "tex": "b"
+  },
+  {
+    "section": "05",
+    "tex": "D_w"
+  },
+  {
+    "section": "05",
+    "tex": "\\boxed{x\\equiv a_w\\pmod{D_w},\\qquad a_w\\equiv b^{-e}d\\pmod{D_w}.}"
+  },
+  {
+    "section": "05",
+    "tex": "x=a_w+D_wt"
+  },
+  {
+    "section": "05",
+    "tex": "\\boxed{w(x)=w(a_w)+b^et.}"
+  },
+  {
+    "section": "05",
+    "tex": "v"
+  },
+  {
+    "section": "05",
+    "tex": "D_v"
+  },
+  {
+    "section": "05",
+    "tex": "wv"
+  },
+  {
+    "section": "05",
+    "tex": "D_wD_v"
+  },
+  {
+    "section": "05",
+    "tex": "k"
+  },
+  {
+    "section": "05",
+    "tex": "2^k"
+  },
+  {
+    "section": "05",
+    "tex": "3^k"
+  },
+  {
+    "section": "05",
+    "tex": "(2/3)^k"
+  },
+  {
+    "section": "05",
+    "tex": "\\boxed{\\dim_H=\\frac{\\log2}{\\log3}=0.6309297535\\ldots}"
+  },
+  {
+    "section": "05",
+    "tex": "2^{-k}"
+  },
+  {
+    "section": "05",
+    "tex": "v_q(V^i(x)-V^j(x))=v_q(i-j)"
+  },
+  {
+    "section": "05",
+    "tex": "w"
+  },
+  {
+    "section": "05",
+    "tex": "x"
+  },
+  {
+    "section": "05",
+    "tex": "D_w"
+  },
+  {
+    "section": "05",
+    "tex": "t_w(x)\\pmod{D_w}"
+  },
+  {
+    "section": "05",
+    "tex": "w"
+  },
+  {
+    "section": "05",
+    "tex": "V^{t_w(x)}(x)"
+  },
+  {
+    "section": "05",
+    "tex": "Q"
+  },
+  {
+    "section": "05",
+    "tex": "t_w(x)+D_wj,\\qquad0\\leq j<Q,"
+  },
+  {
+    "section": "05",
+    "tex": "Q"
+  },
+  {
+    "section": "05",
+    "tex": "\\boxed{\\text{Input precision }D_wQ\\;\\xrightarrow{\\ w\\ }\\;\\text{Output precision }Q.}"
+  },
+  {
+    "section": "05",
+    "tex": "u=(x+1)/2"
+  },
+  {
+    "section": "05",
+    "tex": "w(u)=\\frac{2^{e(w)}u-d_w}{3^{k(w)}}."
+  },
+  {
+    "section": "05",
+    "tex": "\\boxed{(k(w),a_w)}"
+  },
+  {
+    "section": "05",
+    "tex": "\\boxed{(e(w),b_w)}"
+  },
+  {
+    "section": "05",
+    "tex": "0\\bmod2"
+  },
+  {
+    "section": "05",
+    "tex": "1\\bmod4"
+  },
+  {
+    "section": "05",
+    "tex": "3\\bmod4"
+  },
+  {
+    "section": "05",
+    "tex": "\\boxed{\\mathfrak G(w)=2^{e(w)}+b_w,}"
+  },
+  {
+    "section": "05",
+    "tex": "0\\leq b_w<2^{e(w)}"
+  },
+  {
+    "section": "05",
+    "tex": "\\boxed{\\widehat{\\mathbb Z}=\\prod_{q\\ \\mathrm{prime}}\\mathbb Z_q.}"
+  },
+  {
+    "section": "05",
+    "tex": "q"
+  },
+  {
+    "section": "05",
+    "tex": "\\frac{b^e}{D_w/q^{k_q(w)}}."
+  },
+  {
+    "section": "05",
+    "tex": "q"
+  },
+  {
+    "section": "05",
+    "tex": "w"
+  },
+  {
+    "section": "05",
+    "tex": "D_wQ"
+  },
+  {
+    "section": "05",
+    "tex": "D_wQ/D_w=Q"
+  },
+  {
+    "section": "05",
+    "tex": "Q"
+  },
+  {
+    "section": "05",
+    "tex": "Q"
+  },
+  {
+    "section": "05",
+    "tex": "Q"
+  },
+  {
+    "section": "05",
+    "tex": "\\boxed{\\#\\{\\text{legal refined input cells}\\}=\\#\\{\\text{residual output cells}\\}.}"
+  },
+  {
+    "section": "05",
+    "tex": "J_w=D_w/b^e"
+  },
+  {
+    "section": "05",
+    "tex": "L"
+  },
+  {
+    "section": "05",
+    "tex": "\\boxed{\\left|N_{w,Q,a}(I)-\\frac{L}{D_wQ}\\right|\\leq1,}"
+  },
+  {
+    "section": "05",
+    "tex": "N_{w,Q,a}(I)"
+  },
+  {
+    "section": "05",
+    "tex": "a\\bmod Q"
+  },
+  {
+    "section": "05",
+    "tex": "D_wQ"
+  },
+  {
+    "section": "06",
+    "tex": "D"
+  },
+  {
+    "section": "06",
+    "tex": "r"
+  },
+  {
+    "section": "06",
+    "tex": "D"
+  },
+  {
+    "section": "06",
+    "tex": "\\boxed{a+D\\mathbb Z=\\bigsqcup_{j=0}^{r-1}(a+jD+Dr\\mathbb Z).}"
+  },
+  {
+    "section": "06",
+    "tex": "r\\nmid D"
+  },
+  {
+    "section": "06",
+    "tex": "r\\mid D"
+  },
+  {
+    "section": "06",
+    "tex": "N_a"
+  },
+  {
+    "section": "06",
+    "tex": "L"
+  },
+  {
+    "section": "06",
+    "tex": "N_{a,j}"
+  },
+  {
+    "section": "06",
+    "tex": "r"
+  },
+  {
+    "section": "06",
+    "tex": "\\sum_{j=0}^{r-1}N_{a,j}=N_a"
+  },
+  {
+    "section": "06",
+    "tex": "\\boxed{\\begin{aligned}\\sum_{j=0}^{r-1}\\left(N_{a,j}-\\frac L{Dr}\\right)^2={}&\\frac1r\\left(N_a-\\frac LD\\right)^2\\\\&+\\sum_{j=0}^{r-1}\\left(N_{a,j}-\\frac{N_a}{r}\\right)^2.\\end{aligned}}"
+  },
+  {
+    "section": "06",
+    "tex": "s=N_a\\bmod r"
+  },
+  {
+    "section": "06",
+    "tex": "\\boxed{\\sum_j\\left(N_{a,j}-\\frac{N_a}{r}\\right)^2=\\frac{s(r-s)}r.}"
+  },
+  {
+    "section": "07",
+    "tex": "X=\\sqrt n"
+  },
+  {
+    "section": "07",
+    "tex": "K(n)=\\#\\{q<X:q\\text{ prime}\\}"
+  },
+  {
+    "section": "07",
+    "tex": "\\boxed{C(n)=\\frac1{K(n)}\\sum_{\\substack{q<\\sqrt n\\\\q\\text{ prime}}}\\frac{n\\bmod q}{q}.}"
+  },
+  {
+    "section": "07",
+    "tex": "\\boxed{\\lim_{n\\to\\infty} C(n)=\\frac12,}"
+  },
+  {
+    "section": "07",
+    "tex": "\\left(\\left\\{\\frac nq\\right\\}\\right)_{q<\\sqrt n}"
+  },
+  {
+    "section": "07",
+    "tex": "[0,1]"
+  },
+  {
+    "section": "07",
+    "tex": "n"
+  },
+  {
+    "section": "07",
+    "tex": "n\\equiv-1\\pmod q"
+  },
+  {
+    "section": "07",
+    "tex": "S"
+  },
+  {
+    "section": "07",
+    "tex": "\\prod_{q\\in S}q\\mid n+1"
+  },
+  {
+    "section": "07",
+    "tex": "\\boxed{\\sum_{q\\in S}\\log q\\leq\\log(n+1).}"
+  },
+  {
+    "section": "07",
+    "tex": "\\sum_{q<\\sqrt n}\\log q\\sim\\sqrt n."
+  },
+  {
+    "section": "07",
+    "tex": "-1"
+  },
+  {
+    "section": "07",
+    "tex": "\\boxed{(1+o(1))\\frac{\\log n}{\\sqrt n}\\longrightarrow0.}"
+  },
+  {
+    "section": "07",
+    "tex": "+1"
+  },
+  {
+    "section": "07",
+    "tex": "n=209=210-1"
+  },
+  {
+    "section": "07",
+    "tex": "\\mathscr D(n)=\\sup_{0\\leq a<b\\leq1}\\left|\\frac{\\#\\{q<\\sqrt n:\\{n/q\\}\\in[a,b)\\}}{K(n)}-(b-a)\\right|,"
+  },
+  {
+    "section": "07",
+    "tex": "n\\to\\infty"
+  },
+  {
+    "section": "07",
+    "tex": "\\boxed{\\mathscr D(n)=O(n^{-1/48}).}"
+  },
+  {
+    "section": "07",
+    "tex": "\\boxed{C(n)=\\frac12+O(n^{-1/48}).}"
+  },
+  {
+    "section": "07",
+    "tex": "\\boxed{P_{\\circlearrowright}(n)=P_{\\circlearrowleft}(n)=\\frac12+O(n^{-1/48}).}"
+  },
+  {
+    "section": "07",
+    "tex": "X=\\sqrt n"
+  },
+  {
+    "section": "07",
+    "tex": "Z_h(n)=\\frac1{K(n)}\\sum_{q<X}e^{2\\pi ihn/q}."
+  },
+  {
+    "section": "07",
+    "tex": "\\sum_{Y<q\\leq Y'}e^{2\\pi ihn/q}\\ll Y^{19/20},"
+  },
+  {
+    "section": "07",
+    "tex": "X^{23/24}\\leq Y\\leq X,\\qquad Y'\\leq2Y,\\qquad1\\leq h\\leq X^{1/24}."
+  },
+  {
+    "section": "07",
+    "tex": "F=hn/Y"
+  },
+  {
+    "section": "07",
+    "tex": "X"
+  },
+  {
+    "section": "07",
+    "tex": "Y\\leq F\\leq Y^{7/6}"
+  },
+  {
+    "section": "07",
+    "tex": "\\Lambda"
+  },
+  {
+    "section": "07",
+    "tex": "\\mu"
+  },
+  {
+    "section": "07",
+    "tex": "U=Y^{1/6}"
+  },
+  {
+    "section": "07",
+    "tex": "\\mu*1=\\delta,\\ \\Lambda*1=\\log"
+  },
+  {
+    "section": "07",
+    "tex": "\\begin{aligned}\\Lambda={}&\\mu_{\\leq U}*\\log+\\Lambda_{\\leq U}\\\\&-\\mu_{\\leq U}*\\Lambda_{\\leq U}*1\\\\&+(\\mu_{>U}*1)*\\Lambda_{>U}.\\end{aligned}"
+  },
+  {
+    "section": "07",
+    "tex": "m"
+  },
+  {
+    "section": "07",
+    "tex": "hn/(m\\ell)"
+  },
+  {
+    "section": "07",
+    "tex": "F/(Y/m)^2"
+  },
+  {
+    "section": "07",
+    "tex": "\\left|\\sum_\\ell e^{2\\pi ihn/(m\\ell)}\\right|\\ll\\sqrt F+\\frac{Y}{m\\sqrt F}."
+  },
+  {
+    "section": "07",
+    "tex": "m\\leq U^2"
+  },
+  {
+    "section": "07",
+    "tex": "\\ll(\\log Y)^C\\left(Y^{1/3}\\sqrt F+\\frac Y{\\sqrt F}\\right)\\ll Y^{11/12}(\\log Y)^C."
+  },
+  {
+    "section": "07",
+    "tex": "S=\\sum_{m\\sim M}\\sum_{\\ell\\sim K}a_mb_\\ell e^{2\\pi ihn/(m\\ell)},"
+  },
+  {
+    "section": "07",
+    "tex": "MK\\asymp Y"
+  },
+  {
+    "section": "07",
+    "tex": "Y^{1/6}"
+  },
+  {
+    "section": "07",
+    "tex": "M\\geq K"
+  },
+  {
+    "section": "07",
+    "tex": "\\ell"
+  },
+  {
+    "section": "07",
+    "tex": "\\ell+d"
+  },
+  {
+    "section": "07",
+    "tex": "\\frac{hn}{m}\\left(\\frac1{\\ell+d}-\\frac1\\ell\\right)."
+  },
+  {
+    "section": "07",
+    "tex": "m"
+  },
+  {
+    "section": "07",
+    "tex": "Fd/(KM^2)"
+  },
+  {
+    "section": "07",
+    "tex": "R"
+  },
+  {
+    "section": "07",
+    "tex": "\\frac{|S|^2}{Y^2}\\ll_\\varepsilon Y^{4\\varepsilon}\\left(\\frac1R+\\frac{\\sqrt{FRK}}Y+\\sqrt{\\frac KF}\\right)."
+  },
+  {
+    "section": "07",
+    "tex": "R=\\lfloor Y^{1/9}\\rfloor"
+  },
+  {
+    "section": "07",
+    "tex": "K\\ll\\sqrt Y"
+  },
+  {
+    "section": "07",
+    "tex": "F\\leq Y^{7/6}"
+  },
+  {
+    "section": "07",
+    "tex": "O(Y^{-1/9})"
+  },
+  {
+    "section": "07",
+    "tex": "O(Y^{19/20})"
+  },
+  {
+    "section": "07",
+    "tex": "X^{23/24}"
+  },
+  {
+    "section": "07",
+    "tex": "O(X^{-1/24})"
+  },
+  {
+    "section": "07",
+    "tex": "O(X^{-1/20}\\log X)"
+  },
+  {
+    "section": "07",
+    "tex": "H=\\lfloor X^{1/24}\\rfloor"
+  },
+  {
+    "section": "07",
+    "tex": "\\mathscr D(n)\\ll X^{-1/24}+X^{-1/20}(\\log X)^2=O(X^{-1/24})."
+  },
+  {
+    "section": "07",
+    "tex": "X=\\sqrt n"
+  },
+  {
+    "section": "07",
+    "tex": "\\boxed{\\mathscr D(n)=O(n^{-1/48}).}"
+  },
+  {
+    "section": "07",
+    "tex": "\\text{Fix a prime }q,\\quad\\text{vary the integer }n."
+  },
+  {
+    "section": "07",
+    "tex": "\\text{Fix the integer }n,\\quad\\text{vary its relative prime spectrum}."
+  },
+  {
+    "section": "07",
+    "tex": "q"
+  },
+  {
+    "section": "07",
+    "tex": "[0,1]"
+  },
+  {
+    "section": "07",
+    "tex": "I=[a,a+L-1]"
+  },
+  {
+    "section": "07",
+    "tex": "a"
+  },
+  {
+    "section": "07",
+    "tex": "\\boxed{\\frac1L\\sum_{n\\in I}C(n)=\\frac12+O(a^{-1/48}).}"
+  },
+  {
+    "section": "08",
+    "tex": "q"
+  },
+  {
+    "section": "08",
+    "tex": "s_q(n)=\\begin{cases}+1,&0<\\{n/q\\}<1/2,\\\\-1,&1/2<\\{n/q\\}<1,\\\\0,&q\\mid n.\\end{cases}"
+  },
+  {
+    "section": "08",
+    "tex": "S_n(j)=\\sum_{i=1}^{j}s_{q_i}(n),\\qquad q_j<\\sqrt n."
+  },
+  {
+    "section": "08",
+    "tex": "+1"
+  },
+  {
+    "section": "08",
+    "tex": "-1"
+  },
+  {
+    "section": "08",
+    "tex": "|S_n(K(n))|=O(K(n)n^{-1/48})"
+  },
+  {
+    "section": "08",
+    "tex": "\\boxed{\\max_{j\\leq K(n)}\\frac{|S_n(j)|}{K(n)}=O(n^{-1/48}).}"
+  },
+  {
+    "section": "08",
+    "tex": "n^{23/48}"
+  },
+  {
+    "section": "08",
+    "tex": "S"
+  },
+  {
+    "section": "08",
+    "tex": "k"
+  },
+  {
+    "section": "08",
+    "tex": "Q_S=\\prod_{q\\in S}q"
+  },
+  {
+    "section": "08",
+    "tex": "q"
+  },
+  {
+    "section": "08",
+    "tex": "(q-1)/2"
+  },
+  {
+    "section": "08",
+    "tex": "\\prod_{q\\in S}\\frac{q-1}{2}=\\frac{\\varphi(Q_S)}{2^k}"
+  },
+  {
+    "section": "08",
+    "tex": "j"
+  },
+  {
+    "section": "08",
+    "tex": "\\boxed{N_S(j)=\\frac{\\varphi(Q_S)}{2^k}\\binom kj.}"
+  },
+  {
+    "section": "08",
+    "tex": "\\boxed{\\mathcal Z_S(z)=\\prod_{q\\in S}\\left[1+\\frac{q-1}{2}(z+z^{-1})\\right].}"
+  },
+  {
+    "section": "08",
+    "tex": "z^m"
+  },
+  {
+    "section": "08",
+    "tex": "m"
+  },
+  {
+    "section": "08",
+    "tex": "k"
+  },
+  {
+    "section": "08",
+    "tex": "u=(2j-k)/k"
+  },
+  {
+    "section": "08",
+    "tex": "\\mathcal I(u)=\\frac{1+u}{2}\\log(1+u)+\\frac{1-u}{2}\\log(1-u)."
+  },
+  {
+    "section": "08",
+    "tex": "u"
+  },
+  {
+    "section": "08",
+    "tex": "2^k e^{-k\\mathcal I(u)}."
+  },
+  {
+    "section": "08",
+    "tex": "\\mathcal I(0)=0,\\ \\mathcal I(u)\\geq u^2/2"
+  },
+  {
+    "section": "08",
+    "tex": "\\mathcal M=\\{(n,q):q\\text{ prime},\\ q<\\sqrt n\\}."
+  },
+  {
+    "section": "08",
+    "tex": "R\\subseteq\\mathcal M"
+  },
+  {
+    "section": "08",
+    "tex": "\\Gamma(R)=\\sum_{(n,q)\\in R}s_q(n)."
+  },
+  {
+    "section": "08",
+    "tex": "\\boxed{\\Gamma(R)=\\sum_n\\sum_{q:(n,q)\\in R}s_q(n)=\\sum_q\\sum_{n:(n,q)\\in R}s_q(n).}"
+  },
+  {
+    "section": "08",
+    "tex": "F_R(t)"
+  },
+  {
+    "section": "08",
+    "tex": "\\frac1{|R|}\\sum_{(n,q)\\in R}\\left\\{\\frac nq\\right\\}=\\int_0^1(1-F_R(t))\\,dt."
+  },
+  {
+    "section": "08",
+    "tex": "n"
+  },
+  {
+    "section": "08",
+    "tex": "R"
+  },
+  {
+    "section": "08",
+    "tex": "b_n"
+  },
+  {
+    "section": "08",
+    "tex": "q"
+  },
+  {
+    "section": "08",
+    "tex": "c_q"
+  },
+  {
+    "section": "08",
+    "tex": "|\\Gamma(R)|\\leq C\\sum_n b_nK(n)n^{-1/48}."
+  },
+  {
+    "section": "08",
+    "tex": "q"
+  },
+  {
+    "section": "08",
+    "tex": "(q-1)/2"
+  },
+  {
+    "section": "08",
+    "tex": "|\\Gamma(R)|\\leq\\frac12\\sum_q c_q(q-1)."
+  },
+  {
+    "section": "08",
+    "tex": "\\boxed{\\frac{|\\Gamma(R)|}{|R|}\\leq\\min\\left\\{\\frac{C\\sum_n b_nK(n)n^{-1/48}}{|R|},\\frac{\\sum_q c_q(q-1)}{2|R|}\\right\\}.}"
+  },
+  {
+    "section": "08",
+    "tex": "J\\subseteq[0,1)"
+  },
+  {
+    "section": "08",
+    "tex": "\\mu_R(J)"
+  },
+  {
+    "section": "08",
+    "tex": "J"
+  },
+  {
+    "section": "08",
+    "tex": "\\boxed{\\left|\\mu_R(J)-|J|\\right|\\leq\\frac1{|R|}\\min\\left\\{C\\sum_n b_nK(n)n^{-1/48},\\sum_q\\left(\\frac{c_qq}{4}+\\frac{N_q}{q}\\right)\\right\\},}"
+  },
+  {
+    "section": "08",
+    "tex": "N_q"
+  },
+  {
+    "section": "08",
+    "tex": "q"
+  },
+  {
+    "section": "08",
+    "tex": "N_q/q"
+  },
+  {
+    "section": "08",
+    "tex": "G(n,q)=\\sum_{r=0}^{(n\\bmod q)-1}s_q(r)."
+  },
+  {
+    "section": "08",
+    "tex": "G(n+1,q)-G(n,q)=s_q(n)."
+  },
+  {
+    "section": "08",
+    "tex": "0\\leq G(n,q)\\leq(q-1)/2"
+  },
+  {
+    "section": "08",
+    "tex": "H(n,j)=\\sum_{i<j}s_{q_i}(n)."
+  },
+  {
+    "section": "08",
+    "tex": "H(n,j+1)-H(n,j)=s_{q_j}(n)"
+  },
+  {
+    "section": "08",
+    "tex": "|H(n,j)|\\leq CK(n)n^{-1/48}"
+  },
+  {
+    "section": "08",
+    "tex": "\\mathbf A(n,j)=\\frac12\\big(-H(n,j),G(n,q_j)\\big)."
+  },
+  {
+    "section": "08",
+    "tex": "\\boxed{\\operatorname{curl}\\mathbf A(n,j)=s_{q_j}(n).}"
+  },
+  {
+    "section": "08",
+    "tex": "\\Delta_n A_2-\\Delta_j A_1=\\tfrac12s_{q_j}(n)+\\tfrac12s_{q_j}(n)"
+  },
+  {
+    "section": "08",
+    "tex": "\\boxed{\\sum_{(n,q)\\in R}s_q(n)=\\oint_{\\partial R}\\mathbf A\\cdot d\\ell.}"
+  },
+  {
+    "section": "08",
+    "tex": "P=\\prod_{i=1}^kq_i"
+  },
+  {
+    "section": "08",
+    "tex": "\\alpha=1/48"
+  },
+  {
+    "section": "08",
+    "tex": "d\\mid P"
+  },
+  {
+    "section": "08",
+    "tex": "\\mathscr D(d)\\leq Cd^{-\\alpha}"
+  },
+  {
+    "section": "08",
+    "tex": "\\begin{aligned}\\frac1{2^k}\\sum_{d\\mid P}\\mathscr D(d)&\\leq\\frac C{2^k}\\sum_{d\\mid P}d^{-\\alpha}\\\\&=C\\prod_{q\\mid P}\\frac{1+q^{-\\alpha}}2.\\end{aligned}"
+  },
+  {
+    "section": "08",
+    "tex": "\\boxed{\\frac1{2^k}\\sum_{d\\mid P}\\mathscr D(d)\\leq\\exp[-(\\log2-o(1))k].}"
+  },
+  {
+    "section": "08",
+    "tex": "d_0"
+  },
+  {
+    "section": "08",
+    "tex": "F"
+  },
+  {
+    "section": "08",
+    "tex": "\\boxed{\\overline{\\mathscr D}_{d_0,F}\\leq Cd_0^{-\\alpha}\\prod_{q\\in F}\\frac{1+q^{-\\alpha}}2.}"
+  },
+  {
+    "section": "08",
+    "tex": "(1+q^{-1/48})/2"
+  },
+  {
+    "section": "08",
+    "tex": "N(j)\\propto\\binom kj"
+  },
+  {
+    "section": "08",
+    "tex": "\\max_j|S_n(j)|/K(n)\\to0"
+  },
+  {
+    "section": "08",
+    "tex": "\\Gamma(R)=\\oint_{\\partial R}\\mathbf A\\cdot d\\ell"
+  },
+  {
+    "section": "08",
+    "tex": "\\overline{\\mathscr D}\\leq C\\prod_q(1+q^{-\\alpha})/2"
+  },
+  {
+    "section": "09",
+    "tex": "g"
+  },
+  {
+    "section": "09",
+    "tex": "\\mu"
+  },
+  {
+    "section": "09",
+    "tex": "\\mathcal B_g(\\mu)=g_*\\mu-\\mu."
+  },
+  {
+    "section": "09",
+    "tex": "f"
+  },
+  {
+    "section": "09",
+    "tex": "\\boxed{\\int(f\\circ g-f)\\,d\\mu=\\int f\\,d\\mathcal B_g(\\mu).}"
+  },
+  {
+    "section": "09",
+    "tex": "\\mathcal B_g"
+  },
+  {
+    "section": "09",
+    "tex": "\\mathcal B_T(\\mu_{a,L})=\\frac{\\delta_{a+L}-\\delta_a}{L}."
+  },
+  {
+    "section": "09",
+    "tex": "\\boxed{\\mathcal B_{gh}(\\mu)=g_*\\mathcal B_h(\\mu)+\\mathcal B_g(\\mu).}"
+  },
+  {
+    "section": "09",
+    "tex": "q\\mid P"
+  },
+  {
+    "section": "09",
+    "tex": "\\mathcal A_q"
+  },
+  {
+    "section": "09",
+    "tex": "\\mathcal A_q^2=\\mathcal A_q,\\qquad\\mathcal A_q\\mathcal A_r=\\mathcal A_r\\mathcal A_q."
+  },
+  {
+    "section": "09",
+    "tex": "\\underbrace{\\mathcal A_q}_{\\text{invariant component}},\\qquad\\underbrace{I-\\mathcal A_q}_{\\text{symmetry defect}}."
+  },
+  {
+    "section": "09",
+    "tex": "I=\\prod_{q\\mid P}\\big[\\mathcal A_q+(I-\\mathcal A_q)\\big]."
+  },
+  {
+    "section": "09",
+    "tex": "f"
+  },
+  {
+    "section": "09",
+    "tex": "f_S=\\left[\\prod_{q\\in S}(I-\\mathcal A_q)\\right]\\left[\\prod_{q\\notin S}\\mathcal A_q\\right]f."
+  },
+  {
+    "section": "09",
+    "tex": "\\boxed{f=\\sum_{S\\subseteq\\mathcal P_p}f_S.}"
+  },
+  {
+    "section": "09",
+    "tex": "\\boxed{\\|f-1\\|_2^2=\\sum_{\\varnothing\\ne S\\subseteq\\mathcal P_p}\\|f_S\\|_2^2.}"
+  },
+  {
+    "section": "09",
+    "tex": "\\mu"
+  },
+  {
+    "section": "09",
+    "tex": "\\boxed{\\|\\mu-\\lambda_{\\rm Haar}\\|_{\\rm TV}\\leq\\sum_{q\\mid P}\\|\\mu-\\mathcal A_q\\mu\\|_{\\rm TV}.}"
+  },
+  {
+    "section": "09",
+    "tex": "w(x)=\\frac{b^ex-d}{D}."
+  },
+  {
+    "section": "09",
+    "tex": "1/D"
+  },
+  {
+    "section": "09",
+    "tex": "1/b^e"
+  },
+  {
+    "section": "09",
+    "tex": "J_w=D/b^e"
+  },
+  {
+    "section": "09",
+    "tex": "C_w"
+  },
+  {
+    "section": "09",
+    "tex": "B_w"
+  },
+  {
+    "section": "09",
+    "tex": "\\boxed{J_w\\int_{C_w}f(w(x))\\,d\\lambda(x)=\\int_{B_w}f(y)\\,d\\lambda(y).}"
+  },
+  {
+    "section": "09",
+    "tex": "J_{vw}=J_vJ_w"
+  },
+  {
+    "section": "09",
+    "tex": "-\\log J_{vw}=-\\log J_v-\\log J_w."
+  },
+  {
+    "section": "09",
+    "tex": "\\boxed{-\\log_2J_w=h(w).}"
+  },
+  {
+    "section": "09",
+    "tex": "\\boxed{\\sum_w J_w\\int_{C_w}f(w(x))\\,d\\lambda(x)=\\int f\\,d\\lambda.}"
+  },
+  {
+    "section": "09",
+    "tex": "\\gamma=(x_0,x_1,\\ldots,x_m)"
+  },
+  {
+    "section": "09",
+    "tex": "\\ell(x_i,x_{i+1})"
+  },
+  {
+    "section": "09",
+    "tex": "\\mathcal S(\\gamma)=\\sum_{i=0}^{m-1}\\ell(x_i,x_{i+1})."
+  },
+  {
+    "section": "09",
+    "tex": "\\ell'(x,y)=\\ell(x,y)+\\phi(y)-\\phi(x)."
+  },
+  {
+    "section": "09",
+    "tex": "\\boxed{\\mathcal S'(\\gamma)=\\mathcal S(\\gamma)+\\phi(x_m)-\\phi(x_0).}"
+  },
+  {
+    "section": "09",
+    "tex": "Z(x,y)=\\sum_{\\gamma:x\\to y}e^{-\\mathcal S(\\gamma)},"
+  },
+  {
+    "section": "09",
+    "tex": "\\boxed{Z'(x,y)=e^{\\phi(x)-\\phi(y)}Z(x,y).}"
+  },
+  {
+    "section": "09",
+    "tex": "Z_S(t)=\\prod_{q\\in S}\\frac{1+(q-1)\\cosh t}{q}."
+  },
+  {
+    "section": "09",
+    "tex": "Z_S(t)=Z_S(-t)"
+  },
+  {
+    "section": "09",
+    "tex": "Z'_S(0)=0"
+  },
+  {
+    "section": "09",
+    "tex": "L\\ll P"
+  },
+  {
+    "section": "09",
+    "tex": "1-L/P"
+  },
+  {
+    "section": "10",
+    "tex": "\\mu"
+  },
+  {
+    "section": "10",
+    "tex": "S(n)=n+1"
+  },
+  {
+    "section": "10",
+    "tex": "\\mathfrak A_\\mu=(\\Omega;T_1,\\ldots,T_\\mu)."
+  },
+  {
+    "section": "10",
+    "tex": "P=\\prod_{q\\leq p}q"
+  },
+  {
+    "section": "10",
+    "tex": "\\rho"
+  },
+  {
+    "section": "10",
+    "tex": "\\mathcal S_P(\\rho)=-\\sum_{x\\in\\mathbb Z/P\\mathbb Z}\\rho(x)\\log\\rho(x)."
+  },
+  {
+    "section": "10",
+    "tex": "\\boxed{\\mathcal S_{\\max}(P)=\\log P=\\sum_{q\\leq p}\\log q.}"
+  },
+  {
+    "section": "10",
+    "tex": "\\boxed{\\begin{aligned}\\text{Haarness:}\\quad\\mathcal H_P(\\rho)&=\\frac{\\mathcal S_P(\\rho)}{\\log P},\\\\[3pt]\\text{Negentropy:}\\quad\\mathcal N_P(\\rho)&=\\log P-\\mathcal S_P(\\rho).\\end{aligned}}"
+  },
+  {
+    "section": "10",
+    "tex": "\\rho"
+  },
+  {
+    "section": "10",
+    "tex": "\\boxed{\\lambda_{PQ}=\\lambda_P\\otimes\\lambda_Q\\qquad(\\gcd(P,Q)=1).}"
+  },
+  {
+    "section": "10",
+    "tex": "r"
+  },
+  {
+    "section": "10",
+    "tex": "P\\longmapsto rP"
+  },
+  {
+    "section": "10",
+    "tex": "\\boxed{\\Delta\\mathcal S_{\\max}=\\log r.}"
+  },
+  {
+    "section": "10",
+    "tex": "\\boxed{\\mathcal S_{rP}=\\mathcal S_P+\\mathcal S(r\\mid P).}"
+  },
+  {
+    "section": "10",
+    "tex": "\\mathcal S_{rP}\\geq\\mathcal S_P"
+  },
+  {
+    "section": "10",
+    "tex": "\\boxed{\\mathcal N_{rP}=\\mathcal N_P+\\log r-\\mathcal S(r\\mid P).}"
+  },
+  {
+    "section": "10",
+    "tex": "\\mathcal A_q"
+  },
+  {
+    "section": "10",
+    "tex": "q"
+  },
+  {
+    "section": "10",
+    "tex": "\\boxed{\\mathcal S(\\mathcal A_q\\rho)-\\mathcal S(\\rho)=D_{\\mathrm{KL}}(\\rho\\Vert\\mathcal A_q\\rho)\\geq0.}"
+  },
+  {
+    "section": "10",
+    "tex": "\\mathcal S(\\rho)\\leq\\mathcal S(\\mathcal A_{q_1}\\rho)\\leq\\mathcal S(\\mathcal A_{q_2}\\mathcal A_{q_1}\\rho)\\leq\\cdots\\leq\\log P."
+  },
+  {
+    "section": "10",
+    "tex": "k=\\#X,\\quad v=\\#V,\\quad c=\\#C"
+  },
+  {
+    "section": "10",
+    "tex": "h=2v+c-k\\log_2(3/2)."
+  },
+  {
+    "section": "10",
+    "tex": "\\boxed{\\mathcal Z_x(\\alpha,\\beta,\\gamma)=\\sum_{\\substack{w\\\\\\text{legal from }x}}e^{-\\alpha k(w)-\\beta v(w)-\\gamma c(w)}.}"
+  },
+  {
+    "section": "10",
+    "tex": "-\\frac{\\partial\\log\\mathcal Z}{\\partial\\alpha}=\\mathbb E[k],"
+  },
+  {
+    "section": "10",
+    "tex": "-\\frac{\\partial\\log\\mathcal Z}{\\partial\\beta}=\\mathbb E[v],"
+  },
+  {
+    "section": "10",
+    "tex": "\\boxed{\\frac{\\partial^2\\log\\mathcal Z}{\\partial\\alpha\\,\\partial\\beta}=\\operatorname{Cov}(k,v).}"
+  },
+  {
+    "section": "11",
+    "tex": "S(x)=2x+1,\\qquad G(x)=2x-1."
+  },
+  {
+    "section": "11",
+    "tex": "G(S(x))=4x+1=V(x)"
+  },
+  {
+    "section": "11",
+    "tex": "\\boxed{V^t(1)=(SG)^t(1)=\\frac{4^{t+1}-1}{3},}"
+  },
+  {
+    "section": "11",
+    "tex": "z=(x-1)/2"
+  },
+  {
+    "section": "11",
+    "tex": "S:z\\mapsto2z+1,\\qquad G:z\\mapsto2z."
+  },
+  {
+    "section": "11",
+    "tex": "V:z\\mapsto4z+2"
+  },
+  {
+    "section": "11",
+    "tex": "10"
+  },
+  {
+    "section": "11",
+    "tex": "d_{\\mathfrak A}(n)"
+  },
+  {
+    "section": "11",
+    "tex": "n"
+  },
+  {
+    "section": "11",
+    "tex": "\\mathfrak A"
+  },
+  {
+    "section": "11",
+    "tex": "\\boxed{\\begin{aligned}d_{\\rm ACV}(V^t(1))&=1,\\\\d_{\\rm SG}(V^t(1))&=2t.\\end{aligned}}"
+  },
+  {
+    "section": "11",
+    "tex": "m"
+  },
+  {
+    "section": "11",
+    "tex": "d"
+  },
+  {
+    "section": "11",
+    "tex": "\\boxed{N_{\\rm SG}(m,d)=\\binom{m-1}{d-1}.}"
+  },
+  {
+    "section": "11",
+    "tex": "31=S^4(1)=2^5-1"
+  },
+  {
+    "section": "11",
+    "tex": "e=27+2(11)+2(8)=65"
+  },
+  {
+    "section": "11",
+    "tex": "u=(x+1)/2"
+  },
+  {
+    "section": "11",
+    "tex": "\\boxed{16=\\frac{2^{65}-d_w}{3^{38}}.}"
+  },
+  {
+    "section": "11",
+    "tex": "\\boxed{14=\\frac{2^{68}-d_{w'}}{3^{40}}.}"
+  },
+  {
+    "section": "11",
+    "tex": "T_i(x)=\\frac{a_ix-b_i}{d_i},"
+  },
+  {
+    "section": "11",
+    "tex": "D_wy=A_wx-B_w"
+  },
+  {
+    "section": "11",
+    "tex": "x=1"
+  },
+  {
+    "section": "11",
+    "tex": "y=n"
+  },
+  {
+    "section": "11",
+    "tex": "\\boxed{A_w-D_wn=B_w.}"
+  },
+  {
+    "section": "11",
+    "tex": "n"
+  },
+  {
+    "section": "11",
+    "tex": "\\mathfrak D(n)=\\big\\{(\\mathfrak A,w):w(1)=n,\\ w\\text{ legal}\\big\\},"
+  },
+  {
+    "section": "11",
+    "tex": "\\boxed{\\mathbf d(n)=\\big(d_{\\mathfrak A_1}(n),d_{\\mathfrak A_2}(n),d_{\\mathfrak A_3}(n),\\ldots\\big).}"
+  },
+  {
+    "section": "11",
+    "tex": "(SG)^t"
+  },
+  {
+    "section": "11",
+    "tex": "\\underbrace{\\prod_q q^{k_q}}_{\\text{legality information}}\\quad\\longrightarrow\\quad\\underbrace{b^e}_{\\text{ancestry information}}."
+  },
+  {
+    "section": "11",
+    "tex": "J=\\prod_q q^{k_q}/b^e"
+  },
+  {
+    "section": "12",
+    "tex": "(p,p^2]"
+  },
+  {
+    "section": "12",
+    "tex": "\\begin{aligned}\\text{Matrix:}\\quad&\\Sigma_p(n)=(n\\bmod q)_{q\\leq p},\\\\\\text{Tensor:}\\quad&\\Sigma_{p,\\mathbf k}(n)=(n\\bmod q^{k_q})_{q\\leq p},\\\\\\text{Fractal:}\\quad&\\widehat{\\mathbb Z}=\\prod_q\\mathbb Z_q.\\end{aligned}"
+  },
+  {
+    "section": "12",
+    "tex": "2^m-1"
+  },
+  {
+    "section": "12",
+    "tex": "V^t(1)"
+  },
+  {
+    "section": "12",
+    "tex": "\\frac1{\\pi(\\sqrt n)}\\sum_{q\\leq\\sqrt n}\\left\\{\\frac nq\\right\\}\\longrightarrow\\frac12."
+  },
+  {
+    "section": "12",
+    "tex": "O(n^{-1/48})"
+  },
+  {
+    "section": "12",
+    "tex": "\\overline{\\mathscr D}\\leq C d_0^{-\\alpha}\\prod_{q\\in F}\\frac{1+q^{-\\alpha}}2."
+  },
+  {
+    "section": "12",
+    "tex": "w(x)=\\frac{b^ex-d}{D},\\qquad D=\\prod_q q^{k_q}."
+  },
+  {
+    "section": "12",
+    "tex": "J_w=\\frac D{b^e}."
+  },
+  {
+    "section": "12",
+    "tex": "\\mathcal R=\\left(I-\\sum_i\\xi_i\\mathcal X_i-\\nu\\mathcal V\\right)^{-1}"
+  },
+  {
+    "section": "12",
+    "tex": "N_{v,r}(b)\\geq4F_{v-3^{r+1}}+2(-1)^{v-3^{r+1}}"
+  },
+  {
+    "section": "12",
+    "tex": "\\mathcal S_{\\max}(P)=\\log P=\\sum_{q\\mid P}\\log q."
+  },
+  {
+    "section": "12",
+    "tex": "\\mathcal S(\\mathcal A_q\\rho)-\\mathcal S(\\rho)=D_{\\rm KL}(\\rho\\Vert\\mathcal A_q\\rho)\\geq0."
+  },
+  {
+    "section": "12",
+    "tex": "\\mathcal B_{gh}=g_*\\mathcal B_h+\\mathcal B_g"
+  },
+  {
+    "section": "12",
+    "tex": "\\|f-1\\|_2^2=\\sum_{S\\ne\\varnothing}\\|f_S\\|_2^2."
+  },
+  {
+    "section": "12",
+    "tex": "\\Gamma(R)=\\oint_{\\partial R}\\mathbf A\\cdot d\\ell"
+  },
+  {
+    "section": "12",
+    "tex": "\\mathcal V=\\left\\{a+\\sum_{i=1}^{d}t_i h_i:0\\leq t_i<L_i\\right\\}."
+  },
+  {
+    "section": "12",
+    "tex": "\\mathscr E_p(\\mathcal V)=\\big(E_{Q_S}(\\mathcal V)\\big)_S"
+  },
+  {
+    "section": "12",
+    "tex": "E_Q(L)=\\frac{j(Q-j)}{LQ},\\qquad j=L\\bmod Q."
+  },
+  {
+    "section": "12",
+    "tex": "E_Q(\\mathcal V)\\leq\\frac{QM}{4|\\mathcal V|},"
+  },
+  {
+    "section": "12",
+    "tex": "M"
+  },
+  {
+    "section": "12",
+    "tex": "R"
+  },
+  {
+    "section": "12",
+    "tex": "\\frac{|\\Gamma(R)|}{|R|}\\leq\\min\\{\\text{horizontal defect},\\text{vertical defect}\\}."
+  },
+  {
+    "section": "12",
+    "tex": "(p,p^2]"
+  },
+  {
+    "section": "12",
+    "tex": "P=\\prod_{q\\leq p}q,\\quad I_p=(p,p^2]"
+  },
+  {
+    "section": "12",
+    "tex": "L=p^2-p,\\qquad\\log P\\sim p,\\qquad\\frac LP\\longrightarrow0."
+  },
+  {
+    "section": "12",
+    "tex": "\\max_{q\\leq p}E_q(I_p)\\leq\\frac1{4(p-1)}."
+  },
+  {
+    "section": "12",
+    "tex": "p"
+  },
+  {
+    "section": "12",
+    "tex": "\\sqrt n"
+  },
+  {
+    "section": "12",
+    "tex": "I=[a,a+L),\\qquad p\\ll L\\ll P,"
+  },
+  {
+    "section": "12",
+    "tex": "O(p/L)"
+  },
+  {
+    "section": "12",
+    "tex": "Q"
+  },
+  {
+    "section": "12",
+    "tex": "O(Q/L)"
+  },
+  {
+    "section": "12",
+    "tex": "O(\\sqrt{\\log p/L})"
+  },
+  {
+    "section": "12",
+    "tex": "O(n^{-\\alpha})"
+  },
+  {
+    "section": "12",
+    "tex": "C(h)=\\prod_{q\\leq p}\\left(1-\\frac{2\\nu_q-c_q(h)}q\\right)"
+  },
+  {
+    "section": "12",
+    "tex": "\\frac{\\pi(p^2)-\\pi(p)}{(p^2-p)\\prod_{q\\leq p}(1-1/q)}\\longrightarrow\\frac{e^\\gamma}{2}."
+  },
+  {
+    "section": "12",
+    "tex": "\\boxed{\\mathscr E=\\mathscr E(\\text{volume},\\text{resolution},\\text{boundary},\\text{symmetry},\\text{precision},\\text{expenditure}).}"
+  },
+  {
+    "section": "12",
+    "tex": "L/P\\to0"
+  },
+  {
+    "section": "A",
+    "tex": "1-L/P"
+  },
+  {
+    "section": "A",
+    "tex": "L\\le P"
+  }
+]

@@ -1,0 +1,1 @@
+example (n : Nat) : (3 : ℚ)^(n+1)=3*3^n := by rw [pow_succ]; ring

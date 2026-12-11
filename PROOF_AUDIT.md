@@ -1,0 +1,72 @@
+# Primorial Theory · Proof audit
+
+**Baseline · 12 December 2026**
+
+This is a review of scope, hypotheses and dependencies. No complete source proof has been promoted to a new manuscript theorem at initialization. The [theorem ledger](THEOREM_LEDGER.md) tracks claims. [Shared notation](Foundations/NOTATION.md) records conventions. The [roadmap](ROADMAP.md) fixes the questions to be studied.
+
+## Evidence and decisions
+
+ARC §12 sets the programme approved in §13. The earlier outlines in §§03 and 06 have historical value. Preserve their mathematics. ARC §§01–02 reconstruct the first two replies. Later replies use normalized formatting, and the archive figures are reconstructions. Check earlier numbered claims against the actual compendia. An embedded copy, such as VX in PFM Appendix B, supplies a second locator for the same material.
+
+Use a separate record for each claim that can change status independently.
+
+| Evidence | Decision at intake | Evidence needed for promotion |
+|---|---|---|
+| Source statement or supplied proof | Retain its exact scope and original attribution | Trace each step and prerequisite, including hidden domain restrictions |
+| Conditional deduction | Carry the hypothesis into every use | Discharge the hypothesis or keep it in the conclusion’s statement |
+| Research target or conjecture | Open | Supply a full argument covering the specified population and quantifiers |
+| Finite certificate or numerical experiment | Restricted to its inputs and precision | Reproduce it with recorded parameters and error bounds. A generalization needs its own argument |
+| Lean example or fragment | Check its own declaration separately | Record the file, toolchain, dependencies, command, result and any assumptions or unfinished declarations |
+
+A proof may be complete relative to explicit classical inputs. Name each input and identify where it is used. A successful Lean run applies only to the declarations actually checked. Preserve any superseded claim, its correction and the list of affected dependents.
+
+## Priority findings
+
+### CCT · CH05, CH06, CH12, CH14, CH18–CH23
+
+**Open quantitative claim.** ARC §07, parts 2–3, proposes angular discrepancy of order \(n^{-1/48}\) for every sufficiently large integer. ARC §08, part 1, proposes a uniform bound over prime prefixes. Keep their proof obligations separate. The CRT divisibility argument in §07, part 1, controls pegging to a fixed residue when \(n-a\ne0\). A bias involving many different residues needs a separate estimate.
+
+- **Endpoints.** ARC §07 uses primes \(q<\sqrt n\). ARC §12, prompt 05, uses \(q\le\sqrt n\). At a prime square the second convention includes one extra zero. Record the convention in the numerator and denominator. Handle empty spectra and small divisors explicitly. ARC §08 defines spin on odd primes only. Separate 2 and its half-turn, and count neutral zeroes.
+- **Analytic argument.** Check the truncated Möbius–von Mangoldt convolution with its cutoff and small terms. Track product constraints, shortened dyadic intervals, floor conventions, coefficient divisor bounds and logarithmic losses. Derive the bilinear inequality after Cauchy–Schwarz and differencing, including the diagonal, the shift range and the moving endpoints. Establish uniform second-derivative estimates across the stated frequency range. Account for prime powers, partial summation, discarded small primes, normalization by prime count and the Erdős–Turán truncation.
+- **Prefix strength.** Test uniformity in both endpoints. The denominator for a spin prefix is the size of the **whole** relative spectrum. A short band formed by subtraction inherits an absolute count error. A relative discrepancy inside that band needs division by its own size. The angular-sector version needs uniform sector estimates, beyond the signed-spin estimate.
+- **Dependent statements.** Keep ARC §08, parts 4–6, conditional wherever they use the rate. This includes the horizontal side of the double-boundary bound, the amplitude of the horizontal primitive and the divisor-cube average. Track the finite summation identity, vertical cycle estimate and discrete curl separately. Check oriented edges, band counts, column intervals and the correction from a discrete clock to continuous angular measure.
+
+### Weighted cancellation · CH06, CH14, CH17, CH19
+
+**Hypothesis to tighten.** GEN P31 uses the bound of one on every prefix’s absolute count error for each residue. A repeated permutation of all \(Q\) cells supplies this bound. Equal frequencies over an arbitrary longer period do not suffice. For example, repeat \(00001111\) modulo 2 and give the first four terms weight one each. The observed zero mass is 4, its uniform target is 2 and the error is 2. Require the precise cycle condition or a separately bounded prefix error. In several dimensions record the actual product structure, mixed differences and boundary terms.
+
+**Exponent change.** DIA L40–L42 give hypotheses on independent switches, additive endpoint increments and nonzero ternary phase shifts. L42 treats general \(s>0\). DIA L43 and L45 specialize the physical estimates to \(s=3/2\). ARC §01 applies an extension at \(s=9/8\). Keep its exponent calculation and eligibility of the constructed family explicit before importing it. Preserve the historical specialization. A bound for the constructed family needs a coverage or residual estimate to control a larger population.
+
+### Arithmetic populations · CH01–CH04, CH13, CH16–CH23
+
+| Source | Check before use |
+|---|---|
+| ARC §§03–06, GEN P01–P06, ISO r37–r39 | Separate the first-digit matrix, prime powers and the full profinite limit. A split into \(r\) daughters holds for both new and existing factors. CRT independence and a permutation by multiplication by \(r\) require the appropriate coprimality. The exact daughter remainder in §06 uses consecutive quotient indices. |
+| ARC §§03–04, 09 | Specify Fourier normalization, exact character support, the constant term and empty fibres. A mean square over one support, an average over all characters and a maximum over characters answer different questions. Joint directional symmetry defects differ from marginal discrepancies. Reflection through zero is trivial modulo 2. Additive spin and the Legendre-symbol orientation have different definitions. |
+| GEN P01, P04–P05, P28–P29 | For a progression of step \(d\) modulo \(Q\), record \(\gcd(d,Q)\). A nonunit step stays in a coset. Complete parameter boxes have equal-sized fibres on their image. For truncated boxes count multiplicity, prove injectivity if needed and check the mass of any conditioned slice. |
+| ARC §§03, 08, 12, GEN P10, ISO r42 | For \(1\le L\le P\), a consecutive interval has full joint TV \(1-L/P\). In \((p,p^2]\) the zero-taboo count is \(\pi(p^2)-\pi(p)\). Its ratio to the equilibrium prediction tends to \(e^\gamma/2\) using the prime number theorem and Mertens’ product theorem. Test absolute and relative errors separately. Distinguish the fixed cutoff \(p\) from each row’s moving cutoff. |
+| ARC §12, prompts 18–23 | Rigidity for arbitrary volumes and the grand cooperation theorem remain targets. Specify which observable is bounded. Exhibit the packets in the actual volume, account for overlaps and uncovered mass, and control the total signed boundary. Choosing only positive-spin cells demonstrates why geometry matters. |
+
+### Legal transport and enumeration · CH03, CH06–CH09, CH15–CH16, CH19, CH24
+
+- **Cylinders and ancestry.** ARC §05, DIA L01–L04, GEN P11–P15, P18–P19, ISO r32–r36. State the carrier, pairwise coprime input radices and carrier coprimality. Check prefix integrality, positivity and any extra domain restrictions. Require unit multipliers on residual coordinates. The clock of GEN P12 assumes \(B\equiv1\pmod q\) at each input prime and \(B\equiv1\pmod4\) if 2 is an input prime. A unique ancestry code needs decodable output signatures.
+- **Counting convention.** DIA L01, VX §§3–5, PFM L01–L09, L20–L23. Delete the root loop \(C(1)=1\) for reduced addresses. Establish the cycle-free hypothesis elsewhere or count addresses with multiplicity. Distinguish total X-depth, pure runs, terminal V-closure, exact budgets and ceilings. Keep phase averages separate from counts for a fixed root. PFM L04 reserves \(3^{r+1}\) V-actions at fixed precision \(r\) and gives a lower bound for births. ARC §11’s alternating SG run comparison uses positive \(t\) for \(V^t(1)\).
+- **Measures and occupation.** ARC §03, part VIII, GEN P14–P17, P19–P20, P26–P29, P32. The Jacobian \(D/b^e\) weights a particular ensemble. Check suffix partition, sufficient preparation, total mass before and after normalization, and multiplicities. Keep multiplier and physical height distinct and allow returns from above a terminal ceiling. Finite phase steering and the decreasing-parent example in P14 do not prove numerical universality for original ACV. P17 explicitly assumes it.
+
+### Arithmodynamics and Hurwitz limits · CH10–CH15, CH24
+
+- ARC §§08–10 give discrete identities. For each Noetherian or thermodynamic assertion, specify the symmetry, state, operation and exact identity. Record the population held fixed under refinement. Shannon entropy, normalized entropy, relative entropy, coordinate TV, joint TV, angular discrepancy and physical mass require individual definitions. A permutation preserves entropy. Coordinate averaging has a separate entropy-production identity. Check convergence before summing infinite path families or differentiating a partition function.
+- GEN P21–P24, P32 and ISO r20–r22, r27 and its audit distinguish prepared forward sampling, the stationary inverse law and raw height sections. The corrected inverse marginal in original A, B, C order is \((11,2,8)/21\). Preserve GEN P28’s corrected order \(\operatorname{ord}_{109}(4)=18\). Absolute balanced capacity is monotone under nested growth. Normalized discrepancy needs additional control. A fixed-X section may concentrate in its binary coordinate.
+- VX §§7–10, PFM L24–L26 and its audit distinguish reached, ambient and residual histograms. Preserve the physical weight \((3x+1)^{-9/8}\), including affine corrections. A positive bounded increasing mass yields a limit. Identifying that limit needs further evidence. PFM L24 requires a recurrent uniform strict margin with its stated initial coverage. The six-renewal certificate in L26 applies to its specified starting population. Repetition and extrapolation from finite truncations require independent justification.
+
+## Review history
+
+| Date | Scope | Action | Effect |
+|---|---|---|---|
+| 2026-12-12 | Initialization | Reviewed ARC §A and source qualifications, sampled definitions and compared hypotheses | Recorded the CCT endpoint discrepancy, GEN P31 prefix condition, weight specializations and conditional dependencies. No research chapter signed off. |
+
+Append a dated row for each review. Include claim ID, source locator, exact assumptions, proof location, evidence, decision, corrected version if any and affected downstream IDs. Resolve conflicts in the manuscript while preserving the original source text.
+
+## Verification evidence · 12 December 2026
+
+For GEN.P01 and ISO.R38, [Boundary.lean](Lean/Checked/Boundary.lean) checks a scaled error identity assuming balanced counts, the quadratic upper bound and one permutation modulo 15. The [finite census](Certificates/boundary.py) independently counts residues for divisors of 30. The [verification record](Lean/README.md) gives the toolchain, axioms, counts and exclusions. These checks do not certify the full optimality theorem. The 150 imported blocks retain their proposed status.

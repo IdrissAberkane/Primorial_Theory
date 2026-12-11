@@ -1,0 +1,8 @@
+-- Define E_d by reduced words V^t followed by d pure X letters,
+-- together with the common pole 1. Disjointness off 1 follows from
+-- unique_parent and unequal xCount. Apply summability of wt s on odds.
+theorem root_dominance (a : ℝ) (ha : 0<a) (b c : ℕ → ℝ)
+    (hb : Filter.Tendsto b Filter.atTop (nhds 0))
+    (hc : Filter.Tendsto c Filter.atTop (nhds 0)) :
+    Filter.Tendsto (fun n => (a+c n)/(a+b n)) Filter.atTop (nhds 1) := by
+  sorry -- continuity of division at the nonzero limit a

@@ -1,0 +1,341 @@
+# Primorial Theory · Theorem dependency ledger
+
+[Proof audit](PROOF_AUDIT.md) · [Shared notation](Foundations/NOTATION.md) · [Master roadmap](ROADMAP.md) · [Record format](Templates/README.md)
+
+## Manuscript claims
+
+The live claim register is [claims.json](Ledger/claims.json). Each dependency points from the result to the earlier claim it uses. Imported references identify provenance. Only an explicit manuscript review can change the proof status.
+
+Initialization only. No research claim has been signed off. [Three compiled checks](Lean/README.md) cover specific steps of GEN.P01 and a finite example.
+
+
+## Approved objectives
+
+The proposed reading order below is editorial. A chapter link carries no proof status. CH24 is a synthesis. CH01–CH23 each have a named prospective result.
+
+| Chapter | Objective | Planned inputs | Registered claims |
+|---|---|---|---:|
+| [CH01](Chapters/CH01.md) | hereditary Primorial fractal theorem | — | 0 |
+| [CH02](Chapters/CH02.md) | Primorial symmetry algebra | CH01 | 0 |
+| [CH03](Chapters/CH03.md) | relative arithmetic dimensionality and complexity-inversion theorem | CH01, CH02 | 0 |
+| [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 0 |
+| [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 0 |
+| [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 0 |
+| [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 0 |
+| [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 0 |
+| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 0 |
+| [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 0 |
+| [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 0 |
+| [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 0 |
+| [CH13](Chapters/CH13.md) | discrete arithmetic conservation theorem | CH01, CH02, CH04, CH07, CH10 | 0 |
+| [CH14](Chapters/CH14.md) | arithmetic Gauss–Green theorem | CH05, CH13 | 0 |
+| [CH15](Chapters/CH15.md) | protected arithmetic mixing theorem | CH07, CH09, CH10, CH13 | 0 |
+| [CH16](Chapters/CH16.md) | multidimensional arithmetic volume theorem | CH01, CH02, CH04, CH06, CH07 | 0 |
+| [CH17](Chapters/CH17.md) | compounded boundary-energy theorem | CH01, CH04, CH13, CH14, CH16 | 0 |
+| [CH18](Chapters/CH18.md) | bidirectional arithmetic volume rigidity theorem | CH05, CH14, CH16, CH17 | 0 |
+| [CH19](Chapters/CH19.md) | grand cooperation theorem of Primorial Theory | CH06, CH07, CH08, CH09, CH12, CH13, CH14, CH15, CH16, CH17, CH18 | 0 |
+| [CH20](Chapters/CH20.md) | Legendre window mixing theorem | CH16, CH17, CH18, CH19 | 0 |
+| [CH21](Chapters/CH21.md) | uniform short-window Primorial theorem | CH16, CH17, CH18, CH19, CH20 | 0 |
+| [CH22](Chapters/CH22.md) | collective spectral rigidity theorem | CH16, CH17, CH20, CH21 | 0 |
+| [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 0 |
+| [CH24](Chapters/CH24.md) | applications, exact limits and classified inventory | CH03, CH07, CH09, CH15, CH19, CH20, CH21, CH22, CH23 | 0 |
+
+## Conditional uses of the CCT rate
+
+These links identify the exact steps affected by the [CCT audit](PROOF_AUDIT.md). They are separate from the imported compendium graph.
+
+| Discussion | Proposed input | Scope of dependence |
+|---|---|---|
+| [ARC.S07.03](Archive/S07.md) | [ARC.S07.04](Archive/S07.md) | The proposed pointwise angular rate needs the full analytic estimate. Overshoot alone does not give the rate. |
+| [ARC.S08.01](Archive/S08.md) | [ARC.S07.04](Archive/S07.md) | The proposed spin-prefix rate needs uniform truncated sums and a common full-row denominator. Full-row centrality alone does not give it. |
+| [ARC.S08.05](Archive/S08.md) | [ARC.S08.01](Archive/S08.md) | The horizontal spin bound uses differences of prefixes. The vertical complete-cycle bound is independent. |
+| [ARC.S08.05](Archive/S08.md) | [ARC.S07.04](Archive/S07.md) | The angular version also needs sector-uniform discrepancy on arbitrary prime bands. The signed-spin estimate alone is insufficient. |
+| [ARC.S08.06](Archive/S08.md) | [ARC.S08.01](Archive/S08.md) | The size bound for the horizontal primitive uses prefix control. The finite discrete curl identity is independent. |
+| [ARC.S08.07](Archive/S08.md) | [ARC.S07.03](Archive/S07.md) | The divisor-cube rate uses the pointwise angular bound at each divisor with an explicit convention for empty spectra. |
+| [ARC.S08.08](Archive/S08.md) | [ARC.S08.01](Archive/S08.md) | The summary invokes prefix confinement. |
+| [ARC.S08.08](Archive/S08.md) | [ARC.S08.07](Archive/S08.md) | The summary invokes the conditional cube estimate. |
+| [ARC.S09.06](Archive/S09.md) | [ARC.S07.03](Archive/S07.md) | Pointwise angular balance would yield a full-row spin estimate. The separate complete-block expectation needs no CCT input. |
+
+## Source results
+
+The [source inventory](Ledger/source-results.json) preserves all 160 indexed entries and byte locations. The [dependency table](Ledger/source-edges.tsv) records 270 edges declared by DIA and ISO, 44 explicit links in other proofs and 52 inferred reading links. An empty cell indicates no link recorded. The source graph is acyclic. Its edges still need mathematical review.
+
+All entries below have intake status **imported**. Original labels describe the source’s own scope. PFM and DIA both use L-numbers. ISO’s references to the previous harvest refer to PFM. VX is counted once, including its eleven lemmas, one corollary and two theorems. VX code and figures link at section level.
+
+### DIA
+
+| Result | Title | Source label | Inputs | Section assets |
+|---|---|---|---|---|
+| [DIA.L01](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l01) | Unique parent, cycle-free addresses and depth | L01 | — | [DIA-001](Figures/Source/DIA-001.svg) · [DIA-B002](Lean/Source/DIA-B002.lean.txt) |
+| [DIA.L02](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l02) | Affine word grammar and universal legality | L02 | DIA.L01 | [DIA-002](Figures/Source/DIA-002.svg) · [DIA-B003](Lean/Source/DIA-B003.lean.txt) |
+| [DIA.L03](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l03) | The V-gear and exact valuations | L03 | — | [DIA-003](Figures/Source/DIA-003.svg) · [DIA-B004](Lean/Source/DIA-B004.lean.txt) |
+| [DIA.L04](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l04) | AC-to-SG and exact binary suffix cylinders | L04 | DIA.L02, DIA.L01 | [DIA-004](Figures/Source/DIA-004.svg) · [DIA-B005](Lean/Source/DIA-B005.lean.txt) |
+| [DIA.L05](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l05) | Exact diagonal recursion and multiplicities | L05 | DIA.L02, DIA.L03 | [DIA-005](Figures/Source/DIA-005.svg) · [DIA-006](Figures/Source/DIA-006.svg) · [DIA-007](Figures/Source/DIA-007.svg) · [DIA-B006](Lean/Source/DIA-B006.lean.txt) |
+| [DIA.L06](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l06) | Nested phase lifts and balanced orientations | L06 | DIA.L02, DIA.L03, DIA.L04, DIA.L05 | [DIA-008](Figures/Source/DIA-008.svg) · [DIA-B007](Lean/Source/DIA-B007.lean.txt) |
+| [DIA.L07](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l07) | Column difference-isometry and the hypercube | L07 | DIA.L05, DIA.L06 | [DIA-009](Figures/Source/DIA-009.svg) · [DIA-010](Figures/Source/DIA-010.svg) · [DIA-B008](Lean/Source/DIA-B008.lean.txt) |
+| [DIA.L08](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l08) | Exact global autocorrelation | L08 | DIA.L06 | [DIA-011](Figures/Source/DIA-011.svg) · [DIA-B009](Lean/Source/DIA-B009.lean.txt) |
+| [DIA.L09](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l09) | Physical S/G identities and the polar pincer | L09 | DIA.L02 | [DIA-012](Figures/Source/DIA-012.svg) · [DIA-B010](Lean/Source/DIA-B010.lean.txt) |
+| [DIA.L10](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l10) | The persistent alternating palindrome in every diagonal | L10 | DIA.L03, DIA.L06, DIA.L09 | [DIA-013](Figures/Source/DIA-013.svg) · [DIA-B011](Lean/Source/DIA-B011.lean.txt) |
+| [DIA.L11](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l11) | Recursive subcube embedding and prefix-conditioned balance | L11 | DIA.L02, DIA.L03, DIA.L04, DIA.L05, DIA.L06, DIA.L07 | [DIA-014](Figures/Source/DIA-014.svg) · [DIA-B012](Lean/Source/DIA-B012.lean.txt) |
+| [DIA.L12](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l12) | Mirror squared as a phase-cost involution | L12 | DIA.L02, DIA.L03 | [DIA-015](Figures/Source/DIA-015.svg) · [DIA-B013](Lean/Source/DIA-B013.lean.txt) |
+| [DIA.L13](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l13) | Whole-word horizontal isometry at equal height | L13 | DIA.L02, DIA.L03 | [DIA-016](Figures/Source/DIA-016.svg) · [DIA-B014](Lean/Source/DIA-B014.lean.txt) |
+| [DIA.L14](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l14) | Inherited precision under arbitrary legal suffixes | L14 | DIA.L02, DIA.L13 | [DIA-017](Figures/Source/DIA-017.svg) · [DIA-B015](Lean/Source/DIA-B015.lean.txt) |
+| [DIA.L15](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l15) | Compounded exchange coordinates and independent switches | L15 | DIA.L01, DIA.L02, DIA.L03, DIA.L08, DIA.L13 | [DIA-018](Figures/Source/DIA-018.svg) · [DIA-B016](Lean/Source/DIA-B016.lean.txt) |
+| [DIA.L16](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l16) | Fixed-budget phase repair and Pascal embedding | L16 | DIA.L01, DIA.L02, DIA.L03, DIA.L13 | [DIA-019](Figures/Source/DIA-019.svg) · [DIA-B017](Lean/Source/DIA-B017.lean.txt) |
+| [DIA.L17](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l17) | Haar–Pascal embedding with fixed extra cost | L17 | DIA.L13, DIA.L16 | [DIA-020](Figures/Source/DIA-020.svg) · [DIA-B018](Lean/Source/DIA-B018.lean.txt) |
+| [DIA.L18](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l18) | Reproduction with inherited precision | L18 | DIA.L01, DIA.L02, DIA.L16 | [DIA-021](Figures/Source/DIA-021.svg) · [DIA-B019](Lean/Source/DIA-B019.lean.txt) |
+| [DIA.L19](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l19) | Net ternary precision amplification | L19 | DIA.L13, DIA.L18 | [DIA-022](Figures/Source/DIA-022.svg) · [DIA-B020](Lean/Source/DIA-B020.lean.txt) |
+| [DIA.L20](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l20) | Fixed-depth horizontal Haar in expanding numerical prefixes | L20 | DIA.L01, DIA.L02, DIA.L03, DIA.L13 | [DIA-023](Figures/Source/DIA-023.svg) · [DIA-B021](Lean/Source/DIA-B021.lean.txt) |
+| [DIA.L21](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l21) | Pure parent cylinders and above–below headroom | L21 | DIA.L02, DIA.L04 | [DIA-024](Figures/Source/DIA-024.svg) · [DIA-B022](Lean/Source/DIA-B022.lean.txt) |
+| [DIA.L22](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l22) | Horizontal target cylinders and compensated descent | L22 | DIA.L09, DIA.L13, DIA.L21 | [DIA-025](Figures/Source/DIA-025.svg) · [DIA-B023](Lean/Source/DIA-B023.lean.txt) |
+| [DIA.L23](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l23) | Exact global mirror partition of positive odds | L23 | DIA.L01, DIA.L09 | [DIA-026](Figures/Source/DIA-026.svg) · [DIA-B024](Lean/Source/DIA-B024.lean.txt) |
+| [DIA.L24](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l24) | Exact mirror-history cylinders and binomial multiplicities | L24 | DIA.L04, DIA.L23 | [DIA-027](Figures/Source/DIA-027.svg) · [DIA-B025](Lean/Source/DIA-B025.lean.txt) |
+| [DIA.L25](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l25) | Physical Hurwitz weights and affine corrections | L25 | DIA.L02 | [DIA-028](Figures/Source/DIA-028.svg) · [DIA-B026](Lean/Source/DIA-B026.lean.txt) |
+| [DIA.L26](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l26) | Nested reference-weighted Pascal compounding | L26 | DIA.L11, DIA.L25 | [DIA-029](Figures/Source/DIA-029.svg) · [DIA-B027](Lean/Source/DIA-B027.lean.txt) |
+| [DIA.L27](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l27) | V-integrated compounding and the normalized gear martingale | L27 | DIA.L02, DIA.L03, DIA.L25, DIA.L26 | [DIA-030](Figures/Source/DIA-030.svg) · [DIA-B028](Lean/Source/DIA-B028.lean.txt) |
+| [DIA.L28](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l28) | Equal-height physical weight comparability | L28 | DIA.L13, DIA.L25 | [DIA-031](Figures/Source/DIA-031.svg) · [DIA-B029](Lean/Source/DIA-B029.lean.txt) |
+| [DIA.L29](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l29) | Weighted signed packet errors and incidence bounds | L29 | DIA.L13, DIA.L25 | [DIA-032](Figures/Source/DIA-032.svg) · [DIA-B030](Lean/Source/DIA-B030.lean.txt) |
+| [DIA.L30](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l30) | Balanced reference submass and the 35% threshold | L30 | DIA.L25, DIA.L26, DIA.L27, DIA.L28, DIA.L29 | [DIA-HTML-03](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html) · [DIA-B031](Lean/Source/DIA-B031.lean.txt) |
+| [DIA.L31](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l31) | Exact physical color weights of a mirror family | L31 | DIA.L23, DIA.L25 | [DIA-033](Figures/Source/DIA-033.svg) · [DIA-B032](Lean/Source/DIA-B032.lean.txt) |
+| [DIA.L32](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l32) | Raw pure-X diagonal mass is not a Haar measure | L32 | DIA.L01, DIA.L25 | [DIA-034](Figures/Source/DIA-034.svg) · [DIA-B033](Lean/Source/DIA-B033.lean.txt) |
+| [DIA.L33](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l33) | Exact weighted X-renewal of a population with common ancestry | L33 | DIA.L01, DIA.L25, DIA.L30 | [DIA-035](Figures/Source/DIA-035.svg) · [DIA-B034](Lean/Source/DIA-B034.lean.txt) |
+| [DIA.L34](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l34) | The six piano-key phases and Fourier contraction | L34 | DIA.L04, DIA.L06, DIA.L25 | [DIA-036](Figures/Source/DIA-036.svg) · [DIA-B035](Lean/Source/DIA-B035.lean.txt) |
+| [DIA.L35](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l35) | Exact signed boundary charge in a permutation shell | L35 | DIA.L02, DIA.L34 | [DIA-037](Figures/Source/DIA-037.svg) · [DIA-B036](Lean/Source/DIA-B036.lean.txt) |
+| [DIA.L36](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l36) | Representative dominance and phase-preserving descent | L36 | DIA.L02, DIA.L15 | [DIA-038](Figures/Source/DIA-038.svg) · [DIA-B037](Lean/Source/DIA-B037.lean.txt) |
+| [DIA.L37](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l37) | Exact ambient above–below balance | L37 | DIA.L01, DIA.L21 | [DIA-039](Figures/Source/DIA-039.svg) · [DIA-B038](Lean/Source/DIA-B038.lean.txt) |
+| [DIA.L38](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l38) | Exact signed defect recurrence in numerical windows | L38 | DIA.L01, DIA.L37 | [DIA-040](Figures/Source/DIA-040.svg) · [DIA-B039](Lean/Source/DIA-B039.lean.txt) |
+| [DIA.L39](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l39) | The AC powerset and exponentially balanced reference orientations | L39 | DIA.L06, DIA.L07, DIA.L11, DIA.L25, DIA.L26, DIA.L27 | [DIA-041](Figures/Source/DIA-041.svg) · [DIA-042](Figures/Source/DIA-042.svg) · [DIA-B040](Lean/Source/DIA-B040.lean.txt) |
+| [DIA.L40](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l40) | The equal-height exchange powerset: additive physical coordinates | L40 | DIA.L01, DIA.L02, DIA.L03, DIA.L13, DIA.L15 | [DIA-043](Figures/Source/DIA-043.svg) · [DIA-044](Figures/Source/DIA-044.svg) · [DIA-B041](Lean/Source/DIA-B041.lean.txt) |
+| [DIA.L41](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l41) | Physical-weight comparison by common submass | L41 | DIA.L29, DIA.L30, DIA.L40 | [DIA-045](Figures/Source/DIA-045.svg) · [DIA-B042](Lean/Source/DIA-B042.lean.txt) |
+| [DIA.L42](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l42) | Physical Hurwitz cancellation on an additive hypercube | L42 | DIA.L25, DIA.L40 | [DIA-046](Figures/Source/DIA-046.svg) · [DIA-047](Figures/Source/DIA-047.svg) · [DIA-B043](Lean/Source/DIA-B043.lean.txt) |
+| [DIA.L43](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l43) | The improved 35% tolerance and logarithmic affine distortion | L43 | DIA.L01, DIA.L25, DIA.L40, DIA.L41, DIA.L42 | [DIA-048](Figures/Source/DIA-048.svg) · [DIA-049](Figures/Source/DIA-049.svg) · [DIA-B044](Lean/Source/DIA-B044.lean.txt) |
+| [DIA.L44](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l44) | Double-powerset embedding with a fixed vertical budget | L44 | DIA.L01, DIA.L02, DIA.L03, DIA.L15, DIA.L16, DIA.L39, DIA.L40, DIA.L41, DIA.L42, DIA.L43 | [DIA-050](Figures/Source/DIA-050.svg) · [DIA-051](Figures/Source/DIA-051.svg) · [DIA-B045](Lean/Source/DIA-B045.lean.txt) |
+| [DIA.L45](Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l45) | Weighted vertical-to-horizontal Haar transfer at growing dimension | L45 | DIA.L39, DIA.L40, DIA.L41, DIA.L42, DIA.L43, DIA.L44 | [DIA-052](Figures/Source/DIA-052.svg) · [DIA-053](Figures/Source/DIA-053.svg) · [DIA-B046](Lean/Source/DIA-B046.lean.txt) |
+
+### PFM
+
+| Result | Title | Source label | Inputs | Section assets |
+|---|---|---|---|---|
+| [PFM.L01](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L01) | The exact phase-resolved Pascal–Muhammad equation | Theorem 01 · Central recurrence | VX.L01 | [PFM-001](Figures/Source/PFM-001.svg) · [PFM-B001](Lean/Source/PFM-B001.lean.txt) |
+| [PFM.L02](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L02) | Horizontal regrouping: the Muhammad equation | Theorem 02 · Dual regrouping | PFM.L01 | [PFM-002](Figures/Source/PFM-002.svg) · [PFM-B002](Lean/Source/PFM-B002.lean.txt) |
+| [PFM.L03](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L03) | Muhammad–Mountain: deterministic phase availability at fixed X-depth | Theorem 03 · Deterministic lower bound | VX.L01, VX.L05 | [PFM-003](Figures/Source/PFM-003.svg) · [PFM-B003](Lean/Source/PFM-B003.lean.txt) |
+| [PFM.L04](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L04) | Fibonacci–Muhammad law at fixed V-budget | Theorem 04 · Universal growth law | PFM.L03 | [PFM-004](Figures/Source/PFM-004.svg) · [PFM-B004](Lean/Source/PFM-B004.lean.txt) |
+| [PFM.L05](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L05) | Phase-sedimentation and finite numerical reconstruction | Theorem 05 · Hard numerical constraint | PFM.L01 | [PFM-005](Figures/Source/PFM-005.svg) · [PFM-B005](Lean/Source/PFM-B005.lean.txt) |
+| [PFM.L06](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L06) | The unique eight-V extremum: 31, 41 and 27 | Theorem 06 · Main finite theorem | PFM.L01, PFM.L05 | [PFM-006](Figures/Source/PFM-006.svg) · [PFM-007](Figures/Source/PFM-007.svg) · [PFM-B006](Lean/Source/PFM-B006.lean.txt) |
+| [PFM.L07](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L07) | The two budget sections and the binary-height census | Theorem 07 · Exact height section | PFM.L01, PFM.L05, PFM.L06 | [PFM-008](Figures/Source/PFM-008.svg) · [PFM-B007](Lean/Source/PFM-B007.lean.txt) |
+| [PFM.L08](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L08) | Dual Pascal census: legal phase averages and the hockey stick | Theorem 08 · Exact phase-average dual | — | [PFM-009](Figures/Source/PFM-009.svg) · [PFM-B008](Lean/Source/PFM-B008.lean.txt) |
+| [PFM.L09](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L09) | Entropy threshold for proportional V-force | Theorem 09 · Asymptotic phase census | PFM.L08 | [PFM-010](Figures/Source/PFM-010.svg) · [PFM-B009](Lean/Source/PFM-B009.lean.txt) |
+| [PFM.L10](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L10) | Downforce-weighted dual Pascal integral | Theorem 10 · Height-weighted average | PFM.L08 | [PFM-011](Figures/Source/PFM-011.svg) · [PFM-B010](Lean/Source/PFM-B010.lean.txt) |
+| [PFM.L11](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L11) | The horizontal phase clock | Theorem 11 · Exact phase mechanics | — | [PFM-012](Figures/Source/PFM-012.svg) · [PFM-B011](Lean/Source/PFM-B011.lean.txt) |
+| [PFM.L12](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L12) | Mirror pincer, downforce and nested phase transfer | Theorem 12 · Hard link between the two budgets | VX.L04 | [PFM-013](Figures/Source/PFM-013.svg) · [PFM-B012](Lean/Source/PFM-B012.lean.txt) |
+| [PFM.L13](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L13) | The exact backward phase decoder | Theorem 13 · Exact ancestry | — | [PFM-014](Figures/Source/PFM-014.svg) · [PFM-B013](Lean/Source/PFM-B013.lean.txt) |
+| [PFM.L14](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L14) | The power-of-three launcher and the certificate for 81 | Theorem 14 · Actual phase construction | PFM.L01, PFM.L05 | [PFM-015](Figures/Source/PFM-015.svg) · [PFM-016](Figures/Source/PFM-016.svg) · [PFM-B014](Lean/Source/PFM-B014.lean.txt) |
+| [PFM.L15](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L15) | The pincer staircase to the central phase 121 and 27 | Theorem 15 · Structural certificate | PFM.L05, PFM.L06, PFM.L12, PFM.L14 | [PFM-017](Figures/Source/PFM-017.svg) · [PFM-018](Figures/Source/PFM-018.svg) · [PFM-B015](Lean/Source/PFM-B015.lean.txt) |
+| [PFM.L16](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L16) | Affine remainder spectrum and its exact composition | Theorem 16 · Exact spectral calculus | PFM.L08 | [PFM-019](Figures/Source/PFM-019.svg) · [PFM-B016](Lean/Source/PFM-B016.lean.txt) |
+| [PFM.L17](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L17) | The ternary Fourier projection | Theorem 17 · Finite Fourier identity | PFM.L08, PFM.L16 | [PFM-020](Figures/Source/PFM-020.svg) · [PFM-B017](Lean/Source/PFM-B017.lean.txt) |
+| [PFM.L18](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L18) | Generalized VAVA exchange and exact adjacent tilings | Theorem 18 · Horizontal additive geometry | PFM.L16, VX.L04 | [PFM-021](Figures/Source/PFM-021.svg) · [PFM-B018](Lean/Source/PFM-B018.lean.txt) |
+| [PFM.L19](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L19) | Synchronized phase transport and infinite updates | Theorem 19 · Exact occupation correlation | VX.L01, PFM.L06, PFM.L14, PFM.L18 | [PFM-022](Figures/Source/PFM-022.svg) · [PFM-B019](Lean/Source/PFM-B019.lean.txt) |
+| [PFM.L20](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L20) | Nested diagonal dovetailing on the initial V-ray | Theorem 20 · Exact diagonal law | VX.L01, VX.L04, PFM.L08 | [PFM-023](Figures/Source/PFM-023.svg) · [PFM-B020](Lean/Source/PFM-B020.lean.txt) |
+| [PFM.L21](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L21) | The S-pair dovetail rule | Theorem 21 · Local horizontal dovetail | — | [PFM-024](Figures/Source/PFM-024.svg) · [PFM-B021](Lean/Source/PFM-B021.lean.txt) |
+| [PFM.L22](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L22) | Irrational binary index and exact diagonal height sum | Theorem 22 · Binary dovetail integral | PFM.L20 | [PFM-025](Figures/Source/PFM-025.svg) · [PFM-B022](Lean/Source/PFM-B022.lean.txt) |
+| [PFM.L23](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L23) | Ambient binary cylinders and the exact refinement sum | Theorem 23 · Ambient geometry | PFM.L19 | [PFM-026](Figures/Source/PFM-026.svg) · [PFM-B023](Lean/Source/PFM-B023.lean.txt) |
+| [PFM.L24](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L24) | Intrinsic reference-histogram contraction at s=9/8 | Theorem 24 · Positive-tolerance mass criterion | VX.T02, PFM.L23 | [PFM-027](Figures/Source/PFM-027.svg) · [PFM-B024](Lean/Source/PFM-B024.lean.txt) |
+| [PFM.L25](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L25) | Positive-subseries bounds on the limiting discrepancies | Theorem 25 · Certified infinite-limit bound | PFM.L24 | [PFM-028](Figures/Source/PFM-028.svg) · [PFM-B025](Lean/Source/PFM-B025.lean.txt) |
+| [PFM.L26](Sources/ACV_Pascal_Fibonacci_Muhammad_Lemmatic_Harvest_2026-12-11.html#L26) | Compounded fertility kernel and certified six-renewal contraction | Theorem 26 · Certified actual phase block | PFM.L24, PFM.L25 | [PFM-029](Figures/Source/PFM-029.svg) · [PFM-B026](Lean/Source/PFM-B026.lean.txt) |
+
+### ISO
+
+| Result | Title | Source label | Inputs | Section assets |
+|---|---|---|---|---|
+| [ISO.R01](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r01) | The universal legality cylinder and the complete V-clock | Theorem 01 | — | [ISO-001](Figures/Source/ISO-001.svg) · [ISO-B001](Lean/Source/ISO-B001.lean.txt) |
+| [ISO.R02](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r02) | The 27 three-trit topologies: exact census | Exact finite census 02 | ISO.R01 | [ISO-002](Figures/Source/ISO-002.svg) · [ISO-B002](Lean/Source/ISO-B002.lean.txt) |
+| [ISO.R03](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r03) | Exact phase polynomial: Pascal and Muhammad in one rational function | Theorem 03 | ISO.R01, ISO.R02, PFM.L01, PFM.L02 | [ISO-003](Figures/Source/ISO-003.svg) · [ISO-B003](Lean/Source/ISO-B003.lean.txt) |
+| [ISO.R04](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r04) | The height-weighted census and superfertile phases | Exact weighted enumeration 04 | ISO.R01, ISO.R02, ISO.R03 | [ISO-004](Figures/Source/ISO-004.svg) · [ISO-B004](Lean/Source/ISO-B004.lean.txt) |
+| [ISO.R05](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r05) | Inherited headroom beyond the known trits | Theorem 05 | ISO.R01, ISO.R04 | [ISO-005](Figures/Source/ISO-005.svg) · [ISO-B005](Lean/Source/ISO-B005.lean.txt) |
+| [ISO.R06](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r06) | Cantor dust for every fixed V-schedule | Theorem 06 | ISO.R01 | [ISO-006](Figures/Source/ISO-006.svg) · [ISO-B006](Lean/Source/ISO-B006.lean.txt) |
+| [ISO.R07](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r07) | Superposition of dusts at fixed V-budget | Theorem 07 | ISO.R03, ISO.R06, PFM.L08 | [ISO-007](Figures/Source/ISO-007.svg) · [ISO-B007](Lean/Source/ISO-B007.lean.txt) |
+| [ISO.R08](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r08) | Universal phase clock, polar reflection and orientation | Theorem 08 | ISO.R01, PFM.L11, PFM.L12 | [ISO-008](Figures/Source/ISO-008.svg) · [ISO-B008](Lean/Source/ISO-B008.lean.txt) |
+| [ISO.R09](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r09) | Mirror pincers, affine composition and additive exchange | Theorem 09 | ISO.R01, ISO.R08, PFM.L12, PFM.L16, PFM.L18, PFM.L22 | [ISO-009](Figures/Source/ISO-009.svg) · [ISO-B009](Lean/Source/ISO-B009.lean.txt) |
+| [ISO.R10](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r10) | Horizontal interval transport and phase redistribution | Theorem 10 | ISO.R01, ISO.R09 | [ISO-010](Figures/Source/ISO-010.svg) · [ISO-B010](Lean/Source/ISO-B010.lean.txt) |
+| [ISO.R11](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r11) | Formal spectra, Fourier projection and compatible prefix refinement | Theorem 11 | ISO.R01, ISO.R09, PFM.L16, PFM.L17 | [ISO-011](Figures/Source/ISO-011.svg) · [ISO-B011](Lean/Source/ISO-B011.lean.txt) |
+| [ISO.R12](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r12) | Hurwitz transport, weighted conservation and higher-order cancellation | Theorem 12 | ISO.R09, ISO.R10, PFM.L10, PFM.L18, PFM.L19, PFM.L24, PFM.L25, PFM.L26 | [ISO-012](Figures/Source/ISO-012.svg) · [ISO-B012](Lean/Source/ISO-B012.lean.txt) |
+| [ISO.R13](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r13) | Pure-word witnesses, sedimentation and the asymmetric root | Theorem 13 | ISO.R01, ISO.R04, ISO.R09, PFM.L05, PFM.L06 | [ISO-013](Figures/Source/ISO-013.svg) · [ISO-B013](Lean/Source/ISO-B013.lean.txt) |
+| [ISO.R14](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r14) | The ACV Cantor correspondence space | Theorem 14 | ISO.R01, ISO.R13 | [ISO-014](Figures/Source/ISO-014.svg) · [ISO-B014](Lean/Source/ISO-B014.lean.txt) |
+| [ISO.R15](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r15) | Every word is a Cantor strip; height is its Haar Jacobian | Theorem 15 | ISO.R09, ISO.R14 | [ISO-015](Figures/Source/ISO-015.svg) · [ISO-B015](Lean/Source/ISO-B015.lean.txt) |
+| [ISO.R16](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r16) | The pointed rooted dust and its Cantor boundary | Theorem 16 | ISO.R13, ISO.R14, ISO.R15 | [ISO-016](Figures/Source/ISO-016.svg) · [ISO-B016](Lean/Source/ISO-B016.lean.txt) |
+| [ISO.R17](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r17) | One formal operator, two exact exploration expansions | Theorem 17 | ISO.R03, ISO.R04, ISO.R07, ISO.R14 | [ISO-017](Figures/Source/ISO-017.svg) · [ISO-B017](Lean/Source/ISO-B017.lean.txt) |
+| [ISO.R18](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r18) | Simultaneous phase steering from every root | Theorem 18 | ISO.R01, ISO.R14, ISO.R15 | [ISO-018](Figures/Source/ISO-018.svg) · [ISO-B018](Lean/Source/ISO-B018.lean.txt) |
+| [ISO.R19](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r19) | Optimal finite-cycle discrepancy and forward Haar sampling | Theorem 19 | ISO.R10, ISO.R18 | [ISO-019](Figures/Source/ISO-019.svg) · [ISO-B019](Lean/Source/ISO-B019.lean.txt) |
+| [ISO.R20](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r20) | The inverse baker map: invariant distribution and exponential forgetting | Theorem 20 | ISO.R14, ISO.R15 | [ISO-020](Figures/Source/ISO-020.svg) · [ISO-B020](Lean/Source/ISO-B020.lean.txt) |
+| [ISO.R21](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r21) | Irreversible precision and accumulated mixed capacity | Theorem 21 | ISO.R13, ISO.R20 | [ISO-021](Figures/Source/ISO-021.svg) · [ISO-B021](Lean/Source/ISO-B021.lean.txt) |
+| [ISO.R22](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r22) | Inheritance of relative phase contrast under legal transport | Theorem 22 | ISO.R01, ISO.R10, ISO.R19 | [ISO-022](Figures/Source/ISO-022.svg) · [ISO-B022](Lean/Source/ISO-B022.lean.txt) |
+| [ISO.R23](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r23) | Free Pascal lattice and the universal displacement sandwich | Theorem 23 | ISO.R01, ISO.R03 | [ISO-023](Figures/Source/ISO-023.svg) · [ISO-B023](Lean/Source/ISO-B023.lean.txt) |
+| [ISO.R24](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r24) | Physical height comparison and terminal-rail cancellation | Theorem 24 | ISO.R19, ISO.R23 | [ISO-024](Figures/Source/ISO-024.svg) · [ISO-B024](Lean/Source/ISO-B024.lean.txt) |
+| [ISO.R25](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r25) | A polynomial sufficient mixing radius for the complete fixed-X polytope | Theorem 25 | ISO.R23, ISO.R24 | [ISO-025](Figures/Source/ISO-025.svg) · [ISO-B025](Lean/Source/ISO-B025.lean.txt) |
+| [ISO.R26](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r26) | Joint Haar regeneration from prepared ternary precision | Theorem 26 | ISO.R15, ISO.R18, ISO.R22, ISO.R25 | [ISO-026](Figures/Source/ISO-026.svg) · [ISO-B026](Lean/Source/ISO-B026.lean.txt) |
+| [ISO.R27](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r27) | Sedimentation protects normalized mixing inside finite capacity | Theorem 27 | ISO.R13, ISO.R21 | [ISO-027](Figures/Source/ISO-027.svg) · [ISO-B027](Lean/Source/ISO-B027.lean.txt) |
+| [ISO.R28](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r28) | Vertical-to-horizontal Haar transfer and surplus precision | Theorem 28 | ISO.R10, ISO.R19, ISO.R22, ISO.R24, ISO.R25, ISO.R26, ISO.R27 | [ISO-028](Figures/Source/ISO-028.svg) · [ISO-B028](Lean/Source/ISO-B028.lean.txt) |
+| [ISO.R29](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r29) | Coprime directional Haar and actual numerical slices | Theorem 29 | ISO.R10, ISO.R19, ISO.R28 | [ISO-029](Figures/Source/ISO-029.svg) · [ISO-B029](Lean/Source/ISO-B029.lean.txt) |
+| [ISO.R30](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r30) | Scalar-product packets and Fourier isotropy | Theorem 30 | ISO.R10, ISO.R12, ISO.R29 | [ISO-030](Figures/Source/ISO-030.svg) · [ISO-B030](Lean/Source/ISO-B030.lean.txt) |
+| [ISO.R31](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r31) | Every radix tree covers the same odd integers | Theorem 31 | ISO.R13, ISO.R14 | [ISO-031](Figures/Source/ISO-031.svg) · [ISO-B031](Lean/Source/ISO-B031.lean.txt) |
+| [ISO.R32](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r32) | The multi-radix Cantor correspondence and its height scalar product | Theorem 32 | ISO.R14, ISO.R15, ISO.R31 | [ISO-032](Figures/Source/ISO-032.svg) · [ISO-B032](Lean/Source/ISO-B032.lean.txt) |
+| [ISO.R33](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r33) | Universal simultaneous V-clock for coprime radices | Theorem 33 | ISO.R01, ISO.R32 | [ISO-033](Figures/Source/ISO-033.svg) · [ISO-B033](Lean/Source/ISO-B033.lean.txt) |
+| [ISO.R34](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r34) | Multi-radix Vertical-to-Horizontal Haar isometry | Theorem 34 | ISO.R19, ISO.R29, ISO.R32, ISO.R33 | [ISO-034](Figures/Source/ISO-034.svg) · [ISO-B034](Lean/Source/ISO-B034.lean.txt) |
+| [ISO.R35](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r35) | An explicit universally covering ACV-type system for any coprime selection | Theorem 35 | ISO.R31, ISO.R32, ISO.R33, ISO.R34 | [ISO-035](Figures/Source/ISO-035.svg) · [ISO-B035](Lean/Source/ISO-B035.lean.txt) |
+| [ISO.R36](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r36) | Joint Haar regeneration for any finite coprime radix family | Theorem 36 | ISO.R26, ISO.R32, ISO.R33, ISO.R34, ISO.R35 | [ISO-036](Figures/Source/ISO-036.svg) · [ISO-B036](Lean/Source/ISO-B036.lean.txt) |
+| [ISO.R37](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r37) | The Primorial equilibrium space and its infinite limit | Theorem 37 | ISO.R30, ISO.R32, ISO.R33, ISO.R34, ISO.R35, ISO.R36 | [ISO-037](Figures/Source/ISO-037.svg) · [ISO-B037](Lean/Source/ISO-B037.lean.txt) |
+| [ISO.R38](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r38) | Scale-free Primorial boundary law: optimum in every coprime direction | Theorem 38 | ISO.R19, ISO.R34, ISO.R37 | [ISO-038](Figures/Source/ISO-038.svg) · [ISO-B038](Lean/Source/ISO-B038.lean.txt) |
+| [ISO.R39](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r39) | Admissible projections, slices and conditional discrepancy | Theorem 39 | ISO.R30, ISO.R37, ISO.R38 | [ISO-039](Figures/Source/ISO-039.svg) · [ISO-B039](Lean/Source/ISO-B039.lean.txt) |
+| [ISO.R40](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r40) | Taboo menus: exact Primorial density and the spectral correlation formula | Theorem 40 | ISO.R37, ISO.R38, ISO.R39 | [ISO-040](Figures/Source/ISO-040.svg) · [ISO-B040](Lean/Source/ISO-B040.lean.txt) |
+| [ISO.R41](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r41) | Exact Primorial experiment: p=13, all 30,030 translated windows | Executed exact census 41 | ISO.R40 | [ISO-041](Figures/Source/ISO-041.svg) · [ISO-B041](Lean/Source/ISO-B041.lean.txt) |
+| [ISO.R42](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r42) | The polynomial-window obstruction: local Haar does not force all taboo counts | Asymptotic corollary (classical inputs) 42 | ISO.R38, ISO.R40, ISO.R41 | [ISO-042](Figures/Source/ISO-042.svg) · [ISO-B042](Lean/Source/ISO-B042.lean.txt) |
+| [ISO.R43](Sources/ACV_Primorial_Isotropic_Haar_Lemmatic_Harvest_2026-12-11.html#r43) | The Primorial isotropy theorem: precise multiscale interpretation | Theorem 43 | ISO.R19, ISO.R26, ISO.R30, ISO.R33, ISO.R34, ISO.R35, ISO.R36, ISO.R37, ISO.R38, ISO.R39, ISO.R40, ISO.R41, ISO.R42 | [ISO-043](Figures/Source/ISO-043.svg) · [ISO-B043](Lean/Source/ISO-B043.lean.txt) |
+
+### GEN
+
+| Result | Title | Source label | Inputs | Section assets |
+|---|---|---|---|---|
+| [GEN.P01](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P01) | The scale-free Primorial boundary law | Theorem P01 | — | [GEN-001](Figures/Source/GEN-001.svg) · [GEN-B001](Lean/Source/GEN-B001.lean.txt) |
+| [GEN.P02](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P02) | Multiscale isotropy and the resolution hierarchy | Theorem P02 | GEN.P01 | [GEN-002](Figures/Source/GEN-002.svg) · [GEN-B002](Lean/Source/GEN-B002.lean.txt) |
+| [GEN.P03](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P03) | The coprime radix trees and the Primorial space | Theorem P03 | — | [GEN-003](Figures/Source/GEN-003.svg) · [GEN-B003](Lean/Source/GEN-B003.lean.txt) |
+| [GEN.P04](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P04) | Scalar-product projections and additive directional Haar | Theorem P04 | — | [GEN-004](Figures/Source/GEN-004.svg) · [GEN-B004](Lean/Source/GEN-B004.lean.txt) |
+| [GEN.P05](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P05) | Arithmetic slicing and conditioning stability | Theorem P05 | — | [GEN-005](Figures/Source/GEN-005.svg) · [GEN-B005](Lean/Source/GEN-B005.lean.txt) |
+| [GEN.P06](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P06) | Fourier isotropy and the infinite profinite limit | Theorem P06 | GEN.P03 | [GEN-006](Figures/Source/GEN-006.svg) · [GEN-B006](Lean/Source/GEN-B006.lean.txt) |
+| [GEN.P07](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P07) | Taboo spectra: exact equilibrium and uniform finite error | Theorem P07 | GEN.P01 | [GEN-007](Figures/Source/GEN-007.svg) · [GEN-B007](Lean/Source/GEN-B007.lean.txt) |
+| [GEN.P08](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P08) | Exact taboo autocorrelation and translated-window variance | Theorem P08 | GEN.P07 | [GEN-008](Figures/Source/GEN-008.svg) · [GEN-B008](Lean/Source/GEN-B008.lean.txt) |
+| [GEN.P09](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P09) | The p=13 spectral laboratory | Finite certificate P09 | — | [GEN-009](Figures/Source/GEN-009.svg) · [GEN-B009](Lean/Source/GEN-B009.lean.txt) |
+| [GEN.P10](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P10) | The polynomial-window obstruction and the p-to-p² law | Asymptotic corollary (classical prerequisites) P10 | GEN.P07 | [GEN-010](Figures/Source/GEN-010.svg) · [GEN-B010](Lean/Source/GEN-B010.lean.txt) |
+| [GEN.P11](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P11) | The multidimensional affine Baker correspondence | Theorem P11 | — | [GEN-011](Figures/Source/GEN-011.svg) · [GEN-B011](Lean/Source/GEN-B011.lean.txt) |
+| [GEN.P12](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P12) | Universal multidimensional V-clock | Theorem P12 | — | [GEN-012](Figures/Source/GEN-012.svg) · [GEN-B012](Lean/Source/GEN-B012.lean.txt) |
+| [GEN.P13](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P13) | Multi-radix Vertical-to-Horizontal Haar transfer | Theorem P13 | GEN.P01, GEN.P11, GEN.P12 | [GEN-013](Figures/Source/GEN-013.svg) · [GEN-B013](Lean/Source/GEN-B013.lean.txt) |
+| [GEN.P14](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P14) | Generalized ACV construction with universal root-1 coverage | Theorem P14 | — | [GEN-014](Figures/Source/GEN-014.svg) · [GEN-B014](Lean/Source/GEN-B014.lean.txt) |
+| [GEN.P15](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P15) | Baker regeneration and joint product Haar | Theorem P15 | GEN.P11 | [GEN-015](Figures/Source/GEN-015.svg) · [GEN-B015](Lean/Source/GEN-B015.lean.txt) |
+| [GEN.P16](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P16) | The ACV pointed Cantor correspondence space | Theorem P16 | — | [GEN-016](Figures/Source/GEN-016.svg) · [GEN-B016](Lean/Source/GEN-B016.lean.txt) |
+| [GEN.P17](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P17) | Asymmetric universality of root 1 | Conditional theorem P17 | GEN.P14, GEN.P16 | [GEN-017](Figures/Source/GEN-017.svg) · [GEN-B017](Lean/Source/GEN-B017.lean.txt) |
+| [GEN.P18](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P18) | The master affine composition and precision law | Theorem P18 | — | [GEN-018](Figures/Source/GEN-018.svg) · [GEN-B018](Lean/Source/GEN-B018.lean.txt) |
+| [GEN.P19](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P19) | Universal simultaneous binary–ternary phase steering | Theorem P19 | GEN.P12, GEN.P16, GEN.P18 | [GEN-019](Figures/Source/GEN-019.svg) · [GEN-B019](Lean/Source/GEN-B019.lean.txt) |
+| [GEN.P20](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P20) | Exact forward sampling and exponential surplus-precision protection | Theorem P20 | GEN.P13, GEN.P15 | [GEN-020](Figures/Source/GEN-020.svg) · [GEN-B020](Lean/Source/GEN-B020.lean.txt) |
+| [GEN.P21](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P21) | The inverse Baker dynamics: stationary law and ergodicity | Theorem P21 | GEN.P16 | [GEN-021](Figures/Source/GEN-021.svg) · [GEN-B021](Lean/Source/GEN-B021.lean.txt) |
+| [GEN.P22](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P22) | Irreversible erasure of initial ternary differences | Theorem P22 | GEN.P21 | [GEN-022](Figures/Source/GEN-022.svg) · [GEN-B022](Lean/Source/GEN-B022.lean.txt) |
+| [GEN.P23](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P23) | Hereditary Haar contrast and accumulated balanced capacity | Theorem P23 | GEN.P18 | [GEN-023](Figures/Source/GEN-023.svg) · [GEN-B023](Lean/Source/GEN-B023.lean.txt) |
+| [GEN.P24](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P24) | Sedimentation protects normalized mixing: sharp bound | Theorem P24 | — | [GEN-024](Figures/Source/GEN-024.svg) · [GEN-B024](Lean/Source/GEN-B024.lean.txt) |
+| [GEN.P25](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P25) | The Pascal lattice deformation and exact sandwich | Theorem P25 | GEN.P12 | [GEN-025](Figures/Source/GEN-025.svg) · [GEN-B025](Lean/Source/GEN-B025.lean.txt) |
+| [GEN.P26](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P26) | Terminal-rail cancellation and exact physical height | Theorem P26 | GEN.P01, GEN.P12 | [GEN-026](Figures/Source/GEN-026.svg) · [GEN-B026](Lean/Source/GEN-B026.lean.txt) |
+| [GEN.P27](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P27) | The universal polynomial mixing radius for Pascal polytopes | Theorem P27 | GEN.P25, GEN.P26 | [GEN-027](Figures/Source/GEN-027.svg) · [GEN-B027](Lean/Source/GEN-B027.lean.txt) |
+| [GEN.P28](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P28) | Coprime numerical slices of ACV fibres | Theorem P28 | GEN.P13 | [GEN-028](Figures/Source/GEN-028.svg) · [GEN-B028](Lean/Source/GEN-B028.lean.txt) |
+| [GEN.P29](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P29) | Additive packets and the cooperation of symmetries | Theorem P29 | GEN.P11, PFM.L18, PFM.L19 | [GEN-029](Figures/Source/GEN-029.svg) · [GEN-B029](Lean/Source/GEN-B029.lean.txt) |
+| [GEN.P30](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P30) | Inherited fertility and the budget generating operator | Theorem P30 | GEN.P12, GEN.P26 | [GEN-030](Figures/Source/GEN-030.svg) · [GEN-B030](Lean/Source/GEN-B030.lean.txt) |
+| [GEN.P31](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P31) | Higher-order cancellation and its weighted boundary | Theorem P31 | GEN.P01 | [GEN-031](Figures/Source/GEN-031.svg) · [GEN-B031](Lean/Source/GEN-B031.lean.txt) |
+| [GEN.P32](Sources/ACV_General_Primorial_Theory_2026-12-11.html#P32) | A precise obstruction to unrestricted no-demixing | Theorem P32 | GEN.P23, GEN.P25, GEN.P27 | [GEN-032](Figures/Source/GEN-032.svg) · [GEN-B032](Lean/Source/GEN-B032.lean.txt) |
+
+### VX
+
+| Result | Title | Source label | Inputs | Section assets |
+|---|---|---|---|---|
+| [VX.L01](Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#iteration) | Uniqueness of reduced addresses | Lemma 1 | — | [VX-001](Figures/Source/VX-001.svg) |
+| [VX.L02](Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#root) | The pure-word depth law | Lemma 2 | — | [VX-002](Figures/Source/VX-002.svg) · [VX-003](Figures/Source/VX-003.svg) |
+| [VX.L03](Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#root) | Exact cardinality equanimity of the pure comb | Lemma 3 | VX.L01, VX.L02, VX.L05, VX.L07 | [VX-002](Figures/Source/VX-002.svg) · [VX-003](Figures/Source/VX-003.svg) |
+| [VX.L04](Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#permutations) | V is a complete ternary clock | Lemma 4 | VX.L02 | [VX-004](Figures/Source/VX-004.svg) |
+| [VX.L05](Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#permutations) | The daughter permutation and its orientation | Lemma 5 | VX.L04 | [VX-004](Figures/Source/VX-004.svg) |
+| [VX.L06](Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#permutations) | All other roots are rotated copies | Lemma 6 | VX.L02, VX.L04, VX.L05 | [VX-004](Figures/Source/VX-004.svg) |
+| [VX.C01](Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#permutations) | Pulling an extremal word | Corollary | VX.L02, VX.L05 | [VX-004](Figures/Source/VX-004.svg) |
+| [VX.L07](Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#first) | Exact mass of any pure-word layer | Lemma 7 | VX.L02 | — |
+| [VX.L08](Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#kernel) | Affine composition | Lemma 8 | VX.L07 | — |
+| [VX.L09](Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#kernel) | Finite phase cells for any fixed run pattern | Lemma 9 | VX.L02, VX.L04 | — |
+| [VX.T01](Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#kernel) | Exact n-dimensional Hurwitz kernel | Theorem | VX.L08, VX.L09 | — |
+| [VX.L10](Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#discrepancy) | The V-renewal operator | Lemma 10 | — | — |
+| [VX.T02](Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#discrepancy) | The exact VX(k) histogram | Theorem | VX.L01, VX.T01, VX.L10 | — |
+| [VX.L11](Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#precision) | Convergence at every finite renewal order | Lemma 11 | VX.L01, VX.T01, VX.T02 | — |
+
+## Conversation developments
+
+[Full conversation index](Archive/README.md) · [Heading inventory](Ledger/discussion.json)
+
+These locators preserve the unnumbered arguments in §§01–11, including earlier roadmaps. Each label is a heading in the supplied conversation. A heading may contain several mathematical claims.
+
+| ID | Original heading | Intake |
+|---|---|---|
+| [ARC.S01.00](Archive/S01.md) | Opening assessment of the compendium | reconstruction |
+| [ARC.S01.01](Archive/S01.md) | Assessment of the theory of coprime mixingness | reconstruction |
+| [ARC.S02.00](Archive/S02.md) | General Primorial addendum | reconstruction |
+| [ARC.S03.00](Archive/S03.md) | Primorial tensor and multiscale stirring | discussion |
+| [ARC.S03.01](Archive/S03.md) | A theory of multiscale stirring on the Primorial tensor | discussion |
+| [ARC.S03.02](Archive/S03.md) | I. The Primorial tensor as an arithmetic object | discussion |
+| [ARC.S03.03](Archive/S03.md) | II. The Boolean lattice of subprimorials and its local mirrors | discussion |
+| [ARC.S03.04](Archive/S03.md) | The independent prime reflections | discussion |
+| [ARC.S03.05](Archive/S03.md) | A first theorem about imperfect mirror symmetry | discussion |
+| [ARC.S03.06](Archive/S03.md) | III. Peano as a multidimensional vector field | discussion |
+| [ARC.S03.07](Archive/S03.md) | IV. The fundamental boundary equation | discussion |
+| [ARC.S03.08](Archive/S03.md) | V. A first multiscale stirring theorem | discussion |
+| [ARC.S03.09](Archive/S03.md) | Application to the interval from $p$ to $p^2$ | discussion |
+| [ARC.S03.10](Archive/S03.md) | VI. A new result: simultaneous mixingness across all spectral orders | discussion |
+| [ARC.S03.11](Archive/S03.md) | Exact spectral energy theorem | discussion |
+| [ARC.S03.12](Archive/S03.md) | The Boolean-lattice refinement | discussion |
+| [ARC.S03.13](Archive/S03.md) | VII. How to import the actual Hypercube machinery | discussion |
+| [ARC.S03.14](Archive/S03.md) | VIII. How the multidimensional Baker theorem enters quantitatively | discussion |
+| [ARC.S03.15](Archive/S03.md) | Finite-window Baker regeneration | discussion |
+| [ARC.S03.16](Archive/S03.md) | IX. Research roadmap — prompt by prompt (initial version) | historical outline |
+| [ARC.S03.17](Archive/S03.md) | X. Overall mathematical appraisal | discussion |
+| [ARC.S04.00](Archive/S04.md) | Recursive spirality and its conservation | discussion |
+| [ARC.S04.01](Archive/S04.md) | 1. The recursive spirality spectrum | discussion |
+| [ARC.S04.02](Archive/S04.md) | 2. There is an orientation conservation law: quadratic reciprocity | discussion |
+| [ARC.S04.03](Archive/S04.md) | 3. Adding a prime redistributes mixingness — an exact new theorem | discussion |
+| [ARC.S04.04](Archive/S04.md) | 4. Even the incomplete stirring is exactly controlled | discussion |
+| [ARC.S04.05](Archive/S04.md) | 5. The recursive Primorial Baker geometry | discussion |
+| [ARC.S05.00](Archive/S05.md) | Hereditary arithmetic self-similarity and Gödel numbering | discussion |
+| [ARC.S05.01](Archive/S05.md) | 1. From the Boolean hypercube to the infinite divisor lattice | discussion |
+| [ARC.S05.02](Archive/S05.md) | 2. The fundamental self-similarity theorem of word legality | discussion |
+| [ARC.S05.03](Archive/S05.md) | 3. ACV generates an exact ternary Cantor fractal | discussion |
+| [ARC.S05.04](Archive/S05.md) | 4. Vertical mixing makes every embedded word accessible | discussion |
+| [ARC.S05.05](Archive/S05.md) | 5. Arithmetic Gödel numbering | discussion |
+| [ARC.S05.06](Archive/S05.md) | 6. The generalized Primorial fractal | discussion |
+| [ARC.S05.07](Archive/S05.md) | 7. A conservation law for embedded arithmetic information | discussion |
+| [ARC.S05.08](Archive/S05.md) | The emerging structure of the theory | discussion |
+| [ARC.S06.00](Archive/S06.md) | Revised 14-prompt roadmap and the hereditary embedding theorem | historical outline |
+| [ARC.S06.01](Archive/S06.md) | Revised research roadmap | historical outline |
+| [ARC.S06.02](Archive/S06.md) | Phase I — Establish the recursive geometry | historical outline |
+| [ARC.S06.03](Archive/S06.md) | Phase II — Establish the dynamics | historical outline |
+| [ARC.S06.04](Archive/S06.md) | Phase III — Establish the conservation of mixingness | historical outline |
+| [ARC.S06.05](Archive/S06.md) | Phase IV — Apply the entire theory to continuous intervals | historical outline |
+| [ARC.S06.06](Archive/S06.md) | What's next: the hereditary arithmetic embedding theorem | discussion |
+| [ARC.S06.07](Archive/S06.md) | The next prompt | discussion |
+| [ARC.S07.00](Archive/S07.md) | Chinese Central Theorem: the atom of Haarness | discussion |
+| [ARC.S07.01](Archive/S07.md) | The Chinese Central Theorem | discussion |
+| [ARC.S07.02](Archive/S07.md) | 1. The CRT overshoot principle | discussion |
+| [ARC.S07.03](Archive/S07.md) | 2. The stronger Chinese Central Theorem is true | CCT audit required |
+| [ARC.S07.04](Archive/S07.md) | 3. Proof of the quantitative theorem | CCT audit required |
+| [ARC.S07.05](Archive/S07.md) | 4. Why this is an atom of Haarness | discussion |
+| [ARC.S07.06](Archive/S07.md) | 5. Its place in the theory | discussion |
+| [ARC.S08.00](Archive/S08.md) | CCT–Pascal–Gauss–Green correspondence | discussion |
+| [ARC.S08.01](Archive/S08.md) | 1. The CCT as a confined Pascal trajectory | CCT audit required |
+| [ARC.S08.02](Archive/S08.md) | 2. Pascal's triangle is the exact path integral of spin | discussion |
+| [ARC.S08.03](Archive/S08.md) | The principle of least action | discussion |
+| [ARC.S08.04](Archive/S08.md) | 3. Integrating the CCT in both directions | check conditional steps |
+| [ARC.S08.05](Archive/S08.md) | 4. The double-boundary theorem | check conditional steps |
+| [ARC.S08.06](Archive/S08.md) | 5. Gauss–Green: the CCT as a genuine discrete vorticity | check conditional steps |
+| [ARC.S08.07](Archive/S08.md) | 6. The CCT compounds across the divisor hypercube | check conditional steps |
+| [ARC.S08.08](Archive/S08.md) | 7. The emerging conservation principle | discussion |
+| [ARC.S09.00](Archive/S09.md) | Noetherian arithmetic calculus | discussion |
+| [ARC.S09.01](Archive/S09.md) | 1. The dictionary of arithmetic conservation laws | discussion |
+| [ARC.S09.02](Archive/S09.md) | 2. A fundamental discrete Noether identity | discussion |
+| [ARC.S09.03](Archive/S09.md) | 3. The Noether–Hypercube decomposition | discussion |
+| [ARC.S09.04](Archive/S09.md) | 4. Baker geometry as a conservation of arithmetic volume | discussion |
+| [ARC.S09.05](Archive/S09.md) | 5. The gauge symmetry of arithmetic path integrals | discussion |
+| [ARC.S09.06](Archive/S09.md) | 6. The CCT as a spin-neutrality law | discussion |
+| [ARC.S09.07](Archive/S09.md) | 7. A Noetherian theory of Haarness | discussion |
+| [ARC.S09.08](Archive/S09.md) | The intellectual identity of the theory | discussion |
+| [ARC.S10.00](Archive/S10.md) | Primorial Theory, μ-arithmetic and arithmodynamics | discussion |
+| [ARC.S10.01](Archive/S10.md) | 1. μ-arithmetic: the generalization of Peano arithmetic | discussion |
+| [ARC.S10.02](Archive/S10.md) | 2. The first principle of arithmodynamics — CRT equilibrium | discussion |
+| [ARC.S10.03](Archive/S10.md) | 3. The second principle — entropy growth through refinement | discussion |
+| [ARC.S10.04](Archive/S10.md) | 4. An exact law of irreversible arithmetic mixing | discussion |
+| [ARC.S10.05](Archive/S10.md) | 5. Pascal and Muhammad as arithmodynamic transformations | discussion |
+| [ARC.S10.06](Archive/S10.md) | 6. The arithmodynamic partition function | discussion |
+| [ARC.S10.07](Archive/S10.md) | 7. The unified architecture of Primorial Theory | discussion |
+| [ARC.S11.00](Archive/S11.md) | Diophantine potential and relative arithmetic complexity | discussion |
+| [ARC.S11.01](Archive/S11.md) | 1. The inversion of complexity between SG and ACV | discussion |
+| [ARC.S11.02](Archive/S11.md) | 2. Muhammad reveals the complementary rigidity | discussion |
+| [ARC.S11.03](Archive/S11.md) | 3. The Diophantine atlas of an integer | discussion |
+| [ARC.S11.04](Archive/S11.md) | 4. A new notion: relative arithmetic dimensionality | discussion |
+| [ARC.S11.05](Archive/S11.md) | 5. Arithmetic transformations as changes of description | discussion |
+| [ARC.S11.06](Archive/S11.md) | 6. The deepest ambition of Primorial Theory | discussion |

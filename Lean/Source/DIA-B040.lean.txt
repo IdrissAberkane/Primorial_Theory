@@ -1,0 +1,13 @@
+open scoped BigOperators
+-- Bool-valued decisions are equivalent to subsets of Fin d.
+def decisionWeight (a c : ℝ) {d : ℕ} (u : Fin d → Bool) : ℝ :=
+  ∏ i : Fin d, if u i then a else c
+
+theorem decision_mass (a c : ℝ) (d : ℕ) :
+    (∑ u : Fin d → Bool, decisionWeight a c u) = (a+c)^d := by
+  sorry -- induct on d, split the last Boolean coordinate
+
+theorem decision_signed_mass (a c : ℝ) (d : ℕ) :
+    (∑ u : Fin d → Bool, decisionWeight (-a) c u) = (c-a)^d := by
+  simpa [add_comm, sub_eq_add_neg] using decision_mass (-a) c d
+-- For a fixed face, factor out the predetermined coordinates.

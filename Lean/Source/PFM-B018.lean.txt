@@ -1,0 +1,8 @@
+open ACVHarvest
+
+example (x : ℚ) : A (V (A (V x))) = C (V (C x)) + 2 := by
+  unfold A V C; ring
+example : word 7 "CVC" = some 49 := by native_decide
+example : word 7 "VAVA" = some 51 := by native_decide
+example : word 3845 "ACVCVCCCCVA" = some 614403 := by native_decide
+example : word 3845 "AVACAVCVAVVAA" = some 614423 := by native_decide

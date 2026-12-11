@@ -1,0 +1,2 @@
+example (p h : ℝ) (hp : 0<p) (hh : 0<h) : p/(4*h)=1/(4*(h/p)) := by field_simp
+example : (1:ℚ)-156/30030 = 1-26/5005 := by norm_num

@@ -1,0 +1,59 @@
+"""Rehearse updates and intentional failures in an isolated disposable project copy."""
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+from corpus import ROOT, require
+
+def test(where):
+    root=Path(where)/'copy'
+    shutil.copytree(ROOT,root,ignore=shutil.ignore_patterns('.git','__pycache__','.DS_Store'))
+    def check(cmd='check',failure=None):
+        answer=subprocess.run([sys.executable,'-B','Tools/project.py',cmd],cwd=root,text=True,
+                              stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+        if failure is not None:
+            require(answer.returncode!=0 and failure in answer.stdout,answer.stdout)
+        else:
+            require(answer.returncode==0,answer.stdout)
+    chapter=root/'Chapters/CH01.md'
+    audit=root/'PROOF_AUDIT.md'
+    db=root/'Ledger/claims.json'
+    claims=json.loads(db.read_text(encoding='utf-8'))
+    audit_before=audit.read_bytes()
+    text_before=chapter.read_bytes()
+    for ident in ('CH01.OBS998','CH01.OBS999'):
+        with chapter.open('a',encoding='utf-8') as fp:
+            fp.write(f'\n### {ident} · Test record\n\nFixture in temporary copy. Statement, Proof, Plain English, Example.\n')
+        with audit.open('a',encoding='utf-8') as fp:fp.write(f'\n{ident} · Test only\n')
+        claims.append(dict(id=ident,title='Fixture',hypotheses='Test context',status='draft',
+                           uses=[] if ident.endswith('8') else ['CH01.OBS998'],sources=['GEN.P01'],
+                           figures=[],lean=[],lean_status='none',certificates=[],review='Test'))
+        db.write_text(json.dumps(claims),encoding='utf-8')
+        check('refresh')
+        require(chapter.read_bytes().startswith(text_before) and audit.read_bytes().startswith(audit_before),'Lost history')
+        text_before=chapter.read_bytes()
+        audit_before=audit.read_bytes()
+    check()
+    claims[-2]['uses']=['CH01.OBS999']
+    db.write_text(json.dumps(claims),encoding='utf-8')
+    check('refresh','CycleError')
+    claims[-2]['uses']=[]
+    claims[-1]['status']='proved'
+    db.write_text(json.dumps(claims),encoding='utf-8')
+    check('refresh','depends on unresolved claim')
+    claims[-1]['status']='draft'
+    db.write_text(json.dumps(claims),encoding='utf-8')
+    chapter.write_bytes(text_before.replace(b'Approved scope',b'Altered scope',1))
+    check('check','approved brief changed')
+    chapter.write_bytes(text_before)
+    p=root/'Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html'
+    p.chmod(0o644)
+    p.write_bytes(p.read_bytes()+b' ')
+    check('check','VX integrity')
+    print('PASS  Two updates retained. Cycle, unsupported promotion, changed brief and source corruption rejected.')
+
+if __name__=='__main__':
+    with tempfile.TemporaryDirectory() as where:
+        test(where)

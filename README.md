@@ -1,0 +1,52 @@
+# Primorial Theory
+
+**Coprime arithmetics, hereditary symmetries and the quantitative Haarness of arithmetic volumes**
+
+[Current state](STATE.md) · [Master roadmap](ROADMAP.md) · [Recovery report](RECOVERY.md) · [Theorem ledger](THEOREM_LEDGER.md) · [Proof audit](PROOF_AUDIT.md)
+
+How much Haar equilibrium can a finite arithmetic population exhibit when its size is tiny compared with the ambient primorial? The approved programme studies this question for actual intervals, arithmetic progressions, additive volumes and legally transported populations. The Legendre window $(p,p^2]$ is a central test.
+
+![One progression at three resolutions](Figures/Original/CRT-progression.svg)
+
+The same 18 observations give exact balance modulo 3 and a visible defect modulo 15. The [plate generator](Tools/plate.py) computes every entry from the progression. The [Lean record](Lean/README.md) states which parts of the underlying boundary calculation have been formalized.
+
+## Working manuscript
+
+Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
+
+| Book | Subject | Chapter files |
+|---|---|---|
+| I | Universal geometry | [01](Chapters/CH01.md) · [02](Chapters/CH02.md) · [03](Chapters/CH03.md) |
+| II | Elementary forces of Haarness | [04](Chapters/CH04.md) · [05](Chapters/CH05.md) · [06](Chapters/CH06.md) |
+| III | Coprime exploration | [07](Chapters/CH07.md) · [08](Chapters/CH08.md) · [09](Chapters/CH09.md) |
+| IV | Arithmodynamics | [10](Chapters/CH10.md) · [11](Chapters/CH11.md) · [12](Chapters/CH12.md) |
+| V | Conservation, vorticity and irreversibility | [13](Chapters/CH13.md) · [14](Chapters/CH14.md) · [15](Chapters/CH15.md) |
+| VI | Quantitative Haarness of arithmetic volumes | [16](Chapters/CH16.md) · [17](Chapters/CH17.md) · [18](Chapters/CH18.md) · [19](Chapters/CH19.md) |
+| VII | Legendre and general short windows | [20](Chapters/CH20.md) · [21](Chapters/CH21.md) · [22](Chapters/CH22.md) |
+| VIII | Synthesis and limits | [23](Chapters/CH23.md) · [24](Chapters/CH24.md) |
+
+## Research record
+
+- [Shared notation](Foundations/NOTATION.md) records the conventions, variable changes, physical weights and observable choices.
+- [Conversation](Archive/README.md) indexes the recovered exchanges with their original TeX annotations and regenerated diagrams.
+- [Source inventory](Sources/manifest.json) identifies the six immutable inputs. [Asset register](Sources/assets.tsv) maps every extracted figure and code block to the original bytes. [Figure notes](Figures/README.md) explain the illustrations.
+- [Claim format](Templates/README.md) defines permanent identifiers and the difference between mathematical, numerical and compiler evidence.
+- [Continuation rules](AGENTS.md) describe how to extend the project. [Session 000](Sessions/000.md) records the initialization and tests.
+
+## Local checks
+
+Run these commands from this directory. The standard checks need Python 3.10 or later and its standard library. The full check also uses the installed Lean 4.36.0 toolchain.
+
+```sh
+python3 -B Tools/project.py check
+python3 -B Tools/project.py trace GEN.P01
+python3 -B Tools/project.py trace ARC.S07.04
+python3 -B Tools/test_continuity.py
+python3 -B Tools/project.py check --full
+```
+
+The check compares each derived file against a fresh reconstruction in memory. It does not rewrite the manuscript. The trace lists inputs, transitive dependents and chapter reading assignments. The continuity test runs two sample updates in a disposable copy and checks that old text survives, cycles and unsupported promotions fail, and changed sources or briefs are detected.
+
+## Delivery
+
+The eventual deliverable is **one self-contained offline HTML**. The [assembly specification](Foundations/ASSEMBLY.md) records its requirements. Only the six original source files are HTML at this stage.

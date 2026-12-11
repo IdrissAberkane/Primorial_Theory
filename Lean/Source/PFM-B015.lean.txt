@@ -1,0 +1,7 @@
+open ACVHarvest
+
+example : spec 3 35 32 3 385 = [(46,14)] := by native_decide
+example : word 121 "CAAAA" = some 31 := by native_decide
+example : word 121 "VAAAAA" = some 63 := by native_decide
+example : word 31 "CA" = some 27 := by native_decide
+example : (385 * 2^46 : Nat) < 15 * 3^32 := by native_decide

@@ -1,0 +1,6 @@
+-- With κ : ℤ → WithTop ℕ from L01, define M_k by counting odd indices.
+-- The three explicit disjoint progressions are A, C and V endpoints.
+theorem ambient_slot_sum (N : ℕ) :
+    N/2+(N+3)/4+(N+1)/4=N := by omega
+-- Prove M_{k,r} of each parent progression by a bijection of finite sets;
+-- then sum, using κ(Xy)=κ(y)+1 except at the already reached pole.

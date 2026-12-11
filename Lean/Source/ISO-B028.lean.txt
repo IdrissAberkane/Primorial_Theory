@@ -1,0 +1,3 @@
+example : (1/4 : ℚ)/3^4 = 1/324 := by norm_num
+example (q n : ℝ) (hq : 0≤q) (hn : 0<n) : q/(4*(3*n)) = (q/(4*n))/3 := by
+  field_simp [ne_of_gt hn]

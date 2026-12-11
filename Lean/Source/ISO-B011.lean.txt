@@ -1,0 +1,2 @@
+example (b x : ℤ) : (64*x+b) % 9 = (x+b) % 9 := by omega
+example (b : ℤ) : (2*b-3) + 3 = 2*b := by ring

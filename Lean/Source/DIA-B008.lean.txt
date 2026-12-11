@@ -1,0 +1,17 @@
+-- Use a rational affine relation to avoid division by negative powers.
+theorem opposite_column_affine (u w : Word) (hu : pureX u) (hw : pureX w)
+    (hd : xCount u = xCount w) (hlu : legal u ((V^[tu]) 1))
+    (hlw : legal w ((V^[tw]) 1)) :
+    ∃ β : ℚ, ∀ j : ℕ,
+      (eval w ((V^[tw+3^xCount w*j]) 1) : ℚ) =
+        ((2:ℚ)^eCount w*4^tw / ((2:ℚ)^eCount u*4^tu)) *
+          (eval u ((V^[tu+3^xCount u*j]) 1) : ℚ) + β := by
+  sorry
+theorem opposite_difference_injective (u w : Word) (hu : pureX u)
+    (hw : pureX w) (hd : xCount u = xCount w)
+    (hlu : legal u ((V^[tu]) 1)) (hlw : legal w ((V^[tw]) 1))
+    (hp : aCount u % 2 ≠ aCount w % 2) (r : ℕ) :
+    Function.Injective (fun j : Fin (3^r) =>
+      (eval w ((V^[tw+3^xCount w*j.val]) 1) -
+       eval u ((V^[tu+3^xCount u*j.val]) 1)) % (3:ℤ)^r) := by
+  sorry -- rational unit μ−1 and the column isometry

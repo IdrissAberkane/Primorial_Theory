@@ -1,0 +1,2 @@
+example : 18 * 6 * 2 = 216 := by norm_num
+example : (∏ i ∈ Finset.range 3, 2 * 3^i) = 216 := by native_decide

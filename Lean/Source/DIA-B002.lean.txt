@@ -1,0 +1,9 @@
+open ACVDiagonals
+theorem unique_parent (hy : oddPos y) :
+    oddPos (parent y) ∧
+    ∃! l : Letter, allowed l (parent y) ∧ step l (parent y) = y := by
+  sorry -- split y % 8 = 1,3,5,7 and compute
+
+theorem parent_of_step (hx : oddPos x) (h : allowed l x) :
+    parent (step l x) = x := by
+  sorry

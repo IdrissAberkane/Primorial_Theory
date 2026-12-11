@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+"""Check all sources and derived views, update indexes, or trace a result. No HTML build."""
+import argparse
+import ast
+import shutil
+from collections import Counter
+import json
+import re
+import subprocess
+import sys
+import xml.etree.ElementTree as ET
+from urllib.parse import unquote
+from corpus import ROOT, META, NS, SOURCES, archive, load, import_assets, source_results, require, sha, D, make_svg
+from registry import plans, backlog, build_ledger, read_table
+from plate import render
+
+def derived():
+    out={}
+    src=load()
+    assets=import_assets(src,out)
+    turns=archive(src,out)
+    items=source_results(src,assets)
+    plan=plans(turns,items,out)
+    discussions=backlog(turns,out)
+    edges,claims=build_ledger(items,plan,discussions,assets,out)
+    out['Figures/Original/CRT-progression.svg']=render()
+    # Independent byte checks including the canonical VX copy, SVGs and code fragments.
+    raw={k:v.encode() for k,v in src.items()}
+    for key,text in out.items():
+        if key.endswith('.python.txt'):
+            ast.parse(text,filename=key)
+        if key.endswith('.json.txt'):
+            json.loads(text)
+    require(out['Certificates/Source/PFM-B030.python.txt']==out['Certificates/Source/VX-B001.python.txt'],'VX code copy')
+    for item in items.values():
+        chunk=raw[item['source']][item['start_byte']:item['end_byte_exclusive']]
+        require(sha(chunk)==item['fragment_sha256'],'Damaged statement '+item['id'])
+    counts=Counter(a[3] for a in assets)
+    require(counts==dict(svg=207,lean=150,python=6,json=1,output=1,outline=1,**{'html-css':1}),'Asset totals')
+    require(sum(len(x['declared']) for x in items.values())==270,'Declared edge count')
+    require(len(discussions)==84 and len(plan)==24,'Archive coverage')
+    for s in plan:
+        require(s['brief'].strip() in out['Archive/S12.md'] and s['title'] in out['ROADMAP.md'],s['id']+' scope')
+    require(plan[0]['detailed'].strip() in out['Archive/S12.md'],'First assignment')
+    require(all(x['tex'] in out['ROADMAP.md'] for x in json.loads(out['Archive/equations.json']) if x['section']=='12'),'Missing roadmap math')
+    require(out['ROADMAP.md'].count('**Flagship result:**')==23,'Goal count')
+    return out,items,edges,claims
+
+def write_views(out):
+    for name,val in out.items():
+        path=ROOT/name
+        if path.exists() and path.read_bytes()==val.encode():
+            continue
+        path.parent.mkdir(parents=True,exist_ok=True)
+        tmp=path.with_name(path.name+'.updating')
+        tmp.write_bytes(val.encode())
+        tmp.replace(path)
+        print('Updated',name)
+
+def check_views(out):
+    bad=[k for k,v in out.items() if not (ROOT/k).is_file() or (ROOT/k).read_bytes()!=v.encode()]
+    require(not bad,'Missing or changed view(s) '+', '.join(bad[:10])+'. Inspect changes before refresh.')
+    require({p.name for p in (ROOT/'Chapters').glob('CH*.md')}=={f'CH{j:02}.md' for j in range(1,25)},'24 chapters expected')
+    for path in ('README.md','AGENTS.md','STATE.md','RECOVERY.md','PROOF_AUDIT.md','THEOREM_LEDGER.md',
+                 'Templates/README.md','Foundations/NOTATION.md','Sessions/000.md','Lean/README.md'):
+        require((ROOT/path).is_file(),path+' missing')
+    for p in (ROOT/'Figures').rglob('*.svg'):
+        require(not p.is_symlink(),'Unexpected SVG link')
+        s=p.read_text(encoding='utf-8')
+        require(ET.fromstring(s).tag=='{'+NS+'}svg' and 'viewBox=' in s,'Invalid standalone SVG '+str(p))
+        make_svg(s)
+    for p in (ROOT/'Lean/Checked').rglob('*.lean'):
+        s=p.read_text(encoding='utf-8')
+        require(not re.search(r'\b(sorry|admit|axiom|unsafe)\b',s) and '#print axioms' in s,'Review Lean trust '+str(p))
+    for folder in ('Archive','Figures/Source','Lean/Source','Certificates/Source'):
+        actual={x.relative_to(ROOT).as_posix() for x in (ROOT/folder).rglob('*') if x.is_file() and not x.name.startswith('.')}
+        want={k for k in out if k.startswith(folder+'/')}
+        require(actual==want,folder+' has a missing or unindexed file')
+    require(all(p.parent==ROOT/'Sources' for p in ROOT.rglob('*.html')),'Unexpected HTML output in working project')
+    require({p.name for p in (ROOT/'Sources').glob('*.html')}=={v['filename'] for v in META.values()},'Unexpected source HTML')
+    require(sha((ROOT/'Lean/Checked/Boundary.lean').read_bytes()) in (ROOT/'Lean/README.md').read_text(encoding='utf-8'),'Boundary.lean record')
+    require(sha((ROOT/'Certificates/boundary.py').read_bytes()) in (ROOT/'Lean/README.md').read_text(encoding='utf-8'),'boundary.py record')
+
+def local_links():
+    linked=0
+    anchors={k:set(re.findall(r'\bid="([^"]+)"',(ROOT/k).read_text(encoding='utf-8'))) for k in SOURCES.values()}
+    for p in ROOT.rglob('*.md'):
+        text=p.read_text(encoding='utf-8')
+        links=re.findall(r'\]\(([^)\s]+)\)',text)+re.findall(r'^\[[^]\n]+\]: (\S+)',text,re.M)
+        for link in links:
+            if link.startswith(('#','https:','http:','mailto:')):continue
+            base,_,anchor=unquote(link).partition('#')
+            if not re.search(r'\.(md|json|lean|tsv|svg|txt|py|html)$|/.*|lean-toolchain$',base):continue
+            dest=(p.parent/base).resolve()
+            require(ROOT in dest.parents and dest.exists(), f'{p.name} unresolved {link}')
+            if anchor and base.endswith('.html'):
+                require(anchor in anchors[dest.relative_to(ROOT).as_posix()],f'{p.name} anchor {anchor}')
+            linked+=1
+    return linked
+
+def trace(key):
+    data=json.loads((ROOT/'Ledger/source-results.json').read_text(encoding='utf-8'))
+    claims=json.loads((ROOT/'Ledger/claims.json').read_text(encoding='utf-8'))
+    graph={i:[] for i in data}
+    for r in read_table('Ledger/source-edges.tsv'):
+        graph[r['result']].append(r['uses'])
+    for r in read_table('Ledger/rate-inputs.tsv'):
+        graph.setdefault(r['result'],[]).append(r['uses'])
+    for c in claims:graph[c['id']]=c['uses']+c['sources']
+    require(key in graph or key.startswith('ARC.') and key in json.loads((ROOT/'Ledger/discussion.json').read_text(encoding='utf-8')),'Unknown result')
+    if key in data:
+        info=data[key]
+        print(info['title'],'|',SOURCES[info['source']]+'#'+info['anchor'],'|',info['designation'])
+        print('Bytes',info['start_byte'],info['end_byte_exclusive'],'(exclusive)')
+        for edge in read_table('Ledger/source-edges.tsv'):
+            if edge['result']==key:print(' ',edge['uses'],edge['basis'],edge['note'])
+    print('Direct inputs',graph.get(key,[]))
+    closure={key}
+    while True:
+        prev=len(closure)
+        closure.update(k for k,deps in graph.items() if any(d in closure for d in deps))
+        if prev==len(closure):break
+    print('Review downstream',sorted(closure-{key}))
+    print('Reading assignments', [j['id'] for j in json.loads((ROOT/'Ledger/roadmap.json').read_text(encoding='utf-8'))
+          if set(j['sources']) & closure or any(k.startswith('ARC.') and k[5:7] in j['sections'] for k in closure)])
+
+def history_check():
+    """Catch dropped IDs and missing or rewritten session records in an existing checkout."""
+    if not (ROOT/'.git').exists() or not shutil.which('git'):
+        return
+    def git(*args):
+        return subprocess.check_output(['git',*args],cwd=ROOT)
+    if subprocess.run(['git','rev-parse','--verify','--quiet','HEAD'],cwd=ROOT,stdout=subprocess.DEVNULL).returncode:
+        return
+    old=json.loads(git('show','HEAD:Ledger/claims.json'))
+    now=json.loads((ROOT/'Ledger/claims.json').read_text(encoding='utf-8'))
+    dropped={c['id'] for c in old}-{c['id'] for c in now}
+    require(not dropped,'Preserve earlier results and supersede by ID '+str(dropped))
+    for p in git('ls-tree','-r','--name-only','HEAD','--','Sessions').decode().splitlines():
+        require((ROOT/p).is_file() and git('show','HEAD:'+p)==(ROOT/p).read_bytes(),'Log corrections in a new session. Check '+p)
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('action',choices=['check','refresh','trace'],nargs='?',default='check')
+    parser.add_argument('claim',nargs='?')
+    parser.add_argument('--full',action='store_true',help='Also run local Lean and the independent census')
+    args=parser.parse_args()
+    history_check()
+    out,items,edges,claims=derived()
+    if args.action=='refresh':write_views(out)
+    check_views(out)
+    number=local_links()
+    print('PASS  Six source files. Five companion SHA-256 values match ARC §A.')
+    print('PASS  14 sections, 567 TeX annotations, eight books, 24 briefs, expanded CH01 and approval.')
+    print(f'PASS  {len(items)} source entries, 84 discussion headings, {sum(edges.values())} acyclic links and {claims} manuscript records.')
+    print(f'PASS  207 imported SVGs, one HTML bar, 150 Lean text blocks and {number} local links. No manuscript built.')
+    if args.action=='trace':
+        require(args.claim,'Supply an ID, for example GEN.P01')
+        trace(args.claim)
+    if args.full:
+        sys.stdout.flush()
+        for runner in ('Lean/check.py','Certificates/boundary.py'):
+            subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
+if __name__=='__main__':
+    main()

@@ -1,0 +1,4 @@
+-- Finite analogue of the p² window observation.
+example : ((Finset.Icc 14 169).filter (fun n => pass13 n)) =
+  (Finset.Icc 14 169).filter Nat.Prime := by native_decide
+example (P H : ℚ) (hP : P≠0) : (P-H)/P=1-H/P := by field_simp

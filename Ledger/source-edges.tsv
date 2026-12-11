@@ -1,0 +1,367 @@
+result	uses	basis	note
+DIA.L02	DIA.L01	declared	Source dependency line
+DIA.L04	DIA.L02	declared	Source dependency line
+DIA.L04	DIA.L01	declared	Source dependency line
+DIA.L05	DIA.L02	declared	Source dependency line
+DIA.L05	DIA.L03	declared	Source dependency line
+DIA.L06	DIA.L02	declared	Source dependency line
+DIA.L06	DIA.L03	declared	Source dependency line
+DIA.L06	DIA.L04	declared	Source dependency line
+DIA.L06	DIA.L05	declared	Source dependency line
+DIA.L07	DIA.L05	declared	Source dependency line
+DIA.L07	DIA.L06	declared	Source dependency line
+DIA.L08	DIA.L06	declared	Source dependency line
+DIA.L09	DIA.L02	declared	Source dependency line
+DIA.L10	DIA.L03	declared	Source dependency line
+DIA.L10	DIA.L06	declared	Source dependency line
+DIA.L10	DIA.L09	declared	Source dependency line
+DIA.L11	DIA.L02	declared	Source dependency line
+DIA.L11	DIA.L03	declared	Source dependency line
+DIA.L11	DIA.L04	declared	Source dependency line
+DIA.L11	DIA.L05	declared	Source dependency line
+DIA.L11	DIA.L06	declared	Source dependency line
+DIA.L11	DIA.L07	declared	Source dependency line
+DIA.L12	DIA.L02	declared	Source dependency line
+DIA.L12	DIA.L03	declared	Source dependency line
+DIA.L13	DIA.L02	declared	Source dependency line
+DIA.L13	DIA.L03	declared	Source dependency line
+DIA.L14	DIA.L02	declared	Source dependency line
+DIA.L14	DIA.L13	declared	Source dependency line
+DIA.L15	DIA.L01	declared	Source dependency line
+DIA.L15	DIA.L02	declared	Source dependency line
+DIA.L15	DIA.L03	declared	Source dependency line
+DIA.L15	DIA.L08	declared	Source dependency line
+DIA.L15	DIA.L13	declared	Source dependency line
+DIA.L16	DIA.L01	declared	Source dependency line
+DIA.L16	DIA.L02	declared	Source dependency line
+DIA.L16	DIA.L03	declared	Source dependency line
+DIA.L16	DIA.L13	declared	Source dependency line
+DIA.L17	DIA.L13	declared	Source dependency line
+DIA.L17	DIA.L16	declared	Source dependency line
+DIA.L18	DIA.L01	declared	Source dependency line
+DIA.L18	DIA.L02	declared	Source dependency line
+DIA.L18	DIA.L16	declared	Source dependency line
+DIA.L19	DIA.L13	declared	Source dependency line
+DIA.L19	DIA.L18	declared	Source dependency line
+DIA.L20	DIA.L01	declared	Source dependency line
+DIA.L20	DIA.L02	declared	Source dependency line
+DIA.L20	DIA.L03	declared	Source dependency line
+DIA.L20	DIA.L13	declared	Source dependency line
+DIA.L21	DIA.L02	declared	Source dependency line
+DIA.L21	DIA.L04	declared	Source dependency line
+DIA.L22	DIA.L09	declared	Source dependency line
+DIA.L22	DIA.L13	declared	Source dependency line
+DIA.L22	DIA.L21	declared	Source dependency line
+DIA.L23	DIA.L01	declared	Source dependency line
+DIA.L23	DIA.L09	declared	Source dependency line
+DIA.L24	DIA.L04	declared	Source dependency line
+DIA.L24	DIA.L23	declared	Source dependency line
+DIA.L25	DIA.L02	declared	Source dependency line
+DIA.L26	DIA.L11	declared	Source dependency line
+DIA.L26	DIA.L25	declared	Source dependency line
+DIA.L27	DIA.L02	declared	Source dependency line
+DIA.L27	DIA.L03	declared	Source dependency line
+DIA.L27	DIA.L25	declared	Source dependency line
+DIA.L27	DIA.L26	declared	Source dependency line
+DIA.L28	DIA.L13	declared	Source dependency line
+DIA.L28	DIA.L25	declared	Source dependency line
+DIA.L29	DIA.L13	declared	Source dependency line
+DIA.L29	DIA.L25	declared	Source dependency line
+DIA.L30	DIA.L25	declared	Source dependency line
+DIA.L30	DIA.L26	declared	Source dependency line
+DIA.L30	DIA.L27	declared	Source dependency line
+DIA.L30	DIA.L28	declared	Source dependency line
+DIA.L30	DIA.L29	declared	Source dependency line
+DIA.L31	DIA.L23	declared	Source dependency line
+DIA.L31	DIA.L25	declared	Source dependency line
+DIA.L32	DIA.L01	declared	Source dependency line
+DIA.L32	DIA.L25	declared	Source dependency line
+DIA.L33	DIA.L01	declared	Source dependency line
+DIA.L33	DIA.L25	declared	Source dependency line
+DIA.L33	DIA.L30	declared	Source dependency line
+DIA.L34	DIA.L04	declared	Source dependency line
+DIA.L34	DIA.L06	declared	Source dependency line
+DIA.L34	DIA.L25	declared	Source dependency line
+DIA.L35	DIA.L02	declared	Source dependency line
+DIA.L35	DIA.L34	declared	Source dependency line
+DIA.L36	DIA.L02	declared	Source dependency line
+DIA.L36	DIA.L15	declared	Source dependency line
+DIA.L37	DIA.L01	declared	Source dependency line
+DIA.L37	DIA.L21	declared	Source dependency line
+DIA.L38	DIA.L01	declared	Source dependency line
+DIA.L38	DIA.L37	declared	Source dependency line
+DIA.L39	DIA.L06	declared	Source dependency line
+DIA.L39	DIA.L07	declared	Source dependency line
+DIA.L39	DIA.L11	declared	Source dependency line
+DIA.L39	DIA.L25	declared	Source dependency line
+DIA.L39	DIA.L26	declared	Source dependency line
+DIA.L39	DIA.L27	declared	Source dependency line
+DIA.L40	DIA.L01	declared	Source dependency line
+DIA.L40	DIA.L02	declared	Source dependency line
+DIA.L40	DIA.L03	declared	Source dependency line
+DIA.L40	DIA.L13	declared	Source dependency line
+DIA.L40	DIA.L15	declared	Source dependency line
+DIA.L41	DIA.L29	declared	Source dependency line
+DIA.L41	DIA.L30	declared	Source dependency line
+DIA.L41	DIA.L40	declared	Source dependency line
+DIA.L42	DIA.L25	declared	Source dependency line
+DIA.L42	DIA.L40	declared	Source dependency line
+DIA.L43	DIA.L01	declared	Source dependency line
+DIA.L43	DIA.L25	declared	Source dependency line
+DIA.L43	DIA.L40	declared	Source dependency line
+DIA.L43	DIA.L41	declared	Source dependency line
+DIA.L43	DIA.L42	declared	Source dependency line
+DIA.L44	DIA.L01	declared	Source dependency line
+DIA.L44	DIA.L02	declared	Source dependency line
+DIA.L44	DIA.L03	declared	Source dependency line
+DIA.L44	DIA.L15	declared	Source dependency line
+DIA.L44	DIA.L16	declared	Source dependency line
+DIA.L44	DIA.L39	declared	Source dependency line
+DIA.L44	DIA.L40	declared	Source dependency line
+DIA.L44	DIA.L41	declared	Source dependency line
+DIA.L44	DIA.L42	declared	Source dependency line
+DIA.L44	DIA.L43	declared	Source dependency line
+DIA.L45	DIA.L39	declared	Source dependency line
+DIA.L45	DIA.L40	declared	Source dependency line
+DIA.L45	DIA.L41	declared	Source dependency line
+DIA.L45	DIA.L42	declared	Source dependency line
+DIA.L45	DIA.L43	declared	Source dependency line
+DIA.L45	DIA.L44	declared	Source dependency line
+ISO.R02	ISO.R01	declared	Source dependency line
+ISO.R03	ISO.R01	declared	Source dependency line
+ISO.R03	ISO.R02	declared	Source dependency line
+ISO.R03	PFM.L01	declared	Source dependency line
+ISO.R03	PFM.L02	declared	Source dependency line
+ISO.R04	ISO.R01	declared	Source dependency line
+ISO.R04	ISO.R02	declared	Source dependency line
+ISO.R04	ISO.R03	declared	Source dependency line
+ISO.R05	ISO.R01	declared	Source dependency line
+ISO.R05	ISO.R04	declared	Source dependency line
+ISO.R06	ISO.R01	declared	Source dependency line
+ISO.R07	ISO.R03	declared	Source dependency line
+ISO.R07	ISO.R06	declared	Source dependency line
+ISO.R07	PFM.L08	declared	Source dependency line
+ISO.R08	ISO.R01	declared	Source dependency line
+ISO.R08	PFM.L11	declared	Source dependency line
+ISO.R08	PFM.L12	declared	Source dependency line
+ISO.R09	ISO.R01	declared	Source dependency line
+ISO.R09	ISO.R08	declared	Source dependency line
+ISO.R09	PFM.L12	declared	Source dependency line
+ISO.R09	PFM.L16	declared	Source dependency line
+ISO.R09	PFM.L18	declared	Source dependency line
+ISO.R09	PFM.L22	declared	Source dependency line
+ISO.R10	ISO.R01	declared	Source dependency line
+ISO.R10	ISO.R09	declared	Source dependency line
+ISO.R11	ISO.R01	declared	Source dependency line
+ISO.R11	ISO.R09	declared	Source dependency line
+ISO.R11	PFM.L16	declared	Source dependency line
+ISO.R11	PFM.L17	declared	Source dependency line
+ISO.R12	ISO.R09	declared	Source dependency line
+ISO.R12	ISO.R10	declared	Source dependency line
+ISO.R12	PFM.L10	declared	Source dependency line
+ISO.R12	PFM.L18	declared	Source dependency line
+ISO.R12	PFM.L19	declared	Source dependency line
+ISO.R12	PFM.L24	declared	Source dependency line
+ISO.R12	PFM.L25	declared	Source dependency line
+ISO.R12	PFM.L26	declared	Source dependency line
+ISO.R13	ISO.R01	declared	Source dependency line
+ISO.R13	ISO.R04	declared	Source dependency line
+ISO.R13	ISO.R09	declared	Source dependency line
+ISO.R13	PFM.L05	declared	Source dependency line
+ISO.R13	PFM.L06	declared	Source dependency line
+ISO.R14	ISO.R01	declared	Source dependency line
+ISO.R14	ISO.R13	declared	Source dependency line
+ISO.R15	ISO.R09	declared	Source dependency line
+ISO.R15	ISO.R14	declared	Source dependency line
+ISO.R16	ISO.R13	declared	Source dependency line
+ISO.R16	ISO.R14	declared	Source dependency line
+ISO.R16	ISO.R15	declared	Source dependency line
+ISO.R17	ISO.R03	declared	Source dependency line
+ISO.R17	ISO.R04	declared	Source dependency line
+ISO.R17	ISO.R07	declared	Source dependency line
+ISO.R17	ISO.R14	declared	Source dependency line
+ISO.R18	ISO.R01	declared	Source dependency line
+ISO.R18	ISO.R14	declared	Source dependency line
+ISO.R18	ISO.R15	declared	Source dependency line
+ISO.R19	ISO.R10	declared	Source dependency line
+ISO.R19	ISO.R18	declared	Source dependency line
+ISO.R20	ISO.R14	declared	Source dependency line
+ISO.R20	ISO.R15	declared	Source dependency line
+ISO.R21	ISO.R13	declared	Source dependency line
+ISO.R21	ISO.R20	declared	Source dependency line
+ISO.R22	ISO.R01	declared	Source dependency line
+ISO.R22	ISO.R10	declared	Source dependency line
+ISO.R22	ISO.R19	declared	Source dependency line
+ISO.R23	ISO.R01	declared	Source dependency line
+ISO.R23	ISO.R03	declared	Source dependency line
+ISO.R24	ISO.R19	declared	Source dependency line
+ISO.R24	ISO.R23	declared	Source dependency line
+ISO.R25	ISO.R23	declared	Source dependency line
+ISO.R25	ISO.R24	declared	Source dependency line
+ISO.R26	ISO.R15	declared	Source dependency line
+ISO.R26	ISO.R18	declared	Source dependency line
+ISO.R26	ISO.R22	declared	Source dependency line
+ISO.R26	ISO.R25	declared	Source dependency line
+ISO.R27	ISO.R13	declared	Source dependency line
+ISO.R27	ISO.R21	declared	Source dependency line
+ISO.R28	ISO.R10	declared	Source dependency line
+ISO.R28	ISO.R19	declared	Source dependency line
+ISO.R28	ISO.R22	declared	Source dependency line
+ISO.R28	ISO.R24	declared	Source dependency line
+ISO.R28	ISO.R25	declared	Source dependency line
+ISO.R28	ISO.R26	declared	Source dependency line
+ISO.R28	ISO.R27	declared	Source dependency line
+ISO.R29	ISO.R10	declared	Source dependency line
+ISO.R29	ISO.R19	declared	Source dependency line
+ISO.R29	ISO.R28	declared	Source dependency line
+ISO.R30	ISO.R10	declared	Source dependency line
+ISO.R30	ISO.R12	declared	Source dependency line
+ISO.R30	ISO.R29	declared	Source dependency line
+ISO.R31	ISO.R13	declared	Source dependency line
+ISO.R31	ISO.R14	declared	Source dependency line
+ISO.R32	ISO.R14	declared	Source dependency line
+ISO.R32	ISO.R15	declared	Source dependency line
+ISO.R32	ISO.R31	declared	Source dependency line
+ISO.R33	ISO.R01	declared	Source dependency line
+ISO.R33	ISO.R32	declared	Source dependency line
+ISO.R34	ISO.R19	declared	Source dependency line
+ISO.R34	ISO.R29	declared	Source dependency line
+ISO.R34	ISO.R32	declared	Source dependency line
+ISO.R34	ISO.R33	declared	Source dependency line
+ISO.R35	ISO.R31	declared	Source dependency line
+ISO.R35	ISO.R32	declared	Source dependency line
+ISO.R35	ISO.R33	declared	Source dependency line
+ISO.R35	ISO.R34	declared	Source dependency line
+ISO.R36	ISO.R26	declared	Source dependency line
+ISO.R36	ISO.R32	declared	Source dependency line
+ISO.R36	ISO.R33	declared	Source dependency line
+ISO.R36	ISO.R34	declared	Source dependency line
+ISO.R36	ISO.R35	declared	Source dependency line
+ISO.R37	ISO.R30	declared	Source dependency line
+ISO.R37	ISO.R32	declared	Source dependency line
+ISO.R37	ISO.R33	declared	Source dependency line
+ISO.R37	ISO.R34	declared	Source dependency line
+ISO.R37	ISO.R35	declared	Source dependency line
+ISO.R37	ISO.R36	declared	Source dependency line
+ISO.R38	ISO.R19	declared	Source dependency line
+ISO.R38	ISO.R34	declared	Source dependency line
+ISO.R38	ISO.R37	declared	Source dependency line
+ISO.R39	ISO.R30	declared	Source dependency line
+ISO.R39	ISO.R37	declared	Source dependency line
+ISO.R39	ISO.R38	declared	Source dependency line
+ISO.R40	ISO.R37	declared	Source dependency line
+ISO.R40	ISO.R38	declared	Source dependency line
+ISO.R40	ISO.R39	declared	Source dependency line
+ISO.R41	ISO.R40	declared	Source dependency line
+ISO.R42	ISO.R38	declared	Source dependency line
+ISO.R42	ISO.R40	declared	Source dependency line
+ISO.R42	ISO.R41	declared	Source dependency line
+ISO.R43	ISO.R19	declared	Source dependency line
+ISO.R43	ISO.R26	declared	Source dependency line
+ISO.R43	ISO.R30	declared	Source dependency line
+ISO.R43	ISO.R33	declared	Source dependency line
+ISO.R43	ISO.R34	declared	Source dependency line
+ISO.R43	ISO.R35	declared	Source dependency line
+ISO.R43	ISO.R36	declared	Source dependency line
+ISO.R43	ISO.R37	declared	Source dependency line
+ISO.R43	ISO.R38	declared	Source dependency line
+ISO.R43	ISO.R39	declared	Source dependency line
+ISO.R43	ISO.R40	declared	Source dependency line
+ISO.R43	ISO.R41	declared	Source dependency line
+ISO.R43	ISO.R42	declared	Source dependency line
+VX.L03	VX.L01	inferred	Reduced addresses let the launch census count distinct endpoints.
+VX.L03	VX.L02	inferred	Each pure layer has one launch class per direction modulo 3ʲ.
+VX.L03	VX.L05	explicit	Section 5 supplies the complete daughter permutations used for the nonextremal layers.
+VX.L03	VX.L07	explicit	The root specialization in Section 6 gives the two extremal colours at index zero.
+VX.L04	VX.L02	explicit	The power valuation gives the period and the root law gives the phase offsets.
+VX.L05	VX.L04	inferred	The clock fixes legal launch spacing and converts endpoint shifts to first-wait shifts.
+VX.L06	VX.L02	inferred	The two canonical launch representatives come from the root-1 depth law.
+VX.L06	VX.L04	inferred	The rotation is computed from the unique clock phase at input precision j+r.
+VX.L06	VX.L05	inferred	The common daughter period permits cyclic reduction of the shifted index.
+VX.C01	VX.L02	inferred	The pure-run laws put the extremal shifts at valuation k before the first j actions.
+VX.C01	VX.L05	inferred	The leading-trit calculation uses the V-lift increment and the pure-word orientation.
+VX.L07	VX.L02	explicit	The shifted pure-run identities of Section 4 determine the affine coefficients and initial launches.
+VX.L08	VX.L07	inferred	The recurrence composes the single-run slope and subtraction in the Z coordinate.
+VX.L09	VX.L02	inferred	Each prescribed pure run consumes its length in ternary digits.
+VX.L09	VX.L04	explicit	The V-clock fixes each wait modulo its required power of three.
+VX.T01	VX.L08	inferred	Factoring the composed affine endpoint gives the cell scale and correction terms.
+VX.T01	VX.L09	inferred	Legal phase cells allow independent nonnegative period indices in the sum.
+VX.T02	VX.L01	explicit	The disjoint address decomposition in Section 3 prevents duplicate endpoint mass.
+VX.T02	VX.T01	inferred	The renewal masses in Definition 2 sum the kernel over cells of each colour.
+VX.T02	VX.L10	explicit	The positive terminal V-closure applies only to layers strictly before k.
+VX.L11	VX.L01	inferred	Uniqueness bounds the total counted positive mass by the full odd mass.
+VX.L11	VX.T01	inferred	Cell coefficients are nonnegative and give the total-degree tail estimate in Section 9.
+VX.L11	VX.T02	inferred	The finite histogram supplies the increasing absolute masses and their limiting series.
+PFM.L01	VX.L01	inferred	The root reduction and endpoint interpretation use uniqueness of inverse parents.
+PFM.L02	PFM.L01	explicit	The first-V decomposition retains the phase precision of the original recurrence.
+PFM.L03	VX.L01	inferred	Distinct constructed reduced schedules must yield distinct endpoints.
+PFM.L03	VX.L05	inferred	The final one-letter daughter progression visits every prescribed phase once per period.
+PFM.L04	PFM.L03	explicit	Sum the disjoint fixed-depth families by vertical budget before extracting Fibonacci coefficients.
+PFM.L05	PFM.L01	explicit	Fine terminal phases reconstruct the joint-budget population from the spectrum.
+PFM.L06	PFM.L01	explicit	Integer coefficients give the extremal monomials and the first zero depth.
+PFM.L06	PFM.L05	explicit	The phase capacity under each expenditure ceiling forces 31, 41 and 27.
+PFM.L07	PFM.L01	explicit	Apply the finite phase recurrence after obtaining the vertical ceiling.
+PFM.L07	PFM.L05	explicit	Sufficient terminal precision recovers numerical endpoints for height filtering.
+PFM.L07	PFM.L06	explicit	Only the separate bounded-depth assertion for V-budgets through eight uses this finite result.
+PFM.L09	PFM.L08	explicit	Apply Stirling to the phase-average multiplicity in the dual census.
+PFM.L10	PFM.L08	explicit	Weight the phase-average multiplicities and sum their generating series.
+PFM.L12	VX.L04	inferred	The assertion about finding a prescribed launch on any V-ray uses the complete clock.
+PFM.L14	PFM.L01	inferred	The alternative spectrum certificate for 81 uses the reduced root polynomial.
+PFM.L14	PFM.L05	inferred	The alternative phase certificate for 81 uses a unique representative below its ceiling.
+PFM.L15	PFM.L05	explicit	The expenditure ceiling singles out the final coordinate u=14.
+PFM.L15	PFM.L06	explicit	The independent claim of minimal V-budget uses the eight-V extremum.
+PFM.L15	PFM.L12	explicit	The rail transfer calculates the staircase row by row.
+PFM.L15	PFM.L14	explicit	The launching certificate supplies x=769 and hence u=385.
+PFM.L16	PFM.L08	explicit	The full input congruence guarantees all prefix integrality checks.
+PFM.L17	PFM.L08	explicit	The Fourier filter selects precisely the legal address congruence.
+PFM.L17	PFM.L16	inferred	The Laurent polynomial uses the affine remainder as its exponent.
+PFM.L18	PFM.L16	explicit	Composition gives the remainders for CVC, VAVA and the longer tilings.
+PFM.L18	VX.L04	inferred	Infinitely many copies on every V-ray require repeated visits to its input phase.
+PFM.L19	VX.L01	inferred	Stripping the unique parent proves the reverse membership implication.
+PFM.L19	PFM.L06	explicit	The reached root 31 supplies actual repeated three-point updates.
+PFM.L19	PFM.L14	inferred	The lift for 81 uses its certified depth and exponent.
+PFM.L19	PFM.L18	explicit	The equal-slope tilings supply the synchronized two- and eleven-point families.
+PFM.L20	VX.L01	inferred	Deleting the root loop makes different launch addresses count distinct endpoints.
+PFM.L20	VX.L04	inferred	The initial V-ray samples every legal phase in a complete launch block.
+PFM.L20	PFM.L08	inferred	Each mixed X-word has exactly one input phase modulo its denominator.
+PFM.L22	PFM.L20	inferred	The height floor sum counts the nontrivial launches of each mixed word at step 3ᵏ.
+PFM.L23	PFM.L19	explicit	The affine lift gives the ambient binary progression and its density.
+PFM.L24	VX.T02	explicit	The December 9 VX histogram supplies the stage masses and the terminal-run convention.
+PFM.L24	PFM.L23	inferred	Disjoint ambient parent classes give the unique last non-V parent in the residual argument.
+PFM.L25	PFM.L24	explicit	The permanently outstanding mass identity gives the signed discrepancy bound.
+PFM.L26	PFM.L24	explicit	The conditional repetition claim invokes the geometric contraction argument.
+PFM.L26	PFM.L25	explicit	The finite six-step calculation starts with the certified positive subseries.
+GEN.P02	GEN.P01	explicit	The first theorem supplies the exact coprime progression boundary estimate at each product modulus.
+GEN.P06	GEN.P03	inferred	The finite quotient and inverse-limit description underlies the approximation by cylinders.
+GEN.P07	GEN.P01	inferred	The alternative event bound uses total variation at the active modulus.
+GEN.P08	GEN.P07	inferred	The one-event CRT count applies to the union of each taboo set and its translate.
+GEN.P10	GEN.P07	inferred	The zero-taboo product gives the reference density before the classical asymptotic inputs.
+GEN.P13	GEN.P01	explicit	The exact boundary law applies to the distinct residues in each complete cycle and its final prefix.
+GEN.P13	GEN.P11	inferred	The legality cylinder and affine slope cancel the denominator valuation on the daughter sequence.
+GEN.P13	GEN.P12	explicit	The preceding clock theorem supplies one legal phase per period and the exact launch valuation.
+GEN.P15	GEN.P11	inferred	The strip bijection and Jacobian turn each prepared legal phase mass into carrier volume.
+GEN.P17	GEN.P14	explicit	Only the expansive construction has unconditional numerical coverage here.
+GEN.P17	GEN.P16	inferred	Unique reduced parenthood preserves addresses under prefixing in the ACV dust.
+GEN.P19	GEN.P12	inferred	The ternary specialization of the clock reaches the required input phase within one period.
+GEN.P19	GEN.P16	inferred	The inverse binary parent rule chooses a suffix landing in the prescribed carrier cylinder.
+GEN.P19	GEN.P18	inferred	The affine precision law turns the target ternary residue into a congruence at precision k+r.
+GEN.P20	GEN.P13	explicit	Specializing multi-radix transfer to three gives the single-fibre sampling error.
+GEN.P20	GEN.P15	inferred	Stopping suffixes have carrier weights that sum to one under complete decoding.
+GEN.P21	GEN.P16	inferred	The binary partition gives the three inverse branches and their cylinder probabilities.
+GEN.P22	GEN.P21	inferred	The binary Haar label law gives the binomial count of inverse X-actions.
+GEN.P23	GEN.P18	inferred	The suffix slope consumes one trit per X and fixes the multiplicity over each output cell.
+GEN.P25	GEN.P12	inferred	The ternary clock makes each required launch wait a unique class modulo three.
+GEN.P26	GEN.P01	inferred	The same balanced-count argument gives the unnormalized error of each permutation rail.
+GEN.P26	GEN.P12	inferred	The ternary clock gives complete residue cycles on terminal rails.
+GEN.P27	GEN.P25	explicit	The Pascal sandwich supplies the lower endpoint count and the rail parameterization.
+GEN.P27	GEN.P26	explicit	The two physical-height inequalities bound both budgets and terminal cancellation bounds TV.
+GEN.P28	GEN.P13	explicit	The daughter isometry preserves ternary balance along the coprime resampling classes.
+GEN.P29	GEN.P11	inferred	A legal input cylinder and the word slope give the arithmetic output progression.
+GEN.P29	PFM.L18	explicit	The cited local tilings provide particular additive blocks only.
+GEN.P29	PFM.L19	explicit	The cited synchronized lifts supply actual copies of those blocks on specified launches.
+GEN.P30	GEN.P12	inferred	The ternary clock reaches the required next residue in at most two V-actions.
+GEN.P30	GEN.P26	inferred	The upper physical-height inequality controls the actual u-height by the multiplier expenditure.
+GEN.P31	GEN.P01	explicit	The cited boundary argument needs prefix control as in one permutation cycle. General periodic balance alone needs review.
+GEN.P32	GEN.P23	explicit	The hereditary capacity example shows that enlarging a balanced population can raise normalized discrepancy.
+GEN.P32	GEN.P25	explicit	The Pascal sandwich controls the numbers of rails and endpoints.
+GEN.P32	GEN.P27	inferred	The rail-to-endpoint estimate in the mixing-radius proof gives vanishing short-tail fraction at fixed depth.

@@ -1,0 +1,2 @@
+example : (4*(9-4) : ℚ)/(22*9) = 10/99 := by norm_num
+example (j q : ℝ) : 4*j*(q-j) ≤ q^2 := by nlinarith [sq_nonneg (2*j-q)]

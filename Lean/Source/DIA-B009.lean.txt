@@ -1,0 +1,5 @@
+-- With ω : ℂ a primitive cube root of unity, the two phase factors
+-- average to −1/2. Apply this to the equal parity classes of L06.
+theorem cube_root_mean (ω : ℂ) (h : ω^2+ω+1=0) :
+    (ω+ω^2)/2 = -(1/2:ℂ) := by
+  linear_combination h / 2

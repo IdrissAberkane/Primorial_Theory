@@ -1,0 +1,6 @@
+theorem suffix_inheritance_mod (w : Word) (y : ℕ → ℤ)
+    (hiso : ∀ i j r : ℕ, Int.ModEq ((3:ℤ)^r) (y i) (y j) ↔ i%3^r=j%3^r)
+    (hl : legal w (y i₀)) (r : ℕ) :
+    Int.ModEq ((3:ℤ)^r) (eval w (y (i₀+3^xCount w*m)))
+      (eval w (y (i₀+3^xCount w*n))) ↔ m%3^r=n%3^r := by
+  sorry -- use the slope and the isometry at precision r+xCount w

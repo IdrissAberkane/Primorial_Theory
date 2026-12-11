@@ -1,0 +1,2 @@
+example (p q h : ℝ) (hq : q≤p) (hh : 0<h) : q/(4*h)≤p/(4*h) := by gcongr
+example : (Finset.range 13).image (fun n => (7*n+2)%13)=Finset.range 13 := by native_decide

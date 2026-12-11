@@ -1,0 +1,2 @@
+example (y z : ℚ) : (3*y+1)/2-(3*z+1)/2 = (3/2)*(y-z) := by ring
+example : 2^3 = 8 ∧ 3^3 = 27 := by norm_num

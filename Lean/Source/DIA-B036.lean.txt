@@ -1,0 +1,7 @@
+theorem shell_deficit (P : Finset ℕ) (R : ℕ → ℕ) (N : ℕ → Fin 3 → ℕ)
+    (hN : ∀ p ∈ P, (∑ t : Fin 3, N p t)=R p+1)
+    (hclose : ∀ p ∈ P, ∀ t u, N p t≤N p u+1) :
+    ∀ t : Fin 3,
+      (∑ p ∈ P, (R p+1:ℝ))/3-(∑ p ∈ P, (N p t:ℝ))
+      ≤ (2/3:ℝ)*P.card := by
+  sorry -- each row has a deficit at most 2/3

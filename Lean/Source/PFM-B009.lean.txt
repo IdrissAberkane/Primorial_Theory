@@ -1,0 +1,5 @@
+open ACVHarvest
+
+-- Finite exact comparison, without using floating-point logarithms.
+example : 314457495 * 2^40 > (3^40 : Nat) := by native_decide
+example : Nat.choose 45 6 * 2^40 < (3^40 : Nat) := by native_decide

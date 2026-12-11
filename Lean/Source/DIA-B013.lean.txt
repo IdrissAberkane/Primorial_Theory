@@ -1,0 +1,4 @@
+theorem mirror_wait (q a b p : ℤ) (hq : 0<q) :
+    (b-(p+(b-a)))%q = (a-p)%q := by
+  ring_nf
+-- Use a = t_w, b = t_(complement w); the complement is involutive.

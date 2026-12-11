@@ -1,0 +1,2 @@
+example : (13^2 : Nat) = 169 := by norm_num
+example : (169-13 : Nat) = 156 := by norm_num

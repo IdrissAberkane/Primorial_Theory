@@ -1,0 +1,2903 @@
+{
+  "DIA.L01": {
+    "id": "DIA.L01",
+    "title": "Unique parent, cycle-free addresses and depth",
+    "source": "DIA",
+    "anchor": "l01",
+    "designation": "L01",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 26710,
+    "end_byte_exclusive": 36710,
+    "fragment_sha256": "c9d5080888abdd57217d59b22918eb625bba3bdef219529ca02d66b695da2222",
+    "section_assets": [
+      "DIA-001",
+      "DIA-B002"
+    ]
+  },
+  "DIA.L02": {
+    "id": "DIA.L02",
+    "title": "Affine word grammar and universal legality",
+    "source": "DIA",
+    "anchor": "l02",
+    "designation": "L02",
+    "review": "imported",
+    "declared": [
+      "DIA.L01"
+    ],
+    "start_byte": 36710,
+    "end_byte_exclusive": 47913,
+    "fragment_sha256": "b01d5c17a979342e8fb0eb940a30887fe8fe29a7f8bb306f3e997fcc6b3e3f5c",
+    "section_assets": [
+      "DIA-002",
+      "DIA-B003"
+    ]
+  },
+  "DIA.L03": {
+    "id": "DIA.L03",
+    "title": "The V-gear and exact valuations",
+    "source": "DIA",
+    "anchor": "l03",
+    "designation": "L03",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 47913,
+    "end_byte_exclusive": 62761,
+    "fragment_sha256": "d49b16c94f9bbf6dc19bdfbf107730b51825ae99b5bd14e1274e2fb148025910",
+    "section_assets": [
+      "DIA-003",
+      "DIA-B004"
+    ]
+  },
+  "DIA.L04": {
+    "id": "DIA.L04",
+    "title": "AC-to-SG and exact binary suffix cylinders",
+    "source": "DIA",
+    "anchor": "l04",
+    "designation": "L04",
+    "review": "imported",
+    "declared": [
+      "DIA.L02",
+      "DIA.L01"
+    ],
+    "start_byte": 62761,
+    "end_byte_exclusive": 75055,
+    "fragment_sha256": "bac01d7a48193f0e293118d8eac2f8b42d5409e97c1955d9e8de1d515069f434",
+    "section_assets": [
+      "DIA-004",
+      "DIA-B005"
+    ]
+  },
+  "DIA.L05": {
+    "id": "DIA.L05",
+    "title": "Exact diagonal recursion and multiplicities",
+    "source": "DIA",
+    "anchor": "l05",
+    "designation": "L05",
+    "review": "imported",
+    "declared": [
+      "DIA.L02",
+      "DIA.L03"
+    ],
+    "start_byte": 75192,
+    "end_byte_exclusive": 111693,
+    "fragment_sha256": "2e6bb3a564013f7709f736a99d1d626b99217c94bf554a41f3e62eb779a8a401",
+    "section_assets": [
+      "DIA-005",
+      "DIA-006",
+      "DIA-007",
+      "DIA-B006"
+    ]
+  },
+  "DIA.L06": {
+    "id": "DIA.L06",
+    "title": "Nested phase lifts and balanced orientations",
+    "source": "DIA",
+    "anchor": "l06",
+    "designation": "L06",
+    "review": "imported",
+    "declared": [
+      "DIA.L02",
+      "DIA.L03",
+      "DIA.L04",
+      "DIA.L05"
+    ],
+    "start_byte": 111693,
+    "end_byte_exclusive": 124364,
+    "fragment_sha256": "299357a330d149509b734de1524bc4694d1818af21e8e0db717207f70fd6d022",
+    "section_assets": [
+      "DIA-008",
+      "DIA-B007"
+    ]
+  },
+  "DIA.L07": {
+    "id": "DIA.L07",
+    "title": "Column difference-isometry and the hypercube",
+    "source": "DIA",
+    "anchor": "l07",
+    "designation": "L07",
+    "review": "imported",
+    "declared": [
+      "DIA.L05",
+      "DIA.L06"
+    ],
+    "start_byte": 124364,
+    "end_byte_exclusive": 145507,
+    "fragment_sha256": "6bcce395848c433854456c5e194a31e31ba02f26595edcc784df2d07f5b8e398",
+    "section_assets": [
+      "DIA-009",
+      "DIA-010",
+      "DIA-B008"
+    ]
+  },
+  "DIA.L08": {
+    "id": "DIA.L08",
+    "title": "Exact global autocorrelation",
+    "source": "DIA",
+    "anchor": "l08",
+    "designation": "L08",
+    "review": "imported",
+    "declared": [
+      "DIA.L06"
+    ],
+    "start_byte": 145507,
+    "end_byte_exclusive": 152877,
+    "fragment_sha256": "1fcacdaff6d9d7c67fc091e3adaecb14586a12dc181ab83768566734829b8f35",
+    "section_assets": [
+      "DIA-011",
+      "DIA-B009"
+    ]
+  },
+  "DIA.L09": {
+    "id": "DIA.L09",
+    "title": "Physical S/G identities and the polar pincer",
+    "source": "DIA",
+    "anchor": "l09",
+    "designation": "L09",
+    "review": "imported",
+    "declared": [
+      "DIA.L02"
+    ],
+    "start_byte": 152877,
+    "end_byte_exclusive": 168268,
+    "fragment_sha256": "fbf1ac90fb8bafbdeb35528b3540e768f842fbcf27a410baa10a78f84275fa1a",
+    "section_assets": [
+      "DIA-012",
+      "DIA-B010"
+    ]
+  },
+  "DIA.L10": {
+    "id": "DIA.L10",
+    "title": "The persistent alternating palindrome in every diagonal",
+    "source": "DIA",
+    "anchor": "l10",
+    "designation": "L10",
+    "review": "imported",
+    "declared": [
+      "DIA.L03",
+      "DIA.L06",
+      "DIA.L09"
+    ],
+    "start_byte": 168268,
+    "end_byte_exclusive": 203738,
+    "fragment_sha256": "e9ed6f8b717f00d11dae7dc9a28394bea17b2cabd083889bc36707e0db2dda5b",
+    "section_assets": [
+      "DIA-013",
+      "DIA-B011"
+    ]
+  },
+  "DIA.L11": {
+    "id": "DIA.L11",
+    "title": "Recursive subcube embedding and prefix-conditioned balance",
+    "source": "DIA",
+    "anchor": "l11",
+    "designation": "L11",
+    "review": "imported",
+    "declared": [
+      "DIA.L02",
+      "DIA.L03",
+      "DIA.L04",
+      "DIA.L05",
+      "DIA.L06",
+      "DIA.L07"
+    ],
+    "start_byte": 203738,
+    "end_byte_exclusive": 216469,
+    "fragment_sha256": "de1979b74e791a02865b4e608f98ad06ff8ffc4e0f4a6ad04370d632ba7e180a",
+    "section_assets": [
+      "DIA-014",
+      "DIA-B012"
+    ]
+  },
+  "DIA.L12": {
+    "id": "DIA.L12",
+    "title": "Mirror squared as a phase-cost involution",
+    "source": "DIA",
+    "anchor": "l12",
+    "designation": "L12",
+    "review": "imported",
+    "declared": [
+      "DIA.L02",
+      "DIA.L03"
+    ],
+    "start_byte": 216469,
+    "end_byte_exclusive": 225040,
+    "fragment_sha256": "8ee644595b07e5375f6d7e2fe3477a356b0991943e47a35f7c3ae44b74cf4534",
+    "section_assets": [
+      "DIA-015",
+      "DIA-B013"
+    ]
+  },
+  "DIA.L13": {
+    "id": "DIA.L13",
+    "title": "Whole-word horizontal isometry at equal height",
+    "source": "DIA",
+    "anchor": "l13",
+    "designation": "L13",
+    "review": "imported",
+    "declared": [
+      "DIA.L02",
+      "DIA.L03"
+    ],
+    "start_byte": 225180,
+    "end_byte_exclusive": 245090,
+    "fragment_sha256": "86ca7caa88a666a851a4cebb0c175fc344e981669819ba3fdaa93b4e8ede36ef",
+    "section_assets": [
+      "DIA-016",
+      "DIA-B014"
+    ]
+  },
+  "DIA.L14": {
+    "id": "DIA.L14",
+    "title": "Inherited precision under arbitrary legal suffixes",
+    "source": "DIA",
+    "anchor": "l14",
+    "designation": "L14",
+    "review": "imported",
+    "declared": [
+      "DIA.L02",
+      "DIA.L13"
+    ],
+    "start_byte": 245090,
+    "end_byte_exclusive": 255596,
+    "fragment_sha256": "5d2065ee31143b0ec4bb046a3c0512afc0acfcee03e4d25af8d5b0c6bcc71edc",
+    "section_assets": [
+      "DIA-017",
+      "DIA-B015"
+    ]
+  },
+  "DIA.L15": {
+    "id": "DIA.L15",
+    "title": "Compounded exchange coordinates and independent switches",
+    "source": "DIA",
+    "anchor": "l15",
+    "designation": "L15",
+    "review": "imported",
+    "declared": [
+      "DIA.L01",
+      "DIA.L02",
+      "DIA.L03",
+      "DIA.L08",
+      "DIA.L13"
+    ],
+    "start_byte": 255596,
+    "end_byte_exclusive": 268925,
+    "fragment_sha256": "fd0366a87d6ad73fbcf2177fe2b429e04eeb45d95e2429892eae3a0c724d0e73",
+    "section_assets": [
+      "DIA-018",
+      "DIA-B016"
+    ]
+  },
+  "DIA.L16": {
+    "id": "DIA.L16",
+    "title": "Fixed-budget phase repair and Pascal embedding",
+    "source": "DIA",
+    "anchor": "l16",
+    "designation": "L16",
+    "review": "imported",
+    "declared": [
+      "DIA.L01",
+      "DIA.L02",
+      "DIA.L03",
+      "DIA.L13"
+    ],
+    "start_byte": 268925,
+    "end_byte_exclusive": 281761,
+    "fragment_sha256": "5010489e7f4b7784e9626b9b884b90a7316585b369c38b0a09cd978c73b38339",
+    "section_assets": [
+      "DIA-019",
+      "DIA-B017"
+    ]
+  },
+  "DIA.L17": {
+    "id": "DIA.L17",
+    "title": "Haar–Pascal embedding with fixed extra cost",
+    "source": "DIA",
+    "anchor": "l17",
+    "designation": "L17",
+    "review": "imported",
+    "declared": [
+      "DIA.L13",
+      "DIA.L16"
+    ],
+    "start_byte": 281761,
+    "end_byte_exclusive": 295003,
+    "fragment_sha256": "584946e3b18eaf73b7953002067da67f2faec9530d4cfb84245dd29aa3f96d06",
+    "section_assets": [
+      "DIA-020",
+      "DIA-B018"
+    ]
+  },
+  "DIA.L18": {
+    "id": "DIA.L18",
+    "title": "Reproduction with inherited precision",
+    "source": "DIA",
+    "anchor": "l18",
+    "designation": "L18",
+    "review": "imported",
+    "declared": [
+      "DIA.L01",
+      "DIA.L02",
+      "DIA.L16"
+    ],
+    "start_byte": 295003,
+    "end_byte_exclusive": 304423,
+    "fragment_sha256": "eba95894cdfc8d967c4fd494fbcef2dc5f2b5ceeee75eb2468882ea856f96f50",
+    "section_assets": [
+      "DIA-021",
+      "DIA-B019"
+    ]
+  },
+  "DIA.L19": {
+    "id": "DIA.L19",
+    "title": "Net ternary precision amplification",
+    "source": "DIA",
+    "anchor": "l19",
+    "designation": "L19",
+    "review": "imported",
+    "declared": [
+      "DIA.L13",
+      "DIA.L18"
+    ],
+    "start_byte": 304423,
+    "end_byte_exclusive": 313390,
+    "fragment_sha256": "16a3f25aab5ab7e12756b2ca0e488bd9eb9c549fdac91c59b50fe1f4a9381318",
+    "section_assets": [
+      "DIA-022",
+      "DIA-B020"
+    ]
+  },
+  "DIA.L20": {
+    "id": "DIA.L20",
+    "title": "Fixed-depth horizontal Haar in expanding numerical prefixes",
+    "source": "DIA",
+    "anchor": "l20",
+    "designation": "L20",
+    "review": "imported",
+    "declared": [
+      "DIA.L01",
+      "DIA.L02",
+      "DIA.L03",
+      "DIA.L13"
+    ],
+    "start_byte": 313390,
+    "end_byte_exclusive": 355452,
+    "fragment_sha256": "4a73c8e99beb615ed658d13dfbd68131b016fae3075e893f60868d48136bc0df",
+    "section_assets": [
+      "DIA-023",
+      "DIA-B021"
+    ]
+  },
+  "DIA.L21": {
+    "id": "DIA.L21",
+    "title": "Pure parent cylinders and above–below headroom",
+    "source": "DIA",
+    "anchor": "l21",
+    "designation": "L21",
+    "review": "imported",
+    "declared": [
+      "DIA.L02",
+      "DIA.L04"
+    ],
+    "start_byte": 355576,
+    "end_byte_exclusive": 367552,
+    "fragment_sha256": "ca8ba91581d6108ffb98750db61fe4565cd4d41dc7a539866449b56bc31aa471",
+    "section_assets": [
+      "DIA-024",
+      "DIA-B022"
+    ]
+  },
+  "DIA.L22": {
+    "id": "DIA.L22",
+    "title": "Horizontal target cylinders and compensated descent",
+    "source": "DIA",
+    "anchor": "l22",
+    "designation": "L22",
+    "review": "imported",
+    "declared": [
+      "DIA.L09",
+      "DIA.L13",
+      "DIA.L21"
+    ],
+    "start_byte": 367552,
+    "end_byte_exclusive": 380172,
+    "fragment_sha256": "b76a2063657e7aec17ab04172f716857cd56c2f2bcec57453e66d3a6d15f2cca",
+    "section_assets": [
+      "DIA-025",
+      "DIA-B023"
+    ]
+  },
+  "DIA.L23": {
+    "id": "DIA.L23",
+    "title": "Exact global mirror partition of positive odds",
+    "source": "DIA",
+    "anchor": "l23",
+    "designation": "L23",
+    "review": "imported",
+    "declared": [
+      "DIA.L01",
+      "DIA.L09"
+    ],
+    "start_byte": 380172,
+    "end_byte_exclusive": 396500,
+    "fragment_sha256": "69f9095b4bf1d49dbd2bd69e866977333f79a95159dd3c177be9890e697e1307",
+    "section_assets": [
+      "DIA-026",
+      "DIA-B024"
+    ]
+  },
+  "DIA.L24": {
+    "id": "DIA.L24",
+    "title": "Exact mirror-history cylinders and binomial multiplicities",
+    "source": "DIA",
+    "anchor": "l24",
+    "designation": "L24",
+    "review": "imported",
+    "declared": [
+      "DIA.L04",
+      "DIA.L23"
+    ],
+    "start_byte": 396500,
+    "end_byte_exclusive": 409663,
+    "fragment_sha256": "9a00075b4a23a107935e95835516c4de4c5f19d9aa56700c9a1e99605c477d93",
+    "section_assets": [
+      "DIA-027",
+      "DIA-B025"
+    ]
+  },
+  "DIA.L25": {
+    "id": "DIA.L25",
+    "title": "Physical Hurwitz weights and affine corrections",
+    "source": "DIA",
+    "anchor": "l25",
+    "designation": "L25",
+    "review": "imported",
+    "declared": [
+      "DIA.L02"
+    ],
+    "start_byte": 409800,
+    "end_byte_exclusive": 425012,
+    "fragment_sha256": "7965c9f86693c008d89208addf17cac4a89739b9dd216123a16df8f2fbc71430",
+    "section_assets": [
+      "DIA-028",
+      "DIA-B026"
+    ]
+  },
+  "DIA.L26": {
+    "id": "DIA.L26",
+    "title": "Nested reference-weighted Pascal compounding",
+    "source": "DIA",
+    "anchor": "l26",
+    "designation": "L26",
+    "review": "imported",
+    "declared": [
+      "DIA.L11",
+      "DIA.L25"
+    ],
+    "start_byte": 425012,
+    "end_byte_exclusive": 435085,
+    "fragment_sha256": "58d4dadbadd06f10251c26a006eecf8b630fa58cdce91ff3e1b5539607813a51",
+    "section_assets": [
+      "DIA-029",
+      "DIA-B027"
+    ]
+  },
+  "DIA.L27": {
+    "id": "DIA.L27",
+    "title": "V-integrated compounding and the normalized gear martingale",
+    "source": "DIA",
+    "anchor": "l27",
+    "designation": "L27",
+    "review": "imported",
+    "declared": [
+      "DIA.L02",
+      "DIA.L03",
+      "DIA.L25",
+      "DIA.L26"
+    ],
+    "start_byte": 435085,
+    "end_byte_exclusive": 448826,
+    "fragment_sha256": "cd44edb8040b7df631863fc0990fcf9d74074cf23b1b722c890485d1d5eabea3",
+    "section_assets": [
+      "DIA-030",
+      "DIA-B028"
+    ]
+  },
+  "DIA.L28": {
+    "id": "DIA.L28",
+    "title": "Equal-height physical weight comparability",
+    "source": "DIA",
+    "anchor": "l28",
+    "designation": "L28",
+    "review": "imported",
+    "declared": [
+      "DIA.L13",
+      "DIA.L25"
+    ],
+    "start_byte": 448826,
+    "end_byte_exclusive": 457923,
+    "fragment_sha256": "97f6350aa93db4f1aa6c0782cbfe8db9e350f8a9ff502b77f05f9a9faf173a0b",
+    "section_assets": [
+      "DIA-031",
+      "DIA-B029"
+    ]
+  },
+  "DIA.L29": {
+    "id": "DIA.L29",
+    "title": "Weighted signed packet errors and incidence bounds",
+    "source": "DIA",
+    "anchor": "l29",
+    "designation": "L29",
+    "review": "imported",
+    "declared": [
+      "DIA.L13",
+      "DIA.L25"
+    ],
+    "start_byte": 457923,
+    "end_byte_exclusive": 471325,
+    "fragment_sha256": "cadf684d4dd3195c16b202e9daf1b91d040a1e980b6fdb623a12cc090df1ea5d",
+    "section_assets": [
+      "DIA-032",
+      "DIA-B030"
+    ]
+  },
+  "DIA.L30": {
+    "id": "DIA.L30",
+    "title": "Balanced reference submass and the 35% threshold",
+    "source": "DIA",
+    "anchor": "l30",
+    "designation": "L30",
+    "review": "imported",
+    "declared": [
+      "DIA.L25",
+      "DIA.L26",
+      "DIA.L27",
+      "DIA.L28",
+      "DIA.L29"
+    ],
+    "start_byte": 471325,
+    "end_byte_exclusive": 478590,
+    "fragment_sha256": "9713826f941373c5be81b616075688645daf5a9222b3723ea90a5b054a97ef1c",
+    "section_assets": [
+      "DIA-HTML-03",
+      "DIA-B031"
+    ]
+  },
+  "DIA.L31": {
+    "id": "DIA.L31",
+    "title": "Exact physical color weights of a mirror family",
+    "source": "DIA",
+    "anchor": "l31",
+    "designation": "L31",
+    "review": "imported",
+    "declared": [
+      "DIA.L23",
+      "DIA.L25"
+    ],
+    "start_byte": 478590,
+    "end_byte_exclusive": 487808,
+    "fragment_sha256": "eceebcadc7b682babc41e011c2937cd0fee26628a2647936893674a30a3f566e",
+    "section_assets": [
+      "DIA-033",
+      "DIA-B032"
+    ]
+  },
+  "DIA.L32": {
+    "id": "DIA.L32",
+    "title": "Raw pure-X diagonal mass is not a Haar measure",
+    "source": "DIA",
+    "anchor": "l32",
+    "designation": "L32",
+    "review": "imported",
+    "declared": [
+      "DIA.L01",
+      "DIA.L25"
+    ],
+    "start_byte": 487808,
+    "end_byte_exclusive": 497810,
+    "fragment_sha256": "e040df89002491d08b1b5691bfdbb949cef755a624484a8d610084b0d0b9a686",
+    "section_assets": [
+      "DIA-034",
+      "DIA-B033"
+    ]
+  },
+  "DIA.L33": {
+    "id": "DIA.L33",
+    "title": "Exact weighted X-renewal of a population with common ancestry",
+    "source": "DIA",
+    "anchor": "l33",
+    "designation": "L33",
+    "review": "imported",
+    "declared": [
+      "DIA.L01",
+      "DIA.L25",
+      "DIA.L30"
+    ],
+    "start_byte": 497810,
+    "end_byte_exclusive": 510224,
+    "fragment_sha256": "c3f386d93fff036a08e10be0fe046b7902ce9431123b5833692437ebe8ab97ba",
+    "section_assets": [
+      "DIA-035",
+      "DIA-B034"
+    ]
+  },
+  "DIA.L34": {
+    "id": "DIA.L34",
+    "title": "The six piano-key phases and Fourier contraction",
+    "source": "DIA",
+    "anchor": "l34",
+    "designation": "L34",
+    "review": "imported",
+    "declared": [
+      "DIA.L04",
+      "DIA.L06",
+      "DIA.L25"
+    ],
+    "start_byte": 510224,
+    "end_byte_exclusive": 524357,
+    "fragment_sha256": "ae8e07f1af32e773c9766aecbd58ea1859e7f287ae889f000cb2b6e11240e8e4",
+    "section_assets": [
+      "DIA-036",
+      "DIA-B035"
+    ]
+  },
+  "DIA.L35": {
+    "id": "DIA.L35",
+    "title": "Exact signed boundary charge in a permutation shell",
+    "source": "DIA",
+    "anchor": "l35",
+    "designation": "L35",
+    "review": "imported",
+    "declared": [
+      "DIA.L02",
+      "DIA.L34"
+    ],
+    "start_byte": 524357,
+    "end_byte_exclusive": 536516,
+    "fragment_sha256": "9f1a627d101e8f059fd385970d1edb84f90e3e3790e4e00e0ef9877136a169f9",
+    "section_assets": [
+      "DIA-037",
+      "DIA-B036"
+    ]
+  },
+  "DIA.L36": {
+    "id": "DIA.L36",
+    "title": "Representative dominance and phase-preserving descent",
+    "source": "DIA",
+    "anchor": "l36",
+    "designation": "L36",
+    "review": "imported",
+    "declared": [
+      "DIA.L02",
+      "DIA.L15"
+    ],
+    "start_byte": 536516,
+    "end_byte_exclusive": 547440,
+    "fragment_sha256": "0b6a3a569dad8d2dcadb98eac6f8dd1df5786f439df93e199257f2fca1f19665",
+    "section_assets": [
+      "DIA-038",
+      "DIA-B037"
+    ]
+  },
+  "DIA.L37": {
+    "id": "DIA.L37",
+    "title": "Exact ambient above–below balance",
+    "source": "DIA",
+    "anchor": "l37",
+    "designation": "L37",
+    "review": "imported",
+    "declared": [
+      "DIA.L01",
+      "DIA.L21"
+    ],
+    "start_byte": 547440,
+    "end_byte_exclusive": 560070,
+    "fragment_sha256": "6f5fd58de1a752fd350b238b46cabf6e21be6bb7c988e36807c05fc0ea98bb32",
+    "section_assets": [
+      "DIA-039",
+      "DIA-B038"
+    ]
+  },
+  "DIA.L38": {
+    "id": "DIA.L38",
+    "title": "Exact signed defect recurrence in numerical windows",
+    "source": "DIA",
+    "anchor": "l38",
+    "designation": "L38",
+    "review": "imported",
+    "declared": [
+      "DIA.L01",
+      "DIA.L37"
+    ],
+    "start_byte": 560070,
+    "end_byte_exclusive": 576797,
+    "fragment_sha256": "d9b8ccdc9e011b0665c0c07e6fc2fe5ca559c4829b5c0fa9f0c3e77507ff327e",
+    "section_assets": [
+      "DIA-040",
+      "DIA-B039"
+    ]
+  },
+  "DIA.L39": {
+    "id": "DIA.L39",
+    "title": "The AC powerset and exponentially balanced reference orientations",
+    "source": "DIA",
+    "anchor": "l39",
+    "designation": "L39",
+    "review": "imported",
+    "declared": [
+      "DIA.L06",
+      "DIA.L07",
+      "DIA.L11",
+      "DIA.L25",
+      "DIA.L26",
+      "DIA.L27"
+    ],
+    "start_byte": 578250,
+    "end_byte_exclusive": 597678,
+    "fragment_sha256": "a888ba50221b5fbf60f2b443893b7643516017c76d872d893cc80de0e0815eb5",
+    "section_assets": [
+      "DIA-041",
+      "DIA-042",
+      "DIA-B040"
+    ]
+  },
+  "DIA.L40": {
+    "id": "DIA.L40",
+    "title": "The equal-height exchange powerset: additive physical coordinates",
+    "source": "DIA",
+    "anchor": "l40",
+    "designation": "L40",
+    "review": "imported",
+    "declared": [
+      "DIA.L01",
+      "DIA.L02",
+      "DIA.L03",
+      "DIA.L13",
+      "DIA.L15"
+    ],
+    "start_byte": 597678,
+    "end_byte_exclusive": 625374,
+    "fragment_sha256": "101b674247fd2be4bae82f75ac5ebfa1b58e05f900efcdafbe72979efb5f8bf8",
+    "section_assets": [
+      "DIA-043",
+      "DIA-044",
+      "DIA-B041"
+    ]
+  },
+  "DIA.L41": {
+    "id": "DIA.L41",
+    "title": "Physical-weight comparison by common submass",
+    "source": "DIA",
+    "anchor": "l41",
+    "designation": "L41",
+    "review": "imported",
+    "declared": [
+      "DIA.L29",
+      "DIA.L30",
+      "DIA.L40"
+    ],
+    "start_byte": 625374,
+    "end_byte_exclusive": 637042,
+    "fragment_sha256": "7c9cb9009c4ba73a4ceaf5bacff5b9399298dc8d13cd3295f93931e39fee7626",
+    "section_assets": [
+      "DIA-045",
+      "DIA-B042"
+    ]
+  },
+  "DIA.L42": {
+    "id": "DIA.L42",
+    "title": "Physical Hurwitz cancellation on an additive hypercube",
+    "source": "DIA",
+    "anchor": "l42",
+    "designation": "L42",
+    "review": "imported",
+    "declared": [
+      "DIA.L25",
+      "DIA.L40"
+    ],
+    "start_byte": 637042,
+    "end_byte_exclusive": 658240,
+    "fragment_sha256": "df8da2710ba25817afdceacd3c7d15f3cecfcf5229d9df61503b7ac8c2c3de81",
+    "section_assets": [
+      "DIA-046",
+      "DIA-047",
+      "DIA-B043"
+    ]
+  },
+  "DIA.L43": {
+    "id": "DIA.L43",
+    "title": "The improved 35% tolerance and logarithmic affine distortion",
+    "source": "DIA",
+    "anchor": "l43",
+    "designation": "L43",
+    "review": "imported",
+    "declared": [
+      "DIA.L01",
+      "DIA.L25",
+      "DIA.L40",
+      "DIA.L41",
+      "DIA.L42"
+    ],
+    "start_byte": 658240,
+    "end_byte_exclusive": 691270,
+    "fragment_sha256": "8b61d7288a3edbc4dfcb6eb097633f82155361acc1d9f5a9b55f239ae6ab73f6",
+    "section_assets": [
+      "DIA-048",
+      "DIA-049",
+      "DIA-B044"
+    ]
+  },
+  "DIA.L44": {
+    "id": "DIA.L44",
+    "title": "Double-powerset embedding with a fixed vertical budget",
+    "source": "DIA",
+    "anchor": "l44",
+    "designation": "L44",
+    "review": "imported",
+    "declared": [
+      "DIA.L01",
+      "DIA.L02",
+      "DIA.L03",
+      "DIA.L15",
+      "DIA.L16",
+      "DIA.L39",
+      "DIA.L40",
+      "DIA.L41",
+      "DIA.L42",
+      "DIA.L43"
+    ],
+    "start_byte": 691270,
+    "end_byte_exclusive": 721806,
+    "fragment_sha256": "a56c4cf7e5e3660ec603c099791914d024ee54dd6fc94afa693de18bb0c36dad",
+    "section_assets": [
+      "DIA-050",
+      "DIA-051",
+      "DIA-B045"
+    ]
+  },
+  "DIA.L45": {
+    "id": "DIA.L45",
+    "title": "Weighted vertical-to-horizontal Haar transfer at growing dimension",
+    "source": "DIA",
+    "anchor": "l45",
+    "designation": "L45",
+    "review": "imported",
+    "declared": [
+      "DIA.L39",
+      "DIA.L40",
+      "DIA.L41",
+      "DIA.L42",
+      "DIA.L43",
+      "DIA.L44"
+    ],
+    "start_byte": 721806,
+    "end_byte_exclusive": 743813,
+    "fragment_sha256": "53fa65551244aab6d22fcad232635783820496be76243ffdded0e228ab2904f4",
+    "section_assets": [
+      "DIA-052",
+      "DIA-053",
+      "DIA-B046"
+    ]
+  },
+  "PFM.L01": {
+    "id": "PFM.L01",
+    "title": "The exact phase-resolved Pascal–Muhammad equation",
+    "source": "PFM",
+    "anchor": "L01",
+    "designation": "Theorem 01 · Central recurrence",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 13239,
+    "end_byte_exclusive": 19261,
+    "fragment_sha256": "5a76012fdf9d5395b5018a53b54f239294296ddb75195593fe2ae1306859af43",
+    "section_assets": [
+      "PFM-001",
+      "PFM-B001"
+    ]
+  },
+  "PFM.L02": {
+    "id": "PFM.L02",
+    "title": "Horizontal regrouping: the Muhammad equation",
+    "source": "PFM",
+    "anchor": "L02",
+    "designation": "Theorem 02 · Dual regrouping",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 19261,
+    "end_byte_exclusive": 25953,
+    "fragment_sha256": "a9ff7e4669fdf320b5bd737072d08676bee6e78bbee6a836906933740fa06c82",
+    "section_assets": [
+      "PFM-002",
+      "PFM-B002"
+    ]
+  },
+  "PFM.L03": {
+    "id": "PFM.L03",
+    "title": "Muhammad–Mountain: deterministic phase availability at fixed X-depth",
+    "source": "PFM",
+    "anchor": "L03",
+    "designation": "Theorem 03 · Deterministic lower bound",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 25953,
+    "end_byte_exclusive": 33729,
+    "fragment_sha256": "7974efdbb7fb561f23e0a67e885226b1c8e86c83b2098c3cebcd2227b11d0231",
+    "section_assets": [
+      "PFM-003",
+      "PFM-B003"
+    ]
+  },
+  "PFM.L04": {
+    "id": "PFM.L04",
+    "title": "Fibonacci–Muhammad law at fixed V-budget",
+    "source": "PFM",
+    "anchor": "L04",
+    "designation": "Theorem 04 · Universal growth law",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 33729,
+    "end_byte_exclusive": 43000,
+    "fragment_sha256": "20da1a03dc5b6ecd00e4aea1d4929a28b8948e1ed89cec0603687ec4a0e871f1",
+    "section_assets": [
+      "PFM-004",
+      "PFM-B004"
+    ]
+  },
+  "PFM.L05": {
+    "id": "PFM.L05",
+    "title": "Phase-sedimentation and finite numerical reconstruction",
+    "source": "PFM",
+    "anchor": "L05",
+    "designation": "Theorem 05 · Hard numerical constraint",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 43000,
+    "end_byte_exclusive": 53571,
+    "fragment_sha256": "9b4e4db5d5355f036dacd8313ee00345b83cd8ea507759f0b14c0b92b15c0d22",
+    "section_assets": [
+      "PFM-005",
+      "PFM-B005"
+    ]
+  },
+  "PFM.L06": {
+    "id": "PFM.L06",
+    "title": "The unique eight-V extremum: 31, 41 and 27",
+    "source": "PFM",
+    "anchor": "L06",
+    "designation": "Theorem 06 · Main finite theorem",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 53571,
+    "end_byte_exclusive": 69615,
+    "fragment_sha256": "e263bf172f6853bc83b31fdfc6db48d577cea2ac7f6a827c55dc5e7e3744d46a",
+    "section_assets": [
+      "PFM-006",
+      "PFM-007",
+      "PFM-B006"
+    ]
+  },
+  "PFM.L07": {
+    "id": "PFM.L07",
+    "title": "The two budget sections and the binary-height census",
+    "source": "PFM",
+    "anchor": "L07",
+    "designation": "Theorem 07 · Exact height section",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 69615,
+    "end_byte_exclusive": 75464,
+    "fragment_sha256": "23277135cf03c874cef1307ab78604461aaa2daa9dc2ab28a83fe85acfc516fb",
+    "section_assets": [
+      "PFM-008",
+      "PFM-B007"
+    ]
+  },
+  "PFM.L08": {
+    "id": "PFM.L08",
+    "title": "Dual Pascal census: legal phase averages and the hockey stick",
+    "source": "PFM",
+    "anchor": "L08",
+    "designation": "Theorem 08 · Exact phase-average dual",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 75464,
+    "end_byte_exclusive": 81735,
+    "fragment_sha256": "b864f335f8e421345ddaa0fd4090741c3745b49b07b8db95ba6ff7ab77cc2c67",
+    "section_assets": [
+      "PFM-009",
+      "PFM-B008"
+    ]
+  },
+  "PFM.L09": {
+    "id": "PFM.L09",
+    "title": "Entropy threshold for proportional V-force",
+    "source": "PFM",
+    "anchor": "L09",
+    "designation": "Theorem 09 · Asymptotic phase census",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 81735,
+    "end_byte_exclusive": 92184,
+    "fragment_sha256": "25e58acd42df2984d1b95817e19f26c77117540f17d7403e22e6c7c8f592b22f",
+    "section_assets": [
+      "PFM-010",
+      "PFM-B009"
+    ]
+  },
+  "PFM.L10": {
+    "id": "PFM.L10",
+    "title": "Downforce-weighted dual Pascal integral",
+    "source": "PFM",
+    "anchor": "L10",
+    "designation": "Theorem 10 · Height-weighted average",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 92184,
+    "end_byte_exclusive": 96758,
+    "fragment_sha256": "45083718acb1ac07c54293de5210bb3ebcdb8e8e4ce7a743550d9c43c91083d6",
+    "section_assets": [
+      "PFM-011",
+      "PFM-B010"
+    ]
+  },
+  "PFM.L11": {
+    "id": "PFM.L11",
+    "title": "The horizontal phase clock",
+    "source": "PFM",
+    "anchor": "L11",
+    "designation": "Theorem 11 · Exact phase mechanics",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 96758,
+    "end_byte_exclusive": 102981,
+    "fragment_sha256": "fec36ee93afda49654ddee96a0f8d24569532975004e712576bbc8ff95e61a08",
+    "section_assets": [
+      "PFM-012",
+      "PFM-B011"
+    ]
+  },
+  "PFM.L12": {
+    "id": "PFM.L12",
+    "title": "Mirror pincer, downforce and nested phase transfer",
+    "source": "PFM",
+    "anchor": "L12",
+    "designation": "Theorem 12 · Hard link between the two budgets",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 102981,
+    "end_byte_exclusive": 108235,
+    "fragment_sha256": "afeb656a969915d29c0bf73af0513eb10d44019559c75d9c8733e697f5ec4418",
+    "section_assets": [
+      "PFM-013",
+      "PFM-B012"
+    ]
+  },
+  "PFM.L13": {
+    "id": "PFM.L13",
+    "title": "The exact backward phase decoder",
+    "source": "PFM",
+    "anchor": "L13",
+    "designation": "Theorem 13 · Exact ancestry",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 108235,
+    "end_byte_exclusive": 112397,
+    "fragment_sha256": "d054226fbb4b8d2406a1ebb2b6cce6d90936d1ddc2cf6bacf4ef5bc67f4a6b4c",
+    "section_assets": [
+      "PFM-014",
+      "PFM-B013"
+    ]
+  },
+  "PFM.L14": {
+    "id": "PFM.L14",
+    "title": "The power-of-three launcher and the certificate for 81",
+    "source": "PFM",
+    "anchor": "L14",
+    "designation": "Theorem 14 · Actual phase construction",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 112397,
+    "end_byte_exclusive": 121591,
+    "fragment_sha256": "c8dfa022c688de966cbe51ed00a7d93040cc6a0d1e178dd1c25a9a0d2bd6b660",
+    "section_assets": [
+      "PFM-015",
+      "PFM-016",
+      "PFM-B014"
+    ]
+  },
+  "PFM.L15": {
+    "id": "PFM.L15",
+    "title": "The pincer staircase to the central phase 121 and 27",
+    "source": "PFM",
+    "anchor": "L15",
+    "designation": "Theorem 15 · Structural certificate",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 121591,
+    "end_byte_exclusive": 135725,
+    "fragment_sha256": "8ce424fedb90a7d4b65b684f1ee0decea525a60f9a10bcd881980904f509cfd8",
+    "section_assets": [
+      "PFM-017",
+      "PFM-018",
+      "PFM-B015"
+    ]
+  },
+  "PFM.L16": {
+    "id": "PFM.L16",
+    "title": "Affine remainder spectrum and its exact composition",
+    "source": "PFM",
+    "anchor": "L16",
+    "designation": "Theorem 16 · Exact spectral calculus",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 135725,
+    "end_byte_exclusive": 140680,
+    "fragment_sha256": "982344c36343b39c6a9d556b23b63778b962adda1ade46b7bc8ec890a10a954a",
+    "section_assets": [
+      "PFM-019",
+      "PFM-B016"
+    ]
+  },
+  "PFM.L17": {
+    "id": "PFM.L17",
+    "title": "The ternary Fourier projection",
+    "source": "PFM",
+    "anchor": "L17",
+    "designation": "Theorem 17 · Finite Fourier identity",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 140680,
+    "end_byte_exclusive": 145261,
+    "fragment_sha256": "f4865320c1fb15c18676fc704b258c5432ba60d2854c15c9145212df87869907",
+    "section_assets": [
+      "PFM-020",
+      "PFM-B017"
+    ]
+  },
+  "PFM.L18": {
+    "id": "PFM.L18",
+    "title": "Generalized VAVA exchange and exact adjacent tilings",
+    "source": "PFM",
+    "anchor": "L18",
+    "designation": "Theorem 18 · Horizontal additive geometry",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 145261,
+    "end_byte_exclusive": 152482,
+    "fragment_sha256": "ba22b41eaf112cbd8a89998e98bbe1f46b797836f1540c7b7524dd7493763025",
+    "section_assets": [
+      "PFM-021",
+      "PFM-B018"
+    ]
+  },
+  "PFM.L19": {
+    "id": "PFM.L19",
+    "title": "Synchronized phase transport and infinite updates",
+    "source": "PFM",
+    "anchor": "L19",
+    "designation": "Theorem 19 · Exact occupation correlation",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 152482,
+    "end_byte_exclusive": 159310,
+    "fragment_sha256": "9a9487c3732c5e21bd34ccd35599709174b28ec2b7c27114f420b8bd171ed120",
+    "section_assets": [
+      "PFM-022",
+      "PFM-B019"
+    ]
+  },
+  "PFM.L20": {
+    "id": "PFM.L20",
+    "title": "Nested diagonal dovetailing on the initial V-ray",
+    "source": "PFM",
+    "anchor": "L20",
+    "designation": "Theorem 20 · Exact diagonal law",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 159310,
+    "end_byte_exclusive": 168346,
+    "fragment_sha256": "af4bdff848f4c0c3a477dcfecfca6b40b8273fe9b0f34c386c0897351079a027",
+    "section_assets": [
+      "PFM-023",
+      "PFM-B020"
+    ]
+  },
+  "PFM.L21": {
+    "id": "PFM.L21",
+    "title": "The S-pair dovetail rule",
+    "source": "PFM",
+    "anchor": "L21",
+    "designation": "Theorem 21 · Local horizontal dovetail",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 168346,
+    "end_byte_exclusive": 173089,
+    "fragment_sha256": "c16cd89e3978de63581d1bd35da2e8b6834157d7bc8d7aeada0af616aed043e1",
+    "section_assets": [
+      "PFM-024",
+      "PFM-B021"
+    ]
+  },
+  "PFM.L22": {
+    "id": "PFM.L22",
+    "title": "Irrational binary index and exact diagonal height sum",
+    "source": "PFM",
+    "anchor": "L22",
+    "designation": "Theorem 22 · Binary dovetail integral",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 173089,
+    "end_byte_exclusive": 181525,
+    "fragment_sha256": "de9e4607ceb359edafd978f17803da308801f1b17b3bac46c7de42974a56bd32",
+    "section_assets": [
+      "PFM-025",
+      "PFM-B022"
+    ]
+  },
+  "PFM.L23": {
+    "id": "PFM.L23",
+    "title": "Ambient binary cylinders and the exact refinement sum",
+    "source": "PFM",
+    "anchor": "L23",
+    "designation": "Theorem 23 · Ambient geometry",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 181525,
+    "end_byte_exclusive": 187504,
+    "fragment_sha256": "7c9cf1b6ae2d02636ee8fdbe27bd7f3304de228c9b3bc5bb139a3ee76ba6012d",
+    "section_assets": [
+      "PFM-026",
+      "PFM-B023"
+    ]
+  },
+  "PFM.L24": {
+    "id": "PFM.L24",
+    "title": "Intrinsic reference-histogram contraction at s=9/8",
+    "source": "PFM",
+    "anchor": "L24",
+    "designation": "Theorem 24 · Positive-tolerance mass criterion",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 187504,
+    "end_byte_exclusive": 195546,
+    "fragment_sha256": "86e7f0669275e40685f5e95effc227bf359da67684102633a583b209b760cf08",
+    "section_assets": [
+      "PFM-027",
+      "PFM-B024"
+    ]
+  },
+  "PFM.L25": {
+    "id": "PFM.L25",
+    "title": "Positive-subseries bounds on the limiting discrepancies",
+    "source": "PFM",
+    "anchor": "L25",
+    "designation": "Theorem 25 · Certified infinite-limit bound",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 195546,
+    "end_byte_exclusive": 201702,
+    "fragment_sha256": "7bb71ce94aed00b65eb259869c4258d04fcb9f3b56e4959a797f14f69ce3bea4",
+    "section_assets": [
+      "PFM-028",
+      "PFM-B025"
+    ]
+  },
+  "PFM.L26": {
+    "id": "PFM.L26",
+    "title": "Compounded fertility kernel and certified six-renewal contraction",
+    "source": "PFM",
+    "anchor": "L26",
+    "designation": "Theorem 26 · Certified actual phase block",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 201702,
+    "end_byte_exclusive": 209386,
+    "fragment_sha256": "b9c115812ceb4d82573ae858e23de4e050ea2d160f1887045323e0fd02fa7f74",
+    "section_assets": [
+      "PFM-029",
+      "PFM-B026"
+    ]
+  },
+  "ISO.R01": {
+    "id": "ISO.R01",
+    "title": "The universal legality cylinder and the complete V-clock",
+    "source": "ISO",
+    "anchor": "r01",
+    "designation": "Theorem 01",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 22595,
+    "end_byte_exclusive": 26850,
+    "fragment_sha256": "3094cbcd5d95b6a1de7c7d63b4423bfc48637df8962128f2bf95e39ffb3e3008",
+    "section_assets": [
+      "ISO-001",
+      "ISO-B001"
+    ]
+  },
+  "ISO.R02": {
+    "id": "ISO.R02",
+    "title": "The 27 three-trit topologies: exact census",
+    "source": "ISO",
+    "anchor": "r02",
+    "designation": "Exact finite census 02",
+    "review": "imported",
+    "declared": [
+      "ISO.R01"
+    ],
+    "start_byte": 26850,
+    "end_byte_exclusive": 53618,
+    "fragment_sha256": "79201c0150d57f16b6c6e41cb5639fe560f94eb206424aefd5a3767682f9f765",
+    "section_assets": [
+      "ISO-002",
+      "ISO-B002"
+    ]
+  },
+  "ISO.R03": {
+    "id": "ISO.R03",
+    "title": "Exact phase polynomial: Pascal and Muhammad in one rational function",
+    "source": "ISO",
+    "anchor": "r03",
+    "designation": "Theorem 03",
+    "review": "imported",
+    "declared": [
+      "ISO.R01",
+      "ISO.R02",
+      "PFM.L01",
+      "PFM.L02"
+    ],
+    "start_byte": 53618,
+    "end_byte_exclusive": 59153,
+    "fragment_sha256": "e6d69b060349757a1b7245ff378c4ba9fca49aa4c8036201d3dea803fea2f725",
+    "section_assets": [
+      "ISO-003",
+      "ISO-B003"
+    ]
+  },
+  "ISO.R04": {
+    "id": "ISO.R04",
+    "title": "The height-weighted census and superfertile phases",
+    "source": "ISO",
+    "anchor": "r04",
+    "designation": "Exact weighted enumeration 04",
+    "review": "imported",
+    "declared": [
+      "ISO.R01",
+      "ISO.R02",
+      "ISO.R03"
+    ],
+    "start_byte": 59153,
+    "end_byte_exclusive": 104810,
+    "fragment_sha256": "93864c8521b91c3ae275031810017cf1f1618b54f527bc470ade96f7d958b20f",
+    "section_assets": [
+      "ISO-004",
+      "ISO-B004"
+    ]
+  },
+  "ISO.R05": {
+    "id": "ISO.R05",
+    "title": "Inherited headroom beyond the known trits",
+    "source": "ISO",
+    "anchor": "r05",
+    "designation": "Theorem 05",
+    "review": "imported",
+    "declared": [
+      "ISO.R01",
+      "ISO.R04"
+    ],
+    "start_byte": 104810,
+    "end_byte_exclusive": 110902,
+    "fragment_sha256": "06b196f824c165628008f9963e012e730185ee609acffa653a14ff859b303830",
+    "section_assets": [
+      "ISO-005",
+      "ISO-B005"
+    ]
+  },
+  "ISO.R06": {
+    "id": "ISO.R06",
+    "title": "Cantor dust for every fixed V-schedule",
+    "source": "ISO",
+    "anchor": "r06",
+    "designation": "Theorem 06",
+    "review": "imported",
+    "declared": [
+      "ISO.R01"
+    ],
+    "start_byte": 110902,
+    "end_byte_exclusive": 118160,
+    "fragment_sha256": "1390d609784cb011a1a2650503bf2a941363a1c104cc4cdc24a5bf8c6fd5c11d",
+    "section_assets": [
+      "ISO-006",
+      "ISO-B006"
+    ]
+  },
+  "ISO.R07": {
+    "id": "ISO.R07",
+    "title": "Superposition of dusts at fixed V-budget",
+    "source": "ISO",
+    "anchor": "r07",
+    "designation": "Theorem 07",
+    "review": "imported",
+    "declared": [
+      "ISO.R03",
+      "ISO.R06",
+      "PFM.L08"
+    ],
+    "start_byte": 118160,
+    "end_byte_exclusive": 122938,
+    "fragment_sha256": "91865951bf0a68f5c53eee6fed46f21693e2042c95f3ca48ead8d04ee8fbab01",
+    "section_assets": [
+      "ISO-007",
+      "ISO-B007"
+    ]
+  },
+  "ISO.R08": {
+    "id": "ISO.R08",
+    "title": "Universal phase clock, polar reflection and orientation",
+    "source": "ISO",
+    "anchor": "r08",
+    "designation": "Theorem 08",
+    "review": "imported",
+    "declared": [
+      "ISO.R01",
+      "PFM.L11",
+      "PFM.L12"
+    ],
+    "start_byte": 123167,
+    "end_byte_exclusive": 127169,
+    "fragment_sha256": "3505bdf9538950006878b9967057c95fc4bab9d36f9306fc63395284bc075cf4",
+    "section_assets": [
+      "ISO-008",
+      "ISO-B008"
+    ]
+  },
+  "ISO.R09": {
+    "id": "ISO.R09",
+    "title": "Mirror pincers, affine composition and additive exchange",
+    "source": "ISO",
+    "anchor": "r09",
+    "designation": "Theorem 09",
+    "review": "imported",
+    "declared": [
+      "ISO.R01",
+      "ISO.R08",
+      "PFM.L12",
+      "PFM.L16",
+      "PFM.L18",
+      "PFM.L22"
+    ],
+    "start_byte": 127169,
+    "end_byte_exclusive": 131480,
+    "fragment_sha256": "7dd887eb23a02c6213370f52b2e09018df9468cf7dec7251afcd3b73ae12b7af",
+    "section_assets": [
+      "ISO-009",
+      "ISO-B009"
+    ]
+  },
+  "ISO.R10": {
+    "id": "ISO.R10",
+    "title": "Horizontal interval transport and phase redistribution",
+    "source": "ISO",
+    "anchor": "r10",
+    "designation": "Theorem 10",
+    "review": "imported",
+    "declared": [
+      "ISO.R01",
+      "ISO.R09"
+    ],
+    "start_byte": 131480,
+    "end_byte_exclusive": 136291,
+    "fragment_sha256": "6c14b31a0c261b018087d55c6ff9859b78aa7cb5469da546487f14a572380629",
+    "section_assets": [
+      "ISO-010",
+      "ISO-B010"
+    ]
+  },
+  "ISO.R11": {
+    "id": "ISO.R11",
+    "title": "Formal spectra, Fourier projection and compatible prefix refinement",
+    "source": "ISO",
+    "anchor": "r11",
+    "designation": "Theorem 11",
+    "review": "imported",
+    "declared": [
+      "ISO.R01",
+      "ISO.R09",
+      "PFM.L16",
+      "PFM.L17"
+    ],
+    "start_byte": 136291,
+    "end_byte_exclusive": 140702,
+    "fragment_sha256": "8c6fd7753ee8e46eb44c6d6ed1056a453b1ce417872ffdff41c32c359afab047",
+    "section_assets": [
+      "ISO-011",
+      "ISO-B011"
+    ]
+  },
+  "ISO.R12": {
+    "id": "ISO.R12",
+    "title": "Hurwitz transport, weighted conservation and higher-order cancellation",
+    "source": "ISO",
+    "anchor": "r12",
+    "designation": "Theorem 12",
+    "review": "imported",
+    "declared": [
+      "ISO.R09",
+      "ISO.R10",
+      "PFM.L10",
+      "PFM.L18",
+      "PFM.L19",
+      "PFM.L24",
+      "PFM.L25",
+      "PFM.L26"
+    ],
+    "start_byte": 140702,
+    "end_byte_exclusive": 146226,
+    "fragment_sha256": "2fee6e516f1487d5b6b9cc644d14907dabd49a865f553017ee49b3b771e0248e",
+    "section_assets": [
+      "ISO-012",
+      "ISO-B012"
+    ]
+  },
+  "ISO.R13": {
+    "id": "ISO.R13",
+    "title": "Pure-word witnesses, sedimentation and the asymmetric root",
+    "source": "ISO",
+    "anchor": "r13",
+    "designation": "Theorem 13",
+    "review": "imported",
+    "declared": [
+      "ISO.R01",
+      "ISO.R04",
+      "ISO.R09",
+      "PFM.L05",
+      "PFM.L06"
+    ],
+    "start_byte": 146226,
+    "end_byte_exclusive": 150860,
+    "fragment_sha256": "dc34762435bbd74195acd93676804e0382b8771d23cff2e806e36a95cd803127",
+    "section_assets": [
+      "ISO-013",
+      "ISO-B013"
+    ]
+  },
+  "ISO.R14": {
+    "id": "ISO.R14",
+    "title": "The ACV Cantor correspondence space",
+    "source": "ISO",
+    "anchor": "r14",
+    "designation": "Theorem 14",
+    "review": "imported",
+    "declared": [
+      "ISO.R01",
+      "ISO.R13"
+    ],
+    "start_byte": 151104,
+    "end_byte_exclusive": 155395,
+    "fragment_sha256": "21d0a8ad4d99536e3862cfb96800a9b0f0c9f6dd2ad50d6386e1b1d07d0e6482",
+    "section_assets": [
+      "ISO-014",
+      "ISO-B014"
+    ]
+  },
+  "ISO.R15": {
+    "id": "ISO.R15",
+    "title": "Every word is a Cantor strip; height is its Haar Jacobian",
+    "source": "ISO",
+    "anchor": "r15",
+    "designation": "Theorem 15",
+    "review": "imported",
+    "declared": [
+      "ISO.R09",
+      "ISO.R14"
+    ],
+    "start_byte": 155395,
+    "end_byte_exclusive": 158690,
+    "fragment_sha256": "04329a4249ed6905c49994951b15f7c1ce0146de672f71a8e19273bc989a23e3",
+    "section_assets": [
+      "ISO-015",
+      "ISO-B015"
+    ]
+  },
+  "ISO.R16": {
+    "id": "ISO.R16",
+    "title": "The pointed rooted dust and its Cantor boundary",
+    "source": "ISO",
+    "anchor": "r16",
+    "designation": "Theorem 16",
+    "review": "imported",
+    "declared": [
+      "ISO.R13",
+      "ISO.R14",
+      "ISO.R15"
+    ],
+    "start_byte": 158690,
+    "end_byte_exclusive": 162850,
+    "fragment_sha256": "5eacf9b75871d30adbd620a776d0afe5dc5a5bfa1a43d996bfe26ff434b13f55",
+    "section_assets": [
+      "ISO-016",
+      "ISO-B016"
+    ]
+  },
+  "ISO.R17": {
+    "id": "ISO.R17",
+    "title": "One formal operator, two exact exploration expansions",
+    "source": "ISO",
+    "anchor": "r17",
+    "designation": "Theorem 17",
+    "review": "imported",
+    "declared": [
+      "ISO.R03",
+      "ISO.R04",
+      "ISO.R07",
+      "ISO.R14"
+    ],
+    "start_byte": 162850,
+    "end_byte_exclusive": 166748,
+    "fragment_sha256": "21faa79fbb825369ff18e8814581776ed3941b2f6743d3d01e855f9dfeb8aeee",
+    "section_assets": [
+      "ISO-017",
+      "ISO-B017"
+    ]
+  },
+  "ISO.R18": {
+    "id": "ISO.R18",
+    "title": "Simultaneous phase steering from every root",
+    "source": "ISO",
+    "anchor": "r18",
+    "designation": "Theorem 18",
+    "review": "imported",
+    "declared": [
+      "ISO.R01",
+      "ISO.R14",
+      "ISO.R15"
+    ],
+    "start_byte": 166979,
+    "end_byte_exclusive": 170916,
+    "fragment_sha256": "d0cb3dc43275d3e79065f9d79058e4bbeef6834048a2a9ab720ec6b6d7a916f7",
+    "section_assets": [
+      "ISO-018",
+      "ISO-B018"
+    ]
+  },
+  "ISO.R19": {
+    "id": "ISO.R19",
+    "title": "Optimal finite-cycle discrepancy and forward Haar sampling",
+    "source": "ISO",
+    "anchor": "r19",
+    "designation": "Theorem 19",
+    "review": "imported",
+    "declared": [
+      "ISO.R10",
+      "ISO.R18"
+    ],
+    "start_byte": 170916,
+    "end_byte_exclusive": 176601,
+    "fragment_sha256": "28838d682ee7762af0eecc8c1f3b38a1a726e51aa41210afdb2d62c764b15613",
+    "section_assets": [
+      "ISO-019",
+      "ISO-B019"
+    ]
+  },
+  "ISO.R20": {
+    "id": "ISO.R20",
+    "title": "The inverse baker map: invariant distribution and exponential forgetting",
+    "source": "ISO",
+    "anchor": "r20",
+    "designation": "Theorem 20",
+    "review": "imported",
+    "declared": [
+      "ISO.R14",
+      "ISO.R15"
+    ],
+    "start_byte": 176601,
+    "end_byte_exclusive": 182040,
+    "fragment_sha256": "20a4be1772377253bb7287a4b3f98fde590e0fa6905faf30261bcd97dcaf426f",
+    "section_assets": [
+      "ISO-020",
+      "ISO-B020"
+    ]
+  },
+  "ISO.R21": {
+    "id": "ISO.R21",
+    "title": "Irreversible precision and accumulated mixed capacity",
+    "source": "ISO",
+    "anchor": "r21",
+    "designation": "Theorem 21",
+    "review": "imported",
+    "declared": [
+      "ISO.R13",
+      "ISO.R20"
+    ],
+    "start_byte": 182040,
+    "end_byte_exclusive": 186749,
+    "fragment_sha256": "8b1aa1d2db76126ba145b26700ac5f32a1a70d050e9d9b7de0df8eb32f64ddeb",
+    "section_assets": [
+      "ISO-021",
+      "ISO-B021"
+    ]
+  },
+  "ISO.R22": {
+    "id": "ISO.R22",
+    "title": "Inheritance of relative phase contrast under legal transport",
+    "source": "ISO",
+    "anchor": "r22",
+    "designation": "Theorem 22",
+    "review": "imported",
+    "declared": [
+      "ISO.R01",
+      "ISO.R10",
+      "ISO.R19"
+    ],
+    "start_byte": 186749,
+    "end_byte_exclusive": 190608,
+    "fragment_sha256": "7a180b4c4551ee6a4073c500ae653fbfb32acfa1f7f94ad8f4bb2c15bcfbf3ac",
+    "section_assets": [
+      "ISO-022",
+      "ISO-B022"
+    ]
+  },
+  "ISO.R23": {
+    "id": "ISO.R23",
+    "title": "Free Pascal lattice and the universal displacement sandwich",
+    "source": "ISO",
+    "anchor": "r23",
+    "designation": "Theorem 23",
+    "review": "imported",
+    "declared": [
+      "ISO.R01",
+      "ISO.R03"
+    ],
+    "start_byte": 190608,
+    "end_byte_exclusive": 194817,
+    "fragment_sha256": "f0f38c0883d00bcac673d495cbaa107d73de45f8eb69ae90d1ce77c8f0d6ce30",
+    "section_assets": [
+      "ISO-023",
+      "ISO-B023"
+    ]
+  },
+  "ISO.R24": {
+    "id": "ISO.R24",
+    "title": "Physical height comparison and terminal-rail cancellation",
+    "source": "ISO",
+    "anchor": "r24",
+    "designation": "Theorem 24",
+    "review": "imported",
+    "declared": [
+      "ISO.R19",
+      "ISO.R23"
+    ],
+    "start_byte": 194817,
+    "end_byte_exclusive": 201787,
+    "fragment_sha256": "85e4db3b2665f0a6850b94a52f554c2beaeb3a57c1a90954b13ab0ebb9afd72e",
+    "section_assets": [
+      "ISO-024",
+      "ISO-B024"
+    ]
+  },
+  "ISO.R25": {
+    "id": "ISO.R25",
+    "title": "A polynomial sufficient mixing radius for the complete fixed-X polytope",
+    "source": "ISO",
+    "anchor": "r25",
+    "designation": "Theorem 25",
+    "review": "imported",
+    "declared": [
+      "ISO.R23",
+      "ISO.R24"
+    ],
+    "start_byte": 201787,
+    "end_byte_exclusive": 205738,
+    "fragment_sha256": "38702504c2779ea18fe349a123f9264ec212a8421e9002e169ec72dfe7ab9fcb",
+    "section_assets": [
+      "ISO-025",
+      "ISO-B025"
+    ]
+  },
+  "ISO.R26": {
+    "id": "ISO.R26",
+    "title": "Joint Haar regeneration from prepared ternary precision",
+    "source": "ISO",
+    "anchor": "r26",
+    "designation": "Theorem 26",
+    "review": "imported",
+    "declared": [
+      "ISO.R15",
+      "ISO.R18",
+      "ISO.R22",
+      "ISO.R25"
+    ],
+    "start_byte": 205738,
+    "end_byte_exclusive": 210219,
+    "fragment_sha256": "3af52b2e08ca41767013fd8a03654cc813a2a1b406db8d9df737ecfb071a0786",
+    "section_assets": [
+      "ISO-026",
+      "ISO-B026"
+    ]
+  },
+  "ISO.R27": {
+    "id": "ISO.R27",
+    "title": "Sedimentation protects normalized mixing inside finite capacity",
+    "source": "ISO",
+    "anchor": "r27",
+    "designation": "Theorem 27",
+    "review": "imported",
+    "declared": [
+      "ISO.R13",
+      "ISO.R21"
+    ],
+    "start_byte": 210219,
+    "end_byte_exclusive": 215390,
+    "fragment_sha256": "bd995e75d93163454527df48eb1b67f4dddab09c07d980e87dcdacb2b2ecfb66",
+    "section_assets": [
+      "ISO-027",
+      "ISO-B027"
+    ]
+  },
+  "ISO.R28": {
+    "id": "ISO.R28",
+    "title": "Vertical-to-horizontal Haar transfer and surplus precision",
+    "source": "ISO",
+    "anchor": "r28",
+    "designation": "Theorem 28",
+    "review": "imported",
+    "declared": [
+      "ISO.R10",
+      "ISO.R19",
+      "ISO.R22",
+      "ISO.R24",
+      "ISO.R25",
+      "ISO.R26",
+      "ISO.R27"
+    ],
+    "start_byte": 215390,
+    "end_byte_exclusive": 220721,
+    "fragment_sha256": "28b793817c7e87665a3c8d5a9234762c7a5357837efe1534164f8f73e0f772dc",
+    "section_assets": [
+      "ISO-028",
+      "ISO-B028"
+    ]
+  },
+  "ISO.R29": {
+    "id": "ISO.R29",
+    "title": "Coprime directional Haar and actual numerical slices",
+    "source": "ISO",
+    "anchor": "r29",
+    "designation": "Theorem 29",
+    "review": "imported",
+    "declared": [
+      "ISO.R10",
+      "ISO.R19",
+      "ISO.R28"
+    ],
+    "start_byte": 220967,
+    "end_byte_exclusive": 228837,
+    "fragment_sha256": "5bd9906675dc63a1ada2f935bd33b5b2402f5018c91163e1a6210f54d7494bfe",
+    "section_assets": [
+      "ISO-029",
+      "ISO-B029"
+    ]
+  },
+  "ISO.R30": {
+    "id": "ISO.R30",
+    "title": "Scalar-product packets and Fourier isotropy",
+    "source": "ISO",
+    "anchor": "r30",
+    "designation": "Theorem 30",
+    "review": "imported",
+    "declared": [
+      "ISO.R10",
+      "ISO.R12",
+      "ISO.R29"
+    ],
+    "start_byte": 228837,
+    "end_byte_exclusive": 238985,
+    "fragment_sha256": "5a1cedbba2cb820c0c89142c56b4e81f9d6fb01e2dad5b4ac50e0bd617b7f9b8",
+    "section_assets": [
+      "ISO-030",
+      "ISO-B030"
+    ]
+  },
+  "ISO.R31": {
+    "id": "ISO.R31",
+    "title": "Every radix tree covers the same odd integers",
+    "source": "ISO",
+    "anchor": "r31",
+    "designation": "Theorem 31",
+    "review": "imported",
+    "declared": [
+      "ISO.R13",
+      "ISO.R14"
+    ],
+    "start_byte": 238985,
+    "end_byte_exclusive": 242770,
+    "fragment_sha256": "dc61d98d803e59e17715858ccf61f9d1bf658d8f07449850589a3bc239072488",
+    "section_assets": [
+      "ISO-031",
+      "ISO-B031"
+    ]
+  },
+  "ISO.R32": {
+    "id": "ISO.R32",
+    "title": "The multi-radix Cantor correspondence and its height scalar product",
+    "source": "ISO",
+    "anchor": "r32",
+    "designation": "Theorem 32",
+    "review": "imported",
+    "declared": [
+      "ISO.R14",
+      "ISO.R15",
+      "ISO.R31"
+    ],
+    "start_byte": 242770,
+    "end_byte_exclusive": 247564,
+    "fragment_sha256": "95f4bab918d4e81dc8d09cf8ef43518ba02967c75f8fc41c7fa1594e0422aaff",
+    "section_assets": [
+      "ISO-032",
+      "ISO-B032"
+    ]
+  },
+  "ISO.R33": {
+    "id": "ISO.R33",
+    "title": "Universal simultaneous V-clock for coprime radices",
+    "source": "ISO",
+    "anchor": "r33",
+    "designation": "Theorem 33",
+    "review": "imported",
+    "declared": [
+      "ISO.R01",
+      "ISO.R32"
+    ],
+    "start_byte": 247564,
+    "end_byte_exclusive": 251848,
+    "fragment_sha256": "a661cc92995a4af1002ad0867ba72c32e5c461ce9a2e8f1c7a2fee625792ef61",
+    "section_assets": [
+      "ISO-033",
+      "ISO-B033"
+    ]
+  },
+  "ISO.R34": {
+    "id": "ISO.R34",
+    "title": "Multi-radix Vertical-to-Horizontal Haar isometry",
+    "source": "ISO",
+    "anchor": "r34",
+    "designation": "Theorem 34",
+    "review": "imported",
+    "declared": [
+      "ISO.R19",
+      "ISO.R29",
+      "ISO.R32",
+      "ISO.R33"
+    ],
+    "start_byte": 251848,
+    "end_byte_exclusive": 255609,
+    "fragment_sha256": "eb588bdd21ace65e20259dd9f1253ba8c40902104bd0de642883f667bb2528b0",
+    "section_assets": [
+      "ISO-034",
+      "ISO-B034"
+    ]
+  },
+  "ISO.R35": {
+    "id": "ISO.R35",
+    "title": "An explicit universally covering ACV-type system for any coprime selection",
+    "source": "ISO",
+    "anchor": "r35",
+    "designation": "Theorem 35",
+    "review": "imported",
+    "declared": [
+      "ISO.R31",
+      "ISO.R32",
+      "ISO.R33",
+      "ISO.R34"
+    ],
+    "start_byte": 255609,
+    "end_byte_exclusive": 262006,
+    "fragment_sha256": "e2730f5d36e4e4f27edbe98635c8bda978025f4c7be501495bb05b14cbe6ec4e",
+    "section_assets": [
+      "ISO-035",
+      "ISO-B035"
+    ]
+  },
+  "ISO.R36": {
+    "id": "ISO.R36",
+    "title": "Joint Haar regeneration for any finite coprime radix family",
+    "source": "ISO",
+    "anchor": "r36",
+    "designation": "Theorem 36",
+    "review": "imported",
+    "declared": [
+      "ISO.R26",
+      "ISO.R32",
+      "ISO.R33",
+      "ISO.R34",
+      "ISO.R35"
+    ],
+    "start_byte": 262006,
+    "end_byte_exclusive": 266647,
+    "fragment_sha256": "f15bc44ae2dd4a186545a779842acf43aaf63d1599d64637996a0d4452e53756",
+    "section_assets": [
+      "ISO-036",
+      "ISO-B036"
+    ]
+  },
+  "ISO.R37": {
+    "id": "ISO.R37",
+    "title": "The Primorial equilibrium space and its infinite limit",
+    "source": "ISO",
+    "anchor": "r37",
+    "designation": "Theorem 37",
+    "review": "imported",
+    "declared": [
+      "ISO.R30",
+      "ISO.R32",
+      "ISO.R33",
+      "ISO.R34",
+      "ISO.R35",
+      "ISO.R36"
+    ],
+    "start_byte": 266917,
+    "end_byte_exclusive": 273220,
+    "fragment_sha256": "0e79f048c4ca565fd87456fd2a5e9b02b6c9eb52b8038e207e5c9ce1a91ef8dd",
+    "section_assets": [
+      "ISO-037",
+      "ISO-B037"
+    ]
+  },
+  "ISO.R38": {
+    "id": "ISO.R38",
+    "title": "Scale-free Primorial boundary law: optimum in every coprime direction",
+    "source": "ISO",
+    "anchor": "r38",
+    "designation": "Theorem 38",
+    "review": "imported",
+    "declared": [
+      "ISO.R19",
+      "ISO.R34",
+      "ISO.R37"
+    ],
+    "start_byte": 273220,
+    "end_byte_exclusive": 284017,
+    "fragment_sha256": "5cb56f7fa2c352c4f1407f1952bbe4cd16bbf2b7d499150bbc8dc066477220b2",
+    "section_assets": [
+      "ISO-038",
+      "ISO-B038"
+    ]
+  },
+  "ISO.R39": {
+    "id": "ISO.R39",
+    "title": "Admissible projections, slices and conditional discrepancy",
+    "source": "ISO",
+    "anchor": "r39",
+    "designation": "Theorem 39",
+    "review": "imported",
+    "declared": [
+      "ISO.R30",
+      "ISO.R37",
+      "ISO.R38"
+    ],
+    "start_byte": 284017,
+    "end_byte_exclusive": 288347,
+    "fragment_sha256": "7ce33ab049978c26b671485ba3c36ee351166f89183a94ffc5b2a34b5b5228b2",
+    "section_assets": [
+      "ISO-039",
+      "ISO-B039"
+    ]
+  },
+  "ISO.R40": {
+    "id": "ISO.R40",
+    "title": "Taboo menus: exact Primorial density and the spectral correlation formula",
+    "source": "ISO",
+    "anchor": "r40",
+    "designation": "Theorem 40",
+    "review": "imported",
+    "declared": [
+      "ISO.R37",
+      "ISO.R38",
+      "ISO.R39"
+    ],
+    "start_byte": 288347,
+    "end_byte_exclusive": 293372,
+    "fragment_sha256": "13e91afefeadda8d01b504319aa8f4164705738cd35438496e3492501d9dfec8",
+    "section_assets": [
+      "ISO-040",
+      "ISO-B040"
+    ]
+  },
+  "ISO.R41": {
+    "id": "ISO.R41",
+    "title": "Exact Primorial experiment: p=13, all 30,030 translated windows",
+    "source": "ISO",
+    "anchor": "r41",
+    "designation": "Executed exact census 41",
+    "review": "imported",
+    "declared": [
+      "ISO.R40"
+    ],
+    "start_byte": 293372,
+    "end_byte_exclusive": 299533,
+    "fragment_sha256": "e18377a636961d75712943d4a0217f178f25bdaabd4f018ab2006b7b425911bb",
+    "section_assets": [
+      "ISO-041",
+      "ISO-B041"
+    ]
+  },
+  "ISO.R42": {
+    "id": "ISO.R42",
+    "title": "The polynomial-window obstruction: local Haar does not force all taboo counts",
+    "source": "ISO",
+    "anchor": "r42",
+    "designation": "Asymptotic corollary (classical inputs) 42",
+    "review": "imported",
+    "declared": [
+      "ISO.R38",
+      "ISO.R40",
+      "ISO.R41"
+    ],
+    "start_byte": 299533,
+    "end_byte_exclusive": 305616,
+    "fragment_sha256": "0bd4a6a99c6a0237a3b8cfca7163b882b5339b8b81f56306053aa2709c08a178",
+    "section_assets": [
+      "ISO-042",
+      "ISO-B042"
+    ]
+  },
+  "ISO.R43": {
+    "id": "ISO.R43",
+    "title": "The Primorial isotropy theorem: precise multiscale interpretation",
+    "source": "ISO",
+    "anchor": "r43",
+    "designation": "Theorem 43",
+    "review": "imported",
+    "declared": [
+      "ISO.R19",
+      "ISO.R26",
+      "ISO.R30",
+      "ISO.R33",
+      "ISO.R34",
+      "ISO.R35",
+      "ISO.R36",
+      "ISO.R37",
+      "ISO.R38",
+      "ISO.R39",
+      "ISO.R40",
+      "ISO.R41",
+      "ISO.R42"
+    ],
+    "start_byte": 305616,
+    "end_byte_exclusive": 310915,
+    "fragment_sha256": "ada4b3d118523b5d804e13af825a3ff74f76a3ad23f97503e34ee1db47d1e952",
+    "section_assets": [
+      "ISO-043",
+      "ISO-B043"
+    ]
+  },
+  "GEN.P01": {
+    "id": "GEN.P01",
+    "title": "The scale-free Primorial boundary law",
+    "source": "GEN",
+    "anchor": "P01",
+    "designation": "Theorem P01",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 12465,
+    "end_byte_exclusive": 16067,
+    "fragment_sha256": "2b404f91a5484e2cde6e8d2ab0cc0b77c2e50eb2afe1e3b02268cdc690f9d205",
+    "section_assets": [
+      "GEN-001",
+      "GEN-B001"
+    ]
+  },
+  "GEN.P02": {
+    "id": "GEN.P02",
+    "title": "Multiscale isotropy and the resolution hierarchy",
+    "source": "GEN",
+    "anchor": "P02",
+    "designation": "Theorem P02",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 16067,
+    "end_byte_exclusive": 18983,
+    "fragment_sha256": "c42f3f0f8b886b88cdf83d8c04ec5788245ec620a30009fa3bccdb2e3e5c6f89",
+    "section_assets": [
+      "GEN-002",
+      "GEN-B002"
+    ]
+  },
+  "GEN.P03": {
+    "id": "GEN.P03",
+    "title": "The coprime radix trees and the Primorial space",
+    "source": "GEN",
+    "anchor": "P03",
+    "designation": "Theorem P03",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 18983,
+    "end_byte_exclusive": 22215,
+    "fragment_sha256": "2a0301e6250c4b8a145a6b89261e8363a26e51845d9682c3fc325634e40ec1bb",
+    "section_assets": [
+      "GEN-003",
+      "GEN-B003"
+    ]
+  },
+  "GEN.P04": {
+    "id": "GEN.P04",
+    "title": "Scalar-product projections and additive directional Haar",
+    "source": "GEN",
+    "anchor": "P04",
+    "designation": "Theorem P04",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 22215,
+    "end_byte_exclusive": 28522,
+    "fragment_sha256": "4326912b08576692c3ea9a7eb0b9a400a5aba2e370c0c117cb9f78555efe45df",
+    "section_assets": [
+      "GEN-004",
+      "GEN-B004"
+    ]
+  },
+  "GEN.P05": {
+    "id": "GEN.P05",
+    "title": "Arithmetic slicing and conditioning stability",
+    "source": "GEN",
+    "anchor": "P05",
+    "designation": "Theorem P05",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 28522,
+    "end_byte_exclusive": 31464,
+    "fragment_sha256": "ca11cfe72c9459b82ad9308a6ff9088fd18e135b150e943e6fa80416554eb087",
+    "section_assets": [
+      "GEN-005",
+      "GEN-B005"
+    ]
+  },
+  "GEN.P06": {
+    "id": "GEN.P06",
+    "title": "Fourier isotropy and the infinite profinite limit",
+    "source": "GEN",
+    "anchor": "P06",
+    "designation": "Theorem P06",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 31464,
+    "end_byte_exclusive": 34665,
+    "fragment_sha256": "95dc9178071851b5ff2c614f59f91d31a85653862e6bd0371e1af4d353e5dccb",
+    "section_assets": [
+      "GEN-006",
+      "GEN-B006"
+    ]
+  },
+  "GEN.P07": {
+    "id": "GEN.P07",
+    "title": "Taboo spectra: exact equilibrium and uniform finite error",
+    "source": "GEN",
+    "anchor": "P07",
+    "designation": "Theorem P07",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 34665,
+    "end_byte_exclusive": 37862,
+    "fragment_sha256": "50bd1856ddc522021cd56aabf12c3430f76e23270b6f91cf3c4683cff9583359",
+    "section_assets": [
+      "GEN-007",
+      "GEN-B007"
+    ]
+  },
+  "GEN.P08": {
+    "id": "GEN.P08",
+    "title": "Exact taboo autocorrelation and translated-window variance",
+    "source": "GEN",
+    "anchor": "P08",
+    "designation": "Theorem P08",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 37862,
+    "end_byte_exclusive": 40799,
+    "fragment_sha256": "7645235be36e2f4cf3b8d1d5178da17bf2fa3d1c76b417c5a6427526c77a396f",
+    "section_assets": [
+      "GEN-008",
+      "GEN-B008"
+    ]
+  },
+  "GEN.P09": {
+    "id": "GEN.P09",
+    "title": "The p=13 spectral laboratory",
+    "source": "GEN",
+    "anchor": "P09",
+    "designation": "Finite certificate P09",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 40799,
+    "end_byte_exclusive": 44918,
+    "fragment_sha256": "de59fc6ad201d98090f8d7cac2d98eb9b60988eff00d2ea55e92b44304467ded",
+    "section_assets": [
+      "GEN-009",
+      "GEN-B009"
+    ]
+  },
+  "GEN.P10": {
+    "id": "GEN.P10",
+    "title": "The polynomial-window obstruction and the p-to-p² law",
+    "source": "GEN",
+    "anchor": "P10",
+    "designation": "Asymptotic corollary (classical prerequisites) P10",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 44918,
+    "end_byte_exclusive": 48032,
+    "fragment_sha256": "1740751a668ecf99cc8eca07a6b1c5a13edf12c5c3c9949320793a843267042d",
+    "section_assets": [
+      "GEN-010",
+      "GEN-B010"
+    ]
+  },
+  "GEN.P11": {
+    "id": "GEN.P11",
+    "title": "The multidimensional affine Baker correspondence",
+    "source": "GEN",
+    "anchor": "P11",
+    "designation": "Theorem P11",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 48146,
+    "end_byte_exclusive": 51361,
+    "fragment_sha256": "96d505dd6f8384ad32dfb9e0aee5a55a5328c1cf6fad8edc369e74e2b6856726",
+    "section_assets": [
+      "GEN-011",
+      "GEN-B011"
+    ]
+  },
+  "GEN.P12": {
+    "id": "GEN.P12",
+    "title": "Universal multidimensional V-clock",
+    "source": "GEN",
+    "anchor": "P12",
+    "designation": "Theorem P12",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 51361,
+    "end_byte_exclusive": 54389,
+    "fragment_sha256": "a13d4e3c1a748383e2a3acc7d6f3daf1ab6d7348eb93b65a2bc148a1629950c0",
+    "section_assets": [
+      "GEN-012",
+      "GEN-B012"
+    ]
+  },
+  "GEN.P13": {
+    "id": "GEN.P13",
+    "title": "Multi-radix Vertical-to-Horizontal Haar transfer",
+    "source": "GEN",
+    "anchor": "P13",
+    "designation": "Theorem P13",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 54389,
+    "end_byte_exclusive": 57260,
+    "fragment_sha256": "7685b49ed839df708b572c9584e232959931261a7ae37e61dc190dc220446135",
+    "section_assets": [
+      "GEN-013",
+      "GEN-B013"
+    ]
+  },
+  "GEN.P14": {
+    "id": "GEN.P14",
+    "title": "Generalized ACV construction with universal root-1 coverage",
+    "source": "GEN",
+    "anchor": "P14",
+    "designation": "Theorem P14",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 57260,
+    "end_byte_exclusive": 60597,
+    "fragment_sha256": "17943cd59d7e32b2dadcce52fa0919c611fa59a50c8118672d3c38d3a766d2fd",
+    "section_assets": [
+      "GEN-014",
+      "GEN-B014"
+    ]
+  },
+  "GEN.P15": {
+    "id": "GEN.P15",
+    "title": "Baker regeneration and joint product Haar",
+    "source": "GEN",
+    "anchor": "P15",
+    "designation": "Theorem P15",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 60597,
+    "end_byte_exclusive": 63905,
+    "fragment_sha256": "c9d61c825840da0f82a66974b6a3207830b97a5b7bc92a08474a4385467ec7bb",
+    "section_assets": [
+      "GEN-015",
+      "GEN-B015"
+    ]
+  },
+  "GEN.P16": {
+    "id": "GEN.P16",
+    "title": "The ACV pointed Cantor correspondence space",
+    "source": "GEN",
+    "anchor": "P16",
+    "designation": "Theorem P16",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 64027,
+    "end_byte_exclusive": 67271,
+    "fragment_sha256": "c0fe04cdcb01dce66d72b260eaa77b30c4961bc646fad3477f8dd9836df91bec",
+    "section_assets": [
+      "GEN-016",
+      "GEN-B016"
+    ]
+  },
+  "GEN.P17": {
+    "id": "GEN.P17",
+    "title": "Asymmetric universality of root 1",
+    "source": "GEN",
+    "anchor": "P17",
+    "designation": "Conditional theorem P17",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 67271,
+    "end_byte_exclusive": 70162,
+    "fragment_sha256": "4d0339a0c6f7c342331d394398384021854a7380b08cf100c31518ef31ef03a8",
+    "section_assets": [
+      "GEN-017",
+      "GEN-B017"
+    ]
+  },
+  "GEN.P18": {
+    "id": "GEN.P18",
+    "title": "The master affine composition and precision law",
+    "source": "GEN",
+    "anchor": "P18",
+    "designation": "Theorem P18",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 70162,
+    "end_byte_exclusive": 72904,
+    "fragment_sha256": "6189a3aa9e9c17cf3f742c9fef61befbdec39423da28bb942dbedfe0513f634c",
+    "section_assets": [
+      "GEN-018",
+      "GEN-B018"
+    ]
+  },
+  "GEN.P19": {
+    "id": "GEN.P19",
+    "title": "Universal simultaneous binary–ternary phase steering",
+    "source": "GEN",
+    "anchor": "P19",
+    "designation": "Theorem P19",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 72904,
+    "end_byte_exclusive": 76073,
+    "fragment_sha256": "3e19f696ea45711c36726ffc9dbd964a35e734fc4220765c8af8d8c347ae2e35",
+    "section_assets": [
+      "GEN-019",
+      "GEN-B019"
+    ]
+  },
+  "GEN.P20": {
+    "id": "GEN.P20",
+    "title": "Exact forward sampling and exponential surplus-precision protection",
+    "source": "GEN",
+    "anchor": "P20",
+    "designation": "Theorem P20",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 76073,
+    "end_byte_exclusive": 79173,
+    "fragment_sha256": "667673a44daffd0d206415e93ac0603e0be10dc32b0e90bd4a7beb10b6ee5bdd",
+    "section_assets": [
+      "GEN-020",
+      "GEN-B020"
+    ]
+  },
+  "GEN.P21": {
+    "id": "GEN.P21",
+    "title": "The inverse Baker dynamics: stationary law and ergodicity",
+    "source": "GEN",
+    "anchor": "P21",
+    "designation": "Theorem P21",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 79173,
+    "end_byte_exclusive": 83312,
+    "fragment_sha256": "5d758788e3d25e71676353337e1dca32c202b4677c66458a25e5f4f4e8f6ede9",
+    "section_assets": [
+      "GEN-021",
+      "GEN-B021"
+    ]
+  },
+  "GEN.P22": {
+    "id": "GEN.P22",
+    "title": "Irreversible erasure of initial ternary differences",
+    "source": "GEN",
+    "anchor": "P22",
+    "designation": "Theorem P22",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 83312,
+    "end_byte_exclusive": 86344,
+    "fragment_sha256": "65b7c0fd04b45693e72699c69dad8d94111cf4d2b820353502d015c14f82ae61",
+    "section_assets": [
+      "GEN-022",
+      "GEN-B022"
+    ]
+  },
+  "GEN.P23": {
+    "id": "GEN.P23",
+    "title": "Hereditary Haar contrast and accumulated balanced capacity",
+    "source": "GEN",
+    "anchor": "P23",
+    "designation": "Theorem P23",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 86476,
+    "end_byte_exclusive": 89768,
+    "fragment_sha256": "6a6e81bdd7e3186fd2168d61261ea6871e6b4a760c43b44a5aff35a02e7a0af2",
+    "section_assets": [
+      "GEN-023",
+      "GEN-B023"
+    ]
+  },
+  "GEN.P24": {
+    "id": "GEN.P24",
+    "title": "Sedimentation protects normalized mixing: sharp bound",
+    "source": "GEN",
+    "anchor": "P24",
+    "designation": "Theorem P24",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 89768,
+    "end_byte_exclusive": 92934,
+    "fragment_sha256": "f12a4246d23f89b417fd7dedd6bb67c0767e266c1e0a50b7abb1d21354b0312b",
+    "section_assets": [
+      "GEN-024",
+      "GEN-B024"
+    ]
+  },
+  "GEN.P25": {
+    "id": "GEN.P25",
+    "title": "The Pascal lattice deformation and exact sandwich",
+    "source": "GEN",
+    "anchor": "P25",
+    "designation": "Theorem P25",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 92934,
+    "end_byte_exclusive": 96215,
+    "fragment_sha256": "b68bc6c85e2beac60fb83901fc9a26c642a27cdfd142b1cc82f221ff5216d417",
+    "section_assets": [
+      "GEN-025",
+      "GEN-B025"
+    ]
+  },
+  "GEN.P26": {
+    "id": "GEN.P26",
+    "title": "Terminal-rail cancellation and exact physical height",
+    "source": "GEN",
+    "anchor": "P26",
+    "designation": "Theorem P26",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 96215,
+    "end_byte_exclusive": 100861,
+    "fragment_sha256": "4e842814818dd3c98fe67c3ca960196403bed80f409da7a13c868632ee4c0044",
+    "section_assets": [
+      "GEN-026",
+      "GEN-B026"
+    ]
+  },
+  "GEN.P27": {
+    "id": "GEN.P27",
+    "title": "The universal polynomial mixing radius for Pascal polytopes",
+    "source": "GEN",
+    "anchor": "P27",
+    "designation": "Theorem P27",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 100861,
+    "end_byte_exclusive": 104748,
+    "fragment_sha256": "b36fafc9af44e0af5dec24ed89091408c2bc7ee8c898c917fdac325d39940c11",
+    "section_assets": [
+      "GEN-027",
+      "GEN-B027"
+    ]
+  },
+  "GEN.P28": {
+    "id": "GEN.P28",
+    "title": "Coprime numerical slices of ACV fibres",
+    "source": "GEN",
+    "anchor": "P28",
+    "designation": "Theorem P28",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 104748,
+    "end_byte_exclusive": 107981,
+    "fragment_sha256": "51a7f3aceeaefc865f1a2f19574c8abe858fb3e46ceaf6a29ad57c2db9cb42f9",
+    "section_assets": [
+      "GEN-028",
+      "GEN-B028"
+    ]
+  },
+  "GEN.P29": {
+    "id": "GEN.P29",
+    "title": "Additive packets and the cooperation of symmetries",
+    "source": "GEN",
+    "anchor": "P29",
+    "designation": "Theorem P29",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 107981,
+    "end_byte_exclusive": 111105,
+    "fragment_sha256": "6d15f76707d55c686a44a03d0ac489c103741534dbfa1a54ea22a90dc022fc6c",
+    "section_assets": [
+      "GEN-029",
+      "GEN-B029"
+    ]
+  },
+  "GEN.P30": {
+    "id": "GEN.P30",
+    "title": "Inherited fertility and the budget generating operator",
+    "source": "GEN",
+    "anchor": "P30",
+    "designation": "Theorem P30",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 111105,
+    "end_byte_exclusive": 114458,
+    "fragment_sha256": "473cc74afab4470ebc0cb466ee5c98bbf5117de5ef4c15ac0378835d2870b66a",
+    "section_assets": [
+      "GEN-030",
+      "GEN-B030"
+    ]
+  },
+  "GEN.P31": {
+    "id": "GEN.P31",
+    "title": "Higher-order cancellation and its weighted boundary",
+    "source": "GEN",
+    "anchor": "P31",
+    "designation": "Theorem P31",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 114458,
+    "end_byte_exclusive": 118097,
+    "fragment_sha256": "9932197907fb3600174c67dfa6ef404e6ed41f81201723136bf78de5a1d500cc",
+    "section_assets": [
+      "GEN-031",
+      "GEN-B031"
+    ]
+  },
+  "GEN.P32": {
+    "id": "GEN.P32",
+    "title": "A precise obstruction to unrestricted no-demixing",
+    "source": "GEN",
+    "anchor": "P32",
+    "designation": "Theorem P32",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 118097,
+    "end_byte_exclusive": 121267,
+    "fragment_sha256": "24a6300699c84e90cc2f1763516d1dc9135d37936a443932daaa1f0f9ae66f6a",
+    "section_assets": [
+      "GEN-032",
+      "GEN-B032"
+    ]
+  },
+  "VX.L01": {
+    "id": "VX.L01",
+    "title": "Uniqueness of reduced addresses",
+    "source": "VX",
+    "anchor": "iteration",
+    "designation": "Lemma 1",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 15142,
+    "end_byte_exclusive": 16243,
+    "fragment_sha256": "8362cb8705410686b7527b74c7a046d1e0cea3817542dae01a496604e6513f34",
+    "section_assets": [
+      "VX-001"
+    ]
+  },
+  "VX.L02": {
+    "id": "VX.L02",
+    "title": "The pure-word depth law",
+    "source": "VX",
+    "anchor": "root",
+    "designation": "Lemma 2",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 16315,
+    "end_byte_exclusive": 27675,
+    "fragment_sha256": "d5d57ecd1706f5d9c06309565eca9d32a8eecdad7567997c540c2a8013fbb98f",
+    "section_assets": [
+      "VX-002",
+      "VX-003"
+    ]
+  },
+  "VX.L03": {
+    "id": "VX.L03",
+    "title": "Exact cardinality equanimity of the pure comb",
+    "source": "VX",
+    "anchor": "root",
+    "designation": "Lemma 3",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 27675,
+    "end_byte_exclusive": 30159,
+    "fragment_sha256": "ff8af6e1ec93266a6e5aaeb5d59c4b1666a219cd8f20dbb628bfc00020c6657a",
+    "section_assets": [
+      "VX-002",
+      "VX-003"
+    ]
+  },
+  "VX.L04": {
+    "id": "VX.L04",
+    "title": "V is a complete ternary clock",
+    "source": "VX",
+    "anchor": "permutations",
+    "designation": "Lemma 4",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 30247,
+    "end_byte_exclusive": 31475,
+    "fragment_sha256": "013991efd366ad0400a207bccb32f5fd0f480c0eb30dd2bafd84b5b8dbf0fcac",
+    "section_assets": [
+      "VX-004"
+    ]
+  },
+  "VX.L05": {
+    "id": "VX.L05",
+    "title": "The daughter permutation and its orientation",
+    "source": "VX",
+    "anchor": "permutations",
+    "designation": "Lemma 5",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 31475,
+    "end_byte_exclusive": 37607,
+    "fragment_sha256": "f452c05c7f30912507c438fd4909d802789c6d7b0b7fb5f0f0bbd5f5a45c8b0d",
+    "section_assets": [
+      "VX-004"
+    ]
+  },
+  "VX.L06": {
+    "id": "VX.L06",
+    "title": "All other roots are rotated copies",
+    "source": "VX",
+    "anchor": "permutations",
+    "designation": "Lemma 6",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 37607,
+    "end_byte_exclusive": 38588,
+    "fragment_sha256": "adee7d05ba7eab602f358c4e49d50b232b3f83698fec4dbb23261b818c71a730",
+    "section_assets": [
+      "VX-004"
+    ]
+  },
+  "VX.C01": {
+    "id": "VX.C01",
+    "title": "Pulling an extremal word",
+    "source": "VX",
+    "anchor": "permutations",
+    "designation": "Corollary",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 38588,
+    "end_byte_exclusive": 39787,
+    "fragment_sha256": "cc6357403100c7a0f8db55708bfa7a6c29c3feefb92f893e7df4dc0ce7f1fdfb",
+    "section_assets": [
+      "VX-004"
+    ]
+  },
+  "VX.L07": {
+    "id": "VX.L07",
+    "title": "Exact mass of any pure-word layer",
+    "source": "VX",
+    "anchor": "first",
+    "designation": "Lemma 7",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 39852,
+    "end_byte_exclusive": 41314,
+    "fragment_sha256": "17c172302a808486806b646088e8f1e65a6defff40486a4aff9748aad1774978",
+    "section_assets": []
+  },
+  "VX.L08": {
+    "id": "VX.L08",
+    "title": "Affine composition",
+    "source": "VX",
+    "anchor": "kernel",
+    "designation": "Lemma 8",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 44063,
+    "end_byte_exclusive": 44873,
+    "fragment_sha256": "06167d767fa751bbb052f8069e4d9ea749a0bf3c61913266aed6b70811c17258",
+    "section_assets": []
+  },
+  "VX.L09": {
+    "id": "VX.L09",
+    "title": "Finite phase cells for any fixed run pattern",
+    "source": "VX",
+    "anchor": "kernel",
+    "designation": "Lemma 9",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 44873,
+    "end_byte_exclusive": 46569,
+    "fragment_sha256": "f0b0540c5a238aa9e902e92df61a10b641ce5c120002ccabd2d8d5fbf5a32305",
+    "section_assets": []
+  },
+  "VX.T01": {
+    "id": "VX.T01",
+    "title": "Exact n-dimensional Hurwitz kernel",
+    "source": "VX",
+    "anchor": "kernel",
+    "designation": "Theorem",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 46569,
+    "end_byte_exclusive": 48627,
+    "fragment_sha256": "27479707feb7ba28d6fcb6435d9bf1ef36f307b544e36d3ddea6165b7dc2d871",
+    "section_assets": []
+  },
+  "VX.L10": {
+    "id": "VX.L10",
+    "title": "The V-renewal operator",
+    "source": "VX",
+    "anchor": "discrepancy",
+    "designation": "Lemma 10",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 49919,
+    "end_byte_exclusive": 50781,
+    "fragment_sha256": "e6adfcb94bf94ed5c161487c53835db2cc2612019ef5d93a8a09af72841b7c38",
+    "section_assets": []
+  },
+  "VX.T02": {
+    "id": "VX.T02",
+    "title": "The exact VX(k) histogram",
+    "source": "VX",
+    "anchor": "discrepancy",
+    "designation": "Theorem",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 50781,
+    "end_byte_exclusive": 51851,
+    "fragment_sha256": "fd303a30b851af465476cb7cb4f3230e59fac4e6689ab1e31164b6a89ca14e2d",
+    "section_assets": []
+  },
+  "VX.L11": {
+    "id": "VX.L11",
+    "title": "Convergence at every finite renewal order",
+    "source": "VX",
+    "anchor": "precision",
+    "designation": "Lemma 11",
+    "review": "imported",
+    "declared": [],
+    "start_byte": 53993,
+    "end_byte_exclusive": 54851,
+    "fragment_sha256": "7c794231367b10eba5ffd5842fdd955de9ec642ddcd4c825ab3b830bbfdb81c6",
+    "section_assets": []
+  }
+}

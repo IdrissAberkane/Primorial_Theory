@@ -1,0 +1,256 @@
+"""Exact arithmetic certificate for the 11 December Pascal–Muhammad harvest.
+Python 3 standard library only. All Hurwitz intervals use integers.
+"""
+from collections import Counter
+from functools import lru_cache
+from math import isqrt, comb
+from fractions import Fraction
+import json
+from pathlib import Path
+
+@lru_cache(None)
+def F(k,v,a,r=3):
+    if v<0: return Counter()
+    if k==0: return Counter({(0,a%3**r):1})
+    a%=3**(k+r)
+    out=Counter()
+    def add(src,e):
+        for (j,b),n in src.items():out[j+e,b]+=n
+    if a%3==0:add(F(k-1,v,2*a//3,r),1)
+    elif a%3==1:add(F(k-1,v,(4*a-1)//3,r),2)
+    if v:add(F(k,v-1,(4*a-1)%(3**(k+r)),r),2)
+    return out
+
+def P(k,v,r=3):
+    if k==0:return Counter({(0,1%3**r):1})
+    if v==0:return Counter()
+    return Counter({(e+2,b):n for (e,b),n in F(k,v-1,3,r).items()})
+
+def endpoint_spectrum(k,v):
+    # Use integer ceiling bound 4^v (4/3)^k, choose modulus larger.
+    B=4**v*4**k//3**k
+    r=0
+    while 3**r<=B:r+=1
+    p=P(k,v,r)
+    assert all(1<=b<=2**e//3**k and n==1 for (e,b),n in p.items())
+    return [(e,2*b-1) for (e,b),n in sorted(p.items())]
+
+def affine(word):
+    M,b,q=1,0,1
+    for X in word:
+        if X=='V':M,b=4*M,4*b+q
+        else:
+            a=2 if X=='A' else 4
+            M,b,q=a*M,a*b-q,3*q
+    return M,b,q
+
+def apply(x,word):
+    for X in word:
+        if X=='V':x=4*x+1
+        elif X=='A':assert x%3==2;x=(2*x-1)//3
+        elif X=='C':assert x%3==1;x=(4*x-1)//3
+        assert x>0 and x%2==1
+    return x
+
+def parent(x):
+    if x%4==3:return (3*x+1)//2,'A'
+    if x%8==1:return (3*x+1)//4,'C'
+    return (x-1)//4,'V'
+
+def path(x):
+    w=[];seen=set()
+    while x!=1:
+        assert x not in seen;seen.add(x)
+        x,l=parent(x);w.append(l)
+    return ''.join(reversed(w))
+
+def check_phase():
+    cap=[]
+    for v in range(9):
+        k=0
+        while P(k+1,v):k+=1
+        out=endpoint_spectrum(k,v)
+        assert len(out)==1
+        e,x=out[0]
+        cap.append(dict(v=v,k=k,e=e,x=x))
+    assert [a['k'] for a in cap]==[0,1,5,9,12,21,31,34,40]
+    assert P(38,8)==Counter({(65,16):1})
+    assert P(39,8)==Counter({(67,21):1})
+    assert P(40,8)==Counter({(68,14):1})
+    assert not P(41,8) and not P(35,7)
+    assert P(5,4,4)[14,41]==1
+    rows=[[k,*[sum(P(k,v).values()) for v in (6,7,8)]] for k in range(34,42)]
+    paths={str(x):path(x) for x in (27,31,81,121,3845)}
+    assert len(paths['27'])==48 and paths['27'].count('V')==8
+    assert paths['31'].count('V')==8 and paths['81']=='VAVVAAAVC'
+    maxdepth=0;hard=[]
+    for x in range(1,2049,2):
+        w=path(x);maxdepth=max(maxdepth,len(w)-w.count('V'))
+    # Two independent finite methods for capacities.
+    limits=[(0,1)]*9;counts=[[0]*42 for _ in range(9)];nodes=0
+    def visit(u,k,v,e):
+        nonlocal nodes
+        nodes+=1
+        if k>=41:return
+        if u%3==0:
+            y=2*u//3
+            for b in range(v,9):counts[b][k+1]+=1
+            visit(y,k+1,v,e+1)
+        elif u%3==1 and u!=1:
+            y=(4*u-1)//3
+            for b in range(v,9):counts[b][k+1]+=1
+            visit(y,k+1,v,e+2)
+        if v<8:visit(4*u-1,k,v+1,e+2)
+    visit(1,0,0,0)
+    for v in range(9):
+        for k in range(1,42):assert counts[v][k]==sum(P(k,v).values())
+    return dict(capacity=cap,phase_counts=rows,paths=paths,forward_nodes=nodes,phase_cache=F.cache_info().currsize,verified_saturation_below=2049,max_X_depth_below_2049=maxdepth)
+
+TILINGS=[(7,2,6,['CVC','VAVA']), (31,4,10,['CAVCVA','VAACCV','CVVCAA']), (133,5,13,['CVVACCC','VACAVCVA','VAVAACCV','VACVVCAA']), (3845,8,20,['ACVCVCCCCVA','ACVVACCCCCV','ACVCVCVAVCAA','ACVCVVAVCAAC','ACVVACCVAVCA','AVACAVCCCVAV','ACVVACVAVVAAA','AVACAVCCVAVC','ACVVAVAVCAAVA','AVAVAACCCCVV','AVACAVCVAVVAA'])]
+
+def check_geometry():
+    for x,k,e,ws in TILINGS:
+        ys=[apply(x,w) for w in ws]
+        assert ys==list(range(ys[0],ys[0]+2*len(ws),2))
+        for w in ws:
+            M,b,q=affine(w);assert (M,q)==(2**e,3**k)
+            assert (M*x+b)%q==0
+    diags=[]
+    for t in range(1,28):
+        x=(4**(t+1)-1)//3
+        row=[x%3]
+        for k in range(3):
+            if x%3==0:break
+            x=apply(x,'A' if x%3==2 else 'C');row.append(x%3)
+        diags.append(row+[-1]*(4-len(row)))
+    assert [sum(a[k]>=0 for a in diags) for k in range(4)]==[27,18,12,8]
+    # Fibonacci lower-envelope coefficients, independent combinatorial count.
+    fib=[0,1]
+    for j in range(1,62):fib.append(fib[-1]+fib[-2])
+    for B in range(61):
+        count=sum(2**(j+1)*comb((B-2*j)//3+j,j) for j in range(B//2+1))
+        assert count==4*fib[B]+2*(-1)**B
+    # 27 chain of full pincer depths (r=0,epsilon=1 is just V).
+    rs=[4,5,2,4,0,4,3,2,1,5,2];es=[1,1,0,0,1,0,0,0,0,0,0]
+    u=385;steps=[];k=e=0
+    for r,eps in zip(rs,es):
+        z=4*u-1;m=z//3**r
+        assert z==3**r*m and m%3
+        up=2**(r-1+eps)*m
+        k+=r;e+=r+1+eps
+        steps.append(dict(u=u,r=r,epsilon=eps,core=m,out=up,k=k,e=e));u=up
+    assert (u,k,e)==(14,32,46)
+    # Pure C rail from 81 and the exact staircase.
+    assert apply(1,'VAVVAAAVC')==81
+    assert apply(81,'VCCC')==769
+    assert apply(121,'CAAAA')==31 and apply(121,'VAAAAA')==63
+    return dict(diagonals=diags,pincers=steps,tilings=[dict(root=x,k=k,e=e,words=ws,outputs=[apply(x,w) for w in ws]) for x,k,e,ws in TILINGS])
+
+# Fixed-point interval arithmetic: all values scaled by S.
+S=10**24
+S8=S**8
+def ceil(n,d):return (n+d-1)//d
+def floor8(n):return isqrt(isqrt(isqrt(n)))
+def power_bounds(n,d,p=9):
+    # (n/d)^(p/8); exact rational bracket.
+    l=floor8((S8*n**p)//d**p)
+    assert l**8*d**p<=S8*n**p<(l+1)**8*d**p
+    return l,l+1
+
+def bounds(Z,p=9):return power_bounds(1,Z,p)
+
+
+def check_hurwitz():
+    q=729;K=32;cap=12
+    rl,rh=bounds(4);al,ah=power_bounds(3,2);cl,ch=power_bounds(3,4)
+    l=[0]*q;h=[0]*q;count=0;covered=set()
+    def add(Z):
+        nonlocal count
+        i=((Z-1)//3)%q;a,b=bounds(Z);l[i]+=a;h[i]+=b;count+=1
+        while Z<=3*2049+1:
+            covered.add((Z-1)//3);Z*=4
+    def dfs(Z,prev,k,v):
+        if k>=K:return
+        U=Z
+        for t in range(cap-v+1):
+            if U!=4 and U%9!=1:
+                X=2 if U%9==7 else 1
+                if t or X!=prev:
+                    P=U;b=2 if X==2 else 4
+                    while P%9==(7 if X==2 else 4):
+                        P=b*(P-1)//3;add(P);dfs(P,X,k+1,v+t)
+            U*=4
+    add(4);dfs(4,0,0,0)
+    assert count==290037
+    L=next(x for x in range(1,2050,2) if x not in covered)
+    assert L==667
+    fl,fh=power_bounds(3*L+1,3*L)
+    def conv(l,h,q,forward):
+        if forward:p=[(4*i+1)%q for i in range(q)]
+        else:
+            p=[0]*q
+            for i in range(q):p[(4*i+1)%q]=i
+        a=[0]*q;b=[2*max(h)]*q
+        for _ in range(64):
+            a=[v+rl*a[p[i]]//S for i,v in enumerate(l)]
+            b=[v+ceil(rh*b[p[i]],S) for i,v in enumerate(h)]
+        return a,b
+    Rlo,Rhi=conv(l,h,q,False);Hlo=[];Hhi=[]
+    for i in range(q):
+        x=i if i%2 else i+q;Z=3*x+1;step=6*q;l=h=0
+        for j in range(1000):
+            a,b=bounds(Z);l+=a;h+=b;Z+=step
+        a,b=bounds(Z,1);_,c=bounds(Z)
+        Hlo.append(l+8*a//step);Hhi.append(h+ceil(8*b,step)+c)
+    Dlo=[max(0,a-b) for a,b in zip(Hlo,Rhi)];Dhi=[a-b for a,b in zip(Hhi,Rlo)]
+    assert min(Dhi)>=0
+    Ulo=sum(Dlo);Uhi=sum(Dhi);kl=[S];kh=[S];f=S;res=[]
+    for j in range(1,7):
+        q0=3**(j-1);q1=q0*3;a,b=conv(kl,kh,q0,True)
+        kl=[0 if x%3==0 else (al*a[((2*x-1)//3)%q0] if x%3==2 else cl*a[((4*x-1)//3)%q0])//S for x in range(q1)]
+        kh=[0 if x%3==0 else ceil(ah*b[((2*x-1)//3)%q0] if x%3==2 else ch*b[((4*x-1)//3)%q0],S) for x in range(q1)]
+        f=ceil(f*fh,S);u=sum(ceil(v*kh[i%q1],S) for i,v in enumerate(Dhi));ub=ceil(u*f,S)
+        assert ub<Ulo
+        res.append(dict(j=j,upper=ub/S,ratio=ceil(ub*S,Ulo)/S))
+    # Tighter independent ambient ABC zeta brackets (integral tails).
+    H3=[]
+    for Z0 in (16,10,4):
+        a=b=0;Z=Z0
+        for j in range(10000):
+            l,h=bounds(Z);a+=l;b+=h;Z+=18
+        l,h=bounds(Z,1);_,top=bounds(Z)
+        H3.append((a+4*l//9,b+ceil(4*h,9)+top))
+    # For exact bounds: get reached ABC from mod 729 intervals.
+    S3=[sum(Rlo[i] for i in range(q) if i%3==r) for r in (2,0,1)]
+    S3hi=[sum(Rhi[i] for i in range(q) if i%3==r) for r in (2,0,1)]
+    Hlo3=sum(x[0] for x in H3);Hhi3=sum(x[1] for x in H3);Wlo=sum(S3)
+    # Use Fraction so the final discrepancy bounds are certified rational inequalities.
+    HF=[(Fraction(a,S),Fraction(b,S)) for a,b in H3];R=[Fraction(a,S) for a in S3]
+    HL=sum(a for a,b in HF);HH=sum(b for a,b in HF);WW=sum(R)
+    rhoL,rhoH=Fraction(rl,S),Fraction(rh,S);aL,aH=Fraction(al,S),Fraction(ah,S);cL,cH=Fraction(cl,S),Fraction(ch,S)
+    tau_hi=1-rhoL-aL*HF[0][0]/HH-cL*HF[2][0]/HH
+    Dbound=tau_hi*(HH-WW)/WW
+    assert Dbound<Fraction(17206,10**6)
+    # Initial positive coordinate intervals using only positivity.
+    intervals=[]
+    for i in range(3):
+        low=R[i]/(R[i]+sum(HF[j][1] for j in range(3) if j!=i))
+        high=HF[i][1]/(HF[i][1]+WW-R[i]);pL=HF[i][0]/HH;pH=HF[i][1]/HL
+        intervals.append([low,high,pL,pH])
+    # Improve C upper by V-closure and reproduction equilibrium.
+    _,ff=power_bounds(6148,6147);Fmin=(1-rhoH)/Fraction(ff,S)
+    lam=(aH-Fmin)/(Fmin+rhoL*(Fmin-cH))
+    assert Fmin>cH
+    UAcap=HF[0][1]-R[0];Bcap=lam*UAcap
+    # set C deficit >= rhoL*B; the resulting fraction increases in A,B.
+    assert (1+rhoL)*HF[2][0]-rhoL*HH>0
+    c_upper=(HF[2][1]-rhoL*Bcap)/(HL-UAcap-(1+rhoL)*Bcap)
+    intervals[2][1]=min(intervals[2][1],c_upper)
+    delta=max(max(pH-lo,hi-pL) for lo,hi,pL,pH in intervals)
+    assert delta<Fraction(7,100)
+    return dict(count=count,smallest_not_in_subseries=L,subseries_ABC=[[a/S,b/S] for a,b in zip(S3,S3hi)],H_ABC=[[a/S,b/S] for a,b in H3],reached_lower=Wlo/S,reached_upper=sum(S3hi)/S,outstanding_lower=Ulo/S,outstanding_upper=Uhi/S,block=res,signed_limit_upper=float(Dbound),hist_limit_upper=float(delta),hist_intervals=[[float(v) for v in row] for row in intervals])
+
+if __name__=='__main__':
+    results=dict(phase=check_phase(),geometry=check_geometry(),hurwitz=check_hurwitz())
+    Path(__file__).with_name('results.json').write_text(json.dumps(results,indent=2))
+    print(json.dumps(results,indent=2))

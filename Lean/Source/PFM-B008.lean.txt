@@ -1,0 +1,5 @@
+open ACVHarvest
+
+example : Nat.choose 47 8 = 314457495 := by native_decide
+example : Nat.choose 39 0 + Nat.choose 40 1 + Nat.choose 41 2 =
+    Nat.choose 42 2 := by native_decide

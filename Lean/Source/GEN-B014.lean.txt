@@ -1,0 +1,4 @@
+def den (j : Nat) : Nat := if j < 8 then 3 else if j < 15 then 5 else 1
+def par (y : Nat) : Nat := (den (y%16)*y+15)/16
+example (y : Nat) (h : 2 ≤ y) : par y < y := by
+  unfold par den; split <;> try split <;> omega

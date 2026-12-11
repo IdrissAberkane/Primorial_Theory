@@ -1,0 +1,4 @@
+example (a b c : ℚ) (h1 : a=1/2+c/4) (h2 : b=1/4+a/4) (h3 : c=b/4) : a=11/21 ∧ b=8/21 ∧ c=2/21 := by
+  constructor
+  · linarith
+  · constructor <;> linarith

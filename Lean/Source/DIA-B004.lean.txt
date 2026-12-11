@@ -1,0 +1,8 @@
+theorem V_iter_Z (x : ℤ) (t : ℕ) : Z ((V^[t]) x) = 4^t * Z x := by
+  induction t with
+  | zero => simp [Z]
+  | succ t ih => sorry
+
+theorem V_cycle_inj (x : ℤ) (r : ℕ) :
+    Function.Injective (fun t : Fin (3^r) => ((V^[t.val]) x) % (3:ℤ)^r) := by
+  sorry -- LTE followed by cancellation of ternary units

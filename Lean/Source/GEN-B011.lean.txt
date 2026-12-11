@@ -1,0 +1,2 @@
+example (a b c d x : ℚ) (hb : b ≠ 0) (hd : d ≠ 0) :
+    (c*((a*x)/b))/d = (c*a*x)/(b*d) := by field_simp; ring

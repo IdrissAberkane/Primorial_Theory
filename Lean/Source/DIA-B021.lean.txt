@@ -1,0 +1,8 @@
+-- Define reachedPrefix x k n using legal words of X-depth ≤ k and
+-- endpoints < 2^n. Establish a finite V-budget from the Z inequality.
+-- Then prove: packet count ≤ C*n^k, population ≥ c*n^(k+1).
+-- For fixed k, every residue discrepancy is bounded by packet count.
+theorem divide_poly_bound (N J n C c : ℝ) (hn : 0<n) (hc : 0<c)
+    (k : ℕ) (hN : c*n^(k+1) ≤ N) (hJ : J ≤ C*n^k) (hC : 0≤C) :
+    J/N ≤ C/(c*n) := by
+  sorry -- positivity and division of the two polynomial bounds

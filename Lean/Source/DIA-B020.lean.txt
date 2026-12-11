@@ -1,0 +1,7 @@
+-- Let P be a finite equal-length family with constant eCount and xCount.
+-- On each fixed leastWait slice the base X map loses exactly one digit.
+-- Apply exchange_isometry_mod with stride 3^(r−1) and 9 indices.
+theorem amplification_size (m r : ℕ) :
+    9*(m*3^r) = (3*m)*3^(r+1) := by ring
+-- The complete Lean formalization must combine this identity with
+-- the residue-lift bijections and address injectivity.

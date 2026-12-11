@@ -1,0 +1,1 @@
+example (D B : ℚ) (hD : D ≠ 0) (hB : B ≠ 0) : (1/D)*(D/B)=1/B := by field_simp

@@ -1,0 +1,1 @@
+example (a b L U : ℚ) (ha : L ≤ a) (hb : L ≤ b) (ha2 : a ≤ U) (hb2 : b ≤ U) : 2*L ≤ a+b ∧ a+b ≤ 2*U := by constructor <;> linarith

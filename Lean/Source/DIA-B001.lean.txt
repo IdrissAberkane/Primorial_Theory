@@ -1,0 +1,45 @@
+import Mathlib
+
+namespace ACVDiagonals
+inductive Letter where | A | C | V deriving DecidableEq, Repr
+open Letter
+abbrev Word := List Letter
+
+def b : Letter → ℤ | .A => 2 | .C => 4 | .V => 4
+def xCount (w : Word) : ℕ := (w.filter (· != .V)).length
+def eCount (w : Word) : ℕ := (w.map (fun l => if l = .A then 1 else 2)).sum
+def aCount (w : Word) : ℕ := w.count .A
+def A (x : ℤ) := (2*x-1)/3
+def C (x : ℤ) := (4*x-1)/3
+def V (x : ℤ) := 4*x+1
+def S (x : ℤ) := 2*x+1
+def G (x : ℤ) := 2*x-1
+def Z (x : ℤ) := 3*x+1
+def oddPos (x : ℤ) : Prop := 0 < x ∧ Odd x
+def step : Letter → ℤ → ℤ | .A => A | .C => C | .V => V
+def allowed : Letter → ℤ → Prop
+  | .A, x => x % 3 = 2 | .C, x => x % 3 = 1 | .V, _ => True
+def legal : Word → ℤ → Prop
+  | [], _ => True
+  | l::w, x => allowed l x ∧ legal w (step l x)
+def eval (w : Word) (x : ℤ) := w.foldl (fun y l => step l y) x
+def evalQ (w : Word) (x : ℚ) : ℚ := w.foldl
+  (fun y l => if l = .V then 4*y+1 else ((b l : ℚ)*y-1)/3) x
+def vs (n : ℕ) : Word := List.replicate n .V
+def pureX (w : Word) : Prop := ∀ l ∈ w, l ≠ .V
+def wt (s : ℝ) (x : ℤ) : ℝ := Real.rpow (3*(x:ℝ)+1) (-s)
+def refWt (s : ℝ) (w : Word) : ℝ :=
+  Real.rpow ((2:ℝ)^eCount w / (3:ℝ)^xCount w) (-s)
+def parent (y : ℤ) : ℤ :=
+  if y % 8 = 5 then (y-1)/4 else if y % 8 = 1 then (3*y+1)/4 else (3*y+1)/2
+def pureStep : ℤ → Option ℤ := fun y =>
+  if y % 3 = 1 then some (C y) else if y % 3 = 2 then some (A y) else none
+def pull : ℕ → ℤ → Option ℤ
+  | 0, y => some y
+  | d+1, y => (pureStep y).bind (pull d)
+def diag (d r : ℕ) (x : ℤ := 1) : List ℤ :=
+  (List.range (3^(d+r))).filterMap (fun t =>
+    (pull d ((V^[t]) x)).map (fun y => y % (3:ℤ)^r))
+-- For valuation lemmas use multiplicity of the prime 3 on nonzero
+-- integers; extend to ℚ by v₃(num)-v₃(den).
+end ACVDiagonals

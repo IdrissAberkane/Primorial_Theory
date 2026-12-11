@@ -1,0 +1,2 @@
+example (l u a : ℝ) (h : l≤u) (ha : 0≤a) : a*l≤a*u := by gcongr
+example : 3^(4-2) = (9:ℕ) := by norm_num

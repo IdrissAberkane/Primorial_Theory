@@ -1,0 +1,2 @@
+example (a b e : ℚ) (h : 0 < b) (hab : b ≤ a) (he : 0 ≤ e) : e/a ≤ e/b := by
+  apply div_le_div_of_nonneg_left he h hab

@@ -1,0 +1,28 @@
+open scoped BigOperators
+-- Finite cube functions; Real.rpow is used for positive physical bases.
+def cubeWeight (s z : ℝ) {m : ℕ} (δ : Fin m → ℝ)
+    (J : Fin m → Bool) : ℝ :=
+  Real.rpow (switchSum z δ J) (-s)
+
+def cubePhase (ξ : ℂ) {m : ℕ} (σ : Fin m → ℕ)
+    (J : Fin m → Bool) : ℂ :=
+  ∏ i : Fin m, if J i then ξ^(σ i) else 1
+
+theorem physical_cube_numerator {m : ℕ} (s z : ℝ) (δ : Fin m → ℝ)
+    (ξ : ℂ) (σ : Fin m → ℕ) (hs : 0<s) (hz : 0<z)
+    (hδ : ∀ i, 0≤δ i) (hξ : ξ^3=1 ∧ ξ≠1)
+    (hσ : ∀ i, σ i=1 ∨ σ i=2) :
+    ‖∑ J : Fin m → Bool,
+        (cubeWeight s z δ J : ℂ) * cubePhase ξ σ J‖
+      ≤ Real.rpow z (-s) := by
+  sorry -- positive-base Gamma/Laplace identity; commute finite sum
+        -- and integral, factor the Boolean sum, apply norm_integral_le
+        -- and ‖1 + ξ^σ * u‖² = 1-u+u² ≤ 1 for u∈[0,1]
+
+theorem physical_cube_denominator {m : ℕ} (s z : ℝ) (δ : Fin m → ℝ)
+    (hs : 0<s) (hz : 0<z) (hδ : ∀ i, 0≤δ i) :
+    (2:ℝ)^m * Real.rpow (z+(∑ i, δ i)/2) (-s)
+      ≤ ∑ J : Fin m → Bool, cubeWeight s z δ J := by
+  sorry -- convexity of x↦x^(−s) on positive reals; finite Jensen;
+        -- each coordinate occurs in half of all Boolean vectors
+-- Divide these two estimates (positive denominator), using rpow laws.

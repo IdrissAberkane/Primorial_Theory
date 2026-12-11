@@ -1,0 +1,10 @@
+result	uses	scope
+ARC.S07.03	ARC.S07.04	The proposed pointwise angular rate needs the full analytic estimate. Overshoot alone does not give the rate.
+ARC.S08.01	ARC.S07.04	The proposed spin-prefix rate needs uniform truncated sums and a common full-row denominator. Full-row centrality alone does not give it.
+ARC.S08.05	ARC.S08.01	The horizontal spin bound uses differences of prefixes. The vertical complete-cycle bound is independent.
+ARC.S08.05	ARC.S07.04	The angular version also needs sector-uniform discrepancy on arbitrary prime bands. The signed-spin estimate alone is insufficient.
+ARC.S08.06	ARC.S08.01	The size bound for the horizontal primitive uses prefix control. The finite discrete curl identity is independent.
+ARC.S08.07	ARC.S07.03	The divisor-cube rate uses the pointwise angular bound at each divisor with an explicit convention for empty spectra.
+ARC.S08.08	ARC.S08.01	The summary invokes prefix confinement.
+ARC.S08.08	ARC.S08.07	The summary invokes the conditional cube estimate.
+ARC.S09.06	ARC.S07.03	Pointwise angular balance would yield a full-row spin estimate. The separate complete-block expectation needs no CCT input.

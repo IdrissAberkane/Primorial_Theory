@@ -1,0 +1,7 @@
+open ACVHarvest
+
+example (x : ℚ) : A (V x) = Sg (C x) := by unfold A V Sg C; ring
+example (x : ℚ) : A (Sg x) = Sg (A x) := by unfold A Sg; ring
+example : word 85 "CA" = some 75 := by native_decide
+example : word 341 "AA" = some 151 := by native_decide
+example : word 151 "C" = some 201 := by native_decide

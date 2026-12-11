@@ -1,0 +1,7 @@
+-- Use a word with t V's before X and T−t after it.
+theorem one_exchange_Z (z : ℤ) (l : Letter) (t T : ℕ)
+    (hl : l ≠ .V) (ht : t≤T) (hw : legal (vs t++[l]++vs (T-t)) z) :
+    3*Z (eval (vs t++[l]++vs (T-t)) z) =
+      b l*((4:ℤ)^T*Z z-(4:ℤ)^(T-t)) := by
+  sorry -- exact affine calculation
+-- Divide, take positive real powers, and use 4^(−t) ≤ 1.

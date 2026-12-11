@@ -1,0 +1,3 @@
+example (a b c x y z : ℕ) (ha : a≤x) (hb : b≤y) (hc : c≤z) :
+  min a (min b c) ≤ min x (min y z) := by omega
+example : min 2 (min 2 2) = min 3 (min 2 3) := by decide

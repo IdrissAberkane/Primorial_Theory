@@ -1,0 +1,1 @@
+example : (2+5*10+6*200 : Nat) = 1252 := by norm_num

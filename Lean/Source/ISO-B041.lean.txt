@@ -1,0 +1,3 @@
+def pass13 (n : ℕ) : Bool := [2,3,5,7,11,13].all (fun p => n%p != 0)
+example : ((Finset.range 30030).filter (fun n => pass13 n)).card = 5760 := by native_decide
+example : ((Finset.Icc 14 169).filter (fun n => pass13 n)).card = 33 := by native_decide

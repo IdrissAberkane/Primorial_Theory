@@ -1,0 +1,1 @@
+example (a b c d x : ℚ) : c*(a*x-b)-d = c*a*x-(c*b+d) := by ring

@@ -1,0 +1,6 @@
+theorem weighted_binomial (h : ℕ) (m a c : ℝ) :
+    ∑ j ∈ Finset.range (h+1), (Nat.choose h j : ℝ)*m*a^j*c^(h-j)
+      = m*(a+c)^h := by
+  sorry -- factor m and use add_pow
+-- For the residue sum, replace each fixed pattern by its one legal
+-- launch at that residue using nested_extension_count (L11).

@@ -1,0 +1,13 @@
+def exchange (w : Word) (T j : ℕ) : Word :=
+  vs (j*3^xCount w) ++ w ++ vs (T-j*3^xCount w)
+theorem exchange_legal (hw : legal w x) (hj : j*3^xCount w ≤ T) :
+    legal (exchange w T j) x ∧
+    xCount (exchange w T j) = xCount w ∧
+    eCount (exchange w T j) = eCount w+2*T := by
+  sorry
+
+theorem exchange_isometry_mod (hw : legal w x) (hd : 0 < xCount w)
+    (hi : i*3^xCount w ≤ T) (hj : j*3^xCount w ≤ T) (r : ℕ) :
+    (Int.ModEq ((3:ℤ)^r) (eval (exchange w T i) x) (eval (exchange w T j) x)) ↔
+    i % 3^r = j % 3^r := by
+  sorry -- affine Z-coordinate and LTE

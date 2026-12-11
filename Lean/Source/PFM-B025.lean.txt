@@ -1,0 +1,6 @@
+open ACVHarvest
+
+-- The exact equilibrium rearrangement, with no division by a possible zero.
+example (a c rho H W HA HC WA WC E : ℚ)
+    (h : (1-rho)*(H-W) = a*(HA-WA)+c*(HC-WC)+E) :
+    a*WA+c*WC = a*HA+c*HC+E-(1-rho)*(H-W) := by linarith

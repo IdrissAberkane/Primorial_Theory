@@ -1,0 +1,3 @@
+example (x : ℚ) : (2*(4*x+1)-1)/3 = 2*((4*x-1)/3)+1 := by ring
+example (x : ℚ) : (64*x+11)/9-(64*x-7)/9 = 2 := by ring
+example (x d d' : ℚ) : (4*((2*x-d)/3)-d')/3 = (8*x-(4*d+3*d'))/9 := by ring
