@@ -170,3 +170,5 @@ The [session record](../Sessions/007.md) lists complementary calculations. The i
 | [Backwards](Backwards.md) | 23 | Common paths, moments, period induction under kernel hypotheses and the stationary vector at nine |
 
 [Session 008](../Sessions/008.md) lists complementary checks. The analytic and measure arguments, the full identification of the inverse kernel, the spectrum and asymptotic results are written proofs. Each claim has partial formal coverage.
+
+[PhaseMatrix](PhaseMatrix.md) verifies six statements about directed phase shifts in CH04.PROP006. They include the equivalence between equal difference matrices and a common rotation modulo 27.

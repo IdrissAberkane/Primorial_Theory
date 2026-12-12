@@ -126,6 +126,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH07.LEM005](Chapters/CH07.md) | Permanent erasure on a shared inverse path | proved | CH07.LEM003, CH07.LEM001 | partial |
 | [CH07.THM007](Chapters/CH07.md) | Exact periodic contraction of inverse distributions | proved | CH07.LEM005, CH07.LEM002 | partial |
 | [CH07.COR004](Chapters/CH07.md) | Mixing at finite precision and on the full product | proved | CH07.LEM005, CH07.THM007, CH07.THM005 | partial |
+| [CH04.PROP006](Chapters/CH04.md) | The matrix of directed phase differences | proved | CH01.LEM005, CH04.EX002 | partial |
 
 ## Approved objectives
 
@@ -136,7 +137,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH01](Chapters/CH01.md) | hereditary Primorial fractal theorem | — | 13 |
 | [CH02](Chapters/CH02.md) | Primorial symmetry algebra | CH01 | 13 |
 | [CH03](Chapters/CH03.md) | relative arithmetic dimensionality and complexity-inversion theorem | CH01, CH02 | 14 |
-| [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 23 |
+| [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 24 |
 | [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 16 |
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 19 |

@@ -1,6 +1,8 @@
 # Primorial Theory · Current state
 
-**Checkpoint 008 · 12 December 2026 · Opening Book III**
+**Checkpoint 008.1 · 12 December 2026 · Relative V phases**
+
+[Session 008.1](Sessions/008.1.md) adds CH04.PROP006 at local tag session-008.1. The matrix of directed shifts captures the labelled phases up to a common turn. Figure 4.18 displays all three ternary levels.
 
 [Session 008](Sessions/008.md) adds [CH07 · The universal hereditary Baker correspondence](Chapters/CH07.md) at local tag `chapter-07`. The chapter adds 19 results, 52 direct dependencies, eleven figures and seven Lean units. All Chapter 4 follow-ups below are preserved.
 
@@ -22,9 +24,9 @@
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
 | [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md) and [CH07](Chapters/CH07.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 118 manuscript results. Session 008 adds 19 proofs. |
-| [Proof audit](PROOF_AUDIT.md) | 118 written proofs with partial formal coverage, including two worked examples. The first 99 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 1,103 checked theorems in 54 units, 41 certificates and 81 reproducible chapter figures. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 119 manuscript results. Session 008.1 adds one proposition. |
+| [Proof audit](PROOF_AUDIT.md) | 119 written proofs with partial formal coverage, including two worked examples. The first 118 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 1,109 checked theorems in 55 units, 42 certificates and 82 reproducible chapter figures. |
 
 **Chapter 7 scope.** Equations (4)–(7) retain prefix legality across carriers and (12)–(13) count legal schedules. Equations (15)–(19) optimize the initial V wait for the stated suffix family. Finite phase coverage alone need not imply numerical reach, as shown by CH07.COR003. Equations (21)–(30) specify the branch weighting, actual mass and common-start hypothesis for the finite window. Equations (31)–(38) apply to the inverse under independent carrier Haar, with the full-cycle condition for exact periodic contraction.
 

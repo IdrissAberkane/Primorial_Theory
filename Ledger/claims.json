@@ -3507,5 +3507,32 @@
     ],
     "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.COR004",
     "supersedes": null
+  },
+  {
+    "id": "CH04.PROP006",
+    "title": "The matrix of directed phase differences",
+    "hypotheses": "Nonempty labelled V rays at fixed ternary precision. Common rotation, with a distinguished reference when absolute phases are needed.",
+    "status": "proved",
+    "sources": [
+      "VX.L04",
+      "VX.L05",
+      "VX.L06"
+    ],
+    "uses": [
+      "CH01.LEM005",
+      "CH04.EX002"
+    ],
+    "figures": [
+      "Figures/Original/CH04-18.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseMatrix.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_matrix.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008.1 · 12 December 2026 · CH04.PROP006",
+    "supersedes": null
   }
 ]
