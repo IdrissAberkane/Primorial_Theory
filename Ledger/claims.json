@@ -777,5 +777,441 @@
     ],
     "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.PROP002",
     "supersedes": null
+  },
+  {
+    "id": "CH03.LEM001",
+    "title": "Integer domains of arbitrary affine words",
+    "hypotheses": "Positive affine multipliers and denominators, signed integer offsets. Test each prefix for exact division.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.02",
+      "ARC.S10.01",
+      "ARC.S11.03",
+      "GEN.P18",
+      "DIA.L02"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.THM004"
+    ],
+    "figures": [
+      "Figures/Original/CH03-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Atlas.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch03_atlas.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH03.THM001",
+    "title": "Simultaneous constraints in the Diophantine atlas",
+    "hypotheses": "Nonempty finite family in a common integer coordinate. Distinguish free inputs, one common input and fixed roots.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.03",
+      "ARC.S11.05",
+      "ARC.S11.06",
+      "GEN.P03",
+      "ISO.R15"
+    ],
+    "uses": [
+      "CH03.LEM001",
+      "CH01.LEM001",
+      "CH02.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH03-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Atlas.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch03_atlas.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH03.PROP001",
+    "title": "Radix addresses and the cost of a change of alphabet",
+    "hypotheses": "Fixed radix at least two with leading zeros removed, or a prescribed finite mixed schedule including padding.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.01",
+      "ARC.S11.03",
+      "ARC.S11.04",
+      "ISO.R31"
+    ],
+    "uses": [
+      "CH03.LEM001",
+      "CH03.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH03-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Runs.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch03_addresses.py",
+      "Certificates/ch03_clocks.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH03.LEM002",
+    "title": "The two edges of the SG Pascal triangle",
+    "hypotheses": "All positive odd integers. Reduced SG from 1. Count maximal constant runs.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.01",
+      "ARC.S11.04",
+      "DIA.L03",
+      "VX.L02"
+    ],
+    "uses": [
+      "CH03.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH03-01.svg",
+      "Figures/Original/CH03-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Runs.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch03_addresses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH03.THM002",
+    "title": "The ACV parent and the exact first-hit count",
+    "hypotheses": "Positive odd integers, root 1, deletion of its C loop. The first-hit formula is for nonempty reduced paths.",
+    "status": "proved",
+    "sources": [
+      "DIA.L01",
+      "DIA.L02",
+      "PFM.L13",
+      "PFM.L23",
+      "GEN.P17",
+      "VX.L01",
+      "ISO.R16"
+    ],
+    "uses": [
+      "CH03.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH03-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Address.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch03_addresses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH03.COR001",
+    "title": "The rooted Gödel code and the joint binary suffix",
+    "hypotheses": "Nonempty ACV word legal and reduced from 1, in the positive u coordinate. Lifts start at 1 modulo the full ternary modulus.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.05",
+      "ARC.S11.03",
+      "DIA.L04",
+      "DIA.L36",
+      "PFM.L05",
+      "PFM.L23",
+      "ISO.R15",
+      "GEN.P18"
+    ],
+    "uses": [
+      "CH03.LEM001",
+      "CH03.LEM002",
+      "CH03.THM002",
+      "CH01.THM004",
+      "CH01.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH03-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Witnesses.lean",
+      "Lean/Checked/Address.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch03_addresses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH03.PROP002",
+    "title": "The exact addresses of 31 and 27",
+    "hypotheses": "Reduced addresses for the odd targets 31 and 27. Coefficients and offsets expressed in u.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.02",
+      "DIA.L22",
+      "PFM.L06",
+      "PFM.L14",
+      "PFM.L15"
+    ],
+    "uses": [
+      "CH03.LEM001",
+      "CH03.THM001",
+      "CH03.LEM002",
+      "CH03.THM002",
+      "CH03.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH03-01.svg",
+      "Figures/Original/CH03-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Witnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch03_addresses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH03.PROP003",
+    "title": "The eight-V section closes exactly",
+    "hypotheses": "Entire reduced root-1 section with at most eight V letters. Each exact row contains every possible ending.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.02",
+      "PFM.L06",
+      "PFM.L07",
+      "VX.L01"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH03.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH03-05.svg",
+      "Figures/Original/CH03-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Section.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch03_atlas.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH03.LEM003",
+    "title": "Forced tails and the Mersenne ancestor",
+    "hypotheses": "Maximal terminal powers for reached x greater than one. The Mersenne bridge is legal without a root assumption.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.01",
+      "ARC.S11.02",
+      "DIA.L21",
+      "DIA.L22",
+      "ISO.R13",
+      "PFM.L13",
+      "VX.L02"
+    ],
+    "uses": [
+      "CH03.LEM002",
+      "CH03.THM002",
+      "CH03.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH03-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Address.lean",
+      "Lean/Checked/Clocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch03_addresses.py",
+      "Certificates/ch03_clocks.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH03.THM003",
+    "title": "Opposite changes on the same pair of reached points",
+    "hypotheses": "Positive r. Compare two endpoints on one reduced path. Separately minimize over the full suffix cylinder.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.04",
+      "ARC.S11.01",
+      "DIA.L03",
+      "DIA.L21",
+      "PFM.L20",
+      "VX.L02",
+      "VX.L03"
+    ],
+    "uses": [
+      "CH03.LEM002",
+      "CH03.THM002",
+      "CH03.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH03-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Clocks.lean",
+      "Lean/Checked/Runs.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch03_clocks.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH03.LEM004",
+    "title": "A bounded cost for continuing indefinitely",
+    "hypotheses": "Positive odd input greater than one, prime to three. Every selected block ends at a unit. The table uses x modulo 81, the choice x modulo 243.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.02",
+      "ARC.S11.04",
+      "PFM.L05",
+      "PFM.L22",
+      "GEN.P18"
+    ],
+    "uses": [
+      "CH03.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH03-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Potential.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch03_blocks.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH03.THM004",
+    "title": "Relative arithmetic dimensionality and complexity inversion",
+    "hypotheses": "Common reduced root-1 targets. SG counts runs. ACV counts X plus one off the root.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.00",
+      "ARC.S11.01",
+      "ARC.S11.02",
+      "ARC.S11.04",
+      "ARC.S11.06",
+      "GEN.P17"
+    ],
+    "uses": [
+      "CH03.LEM002",
+      "CH03.THM002",
+      "CH03.PROP002",
+      "CH03.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH03-01.svg",
+      "Figures/Original/CH03-08.svg",
+      "Figures/Original/CH03-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Runs.lean",
+      "Lean/Checked/Address.lean",
+      "Lean/Checked/Witnesses.lean",
+      "Lean/Checked/Potential.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch03_addresses.py",
+      "Certificates/ch03_blocks.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH03.THM005",
+    "title": "Reciprocal inversions in two fixed radix charts",
+    "hypotheses": "Two fixed radix charts, h at least four. The finite distribution counts padded suffixes over one full exponent period.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.04",
+      "ARC.S11.03",
+      "ARC.S11.04",
+      "DIA.L21",
+      "ISO.R31"
+    ],
+    "uses": [
+      "CH03.PROP001",
+      "CH03.LEM003",
+      "CH03.THM003",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH03-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Clocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch03_clocks.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH03.PROP004",
+    "title": "An independent nine-step cost bound",
+    "hypotheses": "Odd 3-units above 1. Each block contains one X and up to two trailing V actions, ends at a unit and has exponent at most six.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.02",
+      "ARC.S11.04",
+      "DIA.L02",
+      "GEN.P18"
+    ],
+    "uses": [
+      "CH03.LEM002",
+      "CH03.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH03-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Address.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch03_blocks.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.PROP004",
+    "supersedes": null
   }
 ]

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt3-3-title pt3-3-desc">
+<title id="pt3-3-title">One run or a switch at every gap</title>
+<desc id="pt3-3-desc">The first seven rows of the binomial triangle, with the two edges marked. At length four the counts are one, three, three, one.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK I</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 03      ·      FIG. 3.3</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One run or a switch at every gap</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each cell counts reduced SG addresses of length m and dimension d. The first letter is S.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="43" y="164" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">LENGTH</text>
+<text x="73" y="199" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="318.0" y="175" width="64" height="36" rx="5" fill="#E1ECFB"/>
+<text x="350.0" y="199" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="73" y="243" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="283.0" y="219" width="64" height="36" rx="5" fill="#DBF0E9"/>
+<text x="315.0" y="243" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="353.0" y="219" width="64" height="36" rx="5" fill="#FCE5D5"/>
+<text x="385.0" y="243" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="73" y="287" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="248.0" y="263" width="64" height="36" rx="5" fill="#DBF0E9"/>
+<text x="280.0" y="287" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="318.0" y="263" width="64" height="36" rx="5" fill="#E7ECEC"/>
+<text x="350.0" y="287" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="388.0" y="263" width="64" height="36" rx="5" fill="#FCE5D5"/>
+<text x="420.0" y="287" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="73" y="331" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="211.0" y="305" width="68" height="40" rx="6" fill="#102D47"/>
+<rect x="213.0" y="307" width="64" height="36" rx="5" fill="#DBF0E9"/>
+<text x="245.0" y="331" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="281.0" y="305" width="68" height="40" rx="6" fill="#102D47"/>
+<rect x="283.0" y="307" width="64" height="36" rx="5" fill="#E7ECEC"/>
+<text x="315.0" y="331" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="351.0" y="305" width="68" height="40" rx="6" fill="#102D47"/>
+<rect x="353.0" y="307" width="64" height="36" rx="5" fill="#E7ECEC"/>
+<text x="385.0" y="331" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="421.0" y="305" width="68" height="40" rx="6" fill="#102D47"/>
+<rect x="423.0" y="307" width="64" height="36" rx="5" fill="#FCE5D5"/>
+<text x="455.0" y="331" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="73" y="375" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="178.0" y="351" width="64" height="36" rx="5" fill="#DBF0E9"/>
+<text x="210.0" y="375" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="248.0" y="351" width="64" height="36" rx="5" fill="#E7ECEC"/>
+<text x="280.0" y="375" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="318.0" y="351" width="64" height="36" rx="5" fill="#E7ECEC"/>
+<text x="350.0" y="375" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="388.0" y="351" width="64" height="36" rx="5" fill="#E7ECEC"/>
+<text x="420.0" y="375" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="458.0" y="351" width="64" height="36" rx="5" fill="#FCE5D5"/>
+<text x="490.0" y="375" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="73" y="419" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="143.0" y="395" width="64" height="36" rx="5" fill="#DBF0E9"/>
+<text x="175.0" y="419" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="213.0" y="395" width="64" height="36" rx="5" fill="#E7ECEC"/>
+<text x="245.0" y="419" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="283.0" y="395" width="64" height="36" rx="5" fill="#E7ECEC"/>
+<text x="315.0" y="419" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="353.0" y="395" width="64" height="36" rx="5" fill="#E7ECEC"/>
+<text x="385.0" y="419" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="423.0" y="395" width="64" height="36" rx="5" fill="#E7ECEC"/>
+<text x="455.0" y="419" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="493.0" y="395" width="64" height="36" rx="5" fill="#FCE5D5"/>
+<text x="525.0" y="419" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="73" y="463" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="108.0" y="439" width="64" height="36" rx="5" fill="#DBF0E9"/>
+<text x="140.0" y="463" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="178.0" y="439" width="64" height="36" rx="5" fill="#E7ECEC"/>
+<text x="210.0" y="463" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="248.0" y="439" width="64" height="36" rx="5" fill="#E7ECEC"/>
+<text x="280.0" y="463" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="318.0" y="439" width="64" height="36" rx="5" fill="#E7ECEC"/>
+<text x="350.0" y="463" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">20</text>
+<rect x="388.0" y="439" width="64" height="36" rx="5" fill="#E7ECEC"/>
+<text x="420.0" y="463" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="458.0" y="439" width="64" height="36" rx="5" fill="#E7ECEC"/>
+<text x="490.0" y="463" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="528.0" y="439" width="64" height="36" rx="5" fill="#FCE5D5"/>
+<text x="560.0" y="463" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="614" y1="165" x2="614" y2="470" stroke="#CCD9DB" stroke-width="1"/>
+<text x="652" y="183" font-size="14" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="1">LENGTH FOUR</text>
+<text x="653" y="226" font-size="21" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">x = 31</text>
+<text x="783" y="226" font-size="18" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="2">SSSS</text>
+<rect x="653" y="239" width="209" height="42" rx="6" fill="#DBF0E9"/>
+<text x="678.0" y="267.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="731.0" y="267.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="784.0" y="267.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="837.0" y="267.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="655" y="309" font-size="18" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">d = 1</text>
+<text x="653" y="363" font-size="21" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">x = 21</text>
+<text x="783" y="363" font-size="18" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="2">SGSG</text>
+<rect x="653" y="376" width="50" height="42" rx="6" fill="#DBF0E9"/>
+<text x="678.0" y="404.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="706" y="376" width="50" height="42" rx="6" fill="#E1ECFB"/>
+<text x="731.0" y="404.0" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="759" y="376" width="50" height="42" rx="6" fill="#DBF0E9"/>
+<text x="784.0" y="404.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="812" y="376" width="50" height="42" rx="6" fill="#E1ECFB"/>
+<text x="837.0" y="404.0" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="655" y="446" font-size="18" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">d = 4</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">For m = 4 there are three gaps. Choosing exactly d − 1 of them fixes the entire word.</text>
+</g>
+</svg>

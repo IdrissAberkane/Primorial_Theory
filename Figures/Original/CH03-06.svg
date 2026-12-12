@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt3-6-title pt3-6-desc">
+<title id="pt3-6-title">How far can eight vertical actions take us?</title>
+<desc id="pt3-6-desc">At seven vertical actions the greatest X count is 34 at 4719. At eight the greatest count is 40 at 27. All nine maxima are attained uniquely.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK I</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 03      ·      FIG. 3.6</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How far can eight vertical actions take us?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Every row uses exactly v vertical actions. Bar length measures the greatest horizontal depth.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="54" y="164" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">v</text>
+<text x="124" y="164" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">MAXIMUM X COUNT</text>
+<text x="688" y="164" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">WINNER x</text>
+<text x="836" y="164" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">ROW SIZE</text>
+<text x="59" y="201" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="122" y1="195" x2="639" y2="195" stroke="#CCD9DB" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="122" y="187" width="0.0" height="16" rx="3" fill="#006E66"/>
+<text x="134.0" y="201" font-size="17" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">0</text>
+<text x="766" y="201" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">1</text>
+<text x="911" y="201" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1</text>
+<text x="59" y="235" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="122" y1="229" x2="639" y2="229" stroke="#CCD9DB" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="122" y="221" width="11.8" height="16" rx="3" fill="#006E66"/>
+<text x="145.8" y="235" font-size="17" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">1</text>
+<text x="766" y="235" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">3</text>
+<text x="911" y="235" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2</text>
+<text x="59" y="269" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="122" y1="263" x2="639" y2="263" stroke="#CCD9DB" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="122" y="255" width="59.0" height="16" rx="3" fill="#006E66"/>
+<text x="193.0" y="269" font-size="17" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">5</text>
+<text x="766" y="269" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">9</text>
+<text x="911" y="269" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">6</text>
+<text x="59" y="303" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="122" y1="297" x2="639" y2="297" stroke="#CCD9DB" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="122" y="289" width="106.2" height="16" rx="3" fill="#006E66"/>
+<text x="240.2" y="303" font-size="17" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">9</text>
+<text x="766" y="303" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">57</text>
+<text x="911" y="303" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">18</text>
+<text x="59" y="337" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="122" y1="331" x2="639" y2="331" stroke="#CCD9DB" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="122" y="323" width="141.60000000000002" height="16" rx="3" fill="#006E66"/>
+<text x="275.6" y="337" font-size="17" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">12</text>
+<text x="766" y="337" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">135</text>
+<text x="911" y="337" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">41</text>
+<text x="59" y="371" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="122" y1="365" x2="639" y2="365" stroke="#CCD9DB" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="122" y="357" width="247.8" height="16" rx="3" fill="#006E66"/>
+<text x="381.8" y="371" font-size="17" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">21</text>
+<text x="766" y="371" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">897</text>
+<text x="911" y="371" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">130</text>
+<text x="59" y="405" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<line x1="122" y1="399" x2="639" y2="399" stroke="#CCD9DB" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="122" y="391" width="365.8" height="16" rx="3" fill="#006E66"/>
+<text x="499.8" y="405" font-size="17" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">31</text>
+<text x="766" y="405" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">993</text>
+<text x="911" y="405" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">399</text>
+<text x="59" y="439" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<line x1="122" y1="433" x2="639" y2="433" stroke="#CCD9DB" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="122" y="425" width="401.20000000000005" height="16" rx="3" fill="#006E66"/>
+<text x="535.2" y="439" font-size="17" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">34</text>
+<text x="766" y="439" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">4,719</text>
+<text x="911" y="439" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1,186</text>
+<text x="59" y="473" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<line x1="122" y1="467" x2="639" y2="467" stroke="#CCD9DB" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="122" y="459" width="472.0" height="16" rx="3" fill="#A74024"/>
+<text x="606.0" y="473" font-size="17" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">40</text>
+<text x="766" y="473" font-size="17" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">27</text>
+<text x="911" y="473" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">3,591</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Only three points reach depth 38 or higher. They are 31 at 38, 41 at 39 and 27 at 40.</text>
+</g>
+</svg>

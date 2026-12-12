@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt3-11-title pt3-11-desc">
+<title id="pt3-11-title">The cost of nine horizontal moves</title>
+<desc id="pt3-11-desc">There are 39,366 starting classes. The mode is 18 with 7,780 starts. Exactly nine classes require the largest minimum of 23.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK I</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 03      ·      FIG. 3.11</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The cost of nine horizontal moves</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Every unit class modulo 59,049 contributes once at its minimum total exponent.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="95" y1="433.0" x2="953" y2="433.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="87" y="438.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0</text>
+<line x1="95" y1="373.0" x2="953" y2="373.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="87" y="378.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2,000</text>
+<line x1="95" y1="313.0" x2="953" y2="313.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="87" y="318.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">4,000</text>
+<line x1="95" y1="253.0" x2="953" y2="253.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="87" y="258.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">6,000</text>
+<line x1="95" y1="193.0" x2="953" y2="193.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="87" y="198.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">8,000</text>
+<rect x="111.0" y="432.94" width="34" height="0.06" rx="1" fill="#006E66"/>
+<circle cx="128.0" cy="432.94" r="2" fill="#006E66"/>
+<text x="128.0" y="424.94" font-size="14" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="128.0" y="457" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="167.6" y="432.46" width="34" height="0.54" rx="1" fill="#006E66"/>
+<circle cx="184.6" cy="432.46" r="2" fill="#006E66"/>
+<text x="184.6" y="424.46" font-size="14" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">18</text>
+<text x="184.6" y="457" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="224.2" y="430.57" width="34" height="2.4299999999999997" rx="1" fill="#006E66"/>
+<text x="241.2" y="422.57" font-size="14" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">81</text>
+<text x="241.2" y="457" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="280.8" y="424.69" width="34" height="8.31" rx="1" fill="#006E66"/>
+<text x="297.8" y="416.69" font-size="14" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">277</text>
+<text x="297.8" y="457" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="337.4" y="410.02" width="34" height="22.98" rx="1" fill="#006E66"/>
+<text x="354.4" y="402.02" font-size="14" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">766</text>
+<text x="354.4" y="457" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="394.0" y="379.6" width="34" height="53.4" rx="1" fill="#006E66"/>
+<text x="411.0" y="371.6" font-size="14" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">1,780</text>
+<text x="411.0" y="457" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">14</text>
+<rect x="450.6" y="328.33" width="34" height="104.67" rx="1" fill="#006E66"/>
+<text x="467.6" y="320.33" font-size="14" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">3,489</text>
+<text x="467.6" y="457" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="507.20000000000005" y="262.18" width="34" height="170.82" rx="1" fill="#006E66"/>
+<text x="524.2" y="254.18" font-size="14" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">5,694</text>
+<text x="524.2" y="457" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">16</text>
+<rect x="563.8" y="207.70000000000002" width="34" height="225.29999999999998" rx="1" fill="#006E66"/>
+<text x="580.8" y="199.70000000000002" font-size="14" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">7,510</text>
+<text x="580.8" y="457" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">17</text>
+<rect x="620.4000000000001" y="199.60000000000002" width="34" height="233.39999999999998" rx="1" fill="#006E66"/>
+<text x="637.4000000000001" y="191.60000000000002" font-size="14" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">7,780</text>
+<text x="637.4000000000001" y="457" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">18</text>
+<rect x="677.0" y="246.79000000000002" width="34" height="186.20999999999998" rx="1" fill="#006E66"/>
+<text x="694.0" y="238.79000000000002" font-size="14" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">6,207</text>
+<text x="694.0" y="457" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">19</text>
+<rect x="733.6" y="319.3" width="34" height="113.7" rx="1" fill="#006E66"/>
+<text x="750.6" y="311.3" font-size="14" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">3,790</text>
+<text x="750.6" y="457" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">20</text>
+<rect x="790.2" y="384.43" width="34" height="48.57" rx="1" fill="#006E66"/>
+<text x="807.2" y="376.43" font-size="14" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">1,619</text>
+<text x="807.2" y="457" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">21</text>
+<rect x="846.8000000000001" y="422.68" width="34" height="10.32" rx="1" fill="#006E66"/>
+<text x="863.8000000000001" y="414.68" font-size="14" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">344</text>
+<text x="863.8000000000001" y="457" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">22</text>
+<rect x="903.4" y="432.73" width="34" height="0.27" rx="1" fill="#A74024"/>
+<circle cx="920.4" cy="432.73" r="2" fill="#A74024"/>
+<text x="920.4" y="424.73" font-size="14" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">9</text>
+<text x="920.4" y="457" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">23</text>
+<text x="97" y="161" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">NUMBER OF STARTING CLASSES</text>
+<text x="520" y="483" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Total exponent</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Nine classes need 23. This still gives a growth factor below 512 for every group of nine moves.</text>
+</g>
+</svg>

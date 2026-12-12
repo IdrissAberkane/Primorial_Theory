@@ -34,6 +34,20 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH02.LEM004](Chapters/CH02.md) | Resolving a histogram by conductor and mirror parity | proved | CH02.THM001, CH02.THM002, CH01.LEM003 | partial |
 | [CH02.THM005](Chapters/CH02.md) | Exact equipartition among the even mirror parities | proved | CH02.LEM004, CH02.THM002, CH02.THM004, CH01.LEM003, CH01.THM002 | partial |
 | [CH02.PROP002](Chapters/CH02.md) | Prefix faces and the orientation of every launch column | proved | CH02.LEM001, CH01.THM004, CH01.LEM005, CH01.PROP003 | partial |
+| [CH03.LEM001](Chapters/CH03.md) | Integer domains of arbitrary affine words | proved | CH01.LEM001, CH01.THM004 | partial |
+| [CH03.THM001](Chapters/CH03.md) | Simultaneous constraints in the Diophantine atlas | proved | CH03.LEM001, CH01.LEM001, CH02.LEM002 | partial |
+| [CH03.PROP001](Chapters/CH03.md) | Radix addresses and the cost of a change of alphabet | proved | CH03.LEM001, CH03.THM001 | partial |
+| [CH03.LEM002](Chapters/CH03.md) | The two edges of the SG Pascal triangle | proved | CH03.PROP001 | partial |
+| [CH03.THM002](Chapters/CH03.md) | The ACV parent and the exact first-hit count | proved | CH03.LEM001 | partial |
+| [CH03.COR001](Chapters/CH03.md) | The rooted Gödel code and the joint binary suffix | proved | CH03.LEM001, CH03.LEM002, CH03.THM002, CH01.THM004, CH01.PROP003 | partial |
+| [CH03.PROP002](Chapters/CH03.md) | The exact addresses of 31 and 27 | proved | CH03.LEM001, CH03.THM001, CH03.LEM002, CH03.THM002, CH03.COR001 | partial |
+| [CH03.PROP003](Chapters/CH03.md) | The eight-V section closes exactly | proved | CH03.THM002, CH03.PROP002 | partial |
+| [CH03.LEM003](Chapters/CH03.md) | Forced tails and the Mersenne ancestor | proved | CH03.LEM002, CH03.THM002, CH03.PROP002 | partial |
+| [CH03.THM003](Chapters/CH03.md) | Opposite changes on the same pair of reached points | proved | CH03.LEM002, CH03.THM002, CH03.LEM003 | partial |
+| [CH03.LEM004](Chapters/CH03.md) | A bounded cost for continuing indefinitely | proved | CH03.THM002 | partial |
+| [CH03.THM004](Chapters/CH03.md) | Relative arithmetic dimensionality and complexity inversion | proved | CH03.LEM002, CH03.THM002, CH03.PROP002, CH03.LEM004 | partial |
+| [CH03.THM005](Chapters/CH03.md) | Reciprocal inversions in two fixed radix charts | proved | CH03.PROP001, CH03.LEM003, CH03.THM003, CH01.LEM001 | partial |
+| [CH03.PROP004](Chapters/CH03.md) | An independent nine-step cost bound | proved | CH03.LEM002, CH03.THM002 | partial |
 
 ## Approved objectives
 
@@ -43,7 +57,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 |---|---|---|---:|
 | [CH01](Chapters/CH01.md) | hereditary Primorial fractal theorem | — | 13 |
 | [CH02](Chapters/CH02.md) | Primorial symmetry algebra | CH01 | 13 |
-| [CH03](Chapters/CH03.md) | relative arithmetic dimensionality and complexity-inversion theorem | CH01, CH02 | 0 |
+| [CH03](Chapters/CH03.md) | relative arithmetic dimensionality and complexity-inversion theorem | CH01, CH02 | 14 |
 | [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 0 |
 | [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 0 |
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 0 |

@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -172,7 +172,10 @@ def main():
         for runner in ('Lean/check.py','Certificates/boundary.py','Certificates/ch01.py',
                        'Certificates/ch01_interaction.py','Certificates/ch01_words.py','Tools/ch01_figures.py',
                        'Certificates/ch02_mirrors.py','Certificates/ch02_algebra.py',
-                       'Certificates/ch02_structure.py','Tools/ch02_figures.py'):
+                       'Certificates/ch02_structure.py','Tools/ch02_figures.py',
+                       'Certificates/ch03_atlas.py','Certificates/ch03_addresses.py',
+                       'Certificates/ch03_blocks.py','Certificates/ch03_clocks.py',
+                       'Tools/ch03_figures.py'):
             subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
 if __name__=='__main__':
     main()

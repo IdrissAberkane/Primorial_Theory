@@ -45,3 +45,21 @@ The [Chapter 2 generator](../Tools/ch02_figures.py) checks the finite counts and
 | [2.9](Original/CH02-09.svg) | The length-two word cube and the V orbit modulo nine. The first actions A and C are blue and green. |
 
 The window diagrams count each observation once. The ACV diagram uses formal launches, including the root loop, without a numerical height cutoff.
+
+## Chapter 3 · μ-arithmetic and Diophantine potential
+
+[The plate generator](../Tools/ch03_figures.py) reconstructs the eleven SVGs for [Chapter 3](../Chapters/CH03.md). Run `python3 -B Tools/ch03_figures.py` to compare them with the current data. Add `--write` to regenerate these plates. Their mathematical data are integers. The height plot and the comparison of slopes use real coordinates only for drawing.
+
+| Plate | Mathematical content |
+|---|---|
+| [3.1](Original/CH03-01.svg) | SG and ACV dimensions for all eight positive odd five-bit targets. Each row has its own scale. |
+| [3.2](Original/CH03-02.svg) | Common image progressions for S and VA, followed by the rooted comparison with SS. |
+| [3.3](Original/CH03-03.svg) | The first seven rows by number of SG runs and the two words at the extremes of row four. |
+| [3.4](Original/CH03-04.svg) | The deleted C loop in the two full reverse blocks of VA. |
+| [3.5](Original/CH03-05.svg) | All 48 actions reaching 27 via 31, with the peak at 3077. Blue marks A, green C and violet V. |
+| [3.6](Original/CH03-06.svg) | Maximum depth, maximizing endpoint and row cardinality for exact V costs through eight. |
+| [3.7](Original/CH03-07.svg) | The two A steps from 341 through 227 to 151, with binary runs grouped. |
+| [3.8](Original/CH03-08.svg) | Least exponent frequencies over the 162 unit classes modulo 243 and the AV block at 41. |
+| [3.9](Original/CH03-09.svg) | Exact dimensions on the initial V ray and dimension versus binary length bound on the path through 31. |
+| [3.10](Original/CH03-10.svg) | Two exponent periods meet at 37. The same exponent 74 forces both digit patterns. |
+| [3.11](Original/CH03-11.svg) | Minimum total exponents for groups of nine moves. Dots mark bars shorter than two pixels. |

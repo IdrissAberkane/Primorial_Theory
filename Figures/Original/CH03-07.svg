@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt3-7-title pt3-7-desc">
+<title id="pt3-7-title">Two more A moves, three fewer binary runs</title>
+<desc id="pt3-7-desc">The SG run count goes from eight through three to five while the ACV dimension increases from one to three. Every path begins at the same root.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK I</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 03      ·      FIG. 3.7</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Two more A moves, three fewer binary runs</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Start on the vertical ray at 341. Read each binary address in z = (x − 1) / 2.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="48" y="174" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">WORD</text>
+<text x="210" y="174" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">ODD x</text>
+<text x="324" y="174" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">BINARY ADDRESS</text>
+<text x="747" y="174" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">SG</text>
+<text x="876" y="174" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">ACV</text>
+<text x="49" y="239" font-size="23" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">V⁴</text>
+<text x="263" y="239" font-size="23" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">341</text>
+<rect x="322" y="207" width="41" height="48" rx="6" fill="#DBF0E9"/>
+<text x="342.5" y="238.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="366" y="207" width="41" height="48" rx="6" fill="#E1ECFB"/>
+<text x="386.5" y="238.0" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="410" y="207" width="41" height="48" rx="6" fill="#DBF0E9"/>
+<text x="430.5" y="238.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="454" y="207" width="41" height="48" rx="6" fill="#E1ECFB"/>
+<text x="474.5" y="238.0" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="498" y="207" width="41" height="48" rx="6" fill="#DBF0E9"/>
+<text x="518.5" y="238.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="542" y="207" width="41" height="48" rx="6" fill="#E1ECFB"/>
+<text x="562.5" y="238.0" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="586" y="207" width="41" height="48" rx="6" fill="#DBF0E9"/>
+<text x="606.5" y="238.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="630" y="207" width="41" height="48" rx="6" fill="#E1ECFB"/>
+<text x="650.5" y="238.0" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="731" y="207" width="60" height="48" rx="9" fill="#DBF0E9"/>
+<text x="761" y="239" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="865" y="207" width="60" height="48" rx="9" fill="#FCE5D5"/>
+<text x="895" y="239" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="44" y1="275" x2="954" y2="275" stroke="#CCD9DB" stroke-width="1"/>
+<text x="49" y="331" font-size="23" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">V⁴ A</text>
+<text x="263" y="331" font-size="23" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">227</text>
+<rect x="322" y="299" width="129" height="48" rx="6" fill="#DBF0E9"/>
+<text x="342.5" y="330.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="386.5" y="330.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="430.5" y="330.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="454" y="299" width="129" height="48" rx="6" fill="#E1ECFB"/>
+<text x="474.5" y="330.0" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="518.5" y="330.0" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="562.5" y="330.0" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="586" y="299" width="41" height="48" rx="6" fill="#DBF0E9"/>
+<text x="606.5" y="330.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="731" y="299" width="60" height="48" rx="9" fill="#DBF0E9"/>
+<text x="761" y="331" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="865" y="299" width="60" height="48" rx="9" fill="#FCE5D5"/>
+<text x="895" y="331" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="44" y1="367" x2="954" y2="367" stroke="#CCD9DB" stroke-width="1"/>
+<text x="49" y="423" font-size="23" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">V⁴ AA</text>
+<text x="263" y="423" font-size="23" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">151</text>
+<rect x="322" y="391" width="41" height="48" rx="6" fill="#DBF0E9"/>
+<text x="342.5" y="422.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="366" y="391" width="85" height="48" rx="6" fill="#E1ECFB"/>
+<text x="386.5" y="422.0" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="430.5" y="422.0" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="454" y="391" width="41" height="48" rx="6" fill="#DBF0E9"/>
+<text x="474.5" y="422.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="498" y="391" width="41" height="48" rx="6" fill="#E1ECFB"/>
+<text x="518.5" y="422.0" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="542" y="391" width="85" height="48" rx="6" fill="#DBF0E9"/>
+<text x="562.5" y="422.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="606.5" y="422.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="731" y="391" width="60" height="48" rx="9" fill="#DBF0E9"/>
+<text x="761" y="423" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="865" y="391" width="60" height="48" rx="9" fill="#FCE5D5"/>
+<text x="895" y="423" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="46" y="477" font-size="18" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">The last two binary ones force both final A actions.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The two endpoints are ordered oppositely by the two dimensions. The construction works for every r ≥ 1.</text>
+</g>
+</svg>

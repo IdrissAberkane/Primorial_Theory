@@ -139,6 +139,14 @@ Endpoint colours in **A, B, C** order are blue, red, green. Their $x$ residues a
 
 **Sedimentation** compares numerical occupation with available phase capacity. Specify the ambient population, cell capacities and any lower occupation fraction. Existence of every phase, complete numerical coverage and normalized mixing require separate records. See [PFM#L05][], [GEN#P19][], [GEN#P24][] and [GEN#P32][].
 
+### Relative dimensions and cost conventions in Chapter 3
+
+For the fixed family $\mathcal F$, use $\mathfrak D_{\mathcal F}(x)$ for all labelled reduced witnesses in [CH03](../Chapters/CH03.md). An empty fibre has minimum cost $+\infty$. The root 1 has dimension zero. A binary SG address writes $z$ with no initial zeros. Its length is $\lfloor\log_2 x\rfloor$ and $d_{\rm SG}=d_2$ counts maximal runs. For any fixed base $b$, $d_b$ counts runs of its canonical digits in $z$.
+
+For a nonempty reduced ACV word $V^{t_0}X_1V^{t_1}\cdots X_kV^{t_k}$, $d_{\rm ACV}=k+1$ counts the available vertical exponents, including zero terminal waits. The Pascal index stays $k$. The first hit of 1 under $T(x)=(3x+1)/2^{v_2(3x+1)}$ uses $k+1$ odd steps of total valuation $e+2$. $M_r=2^{r+1}-1$ and $B_r=2\cdot3^r-1$ satisfy $A^r(B_r)=M_r$ in odd coordinates.
+
+In CH03 equations (2)–(3), $P,H$ are the input and output periods after every prefix test. In (12)–(14), $H(x)$ is the nonnegative allowance on $x\bmod81$, $b_i$ the exponent of $X V^t$ and $\sigma_n=\sum_{i<n}b_i$. Evaluate the table in the odd coordinate $x$. Its bounds charge multiplier bits. They do not measure physical height at every letter.
+
 ### Hurwitz mass and comparison laws
 
 The working exponent is $s=9/8$ with $\omega_s(x)=Z(x)^{-s}$ and $\rho_V=4^{-s}$. DIA specializes some results to $s=3/2$, including [DIA#l45][]. Preserve that hypothesis when quoting those results. In [VX#definitions][], $8/9$ is the reciprocal parameter. The infinite odd reference requires $s>1$.

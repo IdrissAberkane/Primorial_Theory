@@ -71,3 +71,19 @@ Lean 4.36.0 checked **129 additional declarations** with warnings treated as err
 | [PhaseCube](PhaseCube.md) | 23 | AC word faces, balanced orientations, lifted clock congruences and all four launch positions at depth two |
 
 The algebraic verification of equipartition begins with cumulative correlation identities. The chapter proves those identities by geometric series, the length cycle and projection of the histogram. Likewise the binomial limit over the divisor cube is a written proof. See the [audit](../PROOF_AUDIT.md) and [session record](../Sessions/002.md) for precise scope.
+
+## Chapter 3 · 12 December 2026
+
+Lean 4.36.0 checked **132 additional theorems** across seven standalone units with warnings treated as errors. Each linked record contains the source hash and axiom information. Fifteen excerpts in [Chapter 3](../Chapters/CH03.md) are matched against these sources.
+
+| Record | Theorems | Main coverage |
+|---|---:|---|
+| [Atlas](Atlas.md) | 16 | Affine chains, prefix divisibility, hidden fractions, rooted determinants, ancestry classes and two-modulus CRT |
+| [Runs](Runs.md) | 28 | Unique binary words, lengths, Pascal counts, extrema and arbitrary vertical suffixes |
+| [Address](Address.md) | 25 | Disjoint last edges, uniqueness, full blocks, reachability equivalence and exact first-hit time and cost |
+| [Witnesses](Witnesses.md) | 19 | Both addresses for each of 31 and 27, their costs, coefficients, codes and lifted cylinders |
+| [Section](Section.md) | 10 | Exhaustion guard and all nine exact vertical rows including ties and the three deepest entries |
+| [Clocks](Clocks.md) | 15 | Exact orders of 4 and 9, pure A cylinders, Mersenne bridge and all launch times |
+| [Potential](Potential.md) | 19 | The finite choice rule, lifting, existence of routes, telescoping costs and integer growth bounds from 5 and 31 |
+
+The [audit](../PROOF_AUDIT.md) separates kernel calculations, full written proofs and independent numerical tests. In particular the real logarithm comparison and the proof of simultaneous radix inversion are written arguments. The optimized nine-step calculation uses two independent integer recurrences in [the certificate](../Certificates/ch03_blocks.py).
