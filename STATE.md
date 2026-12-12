@@ -2,7 +2,7 @@
 
 **Checkpoint 009 · 12 December 2026 · The multidimensional Pascal–Muhammad vector field**
 
-[Session 009](Sessions/009.md) adds [CH08](Chapters/CH08.md) at local tag `chapter-08`. Its 24 results carry 74 direct dependencies, 14 figures and nine Lean units. All previous sessions including the Chapter 4 phase matrix are preserved.
+[Session 009](Sessions/009.md) adds [CH08](Chapters/CH08.md) at local tag `chapter-08`. The reviewed checkpoint is `session-009`. Its 24 results carry 74 direct dependencies, 14 figures and nine Lean units. All previous sessions including the Chapter 4 phase matrix are preserved.
 
 [Session 008.1](Sessions/008.1.md) adds CH04.PROP006 at local tag session-008.1. The matrix of directed shifts captures the labelled phases up to a common turn. Figure 4.18 displays all three ternary levels.
 
@@ -30,7 +30,7 @@
 | [Proof audit](PROOF_AUDIT.md) | 143 written proofs with partial formal coverage, including two worked examples. The first 119 entries retain their prior scope. |
 | [Verification](Lean/README.md) | 1,324 checked theorems in 64 units, 50 certificates and 96 reproducible chapter figures. |
 
-**Chapter 8 scope.** CH08.COR001 corrects both continuation costs in ISO.R05. CH08.THM003 compares starting phases under exact and capped V budgets. CH08.THM005 proves exact cancellation across complete blocks under (26). CH08.COR002 separates addresses from distinct integers. In the actual $n$-bit band from root 1, CH08.THM008 gives periodic count differences and CH08.THM009 bounds the total variation of the normalized physical mass modulo $q=3^r$ by $O_{k,s}((q/n)^k)$ for fixed X depth or ceiling $k\ge1$. The colour shares of the missing population in CH08.THM010 are separate hypotheses. At $s=9/8$ the sufficient estimate has limiting threshold $0.343157\ldots$.
+**Chapter 8 scope.** CH08.COR001 corrects both continuation costs in ISO.R05. CH08.THM003 compares starting phases under exact and capped V budgets. CH08.THM005 proves exact cancellation across complete blocks under (26). CH08.COR002 separates addresses from distinct integers. In the actual $n$-bit band from root 1, CH08.THM008 gives periodic count differences and CH08.THM009 bounds the total variation of the normalized physical mass modulo $q=3^r$ by $O_{k,s}((q/n)^k)$ for fixed X depth or ceiling $k\ge1$. The colour shares of the missing population in CH08.THM010 are separate hypotheses. At $s=9/8$ the sufficient estimate has limiting threshold $0.343157<p_\infty<0.343159$ by (48).
 
 **Chapter 7 scope.** Equations (4)–(7) retain prefix legality across carriers and (12)–(13) count legal schedules. Equations (15)–(19) optimize the initial V wait for the stated suffix family. Finite phase coverage alone need not imply numerical reach, as shown by CH07.COR003. Equations (21)–(30) specify the branch weighting, actual mass and common-start hypothesis for the finite window. Equations (31)–(38) apply to the inverse under independent carrier Haar, with the full-cycle condition for exact periodic contraction.
 
