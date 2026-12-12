@@ -14,6 +14,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 1 · The hereditary Primorial fractal and its conservation laws](Chapters/CH01.md) opens with the twenty integers from 6 to 25. It derives the exact cost of a refinement, isolates interactions between several directions and follows the same observations through legal affine words. There are 13 results with proofs, nine [coloured diagrams](Figures/README.md) and five [new Lean units](Lean/README.md).
 
+[Chapter 2 · The divisor hypercube and its embedded symmetries](Chapters/CH02.md) shows how a mirror can preserve every selected residue count yet move every full residue out of a window. It gives the exact loss at each length, the total over a period, and the division of energy among reflection parities. The [second session](Sessions/002.md) records 13 more results and their checks.
+
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
 | Book | Subject | Chapter files |
@@ -41,6 +43,7 @@ Run these commands from this directory. The standard checks need Python 3.10 or 
 
 ```sh
 python3 -B Tools/project.py check
+python3 -B Tools/project.py trace CH02.THM002
 python3 -B Tools/project.py trace CH01.THM002
 python3 -B Tools/project.py trace GEN.P01
 python3 -B Tools/project.py trace ARC.S07.04

@@ -72,15 +72,16 @@ def check_views(out):
     for p in (ROOT/'Lean/Checked').rglob('*.lean'):
         s=p.read_text(encoding='utf-8')
         require(not re.search(r'\b(sorry|admit|axiom|unsafe)\b',s) and '#print axioms' in s,'Review Lean trust '+str(p))
-    for unit in ('Cylinders','Refinement','Contrasts','Square','Clock'):
-        path=ROOT/'Lean'/'Checked'/(unit+'.lean')
-        report=(ROOT/'Lean'/(unit+'.md')).read_text(encoding='utf-8')
-        require(sha(path.read_bytes()) in report,unit+'.lean verification record')
-    chapter=(ROOT/'Chapters/CH01.md').read_text(encoding='utf-8')
+    for path in (ROOT/'Lean'/'Checked').glob('*.lean'):
+        if path.stem=='Boundary':continue  # Intake record is in Lean/README.md.
+        report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
+        require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
-    require(len(snippets)>=5 and all(any(code in unit for unit in units) for code in snippets),
-            'CH01 excerpt differs from checked Lean source')
+    for ch,minimum in (('CH01',5),('CH02',6)):
+        chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
+        snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
+        require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
+                ch+' excerpt differs from checked Lean source')
     for folder in ('Archive','Figures/Source','Lean/Source','Certificates/Source'):
         actual={x.relative_to(ROOT).as_posix() for x in (ROOT/folder).rglob('*') if x.is_file() and not x.name.startswith('.')}
         want={k for k in out if k.startswith(folder+'/')}
@@ -169,7 +170,9 @@ def main():
     if args.full:
         sys.stdout.flush()
         for runner in ('Lean/check.py','Certificates/boundary.py','Certificates/ch01.py',
-                       'Certificates/ch01_interaction.py','Certificates/ch01_words.py','Tools/ch01_figures.py'):
+                       'Certificates/ch01_interaction.py','Certificates/ch01_words.py','Tools/ch01_figures.py',
+                       'Certificates/ch02_mirrors.py','Certificates/ch02_algebra.py',
+                       'Certificates/ch02_structure.py','Tools/ch02_figures.py'):
             subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
 if __name__=='__main__':
     main()

@@ -27,3 +27,21 @@ All nine [chapter figures](../Chapters/CH01.md) have a 1000 by 560 viewBox. [The
 | [1.9](Original/CH01-09.svg) | Two ternary digits and the binary code 13. Blue and green indicate the first actions A and C, red indicates a blocked start, and navy highlights AC. |
 
 Figures 1.1–1.6 use uniform visits. Figures 1.7–1.9 use the coordinate $u=(x+1)/2$ on the indicated cells. No physical endpoint weights enter these diagrams.
+
+## Chapter 2 · Local and ambient mirrors
+
+The [Chapter 2 generator](../Tools/ch02_figures.py) checks the finite counts and rebuilds the SVG text in memory. Run `python3 -B Tools/ch02_figures.py` to compare the nine plates. Append `--write` to save a deliberate revision. The plots and diagrams are self-contained.
+
+| Plate | Mathematical content |
+|---|---|
+| [2.1](Original/CH02-01.svg) | Common residues and six lost visits for the midpoint mirror on the 3-coordinate of the window 6 through 25. |
+| [2.2](Original/CH02-02.svg) | A face of the divisor cube of 30 and two nested squares in the divisors of 12. |
+| [2.3](Original/CH02-03.svg) | The Peano walk and its conjugate by a single mirror. |
+| [2.4](Original/CH02-04.svg) | Ordered matching pairs for lengths 20 and 10. |
+| [2.5](Original/CH02-05.svg) | All 30 integer losses for each complementary factor pair. The bars at length 20 are navy. |
+| [2.6](Original/CH02-06.svg) | The fraction of disjoint complementary pairs, by exact odd-divisor enumeration. |
+| [2.7](Original/CH02-07.svg) | Three nonempty mirror parity components for the Legendre window at 5. |
+| [2.8](Original/CH02-08.svg) | Period sums in the counting norm, grouped by exact conductor and parity. |
+| [2.9](Original/CH02-09.svg) | The length-two word cube and the V orbit modulo nine. The first actions A and C are blue and green. |
+
+The window diagrams count each observation once. The ACV diagram uses formal launches, including the root loop, without a numerical height cutoff.

@@ -384,5 +384,398 @@
     ],
     "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.PROP003",
     "supersedes": null
+  },
+  {
+    "id": "CH02.LEM001",
+    "title": "Faces, divisor intervals and true complements",
+    "hypotheses": "All divisors of a fixed positive integer. Faces have consecutive exponents on the free axes.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.03",
+      "ARC.S05.01",
+      "GEN.P03",
+      "ISO.R37"
+    ],
+    "uses": [
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH02-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Symmetry.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch02_algebra.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH02.LEM002",
+    "title": "When two mirror instructions share a digit",
+    "hypotheses": "Arbitrary positive Q and R, integer c. Images live at the least common multiple.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.04",
+      "ARC.S05.01",
+      "GEN.P03"
+    ],
+    "uses": [
+      "CH02.LEM001",
+      "CH01.LEM001",
+      "CH01.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH02-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Cylinders.lean",
+      "Lean/Checked/Symmetry.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch02_structure.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH02.THM001",
+    "title": "The Primorial symmetry algebra and the Peano successor",
+    "hypotheses": "Complete prime-power factors of N. Translations and independent sign changes. Complex span for the matrix algebra.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.03",
+      "ARC.S03.04",
+      "ARC.S03.06",
+      "ARC.S04.01",
+      "ARC.S09.02",
+      "GEN.P03",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH02.LEM001",
+      "CH02.LEM002",
+      "CH01.LEM001",
+      "CH01.LEM002",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH02-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Symmetry.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch02_algebra.py",
+      "Certificates/ch02_structure.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH02.LEM003",
+    "title": "Conditional mirrors and the cost of seeing more digits",
+    "hypotheses": "Fixed weighted law. The conditional formula assumes an invariant selected marginal. Equality of complementary defects assumes full symmetry.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.05",
+      "ARC.S09.02",
+      "ARC.S09.03",
+      "GEN.P02"
+    ],
+    "uses": [
+      "CH02.THM001",
+      "CH01.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH02-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Refinement.lean",
+      "Lean/Checked/MirrorWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch02_structure.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH02.THM002",
+    "title": "The exact diamond count for an interval",
+    "hypotheses": "Unit weights on L consecutive integers. N = QR with Q and R coprime. Reflect through the window midpoint.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.05",
+      "ARC.S03.07",
+      "ARC.S09.02",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH02.THM001",
+      "CH02.LEM003",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH02-01.svg",
+      "Figures/Original/CH02-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Diamond.lean",
+      "Lean/Checked/MirrorWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch02_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH02.COR001",
+    "title": "The exact correction for repeated held residues",
+    "hypotheses": "The interval of THM002. The fixed-point count uses all Q. The estimate against 1 − 1/Q assumes odd Q and L ≤ R.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.05",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH02.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH02-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch02_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH02.THM003",
+    "title": "The two extremes of mirror loss",
+    "hypotheses": "The interval of THM002, including singleton factors and lengths spanning multiple periods.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.04",
+      "ARC.S03.05",
+      "GEN.P02"
+    ],
+    "uses": [
+      "CH02.THM001",
+      "CH02.THM002",
+      "CH02.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH02-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Diamond.lean",
+      "Lean/Checked/MirrorWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch02_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH02.PROP001",
+    "title": "Progressions, additive boxes and changed weights",
+    "hypotheses": "Integer steps including 0. Uniform visits to the progression or parameter box. Compare arbitrary weights under the same mirror.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.05",
+      "ARC.S03.07",
+      "GEN.P04",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH02.LEM003",
+      "CH02.THM002",
+      "CH01.PROP001",
+      "CH01.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH02-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Cylinders.lean",
+      "Lean/Checked/MirrorWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch02_mirrors.py",
+      "Certificates/ch02_structure.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH02.COR002",
+    "title": "Almost every partial mirror separates the Legendre window",
+    "hypotheses": "Integer p ≥ 2. Uniform visits to (p,p²] and uniform choice among all 2^π(p) reflected subsets.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.05",
+      "ARC.S03.09",
+      "GEN.P02"
+    ],
+    "uses": [
+      "CH02.THM003",
+      "CH02.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH02-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Diamond.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch02_mirrors.py",
+      "Certificates/ch02_structure.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH02.THM004",
+    "title": "Total loss over all lengths",
+    "hypotheses": "One complete period of lengths, moving midpoint, fixed coprime factors. Sum L times TV.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.05",
+      "ARC.S09.02",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH02.THM002",
+      "CH02.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH02-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorWindow.lean",
+      "Lean/Checked/Equipartition.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch02_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH02.LEM004",
+    "title": "Resolving a histogram by conductor and mirror parity",
+    "hypotheses": "Counting inner product, complete prime-power axes, fixed centre within each decomposition.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "ARC.S09.03",
+      "ISO.R30",
+      "ISO.R37"
+    ],
+    "uses": [
+      "CH02.THM001",
+      "CH02.THM002",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH02-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Parity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch02_algebra.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH02.THM005",
+    "title": "Exact equipartition among the even mirror parities",
+    "hypotheses": "Raw visit histograms for all lengths 1 to N, matching midpoint at every length. Unit steps. Exact conductor d > 1 dividing N.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.11",
+      "ARC.S03.12",
+      "ARC.S09.03",
+      "GEN.P06",
+      "ISO.R37"
+    ],
+    "uses": [
+      "CH02.LEM004",
+      "CH02.THM002",
+      "CH02.THM004",
+      "CH01.LEM003",
+      "CH01.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH02-07.svg",
+      "Figures/Original/CH02-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Equipartition.lean",
+      "Lean/Checked/Parity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch02_algebra.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH02.PROP002",
+    "title": "Prefix faces and the orientation of every launch column",
+    "hypotheses": "Pure A/C patterns on the complete unpruned V-clock from 1, chronological actions, complete launch periods.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.01",
+      "ARC.S05.03",
+      "ARC.S05.04",
+      "DIA.L06",
+      "DIA.L07",
+      "DIA.L08",
+      "DIA.L10",
+      "DIA.L11",
+      "DIA.L39",
+      "ISO.R08"
+    ],
+    "uses": [
+      "CH02.LEM001",
+      "CH01.THM004",
+      "CH01.LEM005",
+      "CH01.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH02-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseCube.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch02_structure.py",
+      "Certificates/ch01_words.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.PROP002",
+    "supersedes": null
   }
 ]

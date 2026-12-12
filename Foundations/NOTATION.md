@@ -64,6 +64,23 @@ Use the positive base modulus $D$ or $Q$ and a refinement factor $r\ge2$. The fa
 | $\kappa$ in THM004 | The integer shift $(w(\alpha)-\beta)/M$ in the affine strip. Record both $DR$ and $MR$ when comparing residual laws modulo $R$. |
 | $\mathfrak G(w)$ | For ACV, $2^e+\beta$ encodes a formal word. The binary output residue $\beta$ is in the $u$ coordinate. |
 
+### Embedded symmetries in [Chapter 2](../Chapters/CH02.md)
+
+Write $N=\prod_{q\in F}m_q$ with $m_q=q^{k_q}$ the full prime-power factor. At a fixed resolution, $S\subseteq F$ selects $Q=\prod_{q\in S}m_q$ and leaves $R=N/Q$ held fixed. This is a unitary split, meaning $\gcd(Q,R)=1$. A split between digits of the same prime needs the compatibility test of CH02.LEM002.
+
+| Symbol | Convention |
+|---|---|
+| $e_S$, $u_S$ | Sum of the selected CRT idempotents and signed multiplier $1-2e_S$ modulo $N$. |
+| $\rho_{S,c}$ | $x\mapsto u_Sx+ce_S$. The parameter $c$ is **twice** the centre. Use $c=2a+b(L-1)$ for $a+bt$, $0\le t<L$. |
+| $\delta_{Q\mid R}$ | TV of a law against its reflected image at the full modulus $QR$. The vertical bar separates the reflected and held factors. |
+| $f_L$, $D_{Q,R}(L)$ | The raw histogram of $L$ visits and the number $L\delta_{Q\mid R}$ of unmatched visits. The comparison is by common cell mass. |
+| $r$, $h$, $K_{Q,R}(t)$ | Length remainder $[L]_N$, shorter length $\min(r,N-r)$, and ordered partner count at length $t$. |
+| $M_S$, $W_A$ | Pullback by the partial mirror and the joint parity projection odd on $A$, even on the other axes. Subscript $L$ indicates the moving centre. |
+| $\Pi_d$, $\Pi_{\mid n}$ | Exact conductor $d$ and the sum over all conductors dividing $n$. The latter averages over the fibres of reduction to $G_n$. |
+| $J_2(d)$ | Second Jordan totient $d^2\prod_{q\mid d}(1-q^{-2})$. Local to the divisor calculation, separate from the word Jacobian $J_w$. |
+
+Chapter 2 uses the **counting** squared norm $\sum_x\lvert v(x)\rvert^2$. For a raw nonconstant component of $f_L$, multiply by $N/L^2$ to recover its contribution to $\mathcal F_N$ from Chapter 1. Equation (15) sums unscaled squared norms over a complete cycle of lengths. The pure AC word comparison uses launch times in $u$ and signed output displacements in $x=2u-1$.
+
 ## 4. Spirality and the Chinese Central Theorem (CCT)
 
 For the normalized residue $\theta_q(n)=[n]_q/q$, the signed additive rotation is $\sigma_q(n)=[n]_q$ when $[n]_q\le q/2$, and $[n]_q-q$ otherwise. For **odd** $q$, spin $s_q(n)=\operatorname{sgn}\sigma_q(n)$ includes zero at multiples of $q$. Multiplicative orientation $\epsilon_q(r)=\left(\frac{r}{q}\right)$ for $q\nmid r$ is the Legendre symbol. These two signs answer different questions. **Spirality** includes both rotation and transport by units at higher precision. See [ARC#s04][].

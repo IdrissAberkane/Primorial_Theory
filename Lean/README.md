@@ -56,3 +56,18 @@ Lean 4.36.0 checked **54 additional declarations** with warnings treated as erro
 | [Clock](Clock.md) | 10 | Every AC launch time and output trit from 1, plus the stopping-count recurrence identity |
 
 The complete mathematical proofs are in the chapter. The formal units cover selected steps. In particular, the general corner induction, KL inequalities, passage to Borel probability and dimension argument are written proofs. Run `python3 -B Tools/project.py check --full` from the project directory to repeat all six units, the finite checks and the nine plate comparisons.
+
+## Chapter 2 · 12 December 2026
+
+Lean 4.36.0 checked **129 additional declarations** with warnings treated as errors. Each of the six records identifies the compiled statement, SHA-256 digest, axiom report and limits of formalization. Six inline excerpts in [Chapter 2](../Chapters/CH02.md) are matched against the checked units.
+
+| Record | Declarations | Main coverage |
+|---|---:|---|
+| [Symmetry](Symmetry.md) | 27 | Exponent reversal and complements, signed affine operations, Peano decomposition, conjugate steps and mixed differences |
+| [MirrorWindow](MirrorWindow.md) | 22 | Complementary partners, short counts including even factors, period cancellation and losses modulo 30 |
+| [Diamond](Diamond.md) | 22 | Integer pair maps, absence of matches and the general criterion for an empty Legendre-window overlap |
+| [Parity](Parity.md) | 19 | Commuting involutions on invariant finite lists, reconstruction, orthogonality and the squared mirror defect |
+| [Equipartition](Equipartition.md) | 16 | Jordan sums, cumulative divisor recovery and the endpoint transform after clearing denominators |
+| [PhaseCube](PhaseCube.md) | 23 | AC word faces, balanced orientations, lifted clock congruences and all four launch positions at depth two |
+
+The algebraic verification of equipartition begins with cumulative correlation identities. The chapter proves those identities by geometric series, the length cycle and projection of the histogram. Likewise the binomial limit over the divisor cube is a written proof. See the [audit](../PROOF_AUDIT.md) and [session record](../Sessions/002.md) for precise scope.

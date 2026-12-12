@@ -21,6 +21,19 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH01.THM004](Chapters/CH01.md) | The affine Baker correspondence at every residual resolution | proved | CH01.LEM001, CH01.THM001, CH01.LEM003, CH01.LEM004, CH01.PROP001, CH01.THM002 | partial |
 | [CH01.LEM005](Chapters/CH01.md) | A complete clock for the legal launch positions | proved | CH01.THM004, CH01.PROP001 | partial |
 | [CH01.PROP003](Chapters/CH01.md) | Gödel addresses and the fixed-schedule ACV fractal | proved | CH01.THM004 | partial |
+| [CH02.LEM001](Chapters/CH02.md) | Faces, divisor intervals and true complements | proved | CH01.LEM001 | partial |
+| [CH02.LEM002](Chapters/CH02.md) | When two mirror instructions share a digit | proved | CH02.LEM001, CH01.LEM001, CH01.LEM002 | partial |
+| [CH02.THM001](Chapters/CH02.md) | The Primorial symmetry algebra and the Peano successor | proved | CH02.LEM001, CH02.LEM002, CH01.LEM001, CH01.LEM002, CH01.LEM003 | partial |
+| [CH02.LEM003](Chapters/CH02.md) | Conditional mirrors and the cost of seeing more digits | proved | CH02.THM001, CH01.LEM004 | partial |
+| [CH02.THM002](Chapters/CH02.md) | The exact diamond count for an interval | proved | CH02.THM001, CH02.LEM003, CH01.PROP001 | partial |
+| [CH02.COR001](Chapters/CH02.md) | The exact correction for repeated held residues | proved | CH02.THM002 | partial |
+| [CH02.THM003](Chapters/CH02.md) | The two extremes of mirror loss | proved | CH02.THM001, CH02.THM002, CH02.COR001 | partial |
+| [CH02.PROP001](Chapters/CH02.md) | Progressions, additive boxes and changed weights | proved | CH02.LEM003, CH02.THM002, CH01.PROP001, CH01.PROP002 | partial |
+| [CH02.COR002](Chapters/CH02.md) | Almost every partial mirror separates the Legendre window | proved | CH02.THM003, CH02.LEM003 | partial |
+| [CH02.THM004](Chapters/CH02.md) | Total loss over all lengths | proved | CH02.THM002, CH02.LEM001 | partial |
+| [CH02.LEM004](Chapters/CH02.md) | Resolving a histogram by conductor and mirror parity | proved | CH02.THM001, CH02.THM002, CH01.LEM003 | partial |
+| [CH02.THM005](Chapters/CH02.md) | Exact equipartition among the even mirror parities | proved | CH02.LEM004, CH02.THM002, CH02.THM004, CH01.LEM003, CH01.THM002 | partial |
+| [CH02.PROP002](Chapters/CH02.md) | Prefix faces and the orientation of every launch column | proved | CH02.LEM001, CH01.THM004, CH01.LEM005, CH01.PROP003 | partial |
 
 ## Approved objectives
 
@@ -29,7 +42,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | Chapter | Objective | Planned inputs | Registered claims |
 |---|---|---|---:|
 | [CH01](Chapters/CH01.md) | hereditary Primorial fractal theorem | — | 13 |
-| [CH02](Chapters/CH02.md) | Primorial symmetry algebra | CH01 | 0 |
+| [CH02](Chapters/CH02.md) | Primorial symmetry algebra | CH01 | 13 |
 | [CH03](Chapters/CH03.md) | relative arithmetic dimensionality and complexity-inversion theorem | CH01, CH02 | 0 |
 | [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 0 |
 | [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 0 |

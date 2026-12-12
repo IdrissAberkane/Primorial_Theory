@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt2-9-title pt2-9-desc">
+<title id="pt2-9-title">Four word choices, four launch times</title>
+<desc id="pt2-9-desc">The square of AA, AC, CA and CC has launch indices 4, 7, 3 and 0 modulo nine. The orbit starts at u=1, and its fourth value, at time 3, is 7 modulo 9.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK I</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 02      ·      FIG. 2.9</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Four word choices, four launch times</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Read the word from left to right. Signs describe the next digit of the odd output x = 2u − 1.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="132" y1="227" x2="132" y2="394" stroke="#9EB4BC" stroke-width="2"/>
+<line x1="372" y1="227" x2="372" y2="394" stroke="#9EB4BC" stroke-width="2"/>
+<line x1="132" y1="227" x2="372" y2="227" stroke="#9EB4BC" stroke-width="2"/>
+<line x1="132" y1="394" x2="372" y2="394" stroke="#9EB4BC" stroke-width="2"/>
+<rect x="49" y="179" width="166" height="96" rx="9" fill="#E1ECFB"/>
+<text x="132" y="219" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AA    +</text>
+<text x="132" y="252" font-size="19" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">t = 4</text>
+<rect x="289" y="179" width="166" height="96" rx="9" fill="#E1ECFB"/>
+<text x="372" y="219" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AC    −</text>
+<text x="372" y="252" font-size="19" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">t = 7</text>
+<rect x="49" y="346" width="166" height="96" rx="9" fill="#DBF0E9"/>
+<text x="132" y="386" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CA    −</text>
+<text x="132" y="419" font-size="19" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">t = 3</text>
+<rect x="289" y="346" width="166" height="96" rx="9" fill="#DBF0E9"/>
+<text x="372" y="386" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CC    +</text>
+<text x="372" y="419" font-size="19" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">t = 0</text>
+<line x1="497" y1="154" x2="497" y2="471" stroke="#CCD9DB" stroke-width="1"/>
+<text x="539" y="178" font-size="15" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">THE V ORBIT FROM 1</text>
+<text x="536" y="235" font-size="15" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Time</text>
+<rect x="605" y="210" width="36" height="39" rx="5" fill="#DBF0E9"/>
+<text x="623" y="235" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="645" y="210" width="36" height="39" rx="5" fill="#EBEFED"/>
+<text x="663" y="235" font-size="16" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="685" y="210" width="36" height="39" rx="5" fill="#EBEFED"/>
+<text x="703" y="235" font-size="16" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="725" y="210" width="36" height="39" rx="5" fill="#DBF0E9"/>
+<text x="743" y="235" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="765" y="210" width="36" height="39" rx="5" fill="#E1ECFB"/>
+<text x="783" y="235" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="805" y="210" width="36" height="39" rx="5" fill="#EBEFED"/>
+<text x="823" y="235" font-size="16" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="845" y="210" width="36" height="39" rx="5" fill="#EBEFED"/>
+<text x="863" y="235" font-size="16" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="885" y="210" width="36" height="39" rx="5" fill="#E1ECFB"/>
+<text x="903" y="235" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="925" y="210" width="36" height="39" rx="5" fill="#EBEFED"/>
+<text x="943" y="235" font-size="16" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">8</text>
+<text x="536" y="286" font-size="15" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">u mod 9</text>
+<rect x="605" y="261" width="36" height="39" rx="5" fill="#DBF0E9"/>
+<text x="623" y="286" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="645" y="261" width="36" height="39" rx="5" fill="#EBEFED"/>
+<text x="663" y="286" font-size="16" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="685" y="261" width="36" height="39" rx="5" fill="#EBEFED"/>
+<text x="703" y="286" font-size="16" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="725" y="261" width="36" height="39" rx="5" fill="#DBF0E9"/>
+<text x="743" y="286" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="765" y="261" width="36" height="39" rx="5" fill="#E1ECFB"/>
+<text x="783" y="286" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="805" y="261" width="36" height="39" rx="5" fill="#EBEFED"/>
+<text x="823" y="286" font-size="16" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="845" y="261" width="36" height="39" rx="5" fill="#EBEFED"/>
+<text x="863" y="286" font-size="16" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="885" y="261" width="36" height="39" rx="5" fill="#E1ECFB"/>
+<text x="903" y="286" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="925" y="261" width="36" height="39" rx="5" fill="#EBEFED"/>
+<text x="943" y="286" font-size="16" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">5</text>
+<text x="536" y="337" font-size="15" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Word</text>
+<rect x="605" y="312" width="36" height="39" rx="5" fill="#DBF0E9"/>
+<text x="623" y="337" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CC</text>
+<rect x="645" y="312" width="36" height="39" rx="5" fill="#EBEFED"/>
+<text x="663" y="337" font-size="16" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">×</text>
+<rect x="685" y="312" width="36" height="39" rx="5" fill="#EBEFED"/>
+<text x="703" y="337" font-size="16" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">×</text>
+<rect x="725" y="312" width="36" height="39" rx="5" fill="#DBF0E9"/>
+<text x="743" y="337" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CA</text>
+<rect x="765" y="312" width="36" height="39" rx="5" fill="#E1ECFB"/>
+<text x="783" y="337" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AA</text>
+<rect x="805" y="312" width="36" height="39" rx="5" fill="#EBEFED"/>
+<text x="823" y="337" font-size="16" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">×</text>
+<rect x="845" y="312" width="36" height="39" rx="5" fill="#EBEFED"/>
+<text x="863" y="337" font-size="16" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">×</text>
+<rect x="885" y="312" width="36" height="39" rx="5" fill="#E1ECFB"/>
+<text x="903" y="337" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AC</text>
+<rect x="925" y="312" width="36" height="39" rx="5" fill="#EBEFED"/>
+<text x="943" y="337" font-size="16" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">×</text>
+<text x="539" y="401" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">At time 3, the word CA gives</text>
+<text x="539" y="443" font-size="24" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">43   →   57   →   38</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Every edge toggles one letter and reverses the sign. The green face fixes C as the first letter.</text>
+</g>
+</svg>
