@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt12-16-title pt12-16-desc">
+<title id="pt12-16-title">Disagreements persist along two V rays</title>
+<desc id="pt12-16-desc">A two-state Markov chain has conditional mismatch probability one quarter after a match and one half after a mismatch. Measured counts track its eight-observation distribution.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 12      ·      FIG. 12.16</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Disagreements persist along two V rays</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Compare C and V from the same input, then advance both branches together through seven more Vs.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="13" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">NEXT COMPARISON</text>
+<text x="195" y="202" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Match</text>
+<text x="40" y="249" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Match</text>
+<text x="301" y="202" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Differ</text>
+<text x="40" y="318" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Differ</text>
+<rect x="145" y="213" width="101" height="63" rx="5" fill="#006E66"/>
+<text x="195" y="254" font-size="25" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">¾</text>
+<rect x="251" y="213" width="101" height="63" rx="5" fill="#FCE5D5"/>
+<text x="301" y="254" font-size="25" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">¼</text>
+<rect x="145" y="282" width="101" height="63" rx="5" fill="#DBF0E9"/>
+<text x="195" y="323" font-size="25" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">½</text>
+<rect x="251" y="282" width="101" height="63" rx="5" fill="#DBF0E9"/>
+<text x="301" y="323" font-size="25" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">½</text>
+<text x="40" y="382" font-size="16" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Rows give the current state.</text>
+<text x="40" y="417" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">After a disagreement the chance</text>
+<text x="40" y="440" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">of another doubles, from ¼ to ½.</text>
+<line x1="376" y1="156" x2="376" y2="468" stroke="#CCD9DB" stroke-width="1"/>
+<text x="400" y="166" font-size="13" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="0.7">MISMATCH COUNT IN EIGHT OBSERVATIONS</text>
+<rect x="422" y="184" width="13" height="13" rx="2" fill="#006E66"/>
+<text x="442" y="196" font-size="14" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Measured</text>
+<rect x="596" y="184" width="13" height="13" rx="2" fill="#A74024"/>
+<text x="616" y="196" font-size="14" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Markov</text>
+<rect x="770" y="184" width="13" height="13" rx="2" fill="#215EA6"/>
+<text x="790" y="196" font-size="14" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Independent</text>
+<line x1="455" y1="418.0" x2="950" y2="418.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="446" y="423.0" font-size="13" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0%</text>
+<line x1="455" y1="354.0" x2="950" y2="354.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="446" y="359.0" font-size="13" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">10%</text>
+<line x1="455" y1="290.0" x2="950" y2="290.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="446" y="295.0" font-size="13" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">20%</text>
+<line x1="455" y1="226.0" x2="950" y2="226.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="446" y="231.0" font-size="13" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">30%</text>
+<rect x="462" y="365.79" width="13" height="52.21" rx="2" fill="#006E66"/>
+<rect x="477" y="361.05" width="13" height="56.95" rx="2" fill="#A74024"/>
+<rect x="492" y="393.03" width="13" height="24.97" rx="2" fill="#215EA6"/>
+<text x="483" y="440" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="516" y="308.79" width="13" height="109.21" rx="2" fill="#006E66"/>
+<rect x="531" y="304.09000000000003" width="13" height="113.91" rx="2" fill="#A74024"/>
+<rect x="546" y="318.11" width="13" height="99.89" rx="2" fill="#215EA6"/>
+<text x="537" y="440" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="570" y="275.57" width="13" height="142.43" rx="2" fill="#006E66"/>
+<rect x="585" y="273.86" width="13" height="144.14" rx="2" fill="#A74024"/>
+<rect x="600" y="243.2" width="13" height="174.8" rx="2" fill="#215EA6"/>
+<text x="591" y="440" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="624" y="282.15" width="13" height="135.85" rx="2" fill="#006E66"/>
+<rect x="639" y="283.31" width="13" height="134.69" rx="2" fill="#A74024"/>
+<rect x="654" y="243.2" width="13" height="174.8" rx="2" fill="#215EA6"/>
+<text x="645" y="440" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="678" y="315.59000000000003" width="13" height="102.41" rx="2" fill="#006E66"/>
+<rect x="693" y="319.77" width="13" height="98.23" rx="2" fill="#A74024"/>
+<rect x="708" y="308.75" width="13" height="109.25" rx="2" fill="#215EA6"/>
+<text x="699" y="440" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="732" y="359.08" width="13" height="58.92" rx="2" fill="#006E66"/>
+<rect x="747" y="361.33" width="13" height="56.67" rx="2" fill="#A74024"/>
+<rect x="762" y="374.3" width="13" height="43.7" rx="2" fill="#215EA6"/>
+<text x="753" y="440" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="786" y="389.99" width="13" height="28.01" rx="2" fill="#006E66"/>
+<rect x="801" y="392.58" width="13" height="25.42" rx="2" fill="#A74024"/>
+<rect x="816" y="407.07" width="13" height="10.93" rx="2" fill="#215EA6"/>
+<text x="807" y="440" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="840" y="408.94" width="13" height="9.06" rx="2" fill="#006E66"/>
+<rect x="855" y="409.67" width="13" height="8.33" rx="2" fill="#A74024"/>
+<rect x="870" y="416.44" width="13" height="1.56" rx="2" fill="#215EA6"/>
+<text x="861" y="440" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="894" y="416.1" width="13" height="1.9" rx="2" fill="#006E66"/>
+<rect x="909" y="416.33" width="13" height="1.67" rx="2" fill="#A74024"/>
+<rect x="924" y="417.3" width="13" height="0.7" rx="2" fill="#215EA6"/>
+<text x="915" y="440" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">8</text>
+<text x="704" y="469" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">102,948 primes have no neutral observation.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Eight disagreements occur at 305 primes. The limiting probability is 1/384, versus 1/6,561 under independence.</text>
+</g>
+</svg>

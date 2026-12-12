@@ -256,3 +256,20 @@ The [session record](../Sessions/007.md) lists complementary calculations. The i
 | [BandPressure](Checked/BandPressure.lean) | 15 | Finite cuts, integer floors, row implication, steering budget and geometric tails. | [Report](BandPressure.md) |
 
 The [integer pressure computation](../Certificates/ch11_pressure.py) checks (60) over the complete finite table. Lean checks the local rational implication and the arithmetic bounds independently. The growth proof on the infinite tree and the analytic arguments are in the manuscript. [Session 012](../Sessions/012.md) lists the separate checks.
+
+## Chapter 12 · 12 December 2026
+
+[Chapter 12](../Chapters/CH12.md) adds 158 verified declarations in eight units. Each of the 32 results links an exact excerpt from its verified source. Each report gives the file digest and verification scope.
+
+| Unit | Theorems | Checked components | Record |
+|---|---:|---|---|
+| [SpinMultiplicity](Checked/SpinMultiplicity.lean) | 16 | CRT lift factors, bridge identities, prefix fields and parity comparisons. | [Report](SpinMultiplicity.md) |
+| [SpinAction](Checked/SpinAction.lean) | 20 | Binomial modes, checkpoint inequalities, first-contact reflection and the tent endpoint. | [Report](SpinAction.md) |
+| [WordIntegral](Checked/WordIntegral.lean) | 19 | Kernel composition, quotient costs, positive operator bounds and exact budgets. | [Report](WordIntegral.md) |
+| [PathGauge](Checked/PathGauge.lean) | 22 | Boundary cancellation, returns, backward slope estimates and physical ratios. | [Report](PathGauge.md) |
+| [SpinCylinder](Checked/SpinCylinder.lean) | 21 | Progression arithmetic, products, binary shifts and conditional comparisons. | [Report](SpinCylinder.md) |
+| [PascalCCT](Checked/PascalCCT.lean) | 19 | Record counts, active variation, the four-band class and Hamming estimate. | [Report](PascalCCT.md) |
+| [TemporalSpin](Checked/TemporalSpin.lean) | 22 | Exponent margins, bin crossings, bit positions and relative error scaling. | [Report](TemporalSpin.md) |
+| [BranchSpin](Checked/BranchSpin.lean) | 19 | Affine branch examples, transition composition, three-sector counts and least-cost equation. | [Report](BranchSpin.md) |
+
+[Session 013](../Sessions/013.md) lists the separate computations. The complete finite tables, real estimates, path-space limits and arithmetic transfer arguments rely on those computations and the written proofs. Formal coverage remains partial.

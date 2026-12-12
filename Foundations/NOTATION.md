@@ -147,6 +147,20 @@ In (12) the prime-sum scale is $Y$, and $M,K$ are the longer and shorter factor 
 
 Use $Q$ for a general bound on the prime base. At precision $i$ put $d_i=[\lfloor n/q^{i-1}\rfloor]_q$. The angle $\theta_{q^i}(n)$ exceeds or equals $d_i/q$ by $[n]_{q^{i-1}}/q^i<1/q$. A common list $q\le Q$ and a modulus ceiling $q^i\le X$ sample different primes as $i$ changes.
 
+### Arithmetic path integrals in [Chapter 12](../Chapters/CH12.md)
+
+| Notation | Convention |
+|---|---|
+| $P,K,A,m,d$ | Product of the $K$ odd primes, active mask $A$, active count $m$ and displacement $d=2j-m$ with $j$ positive signs. Time in the bridge formulas counts active signs only. |
+| $L(A),W$ | Number of CRT lifts of each path on this mask and number of sign paths satisfying a specified set of readings. The numerical count in one period is $L(A)W$. |
+| $\mathcal I(u),J(f)$ | $\mathcal I(u)=\frac12[(1+u)\log(1+u)+(1-u)\log(1-u)]$. At the endpoints use $0\log0=0$. The path cost $J$ takes the supremum of the time-weighted block costs. |
+| $\mathcal A,D,V_b$ | Action of the observed partition, logarithmic deficit $m\log2-\log W$ and greatest sum of absolute displacements with at most $b$ consecutive bands. |
+| $A_a(\gamma),K_m$ | Sum of edge actions and weighted kernel for length $m$. Adding $\phi(y)-\phi(x)$ to each oriented edge multiplies the path sum by $\exp(\phi(\mathrm{start})-\phi(\mathrm{end}))$. |
+| $R_w,\psi$ | Ratio of actual $Z$ growth to multiplier growth. On the reduced tree $\psi(y)$ is the natural log of this ratio along the unique address to $y$. |
+| $a_i+b_i t,\ d_i$ | Intermediate odd value on the legal progression and number $2^{r_i}$ of binary bins. Flag a zero residue separately. The prime observation and the input quotient vary in different experiments. |
+| $K(Q),\Delta(Q)$ | Number of odd primes through $Q$ and $Q^{-7/82}\log^{175/82}(2Q)$. In the time experiment put $Q=\sqrt x$ unless stated otherwise. |
+| $D_j,F(u,r)$ | C and V branch disagreement indicator and cyclic empirical transition table in (61)–(64). Its cost $J(u,r)$ is a relative entropy, separate from the path functional in (15). |
+
 ## 5. μ-arithmetic, addresses and Baker transport
 
 A **μ-arithmetic** is a system $(\Omega;T_1,\ldots,T_\mu)$ of possibly partial unary generators. Fix the admissible family independently of $n$ before forming its Diophantine atlas $\mathfrak D(n)=\{(\mathfrak A,w):w\text{ legal},\ w(1)=n\}$. Record the root, legality, dimensions and cost convention. Words are chronological, so $w_1w_2$ executes $w_1$ first. See [ARC#s05][], [ARC#s10][] and [ARC#s11][].

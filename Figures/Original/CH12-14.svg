@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt12-14-title pt12-14-desc">
+<title id="pt12-14-title">A Pascal row inside one arithmetic path</title>
+<desc id="pt12-14-desc">Six counts are measured at primes through the square root of the input. Their proportions approach the binomial profile of five fair trials.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 12      ·      FIG. 12.14</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">A Pascal row inside one arithmetic path</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Count the positive spins among five observations, grouping the columns of Figure 12.13.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="13" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">NUMBER OF PRIMES</text>
+<rect x="544" y="150" width="18" height="16" rx="3" fill="#006E66"/>
+<text x="570" y="164" font-size="15" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Observed</text>
+<line x1="700" y1="157" x2="728" y2="157" stroke="#A74024" stroke-width="3"/>
+<text x="737" y="164" font-size="15" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Pascal prediction</text>
+<line x1="107" y1="409.0" x2="953" y2="409.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="94" y="413.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0</text>
+<line x1="107" y1="347.0" x2="953" y2="347.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="94" y="351.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">10,000</text>
+<line x1="107" y1="285.0" x2="953" y2="285.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="94" y="289.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">20,000</text>
+<line x1="107" y1="223.0" x2="953" y2="223.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="94" y="227.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">30,000</text>
+<rect x="146" y="388.86" width="78" height="20.139999999999986" rx="4" fill="#006E66"/>
+<line x1="132" y1="389.05" x2="238" y2="389.05" stroke="#A74024" stroke-width="3"/>
+<text x="185" y="375.86" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3,248</text>
+<text x="185" y="435" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="185" y="465" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="283" y="308.49" width="78" height="100.50999999999999" rx="4" fill="#006E66"/>
+<line x1="269" y1="309.25" x2="375" y2="309.25" stroke="#A74024" stroke-width="3"/>
+<text x="322" y="295.49" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">16,211</text>
+<text x="322" y="435" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="322" y="465" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="420" y="210.59" width="78" height="198.41" rx="4" fill="#006E66"/>
+<line x1="406" y1="209.49" x2="512" y2="209.49" stroke="#A74024" stroke-width="3"/>
+<text x="459" y="197.59" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">32,002</text>
+<text x="459" y="435" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="459" y="465" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="557" y="210.07" width="78" height="198.93" rx="4" fill="#006E66"/>
+<line x1="543" y1="209.49" x2="649" y2="209.49" stroke="#A74024" stroke-width="3"/>
+<text x="596" y="197.07" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">32,086</text>
+<text x="596" y="435" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="596" y="465" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="694" y="309.04" width="78" height="99.95999999999998" rx="4" fill="#006E66"/>
+<line x1="680" y1="309.25" x2="786" y2="309.25" stroke="#A74024" stroke-width="3"/>
+<text x="733" y="296.04" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">16,122</text>
+<text x="733" y="435" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="733" y="465" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="831" y="388.58" width="78" height="20.420000000000016" rx="4" fill="#006E66"/>
+<line x1="817" y1="389.05" x2="923" y2="389.05" stroke="#A74024" stroke-width="3"/>
+<text x="870" y="375.58" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3,293</text>
+<text x="870" y="435" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="870" y="465" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="39" y="435" font-size="14" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Plus signs</text>
+<text x="39" y="465" font-size="14" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">Pascal</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The two centre classes contain 64,088 primes. Ten other primes have a neutral spin and are set aside.</text>
+</g>
+</svg>

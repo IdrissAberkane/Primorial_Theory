@@ -7103,5 +7103,962 @@
     ],
     "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR008",
     "supersedes": null
+  },
+  {
+    "id": "CH12.LEM001",
+    "title": "Exact lifts of a prescribed spin path",
+    "hypotheses": "Complete block of distinct odd primes with any specified neutral positions.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S08.02",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.PROP001",
+      "CH05.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH12-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinMultiplicity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_spin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.THM001",
+    "title": "Pascal bridges at prescribed prime cutoffs",
+    "hypotheses": "Prescribed active mask and feasible endpoint, chronological prime order.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S08.02",
+      "ARC.S08.03"
+    ],
+    "uses": [
+      "CH12.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH12-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinMultiplicity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_spin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.PROP001",
+    "title": "Site fields, neutral steps and the full partition polynomial",
+    "hypotheses": "Complete prime product with individual real fields or formal Laurent variables.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.02",
+      "ARC.S09.06",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH12.LEM001",
+      "CH11.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH12-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinMultiplicity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_spin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.COR001",
+    "title": "The exact peak with all neutral residues retained",
+    "hypotheses": "All residues retained, distinct odd primes, including the empty product.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.02",
+      "ARC.S08.03",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH12.LEM001",
+      "CH12.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH12-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinMultiplicity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_spin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.LEM002",
+    "title": "The entropy cost of one displacement",
+    "hypotheses": "Uniform active signs, attainable displacement, natural logarithms.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.02",
+      "ARC.S08.03",
+      "PFM.L09"
+    ],
+    "uses": [
+      "CH12.LEM001",
+      "CH12.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH12-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinAction.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_action.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.THM002",
+    "title": "Least action through checkpoints and the entropy of a bridge",
+    "hypotheses": "Disjoint consecutive blocks and feasible observations, free or pinned endpoint.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.02",
+      "ARC.S08.03",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH12.THM001",
+      "CH12.LEM002",
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH12-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinAction.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_action.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.PROP002",
+    "title": "Exact first-contact reflection and maximal deviations",
+    "hypotheses": "Uniform fair signs or a reachable endpoint bridge with integral barrier.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S08.02",
+      "ARC.S08.03"
+    ],
+    "uses": [
+      "CH12.LEM002",
+      "CH12.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH12-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinAction.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_action.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.COR002",
+    "title": "A trajectory large-deviation principle and the shape of a rare crossing",
+    "hypotheses": "Piecewise linear paths in uniform norm. Pinned displacements have a limiting speed.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S08.03",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH12.LEM002",
+      "CH12.THM002",
+      "CH12.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH12-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinAction.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_action.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.LEM003",
+    "title": "A chronological path kernel and its coverage defect",
+    "hypotheses": "Finite branching graph. Full coprime carrier domains for transport with nonnegative tests.",
+    "status": "proved",
+    "sources": [
+      "ARC.S09.04",
+      "ARC.S09.05",
+      "ARC.S10.06",
+      "PFM.L01",
+      "PFM.L02",
+      "ISO.R03",
+      "ISO.R17",
+      "GEN.P30"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH07.THM005",
+      "CH08.LEM001",
+      "CH08.THM001",
+      "CH11.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH12-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WordIntegral.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_words.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.THM003",
+    "title": "Resolving the Pascal action into letters, short waits and full turns",
+    "hypotheses": "Unpruned uniform input trits, exact positive X depth, final X and bounded V to X ratio.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.03",
+      "ARC.S10.05",
+      "DIA.L26",
+      "ISO.R04",
+      "PFM.L08",
+      "PFM.L09",
+      "PFM.L10"
+    ],
+    "uses": [
+      "CH12.LEM003",
+      "CH07.LEM001",
+      "CH08.LEM002",
+      "CH08.PROP002",
+      "CH09.LEM004",
+      "CH10.LEM001",
+      "CH11.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH12-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WordIntegral.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_words.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.PROP003",
+    "title": "Uniform concentration of the least waits at a fixed input",
+    "hypotheses": "Any positive half-coordinate above one. Independent fair letters with a predetermined vector of whole turns.",
+    "status": "proved",
+    "sources": [
+      "DIA.L16",
+      "PFM.L01",
+      "PFM.L03",
+      "GEN.P30"
+    ],
+    "uses": [
+      "CH12.LEM003",
+      "CH12.THM003",
+      "CH07.LEM002",
+      "CH07.COR001",
+      "CH08.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH12-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WordIntegral.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_words.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.COR003",
+    "title": "Many central patterns at one exact V count in every final phase",
+    "hypotheses": "Reduced root one. Exact V count after the initial V satisfying (23), positive n.",
+    "status": "proved",
+    "sources": [
+      "DIA.L15",
+      "DIA.L16",
+      "PFM.L03",
+      "PFM.L04",
+      "GEN.P30",
+      "ARC.S10.05"
+    ],
+    "uses": [
+      "CH12.PROP003",
+      "CH07.LEM002",
+      "CH07.COR001",
+      "CH08.COR003",
+      "CH08.PROP002",
+      "CH11.PROP008"
+    ],
+    "figures": [
+      "Figures/Original/CH12-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WordIntegral.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_words.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.LEM004",
+    "title": "The exact boundary correction and the bridge law",
+    "hypotheses": "Additive edge action and finite or convergent bridge kernels.",
+    "status": "proved",
+    "sources": [
+      "ARC.S09.05",
+      "ARC.S10.06",
+      "ISO.R17"
+    ],
+    "uses": [
+      "CH12.LEM003",
+      "CH11.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH12-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PathGauge.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_gauge.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.THM004",
+    "title": "Which changes of action can bridges detect?",
+    "hypotheses": "Signed walks in a weak component. Directed return tests require strong connectivity.",
+    "status": "proved",
+    "sources": [
+      "ARC.S09.05",
+      "ARC.S10.05"
+    ],
+    "uses": [
+      "CH12.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH12-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PathGauge.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_gauge.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.PROP004",
+    "title": "A uniform bound on the affine loss along every simple ACV path",
+    "hypotheses": "Any simple positive ACV path. No restriction on earlier excursions.",
+    "status": "proved",
+    "sources": [
+      "ARC.S09.04",
+      "ARC.S09.05",
+      "DIA.L15",
+      "ISO.R04",
+      "PFM.L10"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH07.LEM003",
+      "CH08.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH12-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PathGauge.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_gauge.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.COR004",
+    "title": "A bounded change from multiplier to physical weights",
+    "hypotheses": "Reduced tree for the bounded potential. Nonnegative coefficients on simple positive paths for the series comparison.",
+    "status": "proved",
+    "sources": [
+      "ARC.S09.04",
+      "ARC.S09.05",
+      "ARC.S10.06",
+      "ISO.R04",
+      "PFM.L10"
+    ],
+    "uses": [
+      "CH12.LEM004",
+      "CH12.THM004",
+      "CH12.PROP004",
+      "CH07.COR001",
+      "CH11.LEM001",
+      "CH11.COR008"
+    ],
+    "figures": [
+      "Figures/Original/CH12-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PathGauge.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_gauge.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.LEM005",
+    "title": "A common progression for every intermediate value",
+    "hypotheses": "Fixed unpruned ACV word and all its legal positive odd inputs.",
+    "status": "proved",
+    "sources": [
+      "ARC.S09.04",
+      "PFM.L01",
+      "PFM.L08",
+      "ISO.R03",
+      "DIA.L15"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH07.COR001",
+      "CH08.LEM002",
+      "CH11.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH12-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinCylinder.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_cylinder.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.THM005",
+    "title": "The joint path integral over arithmetic time and prime coordinates",
+    "hypotheses": "Complete periods in the legal input parameter. Distinct primes above three.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.02",
+      "ARC.S09.04",
+      "ARC.S09.06",
+      "PFM.L08",
+      "PFM.L10",
+      "DIA.L26"
+    ],
+    "uses": [
+      "CH12.LEM005",
+      "CH12.LEM001",
+      "CH12.THM001",
+      "CH12.PROP001",
+      "CH12.LEM003",
+      "CH08.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH12-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinCylinder.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_cylinder.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.PROP005",
+    "title": "Exactly which temporal bits are independent?",
+    "hypotheses": "Continuous uniform input with arbitrary shifts. Prime grid with neutral flags for the finite bound.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S08.02",
+      "ARC.S09.04",
+      "PFM.L01"
+    ],
+    "uses": [
+      "CH12.LEM005",
+      "CH12.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH12-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinCylinder.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_cylinder.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.COR005",
+    "title": "The exact large-prime criterion for joint temporal balance",
+    "hypotheses": "Fixed word and disjoint bits. Complete products with minimum prime tending to infinity.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.02",
+      "ARC.S09.06",
+      "DIA.L26",
+      "ISO.R03"
+    ],
+    "uses": [
+      "CH12.LEM005",
+      "CH12.THM005",
+      "CH12.PROP005",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH12-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinCylinder.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_cylinder.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.LEM006",
+    "title": "The entropy cost of recording a row",
+    "hypotheses": "Specified neutral mask and consecutive records. Omit empty active bands.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S08.02",
+      "ARC.S08.03"
+    ],
+    "uses": [
+      "CH12.LEM001",
+      "CH12.THM001",
+      "CH12.LEM002",
+      "CH12.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH12-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PascalCCT.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_row.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.THM006",
+    "title": "The Pascal–CCT path-integral theorem",
+    "hypotheses": "Either relative prime cutoff at one integer. Uniform over partitions satisfying the stated bound.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.02",
+      "ARC.S07.03",
+      "ARC.S08.01",
+      "ARC.S08.02",
+      "ARC.S08.03",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH12.LEM006",
+      "CH12.LEM001",
+      "CH05.PROP001",
+      "CH05.THM002",
+      "CH05.COR002"
+    ],
+    "figures": [
+      "Figures/Original/CH12-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PascalCCT.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_row.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.PROP006",
+    "title": "How many adaptive cuts preserve fertility?",
+    "hypotheses": "Active sign sequence with adaptive band cuts.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S08.02",
+      "ARC.S08.03"
+    ],
+    "uses": [
+      "CH12.LEM006",
+      "CH12.THM006"
+    ],
+    "figures": [
+      "Figures/Original/CH12-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PascalCCT.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_row.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.COR006",
+    "title": "Numerical rows inside a fertile class",
+    "hypotheses": "All odd primes through the square root of the common window base.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S08.01",
+      "ARC.S08.02",
+      "ARC.S08.03",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH12.LEM006",
+      "CH12.THM006",
+      "CH12.PROP006",
+      "CH12.LEM002",
+      "CH10.LEM001",
+      "CH05.COR002"
+    ],
+    "figures": [
+      "Figures/Original/CH12-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PascalCCT.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_row.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.LEM007",
+    "title": "A common prime horizon for several affine observations",
+    "hypotheses": "Consecutive bands through Q. Integer quotient between the two powers in (49).",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S07.04",
+      "ARC.S08.01"
+    ],
+    "uses": [
+      "CH05.PROP001",
+      "CH05.LEM002",
+      "CH05.LEM003",
+      "CH05.LEM004",
+      "CH05.LEM005",
+      "CH05.LEM006",
+      "CH05.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH12-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TemporalSpin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_time.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.THM007",
+    "title": "A time history measured across primes at one input",
+    "hypotheses": "Positive affine observations on a common quotient. Horizon between observed square roots.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S08.01",
+      "ARC.S08.02",
+      "ARC.S09.04",
+      "PFM.L01"
+    ],
+    "uses": [
+      "CH12.LEM007",
+      "CH12.LEM005",
+      "CH12.PROP005",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH12-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TemporalSpin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_time.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.PROP007",
+    "title": "Independent bits along a growing legal path",
+    "hypotheses": "One legal path. Use the specified disjoint bit positions and an odd-prime row with at least one observation.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S09.04",
+      "ISO.R04",
+      "PFM.L01"
+    ],
+    "uses": [
+      "CH12.LEM005",
+      "CH12.PROP005",
+      "CH12.THM007"
+    ],
+    "figures": [
+      "Figures/Original/CH12-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TemporalSpin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_time.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.COR007",
+    "title": "The temporal Pascal law and its entropy action",
+    "hypotheses": "One bit per time, nonnegative payoffs on ordinary histories. Prime-independent path weights.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.02",
+      "ARC.S08.03",
+      "ARC.S10.06",
+      "PFM.L08"
+    ],
+    "uses": [
+      "CH12.PROP007",
+      "CH12.LEM002",
+      "CH12.THM002",
+      "CH12.COR002",
+      "CH12.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH12-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TemporalSpin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_time.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.LEM008",
+    "title": "The two costs that determine a spin correlation",
+    "hypotheses": "Finite compatible family at one odd input varying in its common class.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S09.04",
+      "ARC.S10.05",
+      "DIA.L15",
+      "ISO.R04"
+    ],
+    "uses": [
+      "CH12.LEM005",
+      "CH12.PROP005",
+      "CH12.THM007",
+      "CH07.LEM001",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH12-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BranchSpin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_branch.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.THM008",
+    "title": "The spin law at one binary expenditure",
+    "hypotheses": "One binary expenditure, distinct horizontal depths in descending order.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.02",
+      "ARC.S09.06",
+      "ARC.S10.05",
+      "PFM.L08"
+    ],
+    "uses": [
+      "CH12.LEM008",
+      "CH12.THM007",
+      "CH10.LEM001",
+      "CH12.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH12-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BranchSpin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_branch.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.PROP008",
+    "title": "The disagreement process on two vertical rays",
+    "hypotheses": "Odd input above one congruent to one modulo three. Compare the two specified V rays.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.02",
+      "ARC.S09.06",
+      "ARC.S10.05",
+      "PFM.L01"
+    ],
+    "uses": [
+      "CH12.LEM008",
+      "CH12.THM008",
+      "CH12.THM007"
+    ],
+    "figures": [
+      "Figures/Original/CH12-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BranchSpin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_branch.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH12.COR008",
+    "title": "Least action for a prescribed number of branch disagreements",
+    "hypotheses": "Growing comparison length below the logarithmic threshold, no neutral observation in a counted history.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.03",
+      "ARC.S09.06",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH12.PROP008",
+      "CH12.LEM002",
+      "CH10.LEM001",
+      "CH12.COR007"
+    ],
+    "figures": [
+      "Figures/Original/CH12-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BranchSpin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch12_branch.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR008",
+    "supersedes": null
   }
 ]

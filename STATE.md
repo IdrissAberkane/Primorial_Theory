@@ -1,6 +1,8 @@
 # Primorial Theory · Current state
 
-**Checkpoint 012 · 12 December 2026 · Equations of state and the physical growth exponent**
+**Checkpoint 013 · 12 December 2026 · The Pascal–CCT path integral**
+
+[Session 013](Sessions/013.md) adds [CH12](Chapters/CH12.md) at local tag `chapter-12` and completes Book IV. The chapter adds 32 proofs with 121 direct dependencies, sixteen coloured figures and eight Lean units. The earlier claims through Session 012 retain their previous scope.
 
 [Session 012](Sessions/012.md) adds [CH11](Chapters/CH11.md) at local tag `chapter-11`. The 32 results have 103 direct dependencies, sixteen figures and eight Lean units. The launch results of Session 011.1 are preserved.
 
@@ -35,10 +37,14 @@
 | Record | Current scope |
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
-| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md) and [CH11](Chapters/CH11.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 239 manuscript results. Session 012 adds 32 results. |
-| [Proof audit](PROOF_AUDIT.md) | 239 written proofs with partial formal coverage, including two worked examples. The first 207 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 1,772 checked theorems in 96 units, 77 certificates and 145 reproducible chapter figures. |
+| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md) and [CH12](Chapters/CH12.md) have manuscript text. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 271 manuscript results. Session 013 adds 32 results. |
+| [Proof audit](PROOF_AUDIT.md) | 271 written proofs with partial formal coverage, including two worked examples. The first 239 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 1,930 checked theorems in 104 units, 85 certificates and 161 reproducible chapter figures. |
+
+**Chapter 12 scope.** Equations (1)–(16) treat CRT lifts, endpoint parity and the path action with and without a pin. Equations (17)–(24) separate the phase-mean census from a deterministic construction at the exact V budget. The bound (30) gives $e^{-12}<Z(y)/(2^h Z(x))\le1$ uniformly on all simple positive paths. The loop at 1 excludes this result on unrestricted paths. Equations (33)–(40) resolve the word on a complete legal input cylinder.
+
+**Pascal–CCT.** For any relative row of $K$ odd primes and at most $b$ consecutive bands with $b\mathcal E(n)\to0$, fixing the neutral mask and the observed displacements still permits $2^{K-o(K)}$ sign lists. CH12.COR006 measures how few can arise at comparable integer sizes. In (51)–(56) the prime varies and a legal path is fixed. Along a word all observed time signs are asymptotically independent at fixed length. For different branches the limiting correlation is zero at distinct binary expenditures and $3^{-|k-k'|}$ at equal expenditures. Equations (61)–(64) give the law and cost of disagreements along the C and V rays. These prime-spin laws impose no uniform ternary launch hypothesis.
 
 **Chapter 11 scope.** Use (3) and (4) for the derivatives on finite families and in the convergence interior. The phase-averaged multiplier series and input selection in (17)–(24) have different hypotheses from the physical law. Equations (25)–(40) resolve fixed patterns and cells. At $s=9/8$ the six-to-seven V comparison in (47) reverses on an exact interval of horizontal activities. Equations (49)–(56) apply to the full reduced closure without a coverage assumption.
 
@@ -58,4 +64,4 @@
 
 **Chapter 5 scope.** CH05.THM001 proves the proposed exponent $1/48$. CH05.THM002 improves it to $7/164$ with a logarithmic factor and hence $1/24$ without it. Use the complete prime count through $\sqrt n$ for angular errors and the complete odd-prime count for spin confinement. At a prime square the inclusive list adds one zero. For a band mean reinstate the factor in CH05.COR002. The horizontal estimates in ARC §§07–08 are available. Vertical sector counts require a finite-grid correction. The weighted assertion in GEN.P31 has its own audit entry. For a fixed layer distinguish a common cutoff on prime bases from a ceiling on moduli, as in CH05.COR003 and PROP003. Earlier orientation and dimension conventions are recorded in [Session 004](Sessions/004.md) and [Session 003](Sessions/003.md).
 
-Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH12 · Arithmetic path integrals and the principle of least action](Chapters/CH12.md) in Book IV. Wait for the user's direction. Final offline HTML assembly remains deferred.
+Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH13 · The Noetherian calculus of Primorial Theory](Chapters/CH13.md) in Book V. Wait for the user's direction. Final offline HTML assembly remains deferred.

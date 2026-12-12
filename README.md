@@ -34,6 +34,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 11 · Pascal and Muhammad as thermodynamic transformations](Chapters/CH11.md) derives the equations of state and the physical occupation law. From 1, every sufficiently high binary band contains at least a constant times its lower endpoint to the power $0.900720987\ldots$ in each fixed ternary residue class, even with final letter A. The proof uses a finite inequality on seventeen trits. [Session 012](Sessions/012.md) records 32 proofs, sixteen figures and eight Lean units.
 
+[Chapter 12 · Arithmetic path integrals and the principle of least action](Chapters/CH12.md) completes Book IV. The Pascal–CCT theorem measures the multiplicity of every observed prime-spin trajectory at a specified resolution. In the other direction, a single large integer supplies Pascal counts along a legal ACV word when the observed prime varies. The gauge calculation bounds the total affine loss along every simple positive path. [Session 013](Sessions/013.md) records 32 proofs, sixteen figures and eight Lean units.
+
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
 | Book | Subject | Chapter files |
@@ -61,6 +63,8 @@ Run these commands from this directory. The standard checks need Python 3.10 or 
 
 ```sh
 python3 -B Tools/project.py check
+python3 -B Tools/project.py trace CH12.THM006
+python3 -B Tools/project.py trace CH12.THM007
 python3 -B Tools/project.py trace CH11.THM001
 python3 -B Tools/project.py trace CH11.THM008
 python3 -B Tools/project.py trace CH10.THM003

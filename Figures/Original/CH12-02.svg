@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt12-2-title pt12-2-desc">
+<title id="pt12-2-title">The parity of the prime count selects the peak</title>
+<desc id="pt12-2-desc">For 3, 5 and 7 the two highest bars count 24 integers each, one more than the centre. Adding 11 puts the peak at zero with 263 integers.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 12      ·      FIG. 12.2</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The parity of the prime count selects the peak</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Keep every residue, including zero. Each bar counts integers in one complete prime product.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="500" y1="151" x2="500" y2="482" stroke="#CCD9DB" stroke-width="1"/>
+<text x="263" y="167" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">3 × 5 × 7  =  105</text>
+<text x="263" y="195" font-size="14" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">THREE AXES</text>
+<line x1="49" y1="398" x2="477" y2="398" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="72" y="358.5" width="34" height="39.5" rx="3" fill="#215EA6"/>
+<text x="89" y="348.5" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">6</text>
+<text x="89" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">−3</text>
+<rect x="130" y="325.5833333333333" width="34" height="72.41666666666669" rx="3" fill="#215EA6"/>
+<text x="147" y="315.5833333333333" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">11</text>
+<text x="147" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">−2</text>
+<rect x="188" y="240.0" width="34" height="158.0" rx="3" fill="#006E66"/>
+<text x="205" y="230.0" font-size="16" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">24</text>
+<text x="205" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="246" y="246.58333333333334" width="34" height="151.41666666666666" rx="3" fill="#A74024"/>
+<text x="263" y="236.58333333333334" font-size="16" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">23</text>
+<text x="263" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="304" y="240.0" width="34" height="158.0" rx="3" fill="#006E66"/>
+<text x="321" y="230.0" font-size="16" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">24</text>
+<text x="321" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="362" y="325.5833333333333" width="34" height="72.41666666666669" rx="3" fill="#215EA6"/>
+<text x="379" y="315.5833333333333" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">11</text>
+<text x="379" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="420" y="358.5" width="34" height="39.5" rx="3" fill="#215EA6"/>
+<text x="437" y="348.5" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">6</text>
+<text x="437" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="263" y="467" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">Spin −1 and +1 each lead by one.</text>
+<text x="738" y="167" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">3 × 5 × 7 × 11  =  1,155</text>
+<text x="738" y="195" font-size="14" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">FOUR AXES</text>
+<line x1="524" y1="398" x2="952" y2="398" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="533" y="379.9771863117871" width="34" height="18.02281368821292" rx="3" fill="#215EA6"/>
+<text x="550" y="369.9771863117871" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">30</text>
+<text x="550" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">−4</text>
+<rect x="580" y="361.3536121673004" width="34" height="36.64638783269959" rx="3" fill="#215EA6"/>
+<text x="597" y="351.3536121673004" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">61</text>
+<text x="597" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">−3</text>
+<rect x="627" y="301.27756653992395" width="34" height="96.72243346007605" rx="3" fill="#215EA6"/>
+<text x="644" y="291.27756653992395" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">161</text>
+<text x="644" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">−2</text>
+<rect x="674" y="281.45247148288973" width="34" height="116.54752851711027" rx="3" fill="#215EA6"/>
+<text x="691" y="271.45247148288973" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">194</text>
+<text x="691" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="721" y="240.0" width="34" height="158.0" rx="3" fill="#006E66"/>
+<text x="738" y="230.0" font-size="16" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">263</text>
+<text x="738" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="768" y="281.45247148288973" width="34" height="116.54752851711027" rx="3" fill="#215EA6"/>
+<text x="785" y="271.45247148288973" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">194</text>
+<text x="785" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="815" y="301.27756653992395" width="34" height="96.72243346007605" rx="3" fill="#215EA6"/>
+<text x="832" y="291.27756653992395" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">161</text>
+<text x="832" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="862" y="361.3536121673004" width="34" height="36.64638783269959" rx="3" fill="#215EA6"/>
+<text x="879" y="351.3536121673004" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">61</text>
+<text x="879" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="909" y="379.9771863117871" width="34" height="18.02281368821292" rx="3" fill="#215EA6"/>
+<text x="926" y="369.9771863117871" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">30</text>
+<text x="926" y="422" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="738" y="467" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">Spin zero leads by 69.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">For an odd number of axes the peaks are ±1. The single prime 3 gives the only tie with zero.</text>
+</g>
+</svg>

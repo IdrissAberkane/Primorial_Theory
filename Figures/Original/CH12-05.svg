@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt12-5-title pt12-5-desc">
+<title id="pt12-5-title">Output strips and input trits</title>
+<desc id="pt12-5-desc">The ACV partition has five strips after reading a final A one step farther. At three X, four V and one C the 45 formal words occupy 26 of 27 starting phases.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 12      ·      FIG. 12.5</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Output strips and input trits</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Two separate counts. Read the last move backwards on the left. Fix three X moves on the right.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">OUTPUT COVERAGE  /  MOD 8</text>
+<text x="506" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">INPUT COUNTS  /  THREE X, FOUR V, ONE C</text>
+<line x1="479" y1="152" x2="479" y2="478" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="40" y="204" width="98" height="45" rx="4" fill="#DBF0E9"/>
+<text x="90.0" y="233" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="40" y="255" width="98" height="63" rx="4" fill="#006E66"/>
+<text x="89.0" y="281" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<text x="89.0" y="306" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="middle" letter-spacing="0">2/8</text>
+<rect x="141" y="204" width="98" height="45" rx="4" fill="#E1ECFB"/>
+<text x="191.0" y="233" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<rect x="141" y="255" width="98" height="63" rx="4" fill="#215EA6"/>
+<text x="190.0" y="281" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<text x="190.0" y="306" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="middle" letter-spacing="0">2/8</text>
+<rect x="242" y="204" width="198" height="45" rx="4" fill="#FCE5D5"/>
+<text x="342.0" y="233" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="242" y="255" width="98" height="63" rx="4" fill="#A74024"/>
+<text x="291.0" y="281" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">AA</text>
+<text x="291.0" y="306" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="middle" letter-spacing="0">2/8</text>
+<rect x="342" y="255" width="48" height="63" rx="4" fill="#A74024"/>
+<text x="366.0" y="281" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">CA</text>
+<text x="366.0" y="306" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="middle" letter-spacing="0">1/8</text>
+<rect x="392" y="255" width="48" height="63" rx="4" fill="#A74024"/>
+<text x="416.0" y="281" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">VA</text>
+<text x="416.0" y="306" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="middle" letter-spacing="0">1/8</text>
+<text x="40" y="355" font-size="19" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Every strip occurs once.</text>
+<text x="40" y="385" font-size="17" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Replace VA by a second CA.</text>
+<text x="40" y="411" font-size="17" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The mass stays at 1 but the gap is 1/8.</text>
+<rect x="40" y="432" width="47" height="34" rx="4" fill="#E1ECFB"/>
+<text x="63" y="455" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="90" y="432" width="47" height="34" rx="4" fill="#E1ECFB"/>
+<text x="113" y="455" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="140" y="432" width="47" height="34" rx="4" fill="#E1ECFB"/>
+<text x="163" y="455" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="190" y="432" width="47" height="34" rx="4" fill="#E1ECFB"/>
+<text x="213" y="455" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="240" y="432" width="47" height="34" rx="4" fill="#E1ECFB"/>
+<text x="263" y="455" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="290" y="432" width="47" height="34" rx="4" fill="#E1ECFB"/>
+<text x="313" y="455" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="340" y="432" width="47" height="34" rx="4" fill="#FCE5D5"/>
+<text x="363" y="455" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="390" y="432" width="47" height="34" rx="4" fill="#DBF0E9"/>
+<text x="413" y="455" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="594" y="200" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Short waits</text>
+<text x="760" y="200" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Turns</text>
+<text x="890" y="200" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Words</text>
+<text x="594" y="229" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0,  2,  1</text>
+<text x="760" y="229" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="890" y="229" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">9</text>
+<text x="594" y="261" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1,  0,  2</text>
+<text x="760" y="261" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="890" y="261" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="505" y="272" width="454" height="30" rx="4" fill="#DBF0E9"/>
+<text x="594" y="293" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">2,  1,  0</text>
+<text x="760" y="293" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="890" y="293" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">27</text>
+<text x="506" y="341" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Legal words at each input phase</text>
+<rect x="508.0" y="430" width="13.5" height="20" rx="2" fill="#006E66"/>
+<rect x="508.0" y="407" width="13.5" height="20" rx="2" fill="#006E66"/>
+<rect x="508.0" y="384" width="13.5" height="20" rx="2" fill="#006E66"/>
+<text x="514.0" y="472" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="524.8" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="524.8" y="407" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="541.6" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="541.6" y="407" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="558.4" y="430" width="13.5" height="20" rx="2" fill="#006E66"/>
+<rect x="558.4" y="407" width="13.5" height="20" rx="2" fill="#006E66"/>
+<rect x="558.4" y="384" width="13.5" height="20" rx="2" fill="#006E66"/>
+<text x="564.4" y="472" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="575.2" y="430" width="13.5" height="20" rx="2" fill="#006E66"/>
+<rect x="575.2" y="407" width="13.5" height="20" rx="2" fill="#006E66"/>
+<rect x="575.2" y="384" width="13.5" height="20" rx="2" fill="#006E66"/>
+<rect x="592.0" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="592.0" y="407" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="608.8" y="430" width="13.5" height="20" rx="2" fill="#006E66"/>
+<rect x="608.8" y="407" width="13.5" height="20" rx="2" fill="#006E66"/>
+<rect x="608.8" y="384" width="13.5" height="20" rx="2" fill="#006E66"/>
+<text x="614.8" y="472" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="625.6" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="625.6" y="407" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="642.4" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="659.2" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="659.2" y="407" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<text x="665.2" y="472" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="676.0" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="676.0" y="407" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="692.8" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="709.6" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<text x="715.6" y="472" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="726.4" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="726.4" y="407" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="743.2" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="760.0" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<text x="766.0" y="472" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="776.8" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="776.8" y="407" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="793.6" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="810.4000000000001" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<text x="816.4000000000001" y="472" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">18</text>
+<rect x="827.2" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="827.2" y="407" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="844.0" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="860.8" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<text x="866.8" y="472" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">21</text>
+<rect x="877.6" y="445" width="13.5" height="5" rx="1" fill="#A74024"/>
+<rect x="894.4000000000001" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="911.2" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="911.2" y="407" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<text x="917.2" y="472" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">24</text>
+<rect x="928.0" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="928.0" y="407" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<rect x="944.8" y="430" width="13.5" height="20" rx="2" fill="#215EA6"/>
+<text x="950.8" y="472" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">26</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The 45 words give a mean of 45/27. The starting phase 22 admits none of them.</text>
+</g>
+</svg>

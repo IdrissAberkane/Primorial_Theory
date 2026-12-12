@@ -493,3 +493,48 @@ The proofs use finite arithmetic and character orthogonality, elementary trigono
 **Growth.** The proof of (59) is computer assisted. The independent final pass in [the certificate](Certificates/ch11_pressure.py) checks all 129,140,163 rows with minimum integer surplus 34,334,908,416. It takes the least of all three lifts at each horizontal edge. Every leaf counts a distinct positive integer by the parent theorem. The factor 291 is uniform, and the threshold for (61) depends on the prescribed modulus. No exchange of a trit limit with a height limit occurs. Equality of convergence sets leaves the exact critical value undecided.
 
 **Verification.** Eight [Lean units](Lean/README.md) add 135 theorems under Lean 4.36.0. Formal coverage of each claim is partial. Real derivatives, asymptotics, the finite table evaluations, the use of first passage on the actual tree and the convergence comparisons rely on the written proofs and linked computations. [Session 012](Sessions/012.md) records the verification scope.
+
+## Session 013 · Chapter 12 · 12 December 2026
+
+**Reviewer.** Codex checked [Arithmetic path integrals and the principle of least action](Chapters/CH12.md) against all 14 assigned source results and ARC §§07–10. All earlier claim records through Session 012 retain their previous scope.
+
+| Result | Scope | Evidence and decision |
+|---|---|---|
+| CH12.LEM001 | Complete block of distinct odd primes with any specified neutral positions. | Apply CRT to the local sign fibres. Keep the empty mask and unreachable displacements. |
+| CH12.THM001 | Prescribed active mask and feasible endpoint, chronological prime order. | Count each pair of successive checkpoints and derive the covariance by exchangeability on the bridge. |
+| CH12.PROP001 | Complete prime product with individual real fields or formal Laurent variables. | Factor the local inventories, distribute cumulative fields and compute the parity expectation. |
+| CH12.COR001 | All residues retained, distinct odd primes, including the empty product. | Within each parity use binomial ratios. Compare zero to one by paired integrals, with direct checks for one and three axes. |
+| CH12.LEM002 | Uniform active signs, attainable displacement, natural logarithms. | Use the binomial mass at its mode for the finite prefactor. Check both endpoints and the sharp quadratic comparisons. |
+| CH12.THM002 | Disjoint consecutive blocks and feasible observations, free or pinned endpoint. | Multiply block counts and subtract endpoint action for a bridge. Quantify the strict cost of refinement. |
+| CH12.PROP002 | Uniform fair signs or a reachable endpoint bridge with integral barrier. | Reflect at the first contact and invert the map. Count or bound the exceptional excursions on each side. |
+| CH12.COR002 | Piecewise linear paths in uniform norm. Pinned displacements have a limiting speed. | Prove compactness and mesh bounds directly. Reflect to prove the unique tent profile and conditional concentration. |
+| CH12.LEM003 | Finite branching graph. Full coprime carrier domains for transport with nonnegative tests. | Cut and rejoin chronological paths. Count output multiplicity before identifying a normalized sum with Haar. |
+| CH12.THM003 | Unpruned uniform input trits, exact positive X depth, final X and bounded V to X ratio. | Resolve the composition into quotient and remainder. Check the three divergences and the normalizing coefficient. |
+| CH12.PROP003 | Any positive half-coordinate above one. Independent fair letters with a predetermined vector of whole turns. | Check both complete twelve-trit operator tables, then insert the cost of each nonempty packet before bounding the two tails. |
+| CH12.COR003 | Reduced root one. Exact V count after the initial V satisfying (23), positive n. | Fill two terminal slots by compensated exchange. Decode the packet vector from the earlier waits and the letters from the address. |
+| CH12.LEM004 | Additive edge action and finite or convergent bridge kernels. | Telescope the signed change. Keep the endpoint multiplier when summing over varying endpoints. |
+| CH12.THM004 | Signed walks in a weak component. Directed return tests require strong connectivity. | Integrate the difference along walks and use repeated returns to isolate the per-step constant. |
+| CH12.PROP004 | Any simple positive ACV path. No restriction on earlier excursions. | Use the independent backward digits on a complete block and distinct ancestors along the path. Sum separate small and large scale losses. |
+| CH12.COR004 | Reduced tree for the bounded potential. Nonnegative coefficients on simple positive paths for the series comparison. | Check both signs of the exponent and all restricted sums. The loop gives an explicit obstruction without pruning. |
+| CH12.LEM005 | Fixed unpruned ACV word and all its legal positive odd inputs. | Track the initial representative and affine slope through every intermediate state. |
+| CH12.THM005 | Complete periods in the legal input parameter. Distinct primes above three. | Factor by prime while retaining all time coordinates within each local factor. Check the terminal weighting convention. |
+| CH12.PROP005 | Continuous uniform input with arbitrary shifts. Prime grid with neutral flags for the finite bound. | A half-turn cancels distinct bit positions. Coincident valuations obstruct universal independence. |
+| CH12.COR005 | Fixed word and disjoint bits. Complete products with minimum prime tending to infinity. | Separate neutral hits from the conditional error and sum the latter through squared relative deviations. Keep incomplete intervals separate. |
+| CH12.LEM006 | Specified neutral mask and consecutive records. Omit empty active bands. | Bound the product of binomial coefficients by the action and the exact sum of logarithmic costs. |
+| CH12.THM006 | Either relative prime cutoff at one integer. Uniform over partitions satisfying the stated bound. | Use the complete odd-prime denominator for all subintervals. Charge neutral positions by divisibility and bound the central atom. |
+| CH12.PROP006 | Active sign sequence with adaptive band cuts. | Optimize the sign of each band and control the action above and below by the largest captured variation. |
+| CH12.COR006 | All odd primes through the square root of the common window base. | Bound the small numerical support and both Hamming tails. The union covers every integer in the window, including rows with different masks. |
+| CH12.LEM007 | Consecutive bands through Q. Integer quotient between the two powers in (49). | Reuse the dyadic estimates of Chapter 5. For small dual frequencies substitute a second derivative test with a strict power margin. |
+| CH12.THM007 | Positive affine observations on a common quotient. Horizon between observed square roots. | Pull the event back to a union of intervals. Count all boundary exceptions by the product (52) before summing the errors. |
+| CH12.PROP007 | One legal path. Use the specified disjoint bit positions and an odd-prime row with at least one observation. | Check binary expenditure and growth of the total frequency. Distinguish total variation from uniform relative error. |
+| CH12.COR007 | One bit per time, nonnegative payoffs on ordinary histories. Prime-independent path weights. | Bound the smallest atom and transfer the comparison to all unions, conditional bridges and nonnegative sums. |
+| CH12.LEM008 | Finite compatible family at one odd input varying in its common class. | Distinct binary expenditures cancel. Odd frequency ratios give the tied correlation and equal costs force constant output difference. |
+| CH12.THM008 | One binary expenditure, distinct horizontal depths in descending order. | Uniformity conditional on the current half interval persists under the odd multiplier. This proves the full chain law. |
+| CH12.PROP008 | Odd input above one congruent to one modulo three. Compare the two specified V rays. | Count four images of each third and project to two states. Check the stationary covariance and finite-row approximation. |
+| CH12.COR008 | Growing comparison length below the logarithmic threshold, no neutral observation in a counted history. | Bound relative errors uniformly. Count cyclic transitions including both constant paths, then minimize the conditional relative entropy. |
+
+**Path spaces.** The law on a complete CRT period gives the exact lift count. Equations (43)–(48) concern the actual pointwise record and its conditional CRT class. Its exponential multiplicity is compatible with a probability tending to zero. Equation (56) instead fixes the numerical input and varies the prime across a single legal time history. The empirical prime law makes no independence assumption about the ordered primes of a single row.
+
+**ACV scope.** The count in (24) uses exactly the stated number of Vs after leaving the reduced root. The two price inequalities in (22) use complete finite state tables. The absolute bound on the loss in (30) needs simplicity and improves the length-dependent estimate of CH08.LEM003 on that domain. No modification of the earlier theorem is necessary.
+
+**Verification.** Eight [Lean units](Lean/README.md) add 158 declarations with partial formal coverage for all 32 claims. The analytic estimates, infinite path limits, bridge asymptotics, full computational tables and use of the CCT rely on the written proofs and linked computations. [Session 013](Sessions/013.md) records the verification scope.

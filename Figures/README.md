@@ -240,3 +240,26 @@ The [sixteen plates](../Chapters/CH11.md) share [type and colour settings](../To
 | [11.14](Original/CH11-14.svg) | [Flux](../Tools/ch11_flux.py) | The two budget cuts and local parent entropy. |
 | [11.15](Original/CH11-15.svg) | [Pressure](../Tools/ch11_pressure.py) | The complete first-crossing cut at 128. |
 | [11.16](Original/CH11-16.svg) | [Pressure](../Tools/ch11_pressure.py) | Selecting all three phases in one height window. |
+
+## Chapter 12 · Arithmetic path integrals and the principle of least action
+
+The [sixteen plates](../Chapters/CH12.md) use [common settings](../Tools/ch12_plate.py). Each generator verifies the existing pair by default. Pass `--write` to reproduce it.
+
+| Figure | Generator | Content |
+|---|---|---|
+| [12.1](Original/CH12-01.svg) | [Spin](../Tools/ch12_spin.py) | Twenty returning sign paths on six active axes. |
+| [12.2](Original/CH12-02.svg) | [Spin](../Tools/ch12_spin.py) | Modes at three and four prime axes including the neutral steps. |
+| [12.3](Original/CH12-03.svg) | [Action](../Tools/ch12_action.py) | The exact bridge count through intermediate points. |
+| [12.4](Original/CH12-04.svg) | [Action](../Tools/ch12_action.py) | First contact, reflection and the minimizing tent. |
+| [12.5](Original/CH12-05.svg) | [Words](../Tools/ch12_words.py) | Stopping coverage and short-wait inventories. |
+| [12.6](Original/CH12-06.svg) | [Words](../Tools/ch12_words.py) | Twenty greedy waits and the final two letters reserved for steering. |
+| [12.7](Original/CH12-07.svg) | [Gauge](../Tools/ch12_gauge.py) | Endpoint factors on a weighted diamond. |
+| [12.8](Original/CH12-08.svg) | [Gauge](../Tools/ch12_gauge.py) | How the complete block controls visits by a simple path. |
+| [12.9](Original/CH12-09.svg) | [Cylinder](../Tools/ch12_cylinder.py) | Joint histories along AV at primes five and seven. |
+| [12.10](Original/CH12-10.svg) | [Cylinder](../Tools/ch12_cylinder.py) | A continuous binary code and its finite prime grid. |
+| [12.11](Original/CH12-11.svg) | [Row](../Tools/ch12_row.py) | Four readings of a row with 1,228 odd primes. |
+| [12.12](Original/CH12-12.svg) | [Row](../Tools/ch12_row.py) | Adaptive cuts and distance from every integer in the window. |
+| [12.13](Original/CH12-13.svg) | [Time](../Tools/ch12_time.py) | The 32 sign histories along VAVA from one integer. |
+| [12.14](Original/CH12-14.svg) | [Time](../Tools/ch12_time.py) | The temporal Pascal row as the prime varies. |
+| [12.15](Original/CH12-15.svg) | [Branch](../Tools/ch12_branch.py) | Six sectors for the C and V branches. |
+| [12.16](Original/CH12-16.svg) | [Branch](../Tools/ch12_branch.py) | Eight comparisons on two rays and the Markov prediction. |

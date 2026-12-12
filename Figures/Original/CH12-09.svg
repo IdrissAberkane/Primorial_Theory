@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt12-9-title pt12-9-desc">
+<title id="pt12-9-title">One word, two prime observations</title>
+<desc id="pt12-9-desc">All spin histories modulo 5 and 7. The highlighted columns give t = 9 modulo 35, hence 59 to 39 to 157. Only five histories occur modulo 5 and seven modulo 7.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 12      ·      FIG. 12.9</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One word, two prime observations</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The word AV sends   5 + 6t   to   3 + 4t   and then to   13 + 16t.   Each column follows one start.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="43" y="171" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">MODULO 5</text>
+<text x="43" y="202" font-size="16" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">t  mod  5</text>
+<text x="391" y="171" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">t = 9</text>
+<text x="43" y="252" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Start</text>
+<text x="43" y="307" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">After A</text>
+<text x="43" y="362" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">After V</text>
+<text x="151" y="202" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="125" y="221" width="52" height="48" rx="4" fill="#E6E9EA"/>
+<text x="151" y="253" font-size="24" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="125" y="276" width="52" height="48" rx="4" fill="#FCE5D5"/>
+<text x="151" y="308" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="125" y="331" width="52" height="48" rx="4" fill="#FCE5D5"/>
+<text x="151" y="363" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<text x="211" y="202" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="185" y="221" width="52" height="48" rx="4" fill="#DBF0E9"/>
+<text x="211" y="253" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="185" y="276" width="52" height="48" rx="4" fill="#DBF0E9"/>
+<text x="211" y="308" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="185" y="331" width="52" height="48" rx="4" fill="#FCE5D5"/>
+<text x="211" y="363" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<text x="271" y="202" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="245" y="221" width="52" height="48" rx="4" fill="#DBF0E9"/>
+<text x="271" y="253" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="245" y="276" width="52" height="48" rx="4" fill="#DBF0E9"/>
+<text x="271" y="308" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="245" y="331" width="52" height="48" rx="4" fill="#E6E9EA"/>
+<text x="271" y="363" font-size="24" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="331" y="202" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="305" y="221" width="52" height="48" rx="4" fill="#FCE5D5"/>
+<text x="331" y="253" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="305" y="276" width="52" height="48" rx="4" fill="#E6E9EA"/>
+<text x="331" y="308" font-size="24" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="305" y="331" width="52" height="48" rx="4" fill="#DBF0E9"/>
+<text x="331" y="363" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="361" y="180" width="60" height="205" rx="7" fill="#215EA6"/>
+<text x="391" y="202" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="365" y="221" width="52" height="48" rx="4" fill="#FCE5D5"/>
+<text x="391" y="253" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="365" y="276" width="52" height="48" rx="4" fill="#FCE5D5"/>
+<text x="391" y="308" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="365" y="331" width="52" height="48" rx="4" fill="#DBF0E9"/>
+<text x="391" y="363" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<text x="456" y="171" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">MODULO 7</text>
+<text x="456" y="202" font-size="16" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">t  mod  7</text>
+<text x="684" y="171" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">t = 9</text>
+<text x="456" y="252" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Start</text>
+<text x="456" y="307" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">After A</text>
+<text x="456" y="362" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">After V</text>
+<text x="564" y="202" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="538" y="221" width="52" height="48" rx="4" fill="#FCE5D5"/>
+<text x="564" y="253" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="538" y="276" width="52" height="48" rx="4" fill="#DBF0E9"/>
+<text x="564" y="308" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="538" y="331" width="52" height="48" rx="4" fill="#FCE5D5"/>
+<text x="564" y="363" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<text x="624" y="202" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="598" y="221" width="52" height="48" rx="4" fill="#FCE5D5"/>
+<text x="624" y="253" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="598" y="276" width="52" height="48" rx="4" fill="#E6E9EA"/>
+<text x="624" y="308" font-size="24" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="598" y="331" width="52" height="48" rx="4" fill="#DBF0E9"/>
+<text x="624" y="363" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="654" y="180" width="60" height="205" rx="7" fill="#215EA6"/>
+<text x="684" y="202" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="658" y="221" width="52" height="48" rx="4" fill="#DBF0E9"/>
+<text x="684" y="253" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="658" y="276" width="52" height="48" rx="4" fill="#FCE5D5"/>
+<text x="684" y="308" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="658" y="331" width="52" height="48" rx="4" fill="#DBF0E9"/>
+<text x="684" y="363" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<text x="744" y="202" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="718" y="221" width="52" height="48" rx="4" fill="#DBF0E9"/>
+<text x="744" y="253" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="718" y="276" width="52" height="48" rx="4" fill="#DBF0E9"/>
+<text x="744" y="308" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="718" y="331" width="52" height="48" rx="4" fill="#FCE5D5"/>
+<text x="744" y="363" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<text x="804" y="202" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="778" y="221" width="52" height="48" rx="4" fill="#DBF0E9"/>
+<text x="804" y="253" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="778" y="276" width="52" height="48" rx="4" fill="#FCE5D5"/>
+<text x="804" y="308" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="778" y="331" width="52" height="48" rx="4" fill="#E6E9EA"/>
+<text x="804" y="363" font-size="24" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="864" y="202" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="838" y="221" width="52" height="48" rx="4" fill="#E6E9EA"/>
+<text x="864" y="253" font-size="24" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="838" y="276" width="52" height="48" rx="4" fill="#DBF0E9"/>
+<text x="864" y="308" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="838" y="331" width="52" height="48" rx="4" fill="#DBF0E9"/>
+<text x="864" y="363" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<text x="924" y="202" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="898" y="221" width="52" height="48" rx="4" fill="#FCE5D5"/>
+<text x="924" y="253" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="898" y="276" width="52" height="48" rx="4" fill="#FCE5D5"/>
+<text x="924" y="308" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="898" y="331" width="52" height="48" rx="4" fill="#FCE5D5"/>
+<text x="924" y="363" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<line x1="427" y1="155" x2="427" y2="386" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="40" y="405" width="920" height="73" rx="6" fill="#E1ECFB"/>
+<text x="55" y="433" font-size="14" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="1">THE MARKED PAIR</text>
+<text x="55" y="461" font-size="19" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">t = 9  mod  35</text>
+<text x="312" y="452" font-size="24" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">59   →   39   →   157</text>
+<text x="647" y="433" font-size="19" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">mod 5      −     −     +</text>
+<text x="647" y="461" font-size="19" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">mod 7      +     −     +</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Any left column can pair with any right column. Exactly 35 combined histories occur as t runs from 0 to 34.</text>
+</g>
+</svg>

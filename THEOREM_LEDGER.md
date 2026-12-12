@@ -247,6 +247,38 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH11.THM008](Chapters/CH11.md) | A certified physical growth exponent above nine tenths | proved | CH11.LEM008, CH07.COR001, CH11.LEM001 | partial |
 | [CH11.PROP008](Chapters/CH11.md) | Every sufficiently high binary band contains fresh launches in each phase | proved | CH11.THM008, CH11.LEM008, CH07.LEM002, CH07.COR001, CH11.LEM002 | partial |
 | [CH11.COR008](Chapters/CH11.md) | One physical abscissa for the tree and every prescribed A phase | proved | CH11.THM008, CH11.PROP008, CH07.COR001, CH08.THM013, CH11.LEM001 | partial |
+| [CH12.LEM001](Chapters/CH12.md) | Exact lifts of a prescribed spin path | proved | CH01.LEM001, CH01.PROP001, CH05.LEM001 | partial |
+| [CH12.THM001](Chapters/CH12.md) | Pascal bridges at prescribed prime cutoffs | proved | CH12.LEM001 | partial |
+| [CH12.PROP001](Chapters/CH12.md) | Site fields, neutral steps and the full partition polynomial | proved | CH12.LEM001, CH11.THM001 | partial |
+| [CH12.COR001](Chapters/CH12.md) | The exact peak with all neutral residues retained | proved | CH12.LEM001, CH12.PROP001 | partial |
+| [CH12.LEM002](Chapters/CH12.md) | The entropy cost of one displacement | proved | CH12.LEM001, CH12.THM001 | partial |
+| [CH12.THM002](Chapters/CH12.md) | Least action through checkpoints and the entropy of a bridge | proved | CH12.THM001, CH12.LEM002, CH10.LEM001 | partial |
+| [CH12.PROP002](Chapters/CH12.md) | Exact first-contact reflection and maximal deviations | proved | CH12.LEM002, CH12.THM002 | partial |
+| [CH12.COR002](Chapters/CH12.md) | A trajectory large-deviation principle and the shape of a rare crossing | proved | CH12.LEM002, CH12.THM002, CH12.PROP002 | partial |
+| [CH12.LEM003](Chapters/CH12.md) | A chronological path kernel and its coverage defect | proved | CH07.LEM001, CH07.THM005, CH08.LEM001, CH08.THM001, CH11.LEM001 | partial |
+| [CH12.THM003](Chapters/CH12.md) | Resolving the Pascal action into letters, short waits and full turns | proved | CH12.LEM003, CH07.LEM001, CH08.LEM002, CH08.PROP002, CH09.LEM004, CH10.LEM001, CH11.THM003 | partial |
+| [CH12.PROP003](Chapters/CH12.md) | Uniform concentration of the least waits at a fixed input | proved | CH12.LEM003, CH12.THM003, CH07.LEM002, CH07.COR001, CH08.COR001 | partial |
+| [CH12.COR003](Chapters/CH12.md) | Many central patterns at one exact V count in every final phase | proved | CH12.PROP003, CH07.LEM002, CH07.COR001, CH08.COR003, CH08.PROP002, CH11.PROP008 | partial |
+| [CH12.LEM004](Chapters/CH12.md) | The exact boundary correction and the bridge law | proved | CH12.LEM003, CH11.LEM001 | partial |
+| [CH12.THM004](Chapters/CH12.md) | Which changes of action can bridges detect? | proved | CH12.LEM004 | partial |
+| [CH12.PROP004](Chapters/CH12.md) | A uniform bound on the affine loss along every simple ACV path | proved | CH03.THM002, CH07.LEM003, CH08.LEM003 | partial |
+| [CH12.COR004](Chapters/CH12.md) | A bounded change from multiplier to physical weights | proved | CH12.LEM004, CH12.THM004, CH12.PROP004, CH07.COR001, CH11.LEM001, CH11.COR008 | partial |
+| [CH12.LEM005](Chapters/CH12.md) | A common progression for every intermediate value | proved | CH07.LEM001, CH07.COR001, CH08.LEM002, CH11.LEM001 | partial |
+| [CH12.THM005](Chapters/CH12.md) | The joint path integral over arithmetic time and prime coordinates | proved | CH12.LEM005, CH12.LEM001, CH12.THM001, CH12.PROP001, CH12.LEM003, CH08.LEM002 | partial |
+| [CH12.PROP005](Chapters/CH12.md) | Exactly which temporal bits are independent? | proved | CH12.LEM005, CH12.THM005 | partial |
+| [CH12.COR005](Chapters/CH12.md) | The exact large-prime criterion for joint temporal balance | proved | CH12.LEM005, CH12.THM005, CH12.PROP005, CH01.PROP001 | partial |
+| [CH12.LEM006](Chapters/CH12.md) | The entropy cost of recording a row | proved | CH12.LEM001, CH12.THM001, CH12.LEM002, CH12.THM002 | partial |
+| [CH12.THM006](Chapters/CH12.md) | The Pascal–CCT path-integral theorem | proved | CH12.LEM006, CH12.LEM001, CH05.PROP001, CH05.THM002, CH05.COR002 | partial |
+| [CH12.PROP006](Chapters/CH12.md) | How many adaptive cuts preserve fertility? | proved | CH12.LEM006, CH12.THM006 | partial |
+| [CH12.COR006](Chapters/CH12.md) | Numerical rows inside a fertile class | proved | CH12.LEM006, CH12.THM006, CH12.PROP006, CH12.LEM002, CH10.LEM001, CH05.COR002 | partial |
+| [CH12.LEM007](Chapters/CH12.md) | A common prime horizon for several affine observations | proved | CH05.PROP001, CH05.LEM002, CH05.LEM003, CH05.LEM004, CH05.LEM005, CH05.LEM006, CH05.THM002 | partial |
+| [CH12.THM007](Chapters/CH12.md) | A time history measured across primes at one input | proved | CH12.LEM007, CH12.LEM005, CH12.PROP005, CH05.PROP001 | partial |
+| [CH12.PROP007](Chapters/CH12.md) | Independent bits along a growing legal path | proved | CH12.LEM005, CH12.PROP005, CH12.THM007 | partial |
+| [CH12.COR007](Chapters/CH12.md) | The temporal Pascal law and its entropy action | proved | CH12.PROP007, CH12.LEM002, CH12.THM002, CH12.COR002, CH12.LEM003 | partial |
+| [CH12.LEM008](Chapters/CH12.md) | The two costs that determine a spin correlation | proved | CH12.LEM005, CH12.PROP005, CH12.THM007, CH07.LEM001, CH05.PROP001 | partial |
+| [CH12.THM008](Chapters/CH12.md) | The spin law at one binary expenditure | proved | CH12.LEM008, CH12.THM007, CH10.LEM001, CH12.LEM003 | partial |
+| [CH12.PROP008](Chapters/CH12.md) | The disagreement process on two vertical rays | proved | CH12.LEM008, CH12.THM008, CH12.THM007 | partial |
+| [CH12.COR008](Chapters/CH12.md) | Least action for a prescribed number of branch disagreements | proved | CH12.PROP008, CH12.LEM002, CH10.LEM001, CH12.COR007 | partial |
 
 ## Approved objectives
 
@@ -265,7 +297,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 26 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 32 |
-| [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 0 |
+| [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 32 |
 | [CH13](Chapters/CH13.md) | discrete arithmetic conservation theorem | CH01, CH02, CH04, CH07, CH10 | 0 |
 | [CH14](Chapters/CH14.md) | arithmetic Gauss–Green theorem | CH05, CH13 | 0 |
 | [CH15](Chapters/CH15.md) | protected arithmetic mixing theorem | CH07, CH09, CH10, CH13 | 0 |
