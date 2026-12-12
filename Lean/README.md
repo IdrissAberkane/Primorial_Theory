@@ -273,3 +273,14 @@ The [integer pressure computation](../Certificates/ch11_pressure.py) checks (60)
 | [BranchSpin](Checked/BranchSpin.lean) | 19 | Affine branch examples, transition composition, three-sector counts and least-cost equation. | [Report](BranchSpin.md) |
 
 [Session 013](../Sessions/013.md) lists the separate computations. The complete finite tables, real estimates, path-space limits and arithmetic transfer arguments rely on those computations and the written proofs. Formal coverage remains partial.
+
+### Chapter 11 · Branch reproduction
+
+| Unit | Theorems | Scope |
+|---|---:|---|
+| [BranchStep](BranchStep.md) | 8 | Affine permutations, unweighted generation and scale-one factors |
+| [TritRefresh](TritRefresh.md) | 10 | Clock lap, legality and the opposite orders of the three lifts |
+| [RankOne](RankOne.md) | 5 | Descent of the period, collapse and repeated doubling |
+| [RenewalRatio](RenewalRatio.md) | 9 | Compositions, adjacent probabilities and the central lower bound |
+
+[Session 013.1](../Sessions/013.1.md) distinguishes these checks from the limit argument and from the hypothesis of balance in all fixed precisions.

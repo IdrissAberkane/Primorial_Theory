@@ -538,3 +538,15 @@ The proofs use finite arithmetic and character orthogonality, elementary trigono
 **ACV scope.** The count in (24) uses exactly the stated number of Vs after leaving the reduced root. The two price inequalities in (22) use complete finite state tables. The absolute bound on the loss in (30) needs simplicity and improves the length-dependent estimate of CH08.LEM003 on that domain. No modification of the earlier theorem is necessary.
 
 **Verification.** Eight [Lean units](Lean/README.md) add 158 declarations with partial formal coverage for all 32 claims. The analytic estimates, infinite path limits, bridge asymptotics, full computational tables and use of the CCT rely on the written proofs and linked computations. [Session 013](Sessions/013.md) records the verification scope.
+
+## Session 013.1 · 12 December 2026 · Haar reproduction
+
+[Chapter 11](Chapters/CH11.md), equations (65)–(76). All three results have partial formal coverage.
+
+| ID | Hypotheses | Evidence and scope |
+|---|---|---|
+| CH11.THM009 | Unit counts over all legal edges without pruning in the tested row. | A and C consume one trit. The unweighted factor is five thirds. The three inverse slopes give a separate scale-one identity. |
+| CH11.PROP009 | Selected waits zero, q and 2q for each active input. | A full lap restores the consumed digit in three lifts. Each letter gives a whole copy. Inverse branches contract residue differences by one trit per step, giving a rank-one power for arbitrary input counts. Distinct outputs need the separation or initial interval in the statement. This argument alone gives no doubling per binary bit. |
+| CH11.THM010 | Arbitrary fixed signed odd root and all depths. Every fixed precision is asymptotically Haar in launch bands or endpoint bands. The weaker endpoint ceiling hypothesis also suffices. | Apply the parent rule to the last k horizontal actions. Use the integer cutoff hypothesis for fixed k before taking larger k. Central probability controls past normalized counts, a tilted supremum controls future counts and paired kernels remove the rounding error. This gives the adjacent ratio, subband distribution and the factor for every fixed final word. No density or unconditional Haar claim is used or inferred. |
+
+**Verification.** [Four Lean units](Lean/README.md) check 32 finite declarations, including the descent to a constant row. The limit estimates are written proofs. The [certificate](Certificates/ch11_reproduce.py) checks seven lift levels for both signs, six rounds of selected births, the two probability ratios and 329 suffixes with their input classes. [Figure 11.17](Figures/Original/CH11-17.svg) shows the direct lifts. [Figure 11.18](Figures/Original/CH11-18.svg) shows the conditional physical shares. [Figure 11.19](Figures/Original/CH11-19.svg) gives the matrix powers. All seven rank-one tests are computational checks of the general written proof.

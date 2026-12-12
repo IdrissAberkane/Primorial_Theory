@@ -8060,5 +8060,98 @@
     ],
     "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR008",
     "supersedes": null
+  },
+  {
+    "id": "CH11.THM009",
+    "title": "What one generation inherits",
+    "hypotheses": "All legal immediate children of parents equidistributed modulo 3q. No deletion in the tested edges. Inverse-slope weights specified separately.",
+    "status": "proved",
+    "sources": [
+      "DIA.L18",
+      "ISO.R01",
+      "PFM.L01",
+      "PFM.L08"
+    ],
+    "uses": [
+      "CH06.THM002",
+      "CH07.THM005",
+      "CH11.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH11-17.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BranchStep.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_reproduce.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013.1 · 12 December 2026 · CH11.THM009",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.PROP009",
+    "title": "Two complete copies at the original precision",
+    "hypotheses": "The doubled row has equal inputs modulo q, a power of three at least three. The rank-one formula allows any counts. Pre-action waits zero, q and 2q. Distinctness needs separated parents and no deleted step.",
+    "status": "proved",
+    "sources": [
+      "DIA.L18",
+      "ISO.R01",
+      "PFM.L01"
+    ],
+    "uses": [
+      "CH01.LEM005",
+      "CH06.THM002",
+      "CH11.THM009",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-17.svg",
+      "Figures/Original/CH11-19.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TritRefresh.lean",
+      "Lean/Checked/RankOne.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_reproduce.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013.1 · 12 December 2026 · CH11.PROP009",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.THM010",
+    "title": "Haar balance forces doubling in consecutive physical bands",
+    "hypotheses": "Fixed signed odd root, all horizontal depths and unit counts. Assume Haar convergence at every fixed precision for launches or endpoints in binary bands, or for endpoint counts below integer bit cutoffs.",
+    "status": "proved",
+    "sources": [
+      "ISO.R01",
+      "PFM.L01",
+      "PFM.L07",
+      "PFM.L08",
+      "PFM.L22"
+    ],
+    "uses": [
+      "CH08.THM013",
+      "CH07.COR001",
+      "CH08.LEM002",
+      "CH11.THM009",
+      "CH11.LEM003",
+      "CH08.PROP005"
+    ],
+    "figures": [
+      "Figures/Original/CH11-18.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RenewalRatio.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_reproduce.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 013.1 · 12 December 2026 · CH11.THM010",
+    "supersedes": null
   }
 ]

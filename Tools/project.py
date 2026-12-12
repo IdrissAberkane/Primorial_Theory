@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',26),('CH10',31),('CH11',32),('CH12',32)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',26),('CH10',31),('CH11',35),('CH12',32)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -229,6 +229,7 @@ def main():
                        'Certificates/ch11_mean.py','Certificates/ch11_pascal.py',
                        'Certificates/ch11_physical.py','Certificates/ch11_muhammad.py',
                        'Certificates/ch11_flux.py','Certificates/ch11_pressure.py',
+                       'Certificates/ch11_reproduce.py',
                        'Tools/ch11_gibbs.py','Tools/ch11_exchange.py',
                        'Tools/ch11_mean.py','Tools/ch11_pascal.py',
                        'Tools/ch11_physical.py','Tools/ch11_muhammad.py',

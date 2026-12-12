@@ -263,3 +263,11 @@ The [sixteen plates](../Chapters/CH12.md) use [common settings](../Tools/ch12_pl
 | [12.14](Original/CH12-14.svg) | [Time](../Tools/ch12_time.py) | The temporal Pascal row as the prime varies. |
 | [12.15](Original/CH12-15.svg) | [Branch](../Tools/ch12_branch.py) | Six sectors for the C and V branches. |
 | [12.16](Original/CH12-16.svg) | [Branch](../Tools/ch12_branch.py) | Eight comparisons on two rays and the Markov prediction. |
+
+### Chapter 11 · Branch reproduction
+
+| Figure | Source | Mathematics |
+|---|---|---|
+| [11.17](Original/CH11-17.svg) | [Reproduction](../Certificates/ch11_reproduce.py) | Three lifts from each active parent give one A copy and one C copy modulo 27. |
+| [11.18](Original/CH11-18.svg) | [Reproduction](../Certificates/ch11_reproduce.py) | Limiting branch shares in an actual band under the all-precision Haar hypothesis. |
+| [11.19](Original/CH11-19.svg) | [Reproduction](../Certificates/ch11_reproduce.py) | Three successive powers on the wheel modulo 27. The third has identical rows. |

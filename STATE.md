@@ -1,6 +1,8 @@
 # Primorial Theory · Current state
 
-**Checkpoint 013 · 12 December 2026 · The Pascal–CCT path integral**
+**Checkpoint 013.1 · 12 December 2026 · Haar reproduction and binary doubling**
+
+[Session 013.1](Sessions/013.1.md) adds three results to [Chapter 11](Chapters/CH11.md) at local tag session-013.1. Equation (66a) gives two copies and a rank-one power at a selected X depth. Equations (68)–(76) prove conditional doubling in successive binary bands, Haar balance in every fixed relative subinterval and the limiting A, C and V shares.
 
 [Session 013](Sessions/013.md) adds [CH12](Chapters/CH12.md) at local tag `chapter-12` and completes Book IV. The chapter adds 32 proofs with 121 direct dependencies, sixteen coloured figures and eight Lean units. The earlier claims through Session 012 retain their previous scope.
 
@@ -38,9 +40,9 @@
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
 | [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md) and [CH12](Chapters/CH12.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 271 manuscript results. Session 013 adds 32 results. |
-| [Proof audit](PROOF_AUDIT.md) | 271 written proofs with partial formal coverage, including two worked examples. The first 239 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 1,930 checked theorems in 104 units, 85 certificates and 161 reproducible chapter figures. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 274 manuscript results. Session 013.1 adds three results. |
+| [Proof audit](PROOF_AUDIT.md) | 274 written proofs with partial formal coverage, including two worked examples. The first 271 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 1,962 checked theorems in 108 units, 86 certificates and 164 reproducible chapter figures. |
 
 **Chapter 12 scope.** Equations (1)–(16) treat CRT lifts, endpoint parity and the path action with and without a pin. Equations (17)–(24) separate the phase-mean census from a deterministic construction at the exact V budget. The bound (30) gives $e^{-12}<Z(y)/(2^h Z(x))\le1$ uniformly on all simple positive paths. The loop at 1 excludes this result on unrestricted paths. Equations (33)–(40) resolve the word on a complete legal input cylinder.
 

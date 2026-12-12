@@ -279,6 +279,9 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH12.THM008](Chapters/CH12.md) | The spin law at one binary expenditure | proved | CH12.LEM008, CH12.THM007, CH10.LEM001, CH12.LEM003 | partial |
 | [CH12.PROP008](Chapters/CH12.md) | The disagreement process on two vertical rays | proved | CH12.LEM008, CH12.THM008, CH12.THM007 | partial |
 | [CH12.COR008](Chapters/CH12.md) | Least action for a prescribed number of branch disagreements | proved | CH12.PROP008, CH12.LEM002, CH10.LEM001, CH12.COR007 | partial |
+| [CH11.THM009](Chapters/CH11.md) | What one generation inherits | proved | CH06.THM002, CH07.THM005, CH11.LEM003 | partial |
+| [CH11.PROP009](Chapters/CH11.md) | Two complete copies at the original precision | proved | CH01.LEM005, CH06.THM002, CH11.THM009, CH07.COR001 | partial |
+| [CH11.THM010](Chapters/CH11.md) | Haar balance forces doubling in consecutive physical bands | proved | CH08.THM013, CH07.COR001, CH08.LEM002, CH11.THM009, CH11.LEM003, CH08.PROP005 | partial |
 
 ## Approved objectives
 
@@ -296,7 +299,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 29 |
 | [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 26 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
-| [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 32 |
+| [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 35 |
 | [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 32 |
 | [CH13](Chapters/CH13.md) | discrete arithmetic conservation theorem | CH01, CH02, CH04, CH07, CH10 | 0 |
 | [CH14](Chapters/CH14.md) | arithmetic Gauss–Green theorem | CH05, CH13 | 0 |
