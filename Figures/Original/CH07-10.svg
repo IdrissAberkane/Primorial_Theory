@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt7-10-title pt7-10-desc">
+<title id="pt7-10-title">What survives three inverse steps?</title>
+<desc id="pt7-10-desc">The inverse ACV branches put mass one half at 0, one quarter at 1 and one quarter at the next residue. After three steps every column has 33, 24 and 6 common units plus one at the starting residue. The stationary fractions are 11, 8 and 2 over 21, respectively.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 07      ·      FIG. 7.10</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">What survives three inverse steps?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Read each column from one starting residue. Of 64 equal units, 63 have the same distribution in every column.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">ONE INVERSE STEP</text>
+<text x="40" y="196" font-size="15" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Label</text>
+<text x="162" y="196" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Chance</text>
+<text x="276" y="196" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Image mod 3</text>
+<rect x="40" y="211" width="53" height="45" rx="6" fill="#215EA6"/>
+<text x="66" y="241" font-size="22" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="100" y="211" width="235" height="45" rx="6" fill="#E1ECFB"/>
+<text x="162" y="241" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1/2</text>
+<text x="276" y="241" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="40" y="266" width="53" height="45" rx="6" fill="#006E66"/>
+<text x="66" y="296" font-size="22" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="100" y="266" width="235" height="45" rx="6" fill="#DBF0E9"/>
+<text x="162" y="296" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1/4</text>
+<text x="276" y="296" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="40" y="321" width="53" height="45" rx="6" fill="#6B4E9B"/>
+<text x="66" y="351" font-size="22" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<rect x="100" y="321" width="235" height="45" rx="6" fill="#EEE8F9"/>
+<text x="162" y="351" font-size="21" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">1/4</text>
+<text x="276" y="351" font-size="21" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">u + 1</text>
+<line x1="359" y1="154" x2="359" y2="474" stroke="#CCD9DB" stroke-width="1"/>
+<text x="386" y="166" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">THREE STEPS   /   UNITS OUT OF 64</text>
+<text x="386" y="196" font-size="15" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Final u</text>
+<text x="530" y="196" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Start 0</text>
+<text x="635" y="196" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Start 1</text>
+<text x="740" y="196" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Start 2</text>
+<text x="886" y="196" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Equilibrium</text>
+<text x="388" y="240" font-size="20" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">0    A</text>
+<rect x="482" y="211" width="96" height="45" rx="6" fill="#E1ECFB"/>
+<text x="512" y="240" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">33</text>
+<text x="550" y="240" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="587" y="211" width="96" height="45" rx="6" fill="#E1ECFB"/>
+<text x="635" y="240" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">33</text>
+<rect x="692" y="211" width="96" height="45" rx="6" fill="#E1ECFB"/>
+<text x="740" y="240" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">33</text>
+<text x="886" y="240" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">11 / 21</text>
+<text x="388" y="295" font-size="20" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">1    C</text>
+<rect x="482" y="266" width="96" height="45" rx="6" fill="#DBF0E9"/>
+<text x="530" y="295" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">24</text>
+<rect x="587" y="266" width="96" height="45" rx="6" fill="#DBF0E9"/>
+<text x="617" y="295" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">24</text>
+<text x="655" y="295" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="692" y="266" width="96" height="45" rx="6" fill="#DBF0E9"/>
+<text x="740" y="295" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">24</text>
+<text x="886" y="295" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">8 / 21</text>
+<text x="388" y="350" font-size="20" fill="#B53336" font-weight="700" text-anchor="start" letter-spacing="0">2    B</text>
+<rect x="482" y="321" width="96" height="45" rx="6" fill="#FCE1E0"/>
+<text x="530" y="350" font-size="20" fill="#B53336" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="587" y="321" width="96" height="45" rx="6" fill="#FCE1E0"/>
+<text x="635" y="350" font-size="20" fill="#B53336" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="692" y="321" width="96" height="45" rx="6" fill="#FCE1E0"/>
+<text x="722" y="350" font-size="20" fill="#B53336" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<text x="760" y="350" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="886" y="350" font-size="20" fill="#B53336" font-weight="700" text-anchor="middle" letter-spacing="0">2 / 21</text>
+<line x1="807" y1="181" x2="807" y2="367" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="405" font-size="19" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">u = (x + 1) / 2</text>
+<text x="40" y="438" font-size="16" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Haar on the binary coordinate</text>
+<text x="40" y="462" font-size="16" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">selects the branch at each step.</text>
+<rect x="386" y="388" width="573" height="87" rx="7" fill="#EEE8F9"/>
+<text x="405" y="422" font-size="20" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Each column gives 63/64 to equilibrium.</text>
+<text x="405" y="454" font-size="19" fill="#6B4E9B" font-weight="650" text-anchor="start" letter-spacing="0">The last 1/64 stays at the starting residue.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">In residue order 0, 1, 2 the shared proportions are 33 : 24 : 6, which reduce to 11 : 8 : 2.</text>
+</g>
+</svg>

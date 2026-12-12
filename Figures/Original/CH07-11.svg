@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt7-11-title pt7-11-desc">
+<title id="pt7-11-title">Exact decay modulo nine</title>
+<desc id="pt7-11-desc">The total variation between the two laws, multiplied by four to the power n, repeats the values 1, 4, 6, 9, 7, 8, 9, 6, 4. The rescaled chance of disagreement on a shared itinerary is 1 plus 3n.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 07      ·      FIG. 7.11</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Exact decay modulo nine</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Start at u = 0 and u = 1 modulo 9. Multiply both errors by 4ⁿ to see the repeating part of the decay.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="168" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">SCALED TOTAL VARIATION</text>
+<text x="402" y="168" font-size="17" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Both laws use the inverse ACV probabilities.</text>
+<line x1="74" y1="182" x2="74" y2="263" stroke="#6B4E9B" stroke-width="1.3" stroke-dasharray="4 4"/>
+<line x1="74" y1="306" x2="74" y2="320" stroke="#6B4E9B" stroke-width="1.3" stroke-dasharray="4 4"/>
+<line x1="74" y1="361" x2="74" y2="415.58" stroke="#6B4E9B" stroke-width="1.3" stroke-dasharray="4 4"/>
+<line x1="497" y1="182" x2="497" y2="263" stroke="#6B4E9B" stroke-width="1.3" stroke-dasharray="4 4"/>
+<line x1="497" y1="306" x2="497" y2="320" stroke="#6B4E9B" stroke-width="1.3" stroke-dasharray="4 4"/>
+<line x1="497" y1="361" x2="497" y2="377.24" stroke="#6B4E9B" stroke-width="1.3" stroke-dasharray="4 4"/>
+<line x1="920" y1="182" x2="920" y2="263" stroke="#6B4E9B" stroke-width="1.3" stroke-dasharray="4 4"/>
+<line x1="920" y1="306" x2="920" y2="320" stroke="#6B4E9B" stroke-width="1.3" stroke-dasharray="4 4"/>
+<rect x="62" y="294" width="24" height="10" rx="3" fill="#6B4E9B"/>
+<text x="74" y="286" font-size="17" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="109" y="264" width="24" height="40" rx="3" fill="#006E66"/>
+<text x="121" y="256" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="156" y="244" width="24" height="60" rx="3" fill="#006E66"/>
+<text x="168" y="236" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="203" y="214" width="24" height="90" rx="3" fill="#006E66"/>
+<text x="215" y="206" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="250" y="234" width="24" height="70" rx="3" fill="#006E66"/>
+<text x="262" y="226" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="297" y="224" width="24" height="80" rx="3" fill="#006E66"/>
+<text x="309" y="216" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="344" y="214" width="24" height="90" rx="3" fill="#006E66"/>
+<text x="356" y="206" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="391" y="244" width="24" height="60" rx="3" fill="#006E66"/>
+<text x="403" y="236" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="438" y="264" width="24" height="40" rx="3" fill="#006E66"/>
+<text x="450" y="256" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="485" y="294" width="24" height="10" rx="3" fill="#6B4E9B"/>
+<text x="497" y="286" font-size="17" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="532" y="264" width="24" height="40" rx="3" fill="#006E66"/>
+<text x="544" y="256" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="579" y="244" width="24" height="60" rx="3" fill="#006E66"/>
+<text x="591" y="236" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="626" y="214" width="24" height="90" rx="3" fill="#006E66"/>
+<text x="638" y="206" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="673" y="234" width="24" height="70" rx="3" fill="#006E66"/>
+<text x="685" y="226" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="720" y="224" width="24" height="80" rx="3" fill="#006E66"/>
+<text x="732" y="216" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="767" y="214" width="24" height="90" rx="3" fill="#006E66"/>
+<text x="779" y="206" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="814" y="244" width="24" height="60" rx="3" fill="#006E66"/>
+<text x="826" y="236" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="861" y="264" width="24" height="40" rx="3" fill="#006E66"/>
+<text x="873" y="256" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="908" y="294" width="24" height="10" rx="3" fill="#6B4E9B"/>
+<text x="920" y="286" font-size="17" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="49" y1="304" x2="946" y2="304" stroke="#516779" stroke-width="1"/>
+<text x="40" y="346" font-size="14" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="1">SCALED DISAGREEMENT WITH SHARED LETTERS</text>
+<text x="672" y="346" font-size="16" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">One or no A/C letters</text>
+<circle cx="74" cy="436.58" r="4" fill="#A74024"/>
+<text x="74" y="426.58" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="74" y1="436.58" x2="121" y2="432.32" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="121" cy="432.32" r="4" fill="#A74024"/>
+<line x1="121" y1="432.32" x2="168" y2="428.06" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="168" cy="428.06" r="4" fill="#A74024"/>
+<line x1="168" y1="428.06" x2="215" y2="423.8" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="215" cy="423.8" r="4" fill="#A74024"/>
+<line x1="215" y1="423.8" x2="262" y2="419.54" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="262" cy="419.54" r="4" fill="#A74024"/>
+<line x1="262" y1="419.54" x2="309" y2="415.28" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="309" cy="415.28" r="4" fill="#A74024"/>
+<line x1="309" y1="415.28" x2="356" y2="411.02" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="356" cy="411.02" r="4" fill="#A74024"/>
+<line x1="356" y1="411.02" x2="403" y2="406.76" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="403" cy="406.76" r="4" fill="#A74024"/>
+<line x1="403" y1="406.76" x2="450" y2="402.5" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="450" cy="402.5" r="4" fill="#A74024"/>
+<line x1="450" y1="402.5" x2="497" y2="398.24" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="497" cy="398.24" r="4" fill="#A74024"/>
+<text x="497" y="388.24" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">28</text>
+<line x1="497" y1="398.24" x2="544" y2="393.98" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="544" cy="393.98" r="4" fill="#A74024"/>
+<line x1="544" y1="393.98" x2="591" y2="389.72" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="591" cy="389.72" r="4" fill="#A74024"/>
+<line x1="591" y1="389.72" x2="638" y2="385.46" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="638" cy="385.46" r="4" fill="#A74024"/>
+<line x1="638" y1="385.46" x2="685" y2="381.2" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="685" cy="381.2" r="4" fill="#A74024"/>
+<line x1="685" y1="381.2" x2="732" y2="376.94" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="732" cy="376.94" r="4" fill="#A74024"/>
+<line x1="732" y1="376.94" x2="779" y2="372.68" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="779" cy="372.68" r="4" fill="#A74024"/>
+<line x1="779" y1="372.68" x2="826" y2="368.42" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="826" cy="368.42" r="4" fill="#A74024"/>
+<line x1="826" y1="368.42" x2="873" y2="364.15999999999997" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="873" cy="364.15999999999997" r="4" fill="#A74024"/>
+<line x1="873" y1="364.15999999999997" x2="920" y2="359.9" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="920" cy="359.9" r="4" fill="#A74024"/>
+<text x="920" y="349.9" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">55</text>
+<line x1="49" y1="446" x2="946" y2="446" stroke="#516779" stroke-width="1"/>
+<text x="74" y="470" font-size="15" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="121" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="168" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="215" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="262" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="309" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<text x="356" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<text x="403" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">7</text>
+<text x="450" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">8</text>
+<text x="497" y="470" font-size="15" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<text x="544" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<text x="591" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">11</text>
+<text x="638" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">12</text>
+<text x="685" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">13</text>
+<text x="732" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">14</text>
+<text x="779" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">15</text>
+<text x="826" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">16</text>
+<text x="873" y="470" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">17</text>
+<text x="920" y="470" font-size="15" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">18</text>
+<text x="40" y="470" font-size="16" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">n</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At step 9 the total variation is 1/262,144. The two states with shared letters differ with probability 28/262,144.</text>
+</g>
+</svg>

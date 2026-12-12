@@ -125,3 +125,21 @@ The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourie
 | [6.10](Original/CH06-10.svg) | Relative errors on two lines and the full AA timing square at the same cost. |
 | [6.11](Original/CH06-11.svg) | Measured discrepancies above five with 2, 3 and 7 free. |
 | [6.12](Original/CH06-12.svg) | All 729 coordinate faces of the divisor cube of 30,030, grouped by dimension. |
+
+## Chapter 7 · The universal hereditary Baker correspondence
+
+[Chapter 7](../Chapters/CH07.md) uses [shared plate settings](../Tools/ch07_plate.py). Each generator listed below verifies its saved figures when run without arguments. Use the option `--write` to reproduce them.
+
+| Figure | Generator | Reading the figure |
+|---|---|---|
+| [7.1](Original/CH07-01.svg) | [Seams](../Tools/ch07_seams.py) | Every third odd input survives the two actual divisions. |
+| [7.2](Original/CH07-02.svg) | [Seams](../Tools/ch07_seams.py) | Two arithmetic systems join at a common stride of six. |
+| [7.3](Original/CH07-03.svg) | [Windows](../Tools/ch07_windows.py) | Moving a fixed budget across a letter preserves either 15 or three output classes. |
+| [7.4](Original/CH07-04.svg) | [Grid](../Tools/ch07_grid.py) | Wait pairs before A and C give all 27 intermediate and final phase pairs. |
+| [7.5](Original/CH07-05.svg) | [Steering](../Tools/ch07_steering.py) | First waits for the 24 joint targets from root 1. |
+| [7.6](Original/CH07-06.svg) | [Steering](../Tools/ch07_steering.py) | Times for all 27 root phases when only three binary digits are requested. |
+| [7.7](Original/CH07-07.svg) | [Descent](../Tools/ch07_descent.py) | One denominator changes position and separates a second dense tree. |
+| [7.8](Original/CH07-08.svg) | [Windows](../Tools/ch07_windows.py) | Labelled and projected masses for the same five inputs. |
+| [7.9](Original/CH07-09.svg) | [Windows](../Tools/ch07_windows.py) | Exact binomial tails for 16, 64 and 256 decisions. |
+| [7.10](Original/CH07-10.svg) | [Inverse](../Tools/ch07_inverse.py) | After three inverse steps modulo three each column has 63 common units out of 64. |
+| [7.11](Original/CH07-11.svg) | [Inverse](../Tools/ch07_inverse.py) | Scaled total variation repeats after nine steps. The shared-itinerary failure follows a different law. |

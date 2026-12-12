@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -191,7 +191,13 @@ def main():
                        'Certificates/ch06_inherited.py','Certificates/ch06_residual.py',
                        'Certificates/ch06_switches.py','Certificates/ch06_tilting.py',
                        'Tools/ch06_boundary.py','Tools/ch06_geometry.py',
-                       'Tools/ch06_physical.py','Tools/ch06_transport.py'):
+                       'Tools/ch06_physical.py','Tools/ch06_transport.py',
+                       'Certificates/ch07_backwards.py','Certificates/ch07_descent.py',
+                       'Certificates/ch07_exchange.py','Certificates/ch07_grid.py',
+                       'Certificates/ch07_regeneration.py','Certificates/ch07_seams.py',
+                       'Certificates/ch07_steering.py','Tools/ch07_descent.py',
+                       'Tools/ch07_grid.py','Tools/ch07_inverse.py','Tools/ch07_seams.py',
+                       'Tools/ch07_steering.py','Tools/ch07_windows.py'):
             subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
 if __name__=='__main__':
     main()

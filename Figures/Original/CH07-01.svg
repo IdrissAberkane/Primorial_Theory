@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt7-1-title pt7-1-desc">
+<title id="pt7-1-title">The endpoint equation hides a division by three</title>
+<desc id="pt7-1-desc">The formal endpoint (u minus 1) divided by 2 is integral on all nine odd inputs. Only 3, 9 and 15 have an integral intermediate value. The input 5 would give 2 but fails at 10 thirds.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 07      ·      FIG. 7.1</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The endpoint equation hides a division by three</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Apply A in the u coordinate, then divide 3y − 2 by 4. The simplified equation accepts every odd u.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="39" y="167" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">TWO TESTS</text>
+<circle cx="361" cy="162" r="5" fill="#006E66"/>
+<text x="374" y="167" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0.8">BOTH STEPS LEGAL</text>
+<circle cx="640" cy="162" r="5" fill="#A74024"/>
+<text x="653" y="167" font-size="14" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0.8">FAILED FIRST STEP</text>
+<rect x="252" y="184" width="68" height="185" rx="7" fill="#DBF0E9"/>
+<text x="286" y="214" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="286" y="263" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="286" y="312" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="286" y="357" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="331" y="184" width="68" height="185" rx="7" fill="#FCE5D5"/>
+<text x="365" y="214" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="365" y="263" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="365" y="312" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">10/3</text>
+<text x="365" y="357" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<text x="444" y="214" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<text x="444" y="263" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="444" y="312" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">14/3</text>
+<text x="444" y="357" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<rect x="489" y="184" width="68" height="185" rx="7" fill="#DBF0E9"/>
+<text x="523" y="214" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<text x="523" y="263" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<text x="523" y="312" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">6</text>
+<text x="523" y="357" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="602" y="214" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<text x="602" y="263" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<text x="602" y="312" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">22/3</text>
+<text x="602" y="357" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<text x="681" y="214" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<text x="681" y="263" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">6</text>
+<text x="681" y="312" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">26/3</text>
+<text x="681" y="357" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<rect x="726" y="184" width="68" height="185" rx="7" fill="#DBF0E9"/>
+<text x="760" y="214" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">15</text>
+<text x="760" y="263" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">7</text>
+<text x="760" y="312" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">10</text>
+<text x="760" y="357" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<text x="839" y="214" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">17</text>
+<text x="839" y="263" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">8</text>
+<text x="839" y="312" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">34/3</text>
+<text x="839" y="357" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<text x="918" y="214" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">19</text>
+<text x="918" y="263" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">9</text>
+<text x="918" y="312" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">38/3</text>
+<text x="918" y="357" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<line x1="40" y1="228" x2="957" y2="228" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="40" y1="277" x2="957" y2="277" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="214" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Input   u</text>
+<text x="40" y="263" font-size="18" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">Candidate   (u − 1) / 2</text>
+<text x="40" y="312" font-size="18" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">First step   y = 2u / 3</text>
+<text x="40" y="357" font-size="18" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">Legal output   z</text>
+<rect x="40" y="390" width="444" height="88" rx="8" fill="#FCE5D5"/>
+<text x="59" y="418" font-size="14" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="1">FALSE POSITIVE</text>
+<text x="59" y="455" font-size="21" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">u = 5</text>
+<line x1="126" y1="448" x2="162" y2="448" stroke="#A74024" stroke-width="2"/>
+<line x1="154" y1="443" x2="163" y2="448" stroke="#A74024" stroke-width="2"/>
+<line x1="154" y1="453" x2="163" y2="448" stroke="#A74024" stroke-width="2"/>
+<text x="179" y="455" font-size="21" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">10/3</text>
+<text x="253" y="454" font-size="16" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">No legal path to 2 here.</text>
+<rect x="499" y="390" width="461" height="88" rx="8" fill="#DBF0E9"/>
+<text x="519" y="418" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">SURVIVING PROGRESSION</text>
+<text x="576" y="455" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3 + 6j</text>
+<text x="730" y="455" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2 + 4j</text>
+<text x="883" y="455" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1 + 3j</text>
+<line x1="628" y1="448" x2="675" y2="448" stroke="#006E66" stroke-width="2"/>
+<line x1="667" y1="443" x2="676" y2="448" stroke="#006E66" stroke-width="2"/>
+<line x1="667" y1="453" x2="676" y2="448" stroke="#006E66" stroke-width="2"/>
+<line x1="782" y1="448" x2="829" y2="448" stroke="#006E66" stroke-width="2"/>
+<line x1="821" y1="443" x2="830" y2="448" stroke="#006E66" stroke-width="2"/>
+<line x1="821" y1="453" x2="830" y2="448" stroke="#006E66" stroke-width="2"/>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">One in three candidates survives. The endpoint requires odd u and the first step requires a multiple of three.</text>
+</g>
+</svg>

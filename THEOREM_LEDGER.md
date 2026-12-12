@@ -107,6 +107,25 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH04.THM008](Chapters/CH04.md) | The largest empty arc at almost all depths | proved | CH04.PROP005, CH04.THM001 | partial |
 | [CH04.EX001](Chapters/CH04.md) | Following the integer 485 on the 243-tick wheel | proved | CH04.PROP003, CH04.PROP005 | partial |
 | [CH04.EX002](Chapters/CH04.md) | All output phases on the first 27 launches | proved | CH01.LEM005, CH04.PROP001, CH04.PROP004 | partial |
+| [CH07.LEM001](Chapters/CH07.md) | The two strips and the exact local scale | proved | CH01.THM004, CH04.PROP001 | partial |
+| [CH07.THM001](Chapters/CH07.md) | The hereditary Baker theorem for a chain of carriers | proved | CH07.LEM001, CH03.LEM001 | partial |
+| [CH07.PROP001](Chapters/CH07.md) | Joining two μ-arithmetics across a shared prime | proved | CH07.THM001, CH03.THM001 | partial |
+| [CH07.COR001](Chapters/CH07.md) | Synchronized occupation and the boundary of addresses | proved | CH07.LEM001, CH03.THM002, CH06.PROP001, CH01.LEM005 | partial |
+| [CH07.LEM002](Chapters/CH07.md) | A moving launch and a fixed-budget launch | proved | CH07.LEM001, CH01.LEM005, CH01.PROP001, CH04.PROP001, CH04.THM003 | partial |
+| [CH07.THM002](Chapters/CH07.md) | Independent residual digits at every intermediate stop | proved | CH07.LEM001, CH07.LEM002, CH06.LEM002 | partial |
+| [CH07.LEM003](Chapters/CH07.md) | Stopping at a carrier resolution | proved | CH07.LEM001, CH01.PROP003 | partial |
+| [CH07.THM003](Chapters/CH07.md) | First visits and the exact steering radius | proved | CH07.LEM001, CH07.LEM002, CH07.LEM003, CH07.COR001 | partial |
+| [CH07.COR002](Chapters/CH07.md) | The last cell when at least one trit is requested | proved | CH07.THM003, CH04.PROP004 | partial |
+| [CH07.PROP002](Chapters/CH07.md) | When only binary digits are requested | proved | CH07.THM003, CH07.COR002, CH07.LEM002 | partial |
+| [CH07.THM004](Chapters/CH07.md) | An exact coverage criterion for fixed-width codes | proved | CH07.LEM001, CH03.PROP001 | partial |
+| [CH07.COR003](Chapters/CH07.md) | Two disjoint dense components with the same code lengths | proved | CH07.THM004, CH07.THM003, CH07.LEM003 | partial |
+| [CH07.THM005](Chapters/CH07.md) | Prepared Haar transport and its inverse | proved | CH07.LEM001, CH07.LEM002, CH07.LEM003, CH06.THM002 | partial |
+| [CH07.LEM004](Chapters/CH07.md) | The exact finite-window boundary | proved | CH07.THM005, CH07.LEM003, CH01.PROP001 | partial |
+| [CH07.THM006](Chapters/CH07.md) | The ACV window threshold at half the carrier precision | proved | CH07.LEM003, CH07.LEM004 | partial |
+| [CH07.PROP003](Chapters/CH07.md) | The transition profile and the cost of a uniform guarantee | proved | CH07.THM006, CH07.LEM004 | partial |
+| [CH07.LEM005](Chapters/CH07.md) | Permanent erasure on a shared inverse path | proved | CH07.LEM003, CH07.LEM001 | partial |
+| [CH07.THM007](Chapters/CH07.md) | Exact periodic contraction of inverse distributions | proved | CH07.LEM005, CH07.LEM002 | partial |
+| [CH07.COR004](Chapters/CH07.md) | Mixing at finite precision and on the full product | proved | CH07.LEM005, CH07.THM007, CH07.THM005 | partial |
 
 ## Approved objectives
 
@@ -120,7 +139,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 23 |
 | [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 16 |
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
-| [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 0 |
+| [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 19 |
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 0 |
 | [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 0 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 0 |

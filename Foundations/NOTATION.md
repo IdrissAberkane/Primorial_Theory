@@ -129,6 +129,23 @@ $$
 
 Input congruence $b^{e_w}u\equiv d_w\pmod{D_w}$ and output congruence $D_w y\equiv-d_w\pmod{b^{e_w}}$ specify legality and ancestry strips. Retain the prefix integrality conditions, any added domain restrictions and positivity in numerical applications. $J_w$ is the output-to-input Haar volume ratio. For a clock $V_B(u)=Bu-1$, take $B$ a positive power of $b$, congruent to 1 modulo each input prime and modulo 4 when 2 is an input prime. A daughter fibre samples a fixed word on legal launch indices $t_0+D_w j$ at input-prime resolutions. Removing exceptional addresses or changing weights changes the sample. See [GEN#P11][]–[GEN#P15][], [ISO#r32][]–[ISO#r36][].
 
+### Changing carriers and decoding in [Chapter 7](../Chapters/CH07.md)
+
+| Notation | Convention |
+|---|---|
+| $M_i,D_i,d_i$ | The chronological affine action is $(M_i u-d_i)/D_i$. The fixed-carrier case has $M_i=b^{e_i}$. |
+| $s_{p,j},\ell_{p,j}$ | Sum of the first $j$ slope valuations and its minimum over prefixes including time zero. |
+| $P_j,H_j,h_j$ in (4)–(6) | Input and output strides and their gcd. This local $h_j$ is the index of the fully legal class within the terminal test. The height $h_w$ in (3) uses a logarithm. |
+| $g$ in (7) | The common divisor of the intermediate strides. The two residues must agree modulo $g$. |
+| $c=M-D-(B-1)d$ | Offset in the coordinate $F(u)=(B-1)u-1$. Its divisibility governs a fixed-budget move. |
+| $P_i$ in (12)–(13) | Local wait period $Q\prod_{j=i}^n D_j$. Here $Q$ is the requested phase modulus on the input side. |
+| $\mathcal W_m(\beta),p_w$ | Chronological suffixes decoded up to at least $m$ carrier digits in class $\beta$. Their individual masses are $p_w=1/M_w$. |
+| $T_u(a,\beta),\mathcal R_u(Q,m)$ | First admissible initial wait and the maximum over targets in (15). The binary coordinate is that of $u=(x+1)/2$ for ACV. |
+| $K,\mathcal B_m$ | The lcm of leaf denominators and the deterministic inverse undoing the decoded suffix. |
+| $L,W,B_L$ | Window length, transported mass and $L/\max(L,W)$. Use $J_w=D_w/M_w$ for transport. The auxiliary $J$ in (25) counts zeros in the decoding string. |
+| $E_{\rm lab},E,E_*$ | TV before and after projection onto the requested carrier cells. The symbol $E_*$ denotes either choice. |
+| $P_Q,\mu_Q,\rho$ | Inverse transition on column probabilities, its stationary input law and the full-cycle letter probability in (34). The ACV value is $\rho=1/4$. |
+
 ## 6. SG and ACV in the source coordinates
 
 Write $\Omega=\{1,3,5,\ldots\}$ for the positive odds. Put $u=(x+1)/2$, $z=(x-1)/2$ and $Z(x)=3x+1=6u-2$. SG uses $S(x)=2x+1$, $G(x)=2x-1$. They append 1 and 0 respectively to $z$ in binary. Delete $G(1)=1$ in reduced SG addresses. Count maximal constant-letter runs separately from path length.

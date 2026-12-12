@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt7-5-title pt7-5-desc">
+<title id="pt7-5-title">The first wait for every joint phase</title>
+<desc id="pt7-5-desc">The eight rows are output residues modulo 8 and the columns are residues modulo 3. Among 24 target pairs the last to appear is zero modulo 8 and one modulo 3, at 67 steps. The all-A row in column order reads 40, 67, 13.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 07      ·      FIG. 7.5</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The first wait for every joint phase</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Start at u = 1. Each cell gives the least initial V count t before a stopping suffix for three bits.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="85" y="163" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">mod 8</text>
+<text x="172" y="163" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Suffix</text>
+<text x="313" y="163" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0 mod 3</text>
+<text x="442" y="163" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">1 mod 3</text>
+<text x="571" y="163" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">2 mod 3</text>
+<rect x="40" y="178" width="88" height="34" rx="5" fill="#FCE5D5"/>
+<text x="84" y="202" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="182" y="201" font-size="16" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">AAA</text>
+<rect x="257" y="178" width="112" height="34" rx="5" fill="#102D47"/>
+<text x="313" y="202" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">40</text>
+<rect x="386" y="178" width="112" height="34" rx="5" fill="#A74024"/>
+<text x="442" y="202" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">67</text>
+<rect x="515" y="178" width="112" height="34" rx="5" fill="#B7D7F6"/>
+<text x="571" y="202" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="40" y="217" width="88" height="34" rx="5" fill="#EEF2F1"/>
+<text x="84" y="241" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="182" y="240" font-size="16" fill="#203C53" font-weight="650" text-anchor="middle" letter-spacing="0">CC / VC</text>
+<rect x="257" y="217" width="112" height="34" rx="5" fill="#E1ECFB"/>
+<text x="313" y="241" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="386" y="217" width="112" height="34" rx="5" fill="#E9EEEA"/>
+<text x="442" y="241" font-size="20" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="515" y="217" width="112" height="34" rx="5" fill="#E1ECFB"/>
+<text x="571" y="241" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="40" y="256" width="88" height="34" rx="5" fill="#EEF2F1"/>
+<text x="84" y="280" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="182" y="279" font-size="16" fill="#203C53" font-weight="650" text-anchor="middle" letter-spacing="0">VA</text>
+<rect x="257" y="256" width="112" height="34" rx="5" fill="#E1ECFB"/>
+<text x="313" y="280" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="386" y="256" width="112" height="34" rx="5" fill="#E1ECFB"/>
+<text x="442" y="280" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="515" y="256" width="112" height="34" rx="5" fill="#E9EEEA"/>
+<text x="571" y="280" font-size="20" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="40" y="295" width="88" height="34" rx="5" fill="#EEF2F1"/>
+<text x="84" y="319" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="182" y="318" font-size="16" fill="#203C53" font-weight="650" text-anchor="middle" letter-spacing="0">CV / VV</text>
+<rect x="257" y="295" width="112" height="34" rx="5" fill="#E9EEEA"/>
+<text x="313" y="319" font-size="20" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="386" y="295" width="112" height="34" rx="5" fill="#E1ECFB"/>
+<text x="442" y="319" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="515" y="295" width="112" height="34" rx="5" fill="#E9EEEA"/>
+<text x="571" y="319" font-size="20" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="40" y="334" width="88" height="34" rx="5" fill="#EEF2F1"/>
+<text x="84" y="358" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="182" y="357" font-size="16" fill="#203C53" font-weight="650" text-anchor="middle" letter-spacing="0">CAA / VAA</text>
+<rect x="257" y="334" width="112" height="34" rx="5" fill="#B7D7F6"/>
+<text x="313" y="358" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="386" y="334" width="112" height="34" rx="5" fill="#E1ECFB"/>
+<text x="442" y="358" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="515" y="334" width="112" height="34" rx="5" fill="#215EA6"/>
+<text x="571" y="358" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">21</text>
+<rect x="40" y="373" width="88" height="34" rx="5" fill="#EEF2F1"/>
+<text x="84" y="397" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="182" y="396" font-size="16" fill="#203C53" font-weight="650" text-anchor="middle" letter-spacing="0">AC</text>
+<rect x="257" y="373" width="112" height="34" rx="5" fill="#215EA6"/>
+<text x="313" y="397" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">25</text>
+<rect x="386" y="373" width="112" height="34" rx="5" fill="#B7D7F6"/>
+<text x="442" y="397" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="515" y="373" width="112" height="34" rx="5" fill="#215EA6"/>
+<text x="571" y="397" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">16</text>
+<rect x="40" y="412" width="88" height="34" rx="5" fill="#EEF2F1"/>
+<text x="84" y="436" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<text x="182" y="435" font-size="16" fill="#203C53" font-weight="650" text-anchor="middle" letter-spacing="0">CA</text>
+<rect x="257" y="412" width="112" height="34" rx="5" fill="#B7D7F6"/>
+<text x="313" y="436" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="386" y="412" width="112" height="34" rx="5" fill="#215EA6"/>
+<text x="442" y="436" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">21</text>
+<rect x="515" y="412" width="112" height="34" rx="5" fill="#E1ECFB"/>
+<text x="571" y="436" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="40" y="451" width="88" height="34" rx="5" fill="#EEF2F1"/>
+<text x="84" y="475" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<text x="182" y="474" font-size="16" fill="#203C53" font-weight="650" text-anchor="middle" letter-spacing="0">AV</text>
+<rect x="257" y="451" width="112" height="34" rx="5" fill="#B7D7F6"/>
+<text x="313" y="475" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="386" y="451" width="112" height="34" rx="5" fill="#E1ECFB"/>
+<text x="442" y="475" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="515" y="451" width="112" height="34" rx="5" fill="#E1ECFB"/>
+<text x="571" y="475" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="656" y1="151" x2="656" y2="483" stroke="#CCD9DB" stroke-width="1"/>
+<text x="681" y="165" font-size="14" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="1">THE ZERO ROW</text>
+<text x="681" y="198" font-size="18" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">Only AAA can supply it.</text>
+<text x="681" y="226" font-size="16" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">It needs an input divisible by 27.</text>
+<text x="681" y="253" font-size="16" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The first such wait is 13.</text>
+<rect x="681" y="280" width="77" height="43" rx="6" fill="#B7D7F6"/>
+<text x="719.5" y="309" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<text x="719.5" y="347" font-size="15" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">2 mod 3</text>
+<text x="769" y="307" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">→</text>
+<rect x="780" y="280" width="77" height="43" rx="6" fill="#102D47"/>
+<text x="818.5" y="309" font-size="21" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">40</text>
+<text x="818.5" y="347" font-size="15" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">0 mod 3</text>
+<text x="868" y="307" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">→</text>
+<rect x="879" y="280" width="77" height="43" rx="6" fill="#A74024"/>
+<text x="917.5" y="309" font-size="21" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">67</text>
+<text x="917.5" y="347" font-size="15" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">1 mod 3</text>
+<line x1="681" y1="371" x2="956" y2="371" stroke="#CCD9DB" stroke-width="1"/>
+<text x="681" y="404" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">INITIAL V BUDGET</text>
+<text x="681" y="455" font-size="45" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">67</text>
+<text x="749" y="438" font-size="17" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">covers all 24 targets</text>
+<text x="749" y="464" font-size="15" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">with at most 3 more actions.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">If two suffixes fit, take the earlier hit. The suffix is read left to right. At root 1, erase any initial C loop.</text>
+</g>
+</svg>

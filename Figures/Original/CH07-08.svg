@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt7-8-title pt7-8-desc">
+<title id="pt7-8-title">Five inputs through a two-bit partition</title>
+<desc id="pt7-8-desc">The first row AA and the second row CA are empty. Group CA with VA to read carrier class 2. Total mass is 28 eighths. Total variation falls from 43/84 to 3/7 on projection.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 07      ·      FIG. 7.8</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Five inputs through a two-bit partition</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Use u = 1 to 5 and retain the root loop. Entries are transported masses in eighths, before normalization.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="42" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">BY SUFFIX</text>
+<text x="561" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">BY BINARY CELL</text>
+<text x="42" y="200" font-size="16" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Word</text>
+<text x="118" y="200" font-size="16" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Cell</text>
+<text x="562" y="200" font-size="16" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Cell</text>
+<text x="219" y="200" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">u ≡ 0</text>
+<text x="302" y="200" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">u ≡ 1</text>
+<text x="385" y="200" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">u ≡ 2</text>
+<text x="713" y="200" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">u ≡ 0</text>
+<text x="796" y="200" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">u ≡ 1</text>
+<text x="879" y="200" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">u ≡ 2</text>
+<line x1="491" y1="154" x2="491" y2="470" stroke="#CCD9DB" stroke-width="1"/>
+<text x="42" y="237" font-size="19" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">AA</text>
+<text x="133" y="237" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="180" y="213" width="78" height="36" rx="5" fill="#EEF1F2"/>
+<text x="219" y="237" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="263" y="213" width="78" height="36" rx="5" fill="#EEF1F2"/>
+<text x="302" y="237" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="346" y="213" width="78" height="36" rx="5" fill="#EEF1F2"/>
+<text x="385" y="237" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="42" y="278" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">CA</text>
+<text x="133" y="278" font-size="18" fill="#6B4E9B" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="180" y="254" width="78" height="36" rx="5" fill="#EEF1F2"/>
+<text x="219" y="278" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="263" y="254" width="78" height="36" rx="5" fill="#EEF1F2"/>
+<text x="302" y="278" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="346" y="254" width="78" height="36" rx="5" fill="#EEF1F2"/>
+<text x="385" y="278" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="42" y="319" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">VA</text>
+<text x="133" y="319" font-size="18" fill="#6B4E9B" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="180" y="295" width="78" height="36" rx="5" fill="#EEF1F2"/>
+<text x="219" y="319" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="263" y="295" width="78" height="36" rx="5" fill="#DBF0E9"/>
+<rect x="263" y="327" width="39" height="4" rx="1" fill="#006E66"/>
+<text x="302" y="319" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="346" y="295" width="78" height="36" rx="5" fill="#DBF0E9"/>
+<rect x="346" y="327" width="39" height="4" rx="1" fill="#006E66"/>
+<text x="385" y="319" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="42" y="360" font-size="19" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">C</text>
+<text x="133" y="360" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="180" y="336" width="78" height="36" rx="5" fill="#EEF1F2"/>
+<text x="219" y="360" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="263" y="336" width="78" height="36" rx="5" fill="#DBF0E9"/>
+<rect x="263" y="368" width="78" height="4" rx="1" fill="#006E66"/>
+<text x="302" y="360" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="346" y="336" width="78" height="36" rx="5" fill="#DBF0E9"/>
+<rect x="346" y="368" width="78" height="4" rx="1" fill="#006E66"/>
+<text x="385" y="360" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<text x="42" y="401" font-size="19" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">V</text>
+<text x="133" y="401" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="180" y="377" width="78" height="36" rx="5" fill="#DBF0E9"/>
+<rect x="180" y="409" width="52" height="4" rx="1" fill="#006E66"/>
+<text x="219" y="401" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="263" y="377" width="78" height="36" rx="5" fill="#DBF0E9"/>
+<rect x="263" y="409" width="52" height="4" rx="1" fill="#006E66"/>
+<text x="302" y="401" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="346" y="377" width="78" height="36" rx="5" fill="#DBF0E9"/>
+<rect x="346" y="409" width="26" height="4" rx="1" fill="#006E66"/>
+<text x="385" y="401" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="568" y="242" font-size="19" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">0</text>
+<rect x="674" y="218" width="78" height="36" rx="5" fill="#EEF1F2"/>
+<text x="713" y="242" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="757" y="218" width="78" height="36" rx="5" fill="#EEF1F2"/>
+<text x="796" y="242" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="840" y="218" width="78" height="36" rx="5" fill="#EEF1F2"/>
+<text x="879" y="242" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="568" y="292" font-size="19" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">1</text>
+<rect x="674" y="268" width="78" height="36" rx="5" fill="#EEF1F2"/>
+<text x="713" y="292" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="757" y="268" width="78" height="36" rx="5" fill="#E1ECFB"/>
+<rect x="757" y="300" width="78" height="4" rx="1" fill="#215EA6"/>
+<text x="796" y="292" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="840" y="268" width="78" height="36" rx="5" fill="#E1ECFB"/>
+<rect x="840" y="300" width="78" height="4" rx="1" fill="#215EA6"/>
+<text x="879" y="292" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<text x="568" y="342" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">2</text>
+<rect x="674" y="318" width="78" height="36" rx="5" fill="#EEF1F2"/>
+<text x="713" y="342" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="757" y="318" width="78" height="36" rx="5" fill="#E1ECFB"/>
+<rect x="757" y="350" width="39" height="4" rx="1" fill="#215EA6"/>
+<text x="796" y="342" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="840" y="318" width="78" height="36" rx="5" fill="#E1ECFB"/>
+<rect x="840" y="350" width="39" height="4" rx="1" fill="#215EA6"/>
+<text x="879" y="342" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="568" y="392" font-size="19" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">3</text>
+<rect x="674" y="368" width="78" height="36" rx="5" fill="#E1ECFB"/>
+<rect x="674" y="400" width="52" height="4" rx="1" fill="#215EA6"/>
+<text x="713" y="392" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="757" y="368" width="78" height="36" rx="5" fill="#E1ECFB"/>
+<rect x="757" y="400" width="52" height="4" rx="1" fill="#215EA6"/>
+<text x="796" y="392" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="840" y="368" width="78" height="36" rx="5" fill="#E1ECFB"/>
+<rect x="840" y="400" width="26" height="4" rx="1" fill="#215EA6"/>
+<text x="879" y="392" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="602" y="342" font-size="15" fill="#6B4E9B" font-weight="600" text-anchor="start" letter-spacing="0">CA + VA</text>
+<line x1="155" y1="255" x2="162" y2="255" stroke="#6B4E9B" stroke-width="2"/>
+<line x1="162" y1="255" x2="162" y2="289" stroke="#6B4E9B" stroke-width="2"/>
+<line x1="155" y1="289" x2="162" y2="289" stroke="#6B4E9B" stroke-width="2"/>
+<text x="42" y="464" font-size="21" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">Labelled TV = 43/84</text>
+<text x="559" y="464" font-size="21" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">Grouped TV = 3/7</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The transported mass totals 28 eighths, or 7/2. Grouping by the two requested bits merges CA and VA.</text>
+</g>
+</svg>

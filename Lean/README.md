@@ -154,3 +154,19 @@ The [session record](../Sessions/007.md) lists complementary calculations. The i
 [TickLabels](TickLabels.md) checks five declarations on the coordinates in CH04.PROP005 and CH04.EX001, including the complete A run from the integer 485.
 
 [PhaseComb](PhaseComb.md) checks five declarations on CH04.EX002, covering all launch rows and the shift identity for each V ray.
+
+## Chapter 7 · 12 December 2026
+
+[Chapter 7](../Chapters/CH07.md) adds seven units with 154 theorems. Each of the 19 snippets is an excerpt from the linked unit and uses the surrounding definitions and hypotheses of that file.
+
+| Report | Theorems | Checked components |
+|---|---:|---|
+| [Exchange](Exchange.md) | 14 | Affine differences, physical offset, ACV parent and fixed-budget exchange |
+| [Seams](Seams.md) | 22 | Prefix minimum, stride factors, joins and incompatible chains |
+| [PhaseGrid](PhaseGrid.md) | 24 | Triangular recovery, legal schedules and phase coordinates under the clock hypothesis |
+| [Steering](Steering.md) | 25 | Stopping costs, target equation, competing suffixes and binary-only gaps |
+| [Descent](Descent.md) | 26 | Exact positive coverage criterion, parent paths and the two radix-16 tables |
+| [Regeneration](Regeneration.md) | 20 | Projection, normalization, row optimization, overlap bounds and the recurrence |
+| [Backwards](Backwards.md) | 23 | Common paths, moments, period induction under kernel hypotheses and the stationary vector at nine |
+
+[Session 008](../Sessions/008.md) lists complementary checks. The analytic and measure arguments, the full identification of the inverse kernel, the spectrum and asymptotic results are written proofs. Each claim has partial formal coverage.

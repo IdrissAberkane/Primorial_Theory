@@ -24,6 +24,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 6 · The recursive Double Hypercube](Chapters/CH06.md) closes Book II. It constructs independent timing choices on coprime clocks and proves a sharp five-switch threshold for complete binary ACV cubes. A second construction separates an exactly uniform part of the physical mass from a positive remainder. The final sections give the CCT bound and the face variance on divisor cubes. [Session 007](Sessions/007.md) records 20 results, twelve figures and eight new Lean units.
 
+[Chapter 7 · The universal hereditary Baker correspondence](Chapters/CH07.md) opens Book III. A running minimum at each prime records every earlier division. The chapter gives the exact initial wait for ACV phase targets, an integer coverage test for fixed-width codes, the transition for finite ACV windows and an exact period law for inverse distributions. [Session 008](Sessions/008.md) records 19 results, eleven figures and seven new Lean units.
+
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
 | Book | Subject | Chapter files |
@@ -53,6 +55,8 @@ Run these commands from this directory. The standard checks need Python 3.10 or 
 python3 -B Tools/project.py check
 python3 -B Tools/project.py trace CH06.THM004
 python3 -B Tools/project.py trace CH06.THM007
+python3 -B Tools/project.py trace CH07.THM001
+python3 -B Tools/project.py trace CH07.THM006
 python3 -B Tools/project.py trace CH05.THM002
 python3 -B Tools/project.py trace CH05.THM003
 python3 -B Tools/project.py trace CH04.THM004

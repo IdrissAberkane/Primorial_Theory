@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt7-6-title pt7-6-desc">
+<title id="pt7-6-title">Which suffix sets the binary radius?</title>
+<desc id="pt7-6-desc">The blue bars give the wait for AAA. Gold extensions show when a different suffix forces a longer wait. At root two the wait rises from two to five. From nine onwards AAA wins. The three offsets zero, three and eight modulo nine have cyclic gaps three, five and one.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 07      ·      FIG. 7.6</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Which suffix sets the binary radius?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Three bits, no ternary target. Each column represents one root class, sorted by its first AAA wait.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="70" y="187" width="218" height="248" rx="5" fill="#F9EFE5"/>
+<rect x="43" y="156" width="14" height="14" rx="3" fill="#215EA6"/>
+<text x="67" y="169" font-size="16" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">First AAA wait</text>
+<rect x="220" y="156" width="14" height="14" rx="3" fill="#A74024"/>
+<text x="244" y="169" font-size="16" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">Extra wait forced by another suffix</text>
+<circle cx="545" cy="163" r="4" fill="#102D47"/>
+<text x="557" y="169" font-size="16" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">Radius</text>
+<line x1="70" y1="435" x2="728" y2="435" stroke="#516779" stroke-width="1.1"/>
+<text x="59" y="440" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">0</text>
+<line x1="70" y1="390" x2="728" y2="390" stroke="#CCD9DB" stroke-width="1.1"/>
+<text x="59" y="395" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">5</text>
+<line x1="70" y1="345" x2="728" y2="345" stroke="#CCD9DB" stroke-width="1.1"/>
+<text x="59" y="350" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">10</text>
+<line x1="70" y1="300" x2="728" y2="300" stroke="#CCD9DB" stroke-width="1.1"/>
+<text x="59" y="305" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">15</text>
+<line x1="70" y1="255" x2="728" y2="255" stroke="#CCD9DB" stroke-width="1.1"/>
+<text x="59" y="260" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">20</text>
+<line x1="70" y1="210" x2="728" y2="210" stroke="#CCD9DB" stroke-width="1.1"/>
+<text x="59" y="215" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">25</text>
+<rect x="78" y="363" width="14" height="72" rx="1" fill="#A74024"/>
+<circle cx="85" cy="363" r="3.7" fill="#102D47"/>
+<text x="85" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="102" y="426" width="14" height="9" rx="1" fill="#215EA6"/>
+<rect x="102" y="399" width="14" height="27" rx="1" fill="#A74024"/>
+<circle cx="109" cy="399" r="3.7" fill="#102D47"/>
+<text x="109" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="126" y="417" width="14" height="18" rx="1" fill="#215EA6"/>
+<rect x="126" y="390" width="14" height="27" rx="1" fill="#A74024"/>
+<circle cx="133" cy="390" r="3.7" fill="#102D47"/>
+<circle cx="133" cy="390" r="6" fill="#FCFCF8" stroke="#A74024" stroke-width="2.4"/>
+<text x="133" y="456" font-size="14" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="150" y="408" width="14" height="27" rx="1" fill="#215EA6"/>
+<rect x="150" y="381" width="14" height="27" rx="1" fill="#A74024"/>
+<circle cx="157" cy="381" r="3.7" fill="#102D47"/>
+<text x="157" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="174" y="399" width="14" height="36" rx="1" fill="#215EA6"/>
+<rect x="174" y="372" width="14" height="27" rx="1" fill="#A74024"/>
+<circle cx="181" cy="372" r="3.7" fill="#102D47"/>
+<text x="181" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="198" y="390" width="14" height="45" rx="1" fill="#215EA6"/>
+<rect x="198" y="363" width="14" height="27" rx="1" fill="#A74024"/>
+<circle cx="205" cy="363" r="3.7" fill="#102D47"/>
+<text x="205" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="222" y="381" width="14" height="54" rx="1" fill="#215EA6"/>
+<circle cx="229" cy="381" r="3.7" fill="#102D47"/>
+<text x="229" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="246" y="372" width="14" height="63" rx="1" fill="#215EA6"/>
+<circle cx="253" cy="372" r="3.7" fill="#102D47"/>
+<text x="253" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="270" y="363" width="14" height="72" rx="1" fill="#215EA6"/>
+<circle cx="277" cy="363" r="3.7" fill="#102D47"/>
+<text x="277" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="294" y="354" width="14" height="81" rx="1" fill="#215EA6"/>
+<circle cx="301" cy="354" r="3.7" fill="#102D47"/>
+<text x="301" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="318" y="345" width="14" height="90" rx="1" fill="#215EA6"/>
+<circle cx="325" cy="345" r="3.7" fill="#102D47"/>
+<text x="325" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="342" y="336" width="14" height="99" rx="1" fill="#215EA6"/>
+<circle cx="349" cy="336" r="3.7" fill="#102D47"/>
+<text x="349" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="366" y="327" width="14" height="108" rx="1" fill="#215EA6"/>
+<circle cx="373" cy="327" r="3.7" fill="#102D47"/>
+<text x="373" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="390" y="318" width="14" height="117" rx="1" fill="#215EA6"/>
+<circle cx="397" cy="318" r="3.7" fill="#102D47"/>
+<text x="397" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="414" y="309" width="14" height="126" rx="1" fill="#215EA6"/>
+<circle cx="421" cy="309" r="3.7" fill="#102D47"/>
+<text x="421" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">14</text>
+<rect x="438" y="300" width="14" height="135" rx="1" fill="#215EA6"/>
+<circle cx="445" cy="300" r="3.7" fill="#102D47"/>
+<text x="445" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="462" y="291" width="14" height="144" rx="1" fill="#215EA6"/>
+<circle cx="469" cy="291" r="3.7" fill="#102D47"/>
+<text x="469" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">16</text>
+<rect x="486" y="282" width="14" height="153" rx="1" fill="#215EA6"/>
+<circle cx="493" cy="282" r="3.7" fill="#102D47"/>
+<text x="493" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">17</text>
+<rect x="510" y="273" width="14" height="162" rx="1" fill="#215EA6"/>
+<circle cx="517" cy="273" r="3.7" fill="#102D47"/>
+<text x="517" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">18</text>
+<rect x="534" y="264" width="14" height="171" rx="1" fill="#215EA6"/>
+<circle cx="541" cy="264" r="3.7" fill="#102D47"/>
+<text x="541" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">19</text>
+<rect x="558" y="255" width="14" height="180" rx="1" fill="#215EA6"/>
+<circle cx="565" cy="255" r="3.7" fill="#102D47"/>
+<text x="565" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">20</text>
+<rect x="582" y="246" width="14" height="189" rx="1" fill="#215EA6"/>
+<circle cx="589" cy="246" r="3.7" fill="#102D47"/>
+<text x="589" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">21</text>
+<rect x="606" y="237" width="14" height="198" rx="1" fill="#215EA6"/>
+<circle cx="613" cy="237" r="3.7" fill="#102D47"/>
+<text x="613" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">22</text>
+<rect x="630" y="228" width="14" height="207" rx="1" fill="#215EA6"/>
+<circle cx="637" cy="228" r="3.7" fill="#102D47"/>
+<text x="637" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">23</text>
+<rect x="654" y="219" width="14" height="216" rx="1" fill="#215EA6"/>
+<circle cx="661" cy="219" r="3.7" fill="#102D47"/>
+<text x="661" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">24</text>
+<rect x="678" y="210" width="14" height="225" rx="1" fill="#215EA6"/>
+<circle cx="685" cy="210" r="3.7" fill="#102D47"/>
+<text x="685" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">25</text>
+<rect x="702" y="201" width="14" height="234" rx="1" fill="#215EA6"/>
+<circle cx="709" cy="201" r="3.7" fill="#102D47"/>
+<text x="709" y="456" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">26</text>
+<text x="400" y="484" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">First AAA wait in V steps</text>
+<line x1="133" y1="379" x2="133" y2="302" stroke="#A74024" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="76" y="197" width="204" height="107" rx="4" fill="#F9EFE5"/>
+<text x="178" y="219" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">Root u = 2</text>
+<text x="178" y="248" font-size="16" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">AAA needs 2 steps.</text>
+<text x="178" y="273" font-size="16" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">AC needs 5 steps.</text>
+<text x="178" y="296" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">Radius = 5</text>
+<line x1="745" y1="150" x2="745" y2="480" stroke="#CCD9DB" stroke-width="1"/>
+<text x="764" y="168" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">OFFSETS MOD 9</text>
+<text x="764" y="201" font-size="23" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">0, 3, 8</text>
+<text x="764" y="229" font-size="16" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Cyclic gaps of 3, 5, 1</text>
+<line x1="764" y1="247" x2="956" y2="247" stroke="#CCD9DB" stroke-width="1"/>
+<text x="764" y="276" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">WAITS 0 THROUGH 8</text>
+<text x="764" y="303" font-size="15" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Radius</text>
+<text x="955" y="303" font-size="15" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">Count</text>
+<text x="786" y="330" font-size="16" fill="#203C53" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="818" y="317" width="33" height="15" rx="3" fill="#006E66"/>
+<text x="952" y="330" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">1</text>
+<text x="786" y="356" font-size="16" fill="#203C53" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="818" y="343" width="33" height="15" rx="3" fill="#006E66"/>
+<text x="952" y="356" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">1</text>
+<text x="786" y="382" font-size="16" fill="#203C53" font-weight="650" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="818" y="369" width="66" height="15" rx="3" fill="#006E66"/>
+<text x="952" y="382" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">2</text>
+<text x="786" y="408" font-size="16" fill="#203C53" font-weight="650" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="818" y="395" width="66" height="15" rx="3" fill="#006E66"/>
+<text x="952" y="408" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">2</text>
+<text x="786" y="434" font-size="16" fill="#203C53" font-weight="650" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="818" y="421" width="99" height="15" rx="3" fill="#006E66"/>
+<text x="952" y="434" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">3</text>
+<text x="764" y="474" font-size="15" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">All larger radii occur once.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The radius is the larger of the AAA wait and the largest of its three shifted residues modulo 9.</text>
+</g>
+</svg>

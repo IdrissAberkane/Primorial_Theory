@@ -2921,5 +2921,591 @@
     ],
     "review": "PROOF_AUDIT.md · Session 007.3 · 12 December 2026 · CH04.EX002",
     "supersedes": null
+  },
+  {
+    "id": "CH07.LEM001",
+    "title": "The two strips and the exact local scale",
+    "hypotheses": "Fixed carrier, disjoint input primes, full integrality domains and product Haar. Positive inputs for the physical example.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.02",
+      "ARC.S05.06",
+      "ARC.S09.04",
+      "GEN.P11",
+      "GEN.P18",
+      "ISO.R15",
+      "ISO.R32",
+      "DIA.L02",
+      "PFM.L16",
+      "VX.L08"
+    ],
+    "uses": [
+      "CH01.THM004",
+      "CH04.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH07-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Exchange.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.THM001",
+    "title": "The hereditary Baker theorem for a chain of carriers",
+    "hypotheses": "Positive multipliers and denominators, integral offsets and one integral seed path. Carriers may change.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.07",
+      "ARC.S06.06",
+      "GEN.P11",
+      "GEN.P18",
+      "DIA.L14"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH03.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH07-01.svg",
+      "Figures/Original/CH07-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Seams.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_seams.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.PROP001",
+    "title": "Joining two μ-arithmetics across a shared prime",
+    "hypotheses": "Two nonempty progression bijections. Inputs and outputs are unbounded integer progressions before any positivity restriction.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.02",
+      "ISO.R32",
+      "GEN.P11",
+      "PFM.L16"
+    ],
+    "uses": [
+      "CH07.THM001",
+      "CH03.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH07-02.svg",
+      "Figures/Original/CH07-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Seams.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_seams.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.COR001",
+    "title": "Synchronized occupation and the boundary of addresses",
+    "hypotheses": "Positive ACV in the u coordinate. Unpruned strips, then reduced root-1 addresses. Common-prefix metric for infinite paths.",
+    "status": "proved",
+    "sources": [
+      "DIA.L01",
+      "DIA.L04",
+      "PFM.L13",
+      "PFM.L19",
+      "PFM.L11",
+      "PFM.L12",
+      "GEN.P16",
+      "GEN.P17",
+      "ISO.R14",
+      "ISO.R16",
+      "ARC.S05.05"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH03.THM002",
+      "CH06.PROP001",
+      "CH01.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH07-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Exchange.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.LEM002",
+    "title": "A moving launch and a fixed-budget launch",
+    "hypotheses": "Full V clock including the modulus-four condition at two. Labelled legal launches. For an exchange the fixed budget covers the shifted delays.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.04",
+      "GEN.P12",
+      "GEN.P13",
+      "GEN.P28",
+      "ISO.R01",
+      "ISO.R08",
+      "ISO.R10",
+      "ISO.R33",
+      "ISO.R34",
+      "DIA.L03",
+      "DIA.L13",
+      "VX.L04",
+      "VX.L05",
+      "VX.L06"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH01.LEM005",
+      "CH01.PROP001",
+      "CH04.PROP001",
+      "CH04.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH07-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Exchange.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.THM002",
+    "title": "Independent residual digits at every intermediate stop",
+    "hypotheses": "Full clocks on a common input support. Unit multipliers, unrestricted integrality, complete wait boxes and prescribed lower bounds.",
+    "status": "proved",
+    "sources": [
+      "DIA.L02",
+      "DIA.L14",
+      "VX.L09",
+      "GEN.P13",
+      "ISO.R28",
+      "ARC.S05.03"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH07.LEM002",
+      "CH06.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH07-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseGrid.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_grid.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.LEM003",
+    "title": "Stopping at a carrier resolution",
+    "hypotheses": "Finite disjoint and complete carrier code. Every letter consumes at least one carrier digit. Carrier Haar for the label law.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.05",
+      "DIA.L04",
+      "PFM.L13",
+      "GEN.P15",
+      "ISO.R14"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH01.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH07-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Steering.lean",
+      "Lean/Checked/Backwards.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_steering.py",
+      "Certificates/ch07_backwards.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.THM003",
+    "title": "First visits and the exact steering radius",
+    "hypotheses": "A full clock, stopping partition and chosen root. Positive realizations require permitted positive branches.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.04",
+      "GEN.P19",
+      "ISO.R18",
+      "VX.L06"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH07.LEM002",
+      "CH07.LEM003",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH07-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Steering.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_steering.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.COR002",
+    "title": "The last cell when at least one trit is requested",
+    "hypotheses": "ACV, at least one requested trit. Unpruned first-visit family of (15).",
+    "status": "proved",
+    "sources": [
+      "GEN.P19",
+      "ISO.R18",
+      "ISO.R08",
+      "VX.C01"
+    ],
+    "uses": [
+      "CH07.THM003",
+      "CH04.PROP004"
+    ],
+    "figures": [
+      "Figures/Original/CH07-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Steering.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_steering.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.PROP002",
+    "title": "When only binary digits are requested",
+    "hypotheses": "ACV with binary target only. The cases of zero and one bit are separate.",
+    "status": "proved",
+    "sources": [
+      "PFM.L12",
+      "PFM.L13",
+      "GEN.P19",
+      "ISO.R18"
+    ],
+    "uses": [
+      "CH07.THM003",
+      "CH07.COR002",
+      "CH07.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH07-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Steering.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_steering.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.THM004",
+    "title": "An exact coverage criterion for fixed-width codes",
+    "hypotheses": "Full fixed-width code, canonical nonnegative offsets, denominators strictly below and coprime to the carrier. Positive integers.",
+    "status": "proved",
+    "sources": [
+      "GEN.P14",
+      "ISO.R31",
+      "ISO.R35"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH03.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH07-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Descent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_descent.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.COR003",
+    "title": "Two disjoint dense components with the same code lengths",
+    "hypotheses": "Two explicit radix-16 tables with the same denominator multiset and the same full V clock.",
+    "status": "proved",
+    "sources": [
+      "GEN.P14",
+      "GEN.P17",
+      "GEN.P19",
+      "ISO.R35",
+      "ISO.R18"
+    ],
+    "uses": [
+      "CH07.THM004",
+      "CH07.THM003",
+      "CH07.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH07-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Descent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_descent.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.THM005",
+    "title": "Prepared Haar transport and its inverse",
+    "hypotheses": "Prepared input uniform modulo the lcm times Q. Keep all legal labelled leaves with the indicated Jacobians. Separate clock samples use consecutive legal launches.",
+    "status": "proved",
+    "sources": [
+      "ARC.S09.04",
+      "GEN.P15",
+      "GEN.P20",
+      "ISO.R19",
+      "ISO.R26",
+      "ISO.R28",
+      "ISO.R36"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH07.LEM002",
+      "CH07.LEM003",
+      "CH06.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH07-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Steering.lean",
+      "Lean/Checked/Regeneration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_regeneration.py",
+      "Certificates/ch07_steering.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.LEM004",
+    "title": "The exact finite-window boundary",
+    "hypotheses": "One consecutive integer interval shared by the stopping leaves. Positive total transported mass. Full legality classes.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.14",
+      "ARC.S03.15",
+      "ARC.S05.07",
+      "GEN.P15",
+      "ISO.R36"
+    ],
+    "uses": [
+      "CH07.THM005",
+      "CH07.LEM003",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH07-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Regeneration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_regeneration.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.THM006",
+    "title": "The ACV window threshold at half the carrier precision",
+    "hypotheses": "Unpruned ACV. Uniform choice of the common start modulo the full period. Both labelled and projected discrepancies use actual mass.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.15",
+      "GEN.P15",
+      "GEN.P20",
+      "ISO.R26"
+    ],
+    "uses": [
+      "CH07.LEM003",
+      "CH07.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH07-08.svg",
+      "Figures/Original/CH07-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Regeneration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_regeneration.py",
+      "Certificates/ch07_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.PROP003",
+    "title": "The transition profile and the cost of a uniform guarantee",
+    "hypotheses": "For the central profile impose the separate mass hypothesis of (29). The deterministic estimate applies at every start.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.15",
+      "GEN.P15",
+      "ISO.R19",
+      "ISO.R26"
+    ],
+    "uses": [
+      "CH07.THM006",
+      "CH07.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH07-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Regeneration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_regeneration.py",
+      "Certificates/ch07_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.LEM005",
+    "title": "Permanent erasure on a shared inverse path",
+    "hypotheses": "Input starts independent of Haar carrier. Drive the two input states by exactly the same inverse labels.",
+    "status": "proved",
+    "sources": [
+      "GEN.P21",
+      "GEN.P22",
+      "ISO.R20"
+    ],
+    "uses": [
+      "CH07.LEM003",
+      "CH07.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH07-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Backwards.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_backwards.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.THM007",
+    "title": "Exact periodic contraction of inverse distributions",
+    "hypotheses": "One full-cycle inverse symbol on Q and all divisors. Every other denominator contains every prime of Q. Positive probabilities and Q above one.",
+    "status": "proved",
+    "sources": [
+      "GEN.P21",
+      "GEN.P22",
+      "ISO.R20",
+      "ISO.R33"
+    ],
+    "uses": [
+      "CH07.LEM005",
+      "CH07.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH07-10.svg",
+      "Figures/Original/CH07-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Backwards.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_backwards.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.COR004",
+    "title": "Mixing at finite precision and on the full product",
+    "hypotheses": "Each observed input prime occurs in some denominator. Stationary input independent of Haar carrier for mixing. The explicit rate uses THM007.",
+    "status": "proved",
+    "sources": [
+      "GEN.P21",
+      "GEN.P22",
+      "ISO.R20",
+      "ISO.R26"
+    ],
+    "uses": [
+      "CH07.LEM005",
+      "CH07.THM007",
+      "CH07.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH07-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Backwards.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_backwards.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.COR004",
+    "supersedes": null
   }
 ]
