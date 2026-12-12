@@ -159,6 +159,21 @@ Endpoint colours in **A, B, C** order are blue, red, green. Their $x$ residues a
 
 **Sedimentation** compares numerical occupation with available phase capacity. Specify the ambient population, cell capacities and any lower occupation fraction. Existence of every phase, complete numerical coverage and normalized mixing require separate records. See [PFM#L05][], [GEN#P19][], [GEN#P24][] and [GEN#P32][].
 
+### Decision and exchange coordinates in [Chapter 6](../Chapters/CH06.md)
+
+| Symbol | Convention |
+|---|---|
+| $d$, $X_i$, $b_i$ | Number of chronological horizontal letters, the letter in position $i$ and its multiplier numerator. In ACV these numerators are 2 and 4 for A and C. |
+| $T$, $t_i$, $s_i$ | Total V count, cumulative V count before $X_i$ and least legal wait in the baseline block. A reduced start from 1 first reaches 5. The displayed budget starts at the stated root. |
+| $P_i$, $j_i$, $l_i$ | Timing step, setting and list size. The seat is moved by $j_iP_i$ with $0\le j_i<l_i$. The outer choice writes a letter, the inner choice moves it. |
+| $D_i$, $M_i$ | Products of denominators and multiplier numerators from position $i$ through the final letter. A primitive ACV step has $v_3(P_i)=d-i+1$. An added suffix consumes its own additional denominator. |
+| $m$, $Q$ | Number of moving axes and observed modulus. An axis complete modulo $Q$ permutes all $Q$ cells with the other settings held fixed. A protected displacement is divisible by the suffix denominator. |
+| $\sigma$, $p_r$ | $\sigma=(-1)^{\#A}$ records the response of the next digit. The cell share $p_r$ reads the actual endpoint. The largest relative cell error is $\max_r\lvert Qp_r-1\rvert$. |
+| $Z_0$, $\Delta$, $W$ | Least coordinate at the baseline, full spread and total physical mass. In ACV use $Z=3y+1$ and exponent $9/8$ unless explicitly varied. |
+| $H$, $a_i$, $R(\mathbf j)$, $R_*$ | In (23)–(30), write $Z=H-\sum_i a_i(j_i)$. Here $H$ is a coordinate before the subtractions. The positive mixed difference and its total are $R(\mathbf j)$ and $R_*$. |
+| $\kappa$, $\lambda_Q$ | $3/32$ and $(3/2)4^{-(2+3(Q-1))}$ in (28). |
+| $D(n)$, $d_0$, $F$ | For (32)–(34), the discrepancy of the complete prime spectrum at $n$, assigned one on an empty row for the estimate only. A divisor face has base $d_0$ and free prime set $F$. |
+
 ### Relative dimensions and cost conventions in Chapter 3
 
 For the fixed family $\mathcal F$, use $\mathfrak D_{\mathcal F}(x)$ for all labelled reduced witnesses in [CH03](../Chapters/CH03.md). An empty fibre has minimum cost $+\infty$. The root 1 has dimension zero. A binary SG address writes $z$ with no initial zeros. Its length is $\lfloor\log_2 x\rfloor$ and $d_{\rm SG}=d_2$ counts maximal runs. For any fixed base $b$, $d_b$ counts runs of its canonical digits in $z$.

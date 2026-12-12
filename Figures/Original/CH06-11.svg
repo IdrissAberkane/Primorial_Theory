@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt6-11-title pt6-11-desc">
+<title id="pt6-11-title">An edge can climb inside a contracting bound</title>
+<desc id="pt6-11-desc">The front square contains 5, 10, 15 and 30. Multiply each by 7 to reach the rear square. D(5) = 1, D(10) = 2/3, D(15) = 1/2, D(30) = 1, D(35) = 1/2, D(70) = 3/4, D(105) = 3/4, D(210) = 11/13. The eight values average 469/624. The discrepancy doubles from 15 to 30.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK II</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 06      ·      FIG. 6.11</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">An edge can climb inside a contracting bound</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Start at 5 and independently include 2, 3 or 7. Each card gives the divisor d and its angular discrepancy D(d).</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="111" y1="424" x2="252" y2="343" stroke="#6B4E9B" stroke-width="2.6"/>
+<line x1="437" y1="424" x2="578" y2="343" stroke="#6B4E9B" stroke-width="2.6"/>
+<line x1="111" y1="259" x2="252" y2="178" stroke="#6B4E9B" stroke-width="2.6"/>
+<line x1="437" y1="259" x2="578" y2="178" stroke="#6B4E9B" stroke-width="2.6"/>
+<line x1="111" y1="424" x2="111" y2="259" stroke="#006E66" stroke-width="2.6"/>
+<line x1="437" y1="424" x2="437" y2="259" stroke="#006E66" stroke-width="2.6"/>
+<line x1="252" y1="343" x2="252" y2="178" stroke="#006E66" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="578" y1="343" x2="578" y2="178" stroke="#006E66" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="111" y1="424" x2="437" y2="424" stroke="#215EA6" stroke-width="2.6"/>
+<line x1="111" y1="259" x2="437" y2="259" stroke="#A74024" stroke-width="5"/>
+<polygon points="374,252 388,259 374,266" fill="#A74024" stroke="#A74024" stroke-width="1.5"/>
+<line x1="252" y1="343" x2="578" y2="343" stroke="#215EA6" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="252" y1="178" x2="578" y2="178" stroke="#215EA6" stroke-width="2.6" stroke-dasharray="6 4"/>
+<rect x="63" y="395" width="96" height="59" rx="7" fill="#E1ECFB"/>
+<text x="111" y="417" font-size="15" fill="#203C53" font-weight="550" text-anchor="middle" letter-spacing="0">d = 5</text>
+<text x="111" y="442" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="389" y="395" width="96" height="59" rx="7" fill="#E1ECFB"/>
+<text x="437" y="417" font-size="15" fill="#203C53" font-weight="550" text-anchor="middle" letter-spacing="0">d = 10</text>
+<text x="437" y="442" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2/3</text>
+<rect x="63" y="230" width="96" height="59" rx="7" fill="#FCE5D5"/>
+<text x="111" y="252" font-size="15" fill="#203C53" font-weight="550" text-anchor="middle" letter-spacing="0">d = 15</text>
+<text x="111" y="277" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1/2</text>
+<rect x="389" y="230" width="96" height="59" rx="7" fill="#FCE5D5"/>
+<text x="437" y="252" font-size="15" fill="#203C53" font-weight="550" text-anchor="middle" letter-spacing="0">d = 30</text>
+<text x="437" y="277" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="204" y="314" width="96" height="59" rx="7" fill="#EEE8F9"/>
+<text x="252" y="336" font-size="15" fill="#203C53" font-weight="550" text-anchor="middle" letter-spacing="0">d = 35</text>
+<text x="252" y="361" font-size="21" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">1/2</text>
+<rect x="530" y="314" width="96" height="59" rx="7" fill="#EEE8F9"/>
+<text x="578" y="336" font-size="15" fill="#203C53" font-weight="550" text-anchor="middle" letter-spacing="0">d = 70</text>
+<text x="578" y="361" font-size="21" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">3/4</text>
+<rect x="204" y="149" width="96" height="59" rx="7" fill="#EEE8F9"/>
+<text x="252" y="171" font-size="15" fill="#203C53" font-weight="550" text-anchor="middle" letter-spacing="0">d = 105</text>
+<text x="252" y="196" font-size="21" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">3/4</text>
+<rect x="530" y="149" width="96" height="59" rx="7" fill="#EEE8F9"/>
+<text x="578" y="171" font-size="15" fill="#203C53" font-weight="550" text-anchor="middle" letter-spacing="0">d = 210</text>
+<text x="578" y="196" font-size="21" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">11/13</text>
+<line x1="669" y1="154" x2="669" y2="473" stroke="#CCD9DB" stroke-width="1"/>
+<text x="698" y="169" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">MULTIPLY BY</text>
+<line x1="698" y1="196" x2="724" y2="196" stroke="#215EA6" stroke-width="3"/>
+<text x="737" y="201" font-size="18" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">2</text>
+<text x="770" y="201" font-size="17" fill="#203C53" font-weight="550" text-anchor="start" letter-spacing="0">to the right</text>
+<line x1="698" y1="228" x2="724" y2="228" stroke="#006E66" stroke-width="3"/>
+<text x="737" y="233" font-size="18" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">3</text>
+<text x="770" y="233" font-size="17" fill="#203C53" font-weight="550" text-anchor="start" letter-spacing="0">upward</text>
+<line x1="698" y1="260" x2="724" y2="260" stroke="#6B4E9B" stroke-width="3"/>
+<text x="737" y="265" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">7</text>
+<text x="770" y="265" font-size="17" fill="#203C53" font-weight="550" text-anchor="start" letter-spacing="0">to the rear</text>
+<rect x="692" y="289" width="267" height="88" rx="6" fill="#FCE5D5"/>
+<text x="707" y="318" font-size="16" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">Highlighted edge</text>
+<text x="707" y="354" font-size="18" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">D(15) = 1/2</text>
+<text x="814" y="354" font-size="20" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">→</text>
+<text x="946" y="354" font-size="18" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">D(30) = 1</text>
+<text x="698" y="412" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">EIGHT-VERTEX MEAN</text>
+<text x="698" y="452" font-size="25" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">469/624</text>
+<text x="818" y="452" font-size="19" fill="#516779" font-weight="550" text-anchor="start" letter-spacing="0">≈ 0.75160</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At 15 the angles are 1/2 and 0. At 30 all three are zero. The bound can fall while the error rises.</text>
+</g>
+</svg>

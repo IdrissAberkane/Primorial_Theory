@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt6-9-title pt6-9-desc">
+<title id="pt6-9-title">The five-switch threshold</title>
+<desc id="pt6-9-desc">Horizontal intervals show bounds on the largest share. Four binary switches force more than 36.45 percent. Five force less than 34.90 percent. The vertical line marks 35 percent.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK II</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 06      ·      FIG. 6.9</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The five-switch threshold</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Largest colour share on one complete ACV exchange cube. Each bar encloses every physical exponent 0 &lt; s ≤ 2.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">ACTIVE BITS</text>
+<text x="176" y="166" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">LARGEST SHARE</text>
+<text x="775" y="166" font-size="14" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="1">PHYSICAL RANGE</text>
+<line x1="165.0" y1="211" x2="165.0" y2="467" stroke="#CCD9DB" stroke-width="1"/>
+<text x="165.0" y="198" font-size="15" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">33%</text>
+<line x1="277.0" y1="211" x2="277.0" y2="467" stroke="#A74024" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="277.0" y="198" font-size="15" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">35%</text>
+<line x1="389.0" y1="211" x2="389.0" y2="467" stroke="#CCD9DB" stroke-width="1"/>
+<text x="389.0" y="198" font-size="15" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">37%</text>
+<line x1="501.0" y1="211" x2="501.0" y2="467" stroke="#CCD9DB" stroke-width="1"/>
+<text x="501.0" y="198" font-size="15" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">39%</text>
+<line x1="613.0" y1="211" x2="613.0" y2="467" stroke="#CCD9DB" stroke-width="1"/>
+<text x="613.0" y="198" font-size="15" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">41%</text>
+<line x1="725.0" y1="211" x2="725.0" y2="467" stroke="#CCD9DB" stroke-width="1"/>
+<text x="725.0" y="198" font-size="15" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">43%</text>
+<rect x="41" y="218" width="80" height="34" rx="6" fill="#FCE5D5"/>
+<text x="81" y="242" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="300.333" y1="235" x2="533.667" y2="235" stroke="#A74024" stroke-width="7"/>
+<line x1="300.333" y1="225" x2="300.333" y2="245" stroke="#A74024" stroke-width="2"/>
+<line x1="533.667" y1="225" x2="533.667" y2="245" stroke="#A74024" stroke-width="2"/>
+<circle cx="417.0" cy="235" r="5" fill="#102D47"/>
+<text x="951" y="241" font-size="17" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">35.41 – 39.59%</text>
+<rect x="41" y="266" width="80" height="34" rx="6" fill="#FCE5D5"/>
+<text x="81" y="290" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="358.667" y1="283" x2="475.333" y2="283" stroke="#A74024" stroke-width="7"/>
+<line x1="358.667" y1="273" x2="358.667" y2="293" stroke="#A74024" stroke-width="2"/>
+<line x1="475.333" y1="273" x2="475.333" y2="293" stroke="#A74024" stroke-width="2"/>
+<circle cx="417.0" cy="283" r="5" fill="#102D47"/>
+<text x="951" y="289" font-size="17" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">36.45 – 38.55%</text>
+<rect x="41" y="314" width="80" height="34" rx="6" fill="#DBF0E9"/>
+<text x="81" y="338" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="212.833" y1="331" x2="271.167" y2="331" stroke="#006E66" stroke-width="7"/>
+<line x1="212.833" y1="321" x2="212.833" y2="341" stroke="#006E66" stroke-width="2"/>
+<line x1="271.167" y1="321" x2="271.167" y2="341" stroke="#006E66" stroke-width="2"/>
+<circle cx="242.0" cy="331" r="5" fill="#102D47"/>
+<text x="951" y="337" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">33.85 – 34.90%</text>
+<rect x="41" y="362" width="80" height="34" rx="6" fill="#DBF0E9"/>
+<text x="81" y="386" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<line x1="227.417" y1="379" x2="256.583" y2="379" stroke="#006E66" stroke-width="7"/>
+<line x1="227.417" y1="369" x2="227.417" y2="389" stroke="#006E66" stroke-width="2"/>
+<line x1="256.583" y1="369" x2="256.583" y2="389" stroke="#006E66" stroke-width="2"/>
+<circle cx="242.0" cy="379" r="5" fill="#102D47"/>
+<text x="951" y="385" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">34.11 – 34.64%</text>
+<rect x="41" y="410" width="80" height="34" rx="6" fill="#DBF0E9"/>
+<text x="81" y="434" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<line x1="190.958" y1="427" x2="205.542" y2="427" stroke="#006E66" stroke-width="7"/>
+<line x1="190.958" y1="417" x2="190.958" y2="437" stroke="#006E66" stroke-width="2"/>
+<line x1="205.542" y1="417" x2="205.542" y2="437" stroke="#006E66" stroke-width="2"/>
+<circle cx="198.25" cy="427" r="5" fill="#102D47"/>
+<text x="951" y="433" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">33.46 – 33.73%</text>
+<circle cx="43" cy="477" r="5" fill="#102D47"/>
+<text x="56" y="482" font-size="15" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Equal counts</text>
+<text x="768" y="482" font-size="14" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Rounded outwards</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Each bit must change the final trit. The first moving launch must be at least 5. The bound is for one cube.</text>
+</g>
+</svg>

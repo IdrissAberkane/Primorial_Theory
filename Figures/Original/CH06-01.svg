@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt6-1-title pt6-1-desc">
+<title id="pt6-1-title">A decision square with nine timings at each corner</title>
+<desc id="pt6-1-desc">The four A/C words form a square. Inside each corner the row selects the first timing and the column selects the second. Every row and column has all three phases. AA reads CBA, ACB, BAC. AC reads BCA, ABC, CAB. CA reads ACB, CBA, BAC. CC reads ABC, BCA, CAB.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK II</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 06      ·      FIG. 6.1</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">A decision square with nine timings at each corner</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Start at x = 5. Each of the 36 schedules uses 28 vertical steps. The colours give the endpoint modulo 3.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="251" y1="222" x2="316" y2="222" stroke="#6B4E9B" stroke-width="2.4"/>
+<line x1="251" y1="408" x2="316" y2="408" stroke="#6B4E9B" stroke-width="2.4"/>
+<line x1="145" y1="294" x2="145" y2="336" stroke="#6B4E9B" stroke-width="2.4"/>
+<line x1="422" y1="294" x2="422" y2="336" stroke="#6B4E9B" stroke-width="2.4"/>
+<rect x="40" y="151" width="212" height="142" rx="9" fill="#EDF0F1"/>
+<circle cx="252" cy="222" r="4" fill="#6B4E9B"/>
+<circle cx="146" cy="293" r="4" fill="#6B4E9B"/>
+<text x="55" y="218" font-size="28" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">AA</text>
+<text x="56" y="243" font-size="15" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">e = 58</text>
+<text x="145" y="172" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="117" y="201" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="129" y="179" width="33" height="32" rx="5" fill="#006E66"/>
+<text x="145" y="201" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="166" y="179" width="33" height="32" rx="5" fill="#B43B36"/>
+<text x="182" y="201" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="203" y="179" width="33" height="32" rx="5" fill="#215EA6"/>
+<text x="219" y="201" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="182" y="172" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="117" y="237" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="129" y="215" width="33" height="32" rx="5" fill="#215EA6"/>
+<text x="145" y="237" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="166" y="215" width="33" height="32" rx="5" fill="#006E66"/>
+<text x="182" y="237" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="203" y="215" width="33" height="32" rx="5" fill="#B43B36"/>
+<text x="219" y="237" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<text x="219" y="172" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="117" y="273" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="129" y="251" width="33" height="32" rx="5" fill="#B43B36"/>
+<text x="145" y="273" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="166" y="251" width="33" height="32" rx="5" fill="#215EA6"/>
+<text x="182" y="273" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="203" y="251" width="33" height="32" rx="5" fill="#006E66"/>
+<text x="219" y="273" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="317" y="151" width="212" height="142" rx="9" fill="#EDF0F1"/>
+<circle cx="317" cy="222" r="4" fill="#6B4E9B"/>
+<circle cx="423" cy="293" r="4" fill="#6B4E9B"/>
+<text x="332" y="218" font-size="28" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">AC</text>
+<text x="333" y="243" font-size="15" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">e = 59</text>
+<text x="422" y="172" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="394" y="201" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="406" y="179" width="33" height="32" rx="5" fill="#B43B36"/>
+<text x="422" y="201" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="443" y="179" width="33" height="32" rx="5" fill="#006E66"/>
+<text x="459" y="201" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="480" y="179" width="33" height="32" rx="5" fill="#215EA6"/>
+<text x="496" y="201" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="459" y="172" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="394" y="237" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="406" y="215" width="33" height="32" rx="5" fill="#215EA6"/>
+<text x="422" y="237" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="443" y="215" width="33" height="32" rx="5" fill="#B43B36"/>
+<text x="459" y="237" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="480" y="215" width="33" height="32" rx="5" fill="#006E66"/>
+<text x="496" y="237" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<text x="496" y="172" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="394" y="273" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="406" y="251" width="33" height="32" rx="5" fill="#006E66"/>
+<text x="422" y="273" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="443" y="251" width="33" height="32" rx="5" fill="#215EA6"/>
+<text x="459" y="273" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="480" y="251" width="33" height="32" rx="5" fill="#B43B36"/>
+<text x="496" y="273" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="40" y="337" width="212" height="142" rx="9" fill="#EDF0F1"/>
+<circle cx="252" cy="408" r="4" fill="#6B4E9B"/>
+<circle cx="146" cy="337" r="4" fill="#6B4E9B"/>
+<text x="55" y="404" font-size="28" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">CA</text>
+<text x="56" y="429" font-size="15" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">e = 59</text>
+<text x="145" y="358" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="117" y="387" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="129" y="365" width="33" height="32" rx="5" fill="#215EA6"/>
+<text x="145" y="387" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="166" y="365" width="33" height="32" rx="5" fill="#006E66"/>
+<text x="182" y="387" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="203" y="365" width="33" height="32" rx="5" fill="#B43B36"/>
+<text x="219" y="387" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<text x="182" y="358" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="117" y="423" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="129" y="401" width="33" height="32" rx="5" fill="#006E66"/>
+<text x="145" y="423" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="166" y="401" width="33" height="32" rx="5" fill="#B43B36"/>
+<text x="182" y="423" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="203" y="401" width="33" height="32" rx="5" fill="#215EA6"/>
+<text x="219" y="423" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="219" y="358" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="117" y="459" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="129" y="437" width="33" height="32" rx="5" fill="#B43B36"/>
+<text x="145" y="459" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="166" y="437" width="33" height="32" rx="5" fill="#215EA6"/>
+<text x="182" y="459" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="203" y="437" width="33" height="32" rx="5" fill="#006E66"/>
+<text x="219" y="459" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="317" y="337" width="212" height="142" rx="9" fill="#EDF0F1"/>
+<circle cx="317" cy="408" r="4" fill="#6B4E9B"/>
+<circle cx="423" cy="337" r="4" fill="#6B4E9B"/>
+<text x="332" y="404" font-size="28" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">CC</text>
+<text x="333" y="429" font-size="15" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">e = 60</text>
+<text x="422" y="358" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="394" y="387" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="406" y="365" width="33" height="32" rx="5" fill="#215EA6"/>
+<text x="422" y="387" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="443" y="365" width="33" height="32" rx="5" fill="#B43B36"/>
+<text x="459" y="387" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="480" y="365" width="33" height="32" rx="5" fill="#006E66"/>
+<text x="496" y="387" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<text x="459" y="358" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="394" y="423" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="406" y="401" width="33" height="32" rx="5" fill="#B43B36"/>
+<text x="422" y="423" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="443" y="401" width="33" height="32" rx="5" fill="#006E66"/>
+<text x="459" y="423" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="480" y="401" width="33" height="32" rx="5" fill="#215EA6"/>
+<text x="496" y="423" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="496" y="358" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="394" y="459" font-size="13" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="406" y="437" width="33" height="32" rx="5" fill="#006E66"/>
+<text x="422" y="459" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="443" y="437" width="33" height="32" rx="5" fill="#215EA6"/>
+<text x="459" y="459" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="480" y="437" width="33" height="32" rx="5" fill="#B43B36"/>
+<text x="496" y="459" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<line x1="563" y1="154" x2="563" y2="478" stroke="#CCD9DB" stroke-width="1.4"/>
+<text x="597" y="171" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">TWO INDEPENDENT TIMINGS</text>
+<text x="597" y="201" font-size="17" fill="#203C53" font-weight="400" text-anchor="start" letter-spacing="0">Rows select the first timing, in steps of 9.</text>
+<text x="597" y="226" font-size="17" fill="#203C53" font-weight="400" text-anchor="start" letter-spacing="0">Columns select the second, in steps of 3.</text>
+<rect x="597" y="247" width="102" height="36" rx="5" fill="#B43B36"/>
+<text x="648" y="271" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">B  ≡  0</text>
+<rect x="717" y="247" width="102" height="36" rx="5" fill="#006E66"/>
+<text x="768" y="271" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C  ≡  1</text>
+<rect x="837" y="247" width="102" height="36" rx="5" fill="#215EA6"/>
+<text x="888" y="271" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A  ≡  2</text>
+<line x1="597" y1="310" x2="956" y2="310" stroke="#CCD9DB" stroke-width="1"/>
+<text x="597" y="343" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">COUNT BY NUMBER OF C LETTERS</text>
+<text x="597" y="384" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">AA</text>
+<rect x="682" y="367" width="108" height="22" rx="4" fill="#EEE8F9"/>
+<rect x="682" y="367" width="105" height="22" rx="4" fill="#6B4E9B"/>
+<text x="948" y="384" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">9</text>
+<text x="597" y="423" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">AC, CA</text>
+<rect x="682" y="406" width="216" height="22" rx="4" fill="#EEE8F9"/>
+<rect x="682" y="406" width="105" height="22" rx="4" fill="#6B4E9B"/>
+<rect x="790" y="406" width="105" height="22" rx="4" fill="#6B4E9B"/>
+<text x="948" y="423" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">18</text>
+<text x="597" y="462" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">CC</text>
+<rect x="682" y="445" width="108" height="22" rx="4" fill="#EEE8F9"/>
+<rect x="682" y="445" width="105" height="22" rx="4" fill="#6B4E9B"/>
+<text x="948" y="462" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">9</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Every row and every column visits B, C and A once. Each of the 36 schedules reaches a distinct odd integer.</text>
+</g>
+</svg>

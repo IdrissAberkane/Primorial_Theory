@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt6-3-title pt6-3-desc">
+<title id="pt6-3-title">One launch clock and two legal words</title>
+<desc id="pt6-3-desc">Nine times feed the two chronological words CVC and VAVA. The first output is 49 + 128s, the second is two larger. Each arc connects one pair. Its inner label is the launch time. Together the pairs visit every odd residue modulo 36 exactly once.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK II</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 06      ·      FIG. 6.3</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One launch clock and two legal words</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Start at 1. After t = 6 + 9j vertical steps the input is 7 + 18s. Read both outputs modulo 36.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="64" y="174" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">j</text>
+<text x="130" y="174" font-size="16" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">t</text>
+<text x="226" y="174" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">s mod 9</text>
+<text x="334" y="174" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVC</text>
+<text x="437" y="174" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">VAVA</text>
+<line x1="42" y1="189" x2="481" y2="189" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="42" y="195" width="439" height="29" rx="4" fill="#EFF2F1"/>
+<rect x="295" y="195" width="78" height="29" rx="4" fill="#DBF0E9"/>
+<rect x="398" y="195" width="78" height="29" rx="4" fill="#E1ECFB"/>
+<text x="64" y="215" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="130" y="215" font-size="17" fill="#6B4E9B" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="226" y="215" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="334" y="215" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">25</text>
+<text x="437" y="215" font-size="17" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">27</text>
+<rect x="295" y="226" width="78" height="29" rx="4" fill="#DBF0E9"/>
+<rect x="398" y="226" width="78" height="29" rx="4" fill="#E1ECFB"/>
+<text x="64" y="246" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="130" y="246" font-size="17" fill="#6B4E9B" font-weight="600" text-anchor="middle" letter-spacing="0">15</text>
+<text x="226" y="246" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="334" y="246" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">17</text>
+<text x="437" y="246" font-size="17" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">19</text>
+<rect x="42" y="257" width="439" height="29" rx="4" fill="#EFF2F1"/>
+<rect x="295" y="257" width="78" height="29" rx="4" fill="#DBF0E9"/>
+<rect x="398" y="257" width="78" height="29" rx="4" fill="#E1ECFB"/>
+<text x="64" y="277" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="130" y="277" font-size="17" fill="#6B4E9B" font-weight="600" text-anchor="middle" letter-spacing="0">24</text>
+<text x="226" y="277" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<text x="334" y="277" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">9</text>
+<text x="437" y="277" font-size="17" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="295" y="288" width="78" height="29" rx="4" fill="#DBF0E9"/>
+<rect x="398" y="288" width="78" height="29" rx="4" fill="#E1ECFB"/>
+<text x="64" y="308" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="130" y="308" font-size="17" fill="#6B4E9B" font-weight="600" text-anchor="middle" letter-spacing="0">33</text>
+<text x="226" y="308" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="334" y="308" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="437" y="308" font-size="17" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="42" y="319" width="439" height="29" rx="4" fill="#EFF2F1"/>
+<rect x="295" y="319" width="78" height="29" rx="4" fill="#DBF0E9"/>
+<rect x="398" y="319" width="78" height="29" rx="4" fill="#E1ECFB"/>
+<text x="64" y="339" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="130" y="339" font-size="17" fill="#6B4E9B" font-weight="600" text-anchor="middle" letter-spacing="0">42</text>
+<text x="226" y="339" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">8</text>
+<text x="334" y="339" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">29</text>
+<text x="437" y="339" font-size="17" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">31</text>
+<rect x="295" y="350" width="78" height="29" rx="4" fill="#DBF0E9"/>
+<rect x="398" y="350" width="78" height="29" rx="4" fill="#E1ECFB"/>
+<text x="64" y="370" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="130" y="370" font-size="17" fill="#6B4E9B" font-weight="600" text-anchor="middle" letter-spacing="0">51</text>
+<text x="226" y="370" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="334" y="370" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">21</text>
+<text x="437" y="370" font-size="17" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">23</text>
+<rect x="42" y="381" width="439" height="29" rx="4" fill="#EFF2F1"/>
+<rect x="295" y="381" width="78" height="29" rx="4" fill="#DBF0E9"/>
+<rect x="398" y="381" width="78" height="29" rx="4" fill="#E1ECFB"/>
+<text x="64" y="401" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="130" y="401" font-size="17" fill="#6B4E9B" font-weight="600" text-anchor="middle" letter-spacing="0">60</text>
+<text x="226" y="401" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="334" y="401" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">13</text>
+<text x="437" y="401" font-size="17" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="295" y="412" width="78" height="29" rx="4" fill="#DBF0E9"/>
+<rect x="398" y="412" width="78" height="29" rx="4" fill="#E1ECFB"/>
+<text x="64" y="432" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<text x="130" y="432" font-size="17" fill="#6B4E9B" font-weight="600" text-anchor="middle" letter-spacing="0">69</text>
+<text x="226" y="432" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="334" y="432" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="437" y="432" font-size="17" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="42" y="443" width="439" height="29" rx="4" fill="#EFF2F1"/>
+<rect x="295" y="443" width="78" height="29" rx="4" fill="#DBF0E9"/>
+<rect x="398" y="443" width="78" height="29" rx="4" fill="#E1ECFB"/>
+<text x="64" y="463" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">8</text>
+<text x="130" y="463" font-size="17" fill="#6B4E9B" font-weight="600" text-anchor="middle" letter-spacing="0">78</text>
+<text x="226" y="463" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="334" y="463" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">33</text>
+<text x="437" y="463" font-size="17" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">35</text>
+<line x1="516" y1="152" x2="516" y2="478" stroke="#CCD9DB" stroke-width="1.4"/>
+<circle cx="746" cy="316" r="125" fill="#FCFCF8" stroke="#CCD9DB" stroke-width="1.5"/>
+<path d="M 650.244 396.348 A 125 125 0 0 1 628.538 358.753" fill="none" stroke="#6B4E9B" stroke-width="3.5"/>
+<circle cx="650.244" cy="396.348" r="9.5" fill="#FCFCF8"/>
+<circle cx="650.244" cy="396.348" r="7" fill="#006E66"/>
+<text x="630.327" y="419.061" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">25</text>
+<circle cx="628.538" cy="358.753" r="9.5" fill="#FCFCF8"/>
+<circle cx="628.538" cy="358.753" r="7" fill="#215EA6"/>
+<text x="604.106" y="373.645" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">27</text>
+<text x="664.594" y="368.0" font-size="15" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<path d="M 808.5 424.253 A 125 125 0 0 1 767.706 439.101" fill="none" stroke="#6B4E9B" stroke-width="3.5"/>
+<circle cx="808.5" cy="424.253" r="9.5" fill="#FCFCF8"/>
+<circle cx="808.5" cy="424.253" r="7" fill="#006E66"/>
+<text x="821.5" y="452.77" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">17</text>
+<circle cx="767.706" cy="439.101" r="9.5" fill="#FCFCF8"/>
+<circle cx="767.706" cy="439.101" r="7" fill="#215EA6"/>
+<text x="772.221" y="470.706" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">19</text>
+<text x="778.15" y="409.331" font-size="15" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">15</text>
+<path d="M 863.462 273.247 A 125 125 0 0 1 871.0 316.0" fill="none" stroke="#6B4E9B" stroke-width="3.5"/>
+<circle cx="863.462" cy="273.247" r="9.5" fill="#FCFCF8"/>
+<circle cx="863.462" cy="273.247" r="7" fill="#006E66"/>
+<text x="887.894" y="270.355" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<circle cx="871.0" cy="316.0" r="9.5" fill="#FCFCF8"/>
+<circle cx="871.0" cy="316.0" r="7" fill="#215EA6"/>
+<text x="897.0" y="322.0" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<text x="838.572" y="304.677" font-size="15" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">24</text>
+<path d="M 724.294 192.899 A 125 125 0 0 1 767.706 192.899" fill="none" stroke="#6B4E9B" stroke-width="3.5"/>
+<circle cx="724.294" cy="192.899" r="9.5" fill="#FCFCF8"/>
+<circle cx="724.294" cy="192.899" r="7" fill="#006E66"/>
+<text x="719.779" y="173.294" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<circle cx="767.706" cy="192.899" r="9.5" fill="#FCFCF8"/>
+<circle cx="767.706" cy="192.899" r="7" fill="#215EA6"/>
+<text x="772.221" y="173.294" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="746.0" y="227.0" font-size="15" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">33</text>
+<path d="M 621.0 316.0 A 125 125 0 0 1 628.538 273.247" fill="none" stroke="#6B4E9B" stroke-width="3.5"/>
+<circle cx="621.0" cy="316.0" r="9.5" fill="#FCFCF8"/>
+<circle cx="621.0" cy="316.0" r="7" fill="#006E66"/>
+<text x="595.0" y="322.0" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">29</text>
+<circle cx="628.538" cy="273.247" r="9.5" fill="#FCFCF8"/>
+<circle cx="628.538" cy="273.247" r="7" fill="#215EA6"/>
+<text x="604.106" y="270.355" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">31</text>
+<text x="653.428" y="304.677" font-size="15" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">42</text>
+<path d="M 724.294 439.101 A 125 125 0 0 1 683.5 424.253" fill="none" stroke="#6B4E9B" stroke-width="3.5"/>
+<circle cx="724.294" cy="439.101" r="9.5" fill="#FCFCF8"/>
+<circle cx="724.294" cy="439.101" r="7" fill="#006E66"/>
+<text x="719.779" y="470.706" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">21</text>
+<circle cx="683.5" cy="424.253" r="9.5" fill="#FCFCF8"/>
+<circle cx="683.5" cy="424.253" r="7" fill="#215EA6"/>
+<text x="670.5" y="452.77" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">23</text>
+<text x="713.85" y="409.331" font-size="15" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">51</text>
+<path d="M 863.462 358.753 A 125 125 0 0 1 841.756 396.348" fill="none" stroke="#6B4E9B" stroke-width="3.5"/>
+<circle cx="863.462" cy="358.753" r="9.5" fill="#FCFCF8"/>
+<circle cx="863.462" cy="358.753" r="7" fill="#006E66"/>
+<text x="887.894" y="373.645" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<circle cx="841.756" cy="396.348" r="9.5" fill="#FCFCF8"/>
+<circle cx="841.756" cy="396.348" r="7" fill="#215EA6"/>
+<text x="861.673" y="419.061" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">15</text>
+<text x="827.406" y="368.0" font-size="15" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">60</text>
+<path d="M 808.5 207.747 A 125 125 0 0 1 841.756 235.652" fill="none" stroke="#6B4E9B" stroke-width="3.5"/>
+<circle cx="808.5" cy="207.747" r="9.5" fill="#FCFCF8"/>
+<circle cx="808.5" cy="207.747" r="7" fill="#006E66"/>
+<text x="821.5" y="191.23" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<circle cx="841.756" cy="235.652" r="9.5" fill="#FCFCF8"/>
+<circle cx="841.756" cy="235.652" r="7" fill="#215EA6"/>
+<text x="861.673" y="224.939" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<text x="806.422" y="248.992" font-size="15" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">69</text>
+<path d="M 650.244 235.652 A 125 125 0 0 1 683.5 207.747" fill="none" stroke="#6B4E9B" stroke-width="3.5"/>
+<circle cx="650.244" cy="235.652" r="9.5" fill="#FCFCF8"/>
+<circle cx="650.244" cy="235.652" r="7" fill="#006E66"/>
+<text x="630.327" y="224.939" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">33</text>
+<circle cx="683.5" cy="207.747" r="9.5" fill="#FCFCF8"/>
+<circle cx="683.5" cy="207.747" r="7" fill="#215EA6"/>
+<text x="670.5" y="191.23" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">35</text>
+<text x="685.578" y="248.992" font-size="15" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">78</text>
+<text x="746" y="306" font-size="16" fill="#6B4E9B" font-weight="600" text-anchor="middle" letter-spacing="0">Time t</text>
+<text x="746" y="333" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">Output</text>
+<text x="746" y="355" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">mod 36</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The inner labels give launch times. Each arc joins a CVC output to its VAVA neighbour two places higher.</text>
+</g>
+</svg>

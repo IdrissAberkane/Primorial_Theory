@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt6-7-title pt6-7-desc">
+<title id="pt6-7-title">From three input classes to nine output classes</title>
+<desc id="pt6-7-desc">Each parent uses its smallest legal wait for A, plus three times the column number. Parent 5, wait 0, residues 5, 4, 3, 2, 1, 0, 8, 7, 6. Parent 7, wait 1, residues 2, 4, 6, 8, 1, 3, 5, 7, 0. Parent 9, wait 2, residues 6, 2, 7, 3, 8, 4, 0, 5, 1. Each residue occurs three times among the 27 labelled outputs.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK II</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 06      ·      FIG. 6.7</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">From three input classes to nine output classes</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Take A after t + 3j of the 26 V steps. Use the first legal wait t for each parent. Cells show residues mod 9.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="44" y="168" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">PARENT</text>
+<text x="165" y="168" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">WAIT  t</text>
+<text x="277" y="168" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">EXCHANGE INDEX  j</text>
+<text x="310" y="200" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="386" y="200" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="462" y="200" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="538" y="200" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="614" y="200" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="690" y="200" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="766" y="200" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="842" y="200" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<text x="918" y="200" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="41" y="215" width="108" height="52" rx="5" fill="#E1ECFB"/>
+<text x="95" y="248" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">5   ·   A</text>
+<text x="191" y="248" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="221" y1="241" x2="257" y2="241" stroke="#516779" stroke-width="2"/>
+<line x1="249" y1="236" x2="258" y2="241" stroke="#516779" stroke-width="2"/>
+<line x1="249" y1="246" x2="258" y2="241" stroke="#516779" stroke-width="2"/>
+<rect x="276" y="215" width="68" height="52" rx="5" fill="#E1ECFB"/>
+<text x="310" y="249" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="352" y="215" width="68" height="52" rx="5" fill="#D9F0E7"/>
+<text x="386" y="249" font-size="23" fill="#126B4E" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="428" y="215" width="68" height="52" rx="5" fill="#FAE4E2"/>
+<text x="462" y="249" font-size="23" fill="#AB3435" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="504" y="215" width="68" height="52" rx="5" fill="#E1ECFB"/>
+<text x="538" y="249" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="580" y="215" width="68" height="52" rx="5" fill="#D9F0E7"/>
+<text x="614" y="249" font-size="23" fill="#126B4E" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="656" y="215" width="68" height="52" rx="5" fill="#FAE4E2"/>
+<text x="690" y="249" font-size="23" fill="#AB3435" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="732" y="215" width="68" height="52" rx="5" fill="#E1ECFB"/>
+<text x="766" y="249" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="808" y="215" width="68" height="52" rx="5" fill="#D9F0E7"/>
+<text x="842" y="249" font-size="23" fill="#126B4E" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="884" y="215" width="68" height="52" rx="5" fill="#FAE4E2"/>
+<text x="918" y="249" font-size="23" fill="#AB3435" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="41" y="281" width="108" height="52" rx="5" fill="#D9F0E7"/>
+<text x="95" y="314" font-size="20" fill="#126B4E" font-weight="700" text-anchor="middle" letter-spacing="0">7   ·   C</text>
+<text x="191" y="314" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="221" y1="307" x2="257" y2="307" stroke="#516779" stroke-width="2"/>
+<line x1="249" y1="302" x2="258" y2="307" stroke="#516779" stroke-width="2"/>
+<line x1="249" y1="312" x2="258" y2="307" stroke="#516779" stroke-width="2"/>
+<rect x="276" y="281" width="68" height="52" rx="5" fill="#E1ECFB"/>
+<text x="310" y="315" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="352" y="281" width="68" height="52" rx="5" fill="#D9F0E7"/>
+<text x="386" y="315" font-size="23" fill="#126B4E" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="428" y="281" width="68" height="52" rx="5" fill="#FAE4E2"/>
+<text x="462" y="315" font-size="23" fill="#AB3435" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="504" y="281" width="68" height="52" rx="5" fill="#E1ECFB"/>
+<text x="538" y="315" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="580" y="281" width="68" height="52" rx="5" fill="#D9F0E7"/>
+<text x="614" y="315" font-size="23" fill="#126B4E" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="656" y="281" width="68" height="52" rx="5" fill="#FAE4E2"/>
+<text x="690" y="315" font-size="23" fill="#AB3435" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="732" y="281" width="68" height="52" rx="5" fill="#E1ECFB"/>
+<text x="766" y="315" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="808" y="281" width="68" height="52" rx="5" fill="#D9F0E7"/>
+<text x="842" y="315" font-size="23" fill="#126B4E" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="884" y="281" width="68" height="52" rx="5" fill="#FAE4E2"/>
+<text x="918" y="315" font-size="23" fill="#AB3435" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="41" y="347" width="108" height="52" rx="5" fill="#FAE4E2"/>
+<text x="95" y="380" font-size="20" fill="#AB3435" font-weight="700" text-anchor="middle" letter-spacing="0">9   ·   B</text>
+<text x="191" y="380" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="221" y1="373" x2="257" y2="373" stroke="#516779" stroke-width="2"/>
+<line x1="249" y1="368" x2="258" y2="373" stroke="#516779" stroke-width="2"/>
+<line x1="249" y1="378" x2="258" y2="373" stroke="#516779" stroke-width="2"/>
+<rect x="276" y="347" width="68" height="52" rx="5" fill="#FAE4E2"/>
+<text x="310" y="381" font-size="23" fill="#AB3435" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="352" y="347" width="68" height="52" rx="5" fill="#E1ECFB"/>
+<text x="386" y="381" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="428" y="347" width="68" height="52" rx="5" fill="#D9F0E7"/>
+<text x="462" y="381" font-size="23" fill="#126B4E" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="504" y="347" width="68" height="52" rx="5" fill="#FAE4E2"/>
+<text x="538" y="381" font-size="23" fill="#AB3435" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="580" y="347" width="68" height="52" rx="5" fill="#E1ECFB"/>
+<text x="614" y="381" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="656" y="347" width="68" height="52" rx="5" fill="#D9F0E7"/>
+<text x="690" y="381" font-size="23" fill="#126B4E" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="732" y="347" width="68" height="52" rx="5" fill="#FAE4E2"/>
+<text x="766" y="381" font-size="23" fill="#AB3435" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="808" y="347" width="68" height="52" rx="5" fill="#E1ECFB"/>
+<text x="842" y="381" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="884" y="347" width="68" height="52" rx="5" fill="#D9F0E7"/>
+<text x="918" y="381" font-size="23" fill="#126B4E" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="40" y1="420" x2="960" y2="420" stroke="#CCD9DB" stroke-width="1"/>
+<text x="43" y="459" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">RESIDUES MOD 3</text>
+<circle cx="277" cy="454" r="6" fill="#215EA6"/>
+<text x="293" y="460" font-size="18" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">A    2, 5, 8</text>
+<circle cx="504" cy="454" r="6" fill="#AB3435"/>
+<text x="520" y="460" font-size="18" fill="#AB3435" font-weight="600" text-anchor="start" letter-spacing="0">B    0, 3, 6</text>
+<circle cx="731" cy="454" r="6" fill="#126B4E"/>
+<text x="747" y="460" font-size="18" fill="#126B4E" font-weight="600" text-anchor="start" letter-spacing="0">C    1, 4, 7</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Every row visits 0 through 8 exactly once. Across all 27 labelled outputs, every residue occurs three times.</text>
+</g>
+</svg>

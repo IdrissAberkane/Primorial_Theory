@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt6-10-title pt6-10-desc">
+<title id="pt6-10-title">Two independent timings in the same AA square</title>
+<desc id="pt6-10-desc">Relative colour errors on a logarithmic scale with physical exponent nine eighths. The joint error is about 22 times smaller than the smaller line error.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK II</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 06      ·      FIG. 6.10</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Two independent timings in the same AA square</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Start at 5 with 28 vertical moves. Compare the two lines through the earliest endpoint with all nine choices.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="41" y="166" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">TIMINGS USED</text>
+<text x="294" y="166" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">LARGEST RELATIVE COLOUR ERROR</text>
+<text x="791" y="166" font-size="14" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="1">AT s = 9/8</text>
+<line x1="296.0" y1="204" x2="296.0" y2="449" stroke="#CCD9DB" stroke-width="1"/>
+<text x="296.0" y="195" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">10⁻¹⁶</text>
+<line x1="408.0" y1="204" x2="408.0" y2="449" stroke="#CCD9DB" stroke-width="1"/>
+<text x="408.0" y="195" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">10⁻¹²</text>
+<line x1="520.0" y1="204" x2="520.0" y2="449" stroke="#CCD9DB" stroke-width="1"/>
+<text x="520.0" y="195" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">10⁻⁸</text>
+<line x1="632.0" y1="204" x2="632.0" y2="449" stroke="#CCD9DB" stroke-width="1"/>
+<text x="632.0" y="195" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">10⁻⁴</text>
+<line x1="744.0" y1="204" x2="744.0" y2="449" stroke="#CCD9DB" stroke-width="1"/>
+<text x="744.0" y="195" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="41" y="238" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">First only</text>
+<rect x="190" y="219" width="16" height="16" rx="3" fill="#215EA6"/>
+<rect x="190" y="237" width="16" height="16" rx="3" fill="#215EA6"/>
+<rect x="190" y="255" width="16" height="16" rx="3" fill="#215EA6"/>
+<rect x="208" y="219" width="16" height="16" rx="3" fill="#DAE2E4"/>
+<rect x="208" y="237" width="16" height="16" rx="3" fill="#DAE2E4"/>
+<rect x="208" y="255" width="16" height="16" rx="3" fill="#DAE2E4"/>
+<rect x="226" y="219" width="16" height="16" rx="3" fill="#DAE2E4"/>
+<rect x="226" y="237" width="16" height="16" rx="3" fill="#DAE2E4"/>
+<rect x="226" y="255" width="16" height="16" rx="3" fill="#DAE2E4"/>
+<line x1="296.0" y1="244" x2="744.0" y2="244" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="296.0" y1="244" x2="707.319" y2="244" stroke="#215EA6" stroke-width="4"/>
+<circle cx="707.319" cy="244" r="7" fill="#215EA6"/>
+<rect x="778" y="221" width="181" height="46" rx="8" fill="#E1ECFB"/>
+<text x="868" y="251" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0.04897</text>
+<text x="41" y="262" font-size="15" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">3 endpoints</text>
+<text x="41" y="319" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Second only</text>
+<rect x="190" y="300" width="16" height="16" rx="3" fill="#6B4E9B"/>
+<rect x="190" y="318" width="16" height="16" rx="3" fill="#DAE2E4"/>
+<rect x="190" y="336" width="16" height="16" rx="3" fill="#DAE2E4"/>
+<rect x="208" y="300" width="16" height="16" rx="3" fill="#6B4E9B"/>
+<rect x="208" y="318" width="16" height="16" rx="3" fill="#DAE2E4"/>
+<rect x="208" y="336" width="16" height="16" rx="3" fill="#DAE2E4"/>
+<rect x="226" y="300" width="16" height="16" rx="3" fill="#6B4E9B"/>
+<rect x="226" y="318" width="16" height="16" rx="3" fill="#DAE2E4"/>
+<rect x="226" y="336" width="16" height="16" rx="3" fill="#DAE2E4"/>
+<line x1="296.0" y1="325" x2="744.0" y2="325" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="296.0" y1="325" x2="375.251" y2="325" stroke="#6B4E9B" stroke-width="4"/>
+<circle cx="375.251" cy="325" r="7" fill="#6B4E9B"/>
+<rect x="778" y="302" width="181" height="46" rx="8" fill="#EEE8F9"/>
+<text x="868" y="332" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">6.77 × 10⁻¹⁴</text>
+<text x="41" y="343" font-size="15" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">3 endpoints</text>
+<text x="41" y="400" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Both</text>
+<rect x="190" y="381" width="16" height="16" rx="3" fill="#006E66"/>
+<rect x="190" y="399" width="16" height="16" rx="3" fill="#006E66"/>
+<rect x="190" y="417" width="16" height="16" rx="3" fill="#006E66"/>
+<rect x="208" y="381" width="16" height="16" rx="3" fill="#006E66"/>
+<rect x="208" y="399" width="16" height="16" rx="3" fill="#006E66"/>
+<rect x="208" y="417" width="16" height="16" rx="3" fill="#006E66"/>
+<rect x="226" y="381" width="16" height="16" rx="3" fill="#006E66"/>
+<rect x="226" y="399" width="16" height="16" rx="3" fill="#006E66"/>
+<rect x="226" y="417" width="16" height="16" rx="3" fill="#006E66"/>
+<line x1="296.0" y1="406" x2="744.0" y2="406" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="296.0" y1="406" x2="337.49" y2="406" stroke="#006E66" stroke-width="4"/>
+<circle cx="337.49" cy="406" r="7" fill="#006E66"/>
+<rect x="778" y="383" width="181" height="46" rx="8" fill="#DBF0E9"/>
+<text x="868" y="413" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3.03 × 10⁻¹⁵</text>
+<text x="41" y="424" font-size="15" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">9 endpoints</text>
+<text x="41" y="480" font-size="16" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The error is the largest of the three absolute differences between 3 times a colour share and 1.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The full square reduces the smaller line error by a factor of about 22 at the same vertical cost.</text>
+</g>
+</svg>

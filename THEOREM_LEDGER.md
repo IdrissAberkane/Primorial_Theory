@@ -83,6 +83,26 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH05.PROP003](Chapters/CH05.md) | The transition at the critical cutoff | proved | CH05.PROP001, CH05.THM003, CH05.COR003 | partial |
 | [CH04.PROP003](Chapters/CH04.md) | Opposite turns on the ACV wheel | proved | CH01.LEM005, CH04.PROP001 | partial |
 | [CH04.PROP004](Chapters/CH04.md) | Turns along a pure run from the midpoint | proved | CH03.THM003, CH04.PROP003, CH01.LEM005, CH04.PROP001 | partial |
+| [CH06.LEM001](Chapters/CH06.md) | Which independent directions cancel a character? | proved | CH01.LEM003, CH01.PROP002 | partial |
+| [CH06.PROP001](Chapters/CH06.md) | Mixed radices on an interval and on a reached pair | proved | CH06.LEM001, CH01.THM004, CH01.LEM005 | partial |
+| [CH06.LEM002](Chapters/CH06.md) | Precision through a prescribed suffix | proved | CH01.THM004 | partial |
+| [CH06.THM001](Chapters/CH06.md) | A legal exchange construction on any finite set of prime axes | proved | CH01.LEM005, CH04.PROP001, CH06.LEM001 | partial |
+| [CH06.COR001](Chapters/CH06.md) | The two ACV cubes at fixed expenditure | proved | CH06.THM001, CH06.LEM001, CH03.THM002, CH06.LEM002 | partial |
+| [CH06.PROP002](Chapters/CH06.md) | Conditioning an exchange box on legality | proved | CH06.LEM001, CH06.LEM002 | partial |
+| [CH06.THM002](Chapters/CH06.md) | Reproduction and gain of precision | proved | CH06.LEM002, CH06.COR001 | partial |
+| [CH06.LEM003](Chapters/CH06.md) | The sharp cost of a decreasing weight | proved | CH06.LEM002 | partial |
+| [CH06.PROP003](Chapters/CH06.md) | Boundary terms in every dimension | proved | CH06.LEM003, CH06.THM003 | partial |
+| [CH06.THM003](Chapters/CH06.md) | Physical cancellation for independent alphabets | proved | CH06.LEM001 | partial |
+| [CH06.LEM004](Chapters/CH06.md) | The physical spread paid for by a legal reserve | proved | CH06.COR001, CH03.THM002 | partial |
+| [CH06.THM004](Chapters/CH06.md) | Five binary switches are necessary and sufficient on a complete cube | proved | CH06.LEM001, CH06.COR001, CH06.THM003, CH06.LEM004 | partial |
+| [CH06.COR002](Chapters/CH06.md) | Physical decay on the binary Double Hypercube | proved | CH06.COR001, CH06.LEM004, CH06.THM004 | partial |
+| [CH06.THM005](Chapters/CH06.md) | Physical orientation on every outer face | proved | CH06.COR001, CH04.PROP001, CH06.LEM004 | partial |
+| [CH06.THM006](Chapters/CH06.md) | The positive remainder after every complete direction cancels | proved | CH06.LEM001, CH06.THM003 | partial |
+| [CH06.THM007](Chapters/CH06.md) | Compounded physical cancellation at growing precision | proved | CH06.COR001, CH06.THM005, CH06.THM006 | partial |
+| [CH06.COR003](Chapters/CH06.md) | How much vertical cost buys a prescribed precision? | proved | CH06.THM007 | partial |
+| [CH06.THM008](Chapters/CH06.md) | The Chinese Central Theorem on every divisor face | proved | CH02.LEM001, CH05.LEM001, CH05.THM002 | partial |
+| [CH06.PROP004](Chapters/CH06.md) | What really contracts across overlapping faces | proved | CH06.THM008, CH06.LEM001 | partial |
+| [CH06.COR004](Chapters/CH06.md) | Incidence accounting for a union | proved | CH06.THM006, CH06.THM004 | partial |
 
 ## Approved objectives
 
@@ -95,7 +115,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH03](Chapters/CH03.md) | relative arithmetic dimensionality and complexity-inversion theorem | CH01, CH02 | 14 |
 | [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 19 |
 | [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 16 |
-| [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 0 |
+| [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 0 |
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 0 |
 | [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 0 |

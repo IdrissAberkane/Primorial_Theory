@@ -2227,5 +2227,590 @@
     ],
     "review": "PROOF_AUDIT.md · Session 006.1 · 12 December 2026 · CH04.PROP004",
     "supersedes": null
+  },
+  {
+    "id": "CH06.LEM001",
+    "title": "Which independent directions cancel a character?",
+    "hypotheses": "Independent finite lists in a finite abelian group. Product weights before the physical tilt.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.13",
+      "GEN.P31",
+      "DIA.L40"
+    ],
+    "uses": [
+      "CH01.LEM003",
+      "CH01.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH06-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseBoxes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_boxes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.PROP001",
+    "title": "Mixed radices on an interval and on a reached pair",
+    "hypotheses": "Radices at least two. The reached pair starts on the common legal cylinder from 1.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.13",
+      "ISO.R09",
+      "PFM.L18",
+      "PFM.L19"
+    ],
+    "uses": [
+      "CH06.LEM001",
+      "CH01.THM004",
+      "CH01.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH06-03.svg",
+      "Figures/Original/CH06-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseBoxes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_boxes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.LEM002",
+    "title": "Precision through a prescribed suffix",
+    "hypotheses": "Unit multiplier at all relevant primes. Exact divisibility domain. Consecutive isometric input, increasing for clipping.",
+    "status": "proved",
+    "sources": [
+      "DIA.L13",
+      "DIA.L14",
+      "ISO.R10",
+      "GEN.P29",
+      "ARC.S05.02"
+    ],
+    "uses": [
+      "CH01.THM004"
+    ],
+    "figures": [
+      "Figures/Original/CH06-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Inherited.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_inherited.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.THM001",
+    "title": "A legal exchange construction on any finite set of prime axes",
+    "hypotheses": "Positive input, horizontal letters as in (4), a supported denominator and the extra factor at two. Ordered choices with a legal baseline.",
+    "status": "proved",
+    "sources": [
+      "DIA.L15",
+      "DIA.L40",
+      "DIA.L44",
+      "ARC.S03.13",
+      "ARC.S05.04"
+    ],
+    "uses": [
+      "CH01.LEM005",
+      "CH04.PROP001",
+      "CH06.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH06-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Inherited.lean",
+      "Lean/Checked/Switches.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_residual.py",
+      "Certificates/ch06_switches.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.COR001",
+    "title": "The two ACV cubes at fixed expenditure",
+    "hypotheses": "ACV, positive odd start, fixed pattern and vertical cost for inner moves. Reduced start at 1 goes first to 5.",
+    "status": "proved",
+    "sources": [
+      "DIA.L15",
+      "DIA.L16",
+      "DIA.L17",
+      "DIA.L40",
+      "DIA.L44"
+    ],
+    "uses": [
+      "CH06.THM001",
+      "CH06.LEM001",
+      "CH03.THM002",
+      "CH06.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH06-01.svg",
+      "Figures/Original/CH06-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Switches.lean",
+      "Lean/Checked/Inherited.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_switches.py",
+      "Certificates/ch06_inherited.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.PROP002",
+    "title": "Conditioning an exchange box on legality",
+    "hypotheses": "Independent axes before filtering. The suffix gate is precisely its congruence. Normalize only for positive legal mass.",
+    "status": "proved",
+    "sources": [
+      "ISO.R11",
+      "DIA.L14",
+      "ISO.R10"
+    ],
+    "uses": [
+      "CH06.LEM001",
+      "CH06.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH06-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Gate.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_gate.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.THM002",
+    "title": "Reproduction and gain of precision",
+    "hypotheses": "Complete fine input cells, specified mass ratios and full legal cylinders. Count labelled choices or prove disjointness.",
+    "status": "proved",
+    "sources": [
+      "GEN.P23",
+      "ISO.R22",
+      "DIA.L11",
+      "DIA.L18",
+      "DIA.L19",
+      "DIA.L26"
+    ],
+    "uses": [
+      "CH06.LEM002",
+      "CH06.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH06-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Inherited.lean",
+      "Lean/Checked/Switches.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_inherited.py",
+      "Certificates/ch06_switches.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.LEM003",
+    "title": "The sharp cost of a decreasing weight",
+    "hypotheses": "Nonnegative decreasing weights. For (13) use complete balanced periods, with a possible final fragment.",
+    "status": "proved",
+    "sources": [
+      "GEN.P31",
+      "DIA.L29"
+    ],
+    "uses": [
+      "CH06.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH06-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AbelBox.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_abel.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.PROP003",
+    "title": "Boundary terms in every dimension",
+    "hypotheses": "Finite rectangles with zero extension on upper faces. Nonnegative mixed drops for a positive average.",
+    "status": "proved",
+    "sources": [
+      "GEN.P31",
+      "ISO.R12",
+      "ARC.S03.07"
+    ],
+    "uses": [
+      "CH06.LEM003",
+      "CH06.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH06-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AbelBox.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_abel.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.THM003",
+    "title": "Physical cancellation for independent alphabets",
+    "hypotheses": "Independent finite probability axes and additive positive physical coordinate. Positive exponent. Reflection only under the stated symmetry.",
+    "status": "proved",
+    "sources": [
+      "DIA.L42",
+      "ISO.R12",
+      "GEN.P31"
+    ],
+    "uses": [
+      "CH06.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH06-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Tilting.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_tilting.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.LEM004",
+    "title": "The physical spread paid for by a legal reserve",
+    "hypotheses": "Feasible baseline and positive shifts. First moving X launches from at least five. Distinct launches for the separate harmonic estimate.",
+    "status": "proved",
+    "sources": [
+      "DIA.L25",
+      "DIA.L28",
+      "DIA.L43"
+    ],
+    "uses": [
+      "CH06.COR001",
+      "CH03.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH06-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Tilting.lean",
+      "Lean/Checked/Switches.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_tilting.py",
+      "Certificates/ch06_switches.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.THM004",
+    "title": "Five binary switches are necessary and sufficient on a complete cube",
+    "hypotheses": "One complete legal binary cube as in LEM004 with exact valuations, initially counted equally. For the threshold take exponent in (0,2].",
+    "status": "proved",
+    "sources": [
+      "DIA.L40",
+      "DIA.L41",
+      "DIA.L42",
+      "DIA.L43",
+      "DIA.L30"
+    ],
+    "uses": [
+      "CH06.LEM001",
+      "CH06.COR001",
+      "CH06.THM003",
+      "CH06.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH06-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Tilting.lean",
+      "Lean/Checked/PhaseBoxes.lean",
+      "Lean/Checked/Residual.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_tilting.py",
+      "Certificates/ch06_residual.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.COR002",
+    "title": "Physical decay on the binary Double Hypercube",
+    "hypotheses": "Last m timings binary at a common vertical cost. Positive odd input at least five.",
+    "status": "proved",
+    "sources": [
+      "ARC.S01.01",
+      "DIA.L44",
+      "DIA.L45",
+      "DIA.L43"
+    ],
+    "uses": [
+      "CH06.COR001",
+      "CH06.LEM004",
+      "CH06.THM004"
+    ],
+    "figures": [
+      "Figures/Original/CH06-01.svg",
+      "Figures/Original/CH06-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Switches.lean",
+      "Lean/Checked/Tilting.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_switches.py",
+      "Certificates/ch06_tilting.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.THM005",
+    "title": "Physical orientation on every outer face",
+    "hypotheses": "Padded blocks, positive odd root at least five and common timing weights on each decision face. Physical bounds at 9/8.",
+    "status": "proved",
+    "sources": [
+      "DIA.L06",
+      "DIA.L07",
+      "DIA.L08",
+      "DIA.L25",
+      "DIA.L26",
+      "DIA.L39",
+      "ARC.S05.03"
+    ],
+    "uses": [
+      "CH06.COR001",
+      "CH04.PROP001",
+      "CH06.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH06-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Switches.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_switches.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.THM006",
+    "title": "The positive remainder after every complete direction cancels",
+    "hypotheses": "Every selected direction covers all Q cells bijectively and independently. Physical cost has the positive additive form in (23).",
+    "status": "proved",
+    "sources": [
+      "DIA.L42",
+      "ISO.R12",
+      "GEN.P31"
+    ],
+    "uses": [
+      "CH06.LEM001",
+      "CH06.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH06-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Residual.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_residual.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.THM007",
+    "title": "Compounded physical cancellation at growing precision",
+    "hypotheses": "Padded ACV, positive odd root at least five, last m axes complete at a power of three and fixed positive exponent.",
+    "status": "proved",
+    "sources": [
+      "DIA.L17",
+      "DIA.L40",
+      "DIA.L44",
+      "DIA.L45",
+      "ARC.S01.01"
+    ],
+    "uses": [
+      "CH06.COR001",
+      "CH06.THM005",
+      "CH06.THM006"
+    ],
+    "figures": [
+      "Figures/Original/CH06-01.svg",
+      "Figures/Original/CH06-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Switches.lean",
+      "Lean/Checked/Residual.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_switches.py",
+      "Certificates/ch06_residual.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.COR003",
+    "title": "How much vertical cost buys a prescribed precision?",
+    "hypotheses": "Complete last axes from THM007. Fixed positive exponent. For growing precision take the stated sublinear budget.",
+    "status": "proved",
+    "sources": [
+      "DIA.L17",
+      "DIA.L45"
+    ],
+    "uses": [
+      "CH06.THM007"
+    ],
+    "figures": [
+      "Figures/Original/CH06-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Switches.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_residual.py",
+      "Certificates/ch06_switches.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.THM008",
+    "title": "The Chinese Central Theorem on every divisor face",
+    "hypotheses": "Complete prime spectrum at each vertex, one consistent square-root cutoff. Empty rows assigned one for the estimate. Distinct free primes.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.07",
+      "ARC.S08.08",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH02.LEM001",
+      "CH05.LEM001",
+      "CH05.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH06-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DivisorFaces.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_faces.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.PROP004",
+    "title": "What really contracts across overlapping faces",
+    "hypotheses": "Real data on one fixed Boolean cube. All coordinate faces of a given dimension chosen uniformly.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.07",
+      "ARC.S09.03"
+    ],
+    "uses": [
+      "CH06.THM008",
+      "CH06.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH06-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DivisorFaces.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_faces.py",
+      "Tools/ch06_boundary.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH06.COR004",
+    "title": "Incidence accounting for a union",
+    "hypotheses": "Specified population, normalized box laws and explicit incidence weights. The coverage estimate requires a genuine submeasure.",
+    "status": "proved",
+    "sources": [
+      "DIA.L29",
+      "DIA.L30",
+      "DIA.L41",
+      "GEN.P23"
+    ],
+    "uses": [
+      "CH06.THM006",
+      "CH06.THM004"
+    ],
+    "figures": [
+      "Figures/Original/CH06-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Residual.lean",
+      "Lean/Checked/DivisorFaces.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch06_residual.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.COR004",
+    "supersedes": null
   }
 ]

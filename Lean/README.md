@@ -127,3 +127,20 @@ The analytic estimates and limiting distributions have written proofs. Formal co
 ## Chapter 4 midpoint follow-up · 12 December 2026
 
 [Midpoint](Midpoint.md) verifies seven declarations for CH04.PROP004 with Lean 4.36.0. They cover the first unit, the pure-run identities, the algebraic recurrence for the error, the fixed point and the exact example modulo 27. The proof of the general range of the position formula appears in [Chapter 4](../Chapters/CH04.md).
+
+## Chapter 6 · 12 December 2026
+
+[Chapter 6](../Chapters/CH06.md) adds eight units containing 220 checked declarations. Each of the 20 excerpts is taken from the indicated unit and uses its local definitions. The reports distinguish the parts verified by the compiler from the written proofs.
+
+| Report | Theorems | Checked components |
+|---|---:|---|
+| [PhaseBoxes](PhaseBoxes.md) | 31 | Products, character sums, mixed radices and the reached pair |
+| [Inherited](Inherited.md) | 26 | Suffix integrality, survivor indices and precision |
+| [Switches](Switches.md) | 29 | Legal reserves, timing displacements, costs and block growth |
+| [Gate](Gate.md) | 20 | The finite congruence projection and its protected factors |
+| [AbelBox](AbelBox.md) | 46 | Sharp prefix and mixed boundary identities for finite arrays |
+| [Tilting](Tilting.md) | 28 | Reflected and arbitrary lists, moment polynomials and the ternary chord estimate |
+| [Residual](Residual.md) | 15 | Simultaneous constant removal, dominant cell and threshold comparisons |
+| [DivisorFaces](DivisorFaces.md) | 25 | Exact face products, sequential estimates and moment bounds |
+
+The [session record](../Sessions/007.md) lists complementary calculations. The integral arguments, full physical inequalities, Fourier variance formula and limiting laws are written proofs. Formal status for each result is partial.

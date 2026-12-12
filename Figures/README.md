@@ -102,3 +102,22 @@ The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourie
 | [5.10](Original/CH05-10.svg) | Two integer slopes contribute stationary points for the wave with numerator 512. |
 | [5.11](Original/CH05-11.svg) | Comparison of derivative orders in the leading dual estimate. |
 | [5.12](Original/CH05-12.svg) | All 24 boxes for normalized digit triples and angles at the same 1,229 primes. |
+
+## Chapter 6 · The recursive Double Hypercube
+
+[Chapter 6](../Chapters/CH06.md) uses four generators. [Geometry](../Tools/ch06_geometry.py) covers Figures 6.1–6.3, [transport](../Tools/ch06_transport.py) covers 6.4, 6.6 and 6.7, [physical weights](../Tools/ch06_physical.py) covers 6.5, 6.9 and 6.10 and [boundaries](../Tools/ch06_boundary.py) covers 6.8, 6.11 and 6.12. Run without arguments to verify the plates. Use the `--write` option to regenerate them.
+
+| Figure | Reading the figure |
+|---|---|
+| [6.1](Original/CH06-01.svg) | Four decision patterns with nine timings each. Every line gives all three colours at 28 V actions. |
+| [6.2](Original/CH06-02.svg) | Three independent coordinates give the 30 cells of the product. |
+| [6.3](Original/CH06-03.svg) | Nine reached pairs cover all 18 odd residues modulo 36. |
+| [6.4](Original/CH06-04.svg) | The legal suffix maps the selected indices to another full cycle modulo 15. |
+| [6.5](Original/CH06-05.svg) | The 75-tick choice changes only the residue modulo three and the 15-tick choice changes only the residue modulo five. |
+| [6.6](Original/CH06-06.svg) | One extra trit makes both vertices legal under C and keeps the final change visible. |
+| [6.7](Original/CH06-07.svg) | Three parent colours and 27 labelled outputs supply three copies of every class modulo nine. |
+| [6.8](Original/CH06-08.svg) | A step weight separates two equally balanced periods. |
+| [6.9](Original/CH06-09.svg) | Bounds for the maximum colour share at three through seven primitive binary switches. |
+| [6.10](Original/CH06-10.svg) | Relative errors on two lines and the full AA timing square at the same cost. |
+| [6.11](Original/CH06-11.svg) | Measured discrepancies above five with 2, 3 and 7 free. |
+| [6.12](Original/CH06-12.svg) | All 729 coordinate faces of the divisor cube of 30,030, grouped by dimension. |

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt6-5-title pt6-5-desc">
+<title id="pt6-5-title">One timing for each prime</title>
+<desc id="pt6-5-desc">The first timing visits residues 1, 2, 0 modulo 3 and the second visits 0, 2, 4, 1, 3 modulo 5. Each cell prints the combined residue modulo 15.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK II</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 06      ·      FIG. 6.5</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One timing for each prime</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Two horizontal steps share 216 vertical moves. The same 15 legal schedules fill both residue clocks.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="44" y="168" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="1">FIRST MOVE</text>
+<text x="224" y="168" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">SECOND MOVE     /     RESIDUE MODULO 5</text>
+<text x="257" y="208" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="257" y1="222" x2="257" y2="467" stroke="#CCD9DB" stroke-width="1"/>
+<text x="357" y="208" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="357" y1="222" x2="357" y2="467" stroke="#CCD9DB" stroke-width="1"/>
+<text x="457" y="208" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="457" y1="222" x2="457" y2="467" stroke="#CCD9DB" stroke-width="1"/>
+<text x="557" y="208" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="557" y1="222" x2="557" y2="467" stroke="#CCD9DB" stroke-width="1"/>
+<text x="657" y="208" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="657" y1="222" x2="657" y2="467" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="180" y1="271" x2="693" y2="271" stroke="#CCD9DB" stroke-width="1"/>
+<text x="47" y="276" font-size="16" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">mod 3</text>
+<text x="152" y="279" font-size="25" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="217" y="241" width="80" height="60" rx="8" fill="#E1ECFB"/>
+<text x="257" y="281" font-size="27" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="317" y="241" width="80" height="60" rx="8" fill="#E1ECFB"/>
+<text x="357" y="281" font-size="27" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="417" y="241" width="80" height="60" rx="8" fill="#E1ECFB"/>
+<text x="457" y="281" font-size="27" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="517" y="241" width="80" height="60" rx="8" fill="#E1ECFB"/>
+<text x="557" y="281" font-size="27" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="617" y="241" width="80" height="60" rx="8" fill="#E1ECFB"/>
+<text x="657" y="281" font-size="27" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<line x1="180" y1="348" x2="693" y2="348" stroke="#CCD9DB" stroke-width="1"/>
+<text x="47" y="353" font-size="16" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">mod 3</text>
+<text x="152" y="356" font-size="25" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="217" y="318" width="80" height="60" rx="8" fill="#EEE8F9"/>
+<text x="257" y="358" font-size="27" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="317" y="318" width="80" height="60" rx="8" fill="#EEE8F9"/>
+<text x="357" y="358" font-size="27" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="417" y="318" width="80" height="60" rx="8" fill="#102D47"/>
+<text x="457" y="358" font-size="27" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">14</text>
+<rect x="517" y="318" width="80" height="60" rx="8" fill="#EEE8F9"/>
+<text x="557" y="358" font-size="27" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="617" y="318" width="80" height="60" rx="8" fill="#EEE8F9"/>
+<text x="657" y="358" font-size="27" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<line x1="180" y1="425" x2="693" y2="425" stroke="#CCD9DB" stroke-width="1"/>
+<text x="47" y="430" font-size="16" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">mod 3</text>
+<text x="152" y="433" font-size="25" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="217" y="395" width="80" height="60" rx="8" fill="#DBF0E9"/>
+<text x="257" y="435" font-size="27" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="317" y="395" width="80" height="60" rx="8" fill="#DBF0E9"/>
+<text x="357" y="435" font-size="27" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="417" y="395" width="80" height="60" rx="8" fill="#DBF0E9"/>
+<text x="457" y="435" font-size="27" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="517" y="395" width="80" height="60" rx="8" fill="#DBF0E9"/>
+<text x="557" y="435" font-size="27" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="617" y="395" width="80" height="60" rx="8" fill="#DBF0E9"/>
+<text x="657" y="435" font-size="27" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="729" y1="158" x2="729" y2="466" stroke="#CCD9DB" stroke-width="1"/>
+<text x="758" y="169" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">ONE ADDRESS</text>
+<text x="756" y="219" font-size="27" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">14 mod 15</text>
+<text x="757" y="258" font-size="18" fill="#6B4E9B" font-weight="600" text-anchor="start" letter-spacing="0">2 on the 3-clock</text>
+<text x="757" y="288" font-size="18" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">4 on the 5-clock</text>
+<line x1="758" y1="314" x2="950" y2="314" stroke="#CCD9DB" stroke-width="1"/>
+<text x="757" y="347" font-size="16" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">First shift</text>
+<text x="757" y="376" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">1 × 75 ticks</text>
+<text x="757" y="413" font-size="16" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Second shift</text>
+<text x="757" y="442" font-size="20" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">2 × 15 ticks</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Read one row and the 3-clock stays fixed. Read one column and the 5-clock stays fixed.</text>
+</g>
+</svg>

@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',19),('CH05',16)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',19),('CH05',16),('CH06',20)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -184,7 +184,13 @@ def main():
                        'Certificates/ch05_cells.py','Certificates/ch05_differences.py',
                        'Certificates/ch05_dual.py','Certificates/ch05_pegging.py',
                        'Certificates/ch05_rows.py','Certificates/ch05_vaughan.py',
-                       'Tools/ch05_analysis.py','Tools/ch05_dual.py','Tools/ch05_rows.py'):
+                       'Tools/ch05_analysis.py','Tools/ch05_dual.py','Tools/ch05_rows.py',
+                       'Certificates/ch06_abel.py','Certificates/ch06_boxes.py',
+                       'Certificates/ch06_faces.py','Certificates/ch06_gate.py',
+                       'Certificates/ch06_inherited.py','Certificates/ch06_residual.py',
+                       'Certificates/ch06_switches.py','Certificates/ch06_tilting.py',
+                       'Tools/ch06_boundary.py','Tools/ch06_geometry.py',
+                       'Tools/ch06_physical.py','Tools/ch06_transport.py'):
             subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
 if __name__=='__main__':
     main()
