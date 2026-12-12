@@ -1,8 +1,8 @@
 # Primorial Theory · Current state
 
-**Checkpoint 009 · 12 December 2026 · The multidimensional Pascal–Muhammad vector field**
+**Checkpoint 009.1 · 12 December 2026 · The multidimensional Pascal–Muhammad vector field**
 
-[Session 009](Sessions/009.md) adds [CH08](Chapters/CH08.md) at local tag `chapter-08`. The reviewed checkpoint is `session-009`. Its 24 results carry 74 direct dependencies, 14 figures and nine Lean units. All previous sessions including the Chapter 4 phase matrix are preserved.
+[Session 009](Sessions/009.md) adds [CH08](Chapters/CH08.md) at local tag `chapter-08`. Its 24 results carry 74 direct dependencies, 14 figures and nine Lean units. [Session 009.1](Sessions/009.1.md) records the final decimal review at `session-009.1`. All previous sessions including the Chapter 4 phase matrix are preserved.
 
 [Session 008.1](Sessions/008.1.md) adds CH04.PROP006 at local tag session-008.1. The matrix of directed shifts captures the labelled phases up to a common turn. Figure 4.18 displays all three ternary levels.
 
