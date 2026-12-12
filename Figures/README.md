@@ -81,3 +81,22 @@ The [geometry generator](../Tools/ch04_geometry.py) reproduces Figures 4.1–4.5
 | [4.9](Original/CH04-09.svg) | All three signed moments and their scaled product at lengths six, seven and eight. |
 | [4.10](Original/CH04-10.svg) | The restriction stays at 3 modulo 7 as each of three branches divides into two. |
 | [4.11](Original/CH04-11.svg) | Seventeen integer masses on a logarithmic scale. The folded totals include the complete tails. |
+
+## Chapter 5 · The Chinese Central Theorem
+
+The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourier generator](../Tools/ch05_analysis.py) covers 5.7–5.9 and the [dual and digit generator](../Tools/ch05_dual.py) covers 5.10–5.12. Run the scripts without arguments to compare the saved plates, or with `--write` to rebuild them. [Chapter 5](../Chapters/CH05.md) gives the underlying calculations.
+
+| Figure | Reading the figure |
+|---|---|
+| [5.1](Original/CH05-01.svg) | At 209 the square-root cutoff includes two primes beyond the four prescribed last ticks. |
+| [5.2](Original/CH05-02.svg) | The two means at 49 differ by the effect of one neutral observation. |
+| [5.3](Original/CH05-03.svg) | At 1000 the upper and lower extrema together measure the largest interval error. |
+| [5.4](Original/CH05-04.svg) | The complete odd-prime spin path at 100,000,001. |
+| [5.5](Original/CH05-05.svg) | Individual layers and the pooled prime powers under a single modulus ceiling. |
+| [5.6](Original/CH05-06.svg) | Three limiting regimes for the first digit as the prime cutoff changes. |
+| [5.7](Original/CH05-07.svg) | The shifts that control the extrema of the counting error despite jumps. |
+| [5.8](Original/CH05-08.svg) | Intersecting two clipped product intervals after a shift. |
+| [5.9](Original/CH05-09.svg) | Equal and unequal fractions in the same frequency cell. |
+| [5.10](Original/CH05-10.svg) | Two integer slopes contribute stationary points for the wave with numerator 512. |
+| [5.11](Original/CH05-11.svg) | Comparison of derivative orders in the leading dual estimate. |
+| [5.12](Original/CH05-12.svg) | All 24 boxes for normalized digit triples and angles at the same 1,229 primes. |

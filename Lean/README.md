@@ -103,3 +103,19 @@ Lean 4.36.0 checked **189 additional theorems** across seven units with warnings
 | [Chords](Chords.md) | 13 | Multiplicities, chord algebra, sums and concentration given the stated moment and Parseval identities. |
 
 The written proofs supply the specialization to complex roots of unity, the full affine sign and determinant computations, the trigonometric bounds and products, and the passage to the infinite series. The [five certificates](../Sessions/004.md) provide additional arithmetic and numerical comparisons. Formal coverage of each manuscript result is partial.
+
+## Chapter 5 · 12 December 2026
+
+Lean 4.36.0 checked **186 additional theorems** across seven units with warnings treated as errors. Each of the 16 excerpts in [Chapter 5](../Chapters/CH05.md) is matched to its checked code. The reports specify the hypotheses and record the compiler results.
+
+| Unit and report | Theorems | Scope |
+|---|---:|---|
+| [CentralRows](CentralRows.md) | 30 | Grid counts, spin, square endpoints, bands and additional powers. |
+| [Pegging](Pegging.md) | 33 | Prescribed congruences, product bounds, least costs and factorial cancellation. |
+| [Fejer](Fejer.md) | 19 | Finite kernel expansion, coefficient algebra and absorption given the shifted bounds. |
+| [Differences](Differences.md) | 37 | Finite complex shifts, bilinear expansion and scaled reciprocal-power identities. |
+| [Vaughan](Vaughan.md) | 30 | Convolution under the stated identities, product restrictions and correlations. |
+| [Resonance](Resonance.md) | 18 | Gap arithmetic, repeated and unequal fractions, partner spacing and cutoff examples. |
+| [DualBudget](DualBudget.md) | 19 | Stationary substitution, derivative recurrence and exponent comparisons. |
+
+The analytic estimates and limiting distributions have written proofs. Formal coverage for all Chapter 5 claims is partial. The [session record](../Sessions/005.md) identifies the six accompanying certificates and separates exact comparisons from numerical experiments.

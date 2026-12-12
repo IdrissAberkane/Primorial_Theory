@@ -106,7 +106,15 @@ $$
 - [ARC#s07][] uses the strict cutoff. Prompt 5 of [ARC#s12][] includes equality. At $n=q^2$ for prime $q$, the extra observation is zero and the denominator increases by one.
 - Count odd primes separately as $K_\star^{\rm odd}(n)$ for the spin sequence $S_n(j)=\sum_{i=1}^{j}s_{q_i}(n)$, ordered by increasing odd $q_i$. Prefix confinement uses a complete-row denominator, never the prefix length. Specify whether the denominator includes 2.
 - For a finite region $R$ of odd-prime cells, $\Gamma(R)=\sum_{(n,q)\in R}s_q(n)$ and $\Gamma(R)/\#R$ weights each cell equally. Averaging the row means equally gives a different statistic for unequal row sizes. In the Gauss–Green convention the discrete curl is $\Delta_n A_2-\Delta_j A_1$ with forward differences.
-- The proposed $O(n^{-1/48})$ rate, prefix uniformity and dependent deductions in [ARC#s07][]–[ARC#s08][] carry the audit flag in [ARC#sA][]. The moving cutoff $\sqrt n$ differs from the fixed $p$ of the Legendre window.
+- [Chapter 5](../Chapters/CH05.md) resolves the rate and prefix questions in [ARC#sA][]. CH05.THM001 gives the $O(n^{-1/48})$ rate proposed in [ARC#s07][]. CH05.THM002 strengthens it. CH05.COR002 covers the odd-prime prefixes in [ARC#s08][]. The moving cutoff $\sqrt n$ differs from the fixed $p$ of the Legendre window.
+
+### Relative spectra in Chapter 5
+
+Use $X=\sqrt n$ and $\mathcal L=\log(2X)$. A band $B$ contains all primes between its endpoints. Write $E(B,I)$ for the number of its angles in interval $I$ minus $|B|\,|I|$. The uniform bound is $O(\pi(X)\mathcal E(n))$ where $\mathcal E(n)=X^{-7/82}\mathcal L^{175/82}$. For a nonempty band $D_B=\sup_I|E(B,I)|/|B|$ and $C_B$ is its own mean. The full odd-prime count $K_o$ is used in (21).
+
+In (12) the prime-sum scale is $Y$, and $M,K$ are the longer and shorter factor scales. The variable $K$ here is separate from row sizes $K_\star$. In (19)–(20) set $\delta=7/82$, $\gamma=30/41$, $r=Y/X$, $t=K/\sqrt Y$, $U_0=X^{2\delta}r$, $U=U_0\mathcal L^\gamma$ and $P=\min(K,U/t)$. This $P$ controls the cell width $P/K^2$ for the fractions $h/\ell$.
+
+Use $Q$ for a general bound on the prime base. At precision $i$ put $d_i=[\lfloor n/q^{i-1}\rfloor]_q$. The angle $\theta_{q^i}(n)$ exceeds or equals $d_i/q$ by $[n]_{q^{i-1}}/q^i<1/q$. A common list $q\le Q$ and a modulus ceiling $q^i\le X$ sample different primes as $i$ changes.
 
 ## 5. μ-arithmetic, addresses and Baker transport
 

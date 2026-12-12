@@ -65,6 +65,22 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH04.COR003](Chapters/CH04.md) | Orientation on an exact prime-power conductor | proved | CH04.THM006, CH04.THM002, CH04.LEM002 | partial |
 | [CH04.LEM005](Chapters/CH04.md) | A branch can be refined in any number of stages | proved | CH04.LEM004, CH04.THM004 | partial |
 | [CH04.THM007](Chapters/CH04.md) | Exact folding of the infinite spectrum | proved | CH04.LEM005, CH04.THM004 | partial |
+| [CH05.LEM001](Chapters/CH05.md) | From a row of angles to its centre and spin | proved | CH04.LEM001 | partial |
+| [CH05.PROP001](Chapters/CH05.md) | CRT overshoot with an exact price for each prescribed tick | proved | CH01.LEM001 | partial |
+| [CH05.COR001](Chapters/CH05.md) | A factorial saving for a window of allowed ticks | proved | CH05.PROP001 | partial |
+| [CH05.LEM002](Chapters/CH05.md) | A Fourier inequality with a uniform interval endpoint | proved | CH05.LEM001, CH04.THM005 | partial |
+| [CH05.LEM003](Chapters/CH05.md) | Finite shifts and the derivative tests | proved | — | partial |
+| [CH05.LEM004](Chapters/CH05.md) | Resolving a prime sum into two geometries | proved | CH05.PROP001, CH05.LEM003 | partial |
+| [CH05.PROP002](Chapters/CH05.md) | Audit of the archived bilinear estimate | proved | CH05.LEM003, CH05.LEM004 | partial |
+| [CH05.THM001](Chapters/CH05.md) | The Chinese Central Theorem at the proposed rate | proved | CH05.PROP002, CH05.PROP001, CH05.LEM001, CH05.LEM002 | partial |
+| [CH05.LEM005](Chapters/CH05.md) | A dual estimate for a reciprocal wave | proved | CH05.LEM003 | partial |
+| [CH05.LEM006](Chapters/CH05.md) | Equal fractions and nearby fractions | proved | CH05.LEM004 | partial |
+| [CH05.THM002](Chapters/CH05.md) | Pointwise relative spectral Haarness with an improved exponent | proved | CH05.LEM001, CH05.PROP001, CH05.LEM002, CH05.LEM004, CH05.LEM005, CH05.LEM006 | partial |
+| [CH05.COR002](Chapters/CH05.md) | Spin confinement at every stopping point | proved | CH05.THM002, CH05.LEM001, CH05.PROP001 | partial |
+| [CH05.LEM007](Chapters/CH05.md) | Cancellation over a range of reciprocal powers | proved | CH05.LEM003 | partial |
+| [CH05.THM003](Chapters/CH05.md) | A joint Chinese Central Theorem for moving prime cutoffs | proved | CH05.LEM002, CH05.LEM004, CH05.LEM007, CH05.PROP001 | partial |
+| [CH05.COR003](Chapters/CH05.md) | Prime-power layers and a pooled spectrum | proved | CH05.THM002, CH05.THM003, CH05.PROP001 | partial |
+| [CH05.PROP003](Chapters/CH05.md) | The transition at the critical cutoff | proved | CH05.PROP001, CH05.THM003, CH05.COR003 | partial |
 
 ## Approved objectives
 
@@ -76,7 +92,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH02](Chapters/CH02.md) | Primorial symmetry algebra | CH01 | 13 |
 | [CH03](Chapters/CH03.md) | relative arithmetic dimensionality and complexity-inversion theorem | CH01, CH02 | 14 |
 | [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 17 |
-| [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 0 |
+| [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 16 |
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 0 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 0 |
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 0 |
@@ -98,6 +114,8 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH24](Chapters/CH24.md) | applications, exact limits and classified inventory | CH03, CH07, CH09, CH15, CH19, CH20, CH21, CH22, CH23 | 0 |
 
 ## Conditional uses of the CCT rate
+
+**Chapter 5 review.** [The two angular estimates](Chapters/CH05.md) establish the proposed rate in CH05.THM001 and improve it in CH05.THM002. CH05.COR002 supplies uniform spin confinement with the complete odd-prime denominator. The labels below record intake status. The imported applications retain their separate proof obligations.
 
 These links identify the exact steps affected by the [CCT audit](PROOF_AUDIT.md). They are separate from the imported compendium graph.
 

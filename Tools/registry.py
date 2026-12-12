@@ -212,6 +212,8 @@ def build_ledger(items,jobs,discussions,assets,out):
         g[a].append(b)
         appendix.append(f'| [{a}](Archive/S{a[5:7]}.md) | [{b}](Archive/S{b[5:7]}.md) | {note} |')
     list(TopologicalSorter(g).static_order())
+    if all(status.get(k)=='proved' for k in ('CH05.THM001','CH05.THM002','CH05.COR002')):
+        appendix[2:2]=['**Chapter 5 review.** [The two angular estimates](Chapters/CH05.md) establish the proposed rate in CH05.THM001 and improve it in CH05.THM002. CH05.COR002 supplies uniform spin confinement with the complete odd-prime denominator. The labels below record intake status. The imported applications retain their separate proof obligations.','']
     pos=led.index('## Source results')
     led[pos:pos]=appendix+['']
     out['THEOREM_LEDGER.md']='\n'.join(led)+'\n'

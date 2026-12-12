@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt5-11-title pt5-11-desc">
+<title id="pt5-11-title">Why the fifth derivative?</title>
+<desc id="pt5-11-desc">Order 5 gives the largest allowable power of X in the stated comparison. Its value is 7 over 82. The horizontal threshold 1 over 12 gives a clean exponent of 1 over 24 for n after absorbing logarithms.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK II</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 05      ·      FIG. 5.11</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Why the fifth derivative?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The first term of the dual estimate places a ceiling on δ. Each dot is the exact ceiling for that order.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="42" y="166" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">DERIVATIVE ORDER</text>
+<text x="803" y="166" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">CEILING ON δ</text>
+<text x="88" y="208" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="169.0" y1="202" x2="793.6" y2="202" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="169.0" y1="202" x2="169.0" y2="202" stroke="#215EA6" stroke-width="4"/>
+<circle cx="169.0" cy="202" r="5" fill="#215EA6"/>
+<text x="812" y="208" font-size="16" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">0.00000</text>
+<text x="88" y="247" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="169.0" y1="241" x2="793.6" y2="241" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="169.0" y1="241" x2="664.714" y2="241" stroke="#215EA6" stroke-width="4"/>
+<circle cx="664.714" cy="241" r="5" fill="#215EA6"/>
+<text x="812" y="247" font-size="16" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">0.07143</text>
+<text x="88" y="286" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="169.0" y1="280" x2="793.6" y2="280" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="169.0" y1="280" x2="747.333" y2="280" stroke="#215EA6" stroke-width="4"/>
+<circle cx="747.333" cy="280" r="5" fill="#215EA6"/>
+<text x="812" y="286" font-size="16" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">0.08333</text>
+<text x="88" y="325" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="169.0" y1="319" x2="793.6" y2="319" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="169.0" y1="319" x2="761.439" y2="319" stroke="#006E66" stroke-width="4"/>
+<circle cx="761.439" cy="319" r="7" fill="#006E66"/>
+<text x="812" y="325" font-size="16" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">0.08537</text>
+<text x="894" y="325" font-size="16" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">7/82</text>
+<text x="88" y="364" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<line x1="169.0" y1="358" x2="793.6" y2="358" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="169.0" y1="358" x2="760.477" y2="358" stroke="#215EA6" stroke-width="4"/>
+<circle cx="760.477" cy="358" r="5" fill="#215EA6"/>
+<text x="812" y="364" font-size="16" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">0.08523</text>
+<text x="88" y="403" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<line x1="169.0" y1="397" x2="793.6" y2="397" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="169.0" y1="397" x2="756.814" y2="397" stroke="#215EA6" stroke-width="4"/>
+<circle cx="756.814" cy="397" r="5" fill="#215EA6"/>
+<text x="812" y="403" font-size="16" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">0.08470</text>
+<text x="88" y="442" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<line x1="169.0" y1="436" x2="793.6" y2="436" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="169.0" y1="436" x2="753.519" y2="436" stroke="#215EA6" stroke-width="4"/>
+<circle cx="753.519" cy="436" r="5" fill="#215EA6"/>
+<text x="812" y="442" font-size="16" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">0.08422</text>
+<line x1="747.333" y1="182" x2="747.333" y2="452" stroke="#A74024" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="747.333" y="478" font-size="15" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1/12</text>
+<text x="169.0" y="478" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="307.8" y="478" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0.02</text>
+<text x="446.6" y="478" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0.04</text>
+<text x="585.4" y="478" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0.06</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The comparison uses X = √n. The power 7/82 in X becomes 7/164 in n before the logarithmic factor.</text>
+</g>
+</svg>

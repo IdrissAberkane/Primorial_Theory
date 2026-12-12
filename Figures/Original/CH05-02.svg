@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt5-2-title pt5-2-desc">
+<title id="pt5-2-title">The endpoint of a prime square</title>
+<desc id="pt5-2-desc">The angles on the clocks 2, 3, 5 and 7 are one half, one third, four fifths and zero. Only the three odd clocks give spins. The signed sum is zero for both conventions. The mean changes from 49/90 to 49/120.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK II</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 05      ·      FIG. 5.2</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The endpoint of a prime square</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For n = 49, the cutoff is exactly 7. The inclusive convention contributes one more angle, equal to zero.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="44" y="166" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">ANGLE   /   FRACTION OF A TURN</text>
+<text x="502" y="166" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">SPIN</text>
+<line x1="133" y1="188" x2="133" y2="415" stroke="#CCD9DB" stroke-width="1.2"/>
+<text x="133" y="438" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="198" y1="188" x2="198" y2="415" stroke="#CCD9DB" stroke-width="1.2"/>
+<text x="198" y="438" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0.2</text>
+<line x1="263" y1="188" x2="263" y2="415" stroke="#CCD9DB" stroke-width="1.2"/>
+<text x="263" y="438" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0.4</text>
+<line x1="328" y1="188" x2="328" y2="415" stroke="#CCD9DB" stroke-width="1.2"/>
+<text x="328" y="438" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0.6</text>
+<line x1="393" y1="188" x2="393" y2="415" stroke="#CCD9DB" stroke-width="1.2"/>
+<text x="393" y="438" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0.8</text>
+<line x1="458" y1="188" x2="458" y2="415" stroke="#CCD9DB" stroke-width="1.2"/>
+<text x="458" y="438" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="45" y="219" font-size="17" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">q = 2</text>
+<line x1="133" y1="213" x2="458" y2="213" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="133" y1="213" x2="295.5" y2="213" stroke="#6B4E9B" stroke-width="3.4"/>
+<circle cx="295.5" cy="213" r="6" fill="#6B4E9B"/>
+<text x="309.5" y="219" font-size="17" fill="#6B4E9B" font-weight="600" text-anchor="start" letter-spacing="0">1/2</text>
+<rect x="495" y="195" width="62" height="36" rx="5" fill="#EEE8F9"/>
+<text x="526" y="219" font-size="17" fill="#6B4E9B" font-weight="600" text-anchor="middle" letter-spacing="0">omit</text>
+<text x="45" y="279" font-size="17" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">q = 3</text>
+<line x1="133" y1="273" x2="458" y2="273" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="133" y1="273" x2="241.33333333333331" y2="273" stroke="#006E66" stroke-width="3.4"/>
+<circle cx="241.33333333333331" cy="273" r="6" fill="#006E66"/>
+<text x="255.33333333333331" y="279" font-size="17" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">1/3</text>
+<rect x="495" y="255" width="62" height="36" rx="5" fill="#DBF0E9"/>
+<text x="526" y="279" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="45" y="339" font-size="17" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">q = 5</text>
+<line x1="133" y1="333" x2="458" y2="333" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="133" y1="333" x2="393.0" y2="333" stroke="#215EA6" stroke-width="3.4"/>
+<circle cx="393.0" cy="333" r="6" fill="#215EA6"/>
+<text x="407.0" y="339" font-size="17" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">4/5</text>
+<rect x="495" y="315" width="62" height="36" rx="5" fill="#E1ECFB"/>
+<text x="526" y="339" font-size="17" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="45" y="399" font-size="17" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">q = 7</text>
+<line x1="133" y1="393" x2="458" y2="393" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="133" y1="393" x2="133.0" y2="393" stroke="#A74024" stroke-width="3.4"/>
+<circle cx="133.0" cy="393" r="6" fill="#A74024"/>
+<text x="147.0" y="399" font-size="17" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">0</text>
+<rect x="495" y="375" width="62" height="36" rx="5" fill="#FCE5D5"/>
+<text x="526" y="399" font-size="17" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="44" y="474" font-size="16" fill="#6B4E9B" font-weight="500" text-anchor="start" letter-spacing="0">At q = 2 the half-turn counts in the angular mean.</text>
+<line x1="589" y1="151" x2="589" y2="479" stroke="#CCD9DB" stroke-width="1.3"/>
+<rect x="618" y="152" width="340" height="153" rx="6" fill="#DBF0E9"/>
+<text x="638" y="187" font-size="22" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">q &lt; 7</text>
+<text x="936" y="187" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">3 angles</text>
+<text x="638" y="231" font-size="17" fill="#203C53" font-weight="400" text-anchor="start" letter-spacing="0">Mean</text>
+<text x="936" y="231" font-size="23" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">49/90</text>
+<line x1="638" y1="249" x2="936" y2="249" stroke="#FCFCF8" stroke-width="1.8"/>
+<text x="638" y="282" font-size="16" fill="#203C53" font-weight="400" text-anchor="start" letter-spacing="0">Spin sum over 2 odd primes</text>
+<text x="936" y="282" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0</text>
+<rect x="618" y="320" width="340" height="153" rx="6" fill="#FCE5D5"/>
+<text x="638" y="355" font-size="22" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">q ≤ 7</text>
+<text x="936" y="355" font-size="17" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">4 angles</text>
+<text x="638" y="399" font-size="17" fill="#203C53" font-weight="400" text-anchor="start" letter-spacing="0">Mean</text>
+<text x="936" y="399" font-size="23" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">49/120</text>
+<line x1="638" y1="417" x2="936" y2="417" stroke="#FCFCF8" stroke-width="1.8"/>
+<text x="638" y="450" font-size="16" fill="#203C53" font-weight="400" text-anchor="start" letter-spacing="0">Spin sum over 3 odd primes</text>
+<text x="936" y="450" font-size="19" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">0</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Including q = 7 multiplies the mean by 3/4. It adds a neutral step to the spin walk.</text>
+</g>
+</svg>

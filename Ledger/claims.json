@@ -1722,5 +1722,454 @@
     ],
     "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.THM007",
     "supersedes": null
+  },
+  {
+    "id": "CH05.LEM001",
+    "title": "From a row of angles to its centre and spin",
+    "hypotheses": "Finite nonempty row for normalized statistics. Odd primes for spin. Both square-root endpoints.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.00",
+      "ARC.S08.01",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH04.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH05-02.svg",
+      "Figures/Original/CH05-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CentralRows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_rows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH05.PROP001",
+    "title": "CRT overshoot with an exact price for each prescribed tick",
+    "hypotheses": "Integer different from the prescribed tick. Use only the greatest precision per prime.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.01",
+      "ARC.S07.02",
+      "GEN.P01",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH05-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Pegging.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_pegging.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH05.COR001",
+    "title": "A factorial saving for a window of allowed ticks",
+    "hypotheses": "Nonzero polynomial value. For consecutive ticks the absolute central integer exceeds the radius and each counted prime exceeds the window size.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.02"
+    ],
+    "uses": [
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH05-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Pegging.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_pegging.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH05.LEM002",
+    "title": "A Fourier inequality with a uniform interval endpoint",
+    "hypotheses": "Any finite row of turns, integer kernel length, arbitrary angular endpoints.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S07.04",
+      "GEN.P06",
+      "ISO.R37"
+    ],
+    "uses": [
+      "CH05.LEM001",
+      "CH04.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH05-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Fejer.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_rows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH05.LEM003",
+    "title": "Finite shifts and the derivative tests",
+    "hypotheses": "Finite complex sequences and smooth real phases with the stated derivative bounds on an ambient interval.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.04"
+    ],
+    "uses": [],
+    "figures": [
+      "Figures/Original/CH05-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Differences.lean",
+      "Lean/Checked/DualBudget.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_differences.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH05.LEM004",
+    "title": "Resolving a prime sum into two geometries",
+    "hypotheses": "A clipped interval within one double scale, divisor cutoff from one to below its square root, positive frequency.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.04"
+    ],
+    "uses": [
+      "CH05.PROP001",
+      "CH05.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH05-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Vaughan.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_vaughan.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH05.PROP002",
+    "title": "Audit of the archived bilinear estimate",
+    "hypotheses": "Scales from X to the power 23/24 through X, positive integer frequencies at most X to the power 1/24.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.04"
+    ],
+    "uses": [
+      "CH05.LEM003",
+      "CH05.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH05-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Differences.lean",
+      "Lean/Checked/Vaughan.lean",
+      "Lean/Checked/Resonance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_differences.py",
+      "Certificates/ch05_vaughan.py",
+      "Certificates/ch05_cells.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH05.THM001",
+    "title": "The Chinese Central Theorem at the proposed rate",
+    "hypotheses": "All sufficiently large integers, strict or inclusive cutoff, consecutive prime bands, full-row denominator.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S07.04",
+      "ARC.S08.01"
+    ],
+    "uses": [
+      "CH05.PROP002",
+      "CH05.PROP001",
+      "CH05.LEM001",
+      "CH05.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH05-02.svg",
+      "Figures/Original/CH05-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Resonance.lean",
+      "Lean/Checked/Fejer.lean",
+      "Lean/Checked/CentralRows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_cells.py",
+      "Certificates/ch05_rows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH05.LEM005",
+    "title": "A dual estimate for a reciprocal wave",
+    "hypotheses": "Reciprocal phase on a subinterval of a dyadic scale, absolute derivative scale bounded below by a positive constant.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.04"
+    ],
+    "uses": [
+      "CH05.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH05-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DualBudget.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_dual.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH05.LEM006",
+    "title": "Equal fractions and nearby fractions",
+    "hypotheses": "One clipped bilinear box, dyadic frequency block and cell parameter from one to the shorter scale.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.04",
+      "ARC.S04.03"
+    ],
+    "uses": [
+      "CH05.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH05-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Resonance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_cells.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH05.THM002",
+    "title": "Pointwise relative spectral Haarness with an improved exponent",
+    "hypotheses": "Both square-root cutoffs, every sector and prime band. Normalize by the complete number of primes through the square root.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S07.04",
+      "ARC.S07.05",
+      "ARC.S08.01"
+    ],
+    "uses": [
+      "CH05.LEM001",
+      "CH05.PROP001",
+      "CH05.LEM002",
+      "CH05.LEM004",
+      "CH05.LEM005",
+      "CH05.LEM006"
+    ],
+    "figures": [
+      "Figures/Original/CH05-11.svg",
+      "Figures/Original/CH05-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DualBudget.lean",
+      "Lean/Checked/Resonance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_dual.py",
+      "Certificates/ch05_cells.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH05.COR002",
+    "title": "Spin confinement at every stopping point",
+    "hypotheses": "Every pair of stopping points on the odd-prime list. Use its full length. Row weights are nonnegative and total one.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S08.04",
+      "ARC.S08.05",
+      "ARC.S08.06",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH05.THM002",
+      "CH05.LEM001",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH05-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CentralRows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_rows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH05.LEM007",
+    "title": "Cancellation over a range of reciprocal powers",
+    "hypotheses": "Ambient scale at least two. Derivatives comparable at each order from two through the chosen integer order.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.04"
+    ],
+    "uses": [
+      "CH05.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH05-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Differences.lean",
+      "Lean/Checked/Resonance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_cells.py",
+      "Certificates/ch05_differences.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH05.THM003",
+    "title": "A joint Chinese Central Theorem for moving prime cutoffs",
+    "hypotheses": "Fixed dimension and fixed power margins as in (23), every consecutive prime band and coordinate box. Full cutoff denominator.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S07.04",
+      "ARC.S07.05",
+      "ARC.S04.01"
+    ],
+    "uses": [
+      "CH05.LEM002",
+      "CH05.LEM004",
+      "CH05.LEM007",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH05-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Differences.lean",
+      "Lean/Checked/Fejer.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_cells.py",
+      "Certificates/ch05_differences.py",
+      "Certificates/ch05_rows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH05.COR003",
+    "title": "Prime-power layers and a pooled spectrum",
+    "hypotheses": "Fixed layer and exponent in a compact subinterval below its critical value, or pooled powers under one modulus ceiling.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S07.05",
+      "GEN.P01",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH05.THM002",
+      "CH05.THM003",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH05-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CentralRows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_rows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH05.PROP003",
+    "title": "The transition at the critical cutoff",
+    "hypotheses": "Fixed positive integer power and positive cutoff exponent. The critical law invokes the classical prime number theorem.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.02",
+      "ARC.S07.03",
+      "ARC.S07.04",
+      "ARC.S07.06"
+    ],
+    "uses": [
+      "CH05.PROP001",
+      "CH05.THM003",
+      "CH05.COR003"
+    ],
+    "figures": [
+      "Figures/Original/CH05-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Resonance.lean",
+      "Lean/Checked/Pegging.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch05_pegging.py",
+      "Certificates/ch05_cells.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.PROP003",
+    "supersedes": null
   }
 ]

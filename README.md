@@ -20,6 +20,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 4 · Recursive spirality and orientation conservation](Chapters/CH04.md) opens Book II. It connects the signed action on prime-power digits to the strongest Fourier branches. A worked interval shows exactly how an incomplete fibre reverses the observed direction. The [fourth session](Sessions/004.md) records 17 results, eleven coloured figures and seven new Lean units.
 
+[Chapter 5 · The Chinese Central Theorem](Chapters/CH05.md) proves angular equidistribution for a single integer across its prime spectrum. The loss is $O(n^{-1/24})$ uniformly in consecutive prime bands with the full-row denominator. The chapter derives spin confinement, a joint law for normalized digits and the change of law at a critical cutoff. The [fifth session](Sessions/005.md) records 16 results, twelve figures and seven new Lean units.
+
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
 | Book | Subject | Chapter files |
@@ -47,6 +49,8 @@ Run these commands from this directory. The standard checks need Python 3.10 or 
 
 ```sh
 python3 -B Tools/project.py check
+python3 -B Tools/project.py trace CH05.THM002
+python3 -B Tools/project.py trace CH05.THM003
 python3 -B Tools/project.py trace CH04.THM004
 python3 -B Tools/project.py trace CH04.THM006
 python3 -B Tools/project.py trace CH03.THM004
