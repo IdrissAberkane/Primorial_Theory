@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt10-11-title pt10-11-desc">
+<title id="pt10-11-title">Which starting trits supply the output?</title>
+<desc id="pt10-11-desc">The two columns total six each. The row weights are seven, four and one quarters. They tilt the input law from three, two and one sixths to twenty-one, eight and one thirtieths.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 10      ·      FIG. 10.11</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Which starting trits supply the output?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">ACV, one carrier bit. Each table entry counts quarters of a unit of transported mass.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="168" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">JACOBIAN MASS</text>
+<text x="85" y="208" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">u mod 3</text>
+<text x="192" y="208" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Even</text>
+<text x="291" y="208" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Odd</text>
+<text x="403" y="208" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Row sum</text>
+<rect x="40" y="220" width="90" height="50" rx="5" fill="#006E66"/>
+<text x="85" y="252" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="147" y="220" width="90" height="50" rx="5" fill="#DBF0E9"/>
+<text x="192" y="244" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="163" y="252" width="8" height="7" rx="1" fill="#006E66"/>
+<rect x="173" y="252" width="8" height="7" rx="1" fill="#006E66"/>
+<rect x="183" y="252" width="8" height="7" rx="1" fill="#006E66"/>
+<rect x="193" y="252" width="8" height="7" rx="1" fill="#006E66"/>
+<rect x="203" y="252" width="8" height="7" rx="1" fill="#006E66"/>
+<rect x="213" y="252" width="8" height="7" rx="1" fill="#006E66"/>
+<rect x="246" y="220" width="90" height="50" rx="5" fill="#DBF0E9"/>
+<text x="291" y="244" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="287" y="252" width="8" height="7" rx="1" fill="#006E66"/>
+<rect x="358" y="220" width="90" height="50" rx="5" fill="#EEE8F9"/>
+<text x="403" y="244" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="369" y="252" width="8" height="7" rx="1" fill="#6B4E9B"/>
+<rect x="379" y="252" width="8" height="7" rx="1" fill="#6B4E9B"/>
+<rect x="389" y="252" width="8" height="7" rx="1" fill="#6B4E9B"/>
+<rect x="399" y="252" width="8" height="7" rx="1" fill="#6B4E9B"/>
+<rect x="409" y="252" width="8" height="7" rx="1" fill="#6B4E9B"/>
+<rect x="419" y="252" width="8" height="7" rx="1" fill="#6B4E9B"/>
+<rect x="429" y="252" width="8" height="7" rx="1" fill="#6B4E9B"/>
+<rect x="40" y="278" width="90" height="50" rx="5" fill="#215EA6"/>
+<text x="85" y="310" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="147" y="278" width="90" height="50" rx="5" fill="#EEF2F3"/>
+<text x="192" y="302" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="246" y="278" width="90" height="50" rx="5" fill="#DBF0E9"/>
+<text x="291" y="302" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="272" y="310" width="8" height="7" rx="1" fill="#215EA6"/>
+<rect x="282" y="310" width="8" height="7" rx="1" fill="#215EA6"/>
+<rect x="292" y="310" width="8" height="7" rx="1" fill="#215EA6"/>
+<rect x="302" y="310" width="8" height="7" rx="1" fill="#215EA6"/>
+<rect x="358" y="278" width="90" height="50" rx="5" fill="#EEE8F9"/>
+<text x="403" y="302" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="384" y="310" width="8" height="7" rx="1" fill="#6B4E9B"/>
+<rect x="394" y="310" width="8" height="7" rx="1" fill="#6B4E9B"/>
+<rect x="404" y="310" width="8" height="7" rx="1" fill="#6B4E9B"/>
+<rect x="414" y="310" width="8" height="7" rx="1" fill="#6B4E9B"/>
+<rect x="40" y="336" width="90" height="50" rx="5" fill="#A74024"/>
+<text x="85" y="368" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="147" y="336" width="90" height="50" rx="5" fill="#EEF2F3"/>
+<text x="192" y="360" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="246" y="336" width="90" height="50" rx="5" fill="#DBF0E9"/>
+<text x="291" y="360" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="287" y="368" width="8" height="7" rx="1" fill="#A74024"/>
+<rect x="358" y="336" width="90" height="50" rx="5" fill="#EEE8F9"/>
+<text x="403" y="360" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="399" y="368" width="8" height="7" rx="1" fill="#6B4E9B"/>
+<line x1="40" y1="404" x2="452" y2="404" stroke="#CCD9DB" stroke-width="1"/>
+<text x="85" y="434" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Total</text>
+<text x="192" y="435" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<text x="291" y="435" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<text x="403" y="435" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">12</text>
+<line x1="483" y1="156" x2="483" y2="468" stroke="#CCD9DB" stroke-width="1"/>
+<text x="519" y="168" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">DISTRIBUTION OF STARTING TRITS</text>
+<text x="520" y="207" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Before transport</text>
+<text x="960" y="207" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">out of 6</text>
+<rect x="520" y="220" width="217.5" height="41" rx="0" fill="#006E66"/>
+<text x="628.5" y="247" font-size="16" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="739.0" y="220" width="144.5" height="41" rx="0" fill="#215EA6"/>
+<text x="811.0" y="247" font-size="16" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="885.0" y="220" width="71.5" height="41" rx="0" fill="#A74024"/>
+<text x="920.5" y="247" font-size="16" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="520" y="307" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Among transported addresses</text>
+<text x="960" y="307" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">out of 30</text>
+<rect x="520" y="320" width="305.1" height="41" rx="0" fill="#006E66"/>
+<text x="672.3" y="347" font-size="16" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">21</text>
+<rect x="826.6" y="320" width="115.3" height="41" rx="0" fill="#215EA6"/>
+<text x="884.0" y="347" font-size="16" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="943.4" y="320" width="13.1" height="41" rx="0" fill="#A74024"/>
+<text x="949.7" y="347" font-size="13" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="519" y="405" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">OUTPUT AFTER NORMALIZATION</text>
+<rect x="520" y="417" width="214" height="44" rx="5" fill="#DBF0E9"/>
+<text x="535" y="445" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">EVEN</text>
+<text x="716" y="446" font-size="20" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">3/5</text>
+<rect x="744" y="417" width="214" height="44" rx="5" fill="#EEE8F9"/>
+<text x="759" y="445" font-size="15" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">ODD</text>
+<text x="940" y="446" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">2/5</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Column totals agree. Each input with trit 0 supplies seven times the mass of one with trit 2.</text>
+</g>
+</svg>

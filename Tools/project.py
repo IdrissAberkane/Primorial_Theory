@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',24),('CH09',26)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',24),('CH09',26),('CH10',31)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -215,7 +215,15 @@ def main():
                        'Tools/ch09_cuts.py','Tools/ch09_extremum.py',
                        'Tools/ch09_lift.py','Tools/ch09_mountain.py',
                        'Tools/ch09_potential.py','Tools/ch09_radius.py',
-                       'Tools/ch09_rank.py'):
+                       'Tools/ch09_rank.py',
+                       'Certificates/ch10_baker.py','Certificates/ch10_capacity.py',
+                       'Certificates/ch10_census.py','Certificates/ch10_first.py',
+                       'Certificates/ch10_mix.py','Certificates/ch10_occupancy.py',
+                       'Certificates/ch10_refine.py','Certificates/ch10_schedule.py',
+                       'Tools/ch10_baker.py','Tools/ch10_capacity.py',
+                       'Tools/ch10_census.py','Tools/ch10_first.py',
+                       'Tools/ch10_mix.py','Tools/ch10_occupancy.py',
+                       'Tools/ch10_refine.py','Tools/ch10_schedule.py'):
             subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
 if __name__=='__main__':
     main()

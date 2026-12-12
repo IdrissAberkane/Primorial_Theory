@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt10-5-title pt10-5-desc">
+<title id="pt10-5-title">Uniform margins can conceal dependence</title>
+<desc id="pt10-5-desc">Within each parity, average the three shifts by 0, 4 and 2 modulo six. Rows of counts 2, 0, 1 and 0, 2, 1 both become 1, 1, 1. The parity and ternary margins stay fixed. Entropy rises by two thirds of log two.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 10      ·      FIG. 10.5</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Uniform margins can conceal dependence</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The six readings 0, 0, 2, 1, 1, 5 have equal counts in both parities and in all three ternary classes.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="164" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">INPUT</text>
+<text x="438" y="164" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">Joint counts out of six</text>
+<text x="241" y="198" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Residue modulo 3</text>
+<text x="148" y="227" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="241" y="227" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="334" y="227" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="410" y="227" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Total</text>
+<text x="40" y="278" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Even</text>
+<rect x="104" y="239" width="88" height="69" rx="5" fill="#E1ECFB"/>
+<text x="148" y="283" font-size="28" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="197" y="239" width="88" height="69" rx="5" fill="#FCE5D5"/>
+<text x="241" y="283" font-size="28" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="290" y="239" width="88" height="69" rx="5" fill="#DBF0E9"/>
+<text x="334" y="283" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="410" y="280" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="40" y="352" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Odd</text>
+<rect x="104" y="313" width="88" height="69" rx="5" fill="#FCE5D5"/>
+<text x="148" y="357" font-size="28" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="197" y="313" width="88" height="69" rx="5" fill="#E1ECFB"/>
+<text x="241" y="357" font-size="28" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="290" y="313" width="88" height="69" rx="5" fill="#DBF0E9"/>
+<text x="334" y="357" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="410" y="354" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="40" y1="393" x2="438" y2="393" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="421" font-size="15" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Total</text>
+<text x="148" y="421" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="241" y="421" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="334" y="421" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="410" y="421" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="559" y="164" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">OUTPUT</text>
+<text x="957" y="164" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">Average all three shifts</text>
+<text x="760" y="198" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Residue modulo 3</text>
+<text x="667" y="227" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="760" y="227" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="853" y="227" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="929" y="227" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Total</text>
+<text x="559" y="278" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Even</text>
+<rect x="623" y="239" width="88" height="69" rx="5" fill="#DBF0E9"/>
+<text x="667" y="283" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="716" y="239" width="88" height="69" rx="5" fill="#DBF0E9"/>
+<text x="760" y="283" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="809" y="239" width="88" height="69" rx="5" fill="#DBF0E9"/>
+<text x="853" y="283" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="929" y="280" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="559" y="352" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Odd</text>
+<rect x="623" y="313" width="88" height="69" rx="5" fill="#DBF0E9"/>
+<text x="667" y="357" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="716" y="313" width="88" height="69" rx="5" fill="#DBF0E9"/>
+<text x="760" y="357" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="809" y="313" width="88" height="69" rx="5" fill="#DBF0E9"/>
+<text x="853" y="357" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="929" y="354" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="559" y1="393" x2="957" y2="393" stroke="#CCD9DB" stroke-width="1"/>
+<text x="559" y="421" font-size="15" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Total</text>
+<text x="667" y="421" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="760" y="421" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="853" y="421" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="929" y="421" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="500" y="300" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">A₃</text>
+<line x1="458" y1="321" x2="541" y2="321" stroke="#006E66" stroke-width="2"/>
+<line x1="533" y1="316" x2="542" y2="321" stroke="#006E66" stroke-width="2"/>
+<line x1="533" y1="326" x2="542" y2="321" stroke="#006E66" stroke-width="2"/>
+<rect x="40" y="441" width="398" height="40" rx="4" fill="#E1ECFB"/>
+<text x="239" y="467" font-size="18" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">Entropy    log 6 − (2/3) log 2</text>
+<rect x="559" y="441" width="398" height="40" rx="4" fill="#DBF0E9"/>
+<text x="758" y="467" font-size="18" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">Entropy    log 6</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Averaging the ternary clock removes exactly (2/3) log 2 nats of dependence on parity.</text>
+</g>
+</svg>

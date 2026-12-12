@@ -48,6 +48,23 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 
 **Arithmodynamics** studies these entropies, constrained transformations and expenditure. A permutation, a coordinate average and a refinement of an observation are three different operations. Specify the measure before and after each operation. In particular, entropy and normalized Haarness have different denominators under refinement. See [GEN#P06][], [ARC#s03][], [ARC#s09][] and [ARC#s10][].
 
+### Arithmodynamics in [Chapter 10](../Chapters/CH10.md)
+
+Write $A$ for a sampled address, $N$ for its value, $R=[N]_Q$ for its finite spectrum. Sum weights on fibres. The lost information from $A$ to $R$ is $\mathcal S(A\mid N)+\mathcal S(N\mid R)$. Use $D(p\Vert u)=D_{\rm KL}(p\Vert u)$, infinite if a positive cell has no reference mass. On a product $I(X;Y)$ is relative entropy from the product of the marginals. Its conditional form averages the same quantity inside the conditioning cells.
+
+| Notation | Convention |
+|---|---|
+| $K,\pi,\rho K$ | Row-stochastic transition, fixed positive reference and output row law. Invariance means $\pi K=\pi$. |
+| $\mathcal A_q,R_J$ | Average one coordinate $q$ uniformly, or keep just $J$ and average its complement. The subset deficit $D(J)$ uses product Haar on the retained factors. |
+| $M_c(n)$ | Absolute balanced mass $\min_i n_i/c_i$ at prescribed positive reference shares. Entropy capacity is $\log Q$, measured in nats. |
+| $\Psi(y)$ | $y-1-\log y$ for $y>0$. For common occupancy floor $f$, the sharp bound in (32) uses $a=-f\log f/(1-f)$. |
+| $T_{uy},L_u,Z$ | In the Baker experiment these are nonnegative branch weights, their input row sum and its mean under the input law. Normalize **after** transport. |
+| $q=3^k,m=3^r,a=k-r$ | Local to (49)–(59). Signed pure launch lap, observed cell count and unrequested trits. Count the reference once per lap. |
+| $n_{X,j}(y), C_r(y)$ | Zero-based occurrence index for a prescribed pure word, and residual count after complete layers. The test residue $y$ is uniform. |
+| $C_h,Z_{a,T},E_{k,r,T}$ | Independent copies of (54) indexed by shifts, limiting density after $T$ positions and finite mean square of the centred density. In (58)–(59) label–wait pairs have equal mass. |
+
+The symbol $C$ in (54) names a random count, distinct from the ACV generator when it appears as a word. The symbols $Q,m,a$ are local to the stated experiment. The arithmetic domain is the odd coordinate $x$ in the signed experiment, and $u=(x+1)/2$ for the carrier decoding and word census.
+
 ### Refinement in [Chapter 1](../Chapters/CH01.md)
 
 Use the positive base modulus $D$ or $Q$ and a refinement factor $r\ge2$. The factor may be composite. In a split $D\to Dr$, the parent is $a=[x]_D$, the residual integer $t=(x-a)/D$ and the new label $j=[t]_r$. With total weight $W$, put $p_{aj}=N_{aj}/W$, $z_{aj}=p_{aj}-p_a/r$ and $b_a=p_a-1/D$. The variables $N_{aj}$ and the entries of the parent tables $C_a$ are unnormalized sums of weights.

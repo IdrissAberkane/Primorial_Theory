@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt10-8-title pt10-8-desc">
+<title id="pt10-8-title">Pooling the schedules makes the deficit fall faster</title>
+<desc id="pt10-8-desc">Three panels show the fraction of initial deficit left after zero to four steps. With the choices recorded the fraction is lambda to the power t. Pooling loses more information. Vertical distances are measured in halvings.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 10      ·      FIG. 10.8</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Pooling the schedules makes the deficit fall faster</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each step averages one of four prime coordinates, chosen uniformly. The starting bias involves s coordinates.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="164" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">FRACTION OF INITIAL DEFICIT</text>
+<line x1="441" y1="159" x2="473" y2="159" stroke="#006E66" stroke-width="3"/>
+<circle cx="457" cy="159" r="4" fill="#006E66"/>
+<text x="486" y="164" font-size="16" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">Recorded</text>
+<line x1="638" y1="159" x2="670" y2="159" stroke="#A74024" stroke-width="3"/>
+<circle cx="654" cy="159" r="4" fill="#A74024"/>
+<text x="683" y="164" font-size="16" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">Pooled</text>
+<text x="103" y="224" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1</text>
+<text x="103" y="272" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1/16</text>
+<text x="103" y="320" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1/256</text>
+<text x="103" y="368" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1/4096</text>
+<text x="103" y="416" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1/65536</text>
+<text x="244" y="201" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">s = 1     ·     λ = 3/4</text>
+<line x1="122" y1="219" x2="366" y2="219" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="122" y1="267" x2="366" y2="267" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="122" y1="315" x2="366" y2="315" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="122" y1="363" x2="366" y2="363" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="122" y1="411" x2="366" y2="411" stroke="#CCD9DB" stroke-width="1"/>
+<text x="122" y="443" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="183" y="443" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="244" y="443" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="305" y="443" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="366" y="443" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="122" y1="219.0" x2="183" y2="223.98" stroke="#006E66" stroke-width="2.8"/>
+<line x1="183" y1="223.98" x2="244" y2="228.961" stroke="#006E66" stroke-width="2.8"/>
+<line x1="244" y1="228.961" x2="305" y2="233.941" stroke="#006E66" stroke-width="2.8"/>
+<line x1="305" y1="233.941" x2="366" y2="238.922" stroke="#006E66" stroke-width="2.8"/>
+<circle cx="183" cy="223.98" r="4.5" fill="#006E66"/>
+<circle cx="244" cy="228.961" r="4.5" fill="#006E66"/>
+<circle cx="305" cy="233.941" r="4.5" fill="#006E66"/>
+<circle cx="366" cy="238.922" r="4.5" fill="#006E66"/>
+<line x1="122" y1="219.0" x2="183" y2="232.578" stroke="#A74024" stroke-width="2.8"/>
+<line x1="183" y1="232.578" x2="244" y2="243.554" stroke="#A74024" stroke-width="2.8"/>
+<line x1="244" y1="243.554" x2="305" y2="253.992" stroke="#A74024" stroke-width="2.8"/>
+<line x1="305" y1="253.992" x2="366" y2="264.2" stroke="#A74024" stroke-width="2.8"/>
+<circle cx="183" cy="232.578" r="4.5" fill="#A74024"/>
+<circle cx="244" cy="243.554" r="4.5" fill="#A74024"/>
+<circle cx="305" cy="253.992" r="4.5" fill="#A74024"/>
+<circle cx="366" cy="264.2" r="4.5" fill="#A74024"/>
+<circle cx="122" cy="219" r="4" fill="#102D47"/>
+<text x="536" y="201" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">s = 2     ·     λ = 1/2</text>
+<line x1="414" y1="219" x2="658" y2="219" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="414" y1="267" x2="658" y2="267" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="414" y1="315" x2="658" y2="315" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="414" y1="363" x2="658" y2="363" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="414" y1="411" x2="658" y2="411" stroke="#CCD9DB" stroke-width="1"/>
+<text x="414" y="443" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="475" y="443" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="536" y="443" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="597" y="443" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="658" y="443" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="414" y1="219.0" x2="475" y2="231.0" stroke="#006E66" stroke-width="2.8"/>
+<line x1="475" y1="231.0" x2="536" y2="243.0" stroke="#006E66" stroke-width="2.8"/>
+<line x1="536" y1="243.0" x2="597" y2="255.0" stroke="#006E66" stroke-width="2.8"/>
+<line x1="597" y1="255.0" x2="658" y2="267.0" stroke="#006E66" stroke-width="2.8"/>
+<circle cx="475" cy="231.0" r="4.5" fill="#006E66"/>
+<circle cx="536" cy="243.0" r="4.5" fill="#006E66"/>
+<circle cx="597" cy="255.0" r="4.5" fill="#006E66"/>
+<circle cx="658" cy="267.0" r="4.5" fill="#006E66"/>
+<line x1="414" y1="219.0" x2="475" y2="247.868" stroke="#A74024" stroke-width="2.8"/>
+<line x1="475" y1="247.868" x2="536" y2="272.471" stroke="#A74024" stroke-width="2.8"/>
+<line x1="536" y1="272.471" x2="597" y2="296.609" stroke="#A74024" stroke-width="2.8"/>
+<line x1="597" y1="296.609" x2="658" y2="320.644" stroke="#A74024" stroke-width="2.8"/>
+<circle cx="475" cy="247.868" r="4.5" fill="#A74024"/>
+<circle cx="536" cy="272.471" r="4.5" fill="#A74024"/>
+<circle cx="597" cy="296.609" r="4.5" fill="#A74024"/>
+<circle cx="658" cy="320.644" r="4.5" fill="#A74024"/>
+<circle cx="414" cy="219" r="4" fill="#102D47"/>
+<text x="828" y="201" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">s = 3     ·     λ = 1/4</text>
+<line x1="706" y1="219" x2="950" y2="219" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="706" y1="267" x2="950" y2="267" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="706" y1="315" x2="950" y2="315" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="706" y1="363" x2="950" y2="363" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="706" y1="411" x2="950" y2="411" stroke="#CCD9DB" stroke-width="1"/>
+<text x="706" y="443" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="767" y="443" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="828" y="443" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="889" y="443" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="950" y="443" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="706" y1="219.0" x2="767" y2="243.0" stroke="#006E66" stroke-width="2.8"/>
+<line x1="767" y1="243.0" x2="828" y2="267.0" stroke="#006E66" stroke-width="2.8"/>
+<line x1="828" y1="267.0" x2="889" y2="291.0" stroke="#006E66" stroke-width="2.8"/>
+<line x1="889" y1="291.0" x2="950" y2="315.0" stroke="#006E66" stroke-width="2.8"/>
+<circle cx="767" cy="243.0" r="4.5" fill="#006E66"/>
+<circle cx="828" cy="267.0" r="4.5" fill="#006E66"/>
+<circle cx="889" cy="291.0" r="4.5" fill="#006E66"/>
+<circle cx="950" cy="315.0" r="4.5" fill="#006E66"/>
+<line x1="706" y1="219.0" x2="767" y2="272.471" stroke="#A74024" stroke-width="2.8"/>
+<line x1="767" y1="272.471" x2="828" y2="320.644" stroke="#A74024" stroke-width="2.8"/>
+<line x1="828" y1="320.644" x2="889" y2="368.654" stroke="#A74024" stroke-width="2.8"/>
+<line x1="889" y1="368.654" x2="950" y2="416.655" stroke="#A74024" stroke-width="2.8"/>
+<circle cx="767" cy="272.471" r="4.5" fill="#A74024"/>
+<circle cx="828" cy="320.644" r="4.5" fill="#A74024"/>
+<circle cx="889" cy="368.654" r="4.5" fill="#A74024"/>
+<circle cx="950" cy="416.655" r="4.5" fill="#A74024"/>
+<circle cx="706" cy="219" r="4" fill="#102D47"/>
+<text x="538" y="477" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Number of steps</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Each horizontal grid interval is four halvings. A bias involving three axes survives one draw in four.</text>
+</g>
+</svg>

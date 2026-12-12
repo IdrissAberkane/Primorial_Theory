@@ -210,3 +210,20 @@ The [session record](../Sessions/007.md) lists complementary calculations. The i
 | [PhaseAccess](PhaseAccess.md) | 9 | Terminal recurrence, monotonicity of universal coverage, integer threshold at 29 Vs |
 
 [Session 010](../Sessions/010.md) gives the independent checks. The large integer tables, analytic inequalities and variational proof retain their documented written or computational scope. All 26 results have partial formal coverage.
+
+## Chapter 10 · 12 December 2026
+
+[Chapter 10](../Chapters/CH10.md) adds eight units and 121 checked theorems. All 31 verbatim excerpts have partial formal scope. Each report gives its file digest and compiler output.
+
+| Report | Theorems | Checked components |
+|---|---:|---|
+| [CRTEntropy](CRTEntropy.md) | 13 | Log coefficients, observation fibres, uniform margins and the odd-column constraint |
+| [PrimorialTower](PrimorialTower.md) | 15 | Telescoping and finite comparisons for balanced segments |
+| [PhaseAveraging](PhaseAveraging.md) | 14 | Conditional identities, mixtures and moment separation over the rationals |
+| [PrimeSchedule](PrimeSchedule.md) | 14 | Directional gains, weighted sum bounds, Fourier powers and the vertical recurrence |
+| [CapacityFloor](CapacityFloor.md) | 14 | Minimum ratios, scalar identities and exact comparisons in the finite capacity example |
+| [BakerEntropy](BakerEntropy.md) | 16 | Input tilting and the arithmetic of last-trit transport |
+| [CensusEntropy](CensusEntropy.md) | 13 | Template multiplicities, leading gap counts and first-trit inequalities |
+| [PhaseOccupancy](PhaseOccupancy.md) | 22 | Residual squares, modular lifts, miss probabilities, total variation and shifted poles |
+
+[Session 011](../Sessions/011.md) distinguishes these checks from the written arguments for entropy, uniform distribution and limits.

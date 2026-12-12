@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt10-16-title pt10-16-desc">
+<title id="pt10-16-title">Uniform waits reduce the mean square error</title>
+<desc id="pt10-16-desc">The left table compares the mean squared deviations of the two launch densities from one to the fixed-T limit three over four T. The chart multiplies each error by T, giving a horizontal limiting line at three quarters.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 10      ·      FIG. 10.16</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Uniform waits reduce the mean square error</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each label spreads evenly over waits from 0 to T − 1. The table uses all 59,049 phases at ten trits.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="169" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">MEAN SQUARE DENSITY ERROR</text>
+<text x="73" y="208" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">T</text>
+<text x="192" y="208" font-size="16" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">Root +1</text>
+<text x="314" y="208" font-size="16" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">Root −1</text>
+<text x="438" y="208" font-size="16" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">3 / (4T)</text>
+<rect x="40" y="218" width="416" height="33" rx="3" fill="#EAF0F0"/>
+<text x="73" y="241" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="192" y="241" font-size="16" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">0.751749</text>
+<text x="314" y="241" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">0.756423</text>
+<text x="438" y="241" font-size="16" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">0.750000</text>
+<text x="73" y="277" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="192" y="277" font-size="16" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">0.377627</text>
+<text x="314" y="277" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">0.379481</text>
+<text x="438" y="277" font-size="16" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">0.375000</text>
+<rect x="40" y="290" width="416" height="33" rx="3" fill="#EAF0F0"/>
+<text x="73" y="313" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="192" y="313" font-size="16" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">0.190587</text>
+<text x="314" y="313" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">0.190600</text>
+<text x="438" y="313" font-size="16" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">0.187500</text>
+<text x="73" y="349" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<text x="192" y="349" font-size="16" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">0.096384</text>
+<text x="314" y="349" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">0.095750</text>
+<text x="438" y="349" font-size="16" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">0.093750</text>
+<rect x="40" y="362" width="416" height="33" rx="3" fill="#EAF0F0"/>
+<text x="73" y="385" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">16</text>
+<text x="192" y="385" font-size="16" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">0.047847</text>
+<text x="314" y="385" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">0.047865</text>
+<text x="438" y="385" font-size="16" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">0.046875</text>
+<text x="73" y="421" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">32</text>
+<text x="192" y="421" font-size="16" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">0.023491</text>
+<text x="314" y="421" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">0.024080</text>
+<text x="438" y="421" font-size="16" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">0.023438</text>
+<rect x="40" y="434" width="416" height="33" rx="3" fill="#EAF0F0"/>
+<text x="73" y="457" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">64</text>
+<text x="192" y="457" font-size="16" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">0.011742</text>
+<text x="314" y="457" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">0.012103</text>
+<text x="438" y="457" font-size="16" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">0.011719</text>
+<line x1="481" y1="156" x2="481" y2="476" stroke="#CCD9DB" stroke-width="1"/>
+<text x="512" y="169" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">ERROR MULTIPLIED BY T</text>
+<circle cx="654" cy="202" r="5" fill="#006E66"/>
+<text x="667" y="207" font-size="15" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">Root +1</text>
+<rect x="760" y="197" width="10" height="10" rx="0" fill="#215EA6"/>
+<text x="778" y="207" font-size="15" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">Root −1</text>
+<line x1="872" y1="202" x2="897" y2="202" stroke="#A74024" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="903" y="207" font-size="15" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">Limit</text>
+<line x1="577" y1="425.0" x2="955" y2="425.0" stroke="#A74024" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="565" y="430.0" font-size="15" fill="#A74024" font-weight="500" text-anchor="end" letter-spacing="0">0.75</text>
+<line x1="577" y1="364.0" x2="955" y2="364.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="565" y="369.0" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.76</text>
+<line x1="577" y1="303.0" x2="955" y2="303.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="565" y="308.0" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.77</text>
+<line x1="577" y1="242.0" x2="955" y2="242.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="565" y="247.0" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.78</text>
+<text x="586" y="456" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="646" y="456" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="706" y="456" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="766" y="456" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">8</text>
+<text x="826" y="456" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">16</text>
+<text x="886" y="456" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">32</text>
+<text x="946" y="456" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">64</text>
+<text x="565" y="456" font-size="15" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">T</text>
+<line x1="586" y1="414.334" x2="646" y2="392.95" stroke="#006E66" stroke-width="2"/>
+<line x1="646" y1="392.95" x2="706" y2="349.666" stroke="#006E66" stroke-width="2"/>
+<line x1="706" y1="349.666" x2="766" y2="296.464" stroke="#006E66" stroke-width="2"/>
+<line x1="766" y1="296.464" x2="826" y2="330.167" stroke="#006E66" stroke-width="2"/>
+<line x1="826" y1="330.167" x2="886" y2="414.599" stroke="#006E66" stroke-width="2"/>
+<line x1="886" y1="414.599" x2="946" y2="416.048" stroke="#006E66" stroke-width="2"/>
+<circle cx="586" cy="414.334" r="6" fill="#006E66"/>
+<circle cx="646" cy="392.95" r="6" fill="#006E66"/>
+<circle cx="706" cy="349.666" r="6" fill="#006E66"/>
+<circle cx="766" cy="296.464" r="6" fill="#006E66"/>
+<circle cx="826" cy="330.167" r="6" fill="#006E66"/>
+<circle cx="886" cy="414.599" r="6" fill="#006E66"/>
+<circle cx="946" cy="416.048" r="6" fill="#006E66"/>
+<line x1="586" y1="385.822" x2="646" y2="370.326" stroke="#215EA6" stroke-width="2"/>
+<line x1="646" y1="370.326" x2="706" y2="349.356" stroke="#215EA6" stroke-width="2"/>
+<line x1="706" y1="349.356" x2="766" y2="327.378" stroke="#215EA6" stroke-width="2"/>
+<line x1="766" y1="327.378" x2="826" y2="328.411" stroke="#215EA6" stroke-width="2"/>
+<line x1="826" y1="328.411" x2="886" y2="299.582" stroke="#215EA6" stroke-width="2"/>
+<line x1="886" y1="299.582" x2="946" y2="274.812" stroke="#215EA6" stroke-width="2"/>
+<rect x="582" y="381.822" width="8" height="8" rx="0" fill="#215EA6"/>
+<rect x="642" y="366.326" width="8" height="8" rx="0" fill="#215EA6"/>
+<rect x="702" y="345.356" width="8" height="8" rx="0" fill="#215EA6"/>
+<rect x="762" y="323.378" width="8" height="8" rx="0" fill="#215EA6"/>
+<rect x="822" y="324.411" width="8" height="8" rx="0" fill="#215EA6"/>
+<rect x="882" y="295.582" width="8" height="8" rx="0" fill="#215EA6"/>
+<rect x="942" y="270.812" width="8" height="8" rx="0" fill="#215EA6"/>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">For every fixed T, the limit as precision grows is 3 / (4T). Doubling T halves this limiting error.</text>
+</g>
+</svg>

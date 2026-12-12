@@ -390,3 +390,47 @@ The proofs use finite arithmetic and character orthogonality, elementary trigono
 **Limits of the conclusions.** The factor $29/10$ is a certified lower rate. The sharp worst-input exponent in (43) is strictly larger and at most three. No equality with three is claimed. The upper bound obtained by averaging over starting classes does not constrain a particular root in the same way. The row at $v=29$ in (37) uses a single horizontal action after each prefix. The larger guarantee in (52) uses up to eight, and concerns the finer modulus 27. These are selected sets of distinct integers, never sums of the two lower bounds. Equations (21), (23), (28) and (53) use specified equal-count families. Formula (42) is a separate estimate for the entire height section. None asserts a physical Hurwitz law for unrestricted depth or a bound on the missing population.
 
 **Verification.** Nine [Lean units](Lean/README.md) add 151 checked theorems under Lean 4.36.0. All 26 written results have partial formal coverage. Arithmetic scans, table generation, classical real estimates and the interpretation of the results in the full chapter are documented separately. [Session 010](Sessions/010.md) records the reproduction checks below.
+
+## Session 011 · Chapter 10 · 12 December 2026
+
+**Reviewer.** Codex checked [The first and second principles](Chapters/CH10.md) against all ten assigned source results and ARC §§03, 05, 09 and 10. The register gives the direct inputs to the proofs. No earlier claim changes scope.
+
+| Result | Scope | Evidence and decision |
+|---|---|---|
+| CH10.LEM001 | Finite weighted addresses with positive total. Relative entropy can be infinite. | Check both chain rules on occupied fibres and isolate any positive mass over zero reference. |
+| CH10.THM001 | Positive integer modulus. The ratio requires Q greater than one. | CRT gives the joint law and attainment. Support and Fourier inequalities include equality on a uniform subset. |
+| CH10.PROP001 | Finite CRT product, then a binary and an odd uniform margin. | Total correlation accounts for hidden dependence. Check the extreme two-row table with the forced split column. |
+| CH10.THM002 | Same weighted population before and after the digit split. | Conditional entropy prices the added resolution. Normalized growth depends on the old fraction of capacity. |
+| CH10.PROP002 | Compatible tower, countable fixed law or explicitly moving samples. | Truncation by probability controls the normalized limit even without finite arithmetic entropy. The examples distinguish fixed marginals from growing resolution. |
+| CH10.LEM002 | Equal weights on a unit-step progression relative to the observation modulus. | Equalize integer counts and integrate the curvature between adjacent counts. The interpolation bound requires one complete lap. |
+| CH10.COR001 | Fixed run of positive length, step a unit modulo dQ, Q and d at least two. | Prove strictness on incomplete fine periods by three ranges of the remainder and check all three exceptional pairs separately. |
+| CH10.LEM003 | Fixed finite stochastic kernel and strictly positive initial reference. | Conditional KL measures exactly the lost information. Unreachable columns carry zero mass. |
+| CH10.THM003 | Conditional resampling in fixed blocks. Uniform reference for the entropy gain. | Split the log ratio at the constant conditional proportions. All translations in one prime direction give this kernel. |
+| CH10.PROP003 | Fixed probabilities on permutations, independent of input. | Entropy rises by mean divergence from the mixture. A single permutation preserves entropy. A biased flip separates two production formulas. |
+| CH10.THM004 | A universal exact KL identity in a neighbourhood of a positive reference. | Obtain stationarity before differentiating. Separate the normalized columns by finitely many polynomial tests and the distinct-slope moment identity. |
+| CH10.LEM004 | Any ordering of whole CRT coordinate averages. | Averaging commutes. The change in marginal gain is the conditional mutual information of two directions. |
+| CH10.THM005 | Random averaging schedule independent of the initial sample. | Sum the retained increments and identify the gap due to the unobserved schedule. A single deterministic coordinate attains the stated mean coefficient. |
+| CH10.COR002 | Uniform subset of given size and exact Haar through order d. | Convexity yields the chord. Polynomial evaluations followed by cell subdivision realize sharpness over growing coprime alphabets. |
+| CH10.PROP004 | Independent repetitions at a fixed finite resolution, pooled laws. | Surviving modes diagonalize the transition. Taylor expansion gives the squared asymptotic factor with separate endpoints zero and one. |
+| CH10.COR003 | Common independent waits on a finite tick wheel. Physical calculation on positive odd labels. | Separate the uniform part of the waiting law. Verify geometric factors before pooling and preserve multiplicity. |
+| CH10.LEM005 | Nested finite masses on a fixed partition. | Absolute balanced capacity is monotone. The actual two-V population exhibits a loss in normalized entropy. |
+| CH10.THM006 | Positive reference capacities and common positive fractional floor. | Optimize the two chord bounds in the occupation mean. The two orientations of KL have the same maximum with different maximizers. |
+| CH10.PROP005 | Finite capacity box with optional total constraint. | Reduce to extreme fillings. Treat fixed totals and integer feasibility separately. |
+| CH10.COR004 | Prepared ternary counts, fixed-word suffix weights, addresses with multiplicity. | Pass the contrast to the entropy bound. Legality conditioning can enlarge the deficit even with a contrast bound. |
+| CH10.LEM006 | Complete decoding stop, exact integrality cylinders, carrier coprime to Q. | Verify column sums. The distribution of a transported address uses the branch row total to reweight the input. |
+| CH10.THM007 | Positive total transported mass. Use the two tilted input laws. | Expand the joint KL divergence both ways. Identify the equality condition with the ratios on each output fibre. |
+| CH10.PROP006 | ACV stopping after at least m bits. Input Haar modulo one lower trit. | Only the two leaves consuming m trits transmit imbalance. The C leaf shares a carrier cell. The A leaf yields sharp amplification. |
+| CH10.COR005 | Same stop. Separate last-trit preparation from unit mass normalization. | Compute the normalized change and verify the larger factor possible with only a unit total. |
+| CH10.PROP007 | Uniform formal birth words at exact X and V counts, unpruned phase census. | Split the log mean into conditional word entropy and deficit in required starting phases. |
+| CH10.COR006 | At least three X actions, exact V budget. Finite limiting ratio. | Count leading gaps modulo three. The initial trit remains biased even in the regime of exponential mean growth. |
+| CH10.LEM007 | Equal signed pure labels for one lap with one reference. | Count complete layers and the exact residual. Sum pairwise height increments to bound the second moment uniformly. |
+| CH10.THM008 | One fixed sign, finitely many distinct word, depth and V shift triples. | Invert each occurrence, lift the phase, separate shifted poles using valuations at two and three, bound polynomial root proportions and approximate interval tests. |
+| CH10.THM009 | Fixed gap and fixed finite shifts. Test a uniform residue as precision increases. | Finite sets of indicators converge jointly. The geometric tail bounds control second moments and entropy. The empty probability has a rational enclosure. |
+| CH10.COR007 | Growing lap, any requested positive precision through the lap exponent. | Use the exact empty-residual formula for TV. A constant-gap subsequence obstructs both TV and KL, even at normalized Haarness tending to one. |
+| CH10.THM010 | Equal labels and uniform consecutive vertical positions. Growing lap. | Off-diagonal covariances vanish for fixed windows. Rotation and fixed block decomposition prove the full convergence criterion for changing lengths. |
+
+**Scope.** The entropy identities hold for specified laws. The refinement result (12) is for equal weights on a coprime progression. The converse in (18) requires a fixed kernel across input laws. The Baker estimates use address mass. No inference of physical weighting from a uniform count is used.
+
+**Signed experiment.** Only one sign at a time is in the probability space of (51). The limits in (54) and (58) concern fixed shifts and fixed gap. The necessary and sufficient statements (56) and (59) permit varying parameters by subsequence and block arguments. They use the full signed pure lap with its reference label. The two signs can have different finite histograms, and the dyadic loss of CH04.COR004 is unchanged. No general assertion about arbitrary closures follows.
+
+**Verification.** Eight [Lean units](Lean/README.md) add 121 theorems under Lean 4.36.0. Partial formal verification covers the linked components of all 31 proofs. Numerical comparisons support the examples. The real entropy inequalities, the interpolation and limiting arguments, the equidistribution proof and the meaning of the probability laws rely on the written proofs. [Session 011](Sessions/011.md) records the verification scope.

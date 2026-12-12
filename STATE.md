@@ -1,6 +1,8 @@
 # Primorial Theory · Current state
 
-**Checkpoint 010 · 12 December 2026 · Generalized Fibonacci–Muhammad**
+**Checkpoint 011 · 12 December 2026 · The first and second principles**
+
+[Session 011](Sessions/011.md) adds [CH10](Chapters/CH10.md) at local tag `chapter-10` and opens Book IV on arithmodynamics. The chapter adds 31 results, 90 direct links, sixteen figures and eight Lean units. It extends the signed pure launch calculation in Chapter 4 without changing the prior claims.
 
 [Session 010](Sessions/010.md) adds [CH09](Chapters/CH09.md) at local tag `chapter-09` and completes Book III. The 26 results have 91 direct dependencies, fourteen figures and nine Lean units. The signed-root results in Chapter 4 are preserved.
 
@@ -29,10 +31,14 @@
 | Record | Current scope |
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
-| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md) and [CH09](Chapters/CH09.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 171 manuscript results. Session 010 adds 26 results. |
-| [Proof audit](PROOF_AUDIT.md) | 171 written proofs with partial formal coverage, including two worked examples. The first 145 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 1,487 checked theorems in 75 units, 60 certificates and 111 reproducible chapter figures. |
+| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md) and [CH10](Chapters/CH10.md) have manuscript text. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 202 manuscript results. Session 011 adds 31 results. |
+| [Proof audit](PROOF_AUDIT.md) | 202 written proofs with partial formal coverage, including two worked examples. The first 171 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 1,608 checked theorems in 83 units, 68 certificates and 127 reproducible chapter figures. |
+
+**Chapter 10 scope.** Equations (4) and (16) give the two principles. Equation (12) proves strict normalized loss for a fixed coprime progression except for a singleton or complete fine periods. Equations (18)–(20) characterize all finite kernels satisfying the exact production identity. Equations (21)–(28) quantify the effect of pooling direction choices. Equations (29)–(44) handle occupation floors and the Baker input tilt. The first trit of uniformly drawn templates remains biased in (47)–(48).
+
+**Signed launches.** For one sign at a time use the equal-count pure lap with its reference from CH04.THM009. At full precision the empty fraction tends to $\prod_{i\ge1}(1-3^{-i})^2$ even though normalized Haarness tends to one. At fixed gap $a=k-r$ and fixed uniform waiting length $T$, the centred density has limiting mean square $3^{1-2a}/(4T)$. Equation (59) gives convergence in TV and KL exactly when $a+T\to\infty$. These laws concern labelled pairs. The dyadic gap in CH04.COR004 and physical Hurwitz masses have distinct weights.
 
 **Chapter 9 scope.** Equations (1)–(15) give the original Fibonacci guarantee, the multi-period characteristic polynomial and the ACV tribonacci improvement. Equations (16)–(28) distinguish sharp one-step reserves, product observations and precision gain. CH09.THM007 gives the first two maximizers at a common V ceiling. The 14-trit certificate in CH09.THM008 gives $29/10$ per extra V in a lower bound. CH09.THM010 proves $2.9<\chi\le3$ for the worst-input growth constant. Equations (49)–(53) give the four access thresholds and a uniform lower bound of 743,794,287 distinct births per phase modulo 27 from 1 at a ceiling of 29 Vs. CH09.THM009 bounds the discrepancy of an entire cumulative height section under equal counts. Keep that estimate separate from the independent selections and from physical Hurwitz masses.
 
@@ -44,4 +50,4 @@
 
 **Chapter 5 scope.** CH05.THM001 proves the proposed exponent $1/48$. CH05.THM002 improves it to $7/164$ with a logarithmic factor and hence $1/24$ without it. Use the complete prime count through $\sqrt n$ for angular errors and the complete odd-prime count for spin confinement. At a prime square the inclusive list adds one zero. For a band mean reinstate the factor in CH05.COR002. The horizontal estimates in ARC §§07–08 are available. Vertical sector counts require a finite-grid correction. The weighted assertion in GEN.P31 has its own audit entry. For a fixed layer distinguish a common cutoff on prime bases from a ceiling on moduli, as in CH05.COR003 and PROP003. Earlier orientation and dimension conventions are recorded in [Session 004](Sessions/004.md) and [Session 003](Sessions/003.md).
 
-Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH10 · The first and second principles](Chapters/CH10.md) in Book IV. Wait for the user's direction. Final offline HTML assembly remains deferred.
+Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH11 · Pascal and Muhammad as thermodynamic transformations](Chapters/CH11.md) in Book IV. Wait for the user's direction. Final offline HTML assembly remains deferred.

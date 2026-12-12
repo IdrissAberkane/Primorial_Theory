@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt10-3-title pt10-3-desc">
+<title id="pt10-3-title">One refinement, two directions for Haarness</title>
+<desc id="pt10-3-desc">The four integers 0 to 3 gain entropy but lose normalized Haarness. The three even integers 0, 2, 4 gain both.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 10      ·      FIG. 10.3</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One refinement, two directions for Haarness</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each circle is one equally weighted integer. The fine grid resolves its residues modulo 2 and 3.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="500" y1="151" x2="500" y2="473" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="14" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="1">POPULATION    0    1    2    3</text>
+<text x="97" y="203" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Modulo 2</text>
+<text x="334" y="203" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Added residue modulo 3</text>
+<text x="248" y="229" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="334" y="229" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="420" y="229" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="40" y="233" width="116" height="48" rx="4" fill="#E1ECFB"/>
+<text x="98" y="263" font-size="16" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">Even   2/4</text>
+<line x1="157" y1="257" x2="201" y2="257" stroke="#516779" stroke-width="1.5"/>
+<rect x="208" y="233" width="80" height="48" rx="4" fill="#E1ECFB"/>
+<circle cx="248" cy="257" r="17" fill="#215EA6"/>
+<text x="248" y="263" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="294" y="233" width="80" height="48" rx="4" fill="#E1ECFB"/>
+<rect x="380" y="233" width="80" height="48" rx="4" fill="#E1ECFB"/>
+<circle cx="420" cy="257" r="17" fill="#215EA6"/>
+<text x="420" y="263" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="40" y="291" width="116" height="48" rx="4" fill="#E1ECFB"/>
+<text x="98" y="321" font-size="16" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">Odd   2/4</text>
+<line x1="157" y1="315" x2="201" y2="315" stroke="#516779" stroke-width="1.5"/>
+<rect x="208" y="291" width="80" height="48" rx="4" fill="#E1ECFB"/>
+<circle cx="248" cy="315" r="17" fill="#215EA6"/>
+<text x="248" y="321" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="294" y="291" width="80" height="48" rx="4" fill="#E1ECFB"/>
+<circle cx="334" cy="315" r="17" fill="#215EA6"/>
+<text x="334" y="321" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="380" y="291" width="80" height="48" rx="4" fill="#E1ECFB"/>
+<text x="40" y="389" font-size="17" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Entropy in nats</text>
+<text x="310" y="389" font-size="18" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.693</text>
+<text x="341" y="389" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">→</text>
+<text x="417" y="389" font-size="18" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">1.386</text>
+<text x="458" y="389" font-size="22" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">↑</text>
+<text x="40" y="437" font-size="17" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Normalized Haarness</text>
+<text x="310" y="437" font-size="18" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1.000</text>
+<text x="341" y="437" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">→</text>
+<text x="417" y="437" font-size="18" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">0.774</text>
+<text x="458" y="437" font-size="22" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">↓</text>
+<text x="510" y="166" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">POPULATION    0    2    4</text>
+<text x="567" y="203" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Modulo 2</text>
+<text x="804" y="203" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Added residue modulo 3</text>
+<text x="718" y="229" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="804" y="229" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="890" y="229" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="510" y="233" width="116" height="48" rx="4" fill="#DBF0E9"/>
+<text x="568" y="263" font-size="16" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">Even   3/3</text>
+<line x1="627" y1="257" x2="671" y2="257" stroke="#516779" stroke-width="1.5"/>
+<rect x="678" y="233" width="80" height="48" rx="4" fill="#DBF0E9"/>
+<circle cx="718" cy="257" r="17" fill="#006E66"/>
+<text x="718" y="263" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="764" y="233" width="80" height="48" rx="4" fill="#DBF0E9"/>
+<circle cx="804" cy="257" r="17" fill="#006E66"/>
+<text x="804" y="263" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="850" y="233" width="80" height="48" rx="4" fill="#DBF0E9"/>
+<circle cx="890" cy="257" r="17" fill="#006E66"/>
+<text x="890" y="263" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="510" y="291" width="116" height="48" rx="4" fill="#DBF0E9"/>
+<text x="568" y="321" font-size="16" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">Odd   0/3</text>
+<line x1="627" y1="315" x2="671" y2="315" stroke="#516779" stroke-width="1.5"/>
+<rect x="678" y="291" width="80" height="48" rx="4" fill="#DBF0E9"/>
+<rect x="764" y="291" width="80" height="48" rx="4" fill="#DBF0E9"/>
+<rect x="850" y="291" width="80" height="48" rx="4" fill="#DBF0E9"/>
+<text x="510" y="389" font-size="17" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Entropy in nats</text>
+<text x="780" y="389" font-size="18" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.000</text>
+<text x="811" y="389" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">→</text>
+<text x="887" y="389" font-size="18" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">1.099</text>
+<text x="928" y="389" font-size="22" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">↑</text>
+<text x="510" y="437" font-size="17" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Normalized Haarness</text>
+<text x="780" y="437" font-size="18" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.000</text>
+<text x="811" y="437" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">→</text>
+<text x="887" y="437" font-size="18" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.613</text>
+<text x="928" y="437" font-size="22" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">↑</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The conditional entropy of the new digit must beat the old fraction of capacity for Haarness to rise.</text>
+</g>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt10-1-title pt10-1-desc">
+<title id="pt10-1-title">Which observation carries the entropy?</title>
+<desc id="pt10-1-desc">The integer zero occurs twice, as does six. One and seven have the same residue, as do two and eight. The area of a band measures probability.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 10      ·      FIG. 10.1</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Which observation carries the entropy?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Eight equally likely addresses lead to six integers and three occupied cells modulo 6.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="151" y="165" font-size="15" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">ADDRESS</text>
+<text x="500" y="165" font-size="15" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">INTEGER</text>
+<text x="849" y="165" font-size="15" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">RESIDUE</text>
+<path d="M 236 181 C 321 181 330 181 415 181 L 415 209 C 330 209 321 209 236 209 Z" fill="#DBF0E9" stroke="#FCFCF8" stroke-width="1"/>
+<path d="M 585 181 C 670 181 679 181 764 181 L 764 209 C 679 209 670 209 585 209 Z" fill="#DBF0E9" stroke="#FCFCF8" stroke-width="1"/>
+<path d="M 236 214.43 C 321 214.43 330 209 415 209 L 415 237 C 330 237 321 242.43 236 242.43 Z" fill="#DBF0E9" stroke="#FCFCF8" stroke-width="1"/>
+<path d="M 585 209 C 670 209 679 209 764 209 L 764 237 C 679 237 670 237 585 237 Z" fill="#DBF0E9" stroke="#FCFCF8" stroke-width="1"/>
+<path d="M 236 247.86 C 321 247.86 330 244.6 415 244.6 L 415 272.6 C 330 272.6 321 275.86 236 275.86 Z" fill="#DBF0E9" stroke="#FCFCF8" stroke-width="1"/>
+<path d="M 585 244.6 C 670 244.6 679 237 764 237 L 764 265 C 679 265 670 272.6 585 272.6 Z" fill="#DBF0E9" stroke="#FCFCF8" stroke-width="1"/>
+<path d="M 236 281.29 C 321 281.29 330 272.6 415 272.6 L 415 300.6 C 330 300.6 321 309.29 236 309.29 Z" fill="#DBF0E9" stroke="#FCFCF8" stroke-width="1"/>
+<path d="M 585 272.6 C 670 272.6 679 265 764 265 L 764 293 C 679 293 670 300.6 585 300.6 Z" fill="#DBF0E9" stroke="#FCFCF8" stroke-width="1"/>
+<path d="M 236 314.71 C 321 314.71 330 308.2 415 308.2 L 415 336.2 C 330 336.2 321 342.71 236 342.71 Z" fill="#E1ECFB" stroke="#FCFCF8" stroke-width="1"/>
+<path d="M 585 308.2 C 670 308.2 679 312.0 764 312.0 L 764 340.0 C 679 340.0 670 336.2 585 336.2 Z" fill="#E1ECFB" stroke="#FCFCF8" stroke-width="1"/>
+<path d="M 236 348.14 C 321 348.14 330 343.8 415 343.8 L 415 371.8 C 330 371.8 321 376.14 236 376.14 Z" fill="#E1ECFB" stroke="#FCFCF8" stroke-width="1"/>
+<path d="M 585 343.8 C 670 343.8 679 340.0 764 340.0 L 764 368.0 C 679 368.0 670 371.8 585 371.8 Z" fill="#E1ECFB" stroke="#FCFCF8" stroke-width="1"/>
+<path d="M 236 381.57 C 321 381.57 330 379.4 415 379.4 L 415 407.4 C 330 407.4 321 409.57 236 409.57 Z" fill="#FCE5D5" stroke="#FCFCF8" stroke-width="1"/>
+<path d="M 585 379.4 C 670 379.4 679 387.0 764 387.0 L 764 415.0 C 679 415.0 670 407.4 585 407.4 Z" fill="#FCE5D5" stroke="#FCFCF8" stroke-width="1"/>
+<path d="M 236 415.0 C 321 415.0 330 415.0 415 415.0 L 415 443.0 C 330 443.0 321 443.0 236 443.0 Z" fill="#FCE5D5" stroke="#FCFCF8" stroke-width="1"/>
+<path d="M 585 415.0 C 670 415.0 679 415.0 764 415.0 L 764 443.0 C 679 443.0 670 443.0 585 443.0 Z" fill="#FCE5D5" stroke="#FCFCF8" stroke-width="1"/>
+<rect x="66" y="181" width="170" height="28" rx="4" fill="#006E66"/>
+<text x="86" y="201" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">a1</text>
+<text x="216" y="201" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">1/8</text>
+<rect x="66" y="214.43" width="170" height="28" rx="4" fill="#006E66"/>
+<text x="86" y="234.43" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">a2</text>
+<text x="216" y="234.43" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">1/8</text>
+<rect x="66" y="247.86" width="170" height="28" rx="4" fill="#006E66"/>
+<text x="86" y="267.86" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">a3</text>
+<text x="216" y="267.86" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">1/8</text>
+<rect x="66" y="281.29" width="170" height="28" rx="4" fill="#006E66"/>
+<text x="86" y="301.29" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">a4</text>
+<text x="216" y="301.29" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">1/8</text>
+<rect x="66" y="314.71" width="170" height="28" rx="4" fill="#215EA6"/>
+<text x="86" y="334.71" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">a5</text>
+<text x="216" y="334.71" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">1/8</text>
+<rect x="66" y="348.14" width="170" height="28" rx="4" fill="#215EA6"/>
+<text x="86" y="368.14" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">a6</text>
+<text x="216" y="368.14" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">1/8</text>
+<rect x="66" y="381.57" width="170" height="28" rx="4" fill="#A74024"/>
+<text x="86" y="401.57" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">a7</text>
+<text x="216" y="401.57" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">1/8</text>
+<rect x="66" y="415.0" width="170" height="28" rx="4" fill="#A74024"/>
+<text x="86" y="435.0" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">a8</text>
+<text x="216" y="435.0" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">1/8</text>
+<rect x="415" y="181" width="170" height="56" rx="4" fill="#006E66"/>
+<text x="435" y="215" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">0</text>
+<text x="565" y="215" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">2/8</text>
+<rect x="415" y="244.6" width="170" height="56" rx="4" fill="#006E66"/>
+<text x="435" y="278.6" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">6</text>
+<text x="565" y="278.6" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">2/8</text>
+<rect x="415" y="308.2" width="170" height="28" rx="4" fill="#215EA6"/>
+<text x="435" y="328.2" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">1</text>
+<text x="565" y="328.2" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">1/8</text>
+<rect x="415" y="343.8" width="170" height="28" rx="4" fill="#215EA6"/>
+<text x="435" y="363.8" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">7</text>
+<text x="565" y="363.8" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">1/8</text>
+<rect x="415" y="379.4" width="170" height="28" rx="4" fill="#A74024"/>
+<text x="435" y="399.4" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">2</text>
+<text x="565" y="399.4" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">1/8</text>
+<rect x="415" y="415.0" width="170" height="28" rx="4" fill="#A74024"/>
+<text x="435" y="435.0" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">8</text>
+<text x="565" y="435.0" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">1/8</text>
+<rect x="764" y="181" width="170" height="112" rx="4" fill="#006E66"/>
+<text x="784" y="243" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">0</text>
+<text x="914" y="243" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">4/8</text>
+<rect x="764" y="312.0" width="170" height="56" rx="4" fill="#215EA6"/>
+<text x="784" y="346.0" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">1</text>
+<text x="914" y="346.0" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">2/8</text>
+<rect x="764" y="387.0" width="170" height="56" rx="4" fill="#A74024"/>
+<text x="784" y="421.0" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="start" letter-spacing="0">2</text>
+<text x="914" y="421.0" font-size="16" fill="#FCFCF8" font-weight="500" text-anchor="end" letter-spacing="0">2/8</text>
+<text x="151" y="479" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3 log 2</text>
+<text x="500" y="479" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">(5/2) log 2</text>
+<text x="849" y="479" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">(3/2) log 2</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Merging repeated integers removes half a bit. Reduction modulo 6 removes one more bit.</text>
+</g>
+</svg>

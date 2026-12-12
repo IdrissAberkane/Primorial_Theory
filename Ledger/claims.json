@@ -5137,5 +5137,870 @@
     ],
     "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.COR003",
     "supersedes": null
+  },
+  {
+    "id": "CH10.LEM001",
+    "title": "Entropy of addresses, integers and observations",
+    "hypotheses": "Finite weighted addresses with positive total. Relative entropy can be infinite.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.00",
+      "ARC.S10.02",
+      "ARC.S10.03"
+    ],
+    "uses": [],
+    "figures": [
+      "Figures/Original/CH10-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CRTEntropy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_first.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.THM001",
+    "title": "The first principle of arithmodynamics",
+    "hypotheses": "Positive integer modulus. The ratio requires Q greater than one.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.02",
+      "ISO.R37",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH10.LEM001",
+      "CH01.LEM001",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH10-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CRTEntropy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_first.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.PROP001",
+    "title": "Dependence hidden by Haar marginals",
+    "hypotheses": "Finite CRT product, then a binary and an odd uniform margin.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.08",
+      "ARC.S03.12",
+      "ARC.S10.02",
+      "GEN.P02"
+    ],
+    "uses": [
+      "CH10.LEM001",
+      "CH10.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CRTEntropy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_first.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.THM002",
+    "title": "The exact cost of a new digit",
+    "hypotheses": "Same weighted population before and after the digit split.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.03",
+      "ISO.R37"
+    ],
+    "uses": [
+      "CH01.THM001",
+      "CH10.LEM001",
+      "CH10.THM001",
+      "CH10.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimorialTower.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_refine.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.PROP002",
+    "title": "Fixed populations and moving resolutions",
+    "hypotheses": "Compatible tower, countable fixed law or explicitly moving samples.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.03",
+      "GEN.P02",
+      "GEN.P06",
+      "ISO.R37"
+    ],
+    "uses": [
+      "CH10.THM002",
+      "CH10.LEM001",
+      "CH10.THM001",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimorialTower.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_refine.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.LEM002",
+    "title": "Entropy lost at the boundary of a segment",
+    "hypotheses": "Equal weights on a unit-step progression relative to the observation modulus.",
+    "status": "proved",
+    "sources": [
+      "GEN.P02",
+      "ARC.S03.07",
+      "ARC.S03.08"
+    ],
+    "uses": [
+      "CH01.PROP001",
+      "CH10.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimorialTower.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_refine.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.COR001",
+    "title": "Strict loss of normalized Haarness on a coprime progression",
+    "hypotheses": "Fixed run of positive length, step a unit modulo dQ, Q and d at least two.",
+    "status": "proved",
+    "sources": [
+      "GEN.P02",
+      "ARC.S03.08",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH01.PROP001",
+      "CH10.THM002",
+      "CH10.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH10-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimorialTower.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_refine.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.LEM003",
+    "title": "What a transition forgets",
+    "hypotheses": "Fixed finite stochastic kernel and strictly positive initial reference.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.04",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseAveraging.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_mix.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.THM003",
+    "title": "The second principle on a fixed Primorial",
+    "hypotheses": "Conditional resampling in fixed blocks. Uniform reference for the entropy gain.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.04",
+      "ARC.S09.03",
+      "ISO.R37"
+    ],
+    "uses": [
+      "CH10.LEM001",
+      "CH10.THM001",
+      "CH01.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH10-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseAveraging.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_mix.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.PROP003",
+    "title": "Permutations and hidden choices",
+    "hypotheses": "Fixed probabilities on permutations, independent of input.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.04",
+      "ARC.S09.02",
+      "ARC.S05.04"
+    ],
+    "uses": [
+      "CH10.LEM001",
+      "CH10.THM003",
+      "CH04.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseAveraging.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_mix.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.THM004",
+    "title": "Which transitions obey the exact production law?",
+    "hypotheses": "A universal exact KL identity in a neighbourhood of a positive reference.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.04"
+    ],
+    "uses": [
+      "CH10.LEM001",
+      "CH10.THM001",
+      "CH10.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH10-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseAveraging.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_mix.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.LEM004",
+    "title": "The gain from a direction depends on what is still observed",
+    "hypotheses": "Any ordering of whole CRT coordinate averages.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "ARC.S09.03",
+      "ARC.S10.04"
+    ],
+    "uses": [
+      "CH10.LEM001",
+      "CH10.THM003",
+      "CH01.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH10-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeSchedule.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_schedule.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.THM005",
+    "title": "Sharp control by the chance of missing one direction",
+    "hypotheses": "Random averaging schedule independent of the initial sample.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.13",
+      "ARC.S10.04"
+    ],
+    "uses": [
+      "CH10.LEM004",
+      "CH10.LEM001",
+      "CH10.THM001",
+      "CH10.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH10-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeSchedule.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_schedule.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.COR002",
+    "title": "A sharper rate when all low-order marginals are Haar",
+    "hypotheses": "Uniform subset of given size and exact Haar through order d.",
+    "status": "proved",
+    "sources": [
+      "GEN.P02",
+      "ARC.S03.12",
+      "ARC.S10.04"
+    ],
+    "uses": [
+      "CH10.LEM004",
+      "CH10.THM005",
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeSchedule.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_schedule.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.PROP004",
+    "title": "The entropy decay rate after pooling schedules",
+    "hypotheses": "Independent repetitions at a fixed finite resolution, pooled laws.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "ARC.S03.11",
+      "ARC.S10.04"
+    ],
+    "uses": [
+      "CH10.LEM004",
+      "CH10.THM005",
+      "CH01.LEM003",
+      "CH10.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeSchedule.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_schedule.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.COR003",
+    "title": "The entropy gained on a vertical ACV ray",
+    "hypotheses": "Common independent waits on a finite tick wheel. Physical calculation on positive odd labels.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.04",
+      "ARC.S09.01",
+      "ARC.S10.04"
+    ],
+    "uses": [
+      "CH04.THM009",
+      "CH10.PROP003",
+      "CH10.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeSchedule.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_schedule.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.LEM005",
+    "title": "A balanced core can survive an entropy loss",
+    "hypotheses": "Nested finite masses on a fixed partition.",
+    "status": "proved",
+    "sources": [
+      "ISO.R21",
+      "GEN.P23",
+      "ARC.S10.07"
+    ],
+    "uses": [
+      "CH10.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CapacityFloor.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_capacity.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.THM006",
+    "title": "Sharp relative entropy bounds in both directions",
+    "hypotheses": "Positive reference capacities and common positive fractional floor.",
+    "status": "proved",
+    "sources": [
+      "GEN.P24",
+      "ISO.R21",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH10.LEM001",
+      "CH10.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH10-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CapacityFloor.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_capacity.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.PROP005",
+    "title": "Exact finite capacity and fixed population size",
+    "hypotheses": "Finite capacity box with optional total constraint.",
+    "status": "proved",
+    "sources": [
+      "GEN.P24",
+      "ISO.R21"
+    ],
+    "uses": [
+      "CH10.THM006",
+      "CH10.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH10-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CapacityFloor.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_capacity.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.COR004",
+    "title": "Entropy guaranteed after selecting legal suffixes",
+    "hypotheses": "Prepared ternary counts, fixed-word suffix weights, addresses with multiplicity.",
+    "status": "proved",
+    "sources": [
+      "ISO.R22",
+      "GEN.P23"
+    ],
+    "uses": [
+      "CH06.THM002",
+      "CH10.THM001",
+      "CH10.THM006",
+      "CH10.PROP005"
+    ],
+    "figures": [
+      "Figures/Original/CH10-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CapacityFloor.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_capacity.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.LEM006",
+    "title": "The input law seen by a transported address",
+    "hypotheses": "Complete decoding stop, exact integrality cylinders, carrier coprime to Q.",
+    "status": "proved",
+    "sources": [
+      "GEN.P15",
+      "GEN.P23",
+      "ISO.R22",
+      "ISO.R26",
+      "ARC.S05.07"
+    ],
+    "uses": [
+      "CH07.LEM003",
+      "CH07.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH10-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BakerEntropy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_baker.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.THM007",
+    "title": "Exact relative entropy balance for Baker regeneration",
+    "hypotheses": "Positive total transported mass. Use the two tilted input laws.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.04",
+      "GEN.P15",
+      "ISO.R26"
+    ],
+    "uses": [
+      "CH10.LEM006",
+      "CH10.LEM001",
+      "CH10.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BakerEntropy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_baker.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.PROP006",
+    "title": "Sharp transmission of the last trit",
+    "hypotheses": "ACV stopping after at least m bits. Input Haar modulo one lower trit.",
+    "status": "proved",
+    "sources": [
+      "GEN.P15",
+      "ISO.R22",
+      "ISO.R26",
+      "ARC.S10.04"
+    ],
+    "uses": [
+      "CH10.LEM006",
+      "CH10.THM001",
+      "CH07.LEM001",
+      "CH07.LEM003",
+      "CH07.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH10-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BakerEntropy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_baker.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.COR005",
+    "title": "What unit total mass permits",
+    "hypotheses": "Same stop. Separate last-trit preparation from unit mass normalization.",
+    "status": "proved",
+    "sources": [
+      "GEN.P15",
+      "GEN.P23",
+      "ISO.R26",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH10.PROP006",
+      "CH10.LEM006",
+      "CH10.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BakerEntropy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_baker.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.PROP007",
+    "title": "The phase mean as a difference of entropies",
+    "hypotheses": "Uniform formal birth words at exact X and V counts, unpruned phase census.",
+    "status": "proved",
+    "sources": [
+      "PFM.L08",
+      "PFM.L09",
+      "ARC.S10.05"
+    ],
+    "uses": [
+      "CH08.LEM002",
+      "CH08.THM003",
+      "CH10.LEM001",
+      "CH10.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CensusEntropy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_census.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.COR006",
+    "title": "Persistent first-trit bias above the phase threshold",
+    "hypotheses": "At least three X actions, exact V budget. Finite limiting ratio.",
+    "status": "proved",
+    "sources": [
+      "PFM.L08",
+      "PFM.L09",
+      "ARC.S10.05"
+    ],
+    "uses": [
+      "CH10.PROP007",
+      "CH08.PROP002",
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CensusEntropy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_census.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.LEM007",
+    "title": "The complete layers and the residual count",
+    "hypotheses": "Equal signed pure labels for one lap with one reference.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.04",
+      "ARC.S03.11",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH04.THM009",
+      "CH01.LEM005",
+      "CH10.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseOccupancy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_occupancy.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.THM008",
+    "title": "Joint distribution of inverse launch positions",
+    "hypotheses": "One fixed sign, finitely many distinct word, depth and V shift triples.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.04",
+      "ARC.S09.02",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH10.LEM007",
+      "CH01.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH10-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseOccupancy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_occupancy.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.THM009",
+    "title": "The limiting occupancy law of a complete signed lap",
+    "hypotheses": "Fixed gap and fixed finite shifts. Test a uniform residue as precision increases.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.04",
+      "ARC.S03.08",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH10.LEM007",
+      "CH10.THM008"
+    ],
+    "figures": [
+      "Figures/Original/CH10-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseOccupancy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_occupancy.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM009",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.COR007",
+    "title": "The exact precision criterion for horizontal launches",
+    "hypotheses": "Growing lap, any requested positive precision through the lap exponent.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.08",
+      "ARC.S10.02",
+      "ARC.S10.03",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH10.LEM007",
+      "CH10.THM009",
+      "CH10.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH10-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseOccupancy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_occupancy.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH10.THM010",
+    "title": "Transfer from horizontal launches to consecutive vertical positions",
+    "hypotheses": "Equal labels and uniform consecutive vertical positions. Growing lap.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.04",
+      "ARC.S10.04",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH10.THM009",
+      "CH10.LEM007",
+      "CH10.COR003",
+      "CH04.THM009",
+      "CH10.THM001",
+      "CH10.COR007"
+    ],
+    "figures": [
+      "Figures/Original/CH10-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseOccupancy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch10_occupancy.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM010",
+    "supersedes": null
   }
 ]

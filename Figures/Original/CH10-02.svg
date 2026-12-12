@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt10-2-title pt10-2-desc">
+<title id="pt10-2-title">Uniform margins can conceal a joint defect</title>
+<desc id="pt10-2-desc">The left table is a complete period. The right table attains the largest possible entropy deficit with the same uniform margins. Only the middle column has both parities.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 10      ·      FIG. 10.2</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Uniform margins can conceal a joint defect</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each table counts six observations. Rows show parity and columns show the residue modulo 3.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="46" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">CRT EQUILIBRIUM</text>
+<text x="461" y="165" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0, 1, 2, 3, 4, 5</text>
+<text x="145" y="205" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="145" y="396" font-size="19" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="240" y="205" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="240" y="396" font-size="19" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="335" y="205" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="335" y="396" font-size="19" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="63" y="261" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="431" y="261" font-size="19" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="100" y="218" width="90" height="71" rx="5" fill="#DBF0E9"/>
+<text x="145" y="263" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="195" y="218" width="90" height="71" rx="5" fill="#DBF0E9"/>
+<text x="240" y="263" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="290" y="218" width="90" height="71" rx="5" fill="#DBF0E9"/>
+<text x="335" y="263" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="63" y="337" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="431" y="337" font-size="19" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="100" y="294" width="90" height="71" rx="5" fill="#DBF0E9"/>
+<text x="145" y="339" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="195" y="294" width="90" height="71" rx="5" fill="#DBF0E9"/>
+<text x="240" y="339" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="290" y="294" width="90" height="71" rx="5" fill="#DBF0E9"/>
+<text x="335" y="339" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="431" y="205" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Sum</text>
+<text x="63" y="394" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Sum</text>
+<text x="431" y="396" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<line x1="396" y1="184" x2="396" y2="410" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="46" y1="374" x2="461" y2="374" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="46" y="427" width="415" height="49" rx="5" fill="#DBF0E9"/>
+<text x="66" y="458" font-size="18" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Joint deficit</text>
+<text x="439" y="458" font-size="20" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0</text>
+<text x="535" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">LARGEST DEFICIT</text>
+<text x="950" y="165" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0, 0, 1, 4, 5, 5</text>
+<text x="634" y="205" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="634" y="396" font-size="19" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="729" y="205" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="729" y="396" font-size="19" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="824" y="205" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="824" y="396" font-size="19" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="552" y="261" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="920" y="261" font-size="19" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="589" y="218" width="90" height="71" rx="5" fill="#215EA6"/>
+<text x="634" y="263" font-size="28" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="684" y="218" width="90" height="71" rx="5" fill="#DBF0E9"/>
+<text x="729" y="263" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="779" y="218" width="90" height="71" rx="5" fill="#E8EDEE"/>
+<text x="824" y="263" font-size="28" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="552" y="337" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="920" y="337" font-size="19" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="589" y="294" width="90" height="71" rx="5" fill="#E8EDEE"/>
+<text x="634" y="339" font-size="28" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="684" y="294" width="90" height="71" rx="5" fill="#DBF0E9"/>
+<text x="729" y="339" font-size="28" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="779" y="294" width="90" height="71" rx="5" fill="#215EA6"/>
+<text x="824" y="339" font-size="28" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="920" y="205" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Sum</text>
+<text x="552" y="394" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Sum</text>
+<text x="920" y="396" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<line x1="885" y1="184" x2="885" y2="410" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="535" y1="374" x2="950" y2="374" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="535" y="427" width="415" height="49" rx="5" fill="#FCE5D5"/>
+<text x="555" y="458" font-size="18" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Joint deficit</text>
+<text x="928" y="458" font-size="20" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">(2/3) log 2</text>
+<line x1="499" y1="160" x2="499" y2="477" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">On the right, two columns determine parity. The third must split its mass to balance the rows.</text>
+</g>
+</svg>

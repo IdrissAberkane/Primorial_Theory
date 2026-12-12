@@ -187,3 +187,26 @@ The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourie
 | [9.12](Original/CH09-12.svg) | [Mixing radius](../Tools/ch09_radius.py) | Two sufficient height estimates for counting discrepancy at fixed accuracy. |
 | [9.13](Original/CH09-13.svg) | [Vertical cuts](../Tools/ch09_cuts.py) | Two prefix labels each supply the same complete table of ordered trit readings. |
 | [9.14](Original/CH09-14.svg) | [Vertical cuts](../Tools/ch09_cuts.py) | The least V budgets covering all targets when eight X actions are available. |
+
+## Chapter 10 · The first and second principles
+
+[Chapter 10](../Chapters/CH10.md) uses [shared plate settings](../Tools/ch10_plate.py). Run each generator without arguments to verify the plates. Use `--write` to reproduce them.
+
+| Figure | Generator | Reading |
+|---|---|---|
+| [10.1](Original/CH10-01.svg) | [First](../Tools/ch10_first.py) | Address, value and spectrum carry different information. |
+| [10.2](Original/CH10-02.svg) | [First](../Tools/ch10_first.py) | Equal marginals allow a sharp joint defect modulo six. |
+| [10.3](Original/CH10-03.svg) | [Refine](../Tools/ch10_refine.py) | Two populations can move in opposite directions under one refinement. |
+| [10.4](Original/CH10-04.svg) | [Refine](../Tools/ch10_refine.py) | One hundred integers observed through six Primorials. |
+| [10.5](Original/CH10-05.svg) | [Mix](../Tools/ch10_mix.py) | Conditional ternary averaging restores product Haar. |
+| [10.6](Original/CH10-06.svg) | [Mix](../Tools/ch10_mix.py) | Partial flips test the exact production identity. |
+| [10.7](Original/CH10-07.svg) | [Schedule](../Tools/ch10_schedule.py) | Two orders distribute the same total production differently. |
+| [10.8](Original/CH10-08.svg) | [Schedule](../Tools/ch10_schedule.py) | Recording and pooling the direction choices give different decay rates. |
+| [10.9](Original/CH10-09.svg) | [Capacity](../Tools/ch10_capacity.py) | The two-V population keeps the balanced core while entropy falls. |
+| [10.10](Original/CH10-10.svg) | [Capacity](../Tools/ch10_capacity.py) | Fixed occupancy floors bound both relative entropies. |
+| [10.11](Original/CH10-11.svg) | [Baker](../Tools/ch10_baker.py) | The joint experiment reweights its input rows. |
+| [10.12](Original/CH10-12.svg) | [Baker](../Tools/ch10_baker.py) | The AA branch amplifies a last-trit imbalance by 9/4 in relative entropy. |
+| [10.13](Original/CH10-13.svg) | [Census](../Tools/ch10_census.py) | Input bias persists above the phase-mean threshold. |
+| [10.14](Original/CH10-14.svg) | [Occupancy](../Tools/ch10_occupancy.py) | Pure launches from the signed roots on the 27-tick wheel. |
+| [10.15](Original/CH10-15.svg) | [Occupancy](../Tools/ch10_occupancy.py) | The two 59,049-cell histograms and their limiting distribution. |
+| [10.16](Original/CH10-16.svg) | [Occupancy](../Tools/ch10_occupancy.py) | Vertical means and the fixed-window variance limit. |

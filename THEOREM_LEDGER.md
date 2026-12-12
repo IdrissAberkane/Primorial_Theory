@@ -179,6 +179,37 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH09.PROP005](Chapters/CH09.md) | Buying many independent samples with a horizontal ceiling | proved | CH09.THM005, CH09.THM008, CH09.PROP002, CH08.LEM002 | partial |
 | [CH09.THM011](Chapters/CH09.md) | Sharp universal budgets for eight horizontal moves | proved | CH08.THM002, CH09.THM005, CH09.PROP001, CH07.COR001 | partial |
 | [CH09.COR003](Chapters/CH09.md) | Exponential supply on the 27-phase wheel | proved | CH09.THM011, CH09.THM008, CH09.PROP002, CH09.THM005, CH07.COR001, CH09.THM007 | partial |
+| [CH10.LEM001](Chapters/CH10.md) | Entropy of addresses, integers and observations | proved | — | partial |
+| [CH10.THM001](Chapters/CH10.md) | The first principle of arithmodynamics | proved | CH10.LEM001, CH01.LEM001, CH01.LEM003 | partial |
+| [CH10.PROP001](Chapters/CH10.md) | Dependence hidden by Haar marginals | proved | CH10.LEM001, CH10.THM001 | partial |
+| [CH10.THM002](Chapters/CH10.md) | The exact cost of a new digit | proved | CH01.THM001, CH10.LEM001, CH10.THM001, CH10.PROP001 | partial |
+| [CH10.PROP002](Chapters/CH10.md) | Fixed populations and moving resolutions | proved | CH10.THM002, CH10.LEM001, CH10.THM001, CH01.PROP001 | partial |
+| [CH10.LEM002](Chapters/CH10.md) | Entropy lost at the boundary of a segment | proved | CH01.PROP001, CH10.THM001 | partial |
+| [CH10.COR001](Chapters/CH10.md) | Strict loss of normalized Haarness on a coprime progression | proved | CH01.PROP001, CH10.THM002, CH10.LEM002 | partial |
+| [CH10.LEM003](Chapters/CH10.md) | What a transition forgets | proved | CH10.LEM001 | partial |
+| [CH10.THM003](Chapters/CH10.md) | The second principle on a fixed Primorial | proved | CH10.LEM001, CH10.THM001, CH01.LEM002 | partial |
+| [CH10.PROP003](Chapters/CH10.md) | Permutations and hidden choices | proved | CH10.LEM001, CH10.THM003, CH04.THM001 | partial |
+| [CH10.THM004](Chapters/CH10.md) | Which transitions obey the exact production law? | proved | CH10.LEM001, CH10.THM001, CH10.THM003 | partial |
+| [CH10.LEM004](Chapters/CH10.md) | The gain from a direction depends on what is still observed | proved | CH10.LEM001, CH10.THM003, CH01.THM003 | partial |
+| [CH10.THM005](Chapters/CH10.md) | Sharp control by the chance of missing one direction | proved | CH10.LEM004, CH10.LEM001, CH10.THM001, CH10.THM003 | partial |
+| [CH10.COR002](Chapters/CH10.md) | A sharper rate when all low-order marginals are Haar | proved | CH10.LEM004, CH10.THM005, CH10.LEM001 | partial |
+| [CH10.PROP004](Chapters/CH10.md) | The entropy decay rate after pooling schedules | proved | CH10.LEM004, CH10.THM005, CH01.LEM003, CH10.THM001 | partial |
+| [CH10.COR003](Chapters/CH10.md) | The entropy gained on a vertical ACV ray | proved | CH04.THM009, CH10.PROP003, CH10.THM001 | partial |
+| [CH10.LEM005](Chapters/CH10.md) | A balanced core can survive an entropy loss | proved | CH10.THM001 | partial |
+| [CH10.THM006](Chapters/CH10.md) | Sharp relative entropy bounds in both directions | proved | CH10.LEM001, CH10.LEM005 | partial |
+| [CH10.PROP005](Chapters/CH10.md) | Exact finite capacity and fixed population size | proved | CH10.THM006, CH10.LEM005 | partial |
+| [CH10.COR004](Chapters/CH10.md) | Entropy guaranteed after selecting legal suffixes | proved | CH06.THM002, CH10.THM001, CH10.THM006, CH10.PROP005 | partial |
+| [CH10.LEM006](Chapters/CH10.md) | The input law seen by a transported address | proved | CH07.LEM003, CH07.THM005 | partial |
+| [CH10.THM007](Chapters/CH10.md) | Exact relative entropy balance for Baker regeneration | proved | CH10.LEM006, CH10.LEM001, CH10.THM001 | partial |
+| [CH10.PROP006](Chapters/CH10.md) | Sharp transmission of the last trit | proved | CH10.LEM006, CH10.THM001, CH07.LEM001, CH07.LEM003, CH07.THM005 | partial |
+| [CH10.COR005](Chapters/CH10.md) | What unit total mass permits | proved | CH10.PROP006, CH10.LEM006, CH10.THM001 | partial |
+| [CH10.PROP007](Chapters/CH10.md) | The phase mean as a difference of entropies | proved | CH08.LEM002, CH08.THM003, CH10.LEM001, CH10.THM001 | partial |
+| [CH10.COR006](Chapters/CH10.md) | Persistent first-trit bias above the phase threshold | proved | CH10.PROP007, CH08.PROP002, CH10.LEM001 | partial |
+| [CH10.LEM007](Chapters/CH10.md) | The complete layers and the residual count | proved | CH04.THM009, CH01.LEM005, CH10.THM001 | partial |
+| [CH10.THM008](Chapters/CH10.md) | Joint distribution of inverse launch positions | proved | CH10.LEM007, CH01.LEM005 | partial |
+| [CH10.THM009](Chapters/CH10.md) | The limiting occupancy law of a complete signed lap | proved | CH10.LEM007, CH10.THM008 | partial |
+| [CH10.COR007](Chapters/CH10.md) | The exact precision criterion for horizontal launches | proved | CH10.LEM007, CH10.THM009, CH10.THM001 | partial |
+| [CH10.THM010](Chapters/CH10.md) | Transfer from horizontal launches to consecutive vertical positions | proved | CH10.THM009, CH10.LEM007, CH10.COR003, CH04.THM009, CH10.THM001, CH10.COR007 | partial |
 
 ## Approved objectives
 
@@ -195,7 +226,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 19 |
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 24 |
 | [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 26 |
-| [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 0 |
+| [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 0 |
 | [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 0 |
 | [CH13](Chapters/CH13.md) | discrete arithmetic conservation theorem | CH01, CH02, CH04, CH07, CH10 | 0 |
