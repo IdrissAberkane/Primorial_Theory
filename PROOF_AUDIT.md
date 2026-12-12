@@ -448,3 +448,48 @@ The proofs use finite arithmetic and character orthogonality, elementary trigono
 | CH08.THM013 | All-depth limiting proportions for actual bit lengths, any fixed signed odd root. | A deterministic injection from the input class 3 modulo nine ensures a launch share of at least one tenth in the limit under endpoint convergence. Iterating the last-V identity proves the reverse implication. The equivalence does not assume or establish either limit in isolation. |
 
 **Verification.** [Five Lean units](Lean/README.md) check 29 arithmetic and combinatorial declarations. The [certificate](Certificates/ch08_launches.py) computes the launches using integer operations, checks 306 consecutive-height windows and regenerates [Figure 8.15](Figures/Original/CH08-15.svg) and [Figure 8.16](Figures/Original/CH08-16.svg). The initial matrix and its mass law in Chapter 4 are unchanged.
+
+## Session 012 · Chapter 11 · 12 December 2026
+
+**Reviewer.** Codex checked [Pascal and Muhammad as thermodynamic transformations](Chapters/CH11.md) against all 26 assigned source results and ARC §§08, 10 and 11. The earlier claims through Session 011.1 retain their scope.
+
+| Result | Scope | Evidence and decision |
+|---|---|---|
+| CH11.LEM001 | Any fixed nonempty legal address family. Positive finite sum for probabilities. | Regroup by either gap convention, retain the terminal run and allow excursions before the endpoint test. |
+| CH11.THM001 | Finite ensemble or interior of the finite domain. Fixed observation. | A summable majorant controls every polynomial moment and the grouped entropy derivative. Resolve the covariance into within-cell and between-cell parts. |
+| CH11.PROP001 | Finite family with strictly positive base weights as in (1). | Check the variational identity and invertibility on the affine span. Only a constant energy shift is invisible. |
+| CH11.COR001 | Reduced root 1, nonnegative integer ceilings K and B, all endpoints. | Exhibit independent contrasts in each minimal box and a vanishing direction in every excluded case. |
+| CH11.LEM002 | Fixed start above 1 after any compulsory V. Unrestricted terminal slots. | Irrationality fixes the horizontal count. Least legal waits and parity classify the whole height section. |
+| CH11.THM002 | One horizontal letter with total V fixed. Positive size tilt for strict loss. | Track the exact displacement, count visits per residue and differentiate entropy on the timing family. |
+| CH11.PROP002 | Fixed start, letter, exponent and output modulus. Fixed remainder of the timing count. | Split the residual count from the absolutely summable physical correction before expanding the entropy. |
+| CH11.COR002 | Fixed start and letter, growing timing family and nonnegative varying size exponent. | Bound the tail uniformly in the exponent before taking the logistic limit and its effects on the wheel. |
+| CH11.LEM003 | Uniform starting trits, unpruned multiplier weight, normalization after averaging. | Sum the expected weight by length. The stop probability must be positive for the unrestricted probability law. |
+| CH11.THM003 | Positive activities and the indicated normalizability condition in each section. | Invert the means and covariance, then extract the two exact budgets with the appropriate terminal convention. |
+| CH11.PROP003 | Independent uniform input trits before weighting, exact X depth, positive exponent and zero count prices. | Parse each choice of action and wait as a single geometric digit. Check compatibility across input precisions. |
+| CH11.COR003 | Almost every ternary input for the multiplier estimates. Fixed exponent for singularity. | Handle the entropy threshold by disjoint blocks and fourth moments. The simultaneous almost-sure bound does not specify input 1. |
+| CH11.LEM004 | One prescribed nonempty pattern, with or without a terminal wait, positive V price. | Sum independent geometric lifts over the finite low rows. Differentiate the finite numerator and geometric denominators. |
+| CH11.THM004 | Same pattern. Fixed positive ternary precision. | Each long wait permutes the observed phases separately. Centre the product law before estimating the variation. |
+| CH11.PROP004 | First output trit on one pattern. Price tends to zero from above. | Evaluate the character sum and count its order of cancellation at one, including AC and AA. |
+| CH11.COR004 | Fixed pattern under physical size tilt tending to zero. No extra vertical price. | Control the phase projection of the affine error, including the independent terminal wait. The cubic coefficient for AC survives. |
+| CH11.LEM005 | One legal phase cell with every nonnegative lift, positive size exponent. | Expand positive powers of the affine correction by degree. Check convergence in each independently priced coordinate. |
+| CH11.THM005 | Same complete cell. Internal waits, positive exponent and ratios strictly between zero and one. | Prove association by conditioning and strict response via the positive mixed difference. No mixing across cells is used. |
+| CH11.PROP005 | Fixed cell and size exponent. All internal geometric ratios approach one from below. | Group nonzero terms by last positive index. Keep the distinct leading orders of the means, variances and cross terms. |
+| CH11.COR005 | Truncation by total degree. Raw moments of order at most two. | Sum a scalar tail and propagate its bounds through the normalization and covariance. |
+| CH11.LEM006 | Exact V rows of the reduced tree. Positive horizontal activity and no C price. | Split after the last V. Permit infinite X runs and use positive sums or valid finite moments for differentiation. |
+| CH11.THM006 | Equal-count generating series by X depth. Conditional on a first infinite row for the pole formula. | Bound coefficients by free gap counts, use the finite preceding row and propagate the lower growth. Existence stays open. |
+| CH11.PROP006 | Reduced rows through V count thirteen. Positive horizontal activity, zero size and C prices. | Enumerate complete rows and prove all positive-activity tail comparisons by polynomial signs after smoothing. |
+| CH11.COR006 | Same thirteen-row ceiling, exponent nine eighths and zero C price. | Enclose endpoint weights by integer eighth powers. Isolate both crossings for rows six and seven and check compensation starting at ceiling eight. |
+| CH11.LEM007 | Reduced closure of 1, finite normalizer. | Strip one edge and account for the missing root incoming edge. Bounded ratios give the claimed integrability. |
+| CH11.THM007 | Same probability space, integrable tests. | Resolve the incoming identity over joint cells and sum each marginal with its boundary term. |
+| CH11.PROP007 | Physical exponent above one, zero count prices, root assigned to itself. | Use bounded tail indicators and then clipped counts. No assumption of finite mean address length. |
+| CH11.COR007 | Same physical law and its deterministic parent observation. | Verify finite logarithmic moment, strict binary entropy bounds and the parent relative entropy identity with the loop. |
+| CH11.LEM008 | Tree below 5, bounded positive test, local growth at least one, first crossing above the start. | Uniqueness makes the cut finite. A factor at most four per move converts local growth to a larger exponent. |
+| CH11.THM008 | Reduced positive closure of 1. Exact integer table on seventeen trits. | Verify the three rounded factors, all lifts and every row with independent modular indexing. Discounted stopping also yields logarithmically short addresses. |
+| CH11.PROP008 | Each prescribed ternary phase. Height threshold depends explicitly on the modulus. | Two translated grids reserve a quarter bit for the affine losses. A compensated wait selects the penultimate phase and permits a final A. |
+| CH11.COR008 | Physical partition without count prices. Fixed modulus and residue. | A bounded number of ancestors per image proves equality of convergence sets, including the boundary. The lower exponent does not establish density or Haar balance. |
+
+**Probability laws.** The field derivatives in (3) and (4) require an interior point or a finite family. The average over phases in (17)–(24) uses unpruned multiplier weights. The exact physical occupation identities (49)–(56) apply at the reduced integer root under their own integrability conditions. Strict association concerns a single complete phase cell. Cross-row comparisons (45) and (47) use certified finite rows through thirteen Vs.
+
+**Growth.** The proof of (59) is computer assisted. The independent final pass in [the certificate](Certificates/ch11_pressure.py) checks all 129,140,163 rows with minimum integer surplus 34,334,908,416. It takes the least of all three lifts at each horizontal edge. Every leaf counts a distinct positive integer by the parent theorem. The factor 291 is uniform, and the threshold for (61) depends on the prescribed modulus. No exchange of a trit limit with a height limit occurs. Equality of convergence sets leaves the exact critical value undecided.
+
+**Verification.** Eight [Lean units](Lean/README.md) add 135 theorems under Lean 4.36.0. Formal coverage of each claim is partial. Real derivatives, asymptotics, the finite table evaluations, the use of first passage on the actual tree and the convergence comparisons rely on the written proofs and linked computations. [Session 012](Sessions/012.md) records the verification scope.

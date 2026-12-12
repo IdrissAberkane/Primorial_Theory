@@ -1,6 +1,8 @@
 # Primorial Theory · Current state
 
-**Checkpoint 011.1 · 12 December 2026 · Launch trits and physical height**
+**Checkpoint 012 · 12 December 2026 · Equations of state and the physical growth exponent**
+
+[Session 012](Sessions/012.md) adds [CH11](Chapters/CH11.md) at local tag `chapter-11`. The 32 results have 103 direct dependencies, sixteen figures and eight Lean units. The launch results of Session 011.1 are preserved.
 
 [Session 011.1](Sessions/011.1.md) adds five results to [Chapter 8](Chapters/CH08.md) at local tag session-011.1. Formula (50) proves persistent height information in the pooled pure family. Formula (52) gives fixed-depth convergence for launches with no terminal wait. A full period of heights balances exactly. Formula (55) excludes exact eventual Haar at integer expenditure for every root. Formula (56) gives the physical-band profile conditional on coverage. Formula (57) proves the equivalence of endpoint and launch convergence in actual bit lengths.
 
@@ -33,10 +35,14 @@
 | Record | Current scope |
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
-| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md) and [CH10](Chapters/CH10.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 207 manuscript results. Session 011.1 adds five results. |
-| [Proof audit](PROOF_AUDIT.md) | 207 written proofs with partial formal coverage, including two worked examples. The first 202 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 1,637 checked theorems in 88 units, 69 certificates and 129 reproducible chapter figures. |
+| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md) and [CH11](Chapters/CH11.md) have manuscript text. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 239 manuscript results. Session 012 adds 32 results. |
+| [Proof audit](PROOF_AUDIT.md) | 239 written proofs with partial formal coverage, including two worked examples. The first 207 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 1,772 checked theorems in 96 units, 77 certificates and 145 reproducible chapter figures. |
+
+**Chapter 11 scope.** Use (3) and (4) for the derivatives on finite families and in the convergence interior. The phase-averaged multiplier series and input selection in (17)–(24) have different hypotheses from the physical law. Equations (25)–(40) resolve fixed patterns and cells. At $s=9/8$ the six-to-seven V comparison in (47) reverses on an exact interval of horizontal activities. Equations (49)–(56) apply to the full reduced closure without a coverage assumption.
+
+**Physical growth at 1.** The integer inequality (60) gives $\sigma=9/10+\log_4(1001/1000)$. For any fixed residue modulo $q=3^r$ the number of distinct reached odds ending in A with $H<3y+1<2H$ is at least $(H/2^{18q+10})^\sigma/291$ for $H\ge2^{18q+13}$. The unrestricted physical sum and each such restriction have the same convergence set. Their common abscissa lies between $\sigma$ and 1. Neither equality of phase shares nor full coverage is inferred.
 
 **Chapter 10 scope.** Equations (4) and (16) give the two principles. Equation (12) proves strict normalized loss for a fixed coprime progression except for a singleton or complete fine periods. Equations (18)–(20) characterize all finite kernels satisfying the exact production identity. Equations (21)–(28) quantify the effect of pooling direction choices. Equations (29)–(44) handle occupation floors and the Baker input tilt. The first trit of uniformly drawn templates remains biased in (47)–(48).
 
@@ -52,4 +58,4 @@
 
 **Chapter 5 scope.** CH05.THM001 proves the proposed exponent $1/48$. CH05.THM002 improves it to $7/164$ with a logarithmic factor and hence $1/24$ without it. Use the complete prime count through $\sqrt n$ for angular errors and the complete odd-prime count for spin confinement. At a prime square the inclusive list adds one zero. For a band mean reinstate the factor in CH05.COR002. The horizontal estimates in ARC §§07–08 are available. Vertical sector counts require a finite-grid correction. The weighted assertion in GEN.P31 has its own audit entry. For a fixed layer distinguish a common cutoff on prime bases from a ceiling on moduli, as in CH05.COR003 and PROP003. Earlier orientation and dimension conventions are recorded in [Session 004](Sessions/004.md) and [Session 003](Sessions/003.md).
 
-Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH11 · Pascal and Muhammad as thermodynamic transformations](Chapters/CH11.md) in Book IV. Wait for the user's direction. Final offline HTML assembly remains deferred.
+Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH12 · Arithmetic path integrals and the principle of least action](Chapters/CH12.md) in Book IV. Wait for the user's direction. Final offline HTML assembly remains deferred.

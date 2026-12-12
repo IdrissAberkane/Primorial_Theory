@@ -65,6 +65,20 @@ Write $A$ for a sampled address, $N$ for its value, $R=[N]_Q$ for its finite spe
 
 The symbol $C$ in (54) names a random count, distinct from the ACV generator when it appears as a word. The symbols $Q,m,a$ are local to the stated experiment. The arithmetic domain is the odd coordinate $x$ in the signed experiment, and $u=(x+1)/2$ for the carrier decoding and word census.
 
+### Equations of state in [Chapter 11](../Chapters/CH11.md)
+
+| Notation | Convention |
+|---|---|
+| $T=(k,v,c,\ell)$ | Horizontal count, V count, C count and $\ell=\log Z(y)$ with $Z(y)=3y+1$ at the final odd integer. The half-coordinate is $u=(y+1)/2$. |
+| $\theta=(\alpha,\beta,\gamma,s)$ | Conjugate fields. The weight is $\exp(-\theta\cdot T)$. Set the three count prices to zero and $s=9/8$ for standard physical mass. |
+| $\mathcal Z_{x,\Omega},\ \Sigma$ | Partition sum over a fixed address family and covariance of $T$. The derivatives in (3)–(4) use the interior of the finite domain. |
+| $\lambda,\ h,\ R$ | $\lambda=\log_2(3/2)$ and multiplier height $h=2v+c-\lambda k$. At fixed $h$ the integer $R=2v+c$ and $k$ are fixed. |
+| $A_*,C_*,V_*,\delta$ | Averaged multiplier activities in (17) and residual stopping probability. The starting phase is uniform before weighting. |
+| $R_i,\tau,\beta$ | In the Pascal experiment the wait period is $3^{\#X\ \mathrm{still\ to\ come}}$, $\tau=1$ allows a terminal V run. The comparison in (31) uses $\beta=s\log4$ in the reference law only. |
+| $E_v,P_{v,s}(t)$ | All reduced endpoints with exactly $v$ Vs. Sum $t^k Z^{-s}$ with $t=e^{-\alpha}$ and no C penalty. Include terminal V runs. |
+| $d,H(y),R(y),R^*(y)$ | Ratios of vertical, horizontal and total outgoing mass to parent mass. At zero count prices add the root loop only for the parent observation, leaving addresses reduced. |
+| $F_Y,\sigma,s_c$ | First crossings of $Z\ge Y$ from 5, certified growth exponent and physical abscissa. In (61) $H$ is a size threshold and $b$ is an odd-coordinate residue. |
+
 ### Refinement in [Chapter 1](../Chapters/CH01.md)
 
 Use the positive base modulus $D$ or $Q$ and a refinement factor $r\ge2$. The factor may be composite. In a split $D\to Dr$, the parent is $a=[x]_D$, the residual integer $t=(x-a)/D$ and the new label $j=[t]_r$. With total weight $W$, put $p_{aj}=N_{aj}/W$, $z_{aj}=p_{aj}-p_a/r$ and $b_a=p_a-1/D$. The variables $N_{aj}$ and the entries of the parent tables $C_a$ are unnormalized sums of weights.

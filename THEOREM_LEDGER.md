@@ -215,6 +215,38 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH08.THM012](Chapters/CH08.md) | No eventual exact balance at fixed expenditure | proved | CH08.THM002, CH07.COR001, CH01.LEM005 | partial |
 | [CH08.COR005](Chapters/CH08.md) | What full coverage would predict for launch heights | proved | CH07.COR001, CH08.THM012 | partial |
 | [CH08.THM013](Chapters/CH08.md) | All-depth transfer between endpoints and fresh launches | proved | CH08.PROP005, CH08.COR005, CH07.COR001 | partial |
+| [CH11.LEM001](Chapters/CH11.md) | The legal address ensemble | proved | CH07.COR001, CH08.LEM001, CH08.THM001, CH08.THM002, CH10.LEM001 | partial |
+| [CH11.THM001](Chapters/CH11.md) | The arithmodynamic equations of state | proved | CH11.LEM001, CH10.LEM001 | partial |
+| [CH11.PROP001](Chapters/CH11.md) | Which arithmetic means determine the fields? | proved | CH11.LEM001, CH11.THM001, CH10.LEM001 | partial |
+| [CH11.COR001](Chapters/CH11.md) | The smallest budgets that separate the four fields | proved | CH11.LEM001, CH11.PROP001 | partial |
+| [CH11.LEM002](Chapters/CH11.md) | The exact fixed-height section | proved | CH11.LEM001, CH11.THM001, CH08.COR001, CH10.PROP003 | partial |
+| [CH11.THM002](Chapters/CH11.md) | Strict entropy response of a compensated exchange | proved | CH11.LEM002, CH11.THM001, CH06.COR001, CH10.LEM001 | partial |
+| [CH11.PROP002](Chapters/CH11.md) | The leading cost of an incomplete lap | proved | CH11.THM002, CH06.LEM003, CH10.THM001 | partial |
+| [CH11.COR002](Chapters/CH11.md) | The exponent that concentrates a timing packet | proved | CH11.THM002, CH11.PROP002, CH11.THM001, CH10.LEM001, CH10.THM001 | partial |
+| [CH11.LEM003](Chapters/CH11.md) | A distribution on words with three activities | proved | CH11.LEM001, CH08.LEM002, CH08.THM004 | partial |
+| [CH11.THM003](Chapters/CH11.md) | Inverting the equations of state and fixing either budget | proved | CH11.LEM003, CH11.THM001, CH08.THM004 | partial |
+| [CH11.PROP003](Chapters/CH11.md) | Which starting trits are seen by a weighted word? | proved | CH11.THM003, CH08.THM004, CH10.LEM001, CH10.THM001 | partial |
+| [CH11.COR003](Chapters/CH11.md) | A Haar input and a mass-selected input can have disjoint typical sets | proved | CH11.PROP003, CH11.LEM003 | partial |
+| [CH11.LEM004](Chapters/CH11.md) | The exact vertical susceptibility of a pattern | proved | CH11.LEM001, CH11.THM001, CH08.LEM004, CH08.COR001, CH07.COR001 | partial |
+| [CH11.THM004](Chapters/CH11.md) | Every free wait suppresses phase error | proved | CH11.LEM004, CH07.LEM002, CH08.LEM004 | partial |
+| [CH11.PROP004](Chapters/CH11.md) | The leading trit response and its cancellation | proved | CH11.LEM004, CH11.THM004, CH11.THM001 | partial |
+| [CH11.COR004](Chapters/CH11.md) | The leading phase response survives physical weighting | proved | CH11.LEM004, CH11.THM004, CH11.PROP004, CH08.LEM003 | partial |
+| [CH11.LEM005](Chapters/CH11.md) | A physical cell is a mixture of geometric waits | proved | CH08.LEM006, CH11.LEM001, CH11.THM001 | partial |
+| [CH11.THM005](Chapters/CH11.md) | Increasing the price of one internal wait shortens every internal wait | proved | CH11.LEM005, CH11.THM001 | partial |
+| [CH11.PROP005](Chapters/CH11.md) | Successive orders of the affine response | proved | CH11.LEM005, CH11.THM005 | partial |
+| [CH11.COR005](Chapters/CH11.md) | Certified error for the infinite physical mixture | proved | CH11.LEM005, CH11.PROP005 | partial |
+| [CH11.LEM006](Chapters/CH11.md) | An exact increment at the next V | proved | CH11.LEM001, CH11.THM001, CH07.COR001, CH08.THM002, CH08.COR001 | partial |
+| [CH11.THM006](Chapters/CH11.md) | The first infinite row would have a simple pole | proved | CH11.LEM006, CH09.THM007, CH09.THM010, CH07.COR001 | partial |
+| [CH11.PROP006](Chapters/CH11.md) | Horizontal depth increases in stochastic order through thirteen Vs | proved | CH11.LEM006, CH09.THM007 | partial |
+| [CH11.COR006](Chapters/CH11.md) | Reversal of the weighted response at seven Vs | proved | CH11.LEM006, CH11.PROP006, CH11.THM001 | partial |
+| [CH11.LEM007](Chapters/CH11.md) | Incoming mass on the entire reached set | proved | CH03.THM002, CH07.COR001, CH11.LEM001 | partial |
+| [CH11.THM007](Chapters/CH11.md) | Exact response of the two occupation cuts | proved | CH11.LEM007 | partial |
+| [CH11.PROP007](Chapters/CH11.md) | Tail fluxes without a moment assumption | proved | CH11.LEM007, CH11.THM007 | partial |
+| [CH11.COR007](Chapters/CH11.md) | Entropy lost on passing to the parent | proved | CH10.LEM001, CH11.LEM007, CH11.PROP007 | partial |
+| [CH11.LEM008](Chapters/CH11.md) | A first crossing converts growth into distinct integers | proved | CH03.THM002, CH07.COR001, CH11.LEM001 | partial |
+| [CH11.THM008](Chapters/CH11.md) | A certified physical growth exponent above nine tenths | proved | CH11.LEM008, CH07.COR001, CH11.LEM001 | partial |
+| [CH11.PROP008](Chapters/CH11.md) | Every sufficiently high binary band contains fresh launches in each phase | proved | CH11.THM008, CH11.LEM008, CH07.LEM002, CH07.COR001, CH11.LEM002 | partial |
+| [CH11.COR008](Chapters/CH11.md) | One physical abscissa for the tree and every prescribed A phase | proved | CH11.THM008, CH11.PROP008, CH07.COR001, CH08.THM013, CH11.LEM001 | partial |
 
 ## Approved objectives
 
@@ -232,7 +264,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 29 |
 | [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 26 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
-| [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 0 |
+| [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 32 |
 | [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 0 |
 | [CH13](Chapters/CH13.md) | discrete arithmetic conservation theorem | CH01, CH02, CH04, CH07, CH10 | 0 |
 | [CH14](Chapters/CH14.md) | arithmetic Gauss–Green theorem | CH05, CH13 | 0 |

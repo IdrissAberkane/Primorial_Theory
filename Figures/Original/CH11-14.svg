@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt11-14-title pt11-14-desc">
+<title id="pt11-14-title">Which edges cross the first count thresholds?</title>
+<desc id="pt11-14-desc">Only the edge from 1 to 5 enters v at least one. The edge from 5 to 3 is one way into k at least one. Conditional V probabilities at parents 1, 5 and 3 are 17.37, 11.02 and 100 percent.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 11      ·      FIG. 11.14</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Which edges cross the first count thresholds?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">At s = 9/8 and zero prices, each crossing carries its child’s mass. The loop crosses neither threshold.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">FIRST CROSSINGS ON ONE PATH</text>
+<text x="535" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">CHILD GIVEN ITS PARENT</text>
+<line x1="504" y1="151" x2="504" y2="480" stroke="#CCD9DB" stroke-width="1"/>
+<circle cx="75" cy="253" r="21" fill="#102D47"/>
+<text x="75" y="260" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="99" y1="253" x2="175" y2="253" stroke="#215EA6" stroke-width="2"/>
+<line x1="167" y1="248" x2="176" y2="253" stroke="#215EA6" stroke-width="2"/>
+<line x1="167" y1="258" x2="176" y2="253" stroke="#215EA6" stroke-width="2"/>
+<text x="137" y="242" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<line x1="137" y1="263" x2="137" y2="293" stroke="#215EA6" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="137" y="314" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">v ≥ 1</text>
+<circle cx="200" cy="253" r="21" fill="#102D47"/>
+<text x="200" y="260" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="224" y1="253" x2="300" y2="253" stroke="#006E66" stroke-width="2"/>
+<line x1="292" y1="248" x2="301" y2="253" stroke="#006E66" stroke-width="2"/>
+<line x1="292" y1="258" x2="301" y2="253" stroke="#006E66" stroke-width="2"/>
+<text x="262" y="242" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<line x1="262" y1="263" x2="262" y2="293" stroke="#006E66" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="262" y="314" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">k ≥ 1</text>
+<circle cx="325" cy="253" r="21" fill="#102D47"/>
+<text x="325" y="260" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="349" y1="253" x2="425" y2="253" stroke="#215EA6" stroke-width="2"/>
+<line x1="417" y1="248" x2="426" y2="253" stroke="#215EA6" stroke-width="2"/>
+<line x1="417" y1="258" x2="426" y2="253" stroke="#215EA6" stroke-width="2"/>
+<text x="387" y="242" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<circle cx="450" cy="253" r="21" fill="#102D47"/>
+<text x="450" y="260" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<line x1="40" y1="330" x2="478" y2="330" stroke="#CCD9DB" stroke-width="1"/>
+<text x="42" y="363" font-size="19" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">V flux</text>
+<text x="159" y="363" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">≈ 0.21022 × root mass</text>
+<text x="42" y="391" font-size="16" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Every path with a V starts with 1 → 5.</text>
+<text x="42" y="432" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">X flux</text>
+<text x="159" y="432" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">≥ 0.35671 × root mass</text>
+<text x="42" y="460" font-size="16" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">5 → 3 alone gives the bound. 85 → 113 adds more.</text>
+<rect x="536" y="196" width="14" height="14" rx="2" fill="#215EA6"/>
+<text x="559" y="209" font-size="16" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">V child</text>
+<rect x="661" y="196" width="14" height="14" rx="2" fill="#006E66"/>
+<text x="684" y="209" font-size="16" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">A or C child</text>
+<text x="960" y="209" font-size="16" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">Entropy (nats)</text>
+<text x="535" y="248" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Parent 1     →     5  or  1</text>
+<text x="960" y="248" font-size="18" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">0.46172</text>
+<rect x="535" y="260" width="280" height="22" rx="0" fill="#215EA6"/>
+<rect x="583.6379" y="260" width="231.3621" height="22" rx="0" fill="#006E66"/>
+<text x="960" y="278" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">17.37%  V</text>
+<text x="535" y="330" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Parent 5     →     21  or  3</text>
+<text x="960" y="330" font-size="18" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">0.34701</text>
+<rect x="535" y="342" width="280" height="22" rx="0" fill="#215EA6"/>
+<rect x="565.866" y="342" width="249.13400000000001" height="22" rx="0" fill="#006E66"/>
+<text x="960" y="360" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">11.02%  V</text>
+<text x="535" y="412" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Parent 3     →     13</text>
+<text x="960" y="412" font-size="18" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">0.00000</text>
+<rect x="535" y="424" width="280" height="22" rx="0" fill="#215EA6"/>
+<text x="960" y="442" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">100.00%  V</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">A parent with just one child loses no information. At 1, the two possibilities are V and the restored C loop.</text>
+</g>
+</svg>

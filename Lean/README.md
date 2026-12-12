@@ -239,3 +239,20 @@ The [session record](../Sessions/007.md) lists complementary calculations. The i
 | [LaunchTransfer](LaunchTransfer.md) | 5 | Producing distinct VC or VCA launches two bits higher on signed inputs |
 
 [Session 011.1](../Sessions/011.1.md) separates these checks from the written asymptotic and all-depth arguments.
+
+## Chapter 11 · 12 December 2026
+
+[Chapter 11](../Chapters/CH11.md) adds 135 checked theorems in eight units. Each report gives the file digest, the verification record and the scope of the excerpts. Every one of the 32 results has partial formal coverage.
+
+| Unit | Theorems | Checked components | Record |
+|---|---:|---|---|
+| [GibbsState](Checked/GibbsState.lean) | 16 | Finite reordering, means, covariance, linear contrasts and budget rank. | [Report](GibbsState.md) |
+| [HeightExchange](Checked/HeightExchange.lean) | 18 | Height compensation, example paths, residue differences and centred counts. | [Report](HeightExchange.md) |
+| [PhaseEnsemble](Checked/PhaseEnsemble.lean) | 18 | Finite geometric sums, inverse covariance, digit encoding and block estimates. | [Report](PhaseEnsemble.md) |
+| [PascalResponse](Checked/PascalResponse.lean) | 17 | Low-row lift arithmetic, centred counts, characters and physical correction bounds. | [Report](PascalResponse.md) |
+| [HurwitzResponse](Checked/HurwitzResponse.lean) | 17 | Mixture terms, positive rectangle difference, prefix orders and truncation. | [Report](HurwitzResponse.md) |
+| [MuhammadResponse](Checked/MuhammadResponse.lean) | 18 | Row decomposition, pole factors, coefficient comparisons and degree compensation. | [Report](MuhammadResponse.md) |
+| [OccupationFlux](Checked/OccupationFlux.lean) | 16 | Incoming and outgoing sums, marginal recurrence, clipped indicators and entropy terms. | [Report](OccupationFlux.md) |
+| [BandPressure](Checked/BandPressure.lean) | 15 | Finite cuts, integer floors, row implication, steering budget and geometric tails. | [Report](BandPressure.md) |
+
+The [integer pressure computation](../Certificates/ch11_pressure.py) checks (60) over the complete finite table. Lean checks the local rational implication and the arithmetic bounds independently. The growth proof on the infinite tree and the analytic arguments are in the manuscript. [Session 012](../Sessions/012.md) lists the separate checks.

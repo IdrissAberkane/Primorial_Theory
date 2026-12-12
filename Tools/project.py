@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',26),('CH10',31)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',26),('CH10',31),('CH11',32)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -224,7 +224,15 @@ def main():
                        'Tools/ch10_baker.py','Tools/ch10_capacity.py',
                        'Tools/ch10_census.py','Tools/ch10_first.py',
                        'Tools/ch10_mix.py','Tools/ch10_occupancy.py',
-                       'Tools/ch10_refine.py','Tools/ch10_schedule.py'):
+                       'Tools/ch10_refine.py','Tools/ch10_schedule.py',
+                       'Certificates/ch11_gibbs.py','Certificates/ch11_exchange.py',
+                       'Certificates/ch11_mean.py','Certificates/ch11_pascal.py',
+                       'Certificates/ch11_physical.py','Certificates/ch11_muhammad.py',
+                       'Certificates/ch11_flux.py','Certificates/ch11_pressure.py',
+                       'Tools/ch11_gibbs.py','Tools/ch11_exchange.py',
+                       'Tools/ch11_mean.py','Tools/ch11_pascal.py',
+                       'Tools/ch11_physical.py','Tools/ch11_muhammad.py',
+                       'Tools/ch11_flux.py','Tools/ch11_pressure.py'):
             subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
 if __name__=='__main__':
     main()

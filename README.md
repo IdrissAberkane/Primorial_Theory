@@ -32,6 +32,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 10 · The first and second principles](Chapters/CH10.md) opens Book IV. It gives the capacity of a CRT product, the cost of refining an observation and a converse characterizing exact entropy production. The signed launch matrices admit an explicit limiting count distribution. Equations (56) and (59) identify when horizontal sampling and vertical averaging give Haar convergence on a growing wheel. [Session 011](Sessions/011.md) records 31 proofs, sixteen figures and eight Lean units.
 
+[Chapter 11 · Pascal and Muhammad as thermodynamic transformations](Chapters/CH11.md) derives the equations of state and the physical occupation law. From 1, every sufficiently high binary band contains at least a constant times its lower endpoint to the power $0.900720987\ldots$ in each fixed ternary residue class, even with final letter A. The proof uses a finite inequality on seventeen trits. [Session 012](Sessions/012.md) records 32 proofs, sixteen figures and eight Lean units.
+
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
 | Book | Subject | Chapter files |
@@ -55,10 +57,12 @@ Each of the 24 chapter files contains the assignment approved in the [conversati
 
 ## Local checks
 
-Run these commands from this directory. The standard checks need Python 3.10 or later and its standard library. The full check also uses the installed Lean 4.36.0 toolchain.
+Run these commands from this directory. The standard checks need Python 3.10 or later and its standard library. The full check also uses the installed Lean 4.36.0 toolchain. The Chapter 11 pressure certificate uses about 1.3 GB of memory. It runs faster with NumPy and falls back to standard Python integer arrays when NumPy is absent.
 
 ```sh
 python3 -B Tools/project.py check
+python3 -B Tools/project.py trace CH11.THM001
+python3 -B Tools/project.py trace CH11.THM008
 python3 -B Tools/project.py trace CH10.THM003
 python3 -B Tools/project.py trace CH10.THM008
 python3 -B Tools/project.py trace CH09.THM008

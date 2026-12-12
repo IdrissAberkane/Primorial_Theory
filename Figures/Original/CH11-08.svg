@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt11-8-title pt11-8-desc">
+<title id="pt11-8-title">One more power of cancellation</title>
+<desc id="pt11-8-desc">At each n, total variation is calculated by rational summation on the full phase box, with the geometric tails included. The AC error is asymptotic to twice the cube of 1 minus z. AA has fourth power and coefficient five.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 11      ·      FIG. 11.8</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One more power of cancellation</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The two patterns start from 1 after the compulsory V. Both allow a terminal wait. The weight per V is z = 1 − 2⁻ⁿ.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="160" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0.7">TOTAL VARIATION    /    LOG SCALE</text>
+<line x1="615" y1="148" x2="615" y2="481" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="81" y1="202.0" x2="549" y2="202.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="207.0" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1</text>
+<line x1="81" y1="245.2" x2="549" y2="245.2" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="250.2" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2⁻⁸</text>
+<line x1="81" y1="288.4" x2="549" y2="288.4" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="293.4" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2⁻¹⁶</text>
+<line x1="81" y1="331.6" x2="549" y2="331.6" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="336.6" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2⁻²⁴</text>
+<line x1="81" y1="374.8" x2="549" y2="374.8" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="379.8" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2⁻³²</text>
+<line x1="81" y1="418.0" x2="549" y2="418.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="423.0" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2⁻⁴⁰</text>
+<text x="81" y="445" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="133" y="445" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="185" y="445" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="237" y="445" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="289" y="445" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<text x="341" y="445" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<text x="393" y="445" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">7</text>
+<text x="445" y="445" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">8</text>
+<text x="497" y="445" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">9</text>
+<text x="549" y="445" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<line x1="81" y1="215.841" x2="133" y2="230.802" stroke="#006E66" stroke-width="2.5"/>
+<line x1="133" y1="230.802" x2="185" y2="246.988" stroke="#006E66" stroke-width="2.5"/>
+<line x1="185" y1="246.988" x2="237" y2="261.999" stroke="#006E66" stroke-width="2.5"/>
+<line x1="237" y1="261.999" x2="289" y2="277.746" stroke="#006E66" stroke-width="2.5"/>
+<line x1="289" y1="277.746" x2="341" y2="293.836" stroke="#006E66" stroke-width="2.5"/>
+<line x1="341" y1="293.836" x2="393" y2="310.009" stroke="#006E66" stroke-width="2.5"/>
+<line x1="393" y1="310.009" x2="445" y2="326.202" stroke="#006E66" stroke-width="2.5"/>
+<line x1="445" y1="326.202" x2="497" y2="342.401" stroke="#006E66" stroke-width="2.5"/>
+<line x1="497" y1="342.401" x2="549" y2="358.6" stroke="#006E66" stroke-width="2.5"/>
+<circle cx="81" cy="215.841" r="4" fill="#006E66"/>
+<circle cx="133" cy="230.802" r="4" fill="#006E66"/>
+<circle cx="185" cy="246.988" r="4" fill="#006E66"/>
+<circle cx="237" cy="261.999" r="4" fill="#006E66"/>
+<circle cx="289" cy="277.746" r="4" fill="#006E66"/>
+<circle cx="341" cy="293.836" r="4" fill="#006E66"/>
+<circle cx="393" cy="310.009" r="4" fill="#006E66"/>
+<circle cx="445" cy="326.202" r="4" fill="#006E66"/>
+<circle cx="497" cy="342.401" r="4" fill="#006E66"/>
+<circle cx="549" cy="358.6" r="4" fill="#006E66"/>
+<text x="561" y="364.6" font-size="17" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">AC</text>
+<line x1="81" y1="219.291" x2="133" y2="235.721" stroke="#215EA6" stroke-width="2.5"/>
+<line x1="133" y1="235.721" x2="185" y2="254.999" stroke="#215EA6" stroke-width="2.5"/>
+<line x1="185" y1="254.999" x2="237" y2="275.885" stroke="#215EA6" stroke-width="2.5"/>
+<line x1="237" y1="275.885" x2="289" y2="297.372" stroke="#215EA6" stroke-width="2.5"/>
+<line x1="289" y1="297.372" x2="341" y2="318.991" stroke="#215EA6" stroke-width="2.5"/>
+<line x1="341" y1="318.991" x2="393" y2="340.619" stroke="#215EA6" stroke-width="2.5"/>
+<line x1="393" y1="340.619" x2="445" y2="362.239" stroke="#215EA6" stroke-width="2.5"/>
+<line x1="445" y1="362.239" x2="497" y2="383.85" stroke="#215EA6" stroke-width="2.5"/>
+<line x1="497" y1="383.85" x2="549" y2="405.456" stroke="#215EA6" stroke-width="2.5"/>
+<circle cx="81" cy="219.291" r="4" fill="#215EA6"/>
+<circle cx="133" cy="235.721" r="4" fill="#215EA6"/>
+<circle cx="185" cy="254.999" r="4" fill="#215EA6"/>
+<circle cx="237" cy="275.885" r="4" fill="#215EA6"/>
+<circle cx="289" cy="297.372" r="4" fill="#215EA6"/>
+<circle cx="341" cy="318.991" r="4" fill="#215EA6"/>
+<circle cx="393" cy="340.619" r="4" fill="#215EA6"/>
+<circle cx="445" cy="362.239" r="4" fill="#215EA6"/>
+<circle cx="497" cy="383.85" r="4" fill="#215EA6"/>
+<circle cx="549" cy="405.456" r="4" fill="#215EA6"/>
+<text x="561" y="411.456" font-size="17" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">AA</text>
+<text x="310" y="476" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">n    /    each step halves 1 − z</text>
+<text x="640" y="160" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0.6">ERROR DIVIDED BY ITS POWER</text>
+<text x="662" y="199" font-size="15" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">n</text>
+<text x="767" y="199" font-size="15" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">AC   /   (1 − z)³</text>
+<text x="906" y="199" font-size="15" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AA   /   (1 − z)⁴</text>
+<line x1="640" y1="210" x2="960" y2="210" stroke="#CCD9DB" stroke-width="1"/>
+<text x="662" y="240" font-size="17" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="767" y="240" font-size="18" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">1.5871</text>
+<text x="906" y="240" font-size="18" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">3.3763</text>
+<text x="662" y="279" font-size="17" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="767" y="279" font-size="18" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">1.8521</text>
+<text x="906" y="279" font-size="18" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">4.9849</text>
+<text x="662" y="318" font-size="17" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<text x="767" y="318" font-size="18" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">1.9908</text>
+<text x="906" y="318" font-size="18" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">5.0458</text>
+<text x="662" y="357" font-size="17" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">8</text>
+<text x="767" y="357" font-size="18" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">1.9994</text>
+<text x="906" y="357" font-size="18" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">5.0146</text>
+<text x="662" y="396" font-size="17" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<text x="767" y="396" font-size="18" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">2.0000</text>
+<text x="906" y="396" font-size="18" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">5.0038</text>
+<rect x="635" y="417" width="327" height="50" rx="5" fill="#DBF0E9"/>
+<text x="666" y="449" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">Limit</text>
+<text x="767" y="449" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="906" y="449" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The AA representatives already cover all three residues equally. This changes the error from cubic to quartic.</text>
+</g>
+</svg>

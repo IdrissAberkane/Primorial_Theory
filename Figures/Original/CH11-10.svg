@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt11-10-title pt11-10-desc">
+<title id="pt11-10-title">The first correction survives a long wait</title>
+<desc id="pt11-10-desc">At seven increasing values of N the first shortfall approaches 0.075307. The second shortfall times N and the covariance both approach 0.031548.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 11      ·      FIG. 11.10</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The first correction survives a long wait</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Set both geometric ratios to 1 − 1/N. The shortfall is N − 1 minus the physical mean lift count at s = 9/8.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">MEAN SHORTFALL AND COVARIANCE</text>
+<text x="544" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">TWO ROUTES TO THE SAME LIMIT</text>
+<text x="87" y="204" font-size="15" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">Ratio</text>
+<text x="87" y="225" font-size="15" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">index N</text>
+<text x="211" y="204" font-size="15" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">First</text>
+<text x="211" y="225" font-size="15" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">shortfall</text>
+<text x="347" y="204" font-size="15" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">Second</text>
+<text x="347" y="225" font-size="15" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">times N</text>
+<text x="490" y="204" font-size="15" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">Covariance</text>
+<text x="490" y="225" font-size="15" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">of lifts</text>
+<line x1="40" y1="236" x2="493" y2="236" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="516" y1="150" x2="516" y2="481" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="600" y1="427.0" x2="948" y2="427.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="586" y="432.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.00</text>
+<line x1="600" y1="367.0" x2="948" y2="367.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="586" y="372.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.01</text>
+<line x1="600" y1="307.0" x2="948" y2="307.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="586" y="312.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.02</text>
+<line x1="600" y1="247.0" x2="948" y2="247.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="586" y="252.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.03</text>
+<text x="87" y="260" font-size="16" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">2</text>
+<text x="211" y="260" font-size="16" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">0.043501</text>
+<text x="347" y="260" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">0.014857</text>
+<text x="490" y="260" font-size="16" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">0.007105</text>
+<text x="600" y="450" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="87" y="285" font-size="16" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">4</text>
+<text x="211" y="285" font-size="16" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">0.061102</text>
+<text x="347" y="285" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">0.023001</text>
+<text x="490" y="285" font-size="16" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">0.016899</text>
+<text x="658" y="450" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="87" y="310" font-size="16" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">8</text>
+<text x="211" y="310" font-size="16" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">0.068657</text>
+<text x="347" y="310" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">0.027229</text>
+<text x="490" y="310" font-size="16" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">0.023591</text>
+<text x="716" y="450" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">8</text>
+<text x="87" y="335" font-size="16" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">16</text>
+<text x="211" y="335" font-size="16" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">0.072099</text>
+<text x="347" y="335" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">0.029377</text>
+<text x="490" y="335" font-size="16" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">0.027409</text>
+<text x="774" y="450" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">16</text>
+<text x="87" y="360" font-size="16" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">32</text>
+<text x="211" y="360" font-size="16" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">0.073732</text>
+<text x="347" y="360" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">0.030460</text>
+<text x="490" y="360" font-size="16" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">0.029438</text>
+<text x="832" y="450" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">32</text>
+<text x="87" y="385" font-size="16" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">64</text>
+<text x="211" y="385" font-size="16" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">0.074527</text>
+<text x="347" y="385" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">0.031003</text>
+<text x="490" y="385" font-size="16" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">0.030483</text>
+<text x="890" y="450" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">64</text>
+<text x="87" y="410" font-size="16" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">128</text>
+<text x="211" y="410" font-size="16" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">0.074919</text>
+<text x="347" y="410" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">0.031276</text>
+<text x="490" y="410" font-size="16" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">0.031013</text>
+<text x="948" y="450" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">128</text>
+<line x1="40" y1="425" x2="493" y2="425" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="37" y="433" width="460" height="37" rx="4" fill="#FCE5D5"/>
+<text x="83" y="458" font-size="16" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">Limit</text>
+<text x="211" y="458" font-size="16" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.075307</text>
+<text x="347" y="458" font-size="16" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">0.031548</text>
+<text x="490" y="458" font-size="16" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">0.031548</text>
+<circle cx="550" cy="200" r="4" fill="#215EA6"/>
+<text x="563" y="205" font-size="16" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">Second times N</text>
+<circle cx="600" cy="337.856" r="4" fill="#215EA6"/>
+<line x1="600" y1="337.856" x2="658" y2="288.994" stroke="#215EA6" stroke-width="2"/>
+<circle cx="658" cy="288.994" r="4" fill="#215EA6"/>
+<line x1="658" y1="288.994" x2="716" y2="263.629" stroke="#215EA6" stroke-width="2"/>
+<circle cx="716" cy="263.629" r="4" fill="#215EA6"/>
+<line x1="716" y1="263.629" x2="774" y2="250.736" stroke="#215EA6" stroke-width="2"/>
+<circle cx="774" cy="250.736" r="4" fill="#215EA6"/>
+<line x1="774" y1="250.736" x2="832" y2="244.239" stroke="#215EA6" stroke-width="2"/>
+<circle cx="832" cy="244.239" r="4" fill="#215EA6"/>
+<line x1="832" y1="244.239" x2="890" y2="240.979" stroke="#215EA6" stroke-width="2"/>
+<circle cx="890" cy="240.979" r="4" fill="#215EA6"/>
+<line x1="890" y1="240.979" x2="948" y2="239.346" stroke="#215EA6" stroke-width="2"/>
+<circle cx="948" cy="239.346" r="4" fill="#215EA6"/>
+<circle cx="784" cy="200" r="4" fill="#A74024"/>
+<text x="797" y="205" font-size="16" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">Covariance</text>
+<circle cx="600" cy="384.367" r="4" fill="#A74024"/>
+<line x1="600" y1="384.367" x2="658" y2="325.604" stroke="#A74024" stroke-width="2"/>
+<circle cx="658" cy="325.604" r="4" fill="#A74024"/>
+<line x1="658" y1="325.604" x2="716" y2="285.452" stroke="#A74024" stroke-width="2"/>
+<circle cx="716" cy="285.452" r="4" fill="#A74024"/>
+<line x1="716" y1="285.452" x2="774" y2="262.546" stroke="#A74024" stroke-width="2"/>
+<circle cx="774" cy="262.546" r="4" fill="#A74024"/>
+<line x1="774" y1="262.546" x2="832" y2="250.372" stroke="#A74024" stroke-width="2"/>
+<circle cx="832" cy="250.372" r="4" fill="#A74024"/>
+<line x1="832" y1="250.372" x2="890" y2="244.102" stroke="#A74024" stroke-width="2"/>
+<circle cx="890" cy="244.102" r="4" fill="#A74024"/>
+<line x1="890" y1="244.102" x2="948" y2="240.922" stroke="#A74024" stroke-width="2"/>
+<circle cx="948" cy="240.922" r="4" fill="#A74024"/>
+<line x1="600" y1="237.711" x2="948" y2="237.711" stroke="#102D47" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="774" y="478" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Ratio index N</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The covariance has a positive limit. The correlation tends to zero because both variances diverge.</text>
+</g>
+</svg>

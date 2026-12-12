@@ -6147,5 +6147,961 @@
     ],
     "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.THM013",
     "supersedes": null
+  },
+  {
+    "id": "CH11.LEM001",
+    "title": "The legal address ensemble",
+    "hypotheses": "Any fixed nonempty legal address family. Positive finite sum for probabilities.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.05",
+      "ARC.S10.06",
+      "PFM.L01",
+      "PFM.L02",
+      "PFM.L07",
+      "ISO.R03",
+      "ISO.R04",
+      "ISO.R17",
+      "GEN.P18",
+      "GEN.P30"
+    ],
+    "uses": [
+      "CH07.COR001",
+      "CH08.LEM001",
+      "CH08.THM001",
+      "CH08.THM002",
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/GibbsState.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_gibbs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.THM001",
+    "title": "The arithmodynamic equations of state",
+    "hypotheses": "Finite ensemble or interior of the finite domain. Fixed observation.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.05",
+      "ARC.S10.06",
+      "ARC.S11.05",
+      "PFM.L07",
+      "GEN.P18"
+    ],
+    "uses": [
+      "CH11.LEM001",
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/GibbsState.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_gibbs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.PROP001",
+    "title": "Which arithmetic means determine the fields?",
+    "hypotheses": "Finite family with strictly positive base weights as in (1).",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.05",
+      "ARC.S10.06",
+      "ARC.S11.05"
+    ],
+    "uses": [
+      "CH11.LEM001",
+      "CH11.THM001",
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/GibbsState.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_gibbs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.COR001",
+    "title": "The smallest budgets that separate the four fields",
+    "hypotheses": "Reduced root 1, nonnegative integer ceilings K and B, all endpoints.",
+    "status": "proved",
+    "sources": [
+      "GEN.P18",
+      "ISO.R04",
+      "PFM.L07",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH11.LEM001",
+      "CH11.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/GibbsState.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_gibbs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.LEM002",
+    "title": "The exact fixed-height section",
+    "hypotheses": "Fixed start above 1 after any compulsory V. Unrestricted terminal slots.",
+    "status": "proved",
+    "sources": [
+      "GEN.P18",
+      "PFM.L22",
+      "ISO.R05",
+      "ARC.S10.05",
+      "ARC.S08.02"
+    ],
+    "uses": [
+      "CH11.LEM001",
+      "CH11.THM001",
+      "CH08.COR001",
+      "CH10.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH11-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HeightExchange.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.THM002",
+    "title": "Strict entropy response of a compensated exchange",
+    "hypotheses": "One horizontal letter with total V fixed. Positive size tilt for strict loss.",
+    "status": "proved",
+    "sources": [
+      "DIA.L25",
+      "DIA.L28",
+      "DIA.L29",
+      "ARC.S10.05"
+    ],
+    "uses": [
+      "CH11.LEM002",
+      "CH11.THM001",
+      "CH06.COR001",
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HeightExchange.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.PROP002",
+    "title": "The leading cost of an incomplete lap",
+    "hypotheses": "Fixed start, letter, exponent and output modulus. Fixed remainder of the timing count.",
+    "status": "proved",
+    "sources": [
+      "DIA.L28",
+      "DIA.L29",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH11.THM002",
+      "CH06.LEM003",
+      "CH10.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HeightExchange.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.COR002",
+    "title": "The exponent that concentrates a timing packet",
+    "hypotheses": "Fixed start and letter, growing timing family and nonnegative varying size exponent.",
+    "status": "proved",
+    "sources": [
+      "DIA.L25",
+      "DIA.L28",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH11.THM002",
+      "CH11.PROP002",
+      "CH11.THM001",
+      "CH10.LEM001",
+      "CH10.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HeightExchange.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.LEM003",
+    "title": "A distribution on words with three activities",
+    "hypotheses": "Uniform starting trits, unpruned multiplier weight, normalization after averaging.",
+    "status": "proved",
+    "sources": [
+      "DIA.L26",
+      "DIA.L27",
+      "ISO.R03",
+      "PFM.L08",
+      "PFM.L10",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH11.LEM001",
+      "CH08.LEM002",
+      "CH08.THM004"
+    ],
+    "figures": [
+      "Figures/Original/CH11-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseEnsemble.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_mean.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.THM003",
+    "title": "Inverting the equations of state and fixing either budget",
+    "hypotheses": "Positive activities and the indicated normalizability condition in each section.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.05",
+      "ARC.S10.06",
+      "PFM.L08",
+      "PFM.L09",
+      "PFM.L10"
+    ],
+    "uses": [
+      "CH11.LEM003",
+      "CH11.THM001",
+      "CH08.THM004"
+    ],
+    "figures": [
+      "Figures/Original/CH11-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseEnsemble.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_mean.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.PROP003",
+    "title": "Which starting trits are seen by a weighted word?",
+    "hypotheses": "Independent uniform input trits before weighting, exact X depth, positive exponent and zero count prices.",
+    "status": "proved",
+    "sources": [
+      "DIA.L26",
+      "DIA.L27",
+      "PFM.L08",
+      "PFM.L10",
+      "ISO.R03"
+    ],
+    "uses": [
+      "CH11.THM003",
+      "CH08.THM004",
+      "CH10.LEM001",
+      "CH10.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseEnsemble.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_mean.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.COR003",
+    "title": "A Haar input and a mass-selected input can have disjoint typical sets",
+    "hypotheses": "Almost every ternary input for the multiplier estimates. Fixed exponent for singularity.",
+    "status": "proved",
+    "sources": [
+      "DIA.L27",
+      "PFM.L09",
+      "PFM.L10",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH11.PROP003",
+      "CH11.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH11-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseEnsemble.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_mean.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.LEM004",
+    "title": "The exact vertical susceptibility of a pattern",
+    "hypotheses": "One prescribed nonempty pattern, with or without a terminal wait, positive V price.",
+    "status": "proved",
+    "sources": [
+      "ISO.R03",
+      "ISO.R05",
+      "ISO.R23",
+      "GEN.P25",
+      "PFM.L07",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH11.LEM001",
+      "CH11.THM001",
+      "CH08.LEM004",
+      "CH08.COR001",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PascalResponse.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_pascal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.THM004",
+    "title": "Every free wait suppresses phase error",
+    "hypotheses": "Same pattern. Fixed positive ternary precision.",
+    "status": "proved",
+    "sources": [
+      "GEN.P25",
+      "GEN.P26",
+      "GEN.P27",
+      "ISO.R23",
+      "ISO.R24",
+      "ISO.R25"
+    ],
+    "uses": [
+      "CH11.LEM004",
+      "CH07.LEM002",
+      "CH08.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH11-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PascalResponse.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_pascal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.PROP004",
+    "title": "The leading trit response and its cancellation",
+    "hypotheses": "First output trit on one pattern. Price tends to zero from above.",
+    "status": "proved",
+    "sources": [
+      "GEN.P18",
+      "ISO.R03",
+      "ISO.R04",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH11.LEM004",
+      "CH11.THM004",
+      "CH11.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PascalResponse.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_pascal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.COR004",
+    "title": "The leading phase response survives physical weighting",
+    "hypotheses": "Fixed pattern under physical size tilt tending to zero. No extra vertical price.",
+    "status": "proved",
+    "sources": [
+      "DIA.L25",
+      "GEN.P26",
+      "ISO.R24",
+      "PFM.L07"
+    ],
+    "uses": [
+      "CH11.LEM004",
+      "CH11.THM004",
+      "CH11.PROP004",
+      "CH08.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH11-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PascalResponse.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_pascal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.LEM005",
+    "title": "A physical cell is a mixture of geometric waits",
+    "hypotheses": "One legal phase cell with every nonnegative lift, positive size exponent.",
+    "status": "proved",
+    "sources": [
+      "DIA.L25",
+      "DIA.L28",
+      "GEN.P18",
+      "VX.L07",
+      "VX.T01",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH08.LEM006",
+      "CH11.LEM001",
+      "CH11.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HurwitzResponse.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_physical.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.THM005",
+    "title": "Increasing the price of one internal wait shortens every internal wait",
+    "hypotheses": "Same complete cell. Internal waits, positive exponent and ratios strictly between zero and one.",
+    "status": "proved",
+    "sources": [
+      "DIA.L25",
+      "VX.T01",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH11.LEM005",
+      "CH11.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HurwitzResponse.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_physical.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.PROP005",
+    "title": "Successive orders of the affine response",
+    "hypotheses": "Fixed cell and size exponent. All internal geometric ratios approach one from below.",
+    "status": "proved",
+    "sources": [
+      "GEN.P18",
+      "VX.L07",
+      "VX.T01",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH11.LEM005",
+      "CH11.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH11-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HurwitzResponse.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_physical.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.COR005",
+    "title": "Certified error for the infinite physical mixture",
+    "hypotheses": "Truncation by total degree. Raw moments of order at most two.",
+    "status": "proved",
+    "sources": [
+      "VX.T01",
+      "DIA.L25"
+    ],
+    "uses": [
+      "CH11.LEM005",
+      "CH11.PROP005"
+    ],
+    "figures": [
+      "Figures/Original/CH11-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HurwitzResponse.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_physical.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.LEM006",
+    "title": "An exact increment at the next V",
+    "hypotheses": "Exact V rows of the reduced tree. Positive horizontal activity and no C price.",
+    "status": "proved",
+    "sources": [
+      "PFM.L02",
+      "PFM.L07",
+      "PFM.L08",
+      "ISO.R05",
+      "GEN.P30",
+      "ARC.S11.02"
+    ],
+    "uses": [
+      "CH11.LEM001",
+      "CH11.THM001",
+      "CH07.COR001",
+      "CH08.THM002",
+      "CH08.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MuhammadResponse.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_muhammad.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.THM006",
+    "title": "The first infinite row would have a simple pole",
+    "hypotheses": "Equal-count generating series by X depth. Conditional on a first infinite row for the pole formula.",
+    "status": "proved",
+    "sources": [
+      "PFM.L02",
+      "PFM.L07",
+      "PFM.L09",
+      "ISO.R17"
+    ],
+    "uses": [
+      "CH11.LEM006",
+      "CH09.THM007",
+      "CH09.THM010",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MuhammadResponse.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_muhammad.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.PROP006",
+    "title": "Horizontal depth increases in stochastic order through thirteen Vs",
+    "hypotheses": "Reduced rows through V count thirteen. Positive horizontal activity, zero size and C prices.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L02",
+      "ARC.S10.05",
+      "ARC.S11.02"
+    ],
+    "uses": [
+      "CH11.LEM006",
+      "CH09.THM007"
+    ],
+    "figures": [
+      "Figures/Original/CH11-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MuhammadResponse.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_muhammad.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.COR006",
+    "title": "Reversal of the weighted response at seven Vs",
+    "hypotheses": "Same thirteen-row ceiling, exponent nine eighths and zero C price.",
+    "status": "proved",
+    "sources": [
+      "PFM.L07",
+      "DIA.L25",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH11.LEM006",
+      "CH11.PROP006",
+      "CH11.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MuhammadResponse.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_muhammad.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.LEM007",
+    "title": "Incoming mass on the entire reached set",
+    "hypotheses": "Reduced closure of 1, finite normalizer.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L07",
+      "GEN.P18",
+      "GEN.P30",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH07.COR001",
+      "CH11.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OccupationFlux.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_flux.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.THM007",
+    "title": "Exact response of the two occupation cuts",
+    "hypotheses": "Same probability space, integrable tests.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L02",
+      "ISO.R03",
+      "GEN.P30",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH11.LEM007"
+    ],
+    "figures": [
+      "Figures/Original/CH11-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OccupationFlux.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_flux.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.PROP007",
+    "title": "Tail fluxes without a moment assumption",
+    "hypotheses": "Physical exponent above one, zero count prices, root assigned to itself.",
+    "status": "proved",
+    "sources": [
+      "ISO.R04",
+      "PFM.L07",
+      "GEN.P30",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH11.LEM007",
+      "CH11.THM007"
+    ],
+    "figures": [
+      "Figures/Original/CH11-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OccupationFlux.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_flux.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.COR007",
+    "title": "Entropy lost on passing to the parent",
+    "hypotheses": "Same physical law and its deterministic parent observation.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.02",
+      "ARC.S10.06",
+      "PFM.L01",
+      "PFM.L07",
+      "GEN.P18"
+    ],
+    "uses": [
+      "CH10.LEM001",
+      "CH11.LEM007",
+      "CH11.PROP007"
+    ],
+    "figures": [
+      "Figures/Original/CH11-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OccupationFlux.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_flux.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.LEM008",
+    "title": "A first crossing converts growth into distinct integers",
+    "hypotheses": "Tree below 5, bounded positive test, local growth at least one, first crossing above the start.",
+    "status": "proved",
+    "sources": [
+      "GEN.P18",
+      "GEN.P30",
+      "PFM.L01",
+      "PFM.L02"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH07.COR001",
+      "CH11.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BandPressure.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_pressure.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.THM008",
+    "title": "A certified physical growth exponent above nine tenths",
+    "hypotheses": "Reduced positive closure of 1. Exact integer table on seventeen trits.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L07",
+      "GEN.P18",
+      "ISO.R03",
+      "ISO.R04"
+    ],
+    "uses": [
+      "CH11.LEM008",
+      "CH07.COR001",
+      "CH11.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BandPressure.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_pressure.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.PROP008",
+    "title": "Every sufficiently high binary band contains fresh launches in each phase",
+    "hypotheses": "Each prescribed ternary phase. Height threshold depends explicitly on the modulus.",
+    "status": "proved",
+    "sources": [
+      "GEN.P25",
+      "GEN.P26",
+      "GEN.P27",
+      "ISO.R23",
+      "ISO.R24",
+      "ISO.R25",
+      "PFM.L22"
+    ],
+    "uses": [
+      "CH11.THM008",
+      "CH11.LEM008",
+      "CH07.LEM002",
+      "CH07.COR001",
+      "CH11.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH11-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BandPressure.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_pressure.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.COR008",
+    "title": "One physical abscissa for the tree and every prescribed A phase",
+    "hypotheses": "Physical partition without count prices. Fixed modulus and residue.",
+    "status": "proved",
+    "sources": [
+      "DIA.L25",
+      "PFM.L07",
+      "GEN.P18",
+      "ISO.R04",
+      "VX.T01"
+    ],
+    "uses": [
+      "CH11.THM008",
+      "CH11.PROP008",
+      "CH07.COR001",
+      "CH08.THM013",
+      "CH11.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH11-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BandPressure.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_pressure.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR008",
+    "supersedes": null
   }
 ]

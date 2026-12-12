@@ -217,3 +217,26 @@ The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourie
 |---|---|---|
 | [8.15](Original/CH08-15.svg) | [Launch counts](../Certificates/ch08_launches.py) | All pure lengths in eighteen high bands and exact two-action counts at intervals of 54 bits. |
 | [8.16](Original/CH08-16.svg) | [Launch counts](../Certificates/ch08_launches.py) | The VC and VCA choices transfer the class 3 modulo nine to births exactly two bits higher. |
+
+## Chapter 11 · Pascal and Muhammad as thermodynamic transformations
+
+The [sixteen plates](../Chapters/CH11.md) share [type and colour settings](../Tools/ch11_plate.py). Run each generator without options to compare with the stored plates or use `--write` to reproduce them.
+
+| Figure | Generator | Content |
+|---|---|---|
+| [11.1](Original/CH11-01.svg) | [Gibbs](../Tools/ch11_gibbs.py) | The reduced box with two X and two V steps. |
+| [11.2](Original/CH11-02.svg) | [Gibbs](../Tools/ch11_gibbs.py) | The smallest budgets that identify all four prices. |
+| [11.3](Original/CH11-03.svg) | [Exchange](../Tools/ch11_exchange.py) | Compensated heights and a complete phase permutation. |
+| [11.4](Original/CH11-04.svg) | [Exchange](../Tools/ch11_exchange.py) | Concentration near the first available wait. |
+| [11.5](Original/CH11-05.svg) | [Mean](../Tools/ch11_mean.py) | The two directions in the phase-averaged law. |
+| [11.6](Original/CH11-06.svg) | [Mean](../Tools/ch11_mean.py) | Entropy of the digits selecting the starting phase. |
+| [11.7](Original/CH11-07.svg) | [Pascal](../Tools/ch11_pascal.py) | How each independent waiting slot suppresses phase error. |
+| [11.8](Original/CH11-08.svg) | [Pascal](../Tools/ch11_pascal.py) | A cubic response for AC and quartic cancellation for AA. |
+| [11.9](Original/CH11-09.svg) | [Physical](../Tools/ch11_physical.py) | The strict physical rectangle comparison. |
+| [11.10](Original/CH11-10.svg) | [Physical](../Tools/ch11_physical.py) | Successive boundary orders and a residual covariance. |
+| [11.11](Original/CH11-11.svg) | [Muhammad](../Tools/ch11_muhammad.py) | Exact fixed-V rows and horizontal tails. |
+| [11.12](Original/CH11-12.svg) | [Muhammad](../Tools/ch11_muhammad.py) | Two sign changes in the six-to-seven V response. |
+| [11.13](Original/CH11-13.svg) | [Flux](../Tools/ch11_flux.py) | Outgoing mass at three reached integers. |
+| [11.14](Original/CH11-14.svg) | [Flux](../Tools/ch11_flux.py) | The two budget cuts and local parent entropy. |
+| [11.15](Original/CH11-15.svg) | [Pressure](../Tools/ch11_pressure.py) | The complete first-crossing cut at 128. |
+| [11.16](Original/CH11-16.svg) | [Pressure](../Tools/ch11_pressure.py) | Selecting all three phases in one height window. |

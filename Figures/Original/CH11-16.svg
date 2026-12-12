@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt11-16-title pt11-16-desc">
+<title id="pt11-16-title">One height window, three landing phases</title>
+<desc id="pt11-16-desc">The two grids for two and three horizontal moves interlace. The window from 0.25 inclusive to 1 exclusive selects a nominal excess of 0.493 bit. Three arrangements of the same moves reach the three residues modulo 3 with final coordinates strictly between H and twice H.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 11      ·      FIG. 11.16</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One height window, three landing phases</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">From x = 101 the target is H = 2⁶⁷. The grid shows nominal gain minus the required gain, in bits.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="161" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">EXCESS GAIN</text>
+<text x="546.25" y="161" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">[¼, 1) BIT</text>
+<rect x="455.5" y="172" width="181.5" height="127" rx="3" fill="#DBF0E9"/>
+<line x1="455.5" y1="172" x2="455.5" y2="299" stroke="#006E66" stroke-width="1.7"/>
+<line x1="637" y1="172" x2="637" y2="299" stroke="#006E66" stroke-width="1.7" stroke-dasharray="4 4"/>
+<line x1="153" y1="172" x2="153" y2="299" stroke="#CCD9DB" stroke-width="1.2" stroke-dasharray="3 4"/>
+<text x="153" y="320" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">−1</text>
+<line x1="395" y1="172" x2="395" y2="299" stroke="#CCD9DB" stroke-width="1.2" stroke-dasharray="3 4"/>
+<text x="395" y="320" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="637" y="320" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="879" y1="172" x2="879" y2="299" stroke="#CCD9DB" stroke-width="1.2" stroke-dasharray="3 4"/>
+<text x="879" y="320" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="455.5" y="320" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">¼</text>
+<line x1="128" y1="291" x2="945" y2="291" stroke="#516779" stroke-width="1.2"/>
+<text x="41" y="200" font-size="18" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">k = 2</text>
+<line x1="128" y1="194" x2="945" y2="194" stroke="#215EA6" stroke-width="1.2"/>
+<line x1="171.877" y1="194" x2="171.877" y2="291" stroke="#215EA6" stroke-width="1.3" stroke-dasharray="4 4"/>
+<circle cx="171.877" cy="194" r="6.3" fill="#215EA6"/>
+<circle cx="171.877" cy="291" r="4.6" fill="#215EA6"/>
+<text x="171.877" y="183" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">−0.922</text>
+<line x1="413.877" y1="194" x2="413.877" y2="291" stroke="#215EA6" stroke-width="1.3" stroke-dasharray="4 4"/>
+<circle cx="413.877" cy="194" r="6.3" fill="#215EA6"/>
+<circle cx="413.877" cy="291" r="4.6" fill="#215EA6"/>
+<text x="413.877" y="183" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0.078</text>
+<line x1="655.877" y1="194" x2="655.877" y2="291" stroke="#215EA6" stroke-width="1.3" stroke-dasharray="4 4"/>
+<circle cx="655.877" cy="194" r="6.3" fill="#215EA6"/>
+<circle cx="655.877" cy="291" r="4.6" fill="#215EA6"/>
+<text x="655.877" y="183" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1.078</text>
+<line x1="897.877" y1="194" x2="897.877" y2="291" stroke="#215EA6" stroke-width="1.3" stroke-dasharray="4 4"/>
+<circle cx="897.877" cy="194" r="6.3" fill="#215EA6"/>
+<circle cx="897.877" cy="291" r="4.6" fill="#215EA6"/>
+<text x="897.877" y="183" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2.078</text>
+<text x="41" y="251" font-size="18" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">k = 3</text>
+<line x1="128" y1="245" x2="945" y2="245" stroke="#A74024" stroke-width="1.2"/>
+<line x1="272.316" y1="245" x2="272.316" y2="291" stroke="#A74024" stroke-width="1.3" stroke-dasharray="4 4"/>
+<circle cx="272.316" cy="245" r="6.3" fill="#A74024"/>
+<circle cx="272.316" cy="291" r="4.6" fill="#A74024"/>
+<text x="272.316" y="234" font-size="14" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−0.507</text>
+<line x1="514.316" y1="245" x2="514.316" y2="291" stroke="#A74024" stroke-width="1.3" stroke-dasharray="4 4"/>
+<circle cx="514.316" cy="245" r="6.3" fill="#A74024"/>
+<circle cx="514.316" cy="291" r="4.6" fill="#A74024"/>
+<text x="514.316" y="229" font-size="14" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0.493</text>
+<circle cx="514.316" cy="245" r="11" fill="#FCFCF8" stroke="#006E66" stroke-width="2.4"/>
+<circle cx="514.316" cy="245" r="6.3" fill="#A74024"/>
+<line x1="756.316" y1="245" x2="756.316" y2="291" stroke="#A74024" stroke-width="1.3" stroke-dasharray="4 4"/>
+<circle cx="756.316" cy="245" r="6.3" fill="#A74024"/>
+<circle cx="756.316" cy="291" r="4.6" fill="#A74024"/>
+<text x="756.316" y="234" font-size="14" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1.493</text>
+<line x1="40" y1="335" x2="960" y2="335" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="361" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0.7">THE SAME COUNTS  ·  k = 3,  v = 30,  c = 1</text>
+<text x="960" y="362" font-size="20" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">V² C Vᵇ A V⁽²⁸⁻ᵇ⁾ A</text>
+<rect x="40" y="380" width="298" height="100" rx="7" fill="#DBF0E9"/>
+<text x="55" y="405" font-size="16" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">b = 13</text>
+<text x="321" y="406" font-size="18" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">x mod 3 = 0</text>
+<text x="189" y="437" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Z / H = 1.407118056</text>
+<text x="189" y="462" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Final x = 69217991072718665955</text>
+<rect x="351" y="380" width="298" height="100" rx="7" fill="#E1ECFB"/>
+<text x="366" y="405" font-size="16" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">b = 22</text>
+<text x="632" y="406" font-size="18" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">x mod 3 = 1</text>
+<text x="500" y="437" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Z / H = 1.407118056</text>
+<text x="500" y="462" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Final x = 69217991072877738211</text>
+<rect x="662" y="380" width="298" height="100" rx="7" fill="#FCE5D5"/>
+<text x="677" y="405" font-size="16" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">b = 4</text>
+<text x="943" y="406" font-size="18" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">x mod 3 = 2</text>
+<text x="811" y="437" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Z / H = 1.407117208</text>
+<text x="811" y="462" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Final x = 69217949372881189091</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The largest gap is log₂(3/2), less than ¾ bit. Changing the waits selects the phase while staying in (H, 2H).</text>
+</g>
+</svg>
