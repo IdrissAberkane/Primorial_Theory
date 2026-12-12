@@ -2864,5 +2864,31 @@
     ],
     "review": "PROOF_AUDIT.md · Session 007.1 · 12 December 2026 · CH04.THM008",
     "supersedes": null
+  },
+  {
+    "id": "CH04.EX001",
+    "title": "Following the integer 485 on the 243-tick wheel",
+    "hypotheses": "Ordinary odd integer 485 and its five A outputs. V ticks from 1 modulo 243, with shortest signed displacements.",
+    "status": "proved",
+    "sources": [
+      "DIA.L03",
+      "DIA.L21"
+    ],
+    "uses": [
+      "CH04.PROP003",
+      "CH04.PROP005"
+    ],
+    "figures": [
+      "Figures/Original/CH04-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TickLabels.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_semicircle.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007.2 · 12 December 2026 · CH04.EX001",
+    "supersedes": null
   }
 ]

@@ -268,3 +268,9 @@ The proofs use finite arithmetic and character orthogonality, elementary trigono
 | CH04.THM008 | Proved. For the two prescribed launches, depths with a fixed positive empty arc have density zero with the bound (35). Interior positions suffice. This controls missing intervals and allows unequal masses. | The binomial tail uses $r\ge t$. Pairing by lag and shifting the averaging interval keep the real factor common even for C. The order and denominator checks give exact orthogonality. [ArcLifts](Lean/ArcLifts.md) checks integer subclaims. |
 
 **Scope of verification.** The [clock calculation](Certificates/ch04_semicircle.py) is independent of the correction formula. It counts exact roots for the period comparison. Finite tests support the written proofs of the uniform statements. The result does not cover an arbitrary choice of launch at each depth. Earlier results retain their stated scope. [Session 007.1](Sessions/007.1.md) records the inputs and checks.
+
+## Session 007.2 · 12 December 2026 · Tick labels
+
+**Reviewer.** Codex. **CH04.EX001 · proved.** The literal integer 121 has no A action. Tick 121 holds the residue of 485 on the wheel modulo 243. The new example tracks 485 itself. Figure 4.14 now labels tick numbers and residues separately. The original launch of CH04.PROP005 and the launch in CH04.THM008 are unchanged. The two A trajectories have different third outputs on this wheel, so later tick labels cannot be transferred from one to the other.
+
+**Verification.** [TickLabels](Lean/TickLabels.md) checks the five A steps, the lift and tick examples in Lean 4.36.0. [The certificate](Certificates/ch04_semicircle.py) independently verifies the two rows in Figure 4.14 and the signed turns in Figure 4.16. [Session 007.2](Sessions/007.2.md) records the clarification.

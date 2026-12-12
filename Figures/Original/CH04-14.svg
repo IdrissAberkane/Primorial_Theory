@@ -1,57 +1,81 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt4-14-title pt4-14-desc">
-<title id="pt4-14-title">Can the whole run fit in a semicircle?</title>
-<desc id="pt4-14-desc">The A positions on 243 ticks span 149 ticks. The C positions on 27 ticks span 15 ticks. Both exceed half a turn.</desc>
+<title id="pt4-14-title">Wheel positions and integer residues</title>
+<desc id="pt4-14-desc">The coloured arcs contain all tick positions. On 243 ticks, V tick 121 corresponds to residue 242. The first A output is at tick 202 and has residue 80. On 27 ticks, C starts at tick 0 with residue 1.</desc>
 <g font-family="Helvetica Neue, Arial, sans-serif">
 <rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
 <text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK II</text>
 <text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 04      ·      FIG. 4.14</text>
-<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Can the whole run fit in a semicircle?</text>
-<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The coloured arc is the shortest one containing every marked tick. The launch is shown in orange.</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Wheel positions and integer residues</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each column pairs a V tick with the residue of the integer reached. Orange marks the launch.</text>
 <line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
-<line x1="500" y1="156" x2="500" y2="473" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="500" y1="156" x2="500" y2="481" stroke="#CCD9DB" stroke-width="1"/>
 <text x="266" y="166" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">A⁵    /    243 ticks</text>
-<circle cx="266" cy="316" r="104" fill="#FCFCF8" stroke="#D6E0E2" stroke-width="7"/>
-<path d="M 367.919 295.299 A 104 104 0 1 1 175.269 265.169" stroke="#215EA6" stroke-width="8" fill="none"/>
-<circle cx="267.345" cy="419.991" r="10" fill="#FCFCF8"/>
-<circle cx="267.345" cy="419.991" r="7.5" fill="#A74024"/>
-<text x="267.655" y="449.989" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">121</text>
-<circle cx="175.269" cy="265.169" r="10" fill="#FCFCF8"/>
-<circle cx="175.269" cy="265.169" r="7.5" fill="#215EA6"/>
-<text x="154.331" y="259.438" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">202</text>
-<circle cx="163.822" cy="335.382" r="10" fill="#FCFCF8"/>
-<circle cx="163.822" cy="335.382" r="7.5" fill="#215EA6"/>
-<text x="140.242" y="345.855" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">175</text>
-<circle cx="183.389" cy="379.178" r="10" fill="#FCFCF8"/>
-<circle cx="183.389" cy="379.178" r="7.5" fill="#215EA6"/>
-<text x="164.325" y="399.757" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">157</text>
-<circle cx="339.776" cy="389.301" r="10" fill="#FCFCF8"/>
-<circle cx="339.776" cy="389.301" r="7.5" fill="#215EA6"/>
-<text x="356.802" y="412.217" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">91</text>
-<circle cx="367.919" cy="295.299" r="10" fill="#FCFCF8"/>
-<circle cx="367.919" cy="295.299" r="7.5" fill="#215EA6"/>
-<text x="391.439" y="296.521" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">53</text>
-<text x="266" y="317" font-size="32" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">61.3%</text>
-<text x="266" y="344" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">149 of 243 ticks</text>
-<text x="266" y="477" font-size="18" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">121  →  202  →  175  →  157  →  91  →  53</text>
+<circle cx="266" cy="286" r="84" fill="#FCFCF8" stroke="#D6E0E2" stroke-width="7"/>
+<path d="M 348.319 269.28 A 84 84 0 1 1 192.717 244.944" stroke="#215EA6" stroke-width="8" fill="none"/>
+<circle cx="267.086" cy="369.993" r="10" fill="#FCFCF8"/>
+<circle cx="267.086" cy="369.993" r="7.5" fill="#A74024"/>
+<text x="267.409" y="400.991" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">121</text>
+<circle cx="192.717" cy="244.944" r="10" fill="#FCFCF8"/>
+<circle cx="192.717" cy="244.944" r="7.5" fill="#215EA6"/>
+<text x="170.907" y="238.725" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">202</text>
+<circle cx="183.472" cy="301.655" r="10" fill="#FCFCF8"/>
+<circle cx="183.472" cy="301.655" r="7.5" fill="#215EA6"/>
+<text x="158.91" y="312.314" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">175</text>
+<circle cx="199.276" cy="337.028" r="10" fill="#FCFCF8"/>
+<circle cx="199.276" cy="337.028" r="7.5" fill="#215EA6"/>
+<text x="179.417" y="358.215" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">157</text>
+<circle cx="325.589" cy="345.205" r="10" fill="#FCFCF8"/>
+<circle cx="325.589" cy="345.205" r="7.5" fill="#215EA6"/>
+<text x="343.323" y="368.825" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">91</text>
+<circle cx="348.319" cy="269.28" r="10" fill="#FCFCF8"/>
+<circle cx="348.319" cy="269.28" r="7.5" fill="#215EA6"/>
+<text x="372.819" y="270.303" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">53</text>
+<text x="266" y="287" font-size="32" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">61.3%</text>
+<text x="266" y="314" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">149 of 243 ticks</text>
+<rect x="52" y="409" width="428" height="36" rx="5" fill="#E1ECFB"/>
+<text x="62" y="433" font-size="17" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">V tick</text>
+<text x="62" y="475" font-size="17" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">x mod 243</text>
+<text x="189.0" y="433" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">121</text>
+<text x="189.0" y="475" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">242</text>
+<text x="240.8" y="433" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">202</text>
+<text x="240.8" y="475" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">80</text>
+<text x="292.6" y="433" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">175</text>
+<text x="292.6" y="475" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">215</text>
+<text x="344.4" y="433" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">157</text>
+<text x="344.4" y="475" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">62</text>
+<text x="396.2" y="433" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">91</text>
+<text x="396.2" y="475" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">203</text>
+<text x="448.0" y="433" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">53</text>
+<text x="448.0" y="475" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">135</text>
 <text x="734" y="166" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">C³    /    27 ticks</text>
-<circle cx="734" cy="316" r="104" fill="#FCFCF8" stroke="#D6E0E2" stroke-width="7"/>
-<path d="M 631.58 297.941 A 104 104 0 1 1 824.067 368.0" stroke="#006E66" stroke-width="8" fill="none"/>
-<circle cx="734.0" cy="212.0" r="10" fill="#FCFCF8"/>
-<circle cx="734.0" cy="212.0" r="7.5" fill="#A74024"/>
-<text x="734.0" y="194.0" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
-<circle cx="824.067" cy="368.0" r="10" fill="#FCFCF8"/>
-<circle cx="824.067" cy="368.0" r="7.5" fill="#006E66"/>
-<text x="844.851" y="386.0" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
-<circle cx="631.58" cy="297.941" r="10" fill="#FCFCF8"/>
-<circle cx="631.58" cy="297.941" r="7.5" fill="#006E66"/>
-<text x="607.945" y="299.773" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">21</text>
-<circle cx="687.325" cy="223.062" r="10" fill="#FCFCF8"/>
-<circle cx="687.325" cy="223.062" r="7.5" fill="#006E66"/>
-<text x="676.554" y="207.615" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">25</text>
-<text x="734" y="317" font-size="32" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">55.6%</text>
-<text x="734" y="344" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">15 of 27 ticks</text>
-<text x="734" y="477" font-size="18" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">0  →  9  →  21  →  25</text>
+<circle cx="734" cy="286" r="84" fill="#FCFCF8" stroke="#D6E0E2" stroke-width="7"/>
+<path d="M 651.276 271.414 A 84 84 0 1 1 806.746 328.0" stroke="#006E66" stroke-width="8" fill="none"/>
+<circle cx="734.0" cy="202.0" r="10" fill="#FCFCF8"/>
+<circle cx="734.0" cy="202.0" r="7.5" fill="#A74024"/>
+<text x="734.0" y="183.0" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<circle cx="806.746" cy="328.0" r="10" fill="#FCFCF8"/>
+<circle cx="806.746" cy="328.0" r="7.5" fill="#006E66"/>
+<text x="828.397" y="346.5" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<circle cx="651.276" cy="271.414" r="10" fill="#FCFCF8"/>
+<circle cx="651.276" cy="271.414" r="7.5" fill="#006E66"/>
+<text x="626.656" y="273.072" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">21</text>
+<circle cx="696.301" cy="210.935" r="10" fill="#FCFCF8"/>
+<circle cx="696.301" cy="210.935" r="7.5" fill="#006E66"/>
+<text x="685.081" y="194.594" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">25</text>
+<text x="734" y="287" font-size="32" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">55.6%</text>
+<text x="734" y="314" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">15 of 27 ticks</text>
+<rect x="520" y="409" width="428" height="36" rx="5" fill="#DBF0E9"/>
+<text x="530" y="433" font-size="17" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">V tick</text>
+<text x="530" y="475" font-size="17" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">x mod 27</text>
+<text x="657.0" y="433" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="657.0" y="475" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="743.33" y="433" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<text x="743.33" y="475" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<text x="829.67" y="433" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">21</text>
+<text x="829.67" y="475" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">22</text>
+<text x="916.0" y="433" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">25</text>
+<text x="916.0" y="475" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">20</text>
 <line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
-<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The grey gap is the longest empty arc. Removing the launch changes neither minimum.</text>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The percentages measure the shortest arcs containing the V ticks. Each action uses the actual integer.</text>
 </g>
 </svg>

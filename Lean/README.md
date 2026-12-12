@@ -148,3 +148,7 @@ The [session record](../Sessions/007.md) lists complementary calculations. The i
 ## Chapter 4 covering arcs · 12 December 2026
 
 [Semicircle](Semicircle.md) checks six declarations including the first A and C examples that fail semicircle containment. [ArcLifts](ArcLifts.md) checks six declarations including the unit in the frequency difference. Both units use bundled Lean 4.36.0. The general size and density estimates in CH04.PROP005 and CH04.THM008 have written proofs.
+
+## Chapter 4 tick labels · 12 December 2026
+
+[TickLabels](TickLabels.md) checks five declarations on the coordinates in CH04.PROP005 and CH04.EX001, including the complete A run from the integer 485.

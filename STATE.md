@@ -1,6 +1,8 @@
 # Primorial Theory · Current state
 
-**Checkpoint 007.1 · 12 December 2026 · Chapter 4 covering arcs**
+**Checkpoint 007.2 · 12 December 2026 · Chapter 4 tick labels**
+
+[Session 007.2](Sessions/007.2.md) adds CH04.EX001 at local tag `session-007.2`. Figure 4.16 follows 485 itself. Figure 4.14 now shows residues alongside tick numbers.
 
 [Session 007.1](Sessions/007.1.md) adds CH04.PROP005 and CH04.THM008 at local tag `session-007.1`. The two runs in (34) can leave every semicircle. Equation (35) bounds the frequency of depths with a fixed positive empty arc. It concerns angular gaps, with no equal-weight hypothesis.
 
@@ -16,9 +18,9 @@
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
 | [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md) and [CH06](Chapters/CH06.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 97 manuscript results. Session 007.1 adds two results with four direct manuscript dependencies. |
-| [Proof audit](PROOF_AUDIT.md) | 97 written proofs, each with partial formal coverage. The first 95 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 939 checked theorems in 45 units, 33 certificates and 68 reproducible chapter figures. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 98 manuscript results. Session 007.2 adds one worked example. |
+| [Proof audit](PROOF_AUDIT.md) | 98 written proofs, each with partial formal coverage. The first 97 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 944 checked theorems in 46 units, 33 certificates and 69 reproducible chapter figures. |
 
 **Chapter 6 scope.** GEN.P31 needs the prefix control of CH06.LEM003. A complete legal binary ACV cube with a first moving launch of at least five and primitive independent shifts satisfies the strict 35 percent criterion for all colours exactly from five switches onward at $0<s\le2$. Equal counting precedes the physical tilt. Use CH06.COR004 to account for actual coverage and overlaps. CH06.THM007 gives upper bounds for mixtures, a lower bound per pattern and the sign of the excess at three cells. The divisor estimate CH06.THM008 uses the full CCT denominator separately at each vertex. The mean is invariant over all fixed-dimensional faces of a given cube, and their variance contracts by CH06.PROP004.
 

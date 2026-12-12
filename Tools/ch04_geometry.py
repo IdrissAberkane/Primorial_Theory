@@ -455,7 +455,7 @@ def arc_plot(k,m,cx,large):
     pts=arc_positions(k,m)
     a=sorted(pts)
     gap,end,start=max((v-u,u,v%q) for u,v in zip(a,a[1:]+[a[0]+q]))
-    cy,r=316,104
+    cy,r=(316,104) if large else (286,84)
     def polar(p,rad):return point(cx,cy,rad,tau*p/q)
     if not large:
         require((gap,pts)==((94,[121,202,175,157,91,53]) if m==2 else (12,[0,9,21,25])))
@@ -473,22 +473,35 @@ def arc_plot(k,m,cx,large):
             x,y=polar(p,r)
             dot(x,y,10,paper)
             dot(x,y,7.5,c)
-            x,y=polar(p,128)
+            x,y=polar(p,109)
             center(x,y+6,p,18,c,700)
     center(cx,cy+1,f'{100*(q-gap)/q:.1f}%',32,navy,700)
     center(cx,cy+28,'minimum arc' if large else f'{q-gap} of {q} ticks',17,grey,500)
-    base=('Launch at the middle tick' if m==2 else 'Launch after one V revolution') if large else '  →  '.join(map(str,pts))
-    center(cx,477,base,18,ink,600)
+    if large:
+        base='Launch at the middle tick' if m==2 else 'Launch after one V revolution'
+        center(cx,477,base,18,ink,600)
+        return
+    residues=[(pow(4,p+1,3*q)-1)//3 for p in pts]
+    require(residues==([242,80,215,62,203,135] if m==2 else [1,10,22,20]))
+    x0=cx-214
+    rect(x0,409,428,36,pale if m==2 else mint,5)
+    text(x0+10,433,'V tick',17,col,700)
+    text(x0+10,475,f'x mod {q}',17,navy,700)
+    for i,(p,z) in enumerate(zip(pts,residues)):
+        x=round(x0+137+259*i/k,2)
+        center(x,433,p,18,col if i else gold,700)
+        center(x,475,z,18,navy,500)
 
 
 def semicircle():
-    head(14,'Can the whole run fit in a semicircle?',
-         'The coloured arc is the shortest one containing every marked tick. The launch is shown in orange.',
-         'The A positions on 243 ticks span 149 ticks. The C positions on 27 ticks span 15 ticks. Both exceed half a turn.')
-    line(500,156,500,473)
+    head(14,'Wheel positions and integer residues',
+         'Each column pairs a V tick with the residue of the integer reached. Orange marks the launch.',
+         'The coloured arcs contain all tick positions. On 243 ticks, V tick 121 corresponds to residue 242. '
+         'The first A output is at tick 202 and has residue 80. On 27 ticks, C starts at tick 0 with residue 1.')
+    line(500,156,500,481)
     arc_plot(5,2,266,False)
     arc_plot(3,4,734,False)
-    finish('The grey gap is the longest empty arc. Removing the launch changes neither minimum.')
+    finish('The percentages measure the shortest arcs containing the V ticks. Each action uses the actual integer.')
 
 
 def deep_arcs():
@@ -501,14 +514,67 @@ def deep_arcs():
     finish('The percentage measures the length of the covering arc. The number of visited ticks is only 91.')
 
 
+def actual485():
+    head(16,'Starting at 485 on the 243-tick wheel',
+         'Tick 0 holds 1. Each clockwise tick applies V(x) = 4x + 1 modulo 243.',
+         'The first A action sends the integer 485 at tick 121 to 323 at tick 202, moving 81 ticks clockwise. '
+         'Continuing from the actual integers gives 215, 143, 95 and 63 at ticks 175, 238, 64 and 170.')
+    z=1
+    positions={}
+    for i in range(243):
+        positions[z]=i
+        z=(4*z+1)%243
+    x=485
+    rows=[]
+    for j in range(6):
+        p=positions[x%243]
+        rows.append((x,x%243,p,centred(p-rows[-1][2],243) if j else 0))
+        if j<5:
+            x,res=divmod(2*x-1,3)
+            require(res==0)
+    require(rows==[(485,242,121,0),(323,80,202,81),(215,215,175,-27),
+                   (143,143,238,63),(95,95,64,69),(63,63,170,106)])
+    cx,cy,r=232,315,128
+    def mark(i,R): return point(cx,cy,R,tau*i/243)
+    ring(cx,cy,r,rule,2)
+    for i in range(243):
+        main=(i%9==0)
+        line(*mark(i,r-3),*mark(i,r+(10 if main else 4)),grey if main else rule,1.8 if main else 0.9)
+    a,b=rows[0][2],rows[1][2]
+    start,stop=mark(a,r),mark(b-7,r)
+    s.append(f'<path d="M {start[0]} {start[1]} A {r} {r} 0 0 1 {stop[0]} {stop[1]}" stroke="{blue}" stroke-width="8" fill="none"/>')
+    polygon([mark(b-3.5,r),mark(b-8,r+9),mark(b-8,r-9)],blue,blue,1)
+    for j,col in ((a,gold),(b,blue)):
+        dot(*mark(j,r),11,paper)
+        dot(*mark(j,r),8,col)
+    center(cx,166,'0',18,grey,600)
+    center(cx,478,'121',22,gold,700)
+    center(84,230,'202',22,blue,700)
+    center(cx,290,'First A step',18,grey,600)
+    center(cx,333,'+81 ticks',31,blue,700)
+    center(cx,363,'⅓ turn clockwise',18,navy,500)
+    line(418,157,418,475)
+    for x,label_ in [(498,'Integer'),(624,'mod 243'),(762,'V tick'),(892,'Move')]:
+        center(x,181,label_,18,grey,600)
+    line(443,196,956,196)
+    for i,(x,v,p,d) in enumerate(rows):
+        y=225+i*47
+        col=(gold,blue)[i] if i<2 else navy
+        if i<2:rect(443,y-21,513,43,sand if i==0 else pale,5)
+        elif i>2:line(443,y-24,956,y-24)
+        for X,val in [(498,x),(624,v),(762,p),(892,'—' if not i else f'{d:+d}'.replace('-','−'))]:
+            center(X,y+7,val,22,col if X!=624 else grey,700 if X!=624 else 500)
+    finish('A(485) = 323. On the wheel, 485 occupies tick 121 and 323 occupies tick 202.')
+
+
 def main():
-    for gen in (clocks,lifting,reciprocity,fourier_grid,slices,wheel,midpoint,semicircle,deep_arcs):gen()
-    require(len(files)==9)
+    for gen in (clocks,lifting,reciprocity,fourier_grid,slices,wheel,midpoint,semicircle,deep_arcs,actual485):gen()
+    require(len(files)==10)
     for name,val in files.items():
         p=ROOT/'Figures'/'Original'/name
         if '--write' in sys.argv:p.write_text(val,encoding='utf-8')
         require(p.read_text(encoding='utf-8')==val)
-    print('PASS | 9 Chapter 4 arithmetic figures reproduced from the data')
+    print('PASS | 10 Chapter 4 arithmetic figures reproduced from the data')
 
 
 if __name__=='__main__':main()

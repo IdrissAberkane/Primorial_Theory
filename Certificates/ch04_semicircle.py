@@ -30,6 +30,34 @@ def eta(m, t):
     return unit*pow(2*nu,-1,n) % n
 
 
+def labels():
+    # Keep the actual integers, with no division of a residue on the q-wheel.
+    assert 121 % 3 == 1 and (2*121-1) % 3 and (4*121-1) == 3*161
+    for m, k, t, ticks, residues in (
+            (2, 5, 121, [121,202,175,157,91,53], [242,80,215,62,203,135]),
+            (4, 3, 27, [0,9,21,25], [1,10,22,20])):
+        q = 3**k
+        x = (4**(t+1)-1)//3
+        if m == 2:
+            assert x % (3*q) == 485 and ((2*x-1)//3) % q == 80
+        for j, (tick,z) in enumerate(zip(ticks,residues,strict=True)):
+            assert x % q == z == ((4**(tick+1)-1)//3) % q
+            if j < k:
+                x, rem = divmod(m*x-1,3)
+                assert rem == 0
+    x = 485
+    last = 121
+    for p,d in zip([121,202,175,238,64,170], [0,81,-27,63,69,106], strict=True):
+        assert phase(x,5) == p and (p-last+121) % 243-121 == d
+        last = p
+        if p != 170:
+            x,rem = divmod(2*x-1,3)
+            assert rem == 0
+    assert x == 63 and x % 3 == 0
+    print('PASS | five signed moves from 485')
+    print('PASS | 10 pairs of tick and residue labels checked on the actual integers')
+
+
 def positions():
     total = early = corrected = 0
     for m in (2,4):
@@ -87,5 +115,6 @@ def orthogonality():
 
 
 if __name__ == '__main__':
+    labels()
     positions()
     orthogonality()
