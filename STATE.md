@@ -1,6 +1,8 @@
 # Primorial Theory · Current state
 
-**Checkpoint 007.2 · 12 December 2026 · Chapter 4 tick labels**
+**Checkpoint 007.3 · 12 December 2026 · Chapter 4 pure output phases**
+
+[Session 007.3](Sessions/007.3.md) adds CH04.EX002 at local tag `session-007.3`. Figure 4.17 compares the 26 outputs of the first 27 positive launches. For a single fixed pure word, 27 consecutive occurrences give all 27 phases.
 
 [Session 007.2](Sessions/007.2.md) adds CH04.EX001 at local tag `session-007.2`. Figure 4.16 follows 485 itself. Figure 4.14 now shows residues alongside tick numbers.
 
@@ -18,9 +20,9 @@
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
 | [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md) and [CH06](Chapters/CH06.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 98 manuscript results. Session 007.2 adds one worked example. |
-| [Proof audit](PROOF_AUDIT.md) | 98 written proofs, each with partial formal coverage. The first 97 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 944 checked theorems in 46 units, 33 certificates and 69 reproducible chapter figures. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 99 manuscript results. Session 007.3 adds one worked example. |
+| [Proof audit](PROOF_AUDIT.md) | 99 written proofs with partial formal coverage. The first 98 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 949 checked theorems in 47 units, 34 certificates and 70 reproducible chapter figures. |
 
 **Chapter 6 scope.** GEN.P31 needs the prefix control of CH06.LEM003. A complete legal binary ACV cube with a first moving launch of at least five and primitive independent shifts satisfies the strict 35 percent criterion for all colours exactly from five switches onward at $0<s\le2$. Equal counting precedes the physical tilt. Use CH06.COR004 to account for actual coverage and overlaps. CH06.THM007 gives upper bounds for mixtures, a lower bound per pattern and the sign of the excess at three cells. The divisor estimate CH06.THM008 uses the full CCT denominator separately at each vertex. The mean is invariant over all fixed-dimensional faces of a given cube, and their variance contracts by CH06.PROP004.
 

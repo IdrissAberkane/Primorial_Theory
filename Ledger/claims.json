@@ -2890,5 +2890,36 @@
     ],
     "review": "PROOF_AUDIT.md · Session 007.2 · 12 December 2026 · CH04.EX001",
     "supersedes": null
+  },
+  {
+    "id": "CH04.EX002",
+    "title": "All output phases on the first 27 launches",
+    "hypotheses": "Positive launches from 1, pure single-letter prefixes, modulo 27. Compare the first 27 parent launches with 27 consecutive occurrences of a fixed word.",
+    "status": "proved",
+    "sources": [
+      "VX.L01",
+      "VX.L02",
+      "VX.L03",
+      "VX.L04",
+      "VX.L05",
+      "VX.L06"
+    ],
+    "uses": [
+      "CH01.LEM005",
+      "CH04.PROP001",
+      "CH04.PROP004"
+    ],
+    "figures": [
+      "Figures/Original/CH04-17.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseComb.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_phasecomb.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007.3 · 12 December 2026 · CH04.EX002",
+    "supersedes": null
   }
 ]

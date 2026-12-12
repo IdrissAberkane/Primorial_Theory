@@ -274,3 +274,7 @@ The proofs use finite arithmetic and character orthogonality, elementary trigono
 **Reviewer.** Codex. **CH04.EX001 · proved.** The literal integer 121 has no A action. Tick 121 holds the residue of 485 on the wheel modulo 243. The new example tracks 485 itself. Figure 4.14 now labels tick numbers and residues separately. The original launch of CH04.PROP005 and the launch in CH04.THM008 are unchanged. The two A trajectories have different third outputs on this wheel, so later tick labels cannot be transferred from one to the other.
 
 **Verification.** [TickLabels](Lean/TickLabels.md) checks the five A steps, the lift and tick examples in Lean 4.36.0. [The certificate](Certificates/ch04_semicircle.py) independently verifies the two rows in Figure 4.14 and the signed turns in Figure 4.16. [Session 007.2](Sessions/007.2.md) records the clarification.
+
+## Session 007.3 · 12 December 2026 · CH04.EX002
+
+**Reviewer.** Codex. **CH04.EX002 · proved.** VX §§3–5 include every legal pure prefix. The population count uses only the first 27 positive launches and omits the root loop. Its 26 outputs occupy 21 phases. Each continuing V ray is displayed separately. The figure counts no extra V tails as new first-stage endpoints. [PhaseComb](Lean/PhaseComb.md) verifies the launch table, the period and the ray identity. The [certificate](Certificates/ch04_phasecomb.py) checks terminal phases, equal columns, lift sets and the figure. The packet result for arbitrary word length follows from the written valuation argument. No prior result changes.

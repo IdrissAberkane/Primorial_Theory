@@ -180,7 +180,7 @@ def main():
                        'Certificates/ch04_spectra.py','Certificates/ch04_cascade.py',
                        'Certificates/ch04_products.py','Certificates/ch04_wheel.py',
                        'Certificates/ch04_midpoint.py','Certificates/ch04_semicircle.py',
-                       'Tools/ch04_geometry.py',
+                       'Certificates/ch04_phasecomb.py','Tools/ch04_geometry.py',
                        'Tools/ch04_spectra.py',
                        'Certificates/ch05_cells.py','Certificates/ch05_differences.py',
                        'Certificates/ch05_dual.py','Certificates/ch05_pegging.py',

@@ -152,3 +152,5 @@ The [session record](../Sessions/007.md) lists complementary calculations. The i
 ## Chapter 4 tick labels · 12 December 2026
 
 [TickLabels](TickLabels.md) checks five declarations on the coordinates in CH04.PROP005 and CH04.EX001, including the complete A run from the integer 485.
+
+[PhaseComb](PhaseComb.md) checks five declarations on CH04.EX002, covering all launch rows and the shift identity for each V ray.
