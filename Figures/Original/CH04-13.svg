@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt4-13-title pt4-13-desc">
+<title id="pt4-13-title">The A run from the middle of the V-wheel</title>
+<desc id="pt4-13-desc">The three turns on 27 ticks are plus 9, minus 3, plus 4. On 2187 ticks the first four offsets from the middle are 729, 486, 324 and 216, each two thirds of the preceding one.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK II</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 04      ·      FIG. 4.13</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The A run from the middle of the V-wheel</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The numbers on the dial count V ticks from 1. Clockwise is positive.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="162" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">27 TICKS   /   ALL THREE TURNS</text>
+<line x1="472" y1="153" x2="472" y2="477" stroke="#CCD9DB" stroke-width="1"/>
+<circle cx="176" cy="321" r="116" fill="#FCFCF8" stroke="#CCD9DB" stroke-width="1.4"/>
+<line x1="176.0" y1="210.0" x2="176.0" y2="200.0" stroke="#516779" stroke-width="1.5"/>
+<line x1="201.598" y1="212.992" x2="203.905" y2="203.262" stroke="#516779" stroke-width="1.5"/>
+<line x1="225.817" y1="221.807" x2="230.305" y2="212.87" stroke="#516779" stroke-width="1.5"/>
+<line x1="247.349" y1="235.969" x2="253.777" y2="228.309" stroke="#516779" stroke-width="1.5"/>
+<line x1="265.036" y1="254.715" x2="273.057" y2="248.744" stroke="#516779" stroke-width="1.5"/>
+<line x1="277.922" y1="277.035" x2="287.104" y2="273.074" stroke="#516779" stroke-width="1.5"/>
+<line x1="285.314" y1="301.725" x2="295.162" y2="299.989" stroke="#516779" stroke-width="1.5"/>
+<line x1="286.812" y1="327.454" x2="296.795" y2="328.036" stroke="#516779" stroke-width="1.5"/>
+<line x1="282.337" y1="352.835" x2="291.917" y2="355.703" stroke="#516779" stroke-width="1.5"/>
+<line x1="272.129" y1="376.5" x2="280.789" y2="381.5" stroke="#516779" stroke-width="1.5"/>
+<line x1="256.738" y1="397.173" x2="264.012" y2="404.035" stroke="#516779" stroke-width="1.5"/>
+<line x1="236.995" y1="413.739" x2="242.491" y2="422.094" stroke="#516779" stroke-width="1.5"/>
+<line x1="213.964" y1="425.306" x2="217.384" y2="434.703" stroke="#516779" stroke-width="1.5"/>
+<line x1="188.886" y1="431.249" x2="190.047" y2="441.182" stroke="#516779" stroke-width="1.5"/>
+<line x1="163.114" y1="431.249" x2="161.953" y2="441.182" stroke="#516779" stroke-width="1.5"/>
+<line x1="138.036" y1="425.306" x2="134.616" y2="434.703" stroke="#516779" stroke-width="1.5"/>
+<line x1="115.005" y1="413.739" x2="109.509" y2="422.094" stroke="#516779" stroke-width="1.5"/>
+<line x1="95.262" y1="397.173" x2="87.988" y2="404.035" stroke="#516779" stroke-width="1.5"/>
+<line x1="79.871" y1="376.5" x2="71.211" y2="381.5" stroke="#516779" stroke-width="1.5"/>
+<line x1="69.663" y1="352.835" x2="60.083" y2="355.703" stroke="#516779" stroke-width="1.5"/>
+<line x1="65.188" y1="327.454" x2="55.205" y2="328.036" stroke="#516779" stroke-width="1.5"/>
+<line x1="66.686" y1="301.725" x2="56.838" y2="299.989" stroke="#516779" stroke-width="1.5"/>
+<line x1="74.078" y1="277.035" x2="64.896" y2="273.074" stroke="#516779" stroke-width="1.5"/>
+<line x1="86.964" y1="254.715" x2="78.943" y2="248.744" stroke="#516779" stroke-width="1.5"/>
+<line x1="104.651" y1="235.969" x2="98.223" y2="228.309" stroke="#516779" stroke-width="1.5"/>
+<line x1="126.183" y1="221.807" x2="121.695" y2="212.87" stroke="#516779" stroke-width="1.5"/>
+<line x1="150.402" y1="212.992" x2="148.095" y2="203.262" stroke="#516779" stroke-width="1.5"/>
+<path d="M 188.886 431.249 A 111 111 0 0 1 69.639 289.246" stroke="#006E66" stroke-width="6" fill="none"/>
+<polygon points="74.078,277.035 76.07,292.02 63.21,286.47" fill="#006E66" stroke="#006E66" stroke-width="1"/>
+<circle cx="188.886" cy="431.249" r="3" fill="#006E66"/>
+<text x="319" y="271" font-size="22" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">+9</text>
+<text x="364" y="271" font-size="18" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">13 → 22</text>
+<path d="M 97.033 286.937 A 86 86 0 0 0 90.838 332.977" stroke="#215EA6" stroke-width="6" fill="none"/>
+<polygon points="93.613,345.665 97.54,330.97 84.13,334.98" fill="#215EA6" stroke="#215EA6" stroke-width="1"/>
+<circle cx="97.033" cy="286.937" r="3" fill="#215EA6"/>
+<text x="319" y="324" font-size="22" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">−3</text>
+<text x="364" y="324" font-size="18" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">22 → 19</text>
+<path d="M 117.563 338.495 A 61 61 0 0 1 120.473 295.746" stroke="#6B4E9B" stroke-width="6" fill="none"/>
+<polygon points="127.07,284.573 126.09,299.93 114.86,291.57" fill="#6B4E9B" stroke="#6B4E9B" stroke-width="1"/>
+<circle cx="117.563" cy="338.495" r="3" fill="#6B4E9B"/>
+<text x="319" y="377" font-size="22" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">+4</text>
+<text x="364" y="377" font-size="18" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">19 → 23</text>
+<circle cx="189.467" cy="436.216" r="5" fill="#A74024"/>
+<text x="192.253" y="466.053" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<circle cx="69.487" cy="275.055" r="5" fill="#006E66"/>
+<text x="47.45" y="271.549" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">22</text>
+<circle cx="64.873" cy="354.269" r="5" fill="#215EA6"/>
+<text x="41.881" y="367.152" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">19</text>
+<circle cx="82.954" cy="251.73" r="5" fill="#6B4E9B"/>
+<text x="63.703" y="243.398" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">23</text>
+<text x="176.0" y="192.0" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="176" y="327" font-size="22" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<text x="216" y="467" font-size="16" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">Launch</text>
+<text x="506" y="162" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">2,187 TICKS   /   FIRST FOUR OFFSETS</text>
+<text x="506" y="199" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Distance clockwise from tick 1,093</text>
+<text x="507" y="246" font-size="18" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">A₁</text>
+<rect x="547" y="228" width="255.15" height="24" rx="3" fill="#006E66"/>
+<text x="814.15" y="246" font-size="17" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">729</text>
+<text x="947" y="246" font-size="20" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">1/3</text>
+<text x="507" y="301" font-size="18" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">A₂</text>
+<rect x="547" y="283" width="170.1" height="24" rx="3" fill="#215EA6"/>
+<text x="729.1" y="301" font-size="17" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">486</text>
+<text x="947" y="301" font-size="20" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">2/9</text>
+<text x="507" y="356" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">A₃</text>
+<rect x="547" y="338" width="113.4" height="24" rx="3" fill="#6B4E9B"/>
+<text x="672.4" y="356" font-size="17" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">324</text>
+<text x="947" y="356" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">4/27</text>
+<text x="507" y="411" font-size="18" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">A₄</text>
+<rect x="547" y="393" width="75.6" height="24" rx="3" fill="#102D47"/>
+<text x="634.6" y="411" font-size="17" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">216</text>
+<text x="947" y="411" font-size="20" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">8/81</text>
+<line x1="547" y1="216" x2="547" y2="428" stroke="#516779" stroke-width="1.3"/>
+<text x="506" y="465" font-size="19" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Each offset is ⅔ of the previous one.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">A turn compares consecutive positions. An offset compares the new position with the launch tick.</text>
+</g>
+</svg>

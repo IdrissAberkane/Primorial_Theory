@@ -2198,5 +2198,34 @@
     ],
     "review": "PROOF_AUDIT.md · Session 006 · 12 December 2026 · CH04.PROP003",
     "supersedes": null
+  },
+  {
+    "id": "CH04.PROP004",
+    "title": "Turns along a pure run from the midpoint",
+    "hypotheses": "Positive odd coordinates. k ≥ 1 and the actual launch from 1 at the middle tick modulo 3^k. For arbitrary pure runs distinguish finite length from the C fixed point.",
+    "status": "proved",
+    "sources": [
+      "DIA.L03",
+      "DIA.L21",
+      "PFM.L20"
+    ],
+    "uses": [
+      "CH03.THM003",
+      "CH04.PROP003",
+      "CH01.LEM005",
+      "CH04.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH04-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Midpoint.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_midpoint.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 006.1 · 12 December 2026 · CH04.PROP004",
+    "supersedes": null
   }
 ]

@@ -66,7 +66,7 @@ The window diagrams count each observation once. The ACV diagram uses formal lau
 
 ## Chapter 4 · Recursive spirality and orientation conservation
 
-The [geometry generator](../Tools/ch04_geometry.py) reproduces Figures 4.1–4.5 and 4.12 from integer data. The [spectral generator](../Tools/ch04_spectra.py) evaluates the finite formulas of [Chapter 4](../Chapters/CH04.md) for Figures 4.6–4.11. The percentages and finite amplitudes shown on the plates are rounded. Run each script with Python 3 to compare, or add `--write` to rebuild its own plates.
+The [geometry generator](../Tools/ch04_geometry.py) reproduces Figures 4.1–4.5 and 4.12–4.13 from integer data. The [spectral generator](../Tools/ch04_spectra.py) evaluates the finite formulas of [Chapter 4](../Chapters/CH04.md) for Figures 4.6–4.11. The percentages and finite amplitudes shown on the plates are rounded. Run each script with Python 3 to compare, or add `--write` to rebuild its own plates.
 
 | Figure | Reading the figure |
 |---|---|
@@ -82,6 +82,7 @@ The [geometry generator](../Tools/ch04_geometry.py) reproduces Figures 4.1–4.5
 | [4.10](Original/CH04-10.svg) | The restriction stays at 3 modulo 7 as each of three branches divides into two. |
 | [4.11](Original/CH04-11.svg) | Seventeen integer masses on a logarithmic scale. The folded totals include the complete tails. |
 | [4.12](Original/CH04-12.svg) | A single backward tick at 11, a forward tick at 13 and all nine pairs of inputs modulo 27. |
+| [4.13](Original/CH04-13.svg) | All three turns on 27 ticks and the first four offsets from the middle on 2,187 ticks. |
 
 ## Chapter 5 · The Chinese Central Theorem
 

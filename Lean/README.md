@@ -123,3 +123,7 @@ The analytic estimates and limiting distributions have written proofs. Formal co
 ## Chapter 4 follow-up · 12 December 2026
 
 [Wheel](Wheel.md) adds seven Lean 4.36.0 theorems for CH04.PROP003. The conjugacy, the two cleared congruences, the partner criterion and the single-tick example are verified. The [chapter](../Chapters/CH04.md) proves the period, bijectivity, change of digit and real interpolation in writing.
+
+## Chapter 4 midpoint follow-up · 12 December 2026
+
+[Midpoint](Midpoint.md) verifies seven declarations for CH04.PROP004 with Lean 4.36.0. They cover the first unit, the pure-run identities, the algebraic recurrence for the error, the fixed point and the exact example modulo 27. The proof of the general range of the position formula appears in [Chapter 4](../Chapters/CH04.md).

@@ -218,3 +218,11 @@ The proofs use finite arithmetic and character orthogonality, elementary trigono
 **Scope.** The count includes the fixed residue of C. Precision alone cannot fix the turn, even at a single starting wheel position, as 11 and 29 show modulo 9. On changing the next input trit, the signed changes are exactly opposite. An opposite pair of phases need not be adjacent integers or simultaneously occupied by a given numerical population. There is no change to the launch sign, any earlier claim or any coverage assertion.
 
 **Evidence.** [Wheel](Lean/Wheel.md) reports seven checked Lean 4.36.0 declarations with partial coverage. [The certificate](Certificates/ch04_wheel.py) constructs positions by iteration, checks each predicted turn and partner, reduces to the preceding wheel and tests the digit rule through precision ten. [Figure 4.12](Figures/Original/CH04-12.svg) is generated from the exact formulas. [Session 006](Sessions/006.md) records the checks.
+
+## Session 006.1 · 12 December 2026 · Midpoint launch
+
+**Reviewer.** Codex. **CH04.PROP004 · proved.** At a pure run of length $r$, the increment has valuation $r-1$. The first visible turn is a third of a revolution. At the middle launch from 1, the leading unit fixes the alternating signs on the successively smaller wheels. The entire displacement on the original wheel needs the additional digits supplied by the actual launch. The comparison with a pure power of $-2$ has remainder (33), with exact valuation before the last step. The stated range of (32) includes its boundary. The short runs of lengths one, two and three were checked separately.
+
+**Scope.** The suggested successive halvings fail already at the first turn. The ratio $2/3$ refers to offsets from the middle during (32). On all wheels $C(1)$ has displacement zero. Its least positive return in V ticks grows without bound with precision. No earlier result is revised.
+
+**Evidence.** [Midpoint](Lean/Midpoint.md) gives the seven Lean 4.36.0 declarations, with partial formal coverage. [The certificate](Certificates/ch04_midpoint.py) independently reconstructs phases by digit lifting. [Figure 4.13](Figures/Original/CH04-13.svg) uses direct iteration at 27 and 2,187 ticks. [Session 006.1](Sessions/006.1.md) records the scope.

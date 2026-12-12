@@ -366,14 +366,79 @@ def wheel():
     finish('In each row, A turns d ticks backwards and C turns d ticks forwards. Every turn occurs exactly once.')
 
 
+def midpoint():
+    head(13,'The A run from the middle of the V-wheel',
+         'The numbers on the dial count V ticks from 1. Clockwise is positive.',
+         'The three turns on 27 ticks are plus 9, minus 3, plus 4. On 2187 ticks the first four offsets '
+         'from the middle are 729, 486, 324 and 216, each two thirds of the preceding one.')
+    def phases(k):
+        q=3**k
+        pos={}
+        z=1
+        for t in range(q):
+            pos[z]=t
+            z=(4*z+1)%q
+        x=(pow(4,(q+1)//2,3*q*q)-1)//3
+        row=[pos[x%q]]
+        for _ in range(k):
+            x,r=divmod(2*x-1,3)
+            require(r==0)
+            row.append(pos[x%q])
+        return row
+    marks=phases(3)
+    require(marks==[13,22,19,23])
+    label(40,162,'27 TICKS   /   ALL THREE TURNS',grey)
+    line(472,153,472,477)
+    cx,cy=176,321
+    def mark(i,r):return point(cx,cy,r,tau*i/27)
+    ring(cx,cy,116,rule,1.4)
+    for i in range(27):
+        line(*mark(i,111),*mark(i,121),grey,1.5)
+    for j,(a,b,c,r) in enumerate(zip(marks,marks[1:],(teal,blue,violet),(111,86,61))):
+        sign=1 if b>a else -1
+        start=mark(a,r)
+        stop=mark(b-sign*13*27/(tau*r),r)
+        s.append(f'<path d="M {start[0]} {start[1]} A {r} {r} 0 0 {int(sign>0)} {stop[0]} {stop[1]}" stroke="{c}" stroke-width="6" fill="none"/>')
+        t=tau*b/27
+        tip=mark(b,r)
+        wings=[(round(stop[0]+d*7*sin(t),2),round(stop[1]-d*7*cos(t),2)) for d in (-1,1)]
+        polygon([tip]+wings,c,c,1)
+        dot(*start,3,c)
+        y=271+j*53
+        text(319,y,f'{b-a:+d}'.replace('-','−'),22,c,700)
+        text(364,y,f'{a} → {b}',18,ink,500)
+    for m,c in zip(marks,(gold,teal,blue,violet)):
+        dot(*mark(m,116),5,c)
+        x,y=mark(m,140)
+        center(x,y+6,m,18,c,700)
+    x,y=mark(0,132)
+    center(x,y+3,'0',16,grey,600)
+    center(cx,cy+6,'V',22,grey,700)
+    text(216,467,'Launch',16,gold,600)
+    label(506,162,'2,187 TICKS   /   FIRST FOUR OFFSETS',grey)
+    row=phases(7)
+    require(row[:5]==[1093,1822,1579,1417,1309])
+    text(506,199,'Distance clockwise from tick 1,093',18,navy,600)
+    for j,(a,c) in enumerate(zip(row[1:5],(teal,blue,violet,navy))):
+        y=240+55*j
+        text(507,y+6,'A'+('₁','₂','₃','₄')[j],18,c,700)
+        length=(a-row[0])*0.35
+        rect(547,y-12,round(length,3),24,c,3)
+        text(559+length,y+6,str(a-row[0]),17,ink,600)
+        right(947,y+6,str(Fraction(a-row[0],2187)),20,c,700)
+    line(547,216,547,428,grey,1.3)
+    text(506,465,'Each offset is ⅔ of the previous one.',19,navy,600)
+    finish('A turn compares consecutive positions. An offset compares the new position with the launch tick.')
+
+
 def main():
-    for gen in (clocks,lifting,reciprocity,fourier_grid,slices,wheel):gen()
-    require(len(files)==6)
+    for gen in (clocks,lifting,reciprocity,fourier_grid,slices,wheel,midpoint):gen()
+    require(len(files)==7)
     for name,val in files.items():
         p=ROOT/'Figures'/'Original'/name
         if '--write' in sys.argv:p.write_text(val,encoding='utf-8')
         require(p.read_text(encoding='utf-8')==val)
-    print('PASS | 6 Chapter 4 arithmetic figures reproduced from the data')
+    print('PASS | 7 Chapter 4 arithmetic figures reproduced from the data')
 
 
 if __name__=='__main__':main()
