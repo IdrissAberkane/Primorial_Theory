@@ -119,3 +119,7 @@ Lean 4.36.0 checked **186 additional theorems** across seven units with warnings
 | [DualBudget](DualBudget.md) | 19 | Stationary substitution, derivative recurrence and exponent comparisons. |
 
 The analytic estimates and limiting distributions have written proofs. Formal coverage for all Chapter 5 claims is partial. The [session record](../Sessions/005.md) identifies the six accompanying certificates and separates exact comparisons from numerical experiments.
+
+## Chapter 4 follow-up · 12 December 2026
+
+[Wheel](Wheel.md) adds seven Lean 4.36.0 theorems for CH04.PROP003. The conjugacy, the two cleared congruences, the partner criterion and the single-tick example are verified. The [chapter](../Chapters/CH04.md) proves the period, bijectivity, change of digit and real interpolation in writing.

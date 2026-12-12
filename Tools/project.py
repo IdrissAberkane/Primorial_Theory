@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',17),('CH05',16)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',18),('CH05',16)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -178,7 +178,8 @@ def main():
                        'Tools/ch03_figures.py',
                        'Certificates/ch04_orientation.py','Certificates/ch04_slices.py',
                        'Certificates/ch04_spectra.py','Certificates/ch04_cascade.py',
-                       'Certificates/ch04_products.py','Tools/ch04_geometry.py',
+                       'Certificates/ch04_products.py','Certificates/ch04_wheel.py',
+                       'Tools/ch04_geometry.py',
                        'Tools/ch04_spectra.py',
                        'Certificates/ch05_cells.py','Certificates/ch05_differences.py',
                        'Certificates/ch05_dual.py','Certificates/ch05_pegging.py',

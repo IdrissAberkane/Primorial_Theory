@@ -143,6 +143,8 @@ Endpoint colours in **A, B, C** order are blue, red, green. Their $x$ residues a
 
 **Offset collision.** In $x$, [PFM#L16][] uses $(2^e x+b_w)/3^k$. In $u$, [GEN#P18][] uses $(2^e u-d_w)/3^k$. Thus $b_w=2^e-2d_w-3^k$ in the first convention. Reserve $\beta_w$ for the *output residue* called $b_w$ in [ARC#s05][]. Its ACV Gödel code is $2^e+\beta_w$ with $0\le\beta_w<2^e$ and $3^k\beta_w\equiv-d_w\pmod{2^e}$.
 
+**Signed V turns.** In CH04.PROP003 only, $k$ denotes the wheel precision. The input is known modulo $3^{k+1}$. On the wheel modulo $3^k$, $f_k(x)$ counts backward ticks for $A$ and $g_k(y)$ forward ticks for $C$. Both are residues modulo $3^k$. The partner is $J(x)=8/(x+3)-3$ modulo $3^{k+1}$ on units. Real turns, when specified, use $\log_4 Z$.
+
 ### Counting conventions
 
 | Population | Index and endpoint rule | Source |

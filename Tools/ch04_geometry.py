@@ -313,14 +313,67 @@ def slices():
     finish('T is the return period in legal launches. As T falls from 18 to 2, the support grows from 3 phases to 27.')
 
 
+def wheel():
+    head(12,'Opposite turns on the V-wheel',
+         'One clockwise tick sends z to 4z + 1 modulo 9. Each input is specified modulo 27.',
+         'The wheel reads 0, 1, 5, 3, 4, 8, 6, 7, 2 clockwise. The two highlighted arrows show '
+         'A at 11 moving from 2 to 7, and C at 13 moving from 4 to 8. The table gives all nine pairs.')
+    cycle=[0]
+    for _ in range(8):cycle.append((4*cycle[-1]+1)%9)
+    require(len(set(cycle))==9 and (4*cycle[-1]+1)%9==0)
+    cx,cy,r=241,316,143
+    ring(cx,cy,r,rule,3)
+    def pt(i):return point(cx,cy,r,tau*(i/9-1/6))
+    for i,z in enumerate(cycle):
+        direction,col=(-1,blue) if z==2 else (1,teal) if z==4 else (1,grey)
+        if z==7:continue
+        bold=z in (2,4)
+        u=pt(i+direction*0.25)
+        v=pt(i+direction*(0.62 if bold else 0.67))
+        a=tau*((i+direction*(0.62 if bold else 0.67))/9-1/6)
+        dx,dy=direction*cos(a),direction*sin(a)
+        size=13 if bold else 8
+        tip=(round(v[0]+size*dx,2),round(v[1]+size*dy,2))
+        wings=[(round(v[0]+w*size*dy*0.56,2),round(v[1]-w*size*dx*0.56,2)) for w in (-1,1)]
+        if bold:
+            s.append(f'<path d="M {u[0]} {u[1]} A {r} {r} 0 0 {int(direction>0)} {v[0]} {v[1]}" stroke="{col}" stroke-width="6" fill="none"/>')
+        polygon([tip]+wings,col,col,1)
+    for i,z in enumerate(cycle):
+        x,y=pt(i)
+        col=blue if z in (2,7) else teal if z in (4,8) else grey
+        if z in (2,4):dot(x,y,22,col)
+        else:ring(x,y,21,col,3 if z in (7,8) else 1.4)
+        center(x,y+7,z,21,paper if z in (2,4) else col,700)
+    center(cx,268,'d = 1',19,navy,700)
+    center(cx,309,'A(11) = 7',25,blue,700)
+    center(cx,343,'C(13) = 17',25,teal,700)
+    center(cx,377,'mod 9',16,grey,600)
+    line(460,155,460,475)
+    for x,label_,col in [(542,'Ticks  d',navy),(695,'A input  x',blue),(860,'C input  y',teal)]:
+        center(x,173,label_,18,col,700)
+    line(494,186,956,186)
+    for d in range(9):
+        t=pow(4,d,27)
+        a=pow(2*t-3,-1,27)
+        b=t*pow(4-3*t,-1,27)%27
+        require((cycle.index(a%9)-cycle.index(((2*a-1)//3)%9))%9==d)
+        require((cycle.index(((4*b-1)//3)%9)-cycle.index(b%9))%9==d)
+        base=210+d*32
+        if d==1:rect(494,base-23,462,31,'#DCECE9',5)
+        elif d%2==1:rect(494,base-23,462,31,'#EFF3F2',5)
+        for x,tick,col in [(542,d,navy),(695,a,blue),(860,b,teal)]:
+            center(x,base,tick,19,col,700 if d==1 else 500)
+    finish('In each row, A turns d ticks backwards and C turns d ticks forwards. Every turn occurs exactly once.')
+
+
 def main():
-    for gen in (clocks,lifting,reciprocity,fourier_grid,slices):gen()
-    require(len(files)==5)
+    for gen in (clocks,lifting,reciprocity,fourier_grid,slices,wheel):gen()
+    require(len(files)==6)
     for name,val in files.items():
         p=ROOT/'Figures'/'Original'/name
         if '--write' in sys.argv:p.write_text(val,encoding='utf-8')
         require(p.read_text(encoding='utf-8')==val)
-    print('PASS | 5 Chapter 4 arithmetic figures reproduced from the data')
+    print('PASS | 6 Chapter 4 arithmetic figures reproduced from the data')
 
 
 if __name__=='__main__':main()
