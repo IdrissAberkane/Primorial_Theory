@@ -143,7 +143,9 @@ Endpoint colours in **A, B, C** order are blue, red, green. Their $x$ residues a
 
 **Offset collision.** In $x$, [PFM#L16][] uses $(2^e x+b_w)/3^k$. In $u$, [GEN#P18][] uses $(2^e u-d_w)/3^k$. Thus $b_w=2^e-2d_w-3^k$ in the first convention. Reserve $\beta_w$ for the *output residue* called $b_w$ in [ARC#s05][]. Its ACV Gödel code is $2^e+\beta_w$ with $0\le\beta_w<2^e$ and $3^k\beta_w\equiv-d_w\pmod{2^e}$.
 
-**Signed V turns.** In CH04.PROP003–004, $k$ denotes the original wheel precision. The input is known modulo $3^{k+1}$. On the wheel modulo $3^k$, $f_k(x)$ counts backward ticks for $A$ and $g_k(y)$ forward ticks for $C$. Both are residues modulo $3^k$. The partner is $J(x)=8/(x+3)-3$ modulo $3^{k+1}$ on units. Real turns, when specified, use $\log_4 Z$. In CH04.PROP004 the tick $P_j$ is measured from the root, the offset $P_j-T_k$ from the launch and the signed turn $\Delta_j$ from the immediately preceding tick.
+**Signed V turns.** In CH04.PROP003–005 and THM008, $k$ denotes the original wheel precision. One action requires its input modulo $3^{k+1}$. For a full run of $k$ actions on the fixed wheel, the exact launch supplies the $2k$ trits sufficient for all positions. On the wheel modulo $3^k$, $f_k(x)$ counts backward ticks for $A$ and $g_k(y)$ forward ticks for $C$. Both are residues modulo $3^k$. The partner is $J(x)=8/(x+3)-3$ modulo $3^{k+1}$ on units. Real turns, when specified, use $\log_4 Z$. In CH04.PROP004 the tick $P_j$ is measured from the root, the offset $P_j-T_k$ from the launch and the signed turn $\Delta_j$ from the immediately preceding tick.
+
+**Covering arcs.** In (34) the tick $P_{X,j}$ follows $j$ actions after the first midpoint launch for A or the first positive return for C. The gap $G$ is in ticks. In (35), $g_X(k)$ is the largest interior gap divided by $3^k$, including the wraparound. It is separate from the C turn count $g_k(y)$.
 
 ### Counting conventions
 

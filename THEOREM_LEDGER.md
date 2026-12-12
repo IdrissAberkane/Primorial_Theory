@@ -103,6 +103,8 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH06.THM008](Chapters/CH06.md) | The Chinese Central Theorem on every divisor face | proved | CH02.LEM001, CH05.LEM001, CH05.THM002 | partial |
 | [CH06.PROP004](Chapters/CH06.md) | What really contracts across overlapping faces | proved | CH06.THM008, CH06.LEM001 | partial |
 | [CH06.COR004](Chapters/CH06.md) | Incidence accounting for a union | proved | CH06.THM006, CH06.THM004 | partial |
+| [CH04.PROP005](Chapters/CH04.md) | The shortest arc containing a pure run | proved | CH04.PROP004, CH01.LEM005 | partial |
+| [CH04.THM008](Chapters/CH04.md) | The largest empty arc at almost all depths | proved | CH04.PROP005, CH04.THM001 | partial |
 
 ## Approved objectives
 
@@ -113,7 +115,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH01](Chapters/CH01.md) | hereditary Primorial fractal theorem | — | 13 |
 | [CH02](Chapters/CH02.md) | Primorial symmetry algebra | CH01 | 13 |
 | [CH03](Chapters/CH03.md) | relative arithmetic dimensionality and complexity-inversion theorem | CH01, CH02 | 14 |
-| [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 19 |
+| [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 21 |
 | [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 16 |
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 0 |

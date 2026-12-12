@@ -2812,5 +2812,57 @@
     ],
     "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.COR004",
     "supersedes": null
+  },
+  {
+    "id": "CH04.PROP005",
+    "title": "The shortest arc containing a pure run",
+    "hypotheses": "Fixed wheel of 3^k ticks. First A launch and first positive C launch from the root, with the stationary C point treated separately.",
+    "status": "proved",
+    "sources": [
+      "DIA.L03",
+      "DIA.L21"
+    ],
+    "uses": [
+      "CH04.PROP004",
+      "CH01.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH04-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Semicircle.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_semicircle.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007.1 · 12 December 2026 · CH04.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.THM008",
+    "title": "The largest empty arc at almost all depths",
+    "hypotheses": "Uniform depth count through K with fixed positive gap threshold below 1. Interior positions at the two prescribed launches in (34).",
+    "status": "proved",
+    "sources": [
+      "DIA.L03",
+      "DIA.L21"
+    ],
+    "uses": [
+      "CH04.PROP005",
+      "CH04.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH04-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ArcLifts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_semicircle.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 007.1 · 12 December 2026 · CH04.THM008",
+    "supersedes": null
   }
 ]

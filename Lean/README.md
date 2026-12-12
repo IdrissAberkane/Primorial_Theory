@@ -144,3 +144,7 @@ The analytic estimates and limiting distributions have written proofs. Formal co
 | [DivisorFaces](DivisorFaces.md) | 25 | Exact face products, sequential estimates and moment bounds |
 
 The [session record](../Sessions/007.md) lists complementary calculations. The integral arguments, full physical inequalities, Fourier variance formula and limiting laws are written proofs. Formal status for each result is partial.
+
+## Chapter 4 covering arcs · 12 December 2026
+
+[Semicircle](Semicircle.md) checks six declarations including the first A and C examples that fail semicircle containment. [ArcLifts](ArcLifts.md) checks six declarations including the unit in the frequency difference. Both units use bundled Lean 4.36.0. The general size and density estimates in CH04.PROP005 and CH04.THM008 have written proofs.

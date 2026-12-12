@@ -257,3 +257,14 @@ The proofs use finite arithmetic and character orthogonality, elementary trigono
 **Source qualifications.** The binary halving in DIA.L15 requires an exact ternary valuation, as in DIA.L40. The simultaneous order test concerns the whole box. GEN.P31 receives the sharp prefix correction (12)–(13) and the upper-face terms in (14). The physical law uses a single Laplace variable. In (32) the complete prime spectrum changes with each divisor. Formula (34) separately studies all embedded faces of a fixed cube. These qualifications apply to future uses of the imported results.
 
 **Verification.** [Compiler records](Lean/README.md) identify 220 new declarations in eight units under Lean 4.36.0. All 20 claims have partial formal coverage. Fourier inversion on finite groups, calculus, the general analytic estimates and asymptotic arguments have written proofs. [Session 007](Sessions/007.md) distinguishes exact calculations and integer enclosures from numerical comparisons. The physical threshold in THM004 applies to complete legal cubes. No assertion covering every ACV endpoint follows without the population hypotheses in COR004.
+
+## Session 007.1 · 12 December 2026 · Covering arcs on a fixed wheel
+
+**Reviewer.** Codex. Both statements use the fixed wheel of size $3^k$ at depth $k$. Tick 0 denotes the root class. The launch at the first positive C return and the stationary numerical root have different higher digits.
+
+| Claim | Status and scope | Evidence |
+|---|---|---|
+| CH04.PROP005 | Proved. The gap criterion allows rotating the semicircle freely. The counterexamples still hold without the launch. The early C triple includes the launch. | [Semicircle](Lean/Semicircle.md) verifies both complete runs and the exact minima. The pure-depth argument is uniform. |
+| CH04.THM008 | Proved. For the two prescribed launches, depths with a fixed positive empty arc have density zero with the bound (35). Interior positions suffice. This controls missing intervals and allows unequal masses. | The binomial tail uses $r\ge t$. Pairing by lag and shifting the averaging interval keep the real factor common even for C. The order and denominator checks give exact orthogonality. [ArcLifts](Lean/ArcLifts.md) checks integer subclaims. |
+
+**Scope of verification.** The [clock calculation](Certificates/ch04_semicircle.py) is independent of the correction formula. It counts exact roots for the period comparison. Finite tests support the written proofs of the uniform statements. The result does not cover an arbitrary choice of launch at each depth. Earlier results retain their stated scope. [Session 007.1](Sessions/007.1.md) records the inputs and checks.

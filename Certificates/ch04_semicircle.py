@@ -1,0 +1,91 @@
+"""CH04.PROP005 and THM008. Exact clock lifts, gaps, modular corrections, orthogonality."""
+from collections import Counter
+from math import gcd
+from ch04_midpoint import phase
+
+
+def run(k, m):
+    q = 3**k
+    launch = (q-1)//2 if m == 2 else q
+    x = (pow(4, launch+1, 3*q*q)-1)//3
+    ps = [launch % q]
+    for _ in range(k):
+        x, res = divmod(m*x-1, 3)
+        assert not res
+        ps.append(phase(x, k))
+    assert (m*x-1) % 3 and len(set(ps)) == k+1
+    return ps
+
+
+def gap(ps, q):
+    a = sorted(ps)
+    return max(y-x for x,y in zip(a, a[1:]+[a[0]+q]))
+
+
+def eta(m, t):
+    b, nu = (-2, 2) if m == 2 else (4, 1)
+    n = 3**t
+    unit, res = divmod(1-pow(b,n,3*n*n),3*n)
+    assert not res and unit % 3
+    return unit*pow(2*nu,-1,n) % n
+
+
+def positions():
+    total = early = corrected = 0
+    for m in (2,4):
+        for k in range(1,37):
+            q = 3**k
+            ps = run(k,m)
+            total += k
+            if (m,k) == (2,5):
+                assert ps == [121,202,175,157,91,53]
+                assert gap(ps,q) == gap(ps[1:],q) == 94
+            if (m,k) == (4,3):
+                assert ps == [0,9,21,25]
+                assert gap(ps,q) == gap(ps[1:],q) == 12
+            if m == 4 and k >= 3:
+                assert gap(ps[:3],q)*9 == 4*q
+            if m == 4 and k >= 7:
+                assert gap([ps[i] for i in [1,2,4]],q)*9 == 4*q
+            if m == 2 and k >= 9 and k % 6 == 3:
+                j = (k+3)//2
+                assert gap([ps[i] for i in [1,2,j]],q)*2 < q
+            for j in range(1,k+1):
+                r,t = k-j, 2*j-k-1
+                L = ps[0] + m**j * 3**r // (2 if m==2 else 1)
+                if t <= 0:
+                    assert ps[j] == L % q
+                    early += 1
+                elif r >= t:
+                    assert (ps[j]-L-eta(m,t)*m**(2*j)*3**(2*r+1)) % q == 0
+                    corrected += 1
+    print(f'PASS | {total} moves, {early} early positions, {corrected} corrected positions')
+
+
+def orthogonality():
+    # A complete residue count modulo 3^s. Equal multiplicities on all three
+    # lifts modulo 3^s of each occupied class modulo 3^(s-1) imply exact zero.
+    tests = 0
+    for m in (2,4):
+        M=m*m
+        for t in range(1,6):
+            for d in (1,2):
+                u=t+2*d
+                c=eta(m,u)*M**d - 9**d*eta(m,t)
+                assert c % 3
+                for v in range(1,t,2):
+                    a=eta(m,v+2*d)*M**d - 9**d*eta(m,v)
+                    for h in (1,3,6):
+                        z=h*(c-3**(t-v)*a)
+                        n=3**u//gcd(z,3**u)
+                        assert n>=9
+                        z//=gcd(z,3**u)
+                        hist=Counter(z*pow(M,j,n)%n for j in range(n//3))
+                        assert len(hist)==n//3 and all(hist[x]==hist[(x+n//3)%n] for x in hist)
+                        tests+=1
+    print(f'PASS | {tests} exact zero correlations on complete power cycles')
+
+
+if __name__ == '__main__':
+    positions()
+    orthogonality()

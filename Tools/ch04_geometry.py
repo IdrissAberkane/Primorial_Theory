@@ -431,14 +431,84 @@ def midpoint():
     finish('A turn compares consecutive positions. An offset compares the new position with the launch tick.')
 
 
+def arc_positions(k,m):
+    q=3**k
+    launch=(q-1)//2 if m==2 else q
+    x=(pow(4,launch+1,3*q*q)-1)//3
+    vals=[]
+    for j in range(k+1):
+        p=0
+        for i in range(k):
+            step=3**i
+            p,=[h for h in (p,p+step,p+2*step) if (pow(4,h+1,9*step)-3*x-1)%(9*step)==0]
+        vals.append(p)
+        if j<k:
+            x,res=divmod(m*x-1,3)
+            require(res==0)
+    require(len(set(vals))==k+1 and vals[0]==launch%q)
+    return vals
+
+
+def arc_plot(k,m,cx,large):
+    col=blue if m==2 else teal
+    q=3**k
+    pts=arc_positions(k,m)
+    a=sorted(pts)
+    gap,end,start=max((v-u,u,v%q) for u,v in zip(a,a[1:]+[a[0]+q]))
+    cy,r=316,104
+    def polar(p,rad):return point(cx,cy,rad,tau*p/q)
+    if not large:
+        require((gap,pts)==((94,[121,202,175,157,91,53]) if m==2 else (12,[0,9,21,25])))
+    name=('A' if m==2 else 'C')+('⁹⁰' if large else ('⁵' if m==2 else '³'))
+    center(cx,166,name+'    /    '+('3⁹⁰ ticks' if large else f'{q} ticks'),22,col,700)
+    ring(cx,cy,r,'#D6E0E2',7)
+    a0=polar(start,r)
+    a1=polar(end,r)
+    s.append(f'<path d="M {a0[0]} {a0[1]} A {r} {r} 0 {int(2*gap<q)} 1 {a1[0]} {a1[1]}" stroke="{col}" stroke-width="8" fill="none"/>')
+    for j,p in enumerate(pts):
+        if large:
+            line(*polar(p,r-10),*polar(p,r+10),col if j else gold,1.8)
+        else:
+            c=col if j else gold
+            x,y=polar(p,r)
+            dot(x,y,10,paper)
+            dot(x,y,7.5,c)
+            x,y=polar(p,128)
+            center(x,y+6,p,18,c,700)
+    center(cx,cy+1,f'{100*(q-gap)/q:.1f}%',32,navy,700)
+    center(cx,cy+28,'minimum arc' if large else f'{q-gap} of {q} ticks',17,grey,500)
+    base=('Launch at the middle tick' if m==2 else 'Launch after one V revolution') if large else '  →  '.join(map(str,pts))
+    center(cx,477,base,18,ink,600)
+
+
+def semicircle():
+    head(14,'Can the whole run fit in a semicircle?',
+         'The coloured arc is the shortest one containing every marked tick. The launch is shown in orange.',
+         'The A positions on 243 ticks span 149 ticks. The C positions on 27 ticks span 15 ticks. Both exceed half a turn.')
+    line(500,156,500,473)
+    arc_plot(5,2,266,False)
+    arc_plot(3,4,734,False)
+    finish('The grey gap is the longest empty arc. Removing the launch changes neither minimum.')
+
+
+def deep_arcs():
+    head(15,'A long run can span almost the whole wheel',
+         'Each diagram shows 91 positions. Nearby marks can overlap. The grey arc is the largest empty gap.',
+         'At depth 90 the shortest arc for A covers 93.0 percent of the wheel. The shortest arc for C covers 93.9 percent.')
+    line(500,156,500,473)
+    arc_plot(90,2,266,True)
+    arc_plot(90,4,734,True)
+    finish('The percentage measures the length of the covering arc. The number of visited ticks is only 91.')
+
+
 def main():
-    for gen in (clocks,lifting,reciprocity,fourier_grid,slices,wheel,midpoint):gen()
-    require(len(files)==7)
+    for gen in (clocks,lifting,reciprocity,fourier_grid,slices,wheel,midpoint,semicircle,deep_arcs):gen()
+    require(len(files)==9)
     for name,val in files.items():
         p=ROOT/'Figures'/'Original'/name
         if '--write' in sys.argv:p.write_text(val,encoding='utf-8')
         require(p.read_text(encoding='utf-8')==val)
-    print('PASS | 7 Chapter 4 arithmetic figures reproduced from the data')
+    print('PASS | 9 Chapter 4 arithmetic figures reproduced from the data')
 
 
 if __name__=='__main__':main()

@@ -66,7 +66,7 @@ The window diagrams count each observation once. The ACV diagram uses formal lau
 
 ## Chapter 4 · Recursive spirality and orientation conservation
 
-The [geometry generator](../Tools/ch04_geometry.py) reproduces Figures 4.1–4.5 and 4.12–4.13 from integer data. The [spectral generator](../Tools/ch04_spectra.py) evaluates the finite formulas of [Chapter 4](../Chapters/CH04.md) for Figures 4.6–4.11. The percentages and finite amplitudes shown on the plates are rounded. Run each script with Python 3 to compare, or add `--write` to rebuild its own plates.
+The [geometry generator](../Tools/ch04_geometry.py) reproduces Figures 4.1–4.5 and 4.12–4.15 from integer data. The [spectral generator](../Tools/ch04_spectra.py) evaluates the finite formulas of [Chapter 4](../Chapters/CH04.md) for Figures 4.6–4.11. The percentages and finite amplitudes shown on the plates are rounded. Run each script with Python 3 to compare, or add `--write` to rebuild its own plates.
 
 | Figure | Reading the figure |
 |---|---|
@@ -83,6 +83,8 @@ The [geometry generator](../Tools/ch04_geometry.py) reproduces Figures 4.1–4.5
 | [4.11](Original/CH04-11.svg) | Seventeen integer masses on a logarithmic scale. The folded totals include the complete tails. |
 | [4.12](Original/CH04-12.svg) | A single backward tick at 11, a forward tick at 13 and all nine pairs of inputs modulo 27. |
 | [4.13](Original/CH04-13.svg) | All three turns on 27 ticks and the first four offsets from the middle on 2,187 ticks. |
+| [4.14](Original/CH04-14.svg) | Minimum arcs for the two first failures of semicircle containment. |
+| [4.15](Original/CH04-15.svg) | Width of the two runs at depth 90, using all 91 positions. |
 
 ## Chapter 5 · The Chinese Central Theorem
 
