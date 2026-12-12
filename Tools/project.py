@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',24)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',24),('CH09',26)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -206,7 +206,16 @@ def main():
                        'Tools/ch08_directions.py','Tools/ch08_phasecensus.py',
                        'Tools/ch08_dual.py','Tools/ch08_heights.py',
                        'Tools/ch08_mixed.py','Tools/ch08_atlas.py',
-                       'Tools/ch08_banderror.py','Tools/ch08_renewal.py'):
+                       'Tools/ch08_banderror.py','Tools/ch08_renewal.py',
+                       'Certificates/ch09_access.py','Certificates/ch09_costs.py',
+                       'Certificates/ch09_cuts.py','Certificates/ch09_extremum.py',
+                       'Certificates/ch09_lift.py','Certificates/ch09_mountain.py',
+                       'Certificates/ch09_potential.py','Certificates/ch09_radius.py',
+                       'Certificates/ch09_rank.py','Tools/ch09_costs.py',
+                       'Tools/ch09_cuts.py','Tools/ch09_extremum.py',
+                       'Tools/ch09_lift.py','Tools/ch09_mountain.py',
+                       'Tools/ch09_potential.py','Tools/ch09_radius.py',
+                       'Tools/ch09_rank.py'):
             subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
 if __name__=='__main__':
     main()

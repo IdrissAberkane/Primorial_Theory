@@ -207,6 +207,20 @@ Endpoint colours in **A, B, C** order are blue, red, green. Their $x$ residues a
 | $a_s,\ c_s,\ \rho_s,\ q_s$ | Inverse multiplier weights $(3/2)^s,(3/4)^s,4^{-s}$ and mean horizontal factor $(a_s+c_s)/3$. |
 | $\kappa(x),\ \mathscr D_k,\ U_k$ | Reduced X depth from 1, set of positive odd $x$ at depth greater than $k$ including infinite depth, and its total physical mass for $s>1$. |
 
+### Reproduction and phase access in [Chapter 9](../Chapters/CH09.md)
+
+| Notation | Convention |
+|---|---|
+| $N^{(k)}_{v,r}(b), N_{v,r}(b)$ | Distinct reduced births from 1 with $k$ X actions, or summed over positive depths. V count at most $v$. Observe $u\bmod q$, $q=3^r$. A terminal V tail changes the population. |
+| $B,H_B,\mathcal H_B$ | $B=v-3q$ in the single-letter reserve. $H_B$ includes the two final directions in (3). The general inventory count $\mathcal H_B$ in (6) counts only the preceding list. A charge is an upper bound on the actual V cost. |
+| $d_i,D_i,\mathcal L,\gamma$ | Base charge, packet period, multiset of positive recurrence lags, and the associated positive root exceeding one. |
+| $D_i(B),T_B,\tau$ | Ranked pre-X lists of length $i$, their total over $i$ and its tribonacci growth base. The ranks are recomputed from each actual input. |
+| $\delta_b,R_b$ | Directed distance in V ticks from the C launch to the A launch on the $3q$ clock, and the worst wait to either launch. |
+| $\mathcal C_j(u), C_j(u),m_j$ | Legal words stopping exactly at V number $j$, their count, and its minimum over integer half-coordinates above 1. The zeroth cut is empty-word only. |
+| $D_t^{[M]}(u),f,L,\chi$ | Restricted cut with $0,\ldots,M-1$ horizontal actions before each V, finite certificate weights, their guaranteed growth factor and the unrestricted worst-input exponential constant. |
+| $H,K$ in (39)–(42) | Relative physical height ceiling in $u$ and X-depth ceiling. Choose uniformly over all accepted addresses, including terminal V tails and trajectories that previously overshot. |
+| $A_{k,v}(a)$ in (50) | Set of phases attainable by births with the stated exact or capped budgets from $a\bmod q3^k$. An independent reading samples a specified product of choices uniformly. |
+
 ### Relative dimensions and cost conventions in Chapter 3
 
 For the fixed family $\mathcal F$, use $\mathfrak D_{\mathcal F}(x)$ for all labelled reduced witnesses in [CH03](../Chapters/CH03.md). An empty fibre has minimum cost $+\infty$. The root 1 has dimension zero. A binary SG address writes $z$ with no initial zeros. Its length is $\lfloor\log_2 x\rfloor$ and $d_{\rm SG}=d_2$ counts maximal runs. For any fixed base $b$, $d_b$ counts runs of its canonical digits in $z$.

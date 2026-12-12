@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt9-1-title pt9-1-desc">
+<title id="pt9-1-title">Eight births in every ternary phase</title>
+<desc id="pt9-1-desc">Each row contains one blue zero, one green one and one red two. At right, the launch giving zero has a total V cost of at most 11 in all eight rows.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 09      ·      FIG. 9.1</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Eight births in every ternary phase</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Two X actions from 1. Spend at most one extra packet of three Vs before the first X.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="183" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">X pair</text>
+<text x="150" y="183" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Packets</text>
+<text x="236" y="183" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">First Vs</text>
+<text x="320" y="183" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">First u</text>
+<text x="511" y="160" font-size="13" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">FINAL TRIT BY LAUNCH</text>
+<text x="431" y="183" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">n = 0</text>
+<text x="511" y="183" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">n = 1</text>
+<text x="591" y="183" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">n = 2</text>
+<text x="818" y="160" font-size="13" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">CHOOSING PHASE ZERO</text>
+<text x="718" y="183" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Last Vs</text>
+<text x="802" y="183" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Total Vs</text>
+<text x="912" y="183" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Final u</text>
+<line x1="40" y1="193" x2="960" y2="193" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="370" y1="148" x2="370" y2="480" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="652" y1="148" x2="652" y2="480" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="219" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">AA</text>
+<text x="150" y="219" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<text x="236" y="219" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">1</text>
+<text x="320" y="219" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="399" y="201" width="64" height="26" rx="5" fill="#215EA6"/>
+<text x="431" y="220" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="718" y="219" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="802" y="219" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="953" y="219" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">18</text>
+<rect x="479" y="201" width="64" height="26" rx="5" fill="#DBF0E9"/>
+<text x="511" y="220" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="559" y="201" width="64" height="26" rx="5" fill="#FCE5D5"/>
+<text x="591" y="220" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="70" y="254" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">AA</text>
+<text x="150" y="254" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">1</text>
+<text x="236" y="254" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">4</text>
+<text x="320" y="254" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">114</text>
+<rect x="399" y="236" width="64" height="26" rx="5" fill="#DBF0E9"/>
+<text x="431" y="255" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="479" y="236" width="64" height="26" rx="5" fill="#FCE5D5"/>
+<text x="511" y="255" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="559" y="236" width="64" height="26" rx="5" fill="#215EA6"/>
+<text x="591" y="255" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="718" y="254" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<text x="802" y="254" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<text x="953" y="254" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">310,386</text>
+<line x1="40" y1="266" x2="960" y2="266" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="289" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">AC</text>
+<text x="150" y="289" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<text x="236" y="289" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">1</text>
+<text x="320" y="289" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="399" y="271" width="64" height="26" rx="5" fill="#215EA6"/>
+<text x="431" y="290" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="718" y="289" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="802" y="289" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="953" y="289" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">9</text>
+<rect x="479" y="271" width="64" height="26" rx="5" fill="#FCE5D5"/>
+<text x="511" y="290" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="559" y="271" width="64" height="26" rx="5" fill="#DBF0E9"/>
+<text x="591" y="290" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="70" y="324" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">AC</text>
+<text x="150" y="324" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">1</text>
+<text x="236" y="324" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">4</text>
+<text x="320" y="324" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">114</text>
+<rect x="399" y="306" width="64" height="26" rx="5" fill="#DBF0E9"/>
+<text x="431" y="325" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="479" y="306" width="64" height="26" rx="5" fill="#215EA6"/>
+<text x="511" y="325" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="718" y="324" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<text x="802" y="324" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">9</text>
+<text x="953" y="324" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">155,193</text>
+<rect x="559" y="306" width="64" height="26" rx="5" fill="#FCE5D5"/>
+<text x="591" y="325" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="40" y1="336" x2="960" y2="336" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="359" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">CA</text>
+<text x="150" y="359" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<text x="236" y="359" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">3</text>
+<text x="320" y="359" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">57</text>
+<rect x="399" y="341" width="64" height="26" rx="5" fill="#FCE5D5"/>
+<text x="431" y="360" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="479" y="341" width="64" height="26" rx="5" fill="#215EA6"/>
+<text x="511" y="360" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="718" y="359" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="802" y="359" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="953" y="359" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">2,418</text>
+<rect x="559" y="341" width="64" height="26" rx="5" fill="#DBF0E9"/>
+<text x="591" y="360" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="70" y="394" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">CA</text>
+<text x="150" y="394" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">1</text>
+<text x="236" y="394" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">6</text>
+<text x="320" y="394" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">3,641</text>
+<rect x="399" y="376" width="64" height="26" rx="5" fill="#FCE5D5"/>
+<text x="431" y="395" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="479" y="376" width="64" height="26" rx="5" fill="#215EA6"/>
+<text x="511" y="395" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="718" y="394" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<text x="802" y="394" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">11</text>
+<text x="953" y="394" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">2,485,362</text>
+<rect x="559" y="376" width="64" height="26" rx="5" fill="#DBF0E9"/>
+<text x="591" y="395" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="40" y1="406" x2="960" y2="406" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="429" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">CC</text>
+<text x="150" y="429" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<text x="236" y="429" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">3</text>
+<text x="320" y="429" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">57</text>
+<rect x="399" y="411" width="64" height="26" rx="5" fill="#215EA6"/>
+<text x="431" y="430" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="718" y="429" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="802" y="429" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="953" y="429" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">1,209</text>
+<rect x="479" y="411" width="64" height="26" rx="5" fill="#FCE5D5"/>
+<text x="511" y="430" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="559" y="411" width="64" height="26" rx="5" fill="#DBF0E9"/>
+<text x="591" y="430" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="70" y="464" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">CC</text>
+<text x="150" y="464" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">1</text>
+<text x="236" y="464" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">6</text>
+<text x="320" y="464" font-size="16" fill="#102D47" font-weight="400" text-anchor="middle" letter-spacing="0">3,641</text>
+<rect x="399" y="446" width="64" height="26" rx="5" fill="#DBF0E9"/>
+<text x="431" y="465" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="479" y="446" width="64" height="26" rx="5" fill="#215EA6"/>
+<text x="511" y="465" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="718" y="464" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="802" y="464" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<text x="953" y="464" font-size="16" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">1,242,681</text>
+<rect x="559" y="446" width="64" height="26" rx="5" fill="#FCE5D5"/>
+<text x="591" y="465" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The initial V is included. A cap of 14 covers every target. The eight blue entries need at most 11.</text>
+</g>
+</svg>

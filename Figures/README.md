@@ -166,3 +166,24 @@ The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourie
 | [8.12](Original/CH08-12.svg) | [Atlas](../Tools/ch08_atlas.py) | The SG and ACV charts give two descriptions of 31 and 27. |
 | [8.13](Original/CH08-13.svg) | [Binary bands](../Tools/ch08_banderror.py) | The depth-two A minus C count repeats after 54 bits. The scaled weight difference approaches a periodic profile. |
 | [8.14](Original/CH08-14.svg) | [Renewal](../Tools/ch08_renewal.py) | At exponent 9/8 the 34 and 35 percent hypotheses lie on opposite sides of the limiting cutoff in (48). |
+
+## Chapter 9 · Generalized Fibonacci–Muhammad
+
+[Chapter 9](../Chapters/CH09.md) uses [shared plate settings](../Tools/ch09_plate.py). Each generator verifies the saved figures without arguments. Use `--write` to reproduce them.
+
+| Figure | Generator | Reading |
+|---|---|---|
+| [9.1](Original/CH09-01.svg) | [Mountain](../Tools/ch09_mountain.py) | Eight lists each supply all three final phases. |
+| [9.2](Original/CH09-02.svg) | [Mountain](../Tools/ch09_mountain.py) | The original six depth contributions add to 222 at excess budget ten. |
+| [9.3](Original/CH09-03.svg) | [Waiting costs](../Tools/ch09_costs.py) | A common period of fifteen produces a recurrence with nine lags counted with multiplicity. |
+| [9.4](Original/CH09-04.svg) | [Waiting costs](../Tools/ch09_costs.py) | Two final directions yield 48,011 births per phase modulo 15. |
+| [9.5](Original/CH09-05.svg) | [Ranked waits](../Tools/ch09_rank.py) | Saving one tick on the earlier legal move changes the growth rate. |
+| [9.6](Original/CH09-06.svg) | [Ranked waits](../Tools/ch09_rank.py) | The distance between the two launches controls the worst wait. |
+| [9.7](Original/CH09-07.svg) | [Phase lift](../Tools/ch09_lift.py) | Each of nine parents can be assigned a different output at a total cost of eighteen Vs. |
+| [9.8](Original/CH09-08.svg) | [Phase lift](../Tools/ch09_lift.py) | Three successive blocks supply 3, 9 and 27 possible phases. |
+| [9.9](Original/CH09-09.svg) | [Extremum](../Tools/ch09_extremum.py) | The deepest birth is unique through twelve Vs. Two maximize depth at thirteen. |
+| [9.10](Original/CH09-10.svg) | [Extremum](../Tools/ch09_extremum.py) | Two mirror rails and the path through 121 to 27. |
+| [9.11](Original/CH09-11.svg) | [Birth potential](../Tools/ch09_potential.py) | Nine local inequalities generate an all-depth lower bound. |
+| [9.12](Original/CH09-12.svg) | [Mixing radius](../Tools/ch09_radius.py) | Two sufficient height estimates for counting discrepancy at fixed accuracy. |
+| [9.13](Original/CH09-13.svg) | [Vertical cuts](../Tools/ch09_cuts.py) | Two prefix labels each supply the same complete table of ordered trit readings. |
+| [9.14](Original/CH09-14.svg) | [Vertical cuts](../Tools/ch09_cuts.py) | The least V budgets covering all targets when eight X actions are available. |

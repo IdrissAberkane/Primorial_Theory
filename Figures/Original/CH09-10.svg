@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt9-10-title pt9-10-desc">
+<title id="pt9-10-title">Eleven choices from 769 to 27</title>
+<desc id="pt9-10-desc">Two upper rails lead to 319. One isolated V takes 111 to 445. Four consecutive lower rails of depths 4, 3, 2 and 1 lead to 121. The last two lower rails produce 31 and 27.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 09      ·      FIG. 9.10</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Eleven choices from 769 to 27</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Factor 4u − 1 as 3ʳm before each move. Read each column from the odd input down to the odd output.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="163" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">PINCER  DEPTH</text>
+<circle cx="389" cy="158" r="6" fill="#215EA6"/>
+<text x="403" y="164" font-size="16" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">Upper rail</text>
+<circle cx="571" cy="158" r="6" fill="#006E66"/>
+<text x="585" y="164" font-size="16" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">Lower rail</text>
+<circle cx="759" cy="158" r="6" fill="#A74024"/>
+<text x="773" y="164" font-size="16" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">Single V</text>
+<text x="40" y="206" font-size="16" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Input x</text>
+<text x="40" y="301" font-size="16" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Depth r</text>
+<text x="40" y="373" font-size="16" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Core m</text>
+<text x="40" y="413" font-size="16" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Word</text>
+<text x="40" y="463" font-size="16" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Output x</text>
+<line x1="40" y1="221" x2="960" y2="221" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="40" y1="346" x2="960" y2="346" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="40" y1="432" x2="960" y2="432" stroke="#CCD9DB" stroke-width="1"/>
+<text x="188" y="206" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">769</text>
+<rect x="166" y="273" width="44" height="72" rx="2" fill="#215EA6"/>
+<text x="188" y="266" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="188" y="373" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">19</text>
+<rect x="157" y="389" width="62" height="33" rx="5" fill="#E1ECFB"/>
+<text x="188" y="412" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">VA⁴</text>
+<text x="188" y="463" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">607</text>
+<text x="261" y="206" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">607</text>
+<rect x="239" y="255" width="44" height="90" rx="2" fill="#215EA6"/>
+<text x="261" y="248" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="261" y="373" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="230" y="389" width="62" height="33" rx="5" fill="#E1ECFB"/>
+<text x="261" y="412" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">VA⁵</text>
+<text x="261" y="463" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">319</text>
+<text x="334" y="206" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">319</text>
+<rect x="312" y="309" width="44" height="36" rx="2" fill="#006E66"/>
+<text x="334" y="302" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="334" y="373" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">71</text>
+<rect x="303" y="389" width="62" height="33" rx="5" fill="#DBF0E9"/>
+<text x="334" y="412" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CA</text>
+<text x="334" y="463" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">283</text>
+<text x="407" y="206" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">283</text>
+<rect x="385" y="273" width="44" height="72" rx="2" fill="#006E66"/>
+<text x="407" y="266" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="407" y="373" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="376" y="389" width="62" height="33" rx="5" fill="#DBF0E9"/>
+<text x="407" y="412" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CA³</text>
+<text x="407" y="463" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">111</text>
+<text x="480" y="206" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">111</text>
+<line x1="458" y1="344" x2="502" y2="344" stroke="#A74024" stroke-width="4"/>
+<text x="480" y="338" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="480" y="373" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">223</text>
+<rect x="449" y="389" width="62" height="33" rx="5" fill="#FCE5D5"/>
+<text x="480" y="412" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<text x="480" y="463" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">445</text>
+<text x="553" y="206" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">445</text>
+<rect x="531" y="273" width="44" height="72" rx="2" fill="#006E66"/>
+<text x="553" y="266" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="553" y="373" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="522" y="389" width="62" height="33" rx="5" fill="#DBF0E9"/>
+<text x="553" y="412" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CA³</text>
+<text x="553" y="463" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">175</text>
+<text x="626" y="206" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">175</text>
+<rect x="604" y="291" width="44" height="54" rx="2" fill="#006E66"/>
+<text x="626" y="284" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="626" y="373" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="595" y="389" width="62" height="33" rx="5" fill="#DBF0E9"/>
+<text x="626" y="412" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CA²</text>
+<text x="626" y="463" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">103</text>
+<text x="699" y="206" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">103</text>
+<rect x="677" y="309" width="44" height="36" rx="2" fill="#006E66"/>
+<text x="699" y="302" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="699" y="373" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">23</text>
+<rect x="668" y="389" width="62" height="33" rx="5" fill="#DBF0E9"/>
+<text x="699" y="412" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CA</text>
+<text x="699" y="463" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">91</text>
+<text x="772" y="206" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">91</text>
+<rect x="750" y="327" width="44" height="18" rx="2" fill="#006E66"/>
+<text x="772" y="320" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="772" y="373" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">61</text>
+<rect x="741" y="389" width="62" height="33" rx="5" fill="#DBF0E9"/>
+<text x="772" y="412" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<text x="772" y="463" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">121</text>
+<text x="845" y="206" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">121</text>
+<rect x="823" y="255" width="44" height="90" rx="2" fill="#006E66"/>
+<text x="845" y="248" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="845" y="373" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="814" y="389" width="62" height="33" rx="5" fill="#DBF0E9"/>
+<text x="845" y="412" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CA⁴</text>
+<text x="845" y="463" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">31</text>
+<text x="918" y="206" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">31</text>
+<rect x="896" y="309" width="44" height="36" rx="2" fill="#006E66"/>
+<text x="918" y="302" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="918" y="373" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="887" y="389" width="62" height="33" rx="5" fill="#DBF0E9"/>
+<text x="918" y="412" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CA</text>
+<text x="918" y="463" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">27</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The suffix spends 32 X actions and 3 Vs. The four lower rails with depths 4, 3, 2, 1 lead to 121.</text>
+</g>
+</svg>

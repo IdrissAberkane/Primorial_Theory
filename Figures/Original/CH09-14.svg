@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt9-14-title pt9-14-desc">
+<title id="pt9-14-title">Eight horizontal moves open the 27-phase wheel</title>
+<desc id="pt9-14-desc">The four rows specify whether X and V counts are capped or exact. For 27 phases, the thresholds are seven, nine, nine and ten.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 09      ·      FIG. 9.14</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Eight horizontal moves open the 27-phase wheel</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each cell gives the least V budget that reaches every target from every start. The last move is X.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="167" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="0">X ACTIONS</text>
+<text x="187" y="167" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="0">V ACTIONS</text>
+<text x="423" y="167" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3 phases</text>
+<text x="638" y="167" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">9 phases</text>
+<text x="853" y="167" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">27 phases</text>
+<text x="40" y="216" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At most 8</text>
+<text x="187" y="216" font-size="18" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Ceiling</text>
+<rect x="329" y="184" width="188" height="47" rx="4" fill="#DBF0E9"/>
+<rect x="340" y="198" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="352" y="198" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="364" y="198" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="376" y="198" width="8" height="19" rx="1" fill="#006E66"/>
+<text x="504" y="216" font-size="25" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">4</text>
+<rect x="544" y="184" width="188" height="47" rx="4" fill="#E1ECFB"/>
+<rect x="555" y="198" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="567" y="198" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="579" y="198" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="591" y="198" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="603" y="198" width="8" height="19" rx="1" fill="#215EA6"/>
+<text x="719" y="216" font-size="25" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">5</text>
+<rect x="759" y="184" width="188" height="47" rx="4" fill="#FCE5D5"/>
+<rect x="770" y="198" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="782" y="198" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="794" y="198" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="806" y="198" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="818" y="198" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="830" y="198" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="842" y="198" width="8" height="19" rx="1" fill="#A74024"/>
+<text x="934" y="216" font-size="25" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">7</text>
+<text x="40" y="280" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At most 8</text>
+<text x="187" y="280" font-size="18" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Exact total</text>
+<rect x="329" y="248" width="188" height="47" rx="4" fill="#DBF0E9"/>
+<rect x="340" y="262" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="352" y="262" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="364" y="262" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="376" y="262" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="388" y="262" width="8" height="19" rx="1" fill="#006E66"/>
+<text x="504" y="280" font-size="25" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">5</text>
+<rect x="544" y="248" width="188" height="47" rx="4" fill="#E1ECFB"/>
+<rect x="555" y="262" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="567" y="262" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="579" y="262" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="591" y="262" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="603" y="262" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="615" y="262" width="8" height="19" rx="1" fill="#215EA6"/>
+<text x="719" y="280" font-size="25" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">6</text>
+<rect x="759" y="248" width="188" height="47" rx="4" fill="#FCE5D5"/>
+<rect x="770" y="262" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="782" y="262" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="794" y="262" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="806" y="262" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="818" y="262" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="830" y="262" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="842" y="262" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="854" y="262" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="866" y="262" width="8" height="19" rx="1" fill="#A74024"/>
+<text x="934" y="280" font-size="25" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">9</text>
+<text x="40" y="344" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Exactly 8</text>
+<text x="187" y="344" font-size="18" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Ceiling</text>
+<rect x="329" y="312" width="188" height="47" rx="4" fill="#DBF0E9"/>
+<rect x="340" y="326" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="352" y="326" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="364" y="326" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="376" y="326" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="388" y="326" width="8" height="19" rx="1" fill="#006E66"/>
+<text x="504" y="344" font-size="25" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">5</text>
+<rect x="544" y="312" width="188" height="47" rx="4" fill="#E1ECFB"/>
+<rect x="555" y="326" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="567" y="326" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="579" y="326" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="591" y="326" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="603" y="326" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="615" y="326" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="627" y="326" width="8" height="19" rx="1" fill="#215EA6"/>
+<text x="719" y="344" font-size="25" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">7</text>
+<rect x="759" y="312" width="188" height="47" rx="4" fill="#FCE5D5"/>
+<rect x="770" y="326" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="782" y="326" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="794" y="326" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="806" y="326" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="818" y="326" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="830" y="326" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="842" y="326" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="854" y="326" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="866" y="326" width="8" height="19" rx="1" fill="#A74024"/>
+<text x="934" y="344" font-size="25" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">9</text>
+<text x="40" y="408" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Exactly 8</text>
+<text x="187" y="408" font-size="18" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Exact total</text>
+<rect x="329" y="376" width="188" height="47" rx="4" fill="#DBF0E9"/>
+<rect x="340" y="390" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="352" y="390" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="364" y="390" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="376" y="390" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="388" y="390" width="8" height="19" rx="1" fill="#006E66"/>
+<rect x="400" y="390" width="8" height="19" rx="1" fill="#006E66"/>
+<text x="504" y="408" font-size="25" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">6</text>
+<rect x="544" y="376" width="188" height="47" rx="4" fill="#E1ECFB"/>
+<rect x="555" y="390" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="567" y="390" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="579" y="390" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="591" y="390" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="603" y="390" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="615" y="390" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="627" y="390" width="8" height="19" rx="1" fill="#215EA6"/>
+<rect x="639" y="390" width="8" height="19" rx="1" fill="#215EA6"/>
+<text x="719" y="408" font-size="25" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">8</text>
+<rect x="759" y="376" width="188" height="47" rx="4" fill="#FCE5D5"/>
+<rect x="770" y="390" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="782" y="390" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="794" y="390" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="806" y="390" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="818" y="390" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="830" y="390" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="842" y="390" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="854" y="390" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="866" y="390" width="8" height="19" rx="1" fill="#A74024"/>
+<rect x="878" y="390" width="8" height="19" rx="1" fill="#A74024"/>
+<text x="934" y="408" font-size="25" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">10</text>
+<line x1="40" y1="435" x2="960" y2="435" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="468" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Full input classes checked</text>
+<text x="423" y="468" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">19,683</text>
+<text x="638" y="468" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">59,049</text>
+<text x="853" y="468" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">177,147</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At 27 phases, one X alone needs 79 waits in the worst case. Allowing up to eight cuts that cost to seven.</text>
+</g>
+</svg>

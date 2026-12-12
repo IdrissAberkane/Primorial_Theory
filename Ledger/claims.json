@@ -4366,5 +4366,776 @@
     ],
     "review": "PROOF_AUDIT.md · Session 009.2 · 12 December 2026 · CH04.COR004",
     "supersedes": null
+  },
+  {
+    "id": "CH09.LEM001",
+    "title": "Muhammad–Mountain at fixed horizontal depth",
+    "hypotheses": "Positive root 1 after the compulsory V. Final X and capped waits, fixed depth.",
+    "status": "proved",
+    "sources": [
+      "ARC.S01.01",
+      "PFM.L03",
+      "ISO.R07"
+    ],
+    "uses": [
+      "CH07.COR001",
+      "CH07.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH09-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Mountain.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_mountain.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM001",
+    "title": "The Fibonacci–Muhammad lower bound",
+    "hypotheses": "Reduced births, at least 3q Vs allowed. Count the charged plans.",
+    "status": "proved",
+    "sources": [
+      "ARC.S01.01",
+      "PFM.L04",
+      "PFM.L08",
+      "PFM.L09",
+      "ISO.R07"
+    ],
+    "uses": [
+      "CH09.LEM001",
+      "CH07.COR001",
+      "CH08.LEM002",
+      "CH08.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH09-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Mountain.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_mountain.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.LEM002",
+    "title": "Clearing unequal waiting periods with positive coefficients",
+    "hypotheses": "Positive integer charges and periods, nonempty finite inventory, injective parsing.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.06",
+      "ARC.S03.16",
+      "PFM.L03",
+      "PFM.L04",
+      "GEN.P30"
+    ],
+    "uses": [
+      "CH08.THM001",
+      "CH08.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH09-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WaitingCosts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_costs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM002",
+    "title": "Generalized Fibonacci–Muhammad growth and its inverse",
+    "hypotheses": "Same inventory. Compare cumulative counts with a common terminal reserve.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.16",
+      "PFM.L04",
+      "GEN.P30"
+    ],
+    "uses": [
+      "CH09.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH09-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WaitingCosts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_costs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.COR001",
+    "title": "Distinct births at simultaneous ternary and quinary precision",
+    "hypotheses": "The stated three radix-16 maps on positive integers. Observation primes three and five.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.16",
+      "PFM.L03",
+      "PFM.L04",
+      "GEN.P19",
+      "ISO.R18"
+    ],
+    "uses": [
+      "CH07.LEM002",
+      "CH09.LEM002",
+      "CH09.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH09-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WaitingCosts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_costs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.LEM003",
+    "title": "Ordering the legal waits",
+    "hypotheses": "Full legality after the boundary. Earlier rank decisions made afresh.",
+    "status": "proved",
+    "sources": [
+      "PFM.L03",
+      "ISO.R05",
+      "GEN.P30"
+    ],
+    "uses": [
+      "CH09.LEM001",
+      "CH07.COR001",
+      "CH08.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH09-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RankedWaits.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_rank.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM003",
+    "title": "An ACV tribonacci bound with a horizontal cutoff",
+    "hypotheses": "Nonnegative excess budget, possibly a finite horizontal cutoff.",
+    "status": "proved",
+    "sources": [
+      "PFM.L03",
+      "PFM.L04",
+      "ISO.R07"
+    ],
+    "uses": [
+      "CH09.LEM003",
+      "CH09.THM001",
+      "CH09.LEM002",
+      "CH09.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH09-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RankedWaits.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_rank.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.PROP001",
+    "title": "The two launches for one target",
+    "hypotheses": "A single horizontal birth, either letter, any starting phase.",
+    "status": "proved",
+    "sources": [
+      "GEN.P19",
+      "ISO.R18",
+      "PFM.L03"
+    ],
+    "uses": [
+      "CH07.LEM002",
+      "CH07.THM003",
+      "CH09.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH09-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RankedWaits.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_rank.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM004",
+    "title": "The least universal budget for a single exchange",
+    "hypotheses": "One horizontal action, exact V count and terminal padding.",
+    "status": "proved",
+    "sources": [
+      "DIA.L16",
+      "DIA.L17",
+      "PFM.L03"
+    ],
+    "uses": [
+      "CH09.PROP001",
+      "CH07.LEM002",
+      "CH08.COR003"
+    ],
+    "figures": [
+      "Figures/Original/CH09-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RankedWaits.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_rank.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.PROP002",
+    "title": "Cutting each address at its last allotted V",
+    "hypotheses": "Prefix stopping immediately on the numbered V. Allow infinitely many unpruned addresses.",
+    "status": "proved",
+    "sources": [
+      "PFM.L04",
+      "PFM.L08",
+      "ISO.R07",
+      "ARC.S11.02"
+    ],
+    "uses": [
+      "CH07.COR001",
+      "CH08.LEM002",
+      "CH09.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH09-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VerticalCuts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_cuts.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM005",
+    "title": "The cost of independent observations",
+    "hypotheses": "Selected cut parents, consecutive phase readings, equal weights. Optional joint target at the end.",
+    "status": "proved",
+    "sources": [
+      "GEN.P19",
+      "ISO.R18",
+      "DIA.L16",
+      "DIA.L17",
+      "PFM.L03",
+      "ARC.S03.14"
+    ],
+    "uses": [
+      "CH09.PROP001",
+      "CH09.PROP002",
+      "CH09.THM004",
+      "CH07.THM003",
+      "CH07.LEM003",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH09-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VerticalCuts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_rank.py",
+      "Certificates/ch09_cuts.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.LEM004",
+    "title": "The least wait is a recoverable digit",
+    "hypotheses": "Full input row, one prime denominator, specified common block length.",
+    "status": "proved",
+    "sources": [
+      "DIA.L16",
+      "DIA.L17",
+      "DIA.L18"
+    ],
+    "uses": [
+      "CH07.LEM002",
+      "CH07.COR001",
+      "CH06.THM002",
+      "CH08.COR003"
+    ],
+    "figures": [
+      "Figures/Original/CH09-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseLift.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_lift.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM006",
+    "title": "The sharp price of gaining precision",
+    "hypotheses": "Arbitrary hidden lifts. Fixed V total, one prescribed letter and common positive quota.",
+    "status": "proved",
+    "sources": [
+      "DIA.L16",
+      "DIA.L17",
+      "DIA.L18",
+      "DIA.L19"
+    ],
+    "uses": [
+      "CH09.LEM004",
+      "CH07.LEM002",
+      "CH06.THM002",
+      "CH08.COR003",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH09-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseLift.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_lift.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.PROP003",
+    "title": "The exact time to a fresh phase",
+    "hypotheses": "Fixed letters and equal conditional selection at each block.",
+    "status": "proved",
+    "sources": [
+      "DIA.L18",
+      "DIA.L19"
+    ],
+    "uses": [
+      "CH09.THM006",
+      "CH09.LEM004",
+      "CH07.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH09-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseLift.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_lift.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.LEM005",
+    "title": "Numerical capacity and the backward block decoder",
+    "hypotheses": "Positive coordinates. Decoder applies along reduced addresses from 1.",
+    "status": "proved",
+    "sources": [
+      "PFM.L05",
+      "PFM.L13"
+    ],
+    "uses": [
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH09-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Extremum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_extremum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM007",
+    "title": "The eight-V extremum and the first tied maximum",
+    "hypotheses": "Reduced root 1, V ceilings 1 through 13, final X required.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.02",
+      "PFM.L05",
+      "PFM.L06",
+      "PFM.L15"
+    ],
+    "uses": [
+      "CH07.COR001",
+      "CH08.THM002",
+      "CH09.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH09-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Extremum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_extremum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.PROP004",
+    "title": "The horizontal clock and the pincer staircase to 27",
+    "hypotheses": "Odd core and the given pincer depth classes, with the displayed finite root path.",
+    "status": "proved",
+    "sources": [
+      "PFM.L11",
+      "PFM.L12",
+      "PFM.L13",
+      "PFM.L14",
+      "PFM.L15"
+    ],
+    "uses": [
+      "CH01.LEM005",
+      "CH07.COR001",
+      "CH09.LEM005",
+      "CH09.THM007"
+    ],
+    "figures": [
+      "Figures/Original/CH09-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Extremum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_extremum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.LEM006",
+    "title": "A local inequality for a finite set of horizontal choices",
+    "hypotheses": "Uniform positive bounded function on the half-coordinates above 1.",
+    "status": "proved",
+    "sources": [
+      "PFM.L04",
+      "PFM.L08",
+      "ISO.R07",
+      "GEN.P30"
+    ],
+    "uses": [
+      "CH07.COR001",
+      "CH09.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH09-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BirthPotential.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_potential.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM008",
+    "title": "A uniform reproduction factor of 29/10",
+    "hypotheses": "Fourteen observed trits. Truncate each pre-V horizontal run to 18 actions.",
+    "status": "proved",
+    "sources": [
+      "PFM.L03",
+      "PFM.L04",
+      "ISO.R07"
+    ],
+    "uses": [
+      "CH09.LEM006",
+      "CH09.LEM001",
+      "CH09.PROP002",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH09-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BirthPotential.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_potential.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.LEM007",
+    "title": "How much budget reaches the last half?",
+    "hypotheses": "Whole final-height section at one fixed horizontal order, unpruned for the box calculation.",
+    "status": "proved",
+    "sources": [
+      "GEN.P27",
+      "ISO.R25",
+      "DIA.L20"
+    ],
+    "uses": [
+      "CH07.LEM002",
+      "CH08.LEM003",
+      "CH08.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH09-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MixingRadius.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_radius.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM009",
+    "title": "A uniform height radius of order $K\\log^2 K$ at fixed accuracy",
+    "hypotheses": "All orders through a finite depth, unweighted counts at or above the specified relative height.",
+    "status": "proved",
+    "sources": [
+      "ISO.R25",
+      "GEN.P27",
+      "DIA.L20"
+    ],
+    "uses": [
+      "CH09.LEM007",
+      "CH08.PROP003",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH09-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MixingRadius.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_radius.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM009",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM010",
+    "title": "A variational formula for the universal rate",
+    "hypotheses": "Minimize cut cardinality over all positive integer half-coordinates above 1.",
+    "status": "proved",
+    "sources": [
+      "PFM.L04",
+      "PFM.L08",
+      "PFM.L09",
+      "ISO.R07",
+      "ARC.S03.16"
+    ],
+    "uses": [
+      "CH09.PROP002",
+      "CH09.LEM006",
+      "CH09.THM008",
+      "CH08.LEM002",
+      "CH07.LEM001",
+      "CH07.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH09-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VerticalCuts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_cuts.py",
+      "Certificates/ch09_potential.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM010",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.COR002",
+    "title": "A fixed terminal phase has the same worst-case rate",
+    "hypotheses": "Worst starting half-coordinate. Fixed target or sublinear modulus.",
+    "status": "proved",
+    "sources": [
+      "PFM.L03",
+      "PFM.L04",
+      "PFM.L08",
+      "ISO.R18",
+      "GEN.P19"
+    ],
+    "uses": [
+      "CH09.THM010",
+      "CH09.PROP001",
+      "CH09.PROP002",
+      "CH09.LEM001",
+      "CH07.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH09-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RankedWaits.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_cuts.py",
+      "Certificates/ch09_rank.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.PROP005",
+    "title": "Buying many independent samples with a horizontal ceiling",
+    "hypotheses": "Root 1 with specified observation moduli, independent under equal counting. The upper rate concerns all starting inputs.",
+    "status": "proved",
+    "sources": [
+      "PFM.L03",
+      "PFM.L04",
+      "PFM.L08",
+      "DIA.L16",
+      "DIA.L17",
+      "ARC.S03.14"
+    ],
+    "uses": [
+      "CH09.THM005",
+      "CH09.THM008",
+      "CH09.PROP002",
+      "CH08.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH09-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VerticalCuts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_cuts.py",
+      "Certificates/ch09_rank.py",
+      "Certificates/ch09_potential.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM011",
+    "title": "Sharp universal budgets for eight horizontal moves",
+    "hypotheses": "Full integrality, nonempty births, eight X slots. Each budget is exact or capped as stated.",
+    "status": "proved",
+    "sources": [
+      "PFM.L03",
+      "PFM.L04",
+      "PFM.L06",
+      "ISO.R07",
+      "ISO.R18",
+      "DIA.L16"
+    ],
+    "uses": [
+      "CH08.THM002",
+      "CH09.THM005",
+      "CH09.PROP001",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH09-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseAccess.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_access.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM011",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.COR003",
+    "title": "Exponential supply on the 27-phase wheel",
+    "hypotheses": "Root 1 after mandatory V. Output modulus 27. Either a single capped observation or repeated exact blocks.",
+    "status": "proved",
+    "sources": [
+      "PFM.L03",
+      "PFM.L04",
+      "ISO.R07",
+      "ARC.S01.01"
+    ],
+    "uses": [
+      "CH09.THM011",
+      "CH09.THM008",
+      "CH09.PROP002",
+      "CH09.THM005",
+      "CH07.COR001",
+      "CH09.THM007"
+    ],
+    "figures": [
+      "Figures/Original/CH09-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseAccess.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_access.py",
+      "Certificates/ch09_potential.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.COR003",
+    "supersedes": null
   }
 ]

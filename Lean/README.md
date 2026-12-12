@@ -192,3 +192,21 @@ The [session record](../Sessions/007.md) lists complementary calculations. The i
 [Session 009](../Sessions/009.md) lists the eight accompanying certificates. The full analytic and asymptotic arguments appear in the chapter. All 24 manuscript results have partial formal coverage.
 
 [RootPair](RootPair.md) and [DyadicGap](DyadicGap.md) add twelve checks in [Session 009.2](../Sessions/009.2.md). They verify the signed pairing, the finite boundary correction and the dyadic mass inequalities at every length.
+
+## Chapter 9 · 12 December 2026
+
+[Chapter 9](../Chapters/CH09.md) adds nine units with 151 checked theorems. Each of the 26 snippets is a verbatim excerpt from the linked unit.
+
+| Report | Theorems | Checked components |
+|---|---:|---|
+| [Mountain](Mountain.md) | 21 | Recovery of ranked packets, absence of duplicate plans and the Fibonacci identity |
+| [WaitingCosts](WaitingCosts.md) | 19 | Period splitting, rational comparisons, mixed-radix path injection |
+| [RankedWaits](RankedWaits.md) | 18 | Ordered waits, tribonacci recursion and cyclic gaps |
+| [VerticalCuts](VerticalCuts.md) | 15 | Prefix recovery, product counts, supermultiplicativity and the finite telescoping identity |
+| [PhaseLift](PhaseLift.md) | 18 | Spacing, hidden digits, matching and sample quotas |
+| [Extremum](Extremum.md) | 18 | Eight-V frontier, binary filters, pincer rows and the pair of deepest thirteen-V addresses |
+| [BirthPotential](BirthPotential.md) | 19 | Finite stopping, the two-trit table, all-depth propagation conditional on the large table |
+| [MixingRadius](MixingRadius.md) | 14 | Simplex box bounds, dimension splits and mixture arithmetic |
+| [PhaseAccess](PhaseAccess.md) | 9 | Terminal recurrence, monotonicity of universal coverage, integer threshold at 29 Vs |
+
+[Session 010](../Sessions/010.md) gives the independent checks. The large integer tables, analytic inequalities and variational proof retain their documented written or computational scope. All 26 results have partial formal coverage.

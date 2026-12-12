@@ -153,6 +153,32 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH08.THM010](Chapters/CH08.md) | What a colour bound buys at the working exponent | proved | CH08.LEM003, CH08.PROP003, CH03.THM002, CH07.COR001 | partial |
 | [CH04.THM009](Chapters/CH04.md) | Horizontal launches, vertical transfer and the two roots | proved | CH01.LEM005, CH04.EX002, CH04.PROP006 | partial |
 | [CH04.COR004](Chapters/CH04.md) | A permanent loss in dyadic address mass | proved | CH04.THM009 | partial |
+| [CH09.LEM001](Chapters/CH09.md) | Muhammad–Mountain at fixed horizontal depth | proved | CH07.COR001, CH07.LEM002 | partial |
+| [CH09.THM001](Chapters/CH09.md) | The Fibonacci–Muhammad lower bound | proved | CH09.LEM001, CH07.COR001, CH08.LEM002, CH08.PROP002 | partial |
+| [CH09.LEM002](Chapters/CH09.md) | Clearing unequal waiting periods with positive coefficients | proved | CH08.THM001, CH08.PROP001 | partial |
+| [CH09.THM002](Chapters/CH09.md) | Generalized Fibonacci–Muhammad growth and its inverse | proved | CH09.LEM002 | partial |
+| [CH09.COR001](Chapters/CH09.md) | Distinct births at simultaneous ternary and quinary precision | proved | CH07.LEM002, CH09.LEM002, CH09.THM002 | partial |
+| [CH09.LEM003](Chapters/CH09.md) | Ordering the legal waits | proved | CH09.LEM001, CH07.COR001, CH08.COR001 | partial |
+| [CH09.THM003](Chapters/CH09.md) | An ACV tribonacci bound with a horizontal cutoff | proved | CH09.LEM003, CH09.THM001, CH09.LEM002, CH09.THM002 | partial |
+| [CH09.PROP001](Chapters/CH09.md) | The two launches for one target | proved | CH07.LEM002, CH07.THM003, CH09.LEM001 | partial |
+| [CH09.THM004](Chapters/CH09.md) | The least universal budget for a single exchange | proved | CH09.PROP001, CH07.LEM002, CH08.COR003 | partial |
+| [CH09.PROP002](Chapters/CH09.md) | Cutting each address at its last allotted V | proved | CH07.COR001, CH08.LEM002, CH09.LEM001 | partial |
+| [CH09.THM005](Chapters/CH09.md) | The cost of independent observations | proved | CH09.PROP001, CH09.PROP002, CH09.THM004, CH07.THM003, CH07.LEM003, CH07.COR001 | partial |
+| [CH09.LEM004](Chapters/CH09.md) | The least wait is a recoverable digit | proved | CH07.LEM002, CH07.COR001, CH06.THM002, CH08.COR003 | partial |
+| [CH09.THM006](Chapters/CH09.md) | The sharp price of gaining precision | proved | CH09.LEM004, CH07.LEM002, CH06.THM002, CH08.COR003, CH07.COR001 | partial |
+| [CH09.PROP003](Chapters/CH09.md) | The exact time to a fresh phase | proved | CH09.THM006, CH09.LEM004, CH07.LEM002 | partial |
+| [CH09.LEM005](Chapters/CH09.md) | Numerical capacity and the backward block decoder | proved | CH07.COR001 | partial |
+| [CH09.THM007](Chapters/CH09.md) | The eight-V extremum and the first tied maximum | proved | CH07.COR001, CH08.THM002, CH09.LEM005 | partial |
+| [CH09.PROP004](Chapters/CH09.md) | The horizontal clock and the pincer staircase to 27 | proved | CH01.LEM005, CH07.COR001, CH09.LEM005, CH09.THM007 | partial |
+| [CH09.LEM006](Chapters/CH09.md) | A local inequality for a finite set of horizontal choices | proved | CH07.COR001, CH09.PROP002 | partial |
+| [CH09.THM008](Chapters/CH09.md) | A uniform reproduction factor of 29/10 | proved | CH09.LEM006, CH09.LEM001, CH09.PROP002, CH07.COR001 | partial |
+| [CH09.LEM007](Chapters/CH09.md) | How much budget reaches the last half? | proved | CH07.LEM002, CH08.LEM003, CH08.PROP003 | partial |
+| [CH09.THM009](Chapters/CH09.md) | A uniform height radius of order $K\log^2 K$ at fixed accuracy | proved | CH09.LEM007, CH08.PROP003, CH07.COR001 | partial |
+| [CH09.THM010](Chapters/CH09.md) | A variational formula for the universal rate | proved | CH09.PROP002, CH09.LEM006, CH09.THM008, CH08.LEM002, CH07.LEM001, CH07.LEM002 | partial |
+| [CH09.COR002](Chapters/CH09.md) | A fixed terminal phase has the same worst-case rate | proved | CH09.THM010, CH09.PROP001, CH09.PROP002, CH09.LEM001, CH07.LEM002 | partial |
+| [CH09.PROP005](Chapters/CH09.md) | Buying many independent samples with a horizontal ceiling | proved | CH09.THM005, CH09.THM008, CH09.PROP002, CH08.LEM002 | partial |
+| [CH09.THM011](Chapters/CH09.md) | Sharp universal budgets for eight horizontal moves | proved | CH08.THM002, CH09.THM005, CH09.PROP001, CH07.COR001 | partial |
+| [CH09.COR003](Chapters/CH09.md) | Exponential supply on the 27-phase wheel | proved | CH09.THM011, CH09.THM008, CH09.PROP002, CH09.THM005, CH07.COR001, CH09.THM007 | partial |
 
 ## Approved objectives
 
@@ -168,7 +194,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 19 |
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 24 |
-| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 0 |
+| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 26 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 0 |
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 0 |
 | [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 0 |

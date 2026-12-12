@@ -1,6 +1,8 @@
 # Primorial Theory · Current state
 
-**Checkpoint 009.2 · 12 December 2026 · Signed launches and dyadic mass**
+**Checkpoint 010 · 12 December 2026 · Generalized Fibonacci–Muhammad**
+
+[Session 010](Sessions/010.md) adds [CH09](Chapters/CH09.md) at local tag `chapter-09` and completes Book III. The 26 results have 91 direct dependencies, fourteen figures and nine Lean units. The signed-root results in Chapter 4 are preserved.
 
 [Session 009.2](Sessions/009.2.md) adds CH04.THM009 and CH04.COR004 at local tag session-009.2. Formula (42) transfers specified weights. The two roots agree in total pure counts at each complete lap. Formula (48) gives an irreversible dyadic gap over all depths.
 
@@ -27,10 +29,12 @@
 | Record | Current scope |
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
-| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md) and [CH08](Chapters/CH08.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 145 manuscript results. Session 009.2 adds two results. |
-| [Proof audit](PROOF_AUDIT.md) | 145 written proofs with partial formal coverage, including two worked examples. The first 143 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 1,336 checked theorems in 66 units, 51 certificates and 97 reproducible chapter figures. |
+| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md) and [CH09](Chapters/CH09.md) have manuscript text. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 171 manuscript results. Session 010 adds 26 results. |
+| [Proof audit](PROOF_AUDIT.md) | 171 written proofs with partial formal coverage, including two worked examples. The first 145 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 1,487 checked theorems in 75 units, 60 certificates and 111 reproducible chapter figures. |
+
+**Chapter 9 scope.** Equations (1)–(15) give the original Fibonacci guarantee, the multi-period characteristic polynomial and the ACV tribonacci improvement. Equations (16)–(28) distinguish sharp one-step reserves, product observations and precision gain. CH09.THM007 gives the first two maximizers at a common V ceiling. The 14-trit certificate in CH09.THM008 gives $29/10$ per extra V in a lower bound. CH09.THM010 proves $2.9<\chi\le3$ for the worst-input growth constant. Equations (49)–(53) give the four access thresholds and a uniform lower bound of 743,794,287 distinct births per phase modulo 27 from 1 at a ceiling of 29 Vs. CH09.THM009 bounds the discrepancy of an entire cumulative height section under equal counts. Keep that estimate separate from the independent selections and from physical Hurwitz masses.
 
 **Chapter 8 scope.** CH08.COR001 corrects both continuation costs in ISO.R05. CH08.THM003 compares starting phases under exact and capped V budgets. CH08.THM005 proves exact cancellation across complete blocks under (26). CH08.COR002 separates addresses from distinct integers. In the actual $n$-bit band from root 1, CH08.THM008 gives periodic count differences and CH08.THM009 bounds the total variation of the normalized physical mass modulo $q=3^r$ by $O_{k,s}((q/n)^k)$ for fixed X depth or ceiling $k\ge1$. The colour shares of the missing population in CH08.THM010 are separate hypotheses. At $s=9/8$ the sufficient estimate has limiting threshold $0.343157<p_\infty<0.343159$ by (48).
 
@@ -40,4 +44,4 @@
 
 **Chapter 5 scope.** CH05.THM001 proves the proposed exponent $1/48$. CH05.THM002 improves it to $7/164$ with a logarithmic factor and hence $1/24$ without it. Use the complete prime count through $\sqrt n$ for angular errors and the complete odd-prime count for spin confinement. At a prime square the inclusive list adds one zero. For a band mean reinstate the factor in CH05.COR002. The horizontal estimates in ARC §§07–08 are available. Vertical sector counts require a finite-grid correction. The weighted assertion in GEN.P31 has its own audit entry. For a fixed layer distinguish a common cutoff on prime bases from a ceiling on moduli, as in CH05.COR003 and PROP003. Earlier orientation and dimension conventions are recorded in [Session 004](Sessions/004.md) and [Session 003](Sessions/003.md).
 
-Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH09 · Generalized Fibonacci–Muhammad](Chapters/CH09.md) in Book III. Wait for the user's direction. Final offline HTML assembly remains deferred.
+Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH10 · The first and second principles](Chapters/CH10.md) in Book IV. Wait for the user's direction. Final offline HTML assembly remains deferred.
