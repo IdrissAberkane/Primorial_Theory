@@ -9,3 +9,21 @@
 DIA Figure 3 is an HTML and CSS bar in [L30](../Sources/ACV_Diagonal_Hypercubes_and_Hurwitz_Compounding_V2_Illustrated.html#l30). Its data and original markup are preserved. The 53 DIA SVGs account for the other illustrations. Standalone copies add an SVG namespace where needed and restore the case of viewBox on PFM’s five appendix images. Source bytes are unchanged.
 
 For new plates use a permanent chapter and figure ID, a viewBox, a unique title and description, a caption, text or shape cues in addition to colour and sufficient contrast. Put each plate under Original. Include the data or a reproducible generator for quantitative diagrams. Use the [notation palette](../Foundations/NOTATION.md) for ACV colours and specify the statistic, population, quotient and weight.
+
+## Chapter 1 · Refinement and transport
+
+All nine [chapter figures](../Chapters/CH01.md) have a 1000 by 560 viewBox. [The generator](../Tools/ch01_figures.py) computes the arithmetic locally. Run `python3 -B Tools/ch01_figures.py` to compare each saved file with a new rendering. For an intentional revision to these plates, the same command with `--write` updates the nine SVGs.
+
+| Plate | Mathematical content |
+|---|---|
+| [1.1](Original/CH01-01.svg) | The Legendre window for 5 at four resolutions. Each bar is a residue count. |
+| [1.2](Original/CH01-02.svg) | The same three parents split at 6 and 9. Dots count visits. |
+| [1.3](Original/CH01-03.svg) | Squared coefficients for an interval of length five. |
+| [1.4](Original/CH01-04.svg) | Two additive boxes, with a collision in the first. |
+| [1.5](Original/CH01-05.svg) | Three squared corner differences in one parent. |
+| [1.6](Original/CH01-06.svg) | Scaled energy and information for lengths 1 through 60. The rings mark exact zeroes. |
+| [1.7](Original/CH01-07.svg) | Three input and output subcells of the AC word. Colours trace the residual parameter. |
+| [1.8](Original/CH01-08.svg) | The first nine ticks and the first three legal AC launches from 1. Colours distinguish launches. |
+| [1.9](Original/CH01-09.svg) | Two ternary digits and the binary code 13. Blue and green indicate the first actions A and C, red indicates a blocked start, and navy highlights AC. |
+
+Figures 1.1–1.6 use uniform visits. Figures 1.7–1.9 use the coordinate $u=(x+1)/2$ on the indicated cells. No physical endpoint weights enter these diagrams.

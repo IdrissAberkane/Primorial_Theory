@@ -72,6 +72,15 @@ def check_views(out):
     for p in (ROOT/'Lean/Checked').rglob('*.lean'):
         s=p.read_text(encoding='utf-8')
         require(not re.search(r'\b(sorry|admit|axiom|unsafe)\b',s) and '#print axioms' in s,'Review Lean trust '+str(p))
+    for unit in ('Cylinders','Refinement','Contrasts','Square','Clock'):
+        path=ROOT/'Lean'/'Checked'/(unit+'.lean')
+        report=(ROOT/'Lean'/(unit+'.md')).read_text(encoding='utf-8')
+        require(sha(path.read_bytes()) in report,unit+'.lean verification record')
+    chapter=(ROOT/'Chapters/CH01.md').read_text(encoding='utf-8')
+    units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
+    snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
+    require(len(snippets)>=5 and all(any(code in unit for unit in units) for code in snippets),
+            'CH01 excerpt differs from checked Lean source')
     for folder in ('Archive','Figures/Source','Lean/Source','Certificates/Source'):
         actual={x.relative_to(ROOT).as_posix() for x in (ROOT/folder).rglob('*') if x.is_file() and not x.name.startswith('.')}
         want={k for k in out if k.startswith(folder+'/')}
@@ -143,7 +152,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action',choices=['check','refresh','trace'],nargs='?',default='check')
     parser.add_argument('claim',nargs='?')
-    parser.add_argument('--full',action='store_true',help='Also run local Lean and the independent census')
+    parser.add_argument('--full',action='store_true',help='Also run local Lean, numerical checks and figure reproduction')
     args=parser.parse_args()
     history_check()
     out,items,edges,claims=derived()
@@ -159,7 +168,8 @@ def main():
         trace(args.claim)
     if args.full:
         sys.stdout.flush()
-        for runner in ('Lean/check.py','Certificates/boundary.py'):
+        for runner in ('Lean/check.py','Certificates/boundary.py','Certificates/ch01.py',
+                       'Certificates/ch01_interaction.py','Certificates/ch01_words.py','Tools/ch01_figures.py'):
             subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
 if __name__=='__main__':
     main()

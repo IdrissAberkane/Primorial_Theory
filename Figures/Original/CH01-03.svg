@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt1-3-title pt1-3-desc">
+<title id="pt1-3-title">Old frequencies and new frequencies</title>
+<desc id="pt1-3-desc">Two even cells get 2 and 1 visits. Two odd cells get 1 each. The mode zero is constant. The squared coefficients at one, two and three are one twenty-fifth each.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK I</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 01      ·      FIG. 1.3</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Old frequencies and new frequencies</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Five observations, 0 through 4. Refining modulo 2 to modulo 4 separates the two odd frequencies.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="43" y="179" font-size="21" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Count split</text>
+<rect x="43" y="221" width="145" height="66" rx="6" fill="#DBF0E9"/>
+<text x="115" y="248" font-size="18" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">Even</text>
+<text x="115" y="272" font-size="15" fill="#006E66" font-weight="500" text-anchor="middle" letter-spacing="0">3 visits</text>
+<line x1="188" y1="254" x2="233" y2="228" stroke="#006E66" stroke-width="1.8"/>
+<text x="247" y="234" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">0 mod 4</text>
+<circle cx="355" cy="228" r="8" fill="#006E66"/>
+<circle cx="379" cy="228" r="8" fill="#006E66"/>
+<line x1="188" y1="254" x2="233" y2="280" stroke="#006E66" stroke-width="1.8"/>
+<text x="247" y="286" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">2 mod 4</text>
+<circle cx="355" cy="280" r="8" fill="#006E66"/>
+<rect x="43" y="355" width="145" height="66" rx="6" fill="#E1ECFB"/>
+<text x="115" y="382" font-size="18" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">Odd</text>
+<text x="115" y="406" font-size="15" fill="#215EA6" font-weight="500" text-anchor="middle" letter-spacing="0">2 visits</text>
+<line x1="188" y1="388" x2="233" y2="362" stroke="#215EA6" stroke-width="1.8"/>
+<text x="247" y="368" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">1 mod 4</text>
+<circle cx="355" cy="362" r="8" fill="#215EA6"/>
+<line x1="188" y1="388" x2="233" y2="414" stroke="#215EA6" stroke-width="1.8"/>
+<text x="247" y="420" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">3 mod 4</text>
+<circle cx="355" cy="414" r="8" fill="#215EA6"/>
+<line x1="440" y1="163" x2="440" y2="466" stroke="#CCD9DB" stroke-width="1"/>
+<text x="480" y="179" font-size="21" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Squared Fourier coefficients</text>
+<rect x="483" y="211" width="94" height="189" rx="7" fill="#DBF0E9"/>
+<text x="530" y="246" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">k = 0</text>
+<text x="530" y="305" font-size="23" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">25/25</text>
+<text x="530" y="370" font-size="16" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">constant</text>
+<rect x="600" y="211" width="94" height="189" rx="7" fill="#FCE5D5"/>
+<text x="647" y="246" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">k = 1</text>
+<text x="647" y="305" font-size="23" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1/25</text>
+<text x="647" y="370" font-size="16" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">new</text>
+<rect x="717" y="211" width="94" height="189" rx="7" fill="#DBF0E9"/>
+<text x="764" y="246" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">k = 2</text>
+<text x="764" y="305" font-size="23" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1/25</text>
+<text x="764" y="370" font-size="16" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">old</text>
+<rect x="834" y="211" width="94" height="189" rx="7" fill="#FCE5D5"/>
+<text x="881" y="246" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">k = 3</text>
+<text x="881" y="305" font-size="23" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1/25</text>
+<text x="881" y="370" font-size="16" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">new</text>
+<text x="480" y="447" font-size="21" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">Energy gain     1/25 + 1/25 = 2/25</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The old nonconstant frequency survives at k = 2. The odd frequencies measure the uneven split.</text>
+</g>
+</svg>

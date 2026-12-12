@@ -48,6 +48,22 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 
 **Arithmodynamics** studies these entropies, constrained transformations and expenditure. A permutation, a coordinate average and a refinement of an observation are three different operations. Specify the measure before and after each operation. In particular, entropy and normalized Haarness have different denominators under refinement. See [GEN#P06][], [ARC#s03][], [ARC#s09][] and [ARC#s10][].
 
+### Refinement in [Chapter 1](../Chapters/CH01.md)
+
+Use the positive base modulus $D$ or $Q$ and a refinement factor $r\ge2$. The factor may be composite. In a split $D\to Dr$, the parent is $a=[x]_D$, the residual integer $t=(x-a)/D$ and the new label $j=[t]_r$. With total weight $W$, put $p_{aj}=N_{aj}/W$, $z_{aj}=p_{aj}-p_a/r$ and $b_a=p_a-1/D$. The variables $N_{aj}$ and the entries of the parent tables $C_a$ are unnormalized sums of weights.
+
+| Symbol | Convention |
+|---|---|
+| $\mathrm e_m(x)$ | $\exp(2\pi i x/m)$. Italic $e_q$ above denotes a CRT idempotent. |
+| $\mathcal F_D$ | Total energy $D\sum_a(p_a-1/D)^2$. Reserve $E_D$ for total variation. |
+| $\Delta_r X(D)$ | $X_{Dr}-X_D$ on the same population. A multiple difference is the alternating sum on the indicated cube of divisors. |
+| $B_D(L)$ | $[L]_D(D-[L]_D)$. For an equally weighted progression of step coprime to $D$, this is $L^2\mathcal F_D=LD E_D$. |
+| $\mathcal I_K(Q)$ | Mixed energy $\prod_{i\in K}\Delta_{r_i}\mathcal F(Q)$ for pairwise coprime factors $r_i$. They may share primes with $Q$. |
+| $\partial_B C_a$ | Alternating sum over a pair of labels on each axis. The first label on every axis has positive sign. |
+| $I$ in THM003 | Conditional mutual information $\Delta_r\Delta_s\mathcal N(Q)$ in nats. |
+| $\kappa$ in THM004 | The integer shift $(w(\alpha)-\beta)/M$ in the affine strip. Record both $DR$ and $MR$ when comparing residual laws modulo $R$. |
+| $\mathfrak G(w)$ | For ACV, $2^e+\beta$ encodes a formal word. The binary output residue $\beta$ is in the $u$ coordinate. |
+
 ## 4. Spirality and the Chinese Central Theorem (CCT)
 
 For the normalized residue $\theta_q(n)=[n]_q/q$, the signed additive rotation is $\sigma_q(n)=[n]_q$ when $[n]_q\le q/2$, and $[n]_q-q$ otherwise. For **odd** $q$, spin $s_q(n)=\operatorname{sgn}\sigma_q(n)$ includes zero at multiples of $q$. Multiplicative orientation $\epsilon_q(r)=\left(\frac{r}{q}\right)$ for $q\nmid r$ is the Legendre symbol. These two signs answer different questions. **Spirality** includes both rotation and transport by units at higher precision. See [ARC#s04][].

@@ -42,3 +42,17 @@ An independent [finite test](../Certificates/boundary.py) built histograms for e
 ## Adding a verification
 
 Preserve the imported copy. Put each adaptation in its own namespaced file under `Checked/`, document the exact theorem and source ID, and include an axiom report for each claim. Review the mathematical scope and axiom lists by hand. Record the compiler, any dependency revisions, the exact file hash and any unformalized hypotheses in the audit. A numerical test or a compiled algebraic subclaim alone cannot certify a chapter.
+
+## Chapter 1 · 12 December 2026
+
+Lean 4.36.0 checked **54 additional declarations** with warnings treated as errors. Each linked record identifies its statements, SHA-256 digest, axiom report and boundary of formalization. The five inline excerpts in [Chapter 1](../Chapters/CH01.md) are compared to checked source text on every standard check.
+
+| Record | Declarations | Main coverage |
+|---|---:|---|
+| [Cylinders](Cylinders.md) | 14 | Inverse maps, CRT, unit progressions, composition, legal lifts and the decoder at 13 |
+| [Refinement](Refinement.md) | 14 | Projection, integer energy and signed charges, endpoint telescoping and entropy coefficients |
+| [Contrasts](Contrasts.md) | 5 | Pair differences, two-row reduction and the five parent tables at $p=5$ |
+| [Square](Square.md) | 11 | Strict growth, scalar mixed energy, divisibility for balanced margins and the binary Fourier example |
+| [Clock](Clock.md) | 10 | Every AC launch time and output trit from 1, plus the stopping-count recurrence identity |
+
+The complete mathematical proofs are in the chapter. The formal units cover selected steps. In particular, the general corner induction, KL inequalities, passage to Borel probability and dimension argument are written proofs. Run `python3 -B Tools/project.py check --full` from the project directory to repeat all six units, the finite checks and the nine plate comparisons.

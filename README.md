@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Chapter 1 · The hereditary Primorial fractal and its conservation laws](Chapters/CH01.md) opens with the twenty integers from 6 to 25. It derives the exact cost of a refinement, isolates interactions between several directions and follows the same observations through legal affine words. There are 13 results with proofs, nine [coloured diagrams](Figures/README.md) and five [new Lean units](Lean/README.md).
+
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
 | Book | Subject | Chapter files |
@@ -31,7 +33,7 @@ Each of the 24 chapter files contains the assignment approved in the [conversati
 - [Conversation](Archive/README.md) indexes the recovered exchanges with their original TeX annotations and regenerated diagrams.
 - [Source inventory](Sources/manifest.json) identifies the six immutable inputs. [Asset register](Sources/assets.tsv) maps every extracted figure and code block to the original bytes. [Figure notes](Figures/README.md) explain the illustrations.
 - [Claim format](Templates/README.md) defines permanent identifiers and the difference between mathematical, numerical and compiler evidence.
-- [Continuation rules](AGENTS.md) describe how to extend the project. [Session 000](Sessions/000.md) records the initialization and tests.
+- [Continuation rules](AGENTS.md) describe how to extend the project. [Session 000](Sessions/000.md) records the initialization and [Session 001](Sessions/001.md) records Chapter 1.
 
 ## Local checks
 
@@ -39,6 +41,7 @@ Run these commands from this directory. The standard checks need Python 3.10 or 
 
 ```sh
 python3 -B Tools/project.py check
+python3 -B Tools/project.py trace CH01.THM002
 python3 -B Tools/project.py trace GEN.P01
 python3 -B Tools/project.py trace ARC.S07.04
 python3 -B Tools/test_continuity.py

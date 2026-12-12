@@ -6,8 +6,21 @@
 
 The live claim register is [claims.json](Ledger/claims.json). Each dependency points from the result to the earlier claim it uses. Imported references identify provenance. Only an explicit manuscript review can change the proof status.
 
-Initialization only. No research claim has been signed off. [Three compiled checks](Lean/README.md) cover specific steps of GEN.P01 and a finite example.
-
+| ID | Claim | Status | Uses | Lean |
+|---|---|---|---|---|
+| [CH01.LEM001](Chapters/CH01.md) | Finite addresses and hereditary cylinders | proved | — | partial |
+| [CH01.LEM002](Chapters/CH01.md) | Independent coordinate symmetries | proved | CH01.LEM001 | partial |
+| [CH01.THM001](Chapters/CH01.md) | The hereditary Primorial fractal theorem | proved | CH01.LEM001 | partial |
+| [CH01.LEM003](Chapters/CH01.md) | Two ways to group the Fourier modes | proved | CH01.LEM001, CH01.THM001 | partial |
+| [CH01.LEM004](Chapters/CH01.md) | Signed boundary charges and the cost of a broken symmetry | proved | CH01.LEM002, CH01.THM001 | partial |
+| [CH01.PROP001](Chapters/CH01.md) | Intervals, nonunit steps and complete cycles | proved | CH01.THM001, CH01.LEM003 | partial |
+| [CH01.PROP002](Chapters/CH01.md) | Additive boxes and the arithmetic of their faces | proved | CH01.LEM003, CH01.LEM004 | partial |
+| [CH01.THM002](Chapters/CH01.md) | Mixed energy at every order and a sharp integer lower bound | proved | CH01.LEM001, CH01.LEM003, CH01.PROP001 | partial |
+| [CH01.COR001](Chapters/CH01.md) | Which directions of an additive box cancel a joint interaction? | proved | CH01.THM002, CH01.PROP002 | partial |
+| [CH01.THM003](Chapters/CH01.md) | The two equality laws for energy and information | proved | CH01.THM001, CH01.THM002, CH01.PROP001 | partial |
+| [CH01.THM004](Chapters/CH01.md) | The affine Baker correspondence at every residual resolution | proved | CH01.LEM001, CH01.THM001, CH01.LEM003, CH01.LEM004, CH01.PROP001, CH01.THM002 | partial |
+| [CH01.LEM005](Chapters/CH01.md) | A complete clock for the legal launch positions | proved | CH01.THM004, CH01.PROP001 | partial |
+| [CH01.PROP003](Chapters/CH01.md) | Gödel addresses and the fixed-schedule ACV fractal | proved | CH01.THM004 | partial |
 
 ## Approved objectives
 
@@ -15,7 +28,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 
 | Chapter | Objective | Planned inputs | Registered claims |
 |---|---|---|---:|
-| [CH01](Chapters/CH01.md) | hereditary Primorial fractal theorem | — | 0 |
+| [CH01](Chapters/CH01.md) | hereditary Primorial fractal theorem | — | 13 |
 | [CH02](Chapters/CH02.md) | Primorial symmetry algebra | CH01 | 0 |
 | [CH03](Chapters/CH03.md) | relative arithmetic dimensionality and complexity-inversion theorem | CH01, CH02 | 0 |
 | [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 0 |

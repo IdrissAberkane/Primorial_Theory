@@ -1,1 +1,388 @@
-[]
+[
+  {
+    "id": "CH01.LEM001",
+    "title": "Finite addresses and hereditary cylinders",
+    "hypotheses": "Positive integer resolutions. Any factor r ≥ 2 for the split. Prime r for the next-digit interpretation.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S05.01",
+      "ARC.S05.06",
+      "ARC.S06.06",
+      "ISO.R37",
+      "GEN.P03",
+      "GEN.P06"
+    ],
+    "uses": [],
+    "figures": [
+      "Figures/Original/CH01-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Cylinders.lean",
+      "Lean/Checked/Refinement.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch01.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH01.LEM002",
+    "title": "Independent coordinate symmetries",
+    "hypotheses": "Independent unit-affine maps of the CRT factors. Fixed mirror parameter for composition, compatible parameters across levels.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.03",
+      "ARC.S03.04",
+      "ARC.S03.06"
+    ],
+    "uses": [
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH01-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Cylinders.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch01.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH01.THM001",
+    "title": "The hereditary Primorial fractal theorem",
+    "hypotheses": "A single finite list with fixed nonnegative weights of positive total at D and Dr. D ≥ 1 and r ≥ 2.",
+    "status": "proved",
+    "sources": [
+      "ARC.S06.06",
+      "ARC.S09.03",
+      "ARC.S10.02",
+      "ARC.S10.03",
+      "ARC.S10.04"
+    ],
+    "uses": [
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH01-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Refinement.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch01.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH01.LEM003",
+    "title": "Two ways to group the Fourier modes",
+    "hypotheses": "The fixed law of THM001. The row-length formula requires an equally weighted nonempty interval.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.10",
+      "ARC.S03.11",
+      "ARC.S04.03",
+      "ARC.S04.04",
+      "GEN.P06",
+      "PFM.L17"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH01-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Square.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch01.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH01.LEM004",
+    "title": "Signed boundary charges and the cost of a broken symmetry",
+    "hypotheses": "Fine and coarse permutations commute with reduction. The same signed array is pushed forward by summing.",
+    "status": "proved",
+    "sources": [
+      "ARC.S09.02",
+      "ARC.S03.07"
+    ],
+    "uses": [
+      "CH01.LEM002",
+      "CH01.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH01-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Refinement.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch01.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH01.PROP001",
+    "title": "Intervals, nonunit steps and complete cycles",
+    "hypotheses": "L ≥ 1 visits of weight 1. Integral offset and step, including step 0. Prime r for the two daughter cases.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P02",
+      "ISO.R38",
+      "ARC.S03.08",
+      "ARC.S03.11",
+      "ARC.S06.06"
+    ],
+    "uses": [
+      "CH01.THM001",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH01-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Boundary.lean",
+      "Lean/Checked/Cylinders.lean",
+      "Lean/Checked/Refinement.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/boundary.py",
+      "Certificates/ch01.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH01.PROP002",
+    "title": "Additive boxes and the arithmetic of their faces",
+    "hypotheses": "Finite integral parameter box with positive side lengths, each tuple weighted equally and all collisions retained.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "ISO.R30",
+      "ARC.S03.07"
+    ],
+    "uses": [
+      "CH01.LEM003",
+      "CH01.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH01-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Cylinders.lean",
+      "Lean/Checked/Refinement.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch01.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH01.THM002",
+    "title": "Mixed energy at every order and a sharp integer lower bound",
+    "hypotheses": "Q ≥ 1. Pairwise coprime axes of size at least 2. Fixed nonnegative weights, W > 0. Integer weights for the lower bound. Unit step modulo the top and weight 1 for (5).",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "ARC.S09.03",
+      "ARC.S06.06"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.LEM003",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH01-01.svg",
+      "Figures/Original/CH01-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Contrasts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch01_interaction.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH01.COR001",
+    "title": "Which directions of an additive box cancel a joint interaction?",
+    "hypotheses": "The uniform parameter box of PROP002 and the coprime axes of THM002.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "ISO.R30",
+      "ARC.S03.12"
+    ],
+    "uses": [
+      "CH01.THM002",
+      "CH01.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH01-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Cylinders.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch01_interaction.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH01.THM003",
+    "title": "The two equality laws for energy and information",
+    "hypotheses": "Q ≥ 1, coprime r,s ≥ 2. Fixed weighted law for the information identity. Equal weights, L ≥ 1 and step coprime to Qrs for (7).",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.03",
+      "ARC.S03.12",
+      "ARC.S06.06"
+    ],
+    "uses": [
+      "CH01.THM001",
+      "CH01.THM002",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH01-01.svg",
+      "Figures/Original/CH01-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Square.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch01.py",
+      "Certificates/ch01_interaction.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH01.THM004",
+    "title": "The affine Baker correspondence at every residual resolution",
+    "hypotheses": "Chronological integral affine words. Fixed carrier coprime to each of the pairwise coprime input radices. Same transported weights and any residual modulus R ≥ 1.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.02",
+      "ARC.S05.06",
+      "ARC.S05.07",
+      "ARC.S09.04",
+      "GEN.P11",
+      "GEN.P18",
+      "ISO.R15",
+      "ISO.R32",
+      "DIA.L02",
+      "PFM.L16",
+      "PFM.L23",
+      "VX.L08"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.THM001",
+      "CH01.LEM003",
+      "CH01.LEM004",
+      "CH01.PROP001",
+      "CH01.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH01-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Cylinders.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch01_words.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH01.LEM005",
+    "title": "A complete clock for the legal launch positions",
+    "hypotheses": "Integral root and word as in THM004. B a positive power of the carrier, 1 modulo each input prime and 1 modulo 4 when 2 occurs. Resolutions supported on input primes.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.04",
+      "GEN.P12",
+      "GEN.P13",
+      "ISO.R01",
+      "ISO.R33",
+      "ISO.R34",
+      "DIA.L06"
+    ],
+    "uses": [
+      "CH01.THM004",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH01-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Clock.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch01_words.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH01.PROP003",
+    "title": "Gödel addresses and the fixed-schedule ACV fractal",
+    "hypotheses": "Formal ACV actions in u, without pruning. A fixed sequence of finite nonnegative waits for the ternary set. Standard 3-adic distance.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.03",
+      "ARC.S05.05",
+      "DIA.L02",
+      "PFM.L23",
+      "ISO.R06"
+    ],
+    "uses": [
+      "CH01.THM004"
+    ],
+    "figures": [
+      "Figures/Original/CH01-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Cylinders.lean",
+      "Lean/Checked/Clock.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch01_words.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.PROP003",
+    "supersedes": null
+  }
+]

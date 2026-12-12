@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt1-7-title pt1-7-desc">
+<title id="pt1-7-title">The AC word carries a free integer</title>
+<desc id="pt1-7-desc">At residue resolution three the three legal classes 6, 15, 24 modulo 27 correspond to 5, 13, 21 modulo 24. Both sides retain the same labels.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK I</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 01      ·      FIG. 1.7</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The AC word carries a free integer</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">First apply A, then C. Input 6 + 9t maps to output 5 + 8t, with the same residual index t.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="155" y="180" font-size="15" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">INPUT  /  MOD 27</text>
+<text x="500" y="180" font-size="15" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">RESIDUAL INDEX</text>
+<text x="845" y="180" font-size="15" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">OUTPUT  /  MOD 24</text>
+<rect x="81" y="207" width="148" height="60" rx="8" fill="#DBF0E9"/>
+<text x="155" y="245" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="771" y="207" width="148" height="60" rx="8" fill="#DBF0E9"/>
+<text x="845" y="245" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="229" y1="237" x2="464" y2="237" stroke="#006E66" stroke-width="2"/>
+<line x1="536" y1="237" x2="771" y2="237" stroke="#006E66" stroke-width="2"/>
+<path d="M759 231 l12 6 -12 6" fill="none" stroke="#006E66" stroke-width="2"/>
+<circle cx="500" cy="237" r="29" fill="#006E66"/>
+<text x="500" y="244" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="81" y="290" width="148" height="60" rx="8" fill="#E1ECFB"/>
+<text x="155" y="328" font-size="24" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="771" y="290" width="148" height="60" rx="8" fill="#E1ECFB"/>
+<text x="845" y="328" font-size="24" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<line x1="229" y1="320" x2="464" y2="320" stroke="#215EA6" stroke-width="2"/>
+<line x1="536" y1="320" x2="771" y2="320" stroke="#215EA6" stroke-width="2"/>
+<path d="M759 314 l12 6 -12 6" fill="none" stroke="#215EA6" stroke-width="2"/>
+<circle cx="500" cy="320" r="29" fill="#215EA6"/>
+<text x="500" y="327" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="81" y="373" width="148" height="60" rx="8" fill="#FCE5D5"/>
+<text x="155" y="411" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">24</text>
+<rect x="771" y="373" width="148" height="60" rx="8" fill="#FCE5D5"/>
+<text x="845" y="411" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">21</text>
+<line x1="229" y1="403" x2="464" y2="403" stroke="#A74024" stroke-width="2"/>
+<line x1="536" y1="403" x2="771" y2="403" stroke="#A74024" stroke-width="2"/>
+<path d="M759 397 l12 6 -12 6" fill="none" stroke="#A74024" stroke-width="2"/>
+<circle cx="500" cy="403" r="29" fill="#A74024"/>
+<text x="500" y="410" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="155" y="469" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Cell mass  1/27</text>
+<text x="500" y="469" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">Haar ratio  9/8</text>
+<text x="845" y="469" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Cell mass  1/24</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">In each strip the conditional masses are 1/3. The ambient cell masses change by a factor of 9/8.</text>
+</g>
+</svg>
