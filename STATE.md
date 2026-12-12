@@ -1,6 +1,8 @@
 # Primorial Theory · Current state
 
-**Checkpoint 008.1 · 12 December 2026 · Relative V phases**
+**Checkpoint 009 · 12 December 2026 · The multidimensional Pascal–Muhammad vector field**
+
+[Session 009](Sessions/009.md) adds [CH08](Chapters/CH08.md) at local tag `chapter-08`. Its 24 results carry 74 direct dependencies, 14 figures and nine Lean units. All previous sessions including the Chapter 4 phase matrix are preserved.
 
 [Session 008.1](Sessions/008.1.md) adds CH04.PROP006 at local tag session-008.1. The matrix of directed shifts captures the labelled phases up to a common turn. Figure 4.18 displays all three ternary levels.
 
@@ -23,10 +25,12 @@
 | Record | Current scope |
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
-| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md) and [CH07](Chapters/CH07.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 119 manuscript results. Session 008.1 adds one proposition. |
-| [Proof audit](PROOF_AUDIT.md) | 119 written proofs with partial formal coverage, including two worked examples. The first 118 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 1,109 checked theorems in 55 units, 42 certificates and 82 reproducible chapter figures. |
+| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md) and [CH08](Chapters/CH08.md) have manuscript text. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 143 manuscript results. Session 009 adds 24 results. |
+| [Proof audit](PROOF_AUDIT.md) | 143 written proofs with partial formal coverage, including two worked examples. The first 119 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 1,324 checked theorems in 64 units, 50 certificates and 96 reproducible chapter figures. |
+
+**Chapter 8 scope.** CH08.COR001 corrects both continuation costs in ISO.R05. CH08.THM003 compares starting phases under exact and capped V budgets. CH08.THM005 proves exact cancellation across complete blocks under (26). CH08.COR002 separates addresses from distinct integers. In the actual $n$-bit band from root 1, CH08.THM008 gives periodic count differences and CH08.THM009 bounds the total variation of the normalized physical mass modulo $q=3^r$ by $O_{k,s}((q/n)^k)$ for fixed X depth or ceiling $k\ge1$. The colour shares of the missing population in CH08.THM010 are separate hypotheses. At $s=9/8$ the sufficient estimate has limiting threshold $0.343157\ldots$.
 
 **Chapter 7 scope.** Equations (4)–(7) retain prefix legality across carriers and (12)–(13) count legal schedules. Equations (15)–(19) optimize the initial V wait for the stated suffix family. Finite phase coverage alone need not imply numerical reach, as shown by CH07.COR003. Equations (21)–(30) specify the branch weighting, actual mass and common-start hypothesis for the finite window. Equations (31)–(38) apply to the inverse under independent carrier Haar, with the full-cycle condition for exact periodic contraction.
 
@@ -34,4 +38,4 @@
 
 **Chapter 5 scope.** CH05.THM001 proves the proposed exponent $1/48$. CH05.THM002 improves it to $7/164$ with a logarithmic factor and hence $1/24$ without it. Use the complete prime count through $\sqrt n$ for angular errors and the complete odd-prime count for spin confinement. At a prime square the inclusive list adds one zero. For a band mean reinstate the factor in CH05.COR002. The horizontal estimates in ARC §§07–08 are available. Vertical sector counts require a finite-grid correction. The weighted assertion in GEN.P31 has its own audit entry. For a fixed layer distinguish a common cutoff on prime bases from a ceiling on moduli, as in CH05.COR003 and PROP003. Earlier orientation and dimension conventions are recorded in [Session 004](Sessions/004.md) and [Session 003](Sessions/003.md).
 
-Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH08 · The multidimensional Pascal–Muhammad vector field](Chapters/CH08.md) in Book III. Wait for the user's direction. Final offline HTML assembly remains deferred.
+Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH09 · Generalized Fibonacci–Muhammad](Chapters/CH09.md) in Book III. Wait for the user's direction. Final offline HTML assembly remains deferred.

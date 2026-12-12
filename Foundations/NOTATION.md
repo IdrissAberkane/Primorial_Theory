@@ -193,6 +193,20 @@ Endpoint colours in **A, B, C** order are blue, red, green. Their $x$ residues a
 | $\kappa$, $\lambda_Q$ | $3/32$ and $(3/2)4^{-(2+3(Q-1))}$ in (28). |
 | $D(n)$, $d_0$, $F$ | For (32)–(34), the discrepancy of the complete prime spectrum at $n$, assigned one on an empty row for the estimate only. A divisor face has base $d_0$ and free prime set $F$. |
 
+### Direction budgets and physical bands in [Chapter 8](../Chapters/CH08.md)
+
+| Symbol | Convention |
+|---|---|
+| $T_a,\ U_a=z_a T_a,\ R_D$ | The operator acts on the terminal test. Read $T_aT_b$ as first $a$, then $b$. The formal sum $R_D$ allows any word in $D$, including the empty word. |
+| $\mathbf n,\ k,\ v,\ c$ | Exact direction counts, total X actions, V actions and C actions. A ceiling includes equality. A birth at positive depth ends with X. An endpoint may also have a terminal V tail. |
+| $e,\lambda,h$ | In ACV, $e=k+c+2v$, $\lambda=\log_2(3/2)$ and $h=e-k\log_2 3$. This multiplier height excludes the affine correction in (19). |
+| $F_{k,v}^{(r)}(a),\ G_{k,u}(z)$ | Birth polynomials in the half-coordinate $u$. The first records cost and output phase modulo $3^r$ with at most $v$ waits. The second keeps the cost with no V ceiling. |
+| $D_i,\ Q,\ P_i,\ P$ | Denominator of horizontal letter $i$, observed modulus, period $P_i=Q\prod_{\ell=i}^k D_\ell$ of wait $i$, and $P=P_1$. With a terminal wait $P_{k+1}=Q$. |
+| $C_b(v),\ w$ | Count of schedules reaching phase $b$ at exact V budget $v$, and the carry in (25) from the sum of the reduced waits. Count schedules before identifying equal endpoints. |
+| $n,\ q,\ N_b(n),\ W_b(n)$ | In (39)–(43) the observed coordinate is odd $x$ with $2^{n-1}\le x<2^n$. Count endpoints in phase $b\bmod q$, $q=3^r$, or sum their physical masses $(3x+1)^{-s}$. |
+| $a_s,\ c_s,\ \rho_s,\ q_s$ | Inverse multiplier weights $(3/2)^s,(3/4)^s,4^{-s}$ and mean horizontal factor $(a_s+c_s)/3$. |
+| $\kappa(x),\ \mathscr D_k,\ U_k$ | Reduced X depth from 1, set of positive odd $x$ at depth greater than $k$ including infinite depth, and its total physical mass for $s>1$. |
+
 ### Relative dimensions and cost conventions in Chapter 3
 
 For the fixed family $\mathcal F$, use $\mathfrak D_{\mathcal F}(x)$ for all labelled reduced witnesses in [CH03](../Chapters/CH03.md). An empty fibre has minimum cost $+\infty$. The root 1 has dimension zero. A binary SG address writes $z$ with no initial zeros. Its length is $\lfloor\log_2 x\rfloor$ and $d_{\rm SG}=d_2$ counts maximal runs. For any fixed base $b$, $d_b$ counts runs of its canonical digits in $z$.

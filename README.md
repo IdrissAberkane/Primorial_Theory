@@ -26,6 +26,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 7 · The universal hereditary Baker correspondence](Chapters/CH07.md) opens Book III. A running minimum at each prime records every earlier division. The chapter gives the exact initial wait for ACV phase targets, an integer coverage test for fixed-width codes, the transition for finite ACV windows and an exact period law for inverse distributions. [Session 008](Sessions/008.md) records 19 results, eleven figures and seven new Lean units.
 
+[Chapter 8 · The multidimensional Pascal–Muhammad vector field](Chapters/CH08.md) counts the same legal paths by different choices of direction. At fixed horizontal depth the differences between ACV phase counts repeat in actual binary bands. The chapter gives a uniform discrepancy bound for physical Hurwitz weights, including $s=9/8$. [Session 009](Sessions/009.md) records 24 results, fourteen figures and nine new Lean units.
+
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
 | Book | Subject | Chapter files |
@@ -53,6 +55,8 @@ Run these commands from this directory. The standard checks need Python 3.10 or 
 
 ```sh
 python3 -B Tools/project.py check
+python3 -B Tools/project.py trace CH08.THM005
+python3 -B Tools/project.py trace CH08.THM009
 python3 -B Tools/project.py trace CH06.THM004
 python3 -B Tools/project.py trace CH06.THM007
 python3 -B Tools/project.py trace CH07.THM001

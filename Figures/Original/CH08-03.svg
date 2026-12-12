@@ -1,0 +1,337 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt8-3-title pt8-3-desc">
+<title id="pt8-3-title">All 125 legal prefixes of length three</title>
+<desc id="pt8-3-desc">The three tables cover x from 000 to 222. Entries are grouped by their first letter. At residue 001 six paths are legal. At the integer root 1, two survive deletion of the C loop.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 08      ·      FIG. 8.3</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">All 125 legal prefixes of length three</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each row starts at x modulo 27, written in base three. Each coloured block is one chronological word.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="59" y="158" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">x</text>
+<text x="87" y="158" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">WORDS</text>
+<text x="322" y="158" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">n</text>
+<text x="59" y="187" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">000</text>
+<rect x="85" y="170" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="102" y="187" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VCC</text>
+<rect x="122" y="170" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="139" y="187" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VCV</text>
+<rect x="159" y="170" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="176" y="187" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVA</text>
+<rect x="196" y="170" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="213" y="187" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="322" y="187" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="59" y="218" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">001</text>
+<rect x="85" y="201" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="102" y="218" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CCC</text>
+<rect x="122" y="201" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="139" y="218" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CCV</text>
+<rect x="159" y="201" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="176" y="218" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVA</text>
+<rect x="196" y="201" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="213" y="218" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVV</text>
+<rect x="233" y="201" width="34" height="24" rx="4" fill="#6B4E9B"/>
+<text x="250" y="218" font-size="14" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">VAV</text>
+<rect x="270" y="201" width="34" height="24" rx="4" fill="#6B4E9B"/>
+<text x="287" y="218" font-size="14" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="322" y="218" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="59" y="249" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">002</text>
+<rect x="85" y="232" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="102" y="249" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">ACC</text>
+<rect x="122" y="232" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="139" y="249" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">ACV</text>
+<rect x="159" y="232" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="176" y="249" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AVA</text>
+<rect x="196" y="232" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="213" y="249" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AVV</text>
+<rect x="233" y="232" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="250" y="249" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVC</text>
+<rect x="270" y="232" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="287" y="249" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="322" y="249" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="59" y="280" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">010</text>
+<rect x="85" y="263" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="102" y="280" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VCA</text>
+<rect x="122" y="263" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="139" y="280" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VCV</text>
+<rect x="159" y="263" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="176" y="280" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVA</text>
+<rect x="196" y="263" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="213" y="280" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="322" y="280" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="59" y="311" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">011</text>
+<rect x="85" y="294" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="102" y="311" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CAV</text>
+<rect x="122" y="294" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="139" y="311" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVV</text>
+<rect x="159" y="294" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="176" y="311" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VAA</text>
+<rect x="196" y="294" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="213" y="311" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VAV</text>
+<rect x="233" y="294" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="250" y="311" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="322" y="311" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="59" y="342" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">012</text>
+<rect x="85" y="325" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="102" y="342" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AVC</text>
+<rect x="122" y="325" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="139" y="342" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AVV</text>
+<rect x="159" y="325" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="176" y="342" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVC</text>
+<rect x="196" y="325" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="213" y="342" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="322" y="342" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="59" y="373" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">020</text>
+<rect x="85" y="356" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="102" y="373" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VCV</text>
+<rect x="122" y="356" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="139" y="373" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVA</text>
+<rect x="159" y="356" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="176" y="373" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="322" y="373" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="59" y="404" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">021</text>
+<rect x="85" y="387" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="102" y="404" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVC</text>
+<rect x="122" y="387" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="139" y="404" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVV</text>
+<rect x="159" y="387" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="176" y="404" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VAC</text>
+<rect x="196" y="387" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="213" y="404" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VAV</text>
+<rect x="233" y="387" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="250" y="404" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="322" y="404" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="59" y="435" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">022</text>
+<rect x="85" y="418" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="102" y="435" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AAV</text>
+<rect x="122" y="418" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="139" y="435" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AVV</text>
+<rect x="159" y="418" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="176" y="435" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVC</text>
+<rect x="196" y="418" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="213" y="435" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="322" y="435" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="344" y1="145" x2="344" y2="445" stroke="#CCD9DB" stroke-width="1"/>
+<text x="370" y="158" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">x</text>
+<text x="398" y="158" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">WORDS</text>
+<text x="633" y="158" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">n</text>
+<text x="370" y="187" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">100</text>
+<rect x="396" y="170" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="413" y="187" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VCC</text>
+<rect x="433" y="170" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="450" y="187" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VCV</text>
+<rect x="470" y="170" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="487" y="187" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVA</text>
+<rect x="507" y="170" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="524" y="187" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="633" y="187" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="370" y="218" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">101</text>
+<rect x="396" y="201" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="413" y="218" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CCA</text>
+<rect x="433" y="201" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="450" y="218" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CCV</text>
+<rect x="470" y="201" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="487" y="218" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVA</text>
+<rect x="507" y="201" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="524" y="218" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVV</text>
+<rect x="544" y="201" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="561" y="218" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VAV</text>
+<rect x="581" y="201" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="598" y="218" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="633" y="218" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="370" y="249" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">102</text>
+<rect x="396" y="232" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="413" y="249" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">ACV</text>
+<rect x="433" y="232" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="450" y="249" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AVA</text>
+<rect x="470" y="232" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="487" y="249" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AVV</text>
+<rect x="507" y="232" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="524" y="249" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVC</text>
+<rect x="544" y="232" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="561" y="249" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="633" y="249" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="370" y="280" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">110</text>
+<rect x="396" y="263" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="413" y="280" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VCA</text>
+<rect x="433" y="263" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="450" y="280" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VCV</text>
+<rect x="470" y="263" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="487" y="280" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVA</text>
+<rect x="507" y="263" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="524" y="280" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="633" y="280" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="370" y="311" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">111</text>
+<rect x="396" y="294" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="413" y="311" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CAA</text>
+<rect x="433" y="294" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="450" y="311" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CAV</text>
+<rect x="470" y="294" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="487" y="311" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVV</text>
+<rect x="507" y="294" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="524" y="311" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VAA</text>
+<rect x="544" y="294" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="561" y="311" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VAV</text>
+<rect x="581" y="294" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="598" y="311" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="633" y="311" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="370" y="342" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">112</text>
+<rect x="396" y="325" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="413" y="342" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AVC</text>
+<rect x="433" y="325" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="450" y="342" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AVV</text>
+<rect x="470" y="325" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="487" y="342" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVC</text>
+<rect x="507" y="325" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="524" y="342" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="633" y="342" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="370" y="373" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">120</text>
+<rect x="396" y="356" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="413" y="373" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VCV</text>
+<rect x="433" y="356" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="450" y="373" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVA</text>
+<rect x="470" y="356" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="487" y="373" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="633" y="373" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="370" y="404" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">121</text>
+<rect x="396" y="387" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="413" y="404" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVC</text>
+<rect x="433" y="387" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="450" y="404" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVV</text>
+<rect x="470" y="387" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="487" y="404" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VAC</text>
+<rect x="507" y="387" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="524" y="404" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VAV</text>
+<rect x="544" y="387" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="561" y="404" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="633" y="404" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="370" y="435" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">122</text>
+<rect x="396" y="418" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="413" y="435" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AAC</text>
+<rect x="433" y="418" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="450" y="435" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AAV</text>
+<rect x="470" y="418" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="487" y="435" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AVV</text>
+<rect x="507" y="418" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="524" y="435" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVC</text>
+<rect x="544" y="418" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="561" y="435" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="633" y="435" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="655" y1="145" x2="655" y2="445" stroke="#CCD9DB" stroke-width="1"/>
+<text x="681" y="158" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">x</text>
+<text x="709" y="158" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">WORDS</text>
+<text x="944" y="158" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">n</text>
+<text x="681" y="187" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">200</text>
+<rect x="707" y="170" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="724" y="187" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VCC</text>
+<rect x="744" y="170" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="761" y="187" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VCV</text>
+<rect x="781" y="170" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="798" y="187" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVA</text>
+<rect x="818" y="170" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="835" y="187" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="944" y="187" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="681" y="218" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">201</text>
+<rect x="707" y="201" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="724" y="218" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CCV</text>
+<rect x="744" y="201" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="761" y="218" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVA</text>
+<rect x="781" y="201" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="798" y="218" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVV</text>
+<rect x="818" y="201" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="835" y="218" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VAV</text>
+<rect x="855" y="201" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="872" y="218" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="944" y="218" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="681" y="249" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">202</text>
+<rect x="707" y="232" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="724" y="249" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">ACA</text>
+<rect x="744" y="232" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="761" y="249" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">ACV</text>
+<rect x="781" y="232" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="798" y="249" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AVA</text>
+<rect x="818" y="232" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="835" y="249" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AVV</text>
+<rect x="855" y="232" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="872" y="249" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVC</text>
+<rect x="892" y="232" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="909" y="249" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="944" y="249" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="681" y="280" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">210</text>
+<rect x="707" y="263" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="724" y="280" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VCA</text>
+<rect x="744" y="263" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="761" y="280" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VCV</text>
+<rect x="781" y="263" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="798" y="280" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVA</text>
+<rect x="818" y="263" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="835" y="280" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="944" y="280" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="681" y="311" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">211</text>
+<rect x="707" y="294" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="724" y="311" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CAC</text>
+<rect x="744" y="294" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="761" y="311" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CAV</text>
+<rect x="781" y="294" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="798" y="311" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVV</text>
+<rect x="818" y="294" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="835" y="311" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VAA</text>
+<rect x="855" y="294" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="872" y="311" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VAV</text>
+<rect x="892" y="294" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="909" y="311" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="944" y="311" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="681" y="342" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">212</text>
+<rect x="707" y="325" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="724" y="342" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AVC</text>
+<rect x="744" y="325" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="761" y="342" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AVV</text>
+<rect x="781" y="325" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="798" y="342" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVC</text>
+<rect x="818" y="325" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="835" y="342" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="944" y="342" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="681" y="373" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">220</text>
+<rect x="707" y="356" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="724" y="373" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VCV</text>
+<rect x="744" y="356" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="761" y="373" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVA</text>
+<rect x="781" y="356" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="798" y="373" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="944" y="373" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="681" y="404" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">221</text>
+<rect x="707" y="387" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="724" y="404" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVC</text>
+<rect x="744" y="387" width="34" height="24" rx="4" fill="#DBF0E9"/>
+<text x="761" y="404" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">CVV</text>
+<rect x="781" y="387" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="798" y="404" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VAC</text>
+<rect x="818" y="387" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="835" y="404" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VAV</text>
+<rect x="855" y="387" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="872" y="404" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="944" y="404" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="681" y="435" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">222</text>
+<rect x="707" y="418" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="724" y="435" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AAA</text>
+<rect x="744" y="418" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="761" y="435" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AAV</text>
+<rect x="781" y="418" width="34" height="24" rx="4" fill="#E1ECFB"/>
+<text x="798" y="435" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">AVV</text>
+<rect x="818" y="418" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="835" y="435" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVC</text>
+<rect x="855" y="418" width="34" height="24" rx="4" fill="#EEE8F9"/>
+<text x="872" y="435" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VVV</text>
+<text x="944" y="435" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="40" y1="452" x2="960" y2="452" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="43" y="466" width="16" height="16" rx="4" fill="#215EA6"/>
+<text x="67" y="480" font-size="16" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">A first</text>
+<rect x="180" y="466" width="16" height="16" rx="4" fill="#006E66"/>
+<text x="204" y="480" font-size="16" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">C first</text>
+<rect x="317" y="466" width="16" height="16" rx="4" fill="#6B4E9B"/>
+<text x="341" y="480" font-size="16" fill="#6B4E9B" font-weight="600" text-anchor="start" letter-spacing="0">V first</text>
+<text x="957" y="480" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">n counts all prefixes in the row, before pruning.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At the integer root 1, removing the initial C loop leaves just VAV and VVV in row 001.</text>
+</g>
+</svg>

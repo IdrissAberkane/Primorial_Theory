@@ -172,3 +172,21 @@ The [session record](../Sessions/007.md) lists complementary calculations. The i
 [Session 008](../Sessions/008.md) lists complementary checks. The analytic and measure arguments, the full identification of the inverse kernel, the spectrum and asymptotic results are written proofs. Each claim has partial formal coverage.
 
 [PhaseMatrix](PhaseMatrix.md) verifies six statements about directed phase shifts in CH04.PROP006. They include the equivalence between equal difference matrices and a common rotation modulo 27.
+
+## Chapter 8 · 12 December 2026
+
+[Chapter 8](../Chapters/CH08.md) adds nine units with 215 checked theorems. Each of the 24 excerpts uses the definitions and hypotheses of its linked unit.
+
+| Report | Theorems | Checked components |
+|---|---:|---|
+| [Directions](Directions.md) | 23 | Ordered cuts, reassembly, terminal conditions and budget sections |
+| [PhaseCensus](PhaseCensus.md) | 24 | Cost and phase recurrence, trit precision and continuation thresholds |
+| [DualCensus](DualCensus.md) | 41 | Budget support, one-V collisions and the two reference balances |
+| [HeightSections](HeightSections.md) | 25 | Physical height corrections, clipping and exchange |
+| [MixedBudget](MixedBudget.md) | 31 | Wait representatives, phase arithmetic, mixed orders and multiplicities |
+| [BlockBalance](BlockBalance.md) | 13 | Signed counts, period identities and cancellation |
+| [AtlasFibre](AtlasFibre.md) | 30 | Endpoint equality, ordered offsets and atlas examples |
+| [BandError](BandError.md) | 16 | Band boundaries, periodic cancellation and weighted error estimates |
+| [RenewalWeights](RenewalWeights.md) | 12 | Run arithmetic, ray identities and rational threshold comparisons |
+
+[Session 009](../Sessions/009.md) lists the eight accompanying certificates. The full analytic and asymptotic arguments appear in the chapter. All 24 manuscript results have partial formal coverage.

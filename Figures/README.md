@@ -144,3 +144,24 @@ The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourie
 | [7.9](Original/CH07-09.svg) | [Windows](../Tools/ch07_windows.py) | Exact binomial tails for 16, 64 and 256 decisions. |
 | [7.10](Original/CH07-10.svg) | [Inverse](../Tools/ch07_inverse.py) | After three inverse steps modulo three each column has 63 common units out of 64. |
 | [7.11](Original/CH07-11.svg) | [Inverse](../Tools/ch07_inverse.py) | Scaled total variation repeats after nine steps. The shared-itinerary failure follows a different law. |
+
+## Chapter 8 · The multidimensional Pascal–Muhammad vector field
+
+[Chapter 8](../Chapters/CH08.md) uses [shared plate settings](../Tools/ch08_plate.py). Each generator verifies the saved figures without arguments. Use `--write` to reproduce them.
+
+| Figure | Generator | Reading |
+|---|---|---|
+| [8.1](Original/CH08-01.svg) | [Directions](../Tools/ch08_directions.py) | Cutting at X or at V reconstructs the same two legal paths. |
+| [8.2](Original/CH08-02.svg) | [Directions](../Tools/ch08_directions.py) | Only two of twenty placements survive from the reduced root. |
+| [8.3](Original/CH08-03.svg) | [Phase census](../Tools/ch08_phasecensus.py) | The 27 input phases account for 125 legal prefixes of length three. |
+| [8.4](Original/CH08-04.svg) | [Phase census](../Tools/ch08_phasecensus.py) | Counting exactly five Vs gives five births at depth three. A ceiling gives ten. |
+| [8.5](Original/CH08-05.svg) | [Dual counts](../Tools/ch08_dual.py) | At depth three one V produces 24 incidences across twenty phases. |
+| [8.6](Original/CH08-06.svg) | [Dual counts](../Tools/ch08_dual.py) | The reference weights balance at exponents one and two. |
+| [8.7](Original/CH08-07.svg) | [Height](../Tools/ch08_heights.py) | The ordered heights of launches bound the physical loss on the way to 51. |
+| [8.8](Original/CH08-08.svg) | [Height](../Tools/ch08_heights.py) | The path to 51 passes through 77. A second example tracks the last A in a 52-bit band. |
+| [8.9](Original/CH08-09.svg) | [Mixed budgets](../Tools/ch08_mixed.py) | The two orders reach zero modulo 15 for the first time at different budgets. |
+| [8.10](Original/CH08-10.svg) | [Mixed budgets](../Tools/ch08_mixed.py) | One overlap in each phase reduces 225 addresses to 224 integers. |
+| [8.11](Original/CH08-11.svg) | [Atlas](../Tools/ch08_atlas.py) | Two orders lead from 30 to 67. Domino placements count the longer addresses. |
+| [8.12](Original/CH08-12.svg) | [Atlas](../Tools/ch08_atlas.py) | The SG and ACV charts give two descriptions of 31 and 27. |
+| [8.13](Original/CH08-13.svg) | [Binary bands](../Tools/ch08_banderror.py) | The depth-two A minus C count repeats after 54 bits. The scaled weight difference approaches a periodic profile. |
+| [8.14](Original/CH08-14.svg) | [Renewal](../Tools/ch08_renewal.py) | At exponent 9/8 the 34 and 35 percent hypotheses lie on opposite sides of the limiting cutoff in (48). |

@@ -127,6 +127,30 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH07.THM007](Chapters/CH07.md) | Exact periodic contraction of inverse distributions | proved | CH07.LEM005, CH07.LEM002 | partial |
 | [CH07.COR004](Chapters/CH07.md) | Mixing at finite precision and on the full product | proved | CH07.LEM005, CH07.THM007, CH07.THM005 | partial |
 | [CH04.PROP006](Chapters/CH04.md) | The matrix of directed phase differences | proved | CH01.LEM005, CH04.EX002 | partial |
+| [CH08.LEM001](Chapters/CH08.md) | Chronological transfer with a terminal condition | proved | — | partial |
+| [CH08.THM001](Chapters/CH08.md) | The multidimensional Pascal–Muhammad equation | proved | CH08.LEM001 | partial |
+| [CH08.PROP001](Chapters/CH08.md) | Mixed sections, simplex multiplicity and signed expenditure | proved | CH08.LEM001, CH08.THM001 | partial |
+| [CH08.THM002](Chapters/CH08.md) | The phase and cost polynomial | proved | CH08.THM001, CH08.PROP001, CH07.LEM001, CH07.COR001 | partial |
+| [CH08.COR001](Chapters/CH08.md) | Sharp continuation costs after a reserve of A actions | proved | CH08.THM002, CH07.LEM002 | partial |
+| [CH08.LEM002](Chapters/CH08.md) | The two budget sums and the diagonal refinement | proved | CH08.PROP001, CH01.PROP003, CH07.LEM001, CH07.LEM002 | partial |
+| [CH08.THM003](Chapters/CH08.md) | An exact one-V overlap law and a budget padding theorem | proved | CH08.THM002, CH08.LEM002, CH08.COR001 | partial |
+| [CH08.PROP002](Chapters/CH08.md) | Where the average first exceeds one | proved | CH08.LEM002 | partial |
+| [CH08.THM004](Chapters/CH08.md) | Reference weights, complete refinements and the two balances | proved | CH08.LEM002, CH08.PROP001, CH07.LEM001 | partial |
+| [CH08.LEM003](Chapters/CH08.md) | A logarithmic bound for the affine height loss | proved | CH08.PROP001, CH07.COR001 | partial |
+| [CH08.PROP003](Chapters/CH08.md) | Cutting a numerical band without cutting the trajectory | proved | CH08.THM002, CH08.LEM003, CH07.LEM002 | partial |
+| [CH08.LEM004](Chapters/CH08.md) | The rational series of a mixed arithmetic schedule | proved | CH08.THM001, CH08.THM002, CH07.THM002 | partial |
+| [CH08.THM005](Chapters/CH08.md) | Exact balance on complete budget blocks and periodic phase differences | proved | CH08.LEM004, CH07.LEM002, CH07.LEM001 | partial |
+| [CH08.COR002](Chapters/CH08.md) | Two arithmetic directions and the cost of counting the same integer twice | proved | CH08.THM005, CH08.LEM004, CH08.LEM001 | partial |
+| [CH08.THM006](Chapters/CH08.md) | A finite comparison for every fixed direction pattern | proved | CH08.PROP001, CH08.THM005, CH08.LEM004, CH07.LEM002 | partial |
+| [CH08.COR003](Chapters/CH08.md) | Constructing a balanced subfamily inside a section | proved | CH08.THM006, CH08.COR001, CH07.LEM002, CH07.COR001, CH06.COR001 | partial |
+| [CH08.LEM005](Chapters/CH08.md) | A remainder polynomial for every endpoint fibre | proved | CH08.LEM001, CH08.LEM004, CH07.LEM001 | partial |
+| [CH08.THM007](Chapters/CH08.md) | Exact multiplicities in a three-direction atlas | proved | CH08.LEM005, CH08.PROP001 | partial |
+| [CH08.COR004](Chapters/CH08.md) | Recovering the charts of 27 and 31 | proved | CH08.LEM001, CH08.LEM005, CH03.THM001, CH03.THM002, CH03.PROP002, CH07.COR001, CH07.LEM003 | partial |
+| [CH08.PROP004](Chapters/CH08.md) | The single uninterrupted diagonal | proved | CH08.LEM002, CH08.LEM003, CH07.LEM002, CH07.COR001 | partial |
+| [CH08.THM008](Chapters/CH08.md) | Exact periodic differences in physical binary bands | proved | CH08.THM005, CH08.THM006, CH08.LEM003, CH08.PROP003, CH07.COR001 | partial |
+| [CH08.THM009](Chapters/CH08.md) | Physical Hurwitz balance at every fixed depth | proved | CH08.THM008, CH08.THM005, CH08.LEM003 | partial |
+| [CH08.LEM006](Chapters/CH08.md) | From letter counts to an exact run kernel | proved | CH08.LEM004, CH08.LEM003, CH07.THM002 | partial |
+| [CH08.THM010](Chapters/CH08.md) | What a colour bound buys at the working exponent | proved | CH08.LEM003, CH08.PROP003, CH03.THM002, CH07.COR001 | partial |
 
 ## Approved objectives
 
@@ -141,7 +165,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 16 |
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 19 |
-| [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 0 |
+| [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 24 |
 | [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 0 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 0 |
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 0 |

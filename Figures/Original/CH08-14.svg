@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt8-14-title pt8-14-desc">
+<title id="pt8-14-title">Which colour cap certifies contraction?</title>
+<desc id="pt8-14-desc">The threshold of the upper bound is 1. At p equal to 34 percent both upper bounds lie below one. At 35 percent even the infinite-height limiting bound lies above one.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 08      ·      FIG. 8.14</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Which colour cap certifies contraction?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The two active colours each have mass at most p times the missing mass. Use s = 9/8 and Z = 3x + 1.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="168" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">COLOUR CAP</text>
+<text x="243" y="168" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">UPPER BOUND ON THE NEXT MASS RATIO</text>
+<line x1="243.0" y1="214" x2="243.0" y2="429" stroke="#D6E0E2" stroke-width="1"/>
+<text x="243.0" y="202" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0.98</text>
+<line x1="355.727" y1="214" x2="355.727" y2="429" stroke="#D6E0E2" stroke-width="1"/>
+<text x="355.727" y="202" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0.99</text>
+<line x1="468.455" y1="214" x2="468.455" y2="429" stroke="#102D47" stroke-width="2"/>
+<text x="468.455" y="202" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1.00</text>
+<line x1="581.182" y1="214" x2="581.182" y2="429" stroke="#D6E0E2" stroke-width="1"/>
+<text x="581.182" y="202" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1.01</text>
+<line x1="693.909" y1="214" x2="693.909" y2="429" stroke="#D6E0E2" stroke-width="1"/>
+<text x="693.909" y="202" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1.02</text>
+<line x1="806.636" y1="214" x2="806.636" y2="429" stroke="#D6E0E2" stroke-width="1"/>
+<text x="806.636" y="202" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1.03</text>
+<text x="41" y="255" font-size="32" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">34%</text>
+<text x="41" y="285" font-size="17" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">Below one</text>
+<line x1="468.455" y1="246" x2="364.718" y2="246" stroke="#006E66" stroke-width="5"/>
+<circle cx="364.718" cy="246" r="7" fill="#006E66"/>
+<text x="349.718" y="252" font-size="18" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.9908</text>
+<line x1="468.455" y1="281" x2="463.703" y2="281" stroke="#006E66" stroke-width="5"/>
+<rect x="456.703" y="274" width="14" height="14" rx="2" fill="#006E66"/>
+<text x="448.703" y="287" font-size="18" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.9996</text>
+<text x="41" y="367" font-size="32" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">35%</text>
+<text x="41" y="397" font-size="17" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">Above one</text>
+<line x1="468.455" y1="358" x2="693.217" y2="358" stroke="#A74024" stroke-width="5"/>
+<circle cx="693.217" cy="358" r="7" fill="#A74024"/>
+<text x="708.217" y="364" font-size="18" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">1.0199</text>
+<line x1="468.455" y1="393" x2="795.114" y2="393" stroke="#A74024" stroke-width="5"/>
+<rect x="788.114" y="386" width="14" height="14" rx="2" fill="#A74024"/>
+<text x="810.114" y="399" font-size="18" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">1.0290</text>
+<line x1="40" y1="314" x2="960" y2="314" stroke="#CCD9DB" stroke-width="1"/>
+<circle cx="61" cy="464" r="6" fill="#203C53"/>
+<text x="79" y="470" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">Limit as minimum Z increases</text>
+<rect x="397" y="458" width="12" height="12" rx="1" fill="#203C53"/>
+<text x="422" y="470" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">Minimum Z = 128</text>
+<rect x="660" y="442" width="298" height="39" rx="6" fill="#EEE8F9"/>
+<text x="809" y="468" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">Limiting cap ≈ 34.316%</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">A cap of 35% alone is insufficient for this estimate. The actual ratio also depends on the launch heights.</text>
+</g>
+</svg>

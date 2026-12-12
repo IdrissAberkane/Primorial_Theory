@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt8-1-title pt8-1-desc">
+<title id="pt8-1-title">Two ways to read the same legal paths</title>
+<desc id="pt8-1-desc">Only VAVCV and VVVCA survive. Their outputs are 35 and 38. Cutting each word after every X or after every V preserves all actions in the same order.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 08      ·      FIG. 8.1</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Two ways to read the same legal paths</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Start at u = 1 with the C loop removed. Spend exactly one A, one C and three V steps. Read left to right.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="41" y="162" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">THE TWO SURVIVORS</text>
+<text x="785" y="162" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">OUTPUT PHASES</text>
+<text x="831" y="185" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">mod 3</text>
+<text x="917" y="185" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">mod 9</text>
+<line x1="751" y1="154" x2="751" y2="296" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="42" y="188" width="56" height="38" rx="6" fill="#E8EDEE"/>
+<text x="70" y="213" font-size="22" fill="#203C53" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="132" y="199" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<line x1="104" y1="211" x2="159" y2="211" stroke="#6B4E9B" stroke-width="2"/>
+<line x1="151" y1="206" x2="160" y2="211" stroke="#6B4E9B" stroke-width="2"/>
+<line x1="151" y1="216" x2="160" y2="211" stroke="#6B4E9B" stroke-width="2"/>
+<rect x="166" y="188" width="56" height="38" rx="6" fill="#E8EDEE"/>
+<text x="194" y="213" font-size="22" fill="#203C53" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="256" y="199" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<line x1="228" y1="211" x2="283" y2="211" stroke="#215EA6" stroke-width="2"/>
+<line x1="275" y1="206" x2="284" y2="211" stroke="#215EA6" stroke-width="2"/>
+<line x1="275" y1="216" x2="284" y2="211" stroke="#215EA6" stroke-width="2"/>
+<rect x="290" y="188" width="56" height="38" rx="6" fill="#E8EDEE"/>
+<text x="318" y="213" font-size="22" fill="#203C53" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="380" y="199" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<line x1="352" y1="211" x2="407" y2="211" stroke="#6B4E9B" stroke-width="2"/>
+<line x1="399" y1="206" x2="408" y2="211" stroke="#6B4E9B" stroke-width="2"/>
+<line x1="399" y1="216" x2="408" y2="211" stroke="#6B4E9B" stroke-width="2"/>
+<rect x="414" y="188" width="56" height="38" rx="6" fill="#E8EDEE"/>
+<text x="442" y="213" font-size="22" fill="#203C53" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<text x="504" y="199" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<line x1="476" y1="211" x2="531" y2="211" stroke="#006E66" stroke-width="2"/>
+<line x1="523" y1="206" x2="532" y2="211" stroke="#006E66" stroke-width="2"/>
+<line x1="523" y1="216" x2="532" y2="211" stroke="#006E66" stroke-width="2"/>
+<rect x="538" y="188" width="56" height="38" rx="6" fill="#E8EDEE"/>
+<text x="566" y="213" font-size="22" fill="#203C53" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<text x="628" y="199" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<line x1="600" y1="211" x2="655" y2="211" stroke="#6B4E9B" stroke-width="2"/>
+<line x1="647" y1="206" x2="656" y2="211" stroke="#6B4E9B" stroke-width="2"/>
+<line x1="647" y1="216" x2="656" y2="211" stroke="#6B4E9B" stroke-width="2"/>
+<rect x="662" y="188" width="56" height="38" rx="6" fill="#6B4E9B"/>
+<text x="690" y="213" font-size="22" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">35</text>
+<rect x="795" y="191" width="72" height="32" rx="5" fill="#DBF0E9"/>
+<text x="831" y="213" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="881" y="191" width="72" height="32" rx="5" fill="#E1ECFB"/>
+<text x="917" y="213" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="42" y="254" width="56" height="38" rx="6" fill="#E8EDEE"/>
+<text x="70" y="279" font-size="22" fill="#203C53" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="132" y="265" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<line x1="104" y1="277" x2="159" y2="277" stroke="#6B4E9B" stroke-width="2"/>
+<line x1="151" y1="272" x2="160" y2="277" stroke="#6B4E9B" stroke-width="2"/>
+<line x1="151" y1="282" x2="160" y2="277" stroke="#6B4E9B" stroke-width="2"/>
+<rect x="166" y="254" width="56" height="38" rx="6" fill="#E8EDEE"/>
+<text x="194" y="279" font-size="22" fill="#203C53" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="256" y="265" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<line x1="228" y1="277" x2="283" y2="277" stroke="#6B4E9B" stroke-width="2"/>
+<line x1="275" y1="272" x2="284" y2="277" stroke="#6B4E9B" stroke-width="2"/>
+<line x1="275" y1="282" x2="284" y2="277" stroke="#6B4E9B" stroke-width="2"/>
+<rect x="290" y="254" width="56" height="38" rx="6" fill="#E8EDEE"/>
+<text x="318" y="279" font-size="22" fill="#203C53" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<text x="380" y="265" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<line x1="352" y1="277" x2="407" y2="277" stroke="#6B4E9B" stroke-width="2"/>
+<line x1="399" y1="272" x2="408" y2="277" stroke="#6B4E9B" stroke-width="2"/>
+<line x1="399" y1="282" x2="408" y2="277" stroke="#6B4E9B" stroke-width="2"/>
+<rect x="414" y="254" width="56" height="38" rx="6" fill="#E8EDEE"/>
+<text x="442" y="279" font-size="22" fill="#203C53" font-weight="700" text-anchor="middle" letter-spacing="0">43</text>
+<text x="504" y="265" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<line x1="476" y1="277" x2="531" y2="277" stroke="#006E66" stroke-width="2"/>
+<line x1="523" y1="272" x2="532" y2="277" stroke="#006E66" stroke-width="2"/>
+<line x1="523" y1="282" x2="532" y2="277" stroke="#006E66" stroke-width="2"/>
+<rect x="538" y="254" width="56" height="38" rx="6" fill="#E8EDEE"/>
+<text x="566" y="279" font-size="22" fill="#203C53" font-weight="700" text-anchor="middle" letter-spacing="0">57</text>
+<text x="628" y="265" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<line x1="600" y1="277" x2="655" y2="277" stroke="#215EA6" stroke-width="2"/>
+<line x1="647" y1="272" x2="656" y2="277" stroke="#215EA6" stroke-width="2"/>
+<line x1="647" y1="282" x2="656" y2="277" stroke="#215EA6" stroke-width="2"/>
+<rect x="662" y="254" width="56" height="38" rx="6" fill="#215EA6"/>
+<text x="690" y="279" font-size="22" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">38</text>
+<rect x="795" y="257" width="72" height="32" rx="5" fill="#DBF0E9"/>
+<text x="831" y="279" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="881" y="257" width="72" height="32" rx="5" fill="#E1ECFB"/>
+<text x="917" y="279" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="40" y1="311" x2="960" y2="311" stroke="#CCD9DB" stroke-width="1"/>
+<text x="42" y="342" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">WORD</text>
+<text x="208" y="342" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">PASCAL    /    CUT AFTER A OR C</text>
+<text x="598" y="342" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="1">MUHAMMAD    /    CUT AFTER V</text>
+<text x="42" y="384" font-size="20" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">VAVCV</text>
+<rect x="208" y="361" width="92" height="34" rx="5" fill="#DBF0E9"/>
+<text x="254" y="384" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">VA</text>
+<rect x="308" y="361" width="92" height="34" rx="5" fill="#DBF0E9"/>
+<text x="354" y="384" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">VC</text>
+<rect x="408" y="361" width="92" height="34" rx="5" fill="#DBF0E9"/>
+<text x="454" y="384" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<rect x="598" y="361" width="84" height="34" rx="5" fill="#EEE8F9"/>
+<text x="640" y="384" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<rect x="690" y="361" width="84" height="34" rx="5" fill="#EEE8F9"/>
+<text x="732" y="384" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">AV</text>
+<rect x="782" y="361" width="84" height="34" rx="5" fill="#EEE8F9"/>
+<text x="824" y="384" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">CV</text>
+<rect x="874" y="361" width="84" height="34" rx="5" fill="#E8EDEE"/>
+<text x="916" y="384" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">–</text>
+<text x="42" y="426" font-size="20" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">VVVCA</text>
+<rect x="208" y="403" width="92" height="34" rx="5" fill="#DBF0E9"/>
+<text x="254" y="426" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">VVVC</text>
+<rect x="308" y="403" width="92" height="34" rx="5" fill="#DBF0E9"/>
+<text x="354" y="426" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="408" y="403" width="92" height="34" rx="5" fill="#E8EDEE"/>
+<text x="454" y="426" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">–</text>
+<rect x="598" y="403" width="84" height="34" rx="5" fill="#EEE8F9"/>
+<text x="640" y="426" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<rect x="690" y="403" width="84" height="34" rx="5" fill="#EEE8F9"/>
+<text x="732" y="426" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<rect x="782" y="403" width="84" height="34" rx="5" fill="#EEE8F9"/>
+<text x="824" y="426" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<rect x="874" y="403" width="84" height="34" rx="5" fill="#EEE8F9"/>
+<text x="916" y="426" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">CA</text>
+<text x="42" y="474" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">A dash is an empty final run. Both words cost nine numerator bits.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The two paths agree modulo three. One more trit separates the endpoints.</text>
+</g>
+</svg>

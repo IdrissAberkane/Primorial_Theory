@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt8-2-title pt8-2-desc">
+<title id="pt8-2-title">Twenty placements of three V steps</title>
+<desc id="pt8-2-desc">The AC and CA orders give ten triples each. The two dark cells represent the legal paths VAVCV and VVVCA. The eight base cells have zero terminal waits.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 08      ·      FIG. 8.2</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Twenty placements of three V steps</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each cell gives the waits (i, j, ℓ) before the first X, between the two X letters and after the last X.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="206" y="170" font-size="22" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">A then C</text>
+<line x1="206" y1="213" x2="164" y2="271" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="206" y1="213" x2="248" y2="271" stroke="#CCD9DB" stroke-width="2"/>
+<rect x="169" y="194" width="74" height="38" rx="7" fill="#EEE8F9"/>
+<text x="206" y="219" font-size="17" fill="#6B4E9B" font-weight="500" text-anchor="middle" letter-spacing="0">0, 0, 3</text>
+<line x1="164" y1="271" x2="122" y2="329" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="164" y1="271" x2="206" y2="329" stroke="#CCD9DB" stroke-width="2"/>
+<rect x="127" y="252" width="74" height="38" rx="7" fill="#EEE8F9"/>
+<text x="164" y="277" font-size="17" fill="#6B4E9B" font-weight="500" text-anchor="middle" letter-spacing="0">0, 1, 2</text>
+<line x1="122" y1="329" x2="80" y2="387" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="122" y1="329" x2="164" y2="387" stroke="#CCD9DB" stroke-width="2"/>
+<rect x="85" y="310" width="74" height="38" rx="7" fill="#EEE8F9"/>
+<text x="122" y="335" font-size="17" fill="#6B4E9B" font-weight="500" text-anchor="middle" letter-spacing="0">0, 2, 1</text>
+<rect x="43" y="368" width="74" height="38" rx="7" fill="#DBF0E9"/>
+<text x="80" y="393" font-size="17" fill="#006E66" font-weight="500" text-anchor="middle" letter-spacing="0">0, 3, 0</text>
+<line x1="248" y1="271" x2="206" y2="329" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="248" y1="271" x2="290" y2="329" stroke="#CCD9DB" stroke-width="2"/>
+<rect x="211" y="252" width="74" height="38" rx="7" fill="#EEE8F9"/>
+<text x="248" y="277" font-size="17" fill="#6B4E9B" font-weight="500" text-anchor="middle" letter-spacing="0">1, 0, 2</text>
+<line x1="206" y1="329" x2="164" y2="387" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="206" y1="329" x2="248" y2="387" stroke="#CCD9DB" stroke-width="2"/>
+<rect x="169" y="310" width="74" height="38" rx="7" fill="#6B4E9B"/>
+<text x="206" y="335" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">1, 1, 1</text>
+<rect x="127" y="368" width="74" height="38" rx="7" fill="#DBF0E9"/>
+<text x="164" y="393" font-size="17" fill="#006E66" font-weight="500" text-anchor="middle" letter-spacing="0">1, 2, 0</text>
+<line x1="290" y1="329" x2="248" y2="387" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="290" y1="329" x2="332" y2="387" stroke="#CCD9DB" stroke-width="2"/>
+<rect x="253" y="310" width="74" height="38" rx="7" fill="#EEE8F9"/>
+<text x="290" y="335" font-size="17" fill="#6B4E9B" font-weight="500" text-anchor="middle" letter-spacing="0">2, 0, 1</text>
+<rect x="211" y="368" width="74" height="38" rx="7" fill="#DBF0E9"/>
+<text x="248" y="393" font-size="17" fill="#006E66" font-weight="500" text-anchor="middle" letter-spacing="0">2, 1, 0</text>
+<rect x="295" y="368" width="74" height="38" rx="7" fill="#DBF0E9"/>
+<text x="332" y="393" font-size="17" fill="#006E66" font-weight="500" text-anchor="middle" letter-spacing="0">3, 0, 0</text>
+<text x="206" y="454" font-size="22" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">VAVCV   →   35</text>
+<text x="556" y="170" font-size="22" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">C then A</text>
+<line x1="556" y1="213" x2="514" y2="271" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="556" y1="213" x2="598" y2="271" stroke="#CCD9DB" stroke-width="2"/>
+<rect x="519" y="194" width="74" height="38" rx="7" fill="#EEE8F9"/>
+<text x="556" y="219" font-size="17" fill="#6B4E9B" font-weight="500" text-anchor="middle" letter-spacing="0">0, 0, 3</text>
+<line x1="514" y1="271" x2="472" y2="329" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="514" y1="271" x2="556" y2="329" stroke="#CCD9DB" stroke-width="2"/>
+<rect x="477" y="252" width="74" height="38" rx="7" fill="#EEE8F9"/>
+<text x="514" y="277" font-size="17" fill="#6B4E9B" font-weight="500" text-anchor="middle" letter-spacing="0">0, 1, 2</text>
+<line x1="472" y1="329" x2="430" y2="387" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="472" y1="329" x2="514" y2="387" stroke="#CCD9DB" stroke-width="2"/>
+<rect x="435" y="310" width="74" height="38" rx="7" fill="#EEE8F9"/>
+<text x="472" y="335" font-size="17" fill="#6B4E9B" font-weight="500" text-anchor="middle" letter-spacing="0">0, 2, 1</text>
+<rect x="393" y="368" width="74" height="38" rx="7" fill="#DBF0E9"/>
+<text x="430" y="393" font-size="17" fill="#006E66" font-weight="500" text-anchor="middle" letter-spacing="0">0, 3, 0</text>
+<line x1="598" y1="271" x2="556" y2="329" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="598" y1="271" x2="640" y2="329" stroke="#CCD9DB" stroke-width="2"/>
+<rect x="561" y="252" width="74" height="38" rx="7" fill="#EEE8F9"/>
+<text x="598" y="277" font-size="17" fill="#6B4E9B" font-weight="500" text-anchor="middle" letter-spacing="0">1, 0, 2</text>
+<line x1="556" y1="329" x2="514" y2="387" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="556" y1="329" x2="598" y2="387" stroke="#CCD9DB" stroke-width="2"/>
+<rect x="519" y="310" width="74" height="38" rx="7" fill="#EEE8F9"/>
+<text x="556" y="335" font-size="17" fill="#6B4E9B" font-weight="500" text-anchor="middle" letter-spacing="0">1, 1, 1</text>
+<rect x="477" y="368" width="74" height="38" rx="7" fill="#DBF0E9"/>
+<text x="514" y="393" font-size="17" fill="#006E66" font-weight="500" text-anchor="middle" letter-spacing="0">1, 2, 0</text>
+<line x1="640" y1="329" x2="598" y2="387" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="640" y1="329" x2="682" y2="387" stroke="#CCD9DB" stroke-width="2"/>
+<rect x="603" y="310" width="74" height="38" rx="7" fill="#EEE8F9"/>
+<text x="640" y="335" font-size="17" fill="#6B4E9B" font-weight="500" text-anchor="middle" letter-spacing="0">2, 0, 1</text>
+<rect x="561" y="368" width="74" height="38" rx="7" fill="#DBF0E9"/>
+<text x="598" y="393" font-size="17" fill="#006E66" font-weight="500" text-anchor="middle" letter-spacing="0">2, 1, 0</text>
+<rect x="645" y="368" width="74" height="38" rx="7" fill="#006E66"/>
+<text x="682" y="393" font-size="17" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">3, 0, 0</text>
+<text x="556" y="454" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">VVVCA   →   38</text>
+<line x1="740" y1="152" x2="740" y2="475" stroke="#CCD9DB" stroke-width="1"/>
+<text x="770" y="170" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">LAST ACTION</text>
+<rect x="770" y="191" width="26" height="22" rx="4" fill="#DBF0E9"/>
+<rect x="783" y="191" width="13" height="22" rx="3" fill="#006E66"/>
+<text x="808" y="209" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">A or C</text>
+<text x="770" y="240" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">8 placements</text>
+<text x="770" y="262" font-size="17" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">1 legal</text>
+<rect x="770" y="286" width="26" height="22" rx="4" fill="#EEE8F9"/>
+<rect x="783" y="286" width="13" height="22" rx="3" fill="#6B4E9B"/>
+<text x="808" y="304" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">V</text>
+<text x="770" y="335" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">12 placements</text>
+<text x="770" y="357" font-size="17" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">1 legal</text>
+<line x1="770" y1="379" x2="952" y2="379" stroke="#CCD9DB" stroke-width="1"/>
+<text x="770" y="414" font-size="18" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Dark cells survive</text>
+<text x="770" y="441" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">from u = 1 after</text>
+<text x="770" y="464" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">loop removal.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The base of each triangle ends at X. Allowing up to three V steps adds one legal path, VAVC → 9.</text>
+</g>
+</svg>

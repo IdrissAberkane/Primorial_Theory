@@ -3534,5 +3534,780 @@
     ],
     "review": "PROOF_AUDIT.md · Session 008.1 · 12 December 2026 · CH04.PROP006",
     "supersedes": null
+  },
+  {
+    "id": "CH08.LEM001",
+    "title": "Chronological transfer with a terminal condition",
+    "hypotheses": "Finite alphabet of partial maps with commuting scalar weights and a counter per letter.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.06",
+      "ARC.S10.01",
+      "ISO.R17",
+      "GEN.P30",
+      "PFM.L01"
+    ],
+    "uses": [],
+    "figures": [
+      "Figures/Original/CH08-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Directions.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_directions.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.THM001",
+    "title": "The multidimensional Pascal–Muhammad equation",
+    "hypotheses": "Any subset of directions in the chronological formal series. Empty intervening runs allowed.",
+    "status": "proved",
+    "sources": [
+      "ARC.S01.01",
+      "ARC.S03.06",
+      "ARC.S10.05",
+      "ISO.R17",
+      "GEN.P30",
+      "PFM.L01",
+      "PFM.L02"
+    ],
+    "uses": [
+      "CH08.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Directions.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_directions.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.PROP001",
+    "title": "Mixed sections, simplex multiplicity and signed expenditure",
+    "hypotheses": "Nonnegative integer marks and length retained for formal sums. Free counts use one symbol per direction. Positive rational slopes for height.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.06",
+      "ARC.S10.05",
+      "ARC.S10.06",
+      "GEN.P30",
+      "PFM.L07",
+      "PFM.L08",
+      "DIA.L16",
+      "ISO.R04",
+      "ISO.R17"
+    ],
+    "uses": [
+      "CH08.LEM001",
+      "CH08.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-02.svg",
+      "Figures/Original/CH08-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Directions.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_directions.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.THM002",
+    "title": "The phase and cost polynomial",
+    "hypotheses": "Exactly k horizontal actions, a V ceiling, last X or empty at zero. Full ACV integrality before the reduced-root substitution.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L02",
+      "ISO.R02",
+      "ISO.R03",
+      "ISO.R04",
+      "GEN.P30",
+      "ARC.S05.02"
+    ],
+    "uses": [
+      "CH08.THM001",
+      "CH08.PROP001",
+      "CH07.LEM001",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-03.svg",
+      "Figures/Original/CH08-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseCensus.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_phasecensus.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.COR001",
+    "title": "Sharp continuation costs after a reserve of A actions",
+    "hypotheses": "Unpruned ACV. Multiplier height, unknown next trit and least waits. Prescribed and free directions treated separately.",
+    "status": "proved",
+    "sources": [
+      "ISO.R02",
+      "ISO.R04",
+      "ISO.R05",
+      "GEN.P30"
+    ],
+    "uses": [
+      "CH08.THM002",
+      "CH07.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH08-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseCensus.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_phasecensus.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.LEM002",
+    "title": "The two budget sums and the diagonal refinement",
+    "hypotheses": "Full integrality, uniform initial phases, unit carrier, one direction symbol per choice. Fixed finite V ceiling for the infinite phase set.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.03",
+      "ARC.S05.06",
+      "PFM.L08",
+      "PFM.L20",
+      "ISO.R06",
+      "ISO.R07",
+      "DIA.L05",
+      "DIA.L11",
+      "GEN.P29"
+    ],
+    "uses": [
+      "CH08.PROP001",
+      "CH01.PROP003",
+      "CH07.LEM001",
+      "CH07.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH08-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DualCensus.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_dual.py",
+      "Certificates/ch08_atlas.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.THM003",
+    "title": "An exact one-V overlap law and a budget padding theorem",
+    "hypotheses": "Unpruned ACV births, arbitrary direction pattern and endpoint. Padding at k and v at least two.",
+    "status": "proved",
+    "sources": [
+      "ISO.R06",
+      "ISO.R07",
+      "PFM.L01",
+      "PFM.L02",
+      "PFM.L08"
+    ],
+    "uses": [
+      "CH08.THM002",
+      "CH08.LEM002",
+      "CH08.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DualCensus.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_dual.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.PROP002",
+    "title": "Where the average first exceeds one",
+    "hypotheses": "Uniform phase means. Fixed positive ratio for the growth estimate, large k for the first crossing.",
+    "status": "proved",
+    "sources": [
+      "PFM.L08",
+      "PFM.L09",
+      "ISO.R07"
+    ],
+    "uses": [
+      "CH08.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH08-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DualCensus.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_dual.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.THM004",
+    "title": "Reference weights, complete refinements and the two balances",
+    "hypotheses": "Unpruned phase average and multiplier weight. The refinement identity starts with X and uses a V gap after each X, including the last.",
+    "status": "proved",
+    "sources": [
+      "PFM.L10",
+      "PFM.L08",
+      "DIA.L26",
+      "DIA.L27",
+      "ARC.S10.06",
+      "ISO.R04"
+    ],
+    "uses": [
+      "CH08.LEM002",
+      "CH08.PROP001",
+      "CH07.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DualCensus.lean",
+      "Lean/Checked/RenewalWeights.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_dual.py",
+      "Certificates/ch08_renewal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.LEM003",
+    "title": "A logarithmic bound for the affine height loss",
+    "hypotheses": "Positive ACV. The logarithmic estimate requires distinct X launches greater than 1. Compare physical Z and u separately.",
+    "status": "proved",
+    "sources": [
+      "GEN.P26",
+      "ISO.R24",
+      "DIA.L28",
+      "VX.L08",
+      "PFM.L07"
+    ],
+    "uses": [
+      "CH08.PROP001",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HeightSections.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_heights.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.PROP003",
+    "title": "Cutting a numerical band without cutting the trajectory",
+    "hypotheses": "Finite X ceiling, positive initial integer and finite physical band, or a separately stated multiplier cutoff.",
+    "status": "proved",
+    "sources": [
+      "PFM.L07",
+      "GEN.P26",
+      "ISO.R04",
+      "ISO.R24",
+      "PFM.L22",
+      "VX.L10"
+    ],
+    "uses": [
+      "CH08.THM002",
+      "CH08.LEM003",
+      "CH07.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH08-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HeightSections.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_heights.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.LEM004",
+    "title": "The rational series of a mixed arithmetic schedule",
+    "hypotheses": "A common full V clock, unit multipliers and integral divisibility domains. Fixed sequence of horizontal letters with optional final gap.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.04",
+      "ISO.R03",
+      "ISO.R17",
+      "PFM.L01",
+      "GEN.P30",
+      "VX.L09"
+    ],
+    "uses": [
+      "CH08.THM001",
+      "CH08.THM002",
+      "CH07.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH08-09.svg",
+      "Figures/Original/CH08-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MixedBudget.lean",
+      "Lean/Checked/PhaseCensus.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_mixed.py",
+      "Certificates/ch08_phasecensus.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.THM005",
+    "title": "Exact balance on complete budget blocks and periodic phase differences",
+    "hypotheses": "The intervening multiplier difference is a unit at each required prime for every pair of free waits. Equal address weights.",
+    "status": "proved",
+    "sources": [
+      "ISO.R03",
+      "PFM.L01",
+      "PFM.L02",
+      "DIA.L15",
+      "DIA.L16",
+      "ARC.S03.06",
+      "VX.L09"
+    ],
+    "uses": [
+      "CH08.LEM004",
+      "CH07.LEM002",
+      "CH07.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-10.svg",
+      "Figures/Original/CH08-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MixedBudget.lean",
+      "Lean/Checked/BlockBalance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_mixed.py",
+      "Certificates/ch08_renewal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.COR002",
+    "title": "Two arithmetic directions and the cost of counting the same integer twice",
+    "hypotheses": "The two indicated radix-16 maps at 1. One letter of each kind. Budgets from zero to one below a multiple of 225.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.03",
+      "PFM.L16",
+      "PFM.L18",
+      "DIA.L15",
+      "VX.L08"
+    ],
+    "uses": [
+      "CH08.THM005",
+      "CH08.LEM004",
+      "CH08.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-09.svg",
+      "Figures/Original/CH08-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MixedBudget.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_mixed.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.THM006",
+    "title": "A finite comparison for every fixed direction pattern",
+    "hypotheses": "One horizontal order. Exact sections require the indicated last exchange unit. Ceiling sections allow slack.",
+    "status": "proved",
+    "sources": [
+      "GEN.P25",
+      "ISO.R23",
+      "PFM.L03",
+      "DIA.L16",
+      "VX.L09"
+    ],
+    "uses": [
+      "CH08.PROP001",
+      "CH08.THM005",
+      "CH08.LEM004",
+      "CH07.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH08-02.svg",
+      "Figures/Original/CH08-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BlockBalance.lean",
+      "Lean/Checked/MixedBudget.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_heights.py",
+      "Certificates/ch08_renewal.py",
+      "Certificates/ch08_mixed.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.COR003",
+    "title": "Constructing a balanced subfamily inside a section",
+    "hypotheses": "Reduced ACV after reserving the initial V. Fixed total for the exchange family, upper budget for births.",
+    "status": "proved",
+    "sources": [
+      "DIA.L15",
+      "DIA.L16",
+      "DIA.L17",
+      "PFM.L03",
+      "ISO.R05",
+      "ISO.R07",
+      "GEN.P30"
+    ],
+    "uses": [
+      "CH08.THM006",
+      "CH08.COR001",
+      "CH07.LEM002",
+      "CH07.COR001",
+      "CH06.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MixedBudget.lean",
+      "Lean/Checked/Directions.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_mixed.py",
+      "Certificates/ch08_directions.py",
+      "Certificates/ch08_heights.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.LEM005",
+    "title": "A remainder polynomial for every endpoint fibre",
+    "hypotheses": "Finite formal family with common integer numerator and denominator of the slope. Prefix legality follows from the unit condition. Additional guards are applied explicitly.",
+    "status": "proved",
+    "sources": [
+      "PFM.L16",
+      "PFM.L17",
+      "ISO.R11",
+      "VX.L08",
+      "ARC.S05.02"
+    ],
+    "uses": [
+      "CH08.LEM001",
+      "CH08.LEM004",
+      "CH07.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AtlasFibre.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_atlas.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.THM007",
+    "title": "Exact multiplicities in a three-direction atlas",
+    "hypotheses": "Three specified offsets, fixed length and integer input at least eight, restricted to existing endpoints.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.03",
+      "ARC.S11.05",
+      "PFM.L16",
+      "PFM.L18",
+      "ISO.R11"
+    ],
+    "uses": [
+      "CH08.LEM005",
+      "CH08.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AtlasFibre.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_atlas.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.COR004",
+    "title": "Recovering the charts of 27 and 31",
+    "hypotheses": "A fixed family of rooted charts. Record all marks on which the chosen cost depends and the appropriate reduction at 1.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.05",
+      "ARC.S11.01",
+      "ARC.S11.02",
+      "ARC.S11.03",
+      "PFM.L16",
+      "PFM.L17",
+      "PFM.L18",
+      "PFM.L19",
+      "PFM.L23",
+      "GEN.P29"
+    ],
+    "uses": [
+      "CH08.LEM001",
+      "CH08.LEM005",
+      "CH03.THM001",
+      "CH03.THM002",
+      "CH03.PROP002",
+      "CH07.COR001",
+      "CH07.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH08-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AtlasFibre.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_atlas.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.PROP004",
+    "title": "The single uninterrupted diagonal",
+    "hypotheses": "Positive V launches followed by consecutive horizontal actions only. The limits first take a fixed finite depth ceiling.",
+    "status": "proved",
+    "sources": [
+      "PFM.L20",
+      "PFM.L21",
+      "PFM.L22",
+      "DIA.L05",
+      "DIA.L11",
+      "ISO.R04"
+    ],
+    "uses": [
+      "CH08.LEM002",
+      "CH08.LEM003",
+      "CH07.LEM002",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-08.svg",
+      "Figures/Original/CH08-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RenewalWeights.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_atlas.py",
+      "Certificates/ch08_renewal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.THM008",
+    "title": "Exact periodic differences in physical binary bands",
+    "hypotheses": "Root 1, reduced addresses, exact or capped positive fixed X depth. Terminal waits permitted. Numerical band on the odd endpoint.",
+    "status": "proved",
+    "sources": [
+      "PFM.L07",
+      "PFM.L22",
+      "ISO.R04",
+      "ISO.R23",
+      "ISO.R24",
+      "GEN.P25",
+      "GEN.P26",
+      "DIA.L15"
+    ],
+    "uses": [
+      "CH08.THM005",
+      "CH08.THM006",
+      "CH08.LEM003",
+      "CH08.PROP003",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-13.svg",
+      "Figures/Original/CH08-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BlockBalance.lean",
+      "Lean/Checked/BandError.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_banderror.py",
+      "Certificates/ch08_heights.py",
+      "Certificates/ch08_mixed.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.THM009",
+    "title": "Physical Hurwitz balance at every fixed depth",
+    "hypotheses": "Same bands at fixed depth or ceiling. Actual nonnegative exponent s. Uniform modulus bound, fixed modulus for the periodic approximation.",
+    "status": "proved",
+    "sources": [
+      "DIA.L28",
+      "PFM.L07",
+      "PFM.L22",
+      "GEN.P26",
+      "ISO.R24",
+      "VX.L08"
+    ],
+    "uses": [
+      "CH08.THM008",
+      "CH08.THM005",
+      "CH08.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH08-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BandError.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_banderror.py",
+      "Certificates/ch08_heights.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM009",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.LEM006",
+    "title": "From letter counts to an exact run kernel",
+    "hypotheses": "Prescribed maximal pure runs, legal base waits and periodic lifts, positive exponent. Terminal tails treated separately.",
+    "status": "proved",
+    "sources": [
+      "VX.L08",
+      "VX.L09",
+      "VX.T01",
+      "DIA.L28",
+      "PFM.L07"
+    ],
+    "uses": [
+      "CH08.LEM004",
+      "CH08.LEM003",
+      "CH07.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH08-01.svg",
+      "Figures/Original/CH08-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RenewalWeights.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_renewal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.THM010",
+    "title": "What a colour bound buys at the working exponent",
+    "hypotheses": "All positive odd integers outside the depth-k closure, including any infinite-depth points. Physical exponent above one. The inequality assumes bounds on both active shares and a lower launch height.",
+    "status": "proved",
+    "sources": [
+      "DIA.L33",
+      "DIA.L28",
+      "VX.L10",
+      "PFM.L19",
+      "PFM.L23",
+      "ISO.R24"
+    ],
+    "uses": [
+      "CH08.LEM003",
+      "CH08.PROP003",
+      "CH03.THM002",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RenewalWeights.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_renewal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM010",
+    "supersedes": null
   }
 ]

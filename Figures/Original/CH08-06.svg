@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt8-6-title pt8-6-desc">
+<title id="pt8-6-title">The inverse multiplier balances twice</title>
+<desc id="pt8-6-desc">At s equal to 1 and 2, the ratio between successive length sums is exactly one. At nine eighths the vertical, horizontal and total length ratios are each strictly below one.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 08      ·      FIG. 8.6</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The inverse multiplier balances twice</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Average over input phases, weight each address by its inverse multiplier to the power s and end in X.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="42" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">RATIO OF SUCCESSIVE LENGTH SUMS</text>
+<line x1="648" y1="155" x2="648" y2="473" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="181" y="174" width="352" height="258" rx="0" fill="#DBF0E9"/>
+<text x="81" y="180" font-size="16" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">1.08</text>
+<line x1="93" y1="174" x2="621" y2="174" stroke="#CCD9DB" stroke-width="1"/>
+<text x="81" y="256" font-size="16" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">1.04</text>
+<line x1="93" y1="250" x2="621" y2="250" stroke="#CCD9DB" stroke-width="1"/>
+<text x="81" y="332" font-size="16" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">1.00</text>
+<line x1="93" y1="326" x2="621" y2="326" stroke="#102D47" stroke-width="1.5"/>
+<text x="81" y="408" font-size="16" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">0.96</text>
+<line x1="93" y1="402" x2="621" y2="402" stroke="#CCD9DB" stroke-width="1"/>
+<text x="93.0" y="458" font-size="17" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">¾</text>
+<text x="181.0" y="458" font-size="17" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="181.0" y1="174" x2="181.0" y2="432" stroke="#006E66" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="269.0" y="458" font-size="17" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">1¼</text>
+<text x="357.0" y="458" font-size="17" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">1½</text>
+<text x="445.0" y="458" font-size="17" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">1¾</text>
+<text x="533.0" y="458" font-size="17" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="533.0" y1="174" x2="533.0" y2="432" stroke="#006E66" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="621.0" y="458" font-size="17" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">2¼</text>
+<text x="356" y="483" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Exponent s</text>
+<polyline points="93.0,185.4059 98.5,196.6337 104.0,207.5081 109.5,218.0355 115.0,228.2223 120.5,238.0745 126.0,247.5983 131.5,256.7995 137.0,265.6838 142.5,274.2569 148.0,282.5242 153.5,290.4912 159.0,298.163 164.5,305.5449 170.0,312.6417 175.5,319.4585 181.0,326.0" fill="none" stroke="#A74024" stroke-width="3.5"/>
+<polyline points="181.0,326.0 186.5,332.2709 192.0,338.2758 197.5,344.0191 203.0,349.5052 208.5,354.7384 214.0,359.7229 219.5,364.4627 225.0,368.9618 230.5,373.2242 236.0,377.2535 241.5,381.0536 247.0,384.6281 252.5,387.9804 258.0,391.1142 263.5,394.0326 269.0,396.7391 274.5,399.2369 280.0,401.5292 285.5,403.6189 291.0,405.5091 296.5,407.2027 302.0,408.7026 307.5,410.0117 313.0,411.1325 318.5,412.0678 324.0,412.8201 329.5,413.3921 335.0,413.7861 340.5,414.0046 346.0,414.05 351.5,413.9245 357.0,413.6303 362.5,413.1697 368.0,412.5448 373.5,411.7576 379.0,410.8102 384.5,409.7046 390.0,408.4426 395.5,407.0262 401.0,405.4571 406.5,403.7372 412.0,401.8681 417.5,399.8517 423.0,397.6894 428.5,395.3829 434.0,392.9338 439.5,390.3436 445.0,387.6137 450.5,384.7457 456.0,381.7408 461.5,378.6004 467.0,375.3259 472.5,371.9185 478.0,368.3795 483.5,364.7101 489.0,360.9114 494.5,356.9847 500.0,352.931 505.5,348.7514 511.0,344.4469 516.5,340.0185 522.0,335.4673 527.5,330.7942 533.0,326.0" fill="none" stroke="#006E66" stroke-width="3.5"/>
+<polyline points="533.0,326.0 538.5,321.0857 544.0,316.0522 549.5,310.9003 555.0,305.6308 560.5,300.2444 566.0,294.742 571.5,289.1242 577.0,283.3917 582.5,277.5453 588.0,271.5856 593.5,265.5132 599.0,259.3288 604.5,253.0328 610.0,246.6259 615.5,240.1086 621.0,233.4814" fill="none" stroke="#A74024" stroke-width="3.5"/>
+<circle cx="181.0" cy="326.0" r="6" fill="#102D47"/>
+<circle cx="533.0" cy="326.0" r="6" fill="#102D47"/>
+<circle cx="225.0" cy="368.9618" r="6" fill="#6B4E9B"/>
+<line x1="225.0" y1="360.9618" x2="225.0" y2="281" stroke="#6B4E9B" stroke-width="1.5"/>
+<text x="235.0" y="287" font-size="17" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">s = 9/8</text>
+<text x="357" y="212" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">Finite total mass</text>
+<text x="357" y="238" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">1 &lt; s &lt; 2</text>
+<text x="669" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">AT THE TWO BALANCES</text>
+<text x="670" y="200" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Exponent</text>
+<text x="859" y="200" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="935" y="200" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="670" y="232" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">Mass per k</text>
+<text x="859" y="232" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="935" y="232" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="670" y="264" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">Mass per v</text>
+<text x="859" y="264" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="935" y="264" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">15</text>
+<line x1="670" y1="281" x2="960" y2="281" stroke="#CCD9DB" stroke-width="1"/>
+<text x="669" y="312" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="1">AT NINE EIGHTHS</text>
+<text x="669" y="347" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">Per added X</text>
+<text x="954" y="347" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">0.971370</text>
+<text x="669" y="385" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">Per added V</text>
+<text x="954" y="385" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">0.902886</text>
+<text x="669" y="423" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">Per extra letter</text>
+<text x="954" y="423" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">0.977389</text>
+<text x="669" y="461" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">Total mass</text>
+<text x="954" y="461" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">33.928085</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Each ratio sums over the other free counts. These weights use the slope alone, before affine corrections.</text>
+</g>
+</svg>
