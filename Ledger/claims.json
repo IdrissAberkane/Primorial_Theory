@@ -6002,5 +6002,150 @@
     ],
     "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM010",
     "supersedes": null
+  },
+  {
+    "id": "CH08.THM011",
+    "title": "A Haar marginal with persistent information in the launch height",
+    "hypotheses": "Signed roots 1 and minus 1. Nonempty pure prefixes following a positive initial V wait, with equal counts through N bits.",
+    "status": "proved",
+    "sources": [
+      "VX.L01",
+      "VX.L02",
+      "VX.L05",
+      "DIA.L15"
+    ],
+    "uses": [
+      "CH04.THM009",
+      "CH08.PROP004",
+      "CH01.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH08-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PureBands.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_launches.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.THM011",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.PROP005",
+    "title": "Exact balance across consecutive heights of fixed-depth launches",
+    "hypotheses": "Fixed signed odd root and horizontal depth or ceiling. Every wait before an X is allowed, with no terminal V. Unit pooling and normalized physical mass are specified separately.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L22",
+      "ISO.R04",
+      "DIA.L15"
+    ],
+    "uses": [
+      "CH08.THM005",
+      "CH08.THM006",
+      "CH08.THM008",
+      "CH08.THM009",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BirthBands.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_launches.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.THM012",
+    "title": "No eventual exact balance at fixed expenditure",
+    "hypotheses": "All depths in the legal or reduced ACV tree of a signed odd root. Unit counts at integer expenditure, ending in A or C.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L02",
+      "ISO.R04",
+      "VX.L02"
+    ],
+    "uses": [
+      "CH08.THM002",
+      "CH07.COR001",
+      "CH01.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH08-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ExpenseBias.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_launches.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.THM012",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.COR005",
+    "title": "What full coverage would predict for launch heights",
+    "hypotheses": "Common cutoff over positive roots. The all-depth profile at root 1 assumes coverage of all odds in the stated binary band.",
+    "status": "proved",
+    "sources": [
+      "DIA.L01",
+      "DIA.L04",
+      "PFM.L01"
+    ],
+    "uses": [
+      "CH07.COR001",
+      "CH08.THM012"
+    ],
+    "figures": [
+      "Figures/Original/CH08-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FullLaunch.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_launches.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.THM013",
+    "title": "All-depth transfer between endpoints and fresh launches",
+    "hypotheses": "Any fixed signed odd root. Distinct endpoints at all horizontal depths, unweighted physical bands. Equivalence at fixed powers of three from nine upwards.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L22",
+      "VX.L02",
+      "ISO.R04"
+    ],
+    "uses": [
+      "CH08.PROP005",
+      "CH08.COR005",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LaunchTransfer.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_launches.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.THM013",
+    "supersedes": null
   }
 ]

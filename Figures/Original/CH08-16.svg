@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="580" viewBox="0 0 1360 580" role="img" aria-labelledby="tr-title tr-desc">
+<title id="tr-title">Every input congruent to three modulo nine gives a new ray two bits higher</title>
+<desc id="tr-desc">Thirty-nine goes by V and C to 209. Fifty-seven goes by V and C to 305, then A brings it to 203. Both outputs lie in the eight-bit band.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1360" height="580" rx="0" fill="#F9FAF6"/>
+<text x="44" y="40" text-anchor="start" font-size="17" fill="#086C61" font-weight="700">PRIMORIAL THEORY     /     ALL HORIZONTAL DEPTHS</text>
+<text x="1314" y="40" text-anchor="end" font-size="17" fill="#466277" font-weight="600">CHAPTER 08     ·     FIG. 8.16</text>
+<text x="42" y="102" text-anchor="start" font-size="45" fill="#102D45" font-weight="700">One new V-ray exactly two bits higher</text>
+<text x="45" y="147" text-anchor="start" font-size="25" fill="#466277" font-weight="500">For every odd input congruent to 3 modulo 9, apply V then C. If C overshoots, apply A.</text>
+<text x="134" y="213" text-anchor="middle" font-size="19" fill="#466277" font-weight="700">6 BITS</text>
+<text x="462" y="213" text-anchor="middle" font-size="19" fill="#466277" font-weight="700">AFTER V</text>
+<text x="790" y="213" text-anchor="middle" font-size="19" fill="#466277" font-weight="700">AFTER C</text>
+<text x="1118" y="213" text-anchor="middle" font-size="19" fill="#466277" font-weight="700">AFTER A</text>
+<rect x="44" y="240" width="180" height="94" rx="12" fill="#E4EDF2"/>
+<text x="134" y="291" text-anchor="middle" font-size="36" fill="#102D45" font-weight="700">39</text>
+<text x="134" y="318" text-anchor="middle" font-size="17" fill="#466277" font-weight="600">input</text>
+<rect x="372" y="240" width="180" height="94" rx="12" fill="#E4EDF2"/>
+<text x="462" y="291" text-anchor="middle" font-size="36" fill="#102D45" font-weight="700">157</text>
+<text x="462" y="318" text-anchor="middle" font-size="17" fill="#466277" font-weight="600">V child</text>
+<path d="M236 287h122m-11 -9l11 9 -11 9" stroke="#466277" fill="none" stroke-width="3"/>
+<text x="295" y="277" text-anchor="middle" font-size="21" fill="#466277" font-weight="700">V</text>
+<rect x="700" y="240" width="180" height="94" rx="12" fill="#086C61"/>
+<text x="790" y="291" text-anchor="middle" font-size="36" fill="#FFFFFF" font-weight="700">209</text>
+<text x="790" y="318" text-anchor="middle" font-size="17" fill="#FFFFFF" font-weight="600">8-bit launch</text>
+<path d="M564 287h122m-11 -9l11 9 -11 9" stroke="#A24515" fill="none" stroke-width="3"/>
+<text x="623" y="277" text-anchor="middle" font-size="21" fill="#A24515" font-weight="700">C</text>
+<text x="958" y="285" text-anchor="start" font-size="23" fill="#086C61" font-weight="650">Already in the band</text>
+<text x="958" y="316" text-anchor="start" font-size="21" fill="#466277" font-weight="500">128 ≤ 209 &lt; 256</text>
+<rect x="44" y="371" width="180" height="94" rx="12" fill="#E4EDF2"/>
+<text x="134" y="422" text-anchor="middle" font-size="36" fill="#102D45" font-weight="700">57</text>
+<text x="134" y="449" text-anchor="middle" font-size="17" fill="#466277" font-weight="600">input</text>
+<rect x="372" y="371" width="180" height="94" rx="12" fill="#E4EDF2"/>
+<text x="462" y="422" text-anchor="middle" font-size="36" fill="#102D45" font-weight="700">229</text>
+<text x="462" y="449" text-anchor="middle" font-size="17" fill="#466277" font-weight="600">V child</text>
+<path d="M236 418h122m-11 -9l11 9 -11 9" stroke="#466277" fill="none" stroke-width="3"/>
+<text x="295" y="408" text-anchor="middle" font-size="21" fill="#466277" font-weight="700">V</text>
+<rect x="700" y="371" width="180" height="94" rx="12" fill="#F5E3D7"/>
+<text x="790" y="422" text-anchor="middle" font-size="36" fill="#102D45" font-weight="700">305</text>
+<text x="790" y="449" text-anchor="middle" font-size="17" fill="#466277" font-weight="600">9 bits</text>
+<path d="M564 418h122m-11 -9l11 9 -11 9" stroke="#A24515" fill="none" stroke-width="3"/>
+<text x="623" y="408" text-anchor="middle" font-size="21" fill="#A24515" font-weight="700">C</text>
+<rect x="1028" y="371" width="180" height="94" rx="12" fill="#086C61"/>
+<text x="1118" y="422" text-anchor="middle" font-size="36" fill="#FFFFFF" font-weight="700">203</text>
+<text x="1118" y="449" text-anchor="middle" font-size="17" fill="#FFFFFF" font-weight="600">8-bit launch</text>
+<path d="M892 418h122m-11 -9l11 9 -11 9" stroke="#7051A9" fill="none" stroke-width="3"/>
+<text x="951" y="408" text-anchor="middle" font-size="21" fill="#7051A9" font-weight="700">A</text>
+<rect x="44" y="503" width="1270" height="2" rx="0" fill="#D6E4E5"/>
+<text x="44" y="548" text-anchor="start" font-size="23" fill="#102D45" font-weight="600">The C outputs are 1 modulo 8. The A outputs here are 3 modulo 8. No launches collide.</text>
+</g></svg>

@@ -434,3 +434,17 @@ The proofs use finite arithmetic and character orthogonality, elementary trigono
 **Signed experiment.** Only one sign at a time is in the probability space of (51). The limits in (54) and (58) concern fixed shifts and fixed gap. The necessary and sufficient statements (56) and (59) permit varying parameters by subsequence and block arguments. They use the full signed pure lap with its reference label. The two signs can have different finite histograms, and the dyadic loss of CH04.COR004 is unchanged. No general assertion about arbitrary closures follows.
 
 **Verification.** Eight [Lean units](Lean/README.md) add 121 theorems under Lean 4.36.0. Partial formal verification covers the linked components of all 31 proofs. Numerical comparisons support the examples. The real entropy inequalities, the interpolation and limiting arguments, the equidistribution proof and the meaning of the probability laws rely on the written proofs. [Session 011](Sessions/011.md) records the verification scope.
+
+## Session 011.1 · 12 December 2026 · Conditional Haar laws for ray starts
+
+[Chapter 8](Chapters/CH08.md), equations (49)–(60). All five entries are proved with partial formal coverage.
+
+| ID | Population and hypotheses | Evidence and scope |
+|---|---|---|
+| CH08.THM011 | Both signed unit roots, every pure prefix after a positive V wait. | Spacing by powers of three controls pooled counts. Distinct first-letter heights and the count of extra launches bound the singleton share from below. The joint TV estimate is unconditional for this family. |
+| CH08.PROP005 | Fixed horizontal depth or ceiling, signed odd root, no terminal gap. | First long gap selects a band. Each remaining difference has period sum zero. Removing a first return subtracts a lower depth. Hurwitz weights have an asymptotic estimate only. The table for the progression in (53) is exhaustive. |
+| CH08.THM012 | All depths at integer expenditure. | Removing the last V three times eliminates rotation. Eventual equality forces an impossible integer recurrence. Exact multiplier height fixes the depth as well. Neither parameter is physical bit length. |
+| CH08.COR005 | Physical bit length at all depths. | One cone and its two child counts preclude a common cutoff over all roots. The telescoping profile assumes complete coverage of the particular band. There is no assertion of that coverage or of an unconditional all-depth asymptotic at a fixed root. |
+| CH08.THM013 | All-depth limiting proportions for actual bit lengths, any fixed signed odd root. | A deterministic injection from the input class 3 modulo nine ensures a launch share of at least one tenth in the limit under endpoint convergence. Iterating the last-V identity proves the reverse implication. The equivalence does not assume or establish either limit in isolation. |
+
+**Verification.** [Five Lean units](Lean/README.md) check 29 arithmetic and combinatorial declarations. The [certificate](Certificates/ch08_launches.py) computes the launches using integer operations, checks 306 consecutive-height windows and regenerates [Figure 8.15](Figures/Original/CH08-15.svg) and [Figure 8.16](Figures/Original/CH08-16.svg). The initial matrix and its mass law in Chapter 4 are unchanged.

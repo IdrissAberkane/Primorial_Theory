@@ -210,3 +210,10 @@ The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourie
 | [10.14](Original/CH10-14.svg) | [Occupancy](../Tools/ch10_occupancy.py) | Pure launches from the signed roots on the 27-tick wheel. |
 | [10.15](Original/CH10-15.svg) | [Occupancy](../Tools/ch10_occupancy.py) | The two 59,049-cell histograms and their limiting distribution. |
 | [10.16](Original/CH10-16.svg) | [Occupancy](../Tools/ch10_occupancy.py) | Vertical means and the fixed-window variance limit. |
+
+### Chapter 8 · Launch heights
+
+| Figure | Reproduce | Content |
+|---|---|---|
+| [8.15](Original/CH08-15.svg) | [Launch counts](../Certificates/ch08_launches.py) | All pure lengths in eighteen high bands and exact two-action counts at intervals of 54 bits. |
+| [8.16](Original/CH08-16.svg) | [Launch counts](../Certificates/ch08_launches.py) | The VC and VCA choices transfer the class 3 modulo nine to births exactly two bits higher. |

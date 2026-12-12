@@ -210,6 +210,11 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH10.THM009](Chapters/CH10.md) | The limiting occupancy law of a complete signed lap | proved | CH10.LEM007, CH10.THM008 | partial |
 | [CH10.COR007](Chapters/CH10.md) | The exact precision criterion for horizontal launches | proved | CH10.LEM007, CH10.THM009, CH10.THM001 | partial |
 | [CH10.THM010](Chapters/CH10.md) | Transfer from horizontal launches to consecutive vertical positions | proved | CH10.THM009, CH10.LEM007, CH10.COR003, CH04.THM009, CH10.THM001, CH10.COR007 | partial |
+| [CH08.THM011](Chapters/CH08.md) | A Haar marginal with persistent information in the launch height | proved | CH04.THM009, CH08.PROP004, CH01.LEM005 | partial |
+| [CH08.PROP005](Chapters/CH08.md) | Exact balance across consecutive heights of fixed-depth launches | proved | CH08.THM005, CH08.THM006, CH08.THM008, CH08.THM009, CH07.COR001 | partial |
+| [CH08.THM012](Chapters/CH08.md) | No eventual exact balance at fixed expenditure | proved | CH08.THM002, CH07.COR001, CH01.LEM005 | partial |
+| [CH08.COR005](Chapters/CH08.md) | What full coverage would predict for launch heights | proved | CH07.COR001, CH08.THM012 | partial |
+| [CH08.THM013](Chapters/CH08.md) | All-depth transfer between endpoints and fresh launches | proved | CH08.PROP005, CH08.COR005, CH07.COR001 | partial |
 
 ## Approved objectives
 
@@ -224,7 +229,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 16 |
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 19 |
-| [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 24 |
+| [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 29 |
 | [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 26 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 0 |

@@ -227,3 +227,15 @@ The [session record](../Sessions/007.md) lists complementary calculations. The i
 | [PhaseOccupancy](PhaseOccupancy.md) | 22 | Residual squares, modular lifts, miss probabilities, total variation and shifted poles |
 
 [Session 011](../Sessions/011.md) distinguishes these checks from the written arguments for entropy, uniform distribution and limits.
+
+### Chapter 8 · Conditioning on launch height
+
+| Unit | Theorems | Scope |
+|---|---:|---|
+| [PureBands](PureBands.md) | 6 | Single-letter heights, trits and singleton count subtraction |
+| [BirthBands](BirthBands.md) | 5 | Two-X table and its accumulation over full periods |
+| [ExpenseBias](ExpenseBias.md) | 6 | Integer recurrence and adjacent sums |
+| [FullLaunch](FullLaunch.md) | 7 | Conditional census of fresh starts in a fully covered binary band |
+| [LaunchTransfer](LaunchTransfer.md) | 5 | Producing distinct VC or VCA launches two bits higher on signed inputs |
+
+[Session 011.1](../Sessions/011.1.md) separates these checks from the written asymptotic and all-depth arguments.

@@ -1,6 +1,8 @@
 # Primorial Theory · Current state
 
-**Checkpoint 011 · 12 December 2026 · The first and second principles**
+**Checkpoint 011.1 · 12 December 2026 · Launch trits and physical height**
+
+[Session 011.1](Sessions/011.1.md) adds five results to [Chapter 8](Chapters/CH08.md) at local tag session-011.1. Formula (50) proves persistent height information in the pooled pure family. Formula (52) gives fixed-depth convergence for launches with no terminal wait. A full period of heights balances exactly. Formula (55) excludes exact eventual Haar at integer expenditure for every root. Formula (56) gives the physical-band profile conditional on coverage. Formula (57) proves the equivalence of endpoint and launch convergence in actual bit lengths.
 
 [Session 011](Sessions/011.md) adds [CH10](Chapters/CH10.md) at local tag `chapter-10` and opens Book IV on arithmodynamics. The chapter adds 31 results, 90 direct links, sixteen figures and eight Lean units. It extends the signed pure launch calculation in Chapter 4 without changing the prior claims.
 
@@ -32,9 +34,9 @@
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
 | [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md) and [CH10](Chapters/CH10.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 202 manuscript results. Session 011 adds 31 results. |
-| [Proof audit](PROOF_AUDIT.md) | 202 written proofs with partial formal coverage, including two worked examples. The first 171 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 1,608 checked theorems in 83 units, 68 certificates and 127 reproducible chapter figures. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 207 manuscript results. Session 011.1 adds five results. |
+| [Proof audit](PROOF_AUDIT.md) | 207 written proofs with partial formal coverage, including two worked examples. The first 202 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 1,637 checked theorems in 88 units, 69 certificates and 129 reproducible chapter figures. |
 
 **Chapter 10 scope.** Equations (4) and (16) give the two principles. Equation (12) proves strict normalized loss for a fixed coprime progression except for a singleton or complete fine periods. Equations (18)–(20) characterize all finite kernels satisfying the exact production identity. Equations (21)–(28) quantify the effect of pooling direction choices. Equations (29)–(44) handle occupation floors and the Baker input tilt. The first trit of uniformly drawn templates remains biased in (47)–(48).
 

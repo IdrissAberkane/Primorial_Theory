@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',24),('CH09',26),('CH10',31)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',26),('CH10',31)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -203,6 +203,7 @@ def main():
                        'Certificates/ch08_dual.py','Certificates/ch08_heights.py',
                        'Certificates/ch08_mixed.py','Certificates/ch08_atlas.py',
                        'Certificates/ch08_banderror.py','Certificates/ch08_renewal.py',
+                       'Certificates/ch08_launches.py',
                        'Tools/ch08_directions.py','Tools/ch08_phasecensus.py',
                        'Tools/ch08_dual.py','Tools/ch08_heights.py',
                        'Tools/ch08_mixed.py','Tools/ch08_atlas.py',
