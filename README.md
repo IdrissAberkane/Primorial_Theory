@@ -18,6 +18,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 3 · μ-arithmetic and Diophantine potential](Chapters/CH03.md) compares legal constructions of the same integer. It proves opposite dimension gaps on actual SG and ACV paths and gives the full eight-V section containing 31 and 27. The [third session](Sessions/003.md) records 14 results, eleven coloured figures and seven new Lean units.
 
+[Chapter 4 · Recursive spirality and orientation conservation](Chapters/CH04.md) opens Book II. It connects the signed action on prime-power digits to the strongest Fourier branches. A worked interval shows exactly how an incomplete fibre reverses the observed direction. The [fourth session](Sessions/004.md) records 17 results, eleven coloured figures and seven new Lean units.
+
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
 | Book | Subject | Chapter files |
@@ -45,6 +47,8 @@ Run these commands from this directory. The standard checks need Python 3.10 or 
 
 ```sh
 python3 -B Tools/project.py check
+python3 -B Tools/project.py trace CH04.THM004
+python3 -B Tools/project.py trace CH04.THM006
 python3 -B Tools/project.py trace CH03.THM004
 python3 -B Tools/project.py trace CH02.THM002
 python3 -B Tools/project.py trace CH01.THM002

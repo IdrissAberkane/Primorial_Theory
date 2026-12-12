@@ -1,0 +1,326 @@
+"""CH04 mathematical plates. Recompute from integers. No fonts or resources fetched."""
+from collections import Counter
+from fractions import Fraction
+from html import escape
+from pathlib import Path
+from math import cos, sin, tau
+import sys
+import xml.etree.ElementTree as ET
+
+ROOT=Path(__file__).resolve().parents[1]
+paper='#FCFCF8'
+navy='#102D47'
+ink='#203C53'
+grey='#516779'
+rule='#CCD9DB'
+teal='#006E66'
+mint='#DBF0E9'
+gold='#A74024'
+sand='#FCE5D5'
+blue='#215EA6'
+pale='#E1ECFB'
+violet='#6B4E9B'
+lilac='#EEE8F9'
+black='#0A2339'
+palette=[(teal,mint),(blue,pale),(gold,sand)]
+files={}
+def require(b):
+    if not b: raise ValueError('Data mismatch')
+def line(x,y,x2,y2,c=rule,w=1,dash=''):
+    s.append(f'<line x1="{x}" y1="{y}" x2="{x2}" y2="{y2}" stroke="{c}" stroke-width="{w}"'+(f' stroke-dasharray="{dash}"' if dash else '')+'/>')
+def rect(x,y,w,h,c,rad=0):
+    s.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rad}" fill="{c}"/>')
+def text(x,y,value,size=17,c=ink,bold=400,anchor='start',sp=0):
+    s.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{c}" font-weight="{bold}" text-anchor="{anchor}" letter-spacing="{sp}">{escape(str(value))}</text>')
+def center(x,y,v,size=17,c=ink,bold=500):text(x,y,v,size,c,bold,'middle')
+def dot(x,y,r,c):
+    s.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}"/>')
+def head(index,title,sub,desc):
+    global s,num
+    num=index
+    s=['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt4-%d-title pt4-%d-desc">'%(num,num),
+       f'<title id="pt4-{num}-title">{escape(title)}</title>',f'<desc id="pt4-{num}-desc">{escape(desc)}</desc>',
+       '<g font-family="Helvetica Neue, Arial, sans-serif">']
+    rect(0,0,1000,560,paper)
+    text(40,34,'PRIMORIAL THEORY     /     BOOK II',13,teal,700,sp=1.6)
+    text(960,34,f'CHAPTER 04      ·      FIG. 4.{index}',13,grey,600,'end',1)
+    text(38,80,title,33,navy,700)
+    text(40,112,sub,18,grey)
+    line(40,133,960,133)
+def finish(foot):
+    line(40,498,960,498)
+    text(40,534,foot,17,navy,600)
+    s.extend(['</g>','</svg>'])
+    val='\n'.join(s)+'\n'
+    ET.fromstring(val)
+    files[f'CH04-{num:02}.svg']=val
+
+def polygon(points,fill,stroke,w=1.5):
+    data=' '.join(f'{x},{y}' for x,y in points)
+    s.append(f'<polygon points="{data}" fill="{fill}" stroke="{stroke}" stroke-width="{w}"/>')
+def arrow(x1,y,x2,c=ink):
+    line(x1,y,x2-1,y,c,2)
+    line(x2-9,y-5,x2,y,c,2)
+    line(x2-9,y+5,x2,y,c,2)
+def ring(x,y,r,c,width=2):
+    s.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{paper}" stroke="{c}" stroke-width="{width}"/>')
+def right(x,y,val,sz=16,col=ink,bold=500):text(x,y,val,sz,col,bold,'end')
+
+
+def label(x,y,t,col=teal):text(x,y,t,14,col,700,sp=1)
+
+
+def centred(a,m):
+    r=a%m
+    return r if 2*r<=m else r-m
+
+
+def point(x,y,r,theta):
+    return round(x+r*sin(theta),3),round(y-r*cos(theta),3)
+
+
+def dial(x,y,q,a):
+    k=centred(a,q)
+    require(k and 2*abs(k)<q)
+    c=teal if k>0 else blue
+    ring(x,y,54,rule,1.5)
+    for i in range(q):
+        t=tau*i/q
+        line(*point(x,y,50,t),*point(x,y,58,t),grey,1.6 if q<30 else 0.9)
+    # From twelve o'clock, positive screen angles move clockwise.
+    sign=1 if k>0 else -1
+    t=tau*k/q
+    xa,ya=point(x,y,43,t-sign*0.16)
+    s.append(f'<path d="M {x} {y-43} A 43 43 0 0 {int(k>0)} {xa} {ya}" '
+             f'fill="none" stroke="{c}" stroke-width="5" stroke-linecap="round"/>')
+    polygon([point(x,y,43,t),point(x,y,37,t-sign*0.23),
+             point(x,y,49,t-sign*0.23)],c,c,0)
+    dot(x,y-43,3.8,navy)
+    dot(*point(x,y,54,t),4,c)
+    center(x,y+8,f'{k:+}'.replace('-','−'),25,c,700)
+    center(x,y+81,f'mod {q}',17,navy,600)
+
+
+def clocks():
+    qs=(3,5,7,11)
+    vals=[[centred(13,q**p) for q in qs] for p in (1,2)]
+    require(vals==[[1,-2,-1,2],[4,-12,13,13]])
+    head(1,'How 13 turns on four prime clocks',
+         'Start at the top. Green turns clockwise and blue anticlockwise. Each lower dial adds one digit.',
+         'The signed steps of 13 modulo 3, 5, 7 and 11 are +1, −2, −1 and +2. '
+         'At the squared moduli they are +4, −12, +13 and +13. Only the 7-clock changes direction.')
+    for y,p in [(216,1),(390,2)]:
+        text(45,y+2,['','q','q²'][p],30,navy,700)
+        text(45,y+28,['','One digit','Two digits'][p],15,grey,500)
+        for j,q in enumerate(qs):
+            dial(226+211*j,y,q**p,13)
+    line(40,316,960,316)
+    finish('At 7 the step reverses from −1 to +13. At 5 it stays negative, moving from −2 to −12.')
+
+
+def unit_cycles(q,a):
+    m=q**a
+    # Trace the entire permutation, including checks that cycles close.
+    seen=set()
+    periods=Counter()
+    for x in range(1,m):
+        if x%q==0 or x in seen:continue
+        y=x
+        t=0
+        while y not in seen:
+            seen.add(y)
+            y=(3*y)%m
+            t+=1
+        require(y==x)
+        periods[t]+=1
+    require(len(periods)==1 and len(seen)==m-m//q)
+    length,count=next(iter(periods.items()))
+    return m,length,count
+
+
+def lifting():
+    head(2,'When one more digit splits an orbit',
+         'Multiply by 3. The centre gives the period on units. Each dot on the rim represents one cycle.',
+         'At powers of 11 the unit periods are 5, 5, 55, 605 and 6655. At powers of 2 they are 1, 2, 2, 4 and 8. '
+         'Green splits preserve period. Blue joins preserve the number of cycles.')
+    for q,y,periods,counts in [(11,227,[5,5,55,605,6655],[2,22,22,22,22]),
+                               (2,402,[1,2,2,4,8],[1,1,2,2,2])]:
+        data=[unit_cycles(q,a) for a in range(1,6)]
+        require([z[1] for z in data]==periods and [z[2] for z in data]==counts)
+        text(40,y-5,f'q = {q}',22,navy,700)
+        text(40,y+21,'Units only',15,grey)
+        for j,(m,length,count) in enumerate(data):
+            x=208+169*j
+            col=navy
+            if j:
+                _,prior,old=data[j-1]
+                split=length==prior
+                require((split and count==q*old) or (length==q*prior and count==old))
+                col=teal if split else blue
+                arrow(x-116,y+3,x-53,col)
+                center(x-84,y-10,'split' if split else 'join',15,col,600)
+            center(x,y-54,f'mod {m:,}',15,ink,600)
+            ring(x,y,39,rule,1.8)
+            for i in range(count):
+                dot(*point(x,y,39,tau*i/count),3.7 if count>2 else 4.7,col)
+            center(x,y+7,f'{length:,}',20 if length>999 else 23,col,700)
+            center(x,y+67,f'{count} cycle'+('s' if count!=1 else ''),15,ink,500)
+    line(40,315,960,315)
+    finish('A split makes q cycles of the old length. A join makes one cycle q times as long.')
+
+
+def reciprocity():
+    head(3,'Reciprocity on the clocks of 3 and 7',
+         'The signed images on the left count flips. The line 7j = 3i on the right separates the two floor sums.',
+         'Modulo 7 the images of 1, 2 and 3 under multiplication by 3 are 3, −1 and 2. '
+         'Modulo 3 the image of 1 under multiplication by 7 is 1. Of three lattice points one is below the line and two above.')
+    line(474,155,474,473)
+    label(42,170,'CENTRED IMAGES')
+    label(508,170,'THE THREE LATTICE POINTS')
+    for y,q,r in [(245,7,3),(410,3,7)]:
+        images=[centred(i*r,q) for i in range(1,1+q//2)]
+        flips=sum(i<0 for i in images)
+        require(images==([3,-1,2] if q==7 else [1]))
+        text(42,y-10,f'× {r}',24,navy,700)
+        text(42,y+18,f'mod {q}',17,grey,500)
+        for j,v in enumerate(images):
+            yy=y+43*(j-(len(images)-1)/2)
+            col,bg=(gold,sand) if v<0 else (teal,mint)
+            rect(145,yy-18,147,36,bg,6)
+            center(168,yy+6,j+1,19,navy,600)
+            arrow(194,yy,238,col)
+            center(266,yy+6,str(v).replace('-','−'),20,col,700)
+        center(382,y-6,'1 flip' if flips else '0 flips',18,ink,600)
+        center(382,y+24,'sign −1' if flips else 'sign +1',18,gold if flips else teal,600)
+    line(42,334,440,334)
+    # The half-rectangle extends to (7/2,3/2). Its lattice is 3 by 1.
+    x0,y0,dx,dy=557,390,106,119
+    x1,y1=x0+3.5*dx,y0-1.5*dy
+    polygon([(x0,y0),(x1,y1),(x1,y0)],mint,mint,0)
+    polygon([(x0,y0),(x0,y1),(x1,y1)],lilac,lilac,0)
+    line(x0,y0,x0,y1-9,grey,1.5)
+    line(x0,y0,x1+9,y0,grey,1.5)
+    line(x0,y0-dy,x1,y0-dy,grey,1,'4 5')
+    line(x0,y0,x1,y1,navy,2.4)
+    center(x0-17,y1-2,'j',17,navy,600)
+    center(x1+20,y0+5,'i',17,navy,600)
+    right(x0-12,y0-dy+6,'1',17,navy,600)
+    right(x0-10,y0+18,'0',15,grey)
+    below=0
+    for i in range(1,4):
+        x=x0+i*dx
+        lower=7<3*i
+        below+=lower
+        line(x,y0,x,y0-dy,grey,1,'3 5')
+        dot(x,y0-dy,10,paper)
+        dot(x,y0-dy,7.5,teal if lower else violet)
+        center(x,y0+23,i,17,navy,600)
+    require(below==1 and sum(7*i//3 for i in [1])==3-below)
+    for x,col,txt in [(516,violet,'2 above   ·   7j > 3i'),(758,teal,'1 below   ·   7j < 3i')]:
+        dot(x,452,6,col)
+        text(x+15,458,txt,17,col,600)
+    finish('The flip counts are 1 and 0. The floor sums are 1 and 2. Both totals are odd, so the sign product is −1.')
+
+
+def fourier_grid():
+    head(4,'The Fourier labels of 21',
+         'Each tile keeps its global frequency k and its colour. The inverse cofactor moves it to a new column.',
+         'Each grid has three rows and seven columns. In row k modulo 3, the tile in column k modulo 7 '
+         'moves to column 5k modulo 7. The column permutation has one six-cycle and a fixed zero.')
+    a,b=pow(7,-1,3),pow(3,-1,7)
+    require((a,b)==(1,5))
+    colours=[(grey,'#E9EDEA'),(teal,mint),(blue,pale),(gold,sand),(violet,lilac),
+             ('#825609','#F8EDBC'),('#005A80','#CBEAF0')]
+    for x0,mult,heading,side in [(80,1,'Residue labels','k₃'),(594,b,'Fourier labels','b₃')]:
+        label(x0,167,heading.upper())
+        right(x0+348,167,'k₇' if mult==1 else 'b₇ = 5k₇ mod 7',16,navy,600)
+        center(x0-24,202,side,16,grey,600)
+        grid={(k%3,(mult*k)%7):k for k in range(21)}
+        require(len(grid)==21)
+        for j in range(7):
+            center(x0+50*j+23,202,j,16,ink,600)
+        for i in range(3):
+            y=216+51*i
+            center(x0-24,y+29,i,17,ink,600)
+            for j in range(7):
+                x=x0+j*50
+                k=grid[i,j]
+                col,bg=colours[k%7]
+                rect(x,y,46,46,bg,5)
+                center(x+23,y+30,k,20,col,700)
+    arrow(458,289,542,teal)
+    center(500,274,'× 5',19,teal,700)
+    line(40,388,960,388)
+    cycle=[1]
+    for _ in range(6):cycle.append((cycle[-1]*b)%7)
+    require(cycle==[1,5,4,6,2,3,1])
+    text(42,449,'Column cycle',17,navy,600)
+    for j,d in enumerate(cycle):
+        x=217+j*94
+        col,bg=colours[d]
+        dot(x,442,22,bg)
+        center(x,449,d,20,col,700)
+        if j<6:arrow(x+30,442,x+64,grey)
+    right(957,449,'0 is fixed',17,grey,600)
+    finish('One six-cycle has sign −1. Repeating it on all three rows leaves the sign negative.')
+
+
+def launch(k,j):
+    t=(3**k-1)//2+3**k*j
+    x=(4**(t+1)-1)//3
+    for _ in range(k):
+        x,rem=divmod(2*x-1,3)
+        require(not rem and x>0 and x%2==1)
+    return x
+
+
+def slices():
+    head(5,'How a fixed slice fills the ternary clock',
+         'From 1 follow V to each legal launch, then take k A steps. Count 27 visits to the first class modulo 109.',
+         'Each row is ordered by the odd output modulo 27. At k=0, residues 1, 10 and 19 each receive 9 visits. '
+         'At k=1, every multiple of 3 receives 3 visits. At k=2, all 27 residues receive 1 visit each.')
+    start,dx=122,31
+    label(40,164,'x mod 27',grey)
+    for r in range(27):
+        center(start+dx*r+14,164,r,15,grey,600)
+    for k,(T,modulus,root,tv,col) in enumerate([
+            (18,9,1,Fraction(8,9),teal),
+            (6,3,3,Fraction(2,3),blue),
+            (2,1,42,Fraction(0),violet)]):
+        # The orbit in the launch index j is measured after each 3^k V ticks.
+        require(launch(k,0)%109==root)
+        period=next(j for j in range(1,110) if launch(k,j)%109==root)
+        require(period==T)
+        sequence=[launch(k,j)%109 for j in range(27*T)]
+        require([j for j,z in enumerate(sequence) if z==root]==list(range(0,27*T,T)))
+        hist=Counter(launch(k,j*T)%27 for j in range(27))
+        require(hist=={i:modulus for i in range(27) if (i-root)%modulus==0})
+        require(Fraction(sum(abs(hist[i]-1) for i in range(27)),54)==tv)
+        y=189+k*104
+        text(40,y+24,f'k = {k}',19,navy,700)
+        text(40,y+49,f'T = {T}',16,grey,600)
+        for i in range(27):
+            x=start+dx*i
+            n=hist[i]
+            rect(x,y,28,42,col if n else '#E9EEEA',4)
+            if n:center(x+14,y+28,n,18,paper,700)
+            else:dot(x+14,y+21,1.9,'#A7B7B6')
+        text(start,y+69,f'x ≡ {root} mod 109',17,ink,500)
+        text(344,y+69,['1 mod 9','0 mod 3','All classes'][k],17,col,600)
+        text(575,y+69,f'{len(hist)} of 27 phases',17,ink,500)
+        right(955,y+69,f'TV = {tv}',17,col,700)
+        if k<2:line(40,y+87,960,y+87)
+    finish('T is the return period in legal launches. As T falls from 18 to 2, the support grows from 3 phases to 27.')
+
+
+def main():
+    for gen in (clocks,lifting,reciprocity,fourier_grid,slices):gen()
+    require(len(files)==5)
+    for name,val in files.items():
+        p=ROOT/'Figures'/'Original'/name
+        if '--write' in sys.argv:p.write_text(val,encoding='utf-8')
+        require(p.read_text(encoding='utf-8')==val)
+    print('PASS | 5 Chapter 4 arithmetic figures reproduced from the data')
+
+
+if __name__=='__main__':main()

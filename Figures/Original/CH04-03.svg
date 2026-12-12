@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt4-3-title pt4-3-desc">
+<title id="pt4-3-title">Reciprocity on the clocks of 3 and 7</title>
+<desc id="pt4-3-desc">Modulo 7 the images of 1, 2 and 3 under multiplication by 3 are 3, −1 and 2. Modulo 3 the image of 1 under multiplication by 7 is 1. Of three lattice points one is below the line and two above.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK II</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 04      ·      FIG. 4.3</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Reciprocity on the clocks of 3 and 7</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The signed images on the left count flips. The line 7j = 3i on the right separates the two floor sums.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="474" y1="155" x2="474" y2="473" stroke="#CCD9DB" stroke-width="1"/>
+<text x="42" y="170" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">CENTRED IMAGES</text>
+<text x="508" y="170" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">THE THREE LATTICE POINTS</text>
+<text x="42" y="235" font-size="24" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">× 3</text>
+<text x="42" y="263" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">mod 7</text>
+<rect x="145" y="184.0" width="147" height="36" rx="6" fill="#DBF0E9"/>
+<text x="168" y="208.0" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="194" y1="202.0" x2="237" y2="202.0" stroke="#006E66" stroke-width="2"/>
+<line x1="229" y1="197.0" x2="238" y2="202.0" stroke="#006E66" stroke-width="2"/>
+<line x1="229" y1="207.0" x2="238" y2="202.0" stroke="#006E66" stroke-width="2"/>
+<text x="266" y="208.0" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="145" y="227.0" width="147" height="36" rx="6" fill="#FCE5D5"/>
+<text x="168" y="251.0" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="194" y1="245.0" x2="237" y2="245.0" stroke="#A74024" stroke-width="2"/>
+<line x1="229" y1="240.0" x2="238" y2="245.0" stroke="#A74024" stroke-width="2"/>
+<line x1="229" y1="250.0" x2="238" y2="245.0" stroke="#A74024" stroke-width="2"/>
+<text x="266" y="251.0" font-size="20" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="145" y="270.0" width="147" height="36" rx="6" fill="#DBF0E9"/>
+<text x="168" y="294.0" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="194" y1="288.0" x2="237" y2="288.0" stroke="#006E66" stroke-width="2"/>
+<line x1="229" y1="283.0" x2="238" y2="288.0" stroke="#006E66" stroke-width="2"/>
+<line x1="229" y1="293.0" x2="238" y2="288.0" stroke="#006E66" stroke-width="2"/>
+<text x="266" y="294.0" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="382" y="239" font-size="18" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">1 flip</text>
+<text x="382" y="269" font-size="18" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">sign −1</text>
+<text x="42" y="400" font-size="24" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">× 7</text>
+<text x="42" y="428" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">mod 3</text>
+<rect x="145" y="392.0" width="147" height="36" rx="6" fill="#DBF0E9"/>
+<text x="168" y="416.0" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="194" y1="410.0" x2="237" y2="410.0" stroke="#006E66" stroke-width="2"/>
+<line x1="229" y1="405.0" x2="238" y2="410.0" stroke="#006E66" stroke-width="2"/>
+<line x1="229" y1="415.0" x2="238" y2="410.0" stroke="#006E66" stroke-width="2"/>
+<text x="266" y="416.0" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="382" y="404" font-size="18" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">0 flips</text>
+<text x="382" y="434" font-size="18" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">sign +1</text>
+<line x1="42" y1="334" x2="440" y2="334" stroke="#CCD9DB" stroke-width="1"/>
+<polygon points="557,390 928.0,211.5 928.0,390" fill="#DBF0E9" stroke="#DBF0E9" stroke-width="0"/>
+<polygon points="557,390 557,211.5 928.0,211.5" fill="#EEE8F9" stroke="#EEE8F9" stroke-width="0"/>
+<line x1="557" y1="390" x2="557" y2="202.5" stroke="#516779" stroke-width="1.5"/>
+<line x1="557" y1="390" x2="937.0" y2="390" stroke="#516779" stroke-width="1.5"/>
+<line x1="557" y1="271" x2="928.0" y2="271" stroke="#516779" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="557" y1="390" x2="928.0" y2="211.5" stroke="#102D47" stroke-width="2.4"/>
+<text x="540" y="209.5" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">j</text>
+<text x="948.0" y="395" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">i</text>
+<text x="545" y="277" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">1</text>
+<text x="547" y="408" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0</text>
+<line x1="663" y1="390" x2="663" y2="271" stroke="#516779" stroke-width="1" stroke-dasharray="3 5"/>
+<circle cx="663" cy="271" r="10" fill="#FCFCF8"/>
+<circle cx="663" cy="271" r="7.5" fill="#6B4E9B"/>
+<text x="663" y="413" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="769" y1="390" x2="769" y2="271" stroke="#516779" stroke-width="1" stroke-dasharray="3 5"/>
+<circle cx="769" cy="271" r="10" fill="#FCFCF8"/>
+<circle cx="769" cy="271" r="7.5" fill="#6B4E9B"/>
+<text x="769" y="413" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="875" y1="390" x2="875" y2="271" stroke="#516779" stroke-width="1" stroke-dasharray="3 5"/>
+<circle cx="875" cy="271" r="10" fill="#FCFCF8"/>
+<circle cx="875" cy="271" r="7.5" fill="#006E66"/>
+<text x="875" y="413" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<circle cx="516" cy="452" r="6" fill="#6B4E9B"/>
+<text x="531" y="458" font-size="17" fill="#6B4E9B" font-weight="600" text-anchor="start" letter-spacing="0">2 above   ·   7j &gt; 3i</text>
+<circle cx="758" cy="452" r="6" fill="#006E66"/>
+<text x="773" y="458" font-size="17" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">1 below   ·   7j &lt; 3i</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The flip counts are 1 and 0. The floor sums are 1 and 2. Both totals are odd, so the sign product is −1.</text>
+</g>
+</svg>

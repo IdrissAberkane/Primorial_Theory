@@ -48,6 +48,23 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH03.THM004](Chapters/CH03.md) | Relative arithmetic dimensionality and complexity inversion | proved | CH03.LEM002, CH03.THM002, CH03.PROP002, CH03.LEM004 | partial |
 | [CH03.THM005](Chapters/CH03.md) | Reciprocal inversions in two fixed radix charts | proved | CH03.PROP001, CH03.LEM003, CH03.THM003, CH01.LEM001 | partial |
 | [CH03.PROP004](Chapters/CH03.md) | An independent nine-step cost bound | proved | CH03.LEM002, CH03.THM002 | partial |
+| [CH04.LEM001](Chapters/CH04.md) | The signed step and the complete digit action | proved | CH01.LEM001, CH01.LEM002 | partial |
+| [CH04.THM001](Chapters/CH04.md) | The orbit spectrum at arbitrary prime powers | proved | CH04.LEM001, CH01.LEM005, CH01.LEM003 | partial |
+| [CH04.LEM002](Chapters/CH04.md) | Orientation by opposite pairs and quadratic reciprocity | proved | CH04.LEM001 | partial |
+| [CH04.THM002](Chapters/CH04.md) | Orientation at every precision | proved | CH04.LEM001, CH04.LEM002 | partial |
+| [CH04.COR001](Chapters/CH04.md) | The sign of the Fourier relabelling | proved | CH04.THM002, CH04.LEM002, CH01.LEM001, CH02.THM001 | partial |
+| [CH04.PROP001](Chapters/CH04.md) | The orientation inherited by a legal launch | proved | CH04.LEM001, CH04.THM001, CH01.THM004, CH01.LEM005, CH02.PROP002 | partial |
+| [CH04.THM003](Chapters/CH04.md) | An exact period and the ternary digits retained by a numerical slice | proved | CH04.THM001, CH04.PROP001, CH01.PROP001, CH03.THM003 | partial |
+| [CH04.LEM003](Chapters/CH04.md) | Weighted fibres and exact energy loss within a row | proved | CH01.LEM003, CH01.THM001 | partial |
+| [CH04.THM004](Chapters/CH04.md) | Recursive spirality and spectral redistribution | proved | CH04.LEM001, CH04.THM001, CH04.LEM003, CH01.LEM003 | partial |
+| [CH04.COR002](Chapters/CH04.md) | Fixed populations, longer populations and repeated splits | proved | CH04.THM004, CH01.LEM003, CH01.PROP001 | partial |
+| [CH04.LEM004](Chapters/CH04.md) | The largest branch reads the orientation | proved | CH04.THM004, CH04.LEM002, CH01.LEM003 | partial |
+| [CH04.THM005](Chapters/CH04.md) | The chord law and exact concentration | proved | CH04.LEM004, CH01.LEM003 | partial |
+| [CH04.PROP002](Chapters/CH04.md) | The exact change of direction at an incomplete boundary | proved | CH04.THM004, CH04.LEM004, CH04.THM005, CH01.LEM003 | partial |
+| [CH04.THM006](Chapters/CH04.md) | The orientation product with its boundary factor | proved | CH04.PROP002, CH04.LEM002 | partial |
+| [CH04.COR003](Chapters/CH04.md) | Orientation on an exact prime-power conductor | proved | CH04.THM006, CH04.THM002, CH04.LEM002 | partial |
+| [CH04.LEM005](Chapters/CH04.md) | A branch can be refined in any number of stages | proved | CH04.LEM004, CH04.THM004 | partial |
+| [CH04.THM007](Chapters/CH04.md) | Exact folding of the infinite spectrum | proved | CH04.LEM005, CH04.THM004 | partial |
 
 ## Approved objectives
 
@@ -58,7 +75,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH01](Chapters/CH01.md) | hereditary Primorial fractal theorem | — | 13 |
 | [CH02](Chapters/CH02.md) | Primorial symmetry algebra | CH01 | 13 |
 | [CH03](Chapters/CH03.md) | relative arithmetic dimensionality and complexity-inversion theorem | CH01, CH02 | 14 |
-| [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 0 |
+| [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 17 |
 | [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 0 |
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 0 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 0 |

@@ -85,6 +85,16 @@ Chapter 2 uses the **counting** squared norm $\sum_x\lvert v(x)\rvert^2$. For a 
 
 For the normalized residue $\theta_q(n)=[n]_q/q$, the signed additive rotation is $\sigma_q(n)=[n]_q$ when $[n]_q\le q/2$, and $[n]_q-q$ otherwise. For **odd** $q$, spin $s_q(n)=\operatorname{sgn}\sigma_q(n)$ includes zero at multiples of $q$. Multiplicative orientation $\epsilon_q(r)=\left(\frac{r}{q}\right)$ for $q\nmid r$ is the Legendre symbol. These two signs answer different questions. **Spirality** includes both rotation and transport by units at higher precision. See [ARC#s04][].
 
+### Orientation and spectral rows in [Chapter 4](../Chapters/CH04.md)
+
+Use $\sigma_m(u)$ at any integer modulus $m\ge1$ with range $(-m/2,m/2]$. For odd $m>1$ let $H_m=(m-1)/2$. The sign $\epsilon_m(u)$ of multiplication by a unit counts the parity of the negative centred images of $1,\ldots,H_m$. In products extend this sign by zero to nonunits. At two use the permutation law of CH04.THM002.
+
+For a new coprime factor $R$ over the old modulus $D$, use $L=RM+s$, $0\le s<R$. With $\mathrm e(t)=\exp(2\pi i t)$ use $P_m(t)=\sum_{j=0}^{m-1}\mathrm e(jt)$ in **turns** and $P_0=0$. Row $h$ has restriction $k=\sigma_D(Rh)$ and angle $\theta=k/D$. If $Rh=k+Db$, extension $\ell$ has branch label $n=b+\ell\bmod R$ and global frequency $k+Dn\bmod DR$. A refinement at fixed $k$ may require a new $h$.
+
+Write $E_n=E_{R,L}(\theta,n)=|P_L((\theta+n)/R)/L|^2$ for the individual energy. Its sum $\mathcal R_{D,R,L}(h)$ includes the constant when $h=0$. Write $W_R=E_{R,R}$ for the normalized complete weights. Use $C_j=\sum_n E_n\mathrm e(j(\theta+n)/R)$ and $S_h=\Im C_1$ for angular moments at a given row. These differ from the prime spin sums below.
+
+### Cutoff conventions
+
 Keep the endpoint convention in the subscript. For $\star$ equal to $<$ or $\le$, let $\mathcal Q_\star(n)=\{q\text{ prime}:q\star\sqrt n\}$ and $K_\star(n)=\#\mathcal Q_\star(n)$. When $K_\star(n)>0$, put
 
 $$

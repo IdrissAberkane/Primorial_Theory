@@ -1213,5 +1213,514 @@
     ],
     "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.PROP004",
     "supersedes": null
+  },
+  {
+    "id": "CH04.LEM001",
+    "title": "The signed step and the complete digit action",
+    "hypotheses": "Distinct prime axes, finite precision, unit multiplier. The positive endpoint represents a half-turn.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.00",
+      "ARC.S04.01",
+      "ARC.S03.06",
+      "ISO.R08",
+      "ISO.R09"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH04-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Spiral.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_orientation.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.THM001",
+    "title": "The orbit spectrum at arbitrary prime powers",
+    "hypotheses": "Multiplication by an integer greater than one coprime to the prime, including both binary classes and the fixed zero orbit.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.01",
+      "ARC.S05.04",
+      "DIA.L03",
+      "GEN.P12",
+      "ISO.R33"
+    ],
+    "uses": [
+      "CH04.LEM001",
+      "CH01.LEM005",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH04-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Orders.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_orientation.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.LEM002",
+    "title": "Orientation by opposite pairs and quadratic reciprocity",
+    "hypotheses": "Odd moduli, unit actions and coprimality for reciprocity. Quadratic residues are interpreted at a prime.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.02",
+      "ARC.S09.01"
+    ],
+    "uses": [
+      "CH04.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH04-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Reciprocity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_orientation.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.THM002",
+    "title": "Orientation at every precision",
+    "hypotheses": "All residue classes at each positive prime-power precision. Affine coefficient a unit. Arbitrary integer shift.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.01",
+      "ARC.S04.02",
+      "ARC.S09.01",
+      "ISO.R08"
+    ],
+    "uses": [
+      "CH04.LEM001",
+      "CH04.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH04-01.svg",
+      "Figures/Original/CH04-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Spiral.lean",
+      "Lean/Checked/Reciprocity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_orientation.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.COR001",
+    "title": "The sign of the Fourier relabelling",
+    "hypotheses": "Complete prime-power factors of an integer greater than one. The same CRT ordering is applied to rows and columns.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.02",
+      "ARC.S03.10",
+      "GEN.P06",
+      "ISO.R11"
+    ],
+    "uses": [
+      "CH04.THM002",
+      "CH04.LEM002",
+      "CH01.LEM001",
+      "CH02.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH04-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Spiral.lean",
+      "Lean/Checked/Reciprocity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_orientation.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.PROP001",
+    "title": "The orientation inherited by a legal launch",
+    "hypotheses": "Integral launch progression, positive base congruent to one on the selected primes and modulo four at two. No deletion from the progression.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.05",
+      "ARC.S05.04",
+      "GEN.P12",
+      "GEN.P13",
+      "DIA.L03",
+      "DIA.L07",
+      "DIA.L14",
+      "ISO.R34",
+      "VX.L04",
+      "VX.L05",
+      "VX.L06"
+    ],
+    "uses": [
+      "CH04.LEM001",
+      "CH04.THM001",
+      "CH01.THM004",
+      "CH01.LEM005",
+      "CH02.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH04-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Spiral.lean",
+      "Lean/Checked/Orders.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_slices.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.THM003",
+    "title": "An exact period and the ternary digits retained by a numerical slice",
+    "hypotheses": "Positive odd root, fixed unrestricted ACV word, occupied numerical slice of modulus coprime to six. Consecutive samples of that slice.",
+    "status": "proved",
+    "sources": [
+      "GEN.P28",
+      "GEN.P13",
+      "DIA.L07",
+      "DIA.L08",
+      "VX.L06",
+      "ARC.S05.07"
+    ],
+    "uses": [
+      "CH04.THM001",
+      "CH04.PROP001",
+      "CH01.PROP001",
+      "CH03.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH04-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Slices.lean",
+      "Lean/Checked/Orders.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_slices.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.LEM003",
+    "title": "Weighted fibres and exact energy loss within a row",
+    "hypotheses": "Finite probability weights on integers, coprime axes and all extensions of a fixed old character.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.03",
+      "ARC.S03.11",
+      "GEN.P04",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH01.LEM003",
+      "CH01.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH04-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Redistribution.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_spectra.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.THM004",
+    "title": "Recursive spirality and spectral redistribution",
+    "hypotheses": "Nonempty uniform interval with any integer origin. Old modulus D and added factor R coprime, R at least two.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.01",
+      "ARC.S04.03",
+      "ARC.S04.04",
+      "ISO.R10",
+      "ISO.R11",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH04.LEM001",
+      "CH04.THM001",
+      "CH04.LEM003",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH04-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Redistribution.lean",
+      "Lean/Checked/Branches.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_spectra.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.COR002",
+    "title": "Fixed populations, longer populations and repeated splits",
+    "hypotheses": "Compare a fixed or a scaled interval with CRT labels. For the length operator alone arbitrary successive positive integer factors are allowed.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.03",
+      "ARC.S04.04",
+      "ARC.S09.02",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH04.THM004",
+      "CH01.LEM003",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH04-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Redistribution.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_spectra.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.LEM004",
+    "title": "The largest branch reads the orientation",
+    "hypotheses": "Complete blocks. The sign product uses odd D and unit R. A unit quotient M ensures every row is visible.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.02",
+      "ARC.S04.03",
+      "ISO.R08"
+    ],
+    "uses": [
+      "CH04.THM004",
+      "CH04.LEM002",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH04-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Branches.lean",
+      "Lean/Checked/Reciprocity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_cascade.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.THM005",
+    "title": "The chord law and exact concentration",
+    "hypotheses": "Normalized complete kernel for any real angle. Inversion uses the labelled weights and the centred angle.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.03",
+      "ARC.S03.11",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH04.LEM004",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH04-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Chords.lean",
+      "Lean/Checked/Redistribution.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_cascade.py",
+      "Certificates/ch04_orientation.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.PROP002",
+    "title": "The exact change of direction at an incomplete boundary",
+    "hypotheses": "Unnormalized row energies on a nonempty interval. Allow an empty full-block part. The moment order is integral.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.04",
+      "ISO.R10"
+    ],
+    "uses": [
+      "CH04.THM004",
+      "CH04.LEM004",
+      "CH04.THM005",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH04-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Chords.lean",
+      "Lean/Checked/Branches.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_cascade.py",
+      "Certificates/ch04_orientation.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.THM006",
+    "title": "The orientation product with its boundary factor",
+    "hypotheses": "Odd old modulus greater than one, coprime extension, positive half of the full old frequency set. Extend the sign to zero on nonunits.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.02",
+      "ARC.S04.04",
+      "ARC.S09.01"
+    ],
+    "uses": [
+      "CH04.PROP002",
+      "CH04.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH04-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Chords.lean",
+      "Lean/Checked/Reciprocity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_products.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.COR003",
+    "title": "Orientation on an exact prime-power conductor",
+    "hypotheses": "One odd prime power with a coprime extension, retaining only frequencies of exact conductor. Separate zero-length and divisible cases.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.01",
+      "ARC.S04.02",
+      "ARC.S04.04",
+      "ISO.R11"
+    ],
+    "uses": [
+      "CH04.THM006",
+      "CH04.THM002",
+      "CH04.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH04-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Reciprocity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_products.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.LEM005",
+    "title": "A branch can be refined in any number of stages",
+    "hypotheses": "Hold the restriction angle fixed and multiply resolution and sample length by the same positive factor.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.03",
+      "ARC.S04.05",
+      "ARC.S05.06",
+      "ARC.S09.04"
+    ],
+    "uses": [
+      "CH04.LEM004",
+      "CH04.THM004"
+    ],
+    "figures": [
+      "Figures/Original/CH04-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Branches.lean",
+      "Lean/Checked/Redistribution.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_cascade.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.THM007",
+    "title": "Exact folding of the infinite spectrum",
+    "hypotheses": "Real fixed restriction angle, positive integer resolution and length. The total identity allows all positive real ratios.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.03",
+      "ARC.S04.04",
+      "ARC.S05.07",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH04.LEM005",
+      "CH04.THM004"
+    ],
+    "figures": [
+      "Figures/Original/CH04-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Branches.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_cascade.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 004 · 12 December 2026 · CH04.THM007",
+    "supersedes": null
   }
 ]

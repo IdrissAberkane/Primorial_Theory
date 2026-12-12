@@ -63,3 +63,21 @@ The window diagrams count each observation once. The ACV diagram uses formal lau
 | [3.9](Original/CH03-09.svg) | Exact dimensions on the initial V ray and dimension versus binary length bound on the path through 31. |
 | [3.10](Original/CH03-10.svg) | Two exponent periods meet at 37. The same exponent 74 forces both digit patterns. |
 | [3.11](Original/CH03-11.svg) | Minimum total exponents for groups of nine moves. Dots mark bars shorter than two pixels. |
+
+## Chapter 4 · Recursive spirality and orientation conservation
+
+The [geometry generator](../Tools/ch04_geometry.py) reproduces Figures 4.1–4.5 from integer data. The [spectral generator](../Tools/ch04_spectra.py) evaluates the finite formulas of [Chapter 4](../Chapters/CH04.md) for Figures 4.6–4.11. The percentages and finite amplitudes shown on the plates are rounded. Run each script with Python 3 to compare, or add `--write` to rebuild its own plates.
+
+| Figure | Reading the figure |
+|---|---|
+| [4.1](Original/CH04-01.svg) | Centred steps of 13 at two precisions on each of four prime axes. |
+| [4.2](Original/CH04-02.svg) | Unit orbit lengths of multiplication by 3 at powers of 11 and 2. |
+| [4.3](Original/CH04-03.svg) | Opposite-pair flips and the two complementary counts for 3 and 7. |
+| [4.4](Original/CH04-04.svg) | The three six-cycles of the dual CRT relabelling modulo 21. |
+| [4.5](Original/CH04-05.svg) | Ternary phases modulo 27 in the occupied slices at modulus 109 on the initial ray and the A and AA columns. |
+| [4.6](Original/CH04-06.svg) | Five old directions and three extensions each, before and after the length-six boundary. |
+| [4.7](Original/CH04-07.svg) | The normalized branch weights and the four moments on the chord at three sevenths of a turn. |
+| [4.8](Original/CH04-08.svg) | One more integer extinguishes the +3 branch. The strongest surviving branch is −4. |
+| [4.9](Original/CH04-09.svg) | All three signed moments and their scaled product at lengths six, seven and eight. |
+| [4.10](Original/CH04-10.svg) | The restriction stays at 3 modulo 7 as each of three branches divides into two. |
+| [4.11](Original/CH04-11.svg) | Seventeen integer masses on a logarithmic scale. The folded totals include the complete tails. |

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt4-9-title pt4-9-desc">
+<title id="pt4-9-title">The incomplete rows share a sign correction</title>
+<desc id="pt4-9-desc">Across the three lengths, the signs of the first column are positive, negative, negative. The scaled product divided by square root of seven changes from minus one to plus one and stays there.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK II</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 04      ·      FIG. 4.9</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The incomplete rows share a sign correction</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Signed first moments at D = 7, R = 3. Use h = 1, 2, 3 and let the interval grow from six to eight.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="86" y="180" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">L</text>
+<text x="239" y="180" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">h = 1</text>
+<text x="434" y="180" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">h = 2</text>
+<text x="629" y="180" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">h = 3</text>
+<text x="867" y="180" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Scaled product / √7</text>
+<text x="86" y="244" font-size="25" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="147" y="205" width="184" height="63" rx="6" fill="#DBF0E9"/>
+<text x="239" y="244" font-size="22" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">+0.00716</text>
+<rect x="342" y="205" width="184" height="63" rx="6" fill="#E1ECFB"/>
+<text x="434" y="244" font-size="22" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">−0.21155</text>
+<rect x="537" y="205" width="184" height="63" rx="6" fill="#DBF0E9"/>
+<text x="629" y="244" font-size="22" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">+0.12633</text>
+<rect x="784" y="205" width="166" height="63" rx="6" fill="#102D47"/>
+<text x="867" y="245" font-size="26" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="86" y="326" font-size="25" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="147" y="287" width="184" height="63" rx="6" fill="#E1ECFB"/>
+<text x="239" y="326" font-size="22" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">−0.04261</text>
+<rect x="342" y="287" width="184" height="63" rx="6" fill="#E1ECFB"/>
+<text x="434" y="326" font-size="22" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">−0.21511</text>
+<rect x="537" y="287" width="184" height="63" rx="6" fill="#DBF0E9"/>
+<text x="629" y="326" font-size="22" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">+0.06625</text>
+<rect x="784" y="287" width="166" height="63" rx="6" fill="#102D47"/>
+<text x="867" y="327" font-size="26" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="86" y="408" font-size="25" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="147" y="369" width="184" height="63" rx="6" fill="#E1ECFB"/>
+<text x="239" y="408" font-size="22" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">−0.03262</text>
+<rect x="342" y="369" width="184" height="63" rx="6" fill="#E1ECFB"/>
+<text x="434" y="408" font-size="22" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">−0.16470</text>
+<rect x="537" y="369" width="184" height="63" rx="6" fill="#DBF0E9"/>
+<text x="629" y="408" font-size="22" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">+0.05072</text>
+<rect x="784" y="369" width="166" height="63" rx="6" fill="#102D47"/>
+<text x="867" y="409" font-size="26" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="44" y="477" font-size="18" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">The complete row uses (2L² / 3)³. The two incomplete rows use (L² / 3)³.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The two possible fibre lengths are 2 and 3. Their boundary factor is the sign of 2 × 2 × 3 modulo 7.</text>
+</g>
+</svg>

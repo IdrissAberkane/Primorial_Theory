@@ -87,3 +87,19 @@ Lean 4.36.0 checked **132 additional theorems** across seven standalone units wi
 | [Potential](Potential.md) | 19 | The finite choice rule, lifting, existence of routes, telescoping costs and integer growth bounds from 5 and 31 |
 
 The [audit](../PROOF_AUDIT.md) separates kernel calculations, full written proofs and independent numerical tests. In particular the real logarithm comparison and the proof of simultaneous radix inversion are written arguments. The optimized nine-step calculation uses two independent integer recurrences in [the certificate](../Certificates/ch03_blocks.py).
+
+## Chapter 4 · 12 December 2026
+
+Lean 4.36.0 checked **189 additional theorems** across seven units with warnings treated as errors. Each report identifies the source hash, assumptions and compiler evidence. The 17 excerpts in [Chapter 4](../Chapters/CH04.md) are matched against the checked files.
+
+| Unit and report | Theorems | Scope |
+|---|---:|---|
+| [Spiral](Spiral.md) | 27 | Centred residues, periods, congruence preservation, inverse coefficients and carry composition. |
+| [Orders](Orders.md) | 27 | Order lifting at odd primes and both binary starts, with explicit examples. |
+| [Reciprocity](Reciprocity.md) | 57 | Opposite-pair sign, floor parity, reciprocity, supplements, prime powers and the square criterion. |
+| [Slices](Slices.md) | 19 | Exact reduced period and cylinder coverage under explicit trace and isometry assumptions. |
+| [Redistribution](Redistribution.md) | 24 | Finite Parseval under orthogonality, two fibre lengths, quadratic bounds and composition of splits. |
+| [Branches](Branches.md) | 22 | Phase arithmetic, nearest wrapped labels, cancellation and repeated refinement. |
+| [Chords](Chords.md) | 13 | Multiplicities, chord algebra, sums and concentration given the stated moment and Parseval identities. |
+
+The written proofs supply the specialization to complex roots of unity, the full affine sign and determinant computations, the trigonometric bounds and products, and the passage to the infinite series. The [five certificates](../Sessions/004.md) provide additional arithmetic and numerical comparisons. Formal coverage of each manuscript result is partial.

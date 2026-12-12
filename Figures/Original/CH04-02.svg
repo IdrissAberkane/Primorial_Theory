@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt4-2-title pt4-2-desc">
+<title id="pt4-2-title">When one more digit splits an orbit</title>
+<desc id="pt4-2-desc">At powers of 11 the unit periods are 5, 5, 55, 605 and 6655. At powers of 2 they are 1, 2, 2, 4 and 8. Green splits preserve period. Blue joins preserve the number of cycles.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK II</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 04      ·      FIG. 4.2</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">When one more digit splits an orbit</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Multiply by 3. The centre gives the period on units. Each dot on the rim represents one cycle.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="222" font-size="22" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">q = 11</text>
+<text x="40" y="248" font-size="15" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Units only</text>
+<text x="208" y="173" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">mod 11</text>
+<circle cx="208" cy="227" r="39" fill="#FCFCF8" stroke="#CCD9DB" stroke-width="1.8"/>
+<circle cx="208.0" cy="188.0" r="4.7" fill="#102D47"/>
+<circle cx="208.0" cy="266.0" r="4.7" fill="#102D47"/>
+<text x="208" y="234" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="208" y="294" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">2 cycles</text>
+<line x1="261" y1="230" x2="323" y2="230" stroke="#006E66" stroke-width="2"/>
+<line x1="315" y1="225" x2="324" y2="230" stroke="#006E66" stroke-width="2"/>
+<line x1="315" y1="235" x2="324" y2="230" stroke="#006E66" stroke-width="2"/>
+<text x="293" y="217" font-size="15" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">split</text>
+<text x="377" y="173" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">mod 121</text>
+<circle cx="377" cy="227" r="39" fill="#FCFCF8" stroke="#CCD9DB" stroke-width="1.8"/>
+<circle cx="377.0" cy="188.0" r="3.7" fill="#006E66"/>
+<circle cx="387.988" cy="189.58" r="3.7" fill="#006E66"/>
+<circle cx="398.085" cy="194.191" r="3.7" fill="#006E66"/>
+<circle cx="406.474" cy="201.46" r="3.7" fill="#006E66"/>
+<circle cx="412.476" cy="210.799" r="3.7" fill="#006E66"/>
+<circle cx="415.603" cy="221.45" r="3.7" fill="#006E66"/>
+<circle cx="415.603" cy="232.55" r="3.7" fill="#006E66"/>
+<circle cx="412.476" cy="243.201" r="3.7" fill="#006E66"/>
+<circle cx="406.474" cy="252.54" r="3.7" fill="#006E66"/>
+<circle cx="398.085" cy="259.809" r="3.7" fill="#006E66"/>
+<circle cx="387.988" cy="264.42" r="3.7" fill="#006E66"/>
+<circle cx="377.0" cy="266.0" r="3.7" fill="#006E66"/>
+<circle cx="366.012" cy="264.42" r="3.7" fill="#006E66"/>
+<circle cx="355.915" cy="259.809" r="3.7" fill="#006E66"/>
+<circle cx="347.526" cy="252.54" r="3.7" fill="#006E66"/>
+<circle cx="341.524" cy="243.201" r="3.7" fill="#006E66"/>
+<circle cx="338.397" cy="232.55" r="3.7" fill="#006E66"/>
+<circle cx="338.397" cy="221.45" r="3.7" fill="#006E66"/>
+<circle cx="341.524" cy="210.799" r="3.7" fill="#006E66"/>
+<circle cx="347.526" cy="201.46" r="3.7" fill="#006E66"/>
+<circle cx="355.915" cy="194.191" r="3.7" fill="#006E66"/>
+<circle cx="366.012" cy="189.58" r="3.7" fill="#006E66"/>
+<text x="377" y="234" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="377" y="294" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">22 cycles</text>
+<line x1="430" y1="230" x2="492" y2="230" stroke="#215EA6" stroke-width="2"/>
+<line x1="484" y1="225" x2="493" y2="230" stroke="#215EA6" stroke-width="2"/>
+<line x1="484" y1="235" x2="493" y2="230" stroke="#215EA6" stroke-width="2"/>
+<text x="462" y="217" font-size="15" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">join</text>
+<text x="546" y="173" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">mod 1,331</text>
+<circle cx="546" cy="227" r="39" fill="#FCFCF8" stroke="#CCD9DB" stroke-width="1.8"/>
+<circle cx="546.0" cy="188.0" r="3.7" fill="#215EA6"/>
+<circle cx="556.988" cy="189.58" r="3.7" fill="#215EA6"/>
+<circle cx="567.085" cy="194.191" r="3.7" fill="#215EA6"/>
+<circle cx="575.474" cy="201.46" r="3.7" fill="#215EA6"/>
+<circle cx="581.476" cy="210.799" r="3.7" fill="#215EA6"/>
+<circle cx="584.603" cy="221.45" r="3.7" fill="#215EA6"/>
+<circle cx="584.603" cy="232.55" r="3.7" fill="#215EA6"/>
+<circle cx="581.476" cy="243.201" r="3.7" fill="#215EA6"/>
+<circle cx="575.474" cy="252.54" r="3.7" fill="#215EA6"/>
+<circle cx="567.085" cy="259.809" r="3.7" fill="#215EA6"/>
+<circle cx="556.988" cy="264.42" r="3.7" fill="#215EA6"/>
+<circle cx="546.0" cy="266.0" r="3.7" fill="#215EA6"/>
+<circle cx="535.012" cy="264.42" r="3.7" fill="#215EA6"/>
+<circle cx="524.915" cy="259.809" r="3.7" fill="#215EA6"/>
+<circle cx="516.526" cy="252.54" r="3.7" fill="#215EA6"/>
+<circle cx="510.524" cy="243.201" r="3.7" fill="#215EA6"/>
+<circle cx="507.397" cy="232.55" r="3.7" fill="#215EA6"/>
+<circle cx="507.397" cy="221.45" r="3.7" fill="#215EA6"/>
+<circle cx="510.524" cy="210.799" r="3.7" fill="#215EA6"/>
+<circle cx="516.526" cy="201.46" r="3.7" fill="#215EA6"/>
+<circle cx="524.915" cy="194.191" r="3.7" fill="#215EA6"/>
+<circle cx="535.012" cy="189.58" r="3.7" fill="#215EA6"/>
+<text x="546" y="234" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">55</text>
+<text x="546" y="294" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">22 cycles</text>
+<line x1="599" y1="230" x2="661" y2="230" stroke="#215EA6" stroke-width="2"/>
+<line x1="653" y1="225" x2="662" y2="230" stroke="#215EA6" stroke-width="2"/>
+<line x1="653" y1="235" x2="662" y2="230" stroke="#215EA6" stroke-width="2"/>
+<text x="631" y="217" font-size="15" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">join</text>
+<text x="715" y="173" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">mod 14,641</text>
+<circle cx="715" cy="227" r="39" fill="#FCFCF8" stroke="#CCD9DB" stroke-width="1.8"/>
+<circle cx="715.0" cy="188.0" r="3.7" fill="#215EA6"/>
+<circle cx="725.988" cy="189.58" r="3.7" fill="#215EA6"/>
+<circle cx="736.085" cy="194.191" r="3.7" fill="#215EA6"/>
+<circle cx="744.474" cy="201.46" r="3.7" fill="#215EA6"/>
+<circle cx="750.476" cy="210.799" r="3.7" fill="#215EA6"/>
+<circle cx="753.603" cy="221.45" r="3.7" fill="#215EA6"/>
+<circle cx="753.603" cy="232.55" r="3.7" fill="#215EA6"/>
+<circle cx="750.476" cy="243.201" r="3.7" fill="#215EA6"/>
+<circle cx="744.474" cy="252.54" r="3.7" fill="#215EA6"/>
+<circle cx="736.085" cy="259.809" r="3.7" fill="#215EA6"/>
+<circle cx="725.988" cy="264.42" r="3.7" fill="#215EA6"/>
+<circle cx="715.0" cy="266.0" r="3.7" fill="#215EA6"/>
+<circle cx="704.012" cy="264.42" r="3.7" fill="#215EA6"/>
+<circle cx="693.915" cy="259.809" r="3.7" fill="#215EA6"/>
+<circle cx="685.526" cy="252.54" r="3.7" fill="#215EA6"/>
+<circle cx="679.524" cy="243.201" r="3.7" fill="#215EA6"/>
+<circle cx="676.397" cy="232.55" r="3.7" fill="#215EA6"/>
+<circle cx="676.397" cy="221.45" r="3.7" fill="#215EA6"/>
+<circle cx="679.524" cy="210.799" r="3.7" fill="#215EA6"/>
+<circle cx="685.526" cy="201.46" r="3.7" fill="#215EA6"/>
+<circle cx="693.915" cy="194.191" r="3.7" fill="#215EA6"/>
+<circle cx="704.012" cy="189.58" r="3.7" fill="#215EA6"/>
+<text x="715" y="234" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">605</text>
+<text x="715" y="294" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">22 cycles</text>
+<line x1="768" y1="230" x2="830" y2="230" stroke="#215EA6" stroke-width="2"/>
+<line x1="822" y1="225" x2="831" y2="230" stroke="#215EA6" stroke-width="2"/>
+<line x1="822" y1="235" x2="831" y2="230" stroke="#215EA6" stroke-width="2"/>
+<text x="800" y="217" font-size="15" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">join</text>
+<text x="884" y="173" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">mod 161,051</text>
+<circle cx="884" cy="227" r="39" fill="#FCFCF8" stroke="#CCD9DB" stroke-width="1.8"/>
+<circle cx="884.0" cy="188.0" r="3.7" fill="#215EA6"/>
+<circle cx="894.988" cy="189.58" r="3.7" fill="#215EA6"/>
+<circle cx="905.085" cy="194.191" r="3.7" fill="#215EA6"/>
+<circle cx="913.474" cy="201.46" r="3.7" fill="#215EA6"/>
+<circle cx="919.476" cy="210.799" r="3.7" fill="#215EA6"/>
+<circle cx="922.603" cy="221.45" r="3.7" fill="#215EA6"/>
+<circle cx="922.603" cy="232.55" r="3.7" fill="#215EA6"/>
+<circle cx="919.476" cy="243.201" r="3.7" fill="#215EA6"/>
+<circle cx="913.474" cy="252.54" r="3.7" fill="#215EA6"/>
+<circle cx="905.085" cy="259.809" r="3.7" fill="#215EA6"/>
+<circle cx="894.988" cy="264.42" r="3.7" fill="#215EA6"/>
+<circle cx="884.0" cy="266.0" r="3.7" fill="#215EA6"/>
+<circle cx="873.012" cy="264.42" r="3.7" fill="#215EA6"/>
+<circle cx="862.915" cy="259.809" r="3.7" fill="#215EA6"/>
+<circle cx="854.526" cy="252.54" r="3.7" fill="#215EA6"/>
+<circle cx="848.524" cy="243.201" r="3.7" fill="#215EA6"/>
+<circle cx="845.397" cy="232.55" r="3.7" fill="#215EA6"/>
+<circle cx="845.397" cy="221.45" r="3.7" fill="#215EA6"/>
+<circle cx="848.524" cy="210.799" r="3.7" fill="#215EA6"/>
+<circle cx="854.526" cy="201.46" r="3.7" fill="#215EA6"/>
+<circle cx="862.915" cy="194.191" r="3.7" fill="#215EA6"/>
+<circle cx="873.012" cy="189.58" r="3.7" fill="#215EA6"/>
+<text x="884" y="234" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">6,655</text>
+<text x="884" y="294" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">22 cycles</text>
+<text x="40" y="397" font-size="22" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">q = 2</text>
+<text x="40" y="423" font-size="15" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Units only</text>
+<text x="208" y="348" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">mod 2</text>
+<circle cx="208" cy="402" r="39" fill="#FCFCF8" stroke="#CCD9DB" stroke-width="1.8"/>
+<circle cx="208.0" cy="363.0" r="4.7" fill="#102D47"/>
+<text x="208" y="409" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="208" y="469" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">1 cycle</text>
+<line x1="261" y1="405" x2="323" y2="405" stroke="#215EA6" stroke-width="2"/>
+<line x1="315" y1="400" x2="324" y2="405" stroke="#215EA6" stroke-width="2"/>
+<line x1="315" y1="410" x2="324" y2="405" stroke="#215EA6" stroke-width="2"/>
+<text x="293" y="392" font-size="15" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">join</text>
+<text x="377" y="348" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">mod 4</text>
+<circle cx="377" cy="402" r="39" fill="#FCFCF8" stroke="#CCD9DB" stroke-width="1.8"/>
+<circle cx="377.0" cy="363.0" r="4.7" fill="#215EA6"/>
+<text x="377" y="409" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="377" y="469" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">1 cycle</text>
+<line x1="430" y1="405" x2="492" y2="405" stroke="#006E66" stroke-width="2"/>
+<line x1="484" y1="400" x2="493" y2="405" stroke="#006E66" stroke-width="2"/>
+<line x1="484" y1="410" x2="493" y2="405" stroke="#006E66" stroke-width="2"/>
+<text x="462" y="392" font-size="15" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">split</text>
+<text x="546" y="348" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">mod 8</text>
+<circle cx="546" cy="402" r="39" fill="#FCFCF8" stroke="#CCD9DB" stroke-width="1.8"/>
+<circle cx="546.0" cy="363.0" r="4.7" fill="#006E66"/>
+<circle cx="546.0" cy="441.0" r="4.7" fill="#006E66"/>
+<text x="546" y="409" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="546" y="469" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">2 cycles</text>
+<line x1="599" y1="405" x2="661" y2="405" stroke="#215EA6" stroke-width="2"/>
+<line x1="653" y1="400" x2="662" y2="405" stroke="#215EA6" stroke-width="2"/>
+<line x1="653" y1="410" x2="662" y2="405" stroke="#215EA6" stroke-width="2"/>
+<text x="631" y="392" font-size="15" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">join</text>
+<text x="715" y="348" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">mod 16</text>
+<circle cx="715" cy="402" r="39" fill="#FCFCF8" stroke="#CCD9DB" stroke-width="1.8"/>
+<circle cx="715.0" cy="363.0" r="4.7" fill="#215EA6"/>
+<circle cx="715.0" cy="441.0" r="4.7" fill="#215EA6"/>
+<text x="715" y="409" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="715" y="469" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">2 cycles</text>
+<line x1="768" y1="405" x2="830" y2="405" stroke="#215EA6" stroke-width="2"/>
+<line x1="822" y1="400" x2="831" y2="405" stroke="#215EA6" stroke-width="2"/>
+<line x1="822" y1="410" x2="831" y2="405" stroke="#215EA6" stroke-width="2"/>
+<text x="800" y="392" font-size="15" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">join</text>
+<text x="884" y="348" font-size="15" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">mod 32</text>
+<circle cx="884" cy="402" r="39" fill="#FCFCF8" stroke="#CCD9DB" stroke-width="1.8"/>
+<circle cx="884.0" cy="363.0" r="4.7" fill="#215EA6"/>
+<circle cx="884.0" cy="441.0" r="4.7" fill="#215EA6"/>
+<text x="884" y="409" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<text x="884" y="469" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">2 cycles</text>
+<line x1="40" y1="315" x2="960" y2="315" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">A split makes q cycles of the old length. A join makes one cycle q times as long.</text>
+</g>
+</svg>

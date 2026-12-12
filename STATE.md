@@ -1,17 +1,17 @@
 # Primorial Theory · Current state
 
-**Checkpoint 003 · 12 December 2026 · Chapter 3 complete**
+**Checkpoint 004 · 12 December 2026 · Chapter 4 complete**
 
-[CH03 · μ-arithmetic and Diophantine potential](Chapters/CH03.md) completes the three working chapters of Book I. [Session 003](Sessions/003.md) records the mathematical scope, evidence and local tag `chapter-03`.
+[CH04 · Recursive spirality and orientation conservation](Chapters/CH04.md) opens Book II. [Session 004](Sessions/004.md) records the mathematical scope, evidence and local tag `chapter-04`.
 
 | Record | Current scope |
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
-| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md) and [CH03](Chapters/CH03.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 40 manuscript results. Chapter 3 added LEM001–004, THM001–005, COR001 and PROP001–004. |
-| [Proof audit](PROOF_AUDIT.md) | 40 written proofs, each with partial formal coverage. All 26 earlier entries retain their original scope. |
-| [Verification](Lean/README.md) | 318 checked declarations in 19 units, 11 numerical certificates and 29 reproducible chapter figures. |
+| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md) and [CH04](Chapters/CH04.md) have manuscript text. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 57 manuscript results. Chapter 4 added LEM001–005, THM001–007, COR001–003 and PROP001–002. |
+| [Proof audit](PROOF_AUDIT.md) | 57 written proofs, each with partial formal coverage. All 40 earlier entries retain their original scope. |
+| [Verification](Lean/README.md) | 507 checked theorems in 26 units, 16 certificates and 40 reproducible chapter figures. |
 
-**Scope to retain.** SG dimension counts runs in the binary word of $z=(x-1)/2$. The ACV dimension of a nonempty reduced word is $k+1$, while the Pascal index is $k$. The first accelerated hit takes $k+1$ odd steps and removes $e+2$ powers of two. Equation (14) of CH03 proves unbounded additive gaps in both directions on actual reached points. Equation (15) proves unbounded ratios in both directions for binary and ternary radix runs. No universal ACV reachability is assumed. Use the fixed-root test in (4) before treating a compatible ancestry class as a common rooted construction.
+**Scope to retain.** CH04 uses the centred representative in $(-m/2,m/2]$. Adding a step, permuting by a unit and observing a Fourier direction are separate operations. In (11) a complete row inherits the energy at $Rh\bmod D$ for the shorter sample. In (19) the sign of the product of angular moments acquires a boundary factor for unequal fibre lengths. In (23)–(25) keep the restriction angle fixed as the resolution grows. The period in (8) belongs to one fixed unrestricted ACV column. The rooted and dimension conventions of [Session 003](Sessions/003.md) still apply.
 
-Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH04 · Recursive spirality and orientation conservation](Chapters/CH04.md) in Book II. It has not been started. Wait for the user's direction. Final offline HTML assembly remains deferred.
+Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH05 · The Chinese Central Theorem](Chapters/CH05.md). Retain the strict and inclusive cutoffs separately and the [audit flag](PROOF_AUDIT.md) on the proposed rate. Wait for the user's direction. Final offline HTML assembly remains deferred.
