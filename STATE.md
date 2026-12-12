@@ -1,6 +1,8 @@
 # Primorial Theory · Current state
 
-**Checkpoint 009.1 · 12 December 2026 · The multidimensional Pascal–Muhammad vector field**
+**Checkpoint 009.2 · 12 December 2026 · Signed launches and dyadic mass**
+
+[Session 009.2](Sessions/009.2.md) adds CH04.THM009 and CH04.COR004 at local tag session-009.2. Formula (42) transfers specified weights. The two roots agree in total pure counts at each complete lap. Formula (48) gives an irreversible dyadic gap over all depths.
 
 [Session 009](Sessions/009.md) adds [CH08](Chapters/CH08.md) at local tag `chapter-08`. Its 24 results carry 74 direct dependencies, 14 figures and nine Lean units. [Session 009.1](Sessions/009.1.md) records the final decimal review at `session-009.1`. All previous sessions including the Chapter 4 phase matrix are preserved.
 
@@ -26,9 +28,9 @@
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
 | [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md) and [CH08](Chapters/CH08.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 143 manuscript results. Session 009 adds 24 results. |
-| [Proof audit](PROOF_AUDIT.md) | 143 written proofs with partial formal coverage, including two worked examples. The first 119 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 1,324 checked theorems in 64 units, 50 certificates and 96 reproducible chapter figures. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 145 manuscript results. Session 009.2 adds two results. |
+| [Proof audit](PROOF_AUDIT.md) | 145 written proofs with partial formal coverage, including two worked examples. The first 143 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 1,336 checked theorems in 66 units, 51 certificates and 97 reproducible chapter figures. |
 
 **Chapter 8 scope.** CH08.COR001 corrects both continuation costs in ISO.R05. CH08.THM003 compares starting phases under exact and capped V budgets. CH08.THM005 proves exact cancellation across complete blocks under (26). CH08.COR002 separates addresses from distinct integers. In the actual $n$-bit band from root 1, CH08.THM008 gives periodic count differences and CH08.THM009 bounds the total variation of the normalized physical mass modulo $q=3^r$ by $O_{k,s}((q/n)^k)$ for fixed X depth or ceiling $k\ge1$. The colour shares of the missing population in CH08.THM010 are separate hypotheses. At $s=9/8$ the sufficient estimate has limiting threshold $0.343157<p_\infty<0.343159$ by (48).
 

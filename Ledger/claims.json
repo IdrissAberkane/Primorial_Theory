@@ -4309,5 +4309,62 @@
     ],
     "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM010",
     "supersedes": null
+  },
+  {
+    "id": "CH04.THM009",
+    "title": "Horizontal launches, vertical transfer and the two roots",
+    "hypotheses": "Prescribed vertical weights and phases at fixed precision. Signed odd roots, positive launches from t=1, all nonempty pure prefixes. Include each reference for (44) and (45).",
+    "status": "proved",
+    "sources": [
+      "VX.L01",
+      "VX.L02",
+      "VX.L03",
+      "VX.L04",
+      "VX.L05",
+      "VX.L06"
+    ],
+    "uses": [
+      "CH01.LEM005",
+      "CH04.EX002",
+      "CH04.PROP006"
+    ],
+    "figures": [
+      "Figures/Original/CH04-19.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RootPair.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_roots.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009.2 · 12 December 2026 · CH04.THM009",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.COR004",
+    "title": "A permanent loss in dyadic address mass",
+    "hypotheses": "Reduced signed address trees, both fixed root loops removed. Weight 2 to the negative expenditure, all words through total length N.",
+    "status": "proved",
+    "sources": [
+      "VX.L01",
+      "VX.L02",
+      "PFM.L01"
+    ],
+    "uses": [
+      "CH04.THM009"
+    ],
+    "figures": [
+      "Figures/Original/CH04-19.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DyadicGap.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_roots.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 009.2 · 12 December 2026 · CH04.COR004",
+    "supersedes": null
   }
 ]

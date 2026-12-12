@@ -190,3 +190,5 @@ The [session record](../Sessions/007.md) lists complementary calculations. The i
 | [RenewalWeights](RenewalWeights.md) | 12 | Run arithmetic, ray identities and rational threshold comparisons |
 
 [Session 009](../Sessions/009.md) lists the eight accompanying certificates. The full analytic and asymptotic arguments appear in the chapter. All 24 manuscript results have partial formal coverage.
+
+[RootPair](RootPair.md) and [DyadicGap](DyadicGap.md) add twelve checks in [Session 009.2](../Sessions/009.2.md). They verify the signed pairing, the finite boundary correction and the dyadic mass inequalities at every length.
