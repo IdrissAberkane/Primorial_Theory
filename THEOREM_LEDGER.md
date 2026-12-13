@@ -618,6 +618,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH22.THM008](Chapters/CH22.md) | The sharp cost of undoing the zero sieve | proved | CH22.LEM008, CH01.LEM001 | partial |
 | [CH22.PROP008](Chapters/CH22.md) | How several directions reduce the translated variance | proved | CH16.LEM002, CH17.THM008, CH21.LEM002, CH21.COR008, CH22.LEM002, CH22.LEM008 | partial |
 | [CH22.COR008](Chapters/CH22.md) | The collective spectral rigidity theorem | proved | CH01.LEM001, CH16.LEM002, CH21.LEM001, CH21.COR001, CH22.LEM001, CH22.THM001, CH22.THM002, CH22.LEM003, CH22.THM003, CH22.COR003, CH22.THM004, CH22.PROP004, CH22.COR004, CH22.THM005, CH22.PROP005, CH22.THM006, CH22.COR007, CH22.LEM008, CH22.THM008, CH22.PROP008 | partial |
+| [CH09.THM015](Chapters/CH09.md) | Two births per phase from every point of a Muhammad row | proved | CH07.COR001, CH09.LEM001, CH09.THM001, CH09.THM003, CH09.LEM006, CH09.THM008, CH09.THM012, CH09.PROP006, CH09.PROP007 | partial |
 
 ## Approved objectives
 
@@ -633,7 +634,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 26 |
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 29 |
-| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 33 |
+| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 34 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 35 |
 | [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 32 |

@@ -191,6 +191,10 @@ The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourie
 | [9.16](Original/CH09-16.svg) | [Geometry](../Tools/ch09_geometry.py) | The triangular prism contains eighteen legal sites and six forbidden ones. |
 | [9.17](Original/CH09-17.svg) | [Conics](../Tools/ch09_conics.py) | The two parabolas meet orthogonally at the cell of VAVC. |
 | [9.18](Original/CH09-18.svg) | [Conics](../Tools/ch09_conics.py) | Occupied and empty intersections through five of each action. |
+| [9.19](Original/CH09-19.svg) | [Launches](../Tools/ch09_orthogonal.py) | Changing horizontal spacing along the nine-V diagonals. |
+| [9.20](Original/CH09-20.svg) | [Launches](../Tools/ch09_orthogonal.py) | Perpendicular launches and the first missing sites. |
+| [9.21](Original/CH09-21.svg) | [Launches](../Tools/ch09_orthogonal.py) | Nine successive budgets in three groups. |
+| [9.22](Original/CH09-22.svg) | [Row phases](../Tools/ch09_rowphases.py) | The two endpoints with one V give four births per phase modulo three. |
 
 ## Chapter 10 · The first and second principles
 

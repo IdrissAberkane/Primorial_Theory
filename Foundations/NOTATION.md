@@ -404,7 +404,7 @@ Endpoint colours in **A, B, C** order are blue, red, green. Their $x$ residues a
 | $D_t^{[M]}(u),f,L,\chi$ | Restricted cut with $0,\ldots,M-1$ horizontal actions before each V, finite certificate weights, their guaranteed growth factor and the unrestricted worst-input exponential constant. |
 | $H,K$ in (39)–(42) | Relative physical height ceiling in $u$ and X-depth ceiling. Choose uniformly over all accepted addresses, including terminal V tails and trajectories that previously overshot. |
 | $A_{k,v}(a)$ in (50) | Set of phases attainable by births with the stated exact or capped budgets from $a\bmod q3^k$. An independent reading samples a specified product of choices uniformly. |
-| $a_j,b_j,c_j$ in (67) | Population of the exact row $E_j$ and its B and C counts in positive odd coordinates. The display writes $D_j$ for that row. |
+| $a_j,b_j,c_j$ in (67) and (75)–(77) | Population of the exact row $E_j$ and its B and C counts in positive odd coordinates. The display writes $D_j$ for that row. |
 | $u_i,Y,H_t$ in (70)–(72) | Horizontal slot for the $i$th V, vertical X count and the hull at exactly $t$ Vs. An unused slot is zero. Each used slot is the preceding run length plus one. |
 | $\mathcal R,T_k$ in (73) | One V with full subsequent X closure, and its $3^k$-fold iterate. The index $k$ here is a scale. |
 

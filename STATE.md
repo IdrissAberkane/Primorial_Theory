@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 023.1 · 13 December 2026 · [Optimality of Fibonacci–Muhammad](Sessions/023.1.md)**
+
+[Chapter 9](Chapters/CH09.md) adds CH09.THM015. Every point at exactly $B+1$ Vs supplies two distinct births per phase modulo $q$ by the ceiling $B+3q$. Equations (75)–(77) give a strict improvement for every $B\ge0$ and identify the lower and upper exponential rates of each fixed phase with those of the full rows from 1. Equation (78) gives the exact trit counts through nineteen Vs. The single-X threshold remains sharp. This follow-up leaves the Book VIII sequence unchanged.
+
 **Checkpoint 023 · 13 December 2026 · [Taboo spectra and collective arithmetic observables](Sessions/023.md)**
 
 [Chapter 22](Chapters/CH22.md) closes Book VII at local tag `chapter-22`. Its 32 results have 115 direct dependencies, sixteen coloured figures and eight Lean units. [Roadmap status](ROADMAP_STATUS.md) tracks the two briefs of Book VIII. The latest Chapter 7 follow-up is [Session 021.1](Sessions/021.1.md).
@@ -122,9 +126,9 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
 | [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md), [CH15](Chapters/CH15.md), [CH16](Chapters/CH16.md), [CH17](Chapters/CH17.md), [CH18](Chapters/CH18.md), [CH19](Chapters/CH19.md), [CH20](Chapters/CH20.md), [CH21](Chapters/CH21.md) and [CH22](Chapters/CH22.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 610 manuscript results. Session 023 adds 32 results. |
-| [Proof audit](PROOF_AUDIT.md) | 610 entries with partial formal coverage. All 578 previous entries retain their prior scope. |
-| [Verification](Lean/README.md) | 3,264 checked theorems in 194 units, 171 certificates and 339 reproducible chapter figures. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 611 manuscript results. Session 023.1 adds one result. |
+| [Proof audit](PROOF_AUDIT.md) | 611 entries with partial formal coverage. All 610 previous entries retain their prior scope. |
+| [Verification](Lean/README.md) | 3,268 checked theorems in 195 units, 172 Python certificates, one C census and 340 reproducible chapter figures. |
 
 **Chapter 22 scope.** The [collective spectral rigidity theorem](Chapters/CH22.md#collective-rigidity) gives the exact test (63) on the active product and the integer rounding criterion (64) for the full zero menu. For $p\ge7$ the possible remainders are exactly $0,\pm1,\pm2$ modulo $P$. Equation (1) counts simultaneous survivors by unions of forbidden sets. For positive density, (11) recovers the menu up to translation. Equation (60) gives the sharp uniform inverse constant for a singleton taboo. For singleton menus and a uniform start, a unit progression minimizes the variance among equal votes by (17). Its relative RMS vanishes exactly when $L\rho\to\infty$. The Legendre count has ratio $e^\gamma/2$ by (36), using the prime number theorem and Mertens' product. The worst relative error over all starts for this same zero menu vanishes exactly when $u=\log L/\log p\to\infty$ for $1\le L<P$. Equation (55) gives the second logarithmic term for fixed label cap. The growing-cap upper bound (27) requires $\kappa=o(u)$.
 

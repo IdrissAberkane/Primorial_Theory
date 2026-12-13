@@ -17725,5 +17725,40 @@
     ],
     "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR008",
     "supersedes": null
+  },
+  {
+    "id": "CH09.THM015",
+    "title": "Two births per phase from every point of a Muhammad row",
+    "hypotheses": "Reduced root 1, V ceiling v ≥ 3q with q = 3^r, fixed q in (77). All X depths in (75) and (77), explicit ceiling in (76).",
+    "status": "proved",
+    "sources": [
+      "PFM.L02",
+      "PFM.L03",
+      "PFM.L04"
+    ],
+    "uses": [
+      "CH07.COR001",
+      "CH09.LEM001",
+      "CH09.THM001",
+      "CH09.THM003",
+      "CH09.LEM006",
+      "CH09.THM008",
+      "CH09.THM012",
+      "CH09.PROP006",
+      "CH09.PROP007"
+    ],
+    "figures": [
+      "Figures/Original/CH09-22.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RowPhases.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_rowphases.py",
+      "Certificates/ch09_census19.c"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023.1 · 13 December 2026 · CH09.THM015",
+    "supersedes": null
   }
 ]
