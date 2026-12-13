@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt21-12-title pt21-12-desc">
+<title id="pt21-12-title">Sixteen votes at twelve bits</title>
+<desc id="pt21-12-desc">A four by four table lists the selected indices and their terminal residues. The row at index 4084 is lost if the window ends before four thousand. The five terminal counts are three, four, three, three, three.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 21      ·      FIG. 21.12</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Sixteen votes at twelve bits</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For y = 1 + 10t, retain four unordered pairs {1, 2}. Each of the sixteen orientations occurs once in 4,096 slots.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">SELECTED INDEX   /   FINAL RESIDUE</text>
+<rect x="40" y="193" width="120" height="51" rx="6" fill="#DBF0E9"/>
+<text x="50" y="225" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">433</text>
+<circle cx="135" cy="218" r="15" fill="#006E66"/>
+<text x="135" y="224" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="171" y="193" width="120" height="51" rx="6" fill="#CCD9DB"/>
+<text x="181" y="225" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">524</text>
+<circle cx="266" cy="218" r="15" fill="#102D47"/>
+<text x="266" y="224" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="302" y="193" width="120" height="51" rx="6" fill="#EEE8F9"/>
+<text x="312" y="225" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">1113</text>
+<circle cx="397" cy="218" r="15" fill="#6B4E9B"/>
+<text x="397" y="224" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="433" y="193" width="120" height="51" rx="6" fill="#DBF0E9"/>
+<text x="443" y="225" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">1204</text>
+<circle cx="528" cy="218" r="15" fill="#006E66"/>
+<text x="528" y="224" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="40" y="254" width="120" height="51" rx="6" fill="#CCD9DB"/>
+<text x="50" y="286" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">1649</text>
+<circle cx="135" cy="279" r="15" fill="#102D47"/>
+<text x="135" y="285" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="171" y="254" width="120" height="51" rx="6" fill="#FCE5D5"/>
+<text x="181" y="286" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">1740</text>
+<circle cx="266" cy="279" r="15" fill="#A74024"/>
+<text x="266" y="285" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="302" y="254" width="120" height="51" rx="6" fill="#DBF0E9"/>
+<text x="312" y="286" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">2457</text>
+<circle cx="397" cy="279" r="15" fill="#006E66"/>
+<text x="397" y="285" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="433" y="254" width="120" height="51" rx="6" fill="#CCD9DB"/>
+<text x="443" y="286" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">2548</text>
+<circle cx="528" cy="279" r="15" fill="#102D47"/>
+<text x="528" y="285" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="40" y="315" width="120" height="51" rx="6" fill="#FCE5D5"/>
+<text x="50" y="347" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">2649</text>
+<circle cx="135" cy="340" r="15" fill="#A74024"/>
+<text x="135" y="346" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="171" y="315" width="120" height="51" rx="6" fill="#E1ECFB"/>
+<text x="181" y="347" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">2740</text>
+<circle cx="266" cy="340" r="15" fill="#215EA6"/>
+<text x="266" y="346" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="302" y="315" width="120" height="51" rx="6" fill="#FCE5D5"/>
+<text x="312" y="347" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">2993</text>
+<circle cx="397" cy="340" r="15" fill="#A74024"/>
+<text x="397" y="346" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="433" y="315" width="120" height="51" rx="6" fill="#E1ECFB"/>
+<text x="443" y="347" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">3084</text>
+<circle cx="528" cy="340" r="15" fill="#215EA6"/>
+<text x="528" y="346" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="40" y="376" width="120" height="51" rx="6" fill="#EEE8F9"/>
+<text x="50" y="408" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">3185</text>
+<circle cx="135" cy="401" r="15" fill="#6B4E9B"/>
+<text x="135" y="407" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="171" y="376" width="120" height="51" rx="6" fill="#DBF0E9"/>
+<text x="181" y="408" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">3276</text>
+<circle cx="266" cy="401" r="15" fill="#006E66"/>
+<text x="266" y="407" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="302" y="376" width="120" height="51" rx="6" fill="#E1ECFB"/>
+<text x="312" y="408" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">3993</text>
+<circle cx="397" cy="401" r="15" fill="#215EA6"/>
+<text x="397" y="407" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="433" y="376" width="120" height="51" rx="6" fill="#EEE8F9"/>
+<text x="443" y="408" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">4084</text>
+<circle cx="528" cy="401" r="15" fill="#6B4E9B"/>
+<text x="528" y="407" font-size="16" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="433" y1="430" x2="553" y2="430" stroke="#A74024" stroke-width="3"/>
+<text x="40" y="466" font-size="17" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">The cut t &lt; 4,000 removes the underlined entry.</text>
+<line x1="587" y1="155" x2="587" y2="477" stroke="#CCD9DB" stroke-width="1"/>
+<text x="616" y="166" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">COUNTS MODULO FIVE</text>
+<text x="634" y="212" font-size="17" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="665" y="191" width="52" height="32" rx="5" fill="#215EA6"/>
+<rect x="723" y="191" width="52" height="32" rx="5" fill="#215EA6"/>
+<rect x="781" y="191" width="52" height="32" rx="5" fill="#215EA6"/>
+<text x="932" y="213" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="634" y="255" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="665" y="234" width="52" height="32" rx="5" fill="#006E66"/>
+<rect x="723" y="234" width="52" height="32" rx="5" fill="#006E66"/>
+<rect x="781" y="234" width="52" height="32" rx="5" fill="#006E66"/>
+<rect x="839" y="234" width="52" height="32" rx="5" fill="#006E66"/>
+<text x="932" y="256" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<text x="634" y="298" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="665" y="277" width="52" height="32" rx="5" fill="#A74024"/>
+<rect x="723" y="277" width="52" height="32" rx="5" fill="#A74024"/>
+<rect x="781" y="277" width="52" height="32" rx="5" fill="#A74024"/>
+<text x="932" y="299" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="634" y="341" font-size="17" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="665" y="320" width="52" height="32" rx="5" fill="#6B4E9B"/>
+<rect x="723" y="320" width="52" height="32" rx="5" fill="#6B4E9B"/>
+<rect x="781" y="320" width="52" height="32" rx="5" fill="#6B4E9B"/>
+<text x="932" y="342" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="634" y="384" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="665" y="363" width="52" height="32" rx="5" fill="#102D47"/>
+<rect x="723" y="363" width="52" height="32" rx="5" fill="#102D47"/>
+<rect x="781" y="363" width="52" height="32" rx="5" fill="#102D47"/>
+<text x="932" y="385" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="616" y="418" width="342" height="58" rx="7" fill="#DBF0E9"/>
+<text x="787" y="454" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">TV = 4 / 16 − 1 / 5 = 1 / 20</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The input residue is always one. The final votes are as evenly spread as sixteen observations allow.</text>
+</g>
+</svg>

@@ -422,3 +422,18 @@ The written arguments establish the general results. The [finite checks](../Sess
 ## Chapter 7 · Grafting · 13 December 2026
 
 [GraftLaw](GraftLaw.md) checks fourteen component theorems on affine displacements, successive returns and shifts. [GraftColour](GraftColour.md) checks ten concerning the opening fork, the returning A card and the cleared arithmetic of the signed correlations. The seven excerpts in [Chapter 7](../Chapters/CH07.md) also use [Exchange](Exchange.md). The full combinatorial and spectral arguments are written proofs.
+
+## Chapter 21 · The general short-window theorem
+
+[Chapter 21](../Chapters/CH21.md) adds eight units and 113 checked components. [Session 022](../Sessions/022.md) separates these components from the written arguments and the independent computations.
+
+| Unit | Theorems | Checked components | Record |
+|---|---:|---|---|
+| [WindowProjection](Checked/WindowProjection.lean) | 14 | Mask counts, replacement errors and threshold comparisons | [Report](WindowProjection.md) |
+| [WindowSpectrum](Checked/WindowSpectrum.lean) | 14 | Support energies, atom bounds and finite ties | [Report](WindowSpectrum.md) |
+| [WindowSectors](Checked/WindowSectors.lean) | 14 | Affine overlaps, grid interpolation and mixed cuts | [Report](WindowSectors.md) |
+| [WindowRows](Checked/WindowRows.lean) | 14 | Frequency spacing, prime pairs and triangular sums | [Report](WindowRows.md) |
+| [WindowInteractions](Checked/WindowInteractions.lean) | 14 | Block truncations, products and missing patterns | [Report](WindowInteractions.md) |
+| [WindowDirections](Checked/WindowDirections.lean) | 16 | Waiting budgets, conditional counts and switch arithmetic | [Report](WindowDirections.md) |
+| [WindowTransition](Checked/WindowTransition.lean) | 13 | Tent identities, shifts, minor arc costs and the threshold comparison | [Report](WindowTransition.md) |
+| [WindowPlacement](Checked/WindowPlacement.lean) | 14 | Range errors, covariance, inverse-stride rounding and product bounds | [Report](WindowPlacement.md) |

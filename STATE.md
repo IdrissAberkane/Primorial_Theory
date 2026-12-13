@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 022 · 13 December 2026 · [The general short-window theorem](Sessions/022.md)**
+
+[Chapter 21](Chapters/CH21.md) continues Book VII at local tag `chapter-21`. Its 32 results have 116 direct dependencies, sixteen coloured figures and eight Lean units. [Roadmap status](ROADMAP_STATUS.md) tracks three subsequent briefs. The latest Chapter 7 follow-up is [Session 021.1](Sessions/021.1.md).
+
 **Checkpoint 021.1 · 13 December 2026 · [The rules of ACV Graft](Sessions/021.1.md)**
 
 [Chapter 7](Chapters/CH07.md) adds seven results, (39)–(56). A connector containing X cannot repeat forever on a reached path. A branching card can force aperiodic continuation. The two-colour reading on successive B tiles has an exact mismatch law and pure point diffraction. This follow-up leaves the Book VII sequence unchanged.
@@ -113,10 +117,12 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 | Record | Current scope |
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
-| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md), [CH15](Chapters/CH15.md), [CH16](Chapters/CH16.md), [CH17](Chapters/CH17.md), [CH18](Chapters/CH18.md), [CH19](Chapters/CH19.md) and [CH20](Chapters/CH20.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 546 manuscript results. Session 021.1 adds seven results. |
-| [Proof audit](PROOF_AUDIT.md) | 546 entries with partial formal coverage. All 539 previous entries retain their prior scope. |
-| [Verification](Lean/README.md) | 3,026 checked theorems in 178 units, 155 certificates and 307 reproducible chapter figures. |
+| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md), [CH15](Chapters/CH15.md), [CH16](Chapters/CH16.md), [CH17](Chapters/CH17.md), [CH18](Chapters/CH18.md), [CH19](Chapters/CH19.md), [CH20](Chapters/CH20.md) and [CH21](Chapters/CH21.md) have manuscript text. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 578 manuscript results. Session 022 adds 32 results. |
+| [Proof audit](PROOF_AUDIT.md) | 578 entries with partial formal coverage. All 546 previous entries retain their prior scope. |
+| [Verification](Lean/README.md) | 3,139 checked theorems in 186 units, 163 certificates and 323 reproducible chapter figures. |
+
+**Chapter 21 scope.** The [uniform short-window Primorial theorem](Chapters/CH21.md#short-window) is (63)–(64). Projections use their actual cosets. Equations (7) and (13) give the sharp order threshold and the maximal exact-support Fourier RMS for unit steps. Equations (19)–(24) concern sectors and masks. Equation (27) allows the observer to change bands on every row. The full record of boundedly many labels per prime has vanishing worst TV precisely when $u=\log L/\log p\to\infty$, with logarithmic equivalent $-u\log u$ in (39). This is an absolute error. Equations (41)–(48) use the actual accelerated odd path. Equation (55) uses Siegel–Walfisz in (54). The transition is at $L\sim pK/(8U)$ with $K$ the number of odd primes and $U$ their reciprocal sum. Equations (59)–(60) require a random translate. Equation (61) gives the minimax stride before the start is chosen. The moving-cutoff bounds following (63) hold uniformly on positive progressions. Equation (64) uses a signed box decomposition.
 
 **Chapter 20 scope.** In $(p,p^2]$, (1)–(8) describe the entropy and TV of subprimorials. Equation (11) gives the maximal exact-support Fourier mean square. Equations (17)–(24) concern midpoint mirrors and their joint conductor law. At fixed cutoff $p$ the full row mixes in sectors exactly when $n/p\to\infty$ in (31). The moving cutoff mixes throughout. The tuple estimates (35) and (39) distinguish typical and exceptional choices. The sieve in (41)–(48) includes two and uses uniform integers. Use odd-prime cells in (49)–(64). The two boundaries give different signed spin and mean constants. The sharp wedge grid loss in (59) uses the prime number theorem in fixed progressions. In (63) the TV of the two exact angle distributions tends to $1/(3\sqrt3)$, while the single-sector difference vanishes.
 
@@ -162,4 +168,4 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 
 **Chapter 5 scope.** CH05.THM001 proves the proposed exponent $1/48$. CH05.THM002 improves it to $7/164$ with a logarithmic factor and hence $1/24$ without it. Use the complete prime count through $\sqrt n$ for angular errors and the complete odd-prime count for spin confinement. At a prime square the inclusive list adds one zero. For a band mean reinstate the factor in CH05.COR002. The horizontal estimates in ARC §§07–08 are available. Vertical sector counts require a finite-grid correction. The weighted assertion in GEN.P31 has its own audit entry. For a fixed layer distinguish a common cutoff on prime bases from a ceiling on moduli, as in CH05.COR003 and PROP003. Earlier orientation and dimension conventions are recorded in [Session 004](Sessions/004.md) and [Session 003](Sessions/003.md).
 
-Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. On “next”, continue with [CH21 · The general short-window theorem](Chapters/CH21.md) in Book VII. Final offline HTML assembly remains deferred.
+Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. On “next”, continue with [CH22 · Taboo spectra and collective arithmetic observables](Chapters/CH22.md) in Book VII. Final offline HTML assembly remains deferred.

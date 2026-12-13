@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt21-9-title pt21-9-desc">
+<title id="pt21-9-title">Charge each pair of first hits once</title>
+<desc id="pt21-9-desc">The terms 110 and 111 share the first two selected factors. Keep their third coordinate together. The right table computes the two costs for twelve marked primes.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 21      ·      FIG. 21.9</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Charge each pair of first hits once</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">At depth two, stop expanding as soon as the second selected position appears.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">THREE POSITIONS</text>
+<text x="78" y="200" font-size="15" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">1st</text>
+<text x="134" y="200" font-size="15" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">2nd</text>
+<text x="190" y="200" font-size="15" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">3rd</text>
+<text x="259" y="200" font-size="15" fill="#516779" font-weight="550" text-anchor="start" letter-spacing="0">First pair</text>
+<rect x="56" y="216" width="44" height="38" rx="6" fill="#DBF0E9"/>
+<text x="78" y="242" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="112" y="216" width="44" height="38" rx="6" fill="#DBF0E9"/>
+<text x="134" y="242" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="168" y="216" width="44" height="38" rx="6" fill="#FCE5D5"/>
+<text x="190" y="242" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="217" y1="235" x2="232" y2="235" stroke="#516779" stroke-width="1.5"/>
+<line x1="232" y1="235" x2="232" y2="284" stroke="#516779" stroke-width="1.5"/>
+<line x1="232" y1="260" x2="249" y2="260" stroke="#516779" stroke-width="1.5"/>
+<text x="260" y="256" font-size="17" fill="#A74024" font-weight="650" text-anchor="start" letter-spacing="0">1 and 2</text>
+<text x="260" y="280" font-size="16" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Keep 3 intact</text>
+<rect x="56" y="265" width="44" height="38" rx="6" fill="#DBF0E9"/>
+<text x="78" y="291" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="112" y="265" width="44" height="38" rx="6" fill="#DBF0E9"/>
+<text x="134" y="291" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="168" y="265" width="44" height="38" rx="6" fill="#FCE5D5"/>
+<text x="190" y="291" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="217" y1="284" x2="232" y2="284" stroke="#516779" stroke-width="1.5"/>
+<rect x="56" y="314" width="44" height="38" rx="6" fill="#DBF0E9"/>
+<text x="78" y="340" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="112" y="314" width="44" height="38" rx="6" fill="#CCD9DB"/>
+<text x="134" y="340" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="168" y="314" width="44" height="38" rx="6" fill="#DBF0E9"/>
+<text x="190" y="340" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="217" y1="333" x2="232" y2="333" stroke="#516779" stroke-width="1.5"/>
+<line x1="232" y1="333" x2="249" y2="333" stroke="#516779" stroke-width="1.5"/>
+<text x="260" y="339" font-size="17" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">1 and 3</text>
+<rect x="56" y="363" width="44" height="38" rx="6" fill="#CCD9DB"/>
+<text x="78" y="389" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="112" y="363" width="44" height="38" rx="6" fill="#DBF0E9"/>
+<text x="134" y="389" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="168" y="363" width="44" height="38" rx="6" fill="#DBF0E9"/>
+<text x="190" y="389" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="217" y1="382" x2="232" y2="382" stroke="#516779" stroke-width="1.5"/>
+<line x1="232" y1="382" x2="249" y2="382" stroke="#516779" stroke-width="1.5"/>
+<text x="260" y="388" font-size="17" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">2 and 3</text>
+<text x="52" y="443" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">1 selects the difference at a hit.</text>
+<text x="52" y="469" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">0 selects the blank point mass.</text>
+<line x1="428" y1="157" x2="428" y2="474" stroke="#CCD9DB" stroke-width="1"/>
+<text x="458" y="166" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">DIVISIBILITY AT TWELVE PRIMES</text>
+<text x="526" y="200" font-size="15" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">Block</text>
+<text x="678" y="200" font-size="15" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">Depth</text>
+<text x="782" y="200" font-size="15" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">Count C</text>
+<text x="902" y="200" font-size="15" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">Cost β</text>
+<rect x="456" y="216" width="504" height="48" rx="6" fill="#E1ECFB"/>
+<text x="526" y="247" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">131–157</text>
+<text x="678" y="247" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="782" y="247" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">73</text>
+<text x="902" y="247" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">0.002914</text>
+<rect x="456" y="273" width="504" height="48" rx="6" fill="#EEE8F9"/>
+<text x="526" y="304" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">101–127</text>
+<text x="678" y="304" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="782" y="304" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">233</text>
+<text x="902" y="304" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">0.000122</text>
+<text x="458" y="359" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Window of 200,000 integers</text>
+<text x="458" y="397" font-size="16" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">First omitted selections</text>
+<rect x="670" y="384" width="146" height="12" rx="3" fill="#CCD9DB"/>
+<rect x="670" y="384" width="9.7" height="12" rx="3" fill="#006E66"/>
+<text x="950" y="397" font-size="17" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">0.003036</text>
+<text x="458" y="433" font-size="16" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">Joint boundary</text>
+<rect x="670" y="420" width="146" height="12" rx="3" fill="#CCD9DB"/>
+<rect x="670" y="420" width="136.3" height="12" rx="3" fill="#215EA6"/>
+<text x="950" y="433" font-size="17" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">0.042520</text>
+<text x="458" y="469" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">TV upper bound</text>
+<rect x="670" y="456" width="146" height="12" rx="3" fill="#CCD9DB"/>
+<rect x="670" y="456" width="146.0" height="12" rx="3" fill="#102D47"/>
+<text x="950" y="469" font-size="17" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">0.045556</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The block count is 73 × 233 = 17,009. Expanding all degrees gives 531,441.</text>
+</g>
+</svg>

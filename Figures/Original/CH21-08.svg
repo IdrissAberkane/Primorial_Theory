@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt21-8-title pt21-8-desc">
+<title id="pt21-8-title">One change of stride creates two tight groups</title>
+<desc id="pt21-8-desc">For primes 17 through 31 the excesses range from zero to nearly five turns at stride one. At the inverse of six each group spans less than one turn.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 21      ·      FIG. 21.8</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One change of stride creates two tight groups</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Turns over 186 steps. Each dot shows the excess over the whole number of turns printed on its left.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="71" y="171" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Prime</text>
+<text x="355" y="171" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Stride one</text>
+<rect x="202" y="191" width="61" height="242" rx="4" fill="#DBF0E9"/>
+<line x1="202" y1="191" x2="202" y2="438" stroke="#CCD9DB" stroke-width="1"/>
+<text x="202" y="461" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="263" y1="191" x2="263" y2="438" stroke="#CCD9DB" stroke-width="1"/>
+<text x="263" y="461" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="324" y1="191" x2="324" y2="438" stroke="#CCD9DB" stroke-width="1"/>
+<text x="324" y="461" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="385" y1="191" x2="385" y2="438" stroke="#CCD9DB" stroke-width="1"/>
+<text x="385" y="461" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="446" y1="191" x2="446" y2="438" stroke="#CCD9DB" stroke-width="1"/>
+<text x="446" y="461" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="507" y1="191" x2="507" y2="438" stroke="#CCD9DB" stroke-width="1"/>
+<text x="507" y="461" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<text x="790" y="171" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Inverse of six</text>
+<rect x="637" y="191" width="61" height="242" rx="4" fill="#DBF0E9"/>
+<line x1="637" y1="191" x2="637" y2="438" stroke="#CCD9DB" stroke-width="1"/>
+<text x="637" y="461" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="698" y1="191" x2="698" y2="438" stroke="#CCD9DB" stroke-width="1"/>
+<text x="698" y="461" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="759" y1="191" x2="759" y2="438" stroke="#CCD9DB" stroke-width="1"/>
+<text x="759" y="461" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="820" y1="191" x2="820" y2="438" stroke="#CCD9DB" stroke-width="1"/>
+<text x="820" y="461" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="881" y1="191" x2="881" y2="438" stroke="#CCD9DB" stroke-width="1"/>
+<text x="881" y="461" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="942" y1="191" x2="942" y2="438" stroke="#CCD9DB" stroke-width="1"/>
+<text x="942" y="461" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="40" y="199" width="62" height="34" rx="6" fill="#E1ECFB"/>
+<text x="71" y="222" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">17</text>
+<text x="180" y="222" font-size="17" fill="#102D47" font-weight="550" text-anchor="end" letter-spacing="0">6 +</text>
+<line x1="202" y1="216" x2="503.412" y2="216" stroke="#215EA6" stroke-width="3"/>
+<circle cx="503.412" cy="216" r="6" fill="#215EA6"/>
+<text x="615" y="222" font-size="17" fill="#102D47" font-weight="550" text-anchor="end" letter-spacing="0">32 +</text>
+<line x1="637" y1="216" x2="687.235" y2="216" stroke="#215EA6" stroke-width="3"/>
+<circle cx="687.235" cy="216" r="6" fill="#215EA6"/>
+<rect x="40" y="247" width="62" height="34" rx="6" fill="#E1ECFB"/>
+<text x="71" y="270" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">23</text>
+<text x="180" y="270" font-size="17" fill="#102D47" font-weight="550" text-anchor="end" letter-spacing="0">6 +</text>
+<line x1="202" y1="264" x2="329.304" y2="264" stroke="#215EA6" stroke-width="3"/>
+<circle cx="329.304" cy="264" r="6" fill="#215EA6"/>
+<text x="615" y="270" font-size="17" fill="#102D47" font-weight="550" text-anchor="end" letter-spacing="0">32 +</text>
+<line x1="637" y1="264" x2="658.217" y2="264" stroke="#215EA6" stroke-width="3"/>
+<circle cx="658.217" cy="264" r="6" fill="#215EA6"/>
+<rect x="40" y="295" width="62" height="34" rx="6" fill="#E1ECFB"/>
+<text x="71" y="318" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">29</text>
+<text x="180" y="318" font-size="17" fill="#102D47" font-weight="550" text-anchor="end" letter-spacing="0">6 +</text>
+<line x1="202" y1="312" x2="227.24099999999999" y2="312" stroke="#215EA6" stroke-width="3"/>
+<circle cx="227.24099999999999" cy="312" r="6" fill="#215EA6"/>
+<text x="615" y="318" font-size="17" fill="#102D47" font-weight="550" text-anchor="end" letter-spacing="0">32 +</text>
+<line x1="637" y1="312" x2="641.207" y2="312" stroke="#215EA6" stroke-width="3"/>
+<circle cx="641.207" cy="312" r="6" fill="#215EA6"/>
+<rect x="40" y="343" width="62" height="34" rx="6" fill="#FCE5D5"/>
+<text x="71" y="366" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">19</text>
+<text x="180" y="366" font-size="17" fill="#102D47" font-weight="550" text-anchor="end" letter-spacing="0">6 +</text>
+<line x1="202" y1="360" x2="433.158" y2="360" stroke="#A74024" stroke-width="3"/>
+<circle cx="433.158" cy="360" r="6" fill="#A74024"/>
+<text x="615" y="366" font-size="17" fill="#102D47" font-weight="550" text-anchor="end" letter-spacing="0">156 +</text>
+<line x1="637" y1="360" x2="675.526" y2="360" stroke="#A74024" stroke-width="3"/>
+<circle cx="675.526" cy="360" r="6" fill="#A74024"/>
+<rect x="40" y="391" width="62" height="34" rx="6" fill="#FCE5D5"/>
+<text x="71" y="414" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">31</text>
+<text x="180" y="414" font-size="17" fill="#102D47" font-weight="550" text-anchor="end" letter-spacing="0">6 +</text>
+<line x1="202" y1="408" x2="202.0" y2="408" stroke="#A74024" stroke-width="3"/>
+<circle cx="202.0" cy="408" r="6" fill="#A74024"/>
+<text x="615" y="414" font-size="17" fill="#102D47" font-weight="550" text-anchor="end" letter-spacing="0">156 +</text>
+<line x1="637" y1="408" x2="637.0" y2="408" stroke="#A74024" stroke-width="3"/>
+<circle cx="637.0" cy="408" r="6" fill="#A74024"/>
+<text x="570" y="485" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Extra turns</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Blue clocks share 32 whole turns at the new stride. Orange clocks share 156. Green marks one turn.</text>
+</g>
+</svg>

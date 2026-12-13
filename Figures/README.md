@@ -463,3 +463,26 @@ Each [chapter figure](../Chapters/CH20.md) is a self-contained SVG. Run its gene
 ## Chapter 7 · Grafting · 13 December 2026
 
 The [generator](../Tools/ch07_graft.py) reproduces the [two histories](Original/CH07-12.svg), [residue rule](Original/CH07-13.svg), [two exits](Original/CH07-14.svg), [forced continuation](Original/CH07-15.svg), [stopping colours](Original/CH07-16.svg), [sharp spectrum](Original/CH07-17.svg) and [local types](Original/CH07-18.svg). Run it without arguments to verify all seven plates.
+
+## Chapter 21 · The general short-window theorem
+
+Each [chapter figure](../Chapters/CH21.md) is a self-contained SVG. Run its generator with Python 3 and the option `-B` to reproduce the saved bytes. Use `--write` only when deliberately revising the plate. The [shared layout](../Tools/ch21_plate.py) uses the same dimensions as Chapter 20.
+
+| Plate | Generator | Mathematical content |
+|---|---|---|
+| [21.1](Original/CH21-01.svg) | [Part A](../Tools/ch21_projection.py) | When the largest product misses the peak |
+| [21.2](Original/CH21-02.svg) | [Part A](../Tools/ch21_projection.py) | One extra prime breaks the agreement |
+| [21.3](Original/CH21-03.svg) | [Part B](../Tools/ch21_spectrum.py) | Two frequencies carry most of the winning energy |
+| [21.4](Original/CH21-04.svg) | [Part B](../Tools/ch21_spectrum.py) | Three families agree at one sixth of a cycle |
+| [21.5](Original/CH21-05.svg) | [Part C](../Tools/ch21_sectors.py) | One opening angle, two clocks |
+| [21.6](Original/CH21-06.svg) | [Part C](../Tools/ch21_sectors.py) | Which width best fits the unfinished turns? |
+| [21.7](Original/CH21-07.svg) | [Part D](../Tools/ch21_rows.py) | How many rows cross the halfway mark? |
+| [21.8](Original/CH21-08.svg) | [Part D](../Tools/ch21_rows.py) | One change of stride creates two tight groups |
+| [21.9](Original/CH21-09.svg) | [Part E](../Tools/ch21_interactions.py) | Charge each pair of first hits once |
+| [21.10](Original/CH21-10.svg) | [Part E](../Tools/ch21_interactions.py) | The first impossible pair |
+| [21.11](Original/CH21-11.svg) | [Part F](../Tools/ch21_directions.py) | Two readings from one path |
+| [21.12](Original/CH21-12.svg) | [Part F](../Tools/ch21_directions.py) | Sixteen votes at twelve bits |
+| [21.13](Original/CH21-13.svg) | [Part G](../Tools/ch21_transition.py) | Three lengths on the same prime grids |
+| [21.14](Original/CH21-14.svg) | [Part G](../Tools/ch21_transition.py) | Only three lengths beat the zero angle here |
+| [21.15](Original/CH21-15.svg) | [Part H](../Tools/ch21_placement.py) | Five starts on the same clocks |
+| [21.16](Original/CH21-16.svg) | [Part H](../Tools/ch21_placement.py) | Spreading the last seventeen visits |

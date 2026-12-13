@@ -56,6 +56,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 20 · The Legendre window](Chapters/CH20.md) opens Book VII. A single angular sector loses the ability to distinguish the fixed and moving cutoffs as $p$ grows. Exact angular readings retain a total variation distance tending to $1/(3\sqrt3)$. [Session 021](Sessions/021.md) also records the sharp Fourier estimate, the mirror and tuple laws, the zero-taboo comparison and the signed spin of the removed cells.
 
+[Chapter 21 · The general short-window theorem](Chapters/CH21.md) gives the resolution thresholds for translated intervals and arithmetic progressions. A window that balances every prime separately can still omit entire patterns of divisibility. The chapter gives a sharp rate for the full marked record and a stride minimizing the worst sector count at every width. [Session 022](Sessions/022.md) records the estimates, their hypotheses and the independent checks.
+
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
 | Book | Subject | Chapter files |
@@ -83,6 +85,8 @@ Run these commands from this directory. The standard checks need Python 3.10 or 
 
 ```sh
 python3 -B Tools/project.py check
+python3 -B Tools/project.py trace CH21.COR008
+python3 -B Tools/project.py trace CH21.COR005
 python3 -B Tools/project.py trace CH16.THM003
 python3 -B Tools/project.py trace CH16.COR006
 python3 -B Tools/project.py trace CH14.THM001

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt21-6-title pt21-6-desc">
+<title id="pt21-6-title">Which width best fits the unfinished turns?</title>
+<desc id="pt21-6-desc">The sum of two triangular profiles is highest at two sevenths of a turn. Its slopes are six, minus one and minus six. The peak is twelve sevenths.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 21      ·      FIG. 21.6</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Which width best fits the unfinished turns?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Predicted excess over the two grids   /   Nine integers on clocks 5 and 7</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="96" y1="435.0" x2="736" y2="435.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="80" y="440.0" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0</text>
+<line x1="96" y1="363.5" x2="736" y2="363.5" stroke="#CCD9DB" stroke-width="1"/>
+<text x="80" y="368.5" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.5</text>
+<line x1="96" y1="292.0" x2="736" y2="292.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="80" y="297.0" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1</text>
+<line x1="96" y1="220.5" x2="736" y2="220.5" stroke="#CCD9DB" stroke-width="1"/>
+<text x="80" y="225.5" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1.5</text>
+<line x1="96.0" y1="435.0" x2="96.0" y2="435.0" stroke="#CCD9DB" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="96.0" y="462" font-size="17" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="278.857" y1="435.0" x2="278.857" y2="189.857" stroke="#CCD9DB" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="278.857" y="462" font-size="17" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">2/7</text>
+<line x1="608.0" y1="435.0" x2="608.0" y2="263.4" stroke="#CCD9DB" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="608.0" y="462" font-size="17" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">4/5</text>
+<line x1="736.0" y1="435.0" x2="736.0" y2="435.0" stroke="#CCD9DB" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="736.0" y="462" font-size="17" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="96.0" y1="435.0" x2="278.857" y2="394.143" stroke="#A74024" stroke-width="2.5"/>
+<line x1="96.0" y1="435.0" x2="278.857" y2="230.714" stroke="#215EA6" stroke-width="2.5"/>
+<line x1="96.0" y1="435.0" x2="278.857" y2="189.857" stroke="#006E66" stroke-width="4"/>
+<text x="165.429" y="296.429" font-size="16" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">+6</text>
+<line x1="278.857" y1="394.143" x2="608.0" y2="320.6" stroke="#A74024" stroke-width="2.5"/>
+<line x1="278.857" y1="230.714" x2="608.0" y2="377.8" stroke="#215EA6" stroke-width="2.5"/>
+<line x1="278.857" y1="189.857" x2="608.0" y2="263.4" stroke="#006E66" stroke-width="4"/>
+<text x="421.429" y="210.629" font-size="16" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">−1</text>
+<line x1="608.0" y1="320.6" x2="736.0" y2="435.0" stroke="#A74024" stroke-width="2.5"/>
+<line x1="608.0" y1="377.8" x2="736.0" y2="435.0" stroke="#215EA6" stroke-width="2.5"/>
+<line x1="608.0" y1="263.4" x2="736.0" y2="435.0" stroke="#006E66" stroke-width="4"/>
+<text x="682.0" y="333.2" font-size="16" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">−6</text>
+<circle cx="608.0" cy="320.6" r="4" fill="#A74024"/>
+<circle cx="608.0" cy="263.4" r="5" fill="#006E66"/>
+<circle cx="278.857" cy="230.714" r="4" fill="#215EA6"/>
+<circle cx="278.857" cy="189.857" r="5" fill="#006E66"/>
+<text x="288.857" y="176.857" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">12/7</text>
+<rect x="773" y="171" width="186" height="258" rx="10" fill="#E1ECFB"/>
+<text x="790" y="208" font-size="14" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="1.4">EXCESS</text>
+<line x1="791" y1="247" x2="817" y2="247" stroke="#006E66" stroke-width="3"/>
+<text x="830" y="252" font-size="16" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">Both clocks</text>
+<line x1="791" y1="286" x2="817" y2="286" stroke="#215EA6" stroke-width="3"/>
+<text x="830" y="291" font-size="16" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">Clock 7</text>
+<line x1="791" y1="325" x2="817" y2="325" stroke="#A74024" stroke-width="3"/>
+<text x="830" y="330" font-size="16" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">Clock 5</text>
+<line x1="792" y1="355" x2="938" y2="355" stroke="#CCD9DB" stroke-width="1"/>
+<text x="791" y="384" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Width in turns</text>
+<text x="791" y="407" font-size="16" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">along the base</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At 2/7 the slope falls by seven. The exact grid maximum is 64/35, just 4/35 above this estimate.</text>
+</g>
+</svg>

@@ -48,6 +48,22 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 
 **Arithmodynamics** studies these entropies, constrained transformations and expenditure. A permutation, a coordinate average and a refinement of an observation are three different operations. Specify the measure before and after each operation. In particular, entropy and normalized Haarness have different denominators under refinement. See [GEN#P06][], [ARC#s03][], [ARC#s09][] and [ARC#s10][].
 
+### General short windows in [Chapter 21](../Chapters/CH21.md)
+
+| Notation | Convention |
+|---|---|
+| $a,d,L,M,R$ | Sample the indices of $a+dt$, $0\le t<L$. The active primorial is $M=P/\gcd(P,d)$ and the observed period is $R=Q/\gcd(Q,d)$ for $Q\mid P$. A frozen prime gives a fixed label. |
+| $W_k,B,\lambda,\Gamma$ in A | Largest TV on at most $k$ active primes, product of the $k$ largest, ratio $L/B$ and upper envelope of the one-period TV. In (63) the product is $B_k$. |
+| $A_D(L),U_D(L),W_M(L)$ in B | Sum of squared character averages on exact active conductor $D$, the same sum for unnormalized visits, and $L$ times the largest mean square. |
+| $j_q,y_q,h,H_L$ in C and G | $j_q=[L]_q$, $y_q=j_q/q$, $h(y,t)=\min(y,t)-yt$. In the rectangle $H_L(t)=\sum qh(y_q,t)$. |
+| $D_*,B_*$ | Worst absolute angular count errors over shifts, admissible strides and arcs, against continuous and separate grid Haar respectively. Use the retained index sets specified in C. |
+| $D_t,D_t^*$ in D | Largest whole-list or band error on a single row of active odd clocks, divided by the size of the full odd list. Norms average over progression indices. |
+| $V_\kappa,V_*,u$ in E | Worst TV for at most $\kappa$ labelled residues per prime, TV for divisibility on $1,\ldots,L$, and $u=\log L/\log p$. |
+| $R,h,K,W_i$ in F | Accessible input period, usable binary budget, total number of accelerated steps and the unordered pairs of waits disclosed in block $i$. Use the actual positive odd run of F. |
+| $K,A,U,J_p$ in G | Number of odd primes, $pK$, reciprocal sum of the odd primes and sector loss $\sum_q\{qt\}/q$. In (22) alone $U$ is the sum of the primes. |
+| $G,T,Z,d_0$ in H | Spread excess on a prefix, square root of the sum of the squared primes, limiting Gaussian process and a step inverse to $L$ on the primes not dividing it. |
+| $\mathcal B_D$ in (64) | RMS bound at exact order $D$ from a signed box decomposition. Each box has its own lengths and common integer directions. |
+
 ### The Legendre window in [Chapter 20](../Chapters/CH20.md)
 
 | Notation | Convention |

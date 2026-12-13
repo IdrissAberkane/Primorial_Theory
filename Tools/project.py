@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',30),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32),('CH15',32),('CH16',32),('CH17',32),('CH18',32),('CH19',32),('CH20',32)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',30),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32),('CH15',32),('CH16',32),('CH17',32),('CH18',32),('CH19',32),('CH20',32),('CH21',32)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -310,7 +310,15 @@ def main():
                        'Tools/ch20_pairs.py','Tools/ch20_conductors.py',
                        'Tools/ch20_mirrors.py','Tools/ch20_rows.py',
                        'Tools/ch20_angles.py','Tools/ch20_sieve.py',
-                       'Tools/ch20_circulation.py','Tools/ch20_sectors.py'):
+                       'Tools/ch20_circulation.py','Tools/ch20_sectors.py',
+                       'Certificates/ch21_projection.py','Certificates/ch21_spectrum.py',
+                       'Certificates/ch21_sectors.py','Certificates/ch21_rows.py',
+                       'Certificates/ch21_interactions.py','Certificates/ch21_directions.py',
+                       'Certificates/ch21_transition.py','Certificates/ch21_placement.py',
+                       'Tools/ch21_projection.py','Tools/ch21_spectrum.py',
+                       'Tools/ch21_sectors.py','Tools/ch21_rows.py',
+                       'Tools/ch21_interactions.py','Tools/ch21_directions.py',
+                       'Tools/ch21_transition.py','Tools/ch21_placement.py'):
             subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
 if __name__=='__main__':
     main()

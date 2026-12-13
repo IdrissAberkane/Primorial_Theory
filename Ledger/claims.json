@@ -15850,5 +15850,941 @@
     ],
     "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.COR006",
     "supersedes": null
+  },
+  {
+    "id": "CH21.LEM001",
+    "title": "The exact cost of a mask inside the accessible coset",
+    "hypotheses": "Uniform progression indices, any integer step, divisor of the square-free primorial. Compare with the accessible coset or explicitly with the full grid.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P04",
+      "GEN.P05",
+      "ISO.R38",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH01.PROP001",
+      "CH16.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH21-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowProjection.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_projection.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.THM001",
+    "title": "A single prime exchange approaches the worst projection",
+    "hypotheses": "Order at most k in a nonempty active list with at least k primes. The mesh uses just one replacement.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P02",
+      "ISO.R38",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH21.LEM001",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH21-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowProjection.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_projection.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.PROP001",
+    "title": "What a sparse set of active primes can conceal",
+    "hypotheses": "Arbitrary active list, normalized products of exactly k primes and bounded length ratio for the clustering assertion.",
+    "status": "proved",
+    "sources": [
+      "GEN.P02",
+      "GEN.P06",
+      "ISO.R38",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH21.LEM001",
+      "CH21.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH21-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowProjection.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_projection.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.COR001",
+    "title": "The sharp transition at every order",
+    "hypotheses": "Full active list and L small compared with P for the uniform envelope. Positive density through the smallest selected prime suffices for the stated nonunit criterion.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P02",
+      "ISO.R38",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH21.LEM001",
+      "CH21.THM001",
+      "CH21.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH21-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowProjection.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_projection.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.LEM002",
+    "title": "Removing frozen primes and complete turns",
+    "hypotheses": "Characters restricted to the visited coset. The active conductor divides the period M. Residual lengths include zero.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.10",
+      "ARC.S03.11",
+      "ARC.S03.12",
+      "GEN.P06",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH20.LEM002",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH21-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowSpectrum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_spectrum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.THM002",
+    "title": "Sharp upper bound and rigidity of the maximizing supports",
+    "hypotheses": "Length tending to infinity, arbitrary M, exact active supports. The rigidity statement concerns the whole normalized upper bound.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.11",
+      "ARC.S03.12",
+      "GEN.P06",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH21.LEM002",
+      "CH20.LEM002",
+      "CH20.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH21-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowSpectrum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_spectrum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.PROP002",
+    "title": "Attaining the bound throughout the short range",
+    "hypotheses": "Unit step, both L and P divided by L tend to infinity. Prime number theorem and Mertens product estimate.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "GEN.P02",
+      "GEN.P06",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH21.THM002",
+      "CH21.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH21-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowSpectrum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_spectrum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.COR002",
+    "title": "A change of maximizing conductor at one sixth",
+    "hypotheses": "Unit step and length divided by P approaching an interior point. Exact ties refer to integer sixths.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.11",
+      "ARC.S03.12",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH21.LEM002",
+      "CH21.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH21-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowSpectrum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_spectrum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.LEM003",
+    "title": "The most visits a sector can collect",
+    "hypotheses": "Selected active odd primes and fixed masks of indices, with arbitrary starts and admissible steps.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R38",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH01.PROP001",
+      "CH14.LEM002",
+      "CH18.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH21-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowSectors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_sectors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.THM003",
+    "title": "An exact sector maximum uniform in the translate",
+    "hypotheses": "Fixed index sets, one common integer start, free active step or a specified step. Optimize continuous sectors.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R38",
+      "ISO.R43",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH21.LEM003",
+      "CH01.LEM001",
+      "CH18.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH21-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowSectors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_sectors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.PROP003",
+    "title": "A weighted quantile for the grid correction",
+    "hypotheses": "Rectangular array, centred separately on each active prime grid. One common arc.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R38",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH21.LEM003",
+      "CH21.THM003",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH21-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowSectors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_sectors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.COR003",
+    "title": "Two directions of control for a clipped window",
+    "hypotheses": "A fixed nonzero step, clipped array of active cells and any two covering pieces as specified in (24).",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S08.01",
+      "ARC.S08.05",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH21.LEM003",
+      "CH21.THM003",
+      "CH05.THM002",
+      "CH14.THM003",
+      "CH18.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH21-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowSectors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_sectors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.LEM004",
+    "title": "Counting nearby prime frequencies",
+    "hypotheses": "At most one reduced fraction per odd prime. Integer length at least p. Normalization by the whole prime count.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "ARC.S07.04"
+    ],
+    "uses": [
+      "CH05.LEM002",
+      "CH05.PROP001",
+      "CH20.LEM008",
+      "CH20.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH21-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowRows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_rows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.THM004",
+    "title": "A uniform estimate for the exceptional rows",
+    "hypotheses": "Uniform progression indices, any start and step. Selected prime bands and sectors may depend on the row. Count only active clocks.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S08.01",
+      "ARC.S09.06",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH21.LEM004",
+      "CH05.LEM001",
+      "CH05.LEM002",
+      "CH05.PROP001",
+      "CH05.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH21-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowRows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_rows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.PROP004",
+    "title": "What consecutive integers gain from the prime gaps",
+    "hypotheses": "Consecutive integers in either order. Full odd list. Any starting point.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.04",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH21.LEM004",
+      "CH01.LEM001",
+      "CH05.LEM002",
+      "CH05.PROP001",
+      "CH20.LEM008"
+    ],
+    "figures": [
+      "Figures/Original/CH21-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowRows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_rows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.COR004",
+    "title": "Sharpness and the cost of changing the stride",
+    "hypotheses": "Unit steps for the stride obstruction. Ordinary translates in the range of (31). Primorial multiplier in the range of (32).",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.02",
+      "ARC.S07.03",
+      "GEN.P06",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH21.LEM004",
+      "CH21.PROP004",
+      "CH01.LEM001",
+      "CH05.LEM002",
+      "CH05.PROP003",
+      "CH20.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH21-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowRows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_rows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.LEM005",
+    "title": "A finite expansion by the labels read together",
+    "hypotheses": "A finite menu of marks per active prime, with the function defined also on the formal blank records.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "GEN.P01",
+      "GEN.P07",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH21-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowInteractions.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_interactions.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.THM005",
+    "title": "A block estimate for the entire labelled law",
+    "hypotheses": "Disjoint blocks of active primes. Positive integer truncation depths. Full labelled distributions in absolute TV.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH21.LEM005",
+      "CH01.LEM001",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH21-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowInteractions.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_interactions.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.PROP005",
+    "title": "A uniform rate for arbitrarily many sparse labels",
+    "hypotheses": "Fixed positive label cap, lengths below P and log L divided by log p tending to infinity.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P10",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH21.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH21-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowInteractions.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_interactions.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.COR005",
+    "title": "The sharp threshold already occurs for divisibility",
+    "hypotheses": "Same cap and range. The lower example uses the ordinary run from one and only the zero label. Prime number theorem and Mertens estimates.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P10",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH21.PROP005",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH21-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowInteractions.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_interactions.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.LEM006",
+    "title": "The expenditure threshold at every start",
+    "hypotheses": "Positive odd arithmetic run, step twice an odd integer, modulus prime to six. Entire ordered list of K waits.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P29",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH19.LEM002",
+      "CH19.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH21-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowDirections.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_directions.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.THM006",
+    "title": "Joint residues with the expenditure of each pair disclosed",
+    "hypotheses": "Consecutive blocks, retaining the unordered pairs and each unpaired last wait. Same positive odd run.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "GEN.P06",
+      "GEN.P31",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH21.LEM006",
+      "CH19.LEM002",
+      "CH19.LEM008",
+      "CH19.COR007"
+    ],
+    "figures": [
+      "Figures/Original/CH21-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowDirections.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_directions.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.PROP006",
+    "title": "The cost of isolating a prescribed set of switches",
+    "hypotheses": "Fixed pair disclosures and nonnegative weights of positive retained mass. Count disjoint consecutive switch runs.",
+    "status": "proved",
+    "sources": [
+      "GEN.P29",
+      "GEN.P31",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH21.THM006",
+      "CH19.LEM002",
+      "CH19.LEM008",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH21-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowDirections.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_directions.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.COR006",
+    "title": "Equal expenditure can attain the indivisible optimum",
+    "hypotheses": "The two modular power conditions on eight ninths and the specified consecutive pairs. Independent fair orientations for the exact offset count.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P06",
+      "GEN.P31"
+    ],
+    "uses": [
+      "CH21.PROP006",
+      "CH21.THM006",
+      "CH19.LEM008",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH21-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowDirections.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_directions.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.LEM007",
+    "title": "The shape of the unfinished turns",
+    "hypotheses": "Full odd-prime list, length greater than p and at most its square. The limit requires L divided by p tending to infinity.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ARC.S07.03",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH21.PROP003",
+      "CH20.COR004",
+      "CH05.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH21-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowTransition.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_transition.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.THM007",
+    "title": "Every possible limiting profile of the grid error",
+    "hypotheses": "All short lengths with L over p tending to infinity and L over P tending to zero. Positive excess at prescribed length.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P02",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH21.PROP003",
+      "CH21.LEM007",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH21-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowTransition.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_transition.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.PROP007",
+    "title": "Reciprocal prime weight on an interior sector",
+    "hypotheses": "Interior lengths in (53), full odd-prime list. Uses the Siegel–Walfisz theorem in the stated form.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.04",
+      "ARC.S08.05",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH05.LEM004",
+      "CH05.LEM002",
+      "CH20.THM008"
+    ],
+    "figures": [
+      "Figures/Original/CH21-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowTransition.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_transition.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.COR007",
+    "title": "The sharp transition for continuous angular discrepancy",
+    "hypotheses": "Continuous Haar, all odd-prime columns and L over p tending to infinity. Exact dominance requires the strict asymptotic gap in (56).",
+    "status": "proved",
+    "sources": [
+      "ISO.R38",
+      "GEN.P01",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH21.THM003",
+      "CH21.LEM007",
+      "CH21.PROP007"
+    ],
+    "figures": [
+      "Figures/Original/CH21-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowTransition.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_transition.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.LEM008",
+    "title": "One random start controls every sector",
+    "hypotheses": "Uniform start modulo the product of active primes and any fixed admissible step. Grid-centred sector counts.",
+    "status": "proved",
+    "sources": [
+      "GEN.P08",
+      "ISO.R38",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH14.LEM004",
+      "CH21.LEM003",
+      "CH21.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH21-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowPlacement.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_placement.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.THM008",
+    "title": "The limiting fluctuations of an ordinary translated interval",
+    "hypotheses": "Uniform translate, consecutive integers, full odd list, length greater than p and at most its square with diverging ratio to p.",
+    "status": "proved",
+    "sources": [
+      "GEN.P08",
+      "ARC.S07.03",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH21.LEM008",
+      "CH21.LEM007",
+      "CH20.COR004",
+      "CH21.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH21-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowPlacement.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_placement.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.PROP008",
+    "title": "A stride that minimizes every sector at once",
+    "hypotheses": "One stride chosen before the start and the arc. Selected active primes for the finite rule. Full odd list for eventual continuous dominance.",
+    "status": "proved",
+    "sources": [
+      "ISO.R38",
+      "GEN.P01",
+      "GEN.P04"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH21.LEM003",
+      "CH21.THM003",
+      "CH21.PROP007"
+    ],
+    "figures": [
+      "Figures/Original/CH21-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowPlacement.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_placement.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH21.COR008",
+    "title": "The uniform short-window Primorial theorem",
+    "hypotheses": "Uniform indices on a coset. Each line in (63) has its own observation and extremum. Moving cutoffs use positive rows, with a unit step for the capped version. Finite signed box expansion with positive total mass for (64).",
+    "status": "proved",
+    "sources": [
+      "ISO.R30",
+      "ISO.R38",
+      "ISO.R39",
+      "ISO.R43",
+      "GEN.P02",
+      "GEN.P04",
+      "GEN.P06",
+      "GEN.P07",
+      "GEN.P29",
+      "GEN.P31"
+    ],
+    "uses": [
+      "CH01.LEM003",
+      "CH05.THM002",
+      "CH16.LEM002",
+      "CH21.LEM001",
+      "CH21.COR001",
+      "CH21.LEM002",
+      "CH21.THM002",
+      "CH21.PROP002",
+      "CH21.THM003",
+      "CH21.COR003",
+      "CH21.THM004",
+      "CH21.THM005",
+      "CH21.COR005",
+      "CH21.LEM006",
+      "CH21.THM006",
+      "CH21.PROP006",
+      "CH21.COR007",
+      "CH21.PROP008"
+    ],
+    "figures": [
+      "Figures/Original/CH21-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowPlacement.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch21_placement.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR008",
+    "supersedes": null
   }
 ]

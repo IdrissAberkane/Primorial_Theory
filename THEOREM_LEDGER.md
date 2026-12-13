@@ -554,6 +554,38 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH07.PROP005](Chapters/CH07.md) | A tiling by the opening fork | proved | CH07.PROP004, CH07.THM008, CH07.THM009 | partial |
 | [CH07.THM010](Chapters/CH07.md) | Aperiodic order and its exact diffraction | proved | CH07.PROP005, CH07.THM008 | partial |
 | [CH07.COR006](Chapters/CH07.md) | What repeats across the whole tree? | proved | CH07.LEM001, CH07.COR001, CH07.THM008, CH07.PROP005 | partial |
+| [CH21.LEM001](Chapters/CH21.md) | The exact cost of a mask inside the accessible coset | proved | CH01.PROP001, CH16.PROP001 | partial |
+| [CH21.THM001](Chapters/CH21.md) | A single prime exchange approaches the worst projection | proved | CH21.LEM001, CH01.LEM001 | partial |
+| [CH21.PROP001](Chapters/CH21.md) | What a sparse set of active primes can conceal | proved | CH21.LEM001, CH21.THM001 | partial |
+| [CH21.COR001](Chapters/CH21.md) | The sharp transition at every order | proved | CH21.LEM001, CH21.THM001, CH21.PROP001 | partial |
+| [CH21.LEM002](Chapters/CH21.md) | Removing frozen primes and complete turns | proved | CH20.LEM002, CH01.LEM003 | partial |
+| [CH21.THM002](Chapters/CH21.md) | Sharp upper bound and rigidity of the maximizing supports | proved | CH21.LEM002, CH20.LEM002, CH20.THM002 | partial |
+| [CH21.PROP002](Chapters/CH21.md) | Attaining the bound throughout the short range | proved | CH21.THM002, CH21.LEM002 | partial |
+| [CH21.COR002](Chapters/CH21.md) | A change of maximizing conductor at one sixth | proved | CH21.LEM002, CH21.THM002 | partial |
+| [CH21.LEM003](Chapters/CH21.md) | The most visits a sector can collect | proved | CH01.PROP001, CH14.LEM002, CH18.THM001 | partial |
+| [CH21.THM003](Chapters/CH21.md) | An exact sector maximum uniform in the translate | proved | CH21.LEM003, CH01.LEM001, CH18.LEM001 | partial |
+| [CH21.PROP003](Chapters/CH21.md) | A weighted quantile for the grid correction | proved | CH21.LEM003, CH21.THM003, CH01.LEM001 | partial |
+| [CH21.COR003](Chapters/CH21.md) | Two directions of control for a clipped window | proved | CH21.LEM003, CH21.THM003, CH05.THM002, CH14.THM003, CH18.THM001 | partial |
+| [CH21.LEM004](Chapters/CH21.md) | Counting nearby prime frequencies | proved | CH05.LEM002, CH05.PROP001, CH20.LEM008, CH20.THM002 | partial |
+| [CH21.THM004](Chapters/CH21.md) | A uniform estimate for the exceptional rows | proved | CH21.LEM004, CH05.LEM001, CH05.LEM002, CH05.PROP001, CH05.THM002 | partial |
+| [CH21.PROP004](Chapters/CH21.md) | What consecutive integers gain from the prime gaps | proved | CH21.LEM004, CH01.LEM001, CH05.LEM002, CH05.PROP001, CH20.LEM008 | partial |
+| [CH21.COR004](Chapters/CH21.md) | Sharpness and the cost of changing the stride | proved | CH21.LEM004, CH21.PROP004, CH01.LEM001, CH05.LEM002, CH05.PROP003, CH20.THM002 | partial |
+| [CH21.LEM005](Chapters/CH21.md) | A finite expansion by the labels read together | proved | CH01.LEM001, CH01.PROP001 | partial |
+| [CH21.THM005](Chapters/CH21.md) | A block estimate for the entire labelled law | proved | CH21.LEM005, CH01.LEM001, CH01.PROP001 | partial |
+| [CH21.PROP005](Chapters/CH21.md) | A uniform rate for arbitrarily many sparse labels | proved | CH21.THM005 | partial |
+| [CH21.COR005](Chapters/CH21.md) | The sharp threshold already occurs for divisibility | proved | CH21.PROP005, CH01.LEM001 | partial |
+| [CH21.LEM006](Chapters/CH21.md) | The expenditure threshold at every start | proved | CH19.LEM002, CH19.THM002 | partial |
+| [CH21.THM006](Chapters/CH21.md) | Joint residues with the expenditure of each pair disclosed | proved | CH21.LEM006, CH19.LEM002, CH19.LEM008, CH19.COR007 | partial |
+| [CH21.PROP006](Chapters/CH21.md) | The cost of isolating a prescribed set of switches | proved | CH21.THM006, CH19.LEM002, CH19.LEM008, CH01.LEM003 | partial |
+| [CH21.COR006](Chapters/CH21.md) | Equal expenditure can attain the indivisible optimum | proved | CH21.PROP006, CH21.THM006, CH19.LEM008, CH01.LEM003 | partial |
+| [CH21.LEM007](Chapters/CH21.md) | The shape of the unfinished turns | proved | CH21.PROP003, CH20.COR004, CH05.PROP003 | partial |
+| [CH21.THM007](Chapters/CH21.md) | Every possible limiting profile of the grid error | proved | CH21.PROP003, CH21.LEM007, CH01.LEM001 | partial |
+| [CH21.PROP007](Chapters/CH21.md) | Reciprocal prime weight on an interior sector | proved | CH05.LEM004, CH05.LEM002, CH20.THM008 | partial |
+| [CH21.COR007](Chapters/CH21.md) | The sharp transition for continuous angular discrepancy | proved | CH21.THM003, CH21.LEM007, CH21.PROP007 | partial |
+| [CH21.LEM008](Chapters/CH21.md) | One random start controls every sector | proved | CH01.LEM001, CH14.LEM004, CH21.LEM003, CH21.PROP003 | partial |
+| [CH21.THM008](Chapters/CH21.md) | The limiting fluctuations of an ordinary translated interval | proved | CH21.LEM008, CH21.LEM007, CH20.COR004, CH21.PROP003 | partial |
+| [CH21.PROP008](Chapters/CH21.md) | A stride that minimizes every sector at once | proved | CH01.LEM001, CH21.LEM003, CH21.THM003, CH21.PROP007 | partial |
+| [CH21.COR008](Chapters/CH21.md) | The uniform short-window Primorial theorem | proved | CH01.LEM003, CH05.THM002, CH16.LEM002, CH21.LEM001, CH21.COR001, CH21.LEM002, CH21.THM002, CH21.PROP002, CH21.THM003, CH21.COR003, CH21.THM004, CH21.THM005, CH21.COR005, CH21.LEM006, CH21.THM006, CH21.PROP006, CH21.COR007, CH21.PROP008 | partial |
 
 ## Approved objectives
 
@@ -581,7 +613,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH18](Chapters/CH18.md) | bidirectional arithmetic volume rigidity theorem | CH05, CH14, CH16, CH17 | 32 |
 | [CH19](Chapters/CH19.md) | grand cooperation theorem of Primorial Theory | CH06, CH07, CH08, CH09, CH12, CH13, CH14, CH15, CH16, CH17, CH18 | 32 |
 | [CH20](Chapters/CH20.md) | Legendre window mixing theorem | CH16, CH17, CH18, CH19 | 32 |
-| [CH21](Chapters/CH21.md) | uniform short-window Primorial theorem | CH16, CH17, CH18, CH19, CH20 | 0 |
+| [CH21](Chapters/CH21.md) | uniform short-window Primorial theorem | CH16, CH17, CH18, CH19, CH20 | 32 |
 | [CH22](Chapters/CH22.md) | collective spectral rigidity theorem | CH16, CH17, CH20, CH21 | 0 |
 | [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 0 |
 | [CH24](Chapters/CH24.md) | applications, exact limits and classified inventory | CH03, CH07, CH09, CH15, CH19, CH20, CH21, CH22, CH23 | 0 |

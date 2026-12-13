@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt21-2-title pt21-2-desc">
+<title id="pt21-2-title">One extra prime breaks the agreement</title>
+<desc id="pt21-2-desc">The first three pairs make nearly one or two turns. The new prime 73 produces a pair making about 1.41 turns with larger error.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 21      ·      FIG. 21.2</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One extra prime breaks the agreement</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Fix the length at 11,021. For each pair, the product of its primes determines the number of turns.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="43" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">PRIME PAIR</text>
+<text x="220" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">MEAN TURNS  ·  LENGTH / PRODUCT</text>
+<text x="705" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">TOTAL VARIATION</text>
+<line x1="222" y1="202" x2="222" y2="459" stroke="#516779" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="222" y="191" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="315.5" y1="202" x2="315.5" y2="459" stroke="#CCD9DB" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="315.5" y="191" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1.5</text>
+<line x1="409" y1="202" x2="409" y2="459" stroke="#516779" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="409" y="191" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="502.5" y1="202" x2="502.5" y2="459" stroke="#CCD9DB" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="502.5" y="191" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2.5</text>
+<line x1="596" y1="202" x2="596" y2="459" stroke="#516779" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="596" y="191" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="687" y1="178" x2="687" y2="462" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="710" y1="202" x2="710" y2="459" stroke="#CCD9DB" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="710" y="191" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="760" y1="202" x2="760" y2="459" stroke="#CCD9DB" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="760" y="191" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0.05</text>
+<line x1="810" y1="202" x2="810" y2="459" stroke="#CCD9DB" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="810" y="191" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0.1</text>
+<line x1="860" y1="202" x2="860" y2="459" stroke="#CCD9DB" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="860" y="191" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0.15</text>
+<rect x="43" y="207" width="126" height="30" rx="6" fill="#DBF0E9"/>
+<text x="106" y="228" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">103 × 107</text>
+<line x1="222" y1="222" x2="222.0" y2="222" stroke="#006E66" stroke-width="3"/>
+<circle cx="222.0" cy="222" r="6" fill="#006E66"/>
+<text x="235.0" y="228" font-size="16" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">1.000</text>
+<text x="958" y="228" font-size="17" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">0.00000</text>
+<rect x="43" y="248" width="126" height="30" rx="6" fill="#DBF0E9"/>
+<text x="106" y="269" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">53 × 107</text>
+<line x1="409" y1="263" x2="398.42" y2="263" stroke="#006E66" stroke-width="3"/>
+<circle cx="398.42" cy="263" r="6" fill="#006E66"/>
+<text x="422" y="269" font-size="16" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">1.943</text>
+<rect x="710" y="255" width="27.478" height="16" rx="3" fill="#006E66"/>
+<text x="958" y="269" font-size="17" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">0.02748</text>
+<rect x="43" y="289" width="126" height="30" rx="6" fill="#DBF0E9"/>
+<text x="106" y="310" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">53 × 103</text>
+<line x1="409" y1="304" x2="412.53" y2="304" stroke="#006E66" stroke-width="3"/>
+<circle cx="412.53" cy="304" r="6" fill="#006E66"/>
+<text x="425.53" y="310" font-size="16" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">2.019</text>
+<rect x="710" y="296" width="9.169" height="16" rx="3" fill="#006E66"/>
+<text x="958" y="310" font-size="17" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">0.00917</text>
+<rect x="43" y="345" width="126" height="30" rx="6" fill="#FCE5D5"/>
+<text x="106" y="366" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">73 × 107</text>
+<line x1="222" y1="360" x2="298.85" y2="360" stroke="#A74024" stroke-width="3"/>
+<circle cx="298.85" cy="360" r="6" fill="#A74024"/>
+<text x="311.85" y="366" font-size="16" fill="#A74024" font-weight="650" text-anchor="start" letter-spacing="0">1.411</text>
+<rect x="710" y="352" width="171.565" height="16" rx="3" fill="#A74024"/>
+<text x="958" y="366" font-size="17" fill="#A74024" font-weight="650" text-anchor="end" letter-spacing="0">0.17157</text>
+<rect x="43" y="386" width="126" height="30" rx="6" fill="#E1ECFB"/>
+<text x="106" y="407" font-size="17" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">73 × 103</text>
+<line x1="222" y1="401" x2="309.1" y2="401" stroke="#215EA6" stroke-width="3"/>
+<circle cx="309.1" cy="401" r="6" fill="#215EA6"/>
+<text x="322.1" y="407" font-size="16" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">1.466</text>
+<rect x="710" y="393" width="169.761" height="16" rx="3" fill="#215EA6"/>
+<text x="958" y="407" font-size="17" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">0.16976</text>
+<rect x="43" y="427" width="126" height="30" rx="6" fill="#E1ECFB"/>
+<text x="106" y="448" font-size="17" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">53 × 73</text>
+<line x1="596" y1="442" x2="567.68" y2="442" stroke="#215EA6" stroke-width="3"/>
+<circle cx="567.68" cy="442" r="6" fill="#215EA6"/>
+<text x="609" y="448" font-size="16" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">2.849</text>
+<rect x="710" y="434" width="45.118" height="16" rx="3" fill="#215EA6"/>
+<text x="958" y="448" font-size="17" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">0.04512</text>
+<line x1="41" y1="333" x2="957" y2="333" stroke="#CCD9DB" stroke-width="1"/>
+<text x="43" y="480" font-size="16" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">Above, three active primes.</text>
+<text x="380" y="480" font-size="16" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">Below, the additional pairs after activating 73.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The pair 73 × 107 nearly attains the upper envelope of 0.17157… at this length.</text>
+</g>
+</svg>
