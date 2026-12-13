@@ -423,6 +423,8 @@ Endpoint colours in **A, B, C** order are blue, red, green. Their $x$ residues a
 | $a_j,b_j,c_j$ in (67) and (75)–(77) | Population of the exact row $E_j$ and its B and C counts in positive odd coordinates. The display writes $D_j$ for that row. |
 | $u_i,Y,H_t$ in (70)–(72) | Horizontal slot for the $i$th V, vertical X count and the hull at exactly $t$ Vs. An unused slot is zero. Each used slot is the preceding run length plus one. |
 | $\mathcal R,T_k$ in (73) | One V with full subsequent X closure, and its $3^k$-fold iterate. The index $k$ here is a scale. |
+| $p_q(z), d, h$ in (79)–(83) | Zero-based V tick of an odd value, forward separation from C to A, and $(q-1)/2$. Here $q=3^r$. |
+| $F_q(z), U(q), U_{\rm split}(q)$ in (84)–(93) | Least cap for two matched segments from a given start, and least universal cap using all placements of one X with a variable V tail. The split cap adds a contiguous C half followed by a contiguous A half. The birth modulus in (91) is $p=q/3$. |
 
 ### Relative dimensions and cost conventions in Chapter 3
 

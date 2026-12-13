@@ -18921,5 +18921,105 @@
     ],
     "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.THM017",
     "supersedes": null
+  },
+  {
+    "id": "CH09.THM016",
+    "title": "The exact A and C fold",
+    "hypotheses": "q=3^r ≥ 3. Odd coordinates. Complementary V intervals with a common ceiling. The reflection uses the formal first pair.",
+    "status": "proved",
+    "sources": [
+      "DIA.L03",
+      "VX.L04",
+      "VX.L05",
+      "VX.L06",
+      "PFM.L02",
+      "PFM.L20"
+    ],
+    "uses": [
+      "CH04.PROP001",
+      "CH04.PROP003",
+      "CH04.COR005",
+      "CH07.LEM002",
+      "CH09.THM012"
+    ],
+    "figures": [
+      "Figures/Original/CH09-23.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseFold.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_fold.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024.2 · 13 December 2026 · CH09.THM016",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM017",
+    "title": "The cost of reaching a matching pair",
+    "hypotheses": "Odd input above 1. Two launch sites with C contributing the longer piece. Charge the full wait and each path separately.",
+    "status": "proved",
+    "sources": [
+      "DIA.L03",
+      "VX.L04",
+      "VX.L05",
+      "VX.L06"
+    ],
+    "uses": [
+      "CH09.THM016",
+      "CH07.LEM002",
+      "CH04.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH09-24.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseFold.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_fold.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024.2 · 13 December 2026 · CH09.THM017",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.COR006",
+    "title": "From a folded wheel to Fibonacci–Muhammad births",
+    "hypotheses": "One X between two V runs under a ceiling. Add another X for births from exact rows. Growing modulus p=o(v^(4/3)) for the rate transfer.",
+    "status": "proved",
+    "sources": [
+      "VX.L04",
+      "VX.L05",
+      "VX.L06",
+      "PFM.L03",
+      "PFM.L04",
+      "PFM.L20"
+    ],
+    "uses": [
+      "CH09.THM016",
+      "CH09.THM017",
+      "CH09.THM015",
+      "CH09.THM010",
+      "CH09.COR002",
+      "CH09.PROP002",
+      "CH09.THM004",
+      "CH07.COR001",
+      "CH07.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH09-25.svg",
+      "Figures/Original/CH09-26.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseFold.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_fold.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024.2 · 13 December 2026 · CH09.COR006",
+    "supersedes": null
   }
 ]

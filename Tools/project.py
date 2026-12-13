@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',34),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32),('CH15',32),('CH16',32),('CH17',32),('CH18',32),('CH19',32),('CH20',32),('CH21',32),('CH22',32),('CH23',32)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',37),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32),('CH15',32),('CH16',32),('CH17',32),('CH18',32),('CH19',32),('CH20',32),('CH21',32),('CH22',32),('CH23',32)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -218,6 +218,7 @@ def main():
                        'Certificates/ch09_lift.py','Certificates/ch09_mountain.py',
                        'Certificates/ch09_potential.py','Certificates/ch09_radius.py',
                        'Certificates/ch09_rowphases.py','Tools/ch09_rowphases.py',
+                       'Certificates/ch09_fold.py','Tools/ch09_fold.py','Tools/ch09_steering.py',
                        'Certificates/ch09_rank.py','Tools/ch09_costs.py',
                        'Tools/ch09_cuts.py','Tools/ch09_extremum.py',
                        'Tools/ch09_lift.py','Tools/ch09_mountain.py',

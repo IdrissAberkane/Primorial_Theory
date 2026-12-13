@@ -195,6 +195,10 @@ The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourie
 | [9.20](Original/CH09-20.svg) | [Launches](../Tools/ch09_orthogonal.py) | Perpendicular launches and the first missing sites. |
 | [9.21](Original/CH09-21.svg) | [Launches](../Tools/ch09_orthogonal.py) | Nine successive budgets in three groups. |
 | [9.22](Original/CH09-22.svg) | [Row phases](../Tools/ch09_rowphases.py) | The two endpoints with one V give four births per phase modulo three. |
+| [9.23](Original/CH09-23.svg) | [Phase fold](../Tools/ch09_fold.py) | Two daughter arcs from 1 visit the 27 ticks once each. |
+| [9.24](Original/CH09-24.svg) | [Steering](../Tools/ch09_steering.py) | Two chosen waits chain the 6,561 ticks. |
+| [9.25](Original/CH09-25.svg) | [Steering](../Tools/ch09_steering.py) | Sharp universal ceilings and the last horizontal action. |
+| [9.26](Original/CH09-26.svg) | [Phase fold](../Tools/ch09_fold.py) | The sharp 13-V split on the 27-wheel from 1. |
 
 ## Chapter 10 · The first and second principles
 

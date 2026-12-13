@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 024.2 · 13 December 2026 · [The A and C phase fold](Sessions/024.2.md)**
+
+[Chapter 9](Chapters/CH09.md) adds CH09.THM016, CH09.THM017 and CH09.COR006. Equations (79)–(88) give the precise partner and the asymptotically optimal half-turn cost for two daughter rays. Equations (89)–(93) give a sublinear ceiling even with two prescribed colours. A last X gives births one trit lower. The exact split from 1 costs 13 Vs at modulus 27. The fixed-total and cumulative V conventions are kept separate.
+
 **Checkpoint 024.1 · 13 December 2026 · [Joint Pascal and Muhammad phase histories](Sessions/024.1.md)**
 
 [Chapter 8](Chapters/CH08.md) adds six results on complete height boxes, growing depth, the exact leading quotient and common-height births. The manuscript sequence is unchanged.
@@ -134,9 +138,9 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
 | [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md), [CH15](Chapters/CH15.md), [CH16](Chapters/CH16.md), [CH17](Chapters/CH17.md), [CH18](Chapters/CH18.md), [CH19](Chapters/CH19.md), [CH20](Chapters/CH20.md), [CH21](Chapters/CH21.md), [CH22](Chapters/CH22.md) and [CH23](Chapters/CH23.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 643 manuscript results. Session 024 adds 32 results. |
-| [Proof audit](PROOF_AUDIT.md) | 643 entries with partial formal coverage. All 611 previous entries retain their prior scope. |
-| [Verification](Lean/README.md) | 3,377 checked theorems in 203 units, 180 Python certificates, one C census and 356 reproducible chapter figures. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 652 manuscript results. Session 024.2 adds three results. |
+| [Proof audit](PROOF_AUDIT.md) | 652 entries with partial formal coverage. All 649 previous entries retain their prior scope. |
+| [Verification](Lean/README.md) | 3,486 theorem declarations in 205 checked units, 182 Python certificates, one C census and 362 reproducible chapter figures. |
 
 **Chapter 23 scope.** The [general Primorial Haarness theorem](Chapters/CH23.md#general-primorial-haarness) is (63)–(64) and the joint estimate that follows. Local errors have signed mass, the actual final mass supplies the denominator and the observation determines the price. Use (4)–(6) to test whether the reported input precision suffices. For a finite list of divisible packets, (59) is exact under joint linear constraints. Equation (61) is eventual for fixed rational constraints and a fixed score on whole packets. The joint product estimate uses all events, independent digit changes before weighting, odd modulus and fixed integer box. Equations (43) and (46) concern prepared launches with selectable word weights. Equations (47)–(48) concern selected distinct endpoints from the actual ray. In (51)–(56) the draws share a hidden survivor. The sector transition (55) additionally assumes fresh hidden unit multipliers and fixed draw count. No numerical reach follows from phase balance alone.
 

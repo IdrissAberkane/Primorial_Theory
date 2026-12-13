@@ -657,6 +657,9 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH08.THM015](Chapters/CH08.md) | Sharp budgets for eight horizontal moves at a common height | proved | CH08.LEM007, CH08.THM001, CH07.COR001, CH09.THM011 | partial |
 | [CH08.THM016](Chapters/CH08.md) | Independent successive phases from every Muhammad row | proved | CH08.THM014, CH08.THM015, CH09.THM008, CH09.PROP002, CH09.THM012, CH07.COR001 | partial |
 | [CH08.THM017](Chapters/CH08.md) | Whole populations at arbitrary joint budgets | proved | CH08.THM014, CH08.LEM007, CH07.COR001, CH08.THM001 | partial |
+| [CH09.THM016](Chapters/CH09.md) | The exact A and C fold | proved | CH04.PROP001, CH04.PROP003, CH04.COR005, CH07.LEM002, CH09.THM012 | partial |
+| [CH09.THM017](Chapters/CH09.md) | The cost of reaching a matching pair | proved | CH09.THM016, CH07.LEM002, CH04.PROP001 | partial |
+| [CH09.COR006](Chapters/CH09.md) | From a folded wheel to Fibonacci–Muhammad births | proved | CH09.THM016, CH09.THM017, CH09.THM015, CH09.THM010, CH09.COR002, CH09.PROP002, CH09.THM004, CH07.COR001, CH07.LEM002 | partial |
 
 ## Approved objectives
 
@@ -672,7 +675,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 26 |
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 35 |
-| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 34 |
+| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 37 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 35 |
 | [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 32 |
