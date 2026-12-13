@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 016.2 · 13 December 2026 · [Interactive Muhammad polytopes](Sessions/016.2.md)**
+
+The offline companion to Chapter 9 displays budgets 0 through 9, exact word intersections and mixed conic cuts. Its [build script](Tools/Muhammad/build.py) uses the embedded Three.js distribution from Pascal V3. The chapter sequence and research claims are unchanged.
+
 **Checkpoint 016.1 · 13 December 2026 · [Book VIII reminder](Sessions/016.1.md)**
 
 **Pending after Chapter 23.** When reporting completion of [Chapter 23](Chapters/CH23.md), remind the author to add the **de Finetti Angle**, the **Mersenne Transform** and a **complete theory of Chinese overshoots** before [Chapter 24](Chapters/CH24.md). Record delivery in that session and update the [roadmap status](ROADMAP_STATUS.md) so the reminder is given once.
