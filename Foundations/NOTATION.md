@@ -86,6 +86,11 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | $P_{p,k},U_k,U_P^{\rm wheel}$ in (78) | Price vector of the $k$ shared-row answers, independent fair signs and uniform measure on the complete wheel. For a translated interval of width $H$, $M$ is the reciprocal of its largest row price. |
 | $Z_p,R,T,c$ in (79)–(82) | Signed row total divided by $\sqrt K$, mean product of two rows across primes, reported sum divided by $\sqrt k$, and limit of $k/K$. |
 | $m_t,v_t$ in (83)–(84) | Conditional mean and variance of the hidden row fraction after $t$ answers. The next bit has variance $m_t(1-m_t)$. |
+| $Q_y,B,B_r$ in (85)–(86) | Product of the distinct named primes on a terminal branch, largest branch product, and product of the largest $r$ primes through $p$. |
+| $F(t)$ in (88) | Optimal entropy deficit at $t\ge1$ visits per cell, distinct from the limiting TV function in (81). |
+| $S_p,Z_p,s_n$ in (89)–(96) | Sum of the oriented half-turn signs of the $K$ odd primes on row $n$, sum divided by $\sqrt K$, and sum divided by $K$. |
+| $J_k,D_k,I_k$ in (91)–(96) | Mean loss from fair prices given the row, observable record deficit and information about the row. All three are in nats. The prime names are concealed and may repeat. |
+| $g(a)$ in (92) | Half the difference between $a$ and $\log(1+a)$, where $1+a$ is the second moment of the signed count divided by $\sqrt k$. |
 
 ### Taboo spectra in [Chapter 22](../Chapters/CH22.md)
 

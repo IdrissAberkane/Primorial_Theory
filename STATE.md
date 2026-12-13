@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 025.4 · 13 December 2026 · [Entropy and arithmetic stirring](Sessions/025.4.md)**
+
+[Chapter 23, Part J](Chapters/CH23.md#entropy-and-stirring) adds six results in (85)–(96). Even adaptive named readings obey the product threshold. The ordinary Legendre half-turn sum has mean square asymptotic to the number $K$ of odd prime clocks. For anonymous binary readings with replacement the full entropy deficit vanishes exactly for $k=o(K)$, while the per-answer deficit vanishes at every length. A normal row limit characterizes minimum loss at $k/K\to c>0$. This limit for the unflipped cut is separate from the proved entropy threshold. Session 025.3 and the two open Chapter 24 entries are unchanged.
+
 **Checkpoint 025.3 · 13 December 2026 · [V headroom and time of flight](Sessions/025.3.md)**
 
 [Chapter 9](Chapters/CH09.md) adds five results in (114)–(129). A wheel of 81 phases below 647 forces 31. Eight Vs are optimal. At every exact V count $v\ge8$ exponentially many arrivals through 27 have X depth $3v+16$. At sufficiently large exact budgets, complete phase periods of any polynomial size coexist with prescribed long flights. The count of short flights is exponentially smaller at equal weights. The previous [de Finetti addition](Sessions/025.2.md), book sequence and two conjectures are preserved.

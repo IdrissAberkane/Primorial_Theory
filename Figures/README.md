@@ -556,6 +556,9 @@ Each [chapter figure](../Chapters/CH23.md) is a self-contained SVG. Run its gene
 | [23.21](Original/CH23-21.svg) | [Prices](../Tools/ch23_prices.py) | The Legendre window and the entire wheel at 13 |
 | [23.22](Original/CH23-22.svg) | [Prices](../Tools/ch23_prices.py) | The limiting normal comparison for fixed orientations satisfying (79) |
 | [23.23](Original/CH23-23.svg) | [Posterior variance](../Tools/ch23_budget.py) | How much can the forecast change? |
+| [23.24](Original/CH23-24.svg) | [Stirring](../Tools/ch23_stirring.py) | Optimal two-clock entropy loss with and without adaptation |
+| [23.25](Original/CH23-25.svg) | [Stirring](../Tools/ch23_stirring.py) | Ordinary clock energies and log gains on six Legendre windows |
+| [23.26](Original/CH23-26.svg) | [Stirring](../Tools/ch23_stirring.py) | The minimum visible loss and its complementary row information |
 
 [The de Finetti Angle](../Chapters/CH23.md#de-finetti-angle) uses the seven additions in [Session 025.2](../Sessions/025.2.md). Figure 23.21 is an exact count for the unflipped cut. Figure 23.22 uses the analytic limit in (81) and its numerical values.
 

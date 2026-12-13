@@ -20606,5 +20606,188 @@
     ],
     "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.THM024",
     "supersedes": null
+  },
+  {
+    "id": "CH23.THM012",
+    "title": "Simultaneous entropy optimality under adaptive prime readings",
+    "hypotheses": "A coprime progression of L equally weighted visits. Each prime is queried at most once per branch. For the threshold assume L is little-o of the primorial.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.00",
+      "ARC.S03.08",
+      "ARC.S10.02",
+      "GEN.P01",
+      "GEN.P02"
+    ],
+    "uses": [
+      "CH01.PROP001",
+      "CH10.LEM001",
+      "CH10.LEM002",
+      "CH21.COR001",
+      "CH23.PROP010"
+    ],
+    "figures": [
+      "Figures/Original/CH23-24.svg"
+    ],
+    "lean": [
+      "Lean/Checked/EntropyStirring.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_stirring.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.THM012",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR012",
+    "title": "The sharp two-clock loss in the Legendre window",
+    "hypotheses": "One or two distinct named prime residues in the whole Legendre window, allowing the second choice to depend on the first. The prime number theorem supplies the maximizing pair.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.08",
+      "ARC.S03.09",
+      "GEN.P02",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.THM012",
+      "CH10.LEM002",
+      "CH05.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH23-24.svg"
+    ],
+    "lean": [
+      "Lean/Checked/EntropyStirring.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_stirring.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.COR012",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.LEM011",
+    "title": "The energy of the ordinary prime clocks",
+    "hypotheses": "Translated intervals of length at least a fixed positive multiple of p squared. Each odd clock has a cyclic half interval and either orientation.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.11",
+      "ARC.S04.03",
+      "ARC.S04.04",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH23.LEM010",
+      "CH21.LEM004",
+      "CH21.PROP004",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-25.svg"
+    ],
+    "lean": [
+      "Lean/Checked/EntropyStirring.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_stirring.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.LEM011",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP011",
+    "title": "The entropy of stirring and the information in the integer",
+    "hypotheses": "One hidden row, binary answers with replacement. Entropy in nats, with independent fair bits as reference.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.00",
+      "ARC.S10.00",
+      "ARC.S10.02",
+      "ARC.S10.04"
+    ],
+    "uses": [
+      "CH10.LEM001",
+      "CH23.LEM009",
+      "CH23.COR010",
+      "CH23.COR011"
+    ],
+    "figures": [
+      "Figures/Original/CH23-25.svg"
+    ],
+    "lean": [
+      "Lean/Checked/EntropyStirring.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_stirring.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.PROP011",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM013",
+    "title": "The optimal entropy range for the ordinary Legendre cut",
+    "hypotheses": "Uniform integer in the Legendre window and anonymous primes with replacement. Cyclic half intervals for necessity. Ordinary unflipped cut for the first-order bias cost.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.09",
+      "ARC.S07.05",
+      "ARC.S10.03",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.LEM011",
+      "CH23.PROP011",
+      "CH05.THM003",
+      "CH23.LEM010"
+    ],
+    "figures": [
+      "Figures/Original/CH23-26.svg"
+    ],
+    "lean": [
+      "Lean/Checked/EntropyStirring.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_stirring.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.THM013",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM014",
+    "title": "Exactly when the hidden row conceals the most entropy loss",
+    "hypotheses": "Same cyclic intervals with k/K tending to a finite positive c. Empirical normality is a criterion. Existence for almost every fixed orientation uses fixed tick sets.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.09",
+      "ARC.S07.05",
+      "ARC.S10.02",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.LEM011",
+      "CH23.PROP011",
+      "CH23.THM013",
+      "CH23.THM011",
+      "CH23.COR010",
+      "CH23.PROP010"
+    ],
+    "figures": [
+      "Figures/Original/CH23-26.svg"
+    ],
+    "lean": [
+      "Lean/Checked/EntropyStirring.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_stirring.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.THM014",
+    "supersedes": null
   }
 ]

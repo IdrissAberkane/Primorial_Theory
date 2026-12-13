@@ -481,6 +481,7 @@ The written arguments establish the general results. The [finite checks](../Sess
 | [FinitePrices](Checked/FinitePrices.lean) | 8 | Sampling distinct primes, extension obstruction and count comparisons | [Report](FinitePrices.md) |
 | [LegendrePrices](Checked/LegendrePrices.lean) | 16 | Energy bounds, sign overlap, interpolation and convexity of word prices | [Report](LegendrePrices.md) |
 | [PredictionBudget](Checked/PredictionBudget.lean) | 8 | Conditional means, variance conservation and finite sums | [Report](PredictionBudget.md) |
+| [EntropyStirring](Checked/EntropyStirring.lean) | 17 | Rounding, prime products, kernel bounds, second moments and tilted prices in [Part J](../Chapters/CH23.md#entropy-and-stirring) | [Report](EntropyStirring.md) |
 
 ## Session 024.1
 
