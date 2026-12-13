@@ -4,7 +4,7 @@ function makePoly(pick,tip,navigate){
  const el=id=>document.getElementById(id), back=el('back'), front=el('front'), gl=el('gl');
  const bg=back.getContext('2d'), fg=front.getContext('2d'), T=window.THREE;
  let renderer,scene,camera,mesh,mat,view, W=0,H=0,dpr=1, az,alt,mag,dx,dy,unit=1,base=1,focus=[0,0,0], pts=[],links=[],gaps=[],frame=0,last=0,over=null,pickables=[],active=true;
- let diagFrame=null,state={},model=null, selected=null,spin=false;
+ let launchFrame=null,diagFrame=null,state={},model=null, selected=null,spin=false;
  const clamp=(n,l,h)=>Math.max(l,Math.min(h,n));
  function init(){
    if(!T) return;
@@ -27,6 +27,7 @@ function makePoly(pick,tip,navigate){
  init();
  function layout(m){
    model=m;gaps=[];links=[];
+   if(m.launch){pts=[];focus=[0,0,0];base=1;launchFrame=null;return}
    const index=new Map(m.nodes.map((n,i)=>[n,i]));
    if(m.cumulative){
      pts=m.points;
@@ -76,6 +77,7 @@ function makePoly(pick,tip,navigate){
    return [a*sx[0]+c*sx[2],a*sy[0]+b*sy[1]+c*sy[2],a*sz[0]+b*sz[1]+c*sz[2]];
  }
  function fit(){
+   if(model.launch)return;
    basis();
    if(model.diagonal){
      diagFrame=diagonalLayout.fit(model,W,H);
@@ -167,6 +169,10 @@ function makePoly(pick,tip,navigate){
      az=model.v===1?-Math.PI/2:model.v===2?0:nesting.yaw;
      alt=model.v===1?0:model.v===2?Math.PI/2:nesting.pitch;
    }
+   if(model.launch){
+     const d=model.panels[0].rows.length-1,space=d>=3&&(!model.grouped||d>3);
+     az=space?-.78:0;alt=space?.39:0;
+   }
    size();if(!model.cumulative)initialView();fit();request();
  }
  function request(){if(!frame&&active)frame=requestAnimationFrame(draw)}
@@ -185,10 +191,12 @@ function makePoly(pick,tip,navigate){
    const tree=model.tree,hull=model.hull,labels=state.labels;
    const cum=!!model.cumulative,layer=cum?state.layer:null;
    const diag=!!model.diagonal;
-   const muted=n=>layer!=null&&(diag?n.v!==layer:n.v>layer);
+   const launch=!!model.launch;
+   if(launch)launchFrame=launchDraw.layout(model,W,H,az,alt,mag,dx,dy);
+   const muted=n=>launch?launchDraw.muted(state,n):layer!=null&&(diag?n.v!==layer:n.v>layer);
    const priority=n=>cum&&(n.v<=1||n.v===layer)&&!muted(n);
    const emphasized=n=>n===selected||n===over?.node;
-   const pts2=pts.map((p,i)=>({...project(p),node:model.nodes[i],i}));
+   const pts2=launch?launchFrame.screen:pts.map((p,i)=>({...project(p),node:model.nodes[i],i}));
    const visible=pts2.filter(onscreen);
    const useGL=renderer&&!tree&&visible.length<=240;
    gl.hidden=!useGL;
@@ -197,11 +205,12 @@ function makePoly(pick,tip,navigate){
    }
    const r=model.nodes.length===1?Math.min(47,W/9):cum?
      clamp(unit*(model.v<=1?.16:model.v===2?.322:model.v===3?.337:model.v===4?.193:model.v===5?.133:.092),1.25,model.v<3?29:22):clamp(unit*(tree?.285:model.v>=4?.218:.286),tree?1.1:4.7,model.nodes.length<7?29:22);
-   const firstSpacing=cum&&model.v>0?Math.hypot(pts2[0].x-pts2[1].x,pts2[0].y-pts2[1].y):Infinity;
+   const firstSpacing=cum&&pts2.length>1&&model.v>0?Math.hypot(pts2[0].x-pts2[1].x,pts2[0].y-pts2[1].y):Infinity;
    const sel=selected, chain=new Set();
    let u=sel;while(u){chain.add(u);u=(tree||cum)?u.parent:u.treeParent}
    if(diag)diagonalLayout.diagram(bg,model,pts2,state,diagFrame,selected,W,H,unit,dx,dy,ln,project,tilt);
-   if(!diag&&cum&&state.hull)drawNestedShells(bg,pts2,model,layer,ln);
+   if(launch)launchDraw.behind(bg,model,state,launchFrame,selected,over,ln,circ);
+   if(!launch&&!diag&&cum&&state.hull)drawNestedShells(bg,pts2,model,layer,ln);
    if(!cum&&!tree&&state.hull){
     for(const face of hull.faces){
       const [a,b,c]=face.map(i=>pts2[i]);
@@ -248,7 +257,7 @@ function makePoly(pick,tip,navigate){
      for(const o of visible)o.order=emphasized(o.node)?4:tilt?(muted(o.node)?0:1):o.node.v<=1?3:muted(o.node)?0:o.node.v<=2?2:1;
      visible.sort((a,b)=>a.order-b.order);
    }
-   pickables=missing.concat(visible);
+   pickables=(launch&&state.gaps?launchFrame.missing.filter(onscreen):missing).concat(visible);
    if(useGL){
      camera.left=-W/2;camera.right=W/2;camera.top=H/2;camera.bottom=-H/2;camera.position.z=20000;camera.updateProjectionMatrix();mesh.count=visible.length;
    }
@@ -265,7 +274,11 @@ function makePoly(pick,tip,navigate){
    for(const o of visible){
      const n=o.node, activeNode=n===sel, hover=over?.node===n;
      o.r=activeNode?Math.max(5,r*1.09):r;
-     if(diag){
+     if(launch){
+       o.r=clamp(o.rad*Math.pow(mag,.63),1.04,model.nodes.length===1?38:27);
+       if(muted(n))o.r*=.72;
+       if(activeNode||hover)o.r=Math.max(4,o.r);
+     }else if(diag){
        const g=diagFrame.cols[n.v],step=g.step*unit;
        const next=pts2[o.i+1],prev=pts2[o.i-1];
        let nearest=step;
@@ -305,7 +318,7 @@ function makePoly(pick,tip,navigate){
      }
      if(useGL){
        // Keep very deep zooms inside the camera's near/far planes.
-       const z=diag?o.z*(2100/Math.max(W,H))+o.order*3000:o.z*unit+(cum?o.order*1200:0);
+       const z=diag||launch?o.z*(2100/Math.max(W,H))+o.order*3000:o.z*unit+(cum?o.order*1200:0);
        view.makeScale(o.r,o.r,o.r);view.setPosition(o.x-W/2,H/2-o.y,z);mesh.setMatrixAt(order,view);
        mesh.setColorAt(order++,new T.Color().setRGB(...[1,3,5].map(i=>parseInt(color.slice(i,i+2),16)/255)));
      }else fallback(o,o.r,color);
@@ -313,6 +326,10 @@ function makePoly(pick,tip,navigate){
    if(useGL){
       mesh.instanceMatrix.needsUpdate=true;mesh.instanceColor.needsUpdate=true;
       try{renderer.render(scene,camera)}catch(e){renderer=null;gl.hidden=true;request();return}
+   }
+   if(launch){
+     launchDraw.labels(fg,model,state,launchFrame,visible,sel,over,circ,ln);
+     if(spin)request();return;
    }
    const stamps=[];
    if(labels&&diag)paintWordLabels(fg,visible,model,sel,over,muted,W,H);
@@ -360,7 +377,8 @@ function makePoly(pick,tip,navigate){
    stopSpin();cameraBasis();
    // Rotate about the point underneath the centre when zoomed and panned.
    // Preserve the selected point as pivot if it was explicitly centred.
-   const track=(dx||dy)&&mag>1.01;
+   const anchor=model.launch&&mag>1.01?launchFrame?.map.get(selected):null;
+   const track=!model.launch&&(dx||dy)&&mag>1.01;
    let pivot;
    if(track){
      const selectedPoint=pts[model.nodes.indexOf(selected)];
@@ -368,6 +386,10 @@ function makePoly(pick,tip,navigate){
      pivot=focus.map((w,j)=>w-sx[j]*dx/unit+sy[j]*dy/unit+sz[j]*z);
    }
    az-=a*.008;alt=clamp(alt+b*.007,-1.52,1.52);
+   if(anchor&&Math.hypot(anchor.x-W/2,anchor.y-H/2)<25){
+     const o=launchDraw.layout(model,W,H,az,alt,mag,dx,dy).map.get(selected);
+     dx+=anchor.x-o.x;dy+=anchor.y-o.y;
+   }
    if(pivot){
      cameraBasis();
      const [u,v]=coord(pivot);dx=-u*unit;dy=v*unit;
@@ -390,7 +412,12 @@ function makePoly(pick,tip,navigate){
    active=true;selected=sel;state=s;spin=!!(s.spin&&!m.tree&&m.v>0);
    if(m!==model||refit){layout(m);over=null;reset()}request()
  },pause(){active=false;spin=false;over=null;controls.cancel();tip()},zoom,reset:restore,resize:request,
- focus(){const i=model.nodes.indexOf(selected);if(i<0)return;basis();mag=model.diagonal?Math.max(1.2,38/(base*Math.min(diagFrame.dy,diagFrame.cols[selected.v].step))):Math.max(1,Math.min((model.cumulative?94:38)/base,model.tree?50000:model.cumulative?16:7));const [x,y]=coord(pts[i]);dx=-x*base*mag;dy=y*base*mag;request()},
+ focus(){
+   if(model.launch){
+     const o=launchFrame?.map.get(selected);if(!o)return;
+     mag=Math.max(1.35,Math.min(22,21/o.rad));dx=-o.x0*mag;dy=-o.y0*mag;request();return;
+   }
+   const i=model.nodes.indexOf(selected);if(i<0)return;basis();mag=model.diagonal?Math.max(1.2,38/(base*Math.min(diagFrame.dy,diagFrame.cols[selected.v].step))):Math.max(1,Math.min((model.cumulative?94:38)/base,model.tree?50000:model.cumulative?16:7));const [x,y]=coord(pts[i]);dx=-x*base*mag;dy=y*base*mag;request()},
  frameLayer(t){
    // Switching diagonal restores the whole drawing at the current angle.
    if(model.diagonal){mag=1;dx=0;dy=0;clear();return}

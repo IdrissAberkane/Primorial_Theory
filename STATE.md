@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 018.1 · 13 December 2026 · [Orthogonal Muhammad polytopes V5](Sessions/018.1.md)**
+
+The [Chapter 9](Chapters/CH09.md) companion adds perpendicular V launches, two four-dimensional families at the fifth ceiling and ternary scales. The full view runs through nine Vs. Higher ceilings show an editable three-V section.
+
 **Checkpoint 018 · 13 December 2026 · [The multiscale boundary tensor](Sessions/018.md)**
 
 [Chapter 17](Chapters/CH17.md) continues Book VI at local tag `chapter-17`. Its 32 results have 79 direct dependencies, sixteen coloured figures and eight Lean units. The [Chapter 9 update](Sessions/017.4.md) is preserved. [Roadmap status](ROADMAP_STATUS.md) tracks the seven subsequent briefs.

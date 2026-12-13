@@ -29,17 +29,19 @@ const nav=(a,b)=>`<div class="navpair"><button class="icon" data-act="${a}" aria
 const names=['Point','Segment','Right triangle','Triangular prism'];
 const limits=ACV.rows.map(r=>r.reduce((n,x)=>Math.max(n,x.k),0));
 const listByX=new Map(ACV.capped(9).map(n=>[n.x.toString(),n]));
-const S={mode:'poly',v:3,tree:false,cumulative:true,blocks:false,binary:false,bridges:true,layer:null,mod:3,labels:true,hull:true,gaps:true,spin:false,selected:listByX.get('25'),scope:'cap',gap:null,section:0};
+const L={v:3,power:false,family:-1,part:-1,layer:null,selected:listByX.get('25'),section:null,cursor:0,range:null,mod:3,spin:false,labels:true,bridges:true,hull:true,gaps:true,gap:null};
+let launchModel;
+const S={mode:'launch',v:3,tree:false,cumulative:true,blocks:false,binary:false,bridges:true,layer:null,mod:3,labels:true,hull:true,gaps:true,spin:false,selected:listByX.get('25'),scope:'cap',gap:null,section:0};
 const C={mode:'grid',space:false,k:2,v:2,eps:-.5,B:4,limit:6,mirror:false,reflectCut:true,region:false,page:0,counts:(k,v)=>ACV.cell(k,v).length};
 const slicesCache=new Map();
 let model,sections,viewNode,redraw=0,previousKey='',wordFocus=null;
 const cone=makeCone($('cone'));
-const poly=makePoly(hit=>{if(hit.node)selectNode(hit.node);else if(hit.gap){S.gap=hit.gap;panelPoly();$('side').scrollTop=0}},showTip,stepNode);
+const poly=makePoly(hit=>{if(S.mode==='launch')return launchPick(hit);if(hit.node)selectNode(hit.node);else if(hit.gap){S.gap=hit.gap;panelPoly();$('side').scrollTop=0}},showTip,d=>S.mode==='launch'?launchStep(d):stepNode(d));
 function showTip(hit,x,y){
  const tooltip=$('tooltip');
  if(!hit){tooltip.hidden=true;return}
  const n=hit.node;
- tooltip.innerHTML=n?`${tag(n.phase)} <strong>${n.x}</strong> · ${n.bits} bit${n.bits===1?'':'s'} · ${n.k} X · ${n.v} V<br><span class="mono">${compress(n.word)||'Root'}</span>`:`Forbidden site · ${tuple(hit.gap)}`;
+ tooltip.innerHTML=S.mode==='launch'?launchTip(hit):n?`${tag(n.phase)} <strong>${n.x}</strong> · ${n.bits} bit${n.bits===1?'':'s'} · ${n.k} X · ${n.v} V<br><span class="mono">${compress(n.word)||'Root'}</span>`:`Forbidden site · ${tuple(hit.gap)}`;
  tooltip.hidden=false;tooltip.style.left=Math.max(2,Math.min(x+15,$('viewport').clientWidth-tooltip.offsetWidth-5))+'px';
  tooltip.style.top=Math.max(2,Math.min(y+13,$('viewport').clientHeight-tooltip.offsetHeight-5))+'px';
 }
@@ -314,7 +316,7 @@ function mixedPanel(){
  <button class="linkButton" data-act="example">Explore 3X − V = 4 ${ico('arrow')}</button><br><button class="linkButton" data-act="about">Why the shape changes ${ico('right')}</button></section>`;
 }
 function drawActive(){
- if(S.mode==='poly')poly.resize();
+ if(S.mode!=='conic')poly.resize();
  else if(C.space)cone.update(C);
  else drawConics($('plot'),C.mode==='grid'?C:{...C,mirror:C.reflectCut},(k,v)=>pickCell(k,v));
 }
@@ -341,15 +343,19 @@ function renderConic(){
  drawActive();
 }
 function render(reset=false){
- const isPoly=S.mode==='poly';
- seg('polyTab',isPoly);seg('conicTab',!isPoly);
- for(const id of ['scene','polyControls','polyOpts'])$(id).hidden=!isPoly;
- $('conicControls').hidden=isPoly;
- if(isPoly){
-  $('plot').setAttribute('hidden','');$('cone').hidden=true;$('conicOpts').hidden=true;renderPoly(reset);
+ const isLaunch=S.mode==='launch',isPoly=S.mode==='poly',isConic=S.mode==='conic';
+ seg('launchTab',isLaunch);seg('polyTab',isPoly);seg('conicTab',isConic);
+ $('scene').hidden=$('polyOpts').hidden=isConic;
+ $('polyControls').hidden=!isPoly;
+ $('oldAxis').hidden=$('axisNote').hidden=isLaunch;
+ $('launchControls').hidden=$('launchBar').hidden=!isLaunch;
+ if(!isLaunch)$('familyRow').hidden=true;
+ $('conicControls').hidden=!isConic;
+ if(!isConic){
+  $('plot').setAttribute('hidden','');$('cone').hidden=true;$('conicOpts').hidden=true;
+  if(isLaunch)renderLaunch(reset);else renderPoly(reset);
  }else{poly.pause();renderConic()}
 }
-
 
 function openPoly(n){
  S.mode='poly';S.tree=false;S.cumulative=true;S.blocks=false;S.layer=null;S.v=Math.max(S.v,n.v);S.gap=null;S.selected=n;S.section=sectionFor(n);S.spin=false;
@@ -385,6 +391,7 @@ document.addEventListener('click',e=>{
  if(d.go){S.mode=d.go;render();$('side').scrollTop=0;return}
  if(d.budget!==undefined)return chooseV(+d.budget);
  if(d.guide!==undefined)return guide(+d.guide);
+ if(S.mode==='launch'&&launchClick(b))return;
  if(d.adj){const [a,step]=d.adj.split(',');return setNumber($(a),+$(a).value+Number(step))}
  if(d.layer!==undefined)return highlight(d.layer);
  if(d.word!==undefined)return selectNode(ACV.get(d.word),S.cumulative&&S.v>4);
@@ -392,7 +399,7 @@ document.addEventListener('click',e=>{
  if(d.eps!==undefined){C.eps=+d.eps;return renderConic()}
  if(d.act){
   switch(d.act){
-    case 'about':return guide(S.mode==='poly'?0:1);
+    case 'about':return guide(S.mode==='conic'?1:0);
     case 'mass':return guide(2);
     case 'prev':return stepNode(-1);
     case 'next':return stepNode(1);
@@ -426,9 +433,9 @@ document.addEventListener('click',e=>{
  if(id==='reflect'){if(C.mode==='grid')C.mirror=!C.mirror;else C.reflectCut=!C.reflectCut;return renderConic()}
  if(id==='slicePrev'||id==='sliceNext')return chooseSection(S.section+(id==='slicePrev'?-1:1));
  if(id==='close')return $('guide').close();
- if(id==='info')return guide(S.mode==='poly'?0:1);
+ if(id==='info')return guide(S.mode==='conic'?1:0);
  if(id==='expand')return toggleFull();
- const cam=S.mode==='poly'?poly:cone;
+ const cam=S.mode==='conic'?cone:poly;
  if(id==='plus'||id==='minus')cam.zoom(id==='plus'?1.25:.8);
  if(id==='reset')cam.reset();
 });
@@ -441,6 +448,7 @@ document.addEventListener('input',e=>{
 });
 document.addEventListener('change',e=>{
  const el=e.target;
+ if(S.mode==='launch'&&launchChange(el))return;
  switch(el.id){
    case 'scope':S.scope=el.value;panelPoly();break;
    case 'layerSelect':highlight(el.value);break;
@@ -462,7 +470,15 @@ function guide(i){
 
 
 const guidePages=[
- `<h3>One V opens one coordinate</h3>
+ `<h3>Orthogonal launches</h3>
+ <p>The reduced path begins with V. Count the X moves after each V as <i>h</i><sub>1</sub>, <i>h</i><sub>2</sub>, … . The height is their sum. Each V writes one plus the preceding count on a new horizontal axis. Unused axes stay at zero. The first V writes 1 because the initial C loop is removed.</p>
+ <p>The small entrance segment distinguishes the root from the first vertical run. V₂ goes along the violet axis. V₃ goes along the perpendicular mint axis. A projected angle changes with the camera. The two axes in space stay perpendicular. Double-click and drag, or drag with two fingers, to orbit. Pinch to zoom. Shift-drag to pan.</p>
+ <p>For example, 1 → 5 → 3 → 13 → 17 → 11 → 45 has run lengths (1, 2, 0). Its horizontal address is (1, 2, 3) and its height is 3. Dashed lines link consecutive runs within the same diagonal. Crossed rings mark missing lattice sites inside a diagonal’s convex hull. Select one to see which multiple of 3 blocked it.</p>
+ <h3>Reading the sections</h3>
+ <p>At 4 V the two points of D₁ each start a new three-V section. At 5 V the six points of D₂ do the same, grouped by their ancestors 5 and 3. Select a family under the diagram to isolate the four-dimensional part at 5 or 3. Panels are translated and fitted independently for readability. Each uses local X height above its fixed root, with the full height in the inspector. Earlier endpoints appear once above the panels.</p>
+ <p>Choose 3ⁿ V to change the ceiling through 1, 3, 9, 27, 81 and 243. Each block of three times the length is a composition of three smaller blocks. Every V still permits a legal X run of any available length, including zero. In the complete 3 and 9 views, V₂–V₃ share a horizontal axis and V₄–V₉ share a second axis. Each launch is ranked by its parent within a band for that V number. The three consecutive blocks 1–3, 4–6 and 7–9 contain 26, 570 and 15,461 endpoints. The root adds one. Select a root at 9 to recover the individual directions for its last three V actions.</p>
+ <p>At 27 V and above, the display enumerates one complete final three-V section. Pick any earlier V and set its X count to change the root. Later prefix counts return to zero because their permitted lengths depend on the new root. Counts refer to that section only.</p>
+ <h3>Explorer · One V opens one coordinate</h3>
  <p>Start at the odd integer 1. Delete the loop C(1) = 1. Read words from left to right. V always sends <i>x</i> to 4<i>x</i> + 1. Each X means the one A or C move allowed by the current residue.</p>
  <table><thead><tr><th>Phase</th><th>Residue mod 3</th><th>Next X</th></tr></thead><tbody>
  <tr><td>${tag('A')}</td><td>−1</td><td>(2<i>x</i> − 1) / 3</td></tr>

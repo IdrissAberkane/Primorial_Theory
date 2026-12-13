@@ -185,8 +185,211 @@ function qa(){
    try{poly.reset();drain()}finally{Object.assign(ctx,saved);fg.fillText=drawText}
    return {lines,labels};
  }
+ function checkPowerData(){
+   // Every three-V section at a small ceiling is independently known.
+   for(let v=3;v<=9;v++){
+     const endpoints=ACV.rows[v-3].flatMap(root=>{
+       const s=powerSection.build(v,root.h);
+       assert.equal(s.root.x,root.x);
+       return s.rows[3].map(n=>n.x);
+     });
+     assert.deepEqual(endpoints,ACV.rows[v].map(n=>n.x),'Incomplete partition at V='+v);
+   }
+   for(const [v,counts,edited] of [[27,[1,4,14,51],25],[81,[1,7,17,49],14],[243,[1,6,14,39],22]]){
+     const base=powerSection.build(v),other=powerSection.setRun(base,0,1);
+     assert.equal(base.root.x,(4n**BigInt(v-2)-1n)/3n);
+     assert.deepEqual(base.rows.map(r=>r.length),counts);
+     assert.equal(other.rows[3].length,edited);
+     for(const s of [base,other]){
+       const words=new Set(s.nodes.map(n=>n.word));
+       assert.equal(s.root.v,v-3);
+       assert.equal(words.size,s.nodes.length);
+       for(const n of s.nodes){
+         assert(n.word.startsWith(s.root.word));
+         let x=1n;
+         for(const op of n.word){
+           if(op==='V')x=4n*x+1n;
+           else{
+             assert.equal(op,x%3n===1n?'C':'A');
+             const numerator=(op==='A'?2n:4n)*x-1n;
+             assert.equal(numerator%3n,0n);
+             x=numerator/3n;
+           }
+         }
+         assert.equal(n.x,x);
+         if(n.v<v)assert(words.has(n.word+'V'),'Missing V successor');
+         if(n!==s.root&&n.phase!=='B')assert(words.has(n.word+n.phase),'Truncated X run');
+       }
+     }
+   }
+   const revised=powerSection.setRun(powerSection.build(27,[1,1]),0,0);
+   assert(revised.h.every(k=>k===0),'Editing a prefix must clear later runs');
+   for(const args of [[2],[244],[3,[0]],[27,[2]],[27,[-1]],[27,[0.5]]])
+     assert.throws(()=>powerSection.build(...args),RangeError);
+ }
+ function checkLaunch(){
+   function click(selector){
+     const b=document.querySelector(selector);
+     assert(b&&!b.disabled,'Missing or disabled control '+selector);
+     b.click();drain();
+   }
+   function change(id,value){
+     const el=$(id);assert(el&&!el.disabled,'Missing or disabled control '+id);
+     el.value=String(value);el.fire('change');drain();
+   }
+   const cap=v=>click('[data-cap="'+v+'"]'),part=i=>click('[data-part="'+i+'"]');
+   function inspect(v,total){
+     assert.equal(S.mode,'launch');assert.equal(L.v,v);assert.equal(launchModel.v,v);
+     assert.equal(launchModel.nodes.length,total);
+     assert(launchModel.nodes.includes(L.selected),'Selected word left the visible section');
+     const screen=poly.getScreen(),labels=screen.filter(o=>o.value);
+     assert.equal(labels.length,total,'Wrong number of projected launch points');
+     assert(screen.every(o=>[o.x,o.y,o.r].every(Number.isFinite)&&o.r>0),'Invalid launch projection');
+     assert(labels.some(o=>o.value===String(L.selected.x)));
+     for(const id of ['caption','legend','side','lower'])fresh($(id).innerHTML,id+' at V='+v);
+   }
+   function checkAddresses(v){
+     const seen=new Set();
+     for(const n of launchModel.nodes){
+       const a=launchAddress(n,v),runs=n.word.split('V');
+       // Read the word directly. Each V slot encodes one plus the preceding X run.
+       const expected=Array.from({length:v},(_,i)=>i<runs.length-1?1+runs[i].length:0);
+       assert.deepEqual(a,[...expected,n.k]);
+       seen.add(a.join(','));
+     }
+     assert.equal(seen.size,launchModel.nodes.length,'Duplicate perpendicular coordinates');
+     for(const p of launchModel.panels){
+       const positions=new Set();
+       for(const n of p.nodes){
+         const xyz=p.xyz.get(n);
+         assert.equal(xyz[1],n.k-p.root.k,'Local vertical axis must count X steps');
+         positions.add(xyz.join(','));
+         if(n===p.root)continue;
+         const from=p.xyz.get(n.parent),changed=xyz.map((q,i)=>q!==from[i]);
+         const depthAxis=launchModel.grouped?n.v>3:n.v-p.root.v===3;
+         const axis=n.word.endsWith('V')?(depthAxis?2:0):1;
+         assert.deepEqual(changed,[0,1,2].map(i=>axis===i),'Wrong launch direction for '+n.word);
+       }
+       assert.equal(positions.size,p.nodes.length,'Overlapping 3D coordinates in one section');
+       for(const {stopped} of p.holes)
+         assert(stopped&&stopped.x%3n===0n&&stopped.done<stopped.asked,'Missing failed X step in hull gap');
+     }
+   }
+   inspect(3,27);assert(!L.power);assert.equal(L.selected.x,25n);
+   assert.equal(launchModel.holes.length,6);
+   const dots=()=>poly.getScreen().filter(o=>o.value).map(o=>[o.x,o.y]);
+   const home=dots(),f=$('front');
+   for(const extra of [{button:2,buttons:2},{button:0,buttons:1,detail:2}]){
+     const start={clientX:32,clientY:100,pointerId:1,pointerType:'mouse',...extra};
+     const end={...start,clientX:89,clientY:133};
+     f.fire('pointerdown',start);f.fire('pointermove',{...end,button:-1});drain();
+     f.fire('pointerup',{...end,buttons:0});drain();
+     assert.notDeepEqual(dots(),home,'Drag failed to orbit the three-V model');
+     assert.equal(L.selected.x,25n);
+     click('#reset');assert.deepEqual(dots(),home);
+   }
+   $('spin').click();tick();tick();tick();assert.notDeepEqual(dots(),home);
+   $('spin').click();drain();click('#reset');
+   for(const id of ['hull','gaps','labels','bridges']){
+     const count=poly.getScreen().length;
+     click('#'+id);inspect(3,27);
+     if(id==='gaps')assert.equal(Math.abs(poly.getScreen().length-count),6);
+     click('#'+id);assert.equal(poly.getScreen().length,count);
+   }
+   for(const x of [3n,25n]){
+     pointer(poly.getScreen().find(o=>o.value===String(x)));
+     assert.equal(L.selected.x,x);
+   }
+   for(const g of poly.getScreen().filter(o=>o.gap)){
+     pointer(g);assert.equal(L.gap,g.gap);
+     assert(fresh($('side').innerHTML,'Gap inspector').includes('>'+g.gap.stopped.x+'</div>'));
+     click('[data-la="dismiss"]');assert.equal(L.gap,null);
+   }
+   for(const mod of [9,27,81,3]){
+     change('launchMod',mod);assert.equal(L.mod,mod);inspect(3,27);
+   }
+   click('[data-row="1"]');assert.equal(L.layer,1);inspect(3,27);
+   assert.equal(L.selected.v,1);
+   change('layerSelect',3);assert.equal(L.selected.v,3);
+   click('[data-row="all"]');assert.equal(L.layer,null);
+   const totals=[1,3,9,27,68,198],sizes=[[1],[2],[6],[18],[8,33],[23,22,10,10,26,39]];
+   for(let v=0;v<=5;v++){
+     cap(v);inspect(v,totals[v]);checkAddresses(v);
+     assert.equal(L.part,-1);
+     assert.deepEqual(launchModel.nodes.map(n=>n.word),ACV.capped(v).map(n=>n.word));
+     assert.deepEqual(launchModel.panels.map(p=>p.top.length),sizes[v]);
+     assert.deepEqual(launchModel.top.map(n=>n.x).sort(),ACV.rows[v].map(n=>n.x).sort());
+     if(v>=4){
+       for(const [i,p] of launchModel.panels.entries()){
+         part(i);inspect(v,p.nodes.length);assert.equal(L.part,i);
+         assert.deepEqual(launchModel.nodes.map(n=>n.word),p.nodes.map(n=>n.word));
+         assert.equal(launchModel.top.length,sizes[v][i]);
+       }
+       part(-1);inspect(v,totals[v]);
+     }
+     if(v===5){
+       for(const [family,count] of [[0,23],[1,107],[-1,130]]){
+         click('[data-family="'+family+'"]');
+         assert.equal(L.family,family);
+         assert.equal(launchModel.top.length,count);
+         const roots=family<0?ACV.rows[1]:[ACV.rows[1][family]];
+         const expected=ACV.rows[5].filter(n=>{
+           let a=n;while(a.v>1)a=a.parent;
+           return roots.includes(a);
+         });
+         assert.deepEqual(launchModel.top.map(n=>n.word),expected.map(n=>n.word));
+       }
+       inspect(5,198);
+     }
+   }
+   size(370,335);inspect(5,198);size(900,480);
+   click('#powers');assert(L.power);
+   for(const [v,total] of [[1,3],[3,27],[9,16058],[27,70],[81,74],[243,60]]){
+     cap(v);inspect(v,total);checkAddresses(v);
+     if(v===9){
+       for(const [band,population] of [[1,26],[2,570],[3,15461],[0,16058]]){
+         click('[data-band="'+band+'"]');
+         assert.equal(launchModel.nodes.filter(n=>!launchDraw.muted(L,n)).length,population);
+         assert(!launchDraw.muted(L,L.selected));
+       }
+       const options=$('partChoice').children;
+       assert.equal(options.length,400);
+       assert.deepEqual(options.map(x=>+x.value),Array.from({length:400},(_,i)=>i-1));
+       for(let i=0;i<399;i++){
+         change('partChoice',i);
+         const s=powerSection.build(9,ACV.rows[6][i].h);
+         inspect(9,s.nodes.length);checkAddresses(9);
+         assert.equal(launchModel.panels[0].root.x,s.root.x);
+         assert.deepEqual(launchModel.nodes.map(n=>n.word),s.nodes.map(n=>n.word));
+         assert.deepEqual(launchModel.top.map(n=>n.x),s.rows[3].map(n=>n.x));
+       }
+       change('partChoice',-1);inspect(9,total);assert(launchModel.grouped);
+     }
+     if(v>9){
+       assert.equal(launchModel.section.root.v,v-3);
+       assert(launchModel.top.every(n=>n.v===v));
+       change('prefixRun',1);
+       const s=powerSection.build(v,[1]);
+       inspect(v,s.nodes.length);assert.equal(launchModel.section.root.x,s.root.x);
+       click('[data-la="forward"]');assert.equal(L.cursor,1);
+       change('prefixAt',v-4);assert.equal(L.cursor,v-4);
+       click('[data-la="back"]');assert.equal(L.cursor,v-5);
+       click('[data-la="clear"]');inspect(v,total);
+       assert(launchModel.section.h.every(k=>k===0));
+     }
+   }
+   click('#linear');assert(!L.power);cap(3);inspect(3,27);
+   pointer(poly.getScreen().find(o=>o.value==='25'));assert.equal(L.selected.x,25n);
+   click('[data-la="bits"]');polyChecks();
+   assert(S.mode==='poly'&&S.binary&&model.diagonal&&S.v===3&&S.selected===L.selected);
+   const y=value=>poly.getScreen().find(o=>o.value===value).y;
+   assert.equal(y('17'),y('25'),'Binary height split two five-bit words');
+   click('#axis');click('#launchTab');inspect(3,27);
+   click('#polyTab');polyChecks();click('#launchTab');inspect(3,27);click('#polyTab');
+   console.log('Validated perpendicular launches, section partitions and powers through 243 V');
+ }
  function checkCumulative(){
-   assert(S.cumulative&&model.cumulative&&!S.tree&&!S.blocks&&model.diagonal&&!S.binary,'Diagonals should be the initial view');
+   assert(S.cumulative&&model.cumulative&&!S.tree&&!S.blocks&&model.diagonal&&!S.binary,'Diagonals should open first on the polytope tab');
    assert.equal($('cumulative').getAttribute('aria-pressed'),'true');
    checkDiagonalCamera();
    checkProjection(false);
@@ -454,6 +657,8 @@ function qa(){
    S.gap=null;S.v=3;S.section=0;previousKey='';selectNode(listByX.get('25'));drain();
  }
  render(true);drain();
+ checkPowerData();
+ checkLaunch();
  assert.equal(S.selected.x,25n);assert.equal(S.v,3);polyChecks();
  checkCumulative();
  assert.deepEqual([model.nodes.length,model.hull.faces.length,model.hull.edges.length,model.hull.holes.length],[18,8,9,6]);
