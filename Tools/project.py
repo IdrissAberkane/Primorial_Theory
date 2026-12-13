@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',30),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32),('CH15',32),('CH16',32),('CH17',32)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',30),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32),('CH15',32),('CH16',32),('CH17',32),('CH18',32)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -285,7 +285,15 @@ def main():
                        'Tools/ch17_tensor.py','Tools/ch17_transport.py',
                        'Tools/ch17_gram.py','Tools/ch17_cube.py',
                        'Tools/ch17_mirror.py','Tools/ch17_spiral.py',
-                       'Tools/ch17_pascal.py','Tools/ch17_placement.py'):
+                       'Tools/ch17_pascal.py','Tools/ch17_placement.py',
+                       'Certificates/ch18_masks.py','Certificates/ch18_endpoints.py',
+                       'Certificates/ch18_birth.py','Certificates/ch18_zero.py',
+                       'Certificates/ch18_tuples.py','Certificates/ch18_waves.py',
+                       'Certificates/ch18_digits.py','Certificates/ch18_phase.py',
+                       'Tools/ch18_masks.py','Tools/ch18_endpoints.py',
+                       'Tools/ch18_birth.py','Tools/ch18_zero.py',
+                       'Tools/ch18_tuples.py','Tools/ch18_waves.py',
+                       'Tools/ch18_digits.py','Tools/ch18_phase.py'):
             subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
 if __name__=='__main__':
     main()

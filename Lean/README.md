@@ -373,3 +373,18 @@ The full counting, Fourier, optimization, divisor and recursive arguments are in
 | [JointPlacement](Checked/JointPlacement.lean) | 15 | Squared norms, incompatible phases, counting and the rail bound. | [Report](JointPlacement.md) |
 
 The written arguments establish the general results. The [finite checks](../Sessions/018.md) exercise a separate set of cases. Formal coverage is partial.
+
+## Chapter 18 · Integrated CCT and arithmetic volume rigidity
+
+[Chapter 18](../Chapters/CH18.md) adds eight units and 109 checked components. [Session 019](../Sessions/019.md) separates these components from the written arguments and the independent computations.
+
+| Unit | Theorems | Checked components | Record |
+|---|---:|---|---|
+| [MaskPrice](Checked/MaskPrice.lean) | 17 | Signed variation, prices and binary mask recurrences | [Report](MaskPrice.md) |
+| [CutPrimitive](Checked/CutPrimitive.lean) | 12 | Staircase errors, cut differences and endpoint tests | [Report](CutPrimitive.md) |
+| [BirthSpin](Checked/BirthSpin.lean) | 17 | Entrance ticks, signed averages and the elementary floor sieve | [Report](BirthSpin.md) |
+| [ZeroSector](Checked/ZeroSector.lean) | 15 | Two-clock separation, deletion margins and scaled identities | [Report](ZeroSector.md) |
+| [TupleVolume](Checked/TupleVolume.lean) | 14 | Distinct draws, tuple costs and balance | [Report](TupleVolume.md) |
+| [WaveVolume](Checked/WaveVolume.lean) | 11 | Differences, box powers and angular examples | [Report](WaveVolume.md) |
+| [DigitVolume](Checked/DigitVolume.lean) | 11 | Tick counts, zero faces and digit phases | [Report](DigitVolume.md) |
+| [PhaseRigidity](Checked/PhaseRigidity.lean) | 12 | Shifted scores, active tests and extremizers | [Report](PhaseRigidity.md) |

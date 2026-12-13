@@ -12875,5 +12875,908 @@
     ],
     "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR008",
     "supersedes": null
+  },
+  {
+    "id": "CH18.LEM001",
+    "title": "The exact cost of a circular test",
+    "hypotheses": "Finite signed measure of total mass zero. Circular variation includes the actual values at jumps.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.05",
+      "ARC.S08.04",
+      "GEN.P31"
+    ],
+    "uses": [
+      "CH05.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH18-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MaskPrice.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_masks.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.THM001",
+    "title": "Weighted integration with the grid bias kept signed",
+    "hypotheses": "Finite real weights on relative odd cells, either square convention. Grid comparison uses signed column totals.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.05",
+      "GEN.P01",
+      "ISO.R38",
+      "DIA.L35"
+    ],
+    "uses": [
+      "CH18.LEM001",
+      "CH14.PROP002",
+      "CH05.THM002",
+      "CH16.PROP001",
+      "CH17.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH18-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MaskPrice.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_masks.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.PROP001",
+    "title": "Filling holes at the exact cost of row information",
+    "hypotheses": "Binary mask on whole ambient rows with unit cell bounds and nonnegative real band charges.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S08.05",
+      "GEN.P05"
+    ],
+    "uses": [
+      "CH14.PROP003",
+      "CH18.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH18-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MaskPrice.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_masks.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.COR001",
+    "title": "A geometric criterion and a row witness",
+    "hypotheses": "Sequences of binary masks. All bands in every ambient row obey the same row-dependent upper bound.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S08.05",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH18.PROP001",
+      "CH18.LEM001",
+      "CH05.COR002",
+      "CH05.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH18-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MaskPrice.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_masks.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.LEM002",
+    "title": "From a staircase to one common primitive",
+    "hypotheses": "Circle test of bounded variation on an odd grid, including isolated endpoint values.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.07",
+      "ARC.S08.06",
+      "GEN.P31"
+    ],
+    "uses": [
+      "CH18.LEM001",
+      "CH14.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH18-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CutPrimitive.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_endpoints.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.THM002",
+    "title": "Bidirectional arithmetic volume rigidity",
+    "hypotheses": "Finitely supported signed weights and an arbitrary split of the integer differences inside the relative domain.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.04",
+      "ARC.S08.05",
+      "ARC.S08.06",
+      "ARC.S09.05",
+      "DIA.L38"
+    ],
+    "uses": [
+      "CH18.LEM002",
+      "CH18.THM001",
+      "CH14.THM001",
+      "CH05.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH18-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CutPrimitive.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_endpoints.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.PROP002",
+    "title": "Product saving on rectangles and a test at two integers",
+    "hypotheses": "Common consecutive band allowed throughout a rectangle. The product rate assumes a positive proportion of the prime horizon.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.05",
+      "ARC.S08.05",
+      "ARC.S08.06"
+    ],
+    "uses": [
+      "CH18.THM002",
+      "CH05.PROP001",
+      "CH05.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH18-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CutPrimitive.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_endpoints.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.COR002",
+    "title": "A quantitative condition on a ragged edge",
+    "hypotheses": "Binary region in a doubling window and a signed expansion of each cut into consecutive prime bands.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.07",
+      "ARC.S08.05",
+      "GEN.P31"
+    ],
+    "uses": [
+      "CH18.THM002",
+      "CH18.LEM002",
+      "CH05.PROP001",
+      "CH05.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH18-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CutPrimitive.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_endpoints.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.LEM003",
+    "title": "An exact primitive for both square conventions",
+    "hypotheses": "Full moving window of odd primes with one fixed cutoff convention.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.06",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH14.LEM001",
+      "CH18.LEM001",
+      "CH18.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH18-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BirthSpin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_birth.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.THM003",
+    "title": "A single signed profile for every test of bounded variation",
+    "hypotheses": "Same window, any bounded variation test, positive length at most the initial integer.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.05",
+      "ARC.S08.04",
+      "ARC.S08.06"
+    ],
+    "uses": [
+      "CH18.LEM002",
+      "CH18.THM002",
+      "CH05.PROP001",
+      "CH05.THM002",
+      "CH14.COR002"
+    ],
+    "figures": [
+      "Figures/Original/CH18-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BirthSpin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_birth.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.PROP003",
+    "title": "Enough primes enter in a doubling window",
+    "hypotheses": "Doubling window at either square convention, with the size parameter tending to infinity.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.04",
+      "ARC.S07.05"
+    ],
+    "uses": [
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH18-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BirthSpin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_birth.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.COR003",
+    "title": "Positive mean spin and the limiting signed law",
+    "hypotheses": "Full doubling window, normalized by cell count. Equation (24) also invokes the classical prime number theorem.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.08",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH18.LEM003",
+      "CH18.THM003",
+      "CH18.PROP003",
+      "CH05.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH18-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BirthSpin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_birth.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.LEM004",
+    "title": "The loss incurred by a sector of positive length",
+    "hypotheses": "Complete moving window, N at least 26, largest active prime exceeding 15. The rate is for large N.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R38",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH14.LEM002",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH18-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ZeroSector.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_zero.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.THM004",
+    "title": "Exact sector discrepancy of a long moving window",
+    "hypotheses": "All relative odd cells, length at most N and at least the threshold in (27), or the finite test (28).",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.04",
+      "ARC.S08.05",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH18.LEM004",
+      "CH18.THM003",
+      "CH18.LEM002",
+      "CH05.PROP001",
+      "CH05.THM002",
+      "CH05.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH18-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ZeroSector.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_zero.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.PROP004",
+    "title": "A finite certificate and stability under deletions",
+    "hypotheses": "Finite test (28) and fewer than half the margin in arbitrary deletions. The retained set is nonempty.",
+    "status": "proved",
+    "sources": [
+      "ISO.R39",
+      "GEN.P05",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH18.THM004",
+      "CH18.LEM004",
+      "CH05.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH18-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ZeroSector.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_zero.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.COR004",
+    "title": "Two different angular scales in the same volume",
+    "hypotheses": "Full doubling window for the two expansions. Small deletions apply only to the zero identity.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.08",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH18.THM004",
+      "CH18.PROP004",
+      "CH18.COR003",
+      "CH18.THM003",
+      "CH14.COR002"
+    ],
+    "figures": [
+      "Figures/Original/CH18-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ZeroSector.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_zero.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.LEM005",
+    "title": "Removing the repeated prime coordinates",
+    "hypotheses": "Ordered distinct draws on one finite set, bounded factors and a common bound on singleton sums.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.11",
+      "ARC.S09.06",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH05.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH18-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TupleVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_tuples.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.THM005",
+    "title": "Two boundaries for a volume of prime tuples",
+    "hypotheses": "Disjoint lists of complete ordered distinct tuples from consecutive bands at each integer. Bounded normalized product tests.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.05",
+      "ARC.S08.04",
+      "ARC.S08.05",
+      "GEN.P01",
+      "ISO.R37",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH18.LEM005",
+      "CH05.THM002",
+      "CH05.LEM001",
+      "CH01.LEM001",
+      "CH01.PROP001",
+      "CH14.LEM002",
+      "CH18.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH18-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TupleVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_tuples.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.PROP005",
+    "title": "How many centred factors can cooperate?",
+    "hypotheses": "Fully centred factors in the complete tuple model, with the normalized singleton charge small uniformly.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.11",
+      "ARC.S07.05",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH18.LEM005",
+      "CH18.THM005",
+      "CH05.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH18-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TupleVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_tuples.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.COR005",
+    "title": "Preserving both marginals while forcing agreement",
+    "hypotheses": "Ordered pairs within the two sorted halves of an even initial prime band.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.05",
+      "ARC.S09.06",
+      "GEN.P05",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH18.LEM005",
+      "CH05.COR002",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH18-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TupleVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_tuples.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.LEM006",
+    "title": "Variation of the inverse difference on a band",
+    "hypotheses": "Finite integer weight on a common prime band with the square cutoff respected. Nonzero integral frequency.",
+    "status": "proved",
+    "sources": [
+      "GEN.P31",
+      "ARC.S03.07",
+      "ARC.S09.02"
+    ],
+    "uses": [
+      "CH14.LEM006"
+    ],
+    "figures": [
+      "Figures/Original/CH18-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WaveVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_waves.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.THM006",
+    "title": "Multiplication of the wave savings",
+    "hypotheses": "Same band between consecutive whole turns, any positive difference order.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.05",
+      "ARC.S08.06",
+      "GEN.P31"
+    ],
+    "uses": [
+      "CH18.LEM006",
+      "CH05.THM002",
+      "CH05.COR002"
+    ],
+    "figures": [
+      "Figures/Original/CH18-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WaveVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_waves.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.PROP006",
+    "title": "A binomial boundary for repeated boxes",
+    "hypotheses": "Independent equal boxes at a fixed allowed starting row with address multiplicities retained.",
+    "status": "proved",
+    "sources": [
+      "GEN.P31",
+      "ISO.R30",
+      "ARC.S03.07"
+    ],
+    "uses": [
+      "CH18.THM006",
+      "CH01.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH18-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WaveVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_waves.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.COR006",
+    "title": "Exponential approach to the mixture of prime clocks",
+    "hypotheses": "Uniform prime from the common band, independent box addresses. Sector supremum against the mixed grids.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "ISO.R37",
+      "ISO.R38",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH18.PROP006",
+      "CH01.LEM003",
+      "CH14.LEM002",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH18-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WaveVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_waves.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.LEM007",
+    "title": "The exact box error on a digit clock",
+    "hypotheses": "An odd prime, any positive digit depth, ordinary nonwrapping half-open boxes on one consecutive integer run.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R38",
+      "ARC.S03.07"
+    ],
+    "uses": [
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH18-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DigitVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_digits.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.THM007",
+    "title": "A simultaneous extremum on the zero faces",
+    "hypotheses": "Finite equal-weight cells, fixed digit depth. Horizontal part requires the exponent gap and both polynomial cutoff inequalities of (52).",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.05",
+      "ARC.S08.04",
+      "ARC.S08.05",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH18.LEM007",
+      "CH05.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH18-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DigitVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_digits.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.PROP007",
+    "title": "Sharp run maximum for a digit character",
+    "hypotheses": "Nonzero integral digit frequency, arbitrary starting position and length. Inactive clocks are constant.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P31",
+      "ISO.R30",
+      "ARC.S03.07"
+    ],
+    "uses": [
+      "CH18.THM007"
+    ],
+    "figures": [
+      "Figures/Original/CH18-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DigitVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_digits.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.COR007",
+    "title": "Two length scales under a moving cutoff",
+    "hypotheses": "Complete rows under a power cutoff strictly below the critical exponent, fixed digit depth and fixed frequency.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.05",
+      "ARC.S08.05",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH18.THM007",
+      "CH18.PROP007",
+      "CH05.PROP001",
+      "CH14.COR002"
+    ],
+    "figures": [
+      "Figures/Original/CH18-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DigitVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_digits.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.LEM008",
+    "title": "A finite list for all angular sectors",
+    "hypotheses": "Finite full rows with a single distribution of shifts per prime shared across all observations.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.05",
+      "ARC.S08.04",
+      "ARC.S08.05",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH05.LEM001",
+      "CH05.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH18-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_phase.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.THM008",
+    "title": "Sharp bidirectional rigidity with a shared phase in each column",
+    "hypotheses": "Linear score and feasible expected row constraints on the product of column simplices.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.04",
+      "ARC.S08.05",
+      "ARC.S09.02",
+      "GEN.P31"
+    ],
+    "uses": [
+      "CH18.LEM008"
+    ],
+    "figures": [
+      "Figures/Original/CH18-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_phase.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.PROP008",
+    "title": "The least pointwise constant forced by a volume score",
+    "hypotheses": "Positive row scales and a required signed score. Infeasibility from columns alone is treated separately.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S08.05",
+      "ARC.S08.08"
+    ],
+    "uses": [
+      "CH18.THM008",
+      "CH05.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH18-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_phase.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH18.COR008",
+    "title": "An unmeasured row improves both bounds",
+    "hypotheses": "Three actual ambient rows, two odd primes, measured spin on three cells, specified common cap.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S08.05",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH14.LEM001",
+      "CH18.LEM008",
+      "CH18.THM008",
+      "CH18.PROP008"
+    ],
+    "figures": [
+      "Figures/Original/CH18-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch18_phase.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR008",
+    "supersedes": null
   }
 ]

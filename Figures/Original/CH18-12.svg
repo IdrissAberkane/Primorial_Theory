@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt18-12-title pt18-12-desc">
+<title id="pt18-12-title">What repeated averaging removes</title>
+<desc id="pt18-12-desc">The address counts at step four peak at 1469 for the integer 193. Across seven steps the error against the grid mixture drops below one millionth, while the error against length stays near 0.128.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 18      ·      FIG. 18.12</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">What repeated averaging removes</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Start at 169. Each step adds a uniform integer from 0 to 12. The four clocks are 5, 7, 11 and 13.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="42" y="170" font-size="19" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Step 4   /   address counts</text>
+<text x="539" y="170" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Sector discrepancy  ·  logarithmic scale</text>
+<line x1="504" y1="159" x2="504" y2="473" stroke="#CCD9DB" stroke-width="1"/>
+<text x="85" y="434.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0</text>
+<line x1="93" y1="430.0" x2="479" y2="430.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="85" y="361.5" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">500</text>
+<line x1="93" y1="357.5" x2="479" y2="357.5" stroke="#CCD9DB" stroke-width="1"/>
+<text x="85" y="289.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1000</text>
+<line x1="93" y1="285.0" x2="479" y2="285.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="85" y="216.50000000000003" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1500</text>
+<line x1="93" y1="212.50000000000003" x2="479" y2="212.50000000000003" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="95.9" y="429.855" width="6.2" height="0.145" rx="1" fill="#006E66"/>
+<text x="99.0" y="453" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">169</text>
+<rect x="103.7" y="429.42" width="6.2" height="0.58" rx="1" fill="#006E66"/>
+<rect x="111.5" y="428.55" width="6.2" height="1.45" rx="1" fill="#006E66"/>
+<rect x="119.3" y="427.1" width="6.2" height="2.9" rx="1" fill="#006E66"/>
+<rect x="127.1" y="424.925" width="6.2" height="5.075" rx="1" fill="#006E66"/>
+<rect x="134.9" y="421.88" width="6.2" height="8.12" rx="1" fill="#006E66"/>
+<rect x="142.7" y="417.82" width="6.2" height="12.18" rx="1" fill="#006E66"/>
+<rect x="150.5" y="412.6" width="6.2" height="17.4" rx="1" fill="#006E66"/>
+<rect x="158.3" y="406.075" width="6.2" height="23.925" rx="1" fill="#006E66"/>
+<rect x="166.1" y="398.1" width="6.2" height="31.9" rx="1" fill="#006E66"/>
+<rect x="173.9" y="388.53" width="6.2" height="41.47" rx="1" fill="#006E66"/>
+<rect x="181.7" y="377.22" width="6.2" height="52.78" rx="1" fill="#006E66"/>
+<rect x="189.5" y="364.025" width="6.2" height="65.975" rx="1" fill="#006E66"/>
+<text x="192.6" y="453" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">181</text>
+<rect x="197.3" y="349.38" width="6.2" height="80.62" rx="1" fill="#006E66"/>
+<rect x="205.1" y="333.72" width="6.2" height="96.28" rx="1" fill="#006E66"/>
+<rect x="212.9" y="317.48" width="6.2" height="112.52" rx="1" fill="#006E66"/>
+<rect x="220.7" y="301.095" width="6.2" height="128.905" rx="1" fill="#006E66"/>
+<rect x="228.5" y="285.0" width="6.2" height="145.0" rx="1" fill="#006E66"/>
+<rect x="236.3" y="269.63" width="6.2" height="160.37" rx="1" fill="#006E66"/>
+<rect x="244.1" y="255.42" width="6.2" height="174.58" rx="1" fill="#006E66"/>
+<rect x="251.9" y="242.805" width="6.2" height="187.195" rx="1" fill="#006E66"/>
+<rect x="259.7" y="232.22" width="6.2" height="197.78" rx="1" fill="#006E66"/>
+<rect x="267.5" y="224.1" width="6.2" height="205.9" rx="1" fill="#006E66"/>
+<rect x="275.3" y="218.88" width="6.2" height="211.12" rx="1" fill="#006E66"/>
+<rect x="283.1" y="216.995" width="6.2" height="213.005" rx="1" fill="#A74024"/>
+<text x="286.2" y="453" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">193</text>
+<rect x="290.9" y="218.88" width="6.2" height="211.12" rx="1" fill="#006E66"/>
+<rect x="298.7" y="224.1" width="6.2" height="205.9" rx="1" fill="#006E66"/>
+<rect x="306.5" y="232.22" width="6.2" height="197.78" rx="1" fill="#006E66"/>
+<rect x="314.3" y="242.805" width="6.2" height="187.195" rx="1" fill="#006E66"/>
+<rect x="322.1" y="255.42" width="6.2" height="174.58" rx="1" fill="#006E66"/>
+<rect x="329.9" y="269.63" width="6.2" height="160.37" rx="1" fill="#006E66"/>
+<rect x="337.7" y="285.0" width="6.2" height="145.0" rx="1" fill="#006E66"/>
+<rect x="345.5" y="301.095" width="6.2" height="128.905" rx="1" fill="#006E66"/>
+<rect x="353.3" y="317.48" width="6.2" height="112.52" rx="1" fill="#006E66"/>
+<rect x="361.1" y="333.72" width="6.2" height="96.28" rx="1" fill="#006E66"/>
+<rect x="368.9" y="349.38" width="6.2" height="80.62" rx="1" fill="#006E66"/>
+<rect x="376.7" y="364.025" width="6.2" height="65.975" rx="1" fill="#006E66"/>
+<text x="379.8" y="453" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">205</text>
+<rect x="384.5" y="377.22" width="6.2" height="52.78" rx="1" fill="#006E66"/>
+<rect x="392.3" y="388.53" width="6.2" height="41.47" rx="1" fill="#006E66"/>
+<rect x="400.1" y="398.1" width="6.2" height="31.9" rx="1" fill="#006E66"/>
+<rect x="407.9" y="406.075" width="6.2" height="23.925" rx="1" fill="#006E66"/>
+<rect x="415.7" y="412.6" width="6.2" height="17.4" rx="1" fill="#006E66"/>
+<rect x="423.5" y="417.82" width="6.2" height="12.18" rx="1" fill="#006E66"/>
+<rect x="431.3" y="421.88" width="6.2" height="8.12" rx="1" fill="#006E66"/>
+<rect x="439.1" y="424.925" width="6.2" height="5.075" rx="1" fill="#006E66"/>
+<rect x="446.9" y="427.1" width="6.2" height="2.9" rx="1" fill="#006E66"/>
+<rect x="454.7" y="428.55" width="6.2" height="1.45" rx="1" fill="#006E66"/>
+<rect x="462.5" y="429.42" width="6.2" height="0.58" rx="1" fill="#006E66"/>
+<rect x="470.3" y="429.855" width="6.2" height="0.145" rx="1" fill="#006E66"/>
+<text x="473.4" y="453" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">217</text>
+<text x="286" y="479" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Integer reached</text>
+<text x="286" y="201" font-size="15" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1,469</text>
+<circle cx="543" cy="201" r="5" fill="#A74024"/>
+<text x="556" y="206" font-size="15" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">Continuous length</text>
+<circle cx="752" cy="201" r="5" fill="#006E66"/>
+<text x="765" y="206" font-size="15" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">Clock mixture</text>
+<text x="590" y="241" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.1</text>
+<line x1="602" y1="236" x2="961" y2="236" stroke="#CCD9DB" stroke-width="1"/>
+<text x="590" y="305" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.001</text>
+<line x1="602" y1="300" x2="961" y2="300" stroke="#CCD9DB" stroke-width="1"/>
+<text x="590" y="369" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1e−5</text>
+<line x1="602" y1="364" x2="961" y2="364" stroke="#CCD9DB" stroke-width="1"/>
+<text x="590" y="433" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1e−7</text>
+<line x1="602" y1="428" x2="961" y2="428" stroke="#CCD9DB" stroke-width="1"/>
+<circle cx="610" cy="234.011" r="5" fill="#A74024"/>
+<text x="610" y="453" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="610" y1="234.011" x2="667" y2="232.654" stroke="#A74024" stroke-width="2.5"/>
+<circle cx="667" cy="232.654" r="5" fill="#A74024"/>
+<text x="667" y="453" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="667" y1="232.654" x2="724" y2="232.63" stroke="#A74024" stroke-width="2.5"/>
+<circle cx="724" cy="232.63" r="5" fill="#A74024"/>
+<text x="724" y="453" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="724" y1="232.63" x2="781" y2="232.609" stroke="#A74024" stroke-width="2.5"/>
+<circle cx="781" cy="232.609" r="5" fill="#A74024"/>
+<text x="781" y="453" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="781" y1="232.609" x2="838" y2="232.605" stroke="#A74024" stroke-width="2.5"/>
+<circle cx="838" cy="232.605" r="5" fill="#A74024"/>
+<text x="838" y="453" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="838" y1="232.605" x2="895" y2="232.605" stroke="#A74024" stroke-width="2.5"/>
+<circle cx="895" cy="232.605" r="5" fill="#A74024"/>
+<text x="895" y="453" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<line x1="895" y1="232.605" x2="952" y2="232.605" stroke="#A74024" stroke-width="2.5"/>
+<circle cx="952" cy="232.605" r="5" fill="#A74024"/>
+<text x="952" y="453" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">7</text>
+<circle cx="610" cy="252.909" r="5" fill="#006E66"/>
+<line x1="610" y1="252.909" x2="667" y2="276.528" stroke="#006E66" stroke-width="2.5"/>
+<circle cx="667" cy="276.528" r="5" fill="#006E66"/>
+<line x1="667" y1="276.528" x2="724" y2="301.802" stroke="#006E66" stroke-width="2.5"/>
+<circle cx="724" cy="301.802" r="5" fill="#006E66"/>
+<line x1="724" y1="301.802" x2="781" y2="329.023" stroke="#006E66" stroke-width="2.5"/>
+<circle cx="781" cy="329.023" r="5" fill="#006E66"/>
+<line x1="781" y1="329.023" x2="838" y2="357.072" stroke="#006E66" stroke-width="2.5"/>
+<circle cx="838" cy="357.072" r="5" fill="#006E66"/>
+<line x1="838" y1="357.072" x2="895" y2="390.335" stroke="#006E66" stroke-width="2.5"/>
+<circle cx="895" cy="390.335" r="5" fill="#006E66"/>
+<line x1="895" y1="390.335" x2="952" y2="419.258" stroke="#006E66" stroke-width="2.5"/>
+<circle cx="952" cy="419.258" r="5" fill="#006E66"/>
+<text x="780" y="479" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Number of steps</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The clocks share the zero tick. Its mass in the grid mixture is 639/5005, about 0.128.</text>
+</g>
+</svg>

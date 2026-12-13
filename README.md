@@ -50,6 +50,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 17 · The multiscale boundary tensor](Chapters/CH17.md) computes the discrepancy of superposed rails from their signed boundaries. For $M$ freely placed progressions of invertible steps and $N$ total votes, one placement gives $E_Q\le Q\sqrt M/(4N)$ along any chain of quotients. [Session 018](Sessions/018.md) also records exact Pascal–Muhammad layers and the cost of incompatible observations.
 
+[Chapter 18 · The integrated CCT and arithmetic volume rigidity](Chapters/CH18.md) applies the CCT at the two ends of a volume. In doubling windows the mean spin is eventually positive and has order $N^{-1/2}$. The largest angular sector discrepancy equals the fraction of cells at zero for sufficiently long windows. [Session 019](Sessions/019.md) also records the tensor tests, their geometric hypotheses and the inverse bound for prescribed row constraints.
+
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
 | Book | Subject | Chapter files |

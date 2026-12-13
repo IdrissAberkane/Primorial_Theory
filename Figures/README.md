@@ -390,3 +390,26 @@ The [shared layout](../Tools/ch17_plate.py) checks numerical coordinates. Each g
 | [17.14](Original/CH17-14.svg) | [Part G](../Tools/ch17_pascal.py) | Four exact layers share a uniform histogram |
 | [17.15](Original/CH17-15.svg) | [Part H](../Tools/ch17_placement.py) | Two nested choices, one conflict |
 | [17.16](Original/CH17-16.svg) | [Part H](../Tools/ch17_placement.py) | Sixteen rails can fill both halves evenly |
+
+## Chapter 18 · Integrated CCT and arithmetic volume rigidity
+
+Each [chapter figure](../Chapters/CH18.md) is a self-contained SVG. Run its generator with Python 3 and the option `-B` to reproduce the saved bytes. Use `--write` only when deliberately revising the plate. The [shared layout](../Tools/ch18_plate.py) uses the same dimensions as Chapter 17.
+
+| Plate | Generator | Mathematical content |
+|---|---|---|
+| [18.1](Original/CH18-01.svg) | [Part A](../Tools/ch18_masks.py) | Two incomplete runs fill one clock |
+| [18.2](Original/CH18-02.svg) | [Part A](../Tools/ch18_masks.py) | One missing cell costs less than a new run |
+| [18.3](Original/CH18-03.svg) | [Part B](../Tools/ch18_endpoints.py) | Seven prime columns, two cuts |
+| [18.4](Original/CH18-04.svg) | [Part B](../Tools/ch18_endpoints.py) | Three slabs meet at two interior cuts |
+| [18.5](Original/CH18-05.svg) | [Part C](../Tools/ch18_birth.py) | Two primes enter the window |
+| [18.6](Original/CH18-06.svg) | [Part C](../Tools/ch18_birth.py) | Total spin compared with its leading term |
+| [18.7](Original/CH18-07.svg) | [Part D](../Tools/ch18_zero.py) | When the jump at zero spans the full range |
+| [18.8](Original/CH18-08.svg) | [Part D](../Tools/ch18_zero.py) | The two small clocks force a gap |
+| [18.9](Original/CH18-09.svg) | [Part E](../Tools/ch18_tuples.py) | One full turn of the two prime clocks |
+| [18.10](Original/CH18-10.svg) | [Part E](../Tools/ch18_tuples.py) | The same marginal law in both tables |
+| [18.11](Original/CH18-11.svg) | [Part F](../Tools/ch18_waves.py) | Three stretches between full turns |
+| [18.12](Original/CH18-12.svg) | [Part F](../Tools/ch18_waves.py) | What repeated averaging removes |
+| [18.13](Original/CH18-13.svg) | [Part G](../Tools/ch18_digits.py) | The clocks share their zero faces |
+| [18.14](Original/CH18-14.svg) | [Part G](../Tools/ch18_digits.py) | A higher digit can double the longest chord |
+| [18.15](Original/CH18-15.svg) | [Part H](../Tools/ch18_phase.py) | Five starts for one pair of visits |
+| [18.16](Original/CH18-16.svg) | [Part H](../Tools/ch18_phase.py) | The row that never enters the score |

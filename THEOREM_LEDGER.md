@@ -451,6 +451,38 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH17.THM008](Chapters/CH17.md) | The compounded boundary-energy theorem | proved | CH17.LEM008, CH17.PROP001, CH17.THM003 | partial |
 | [CH17.PROP008](Chapters/CH17.md) | A logarithmic loss is necessary for rigid packets | proved | CH17.THM008, CH01.LEM003 | partial |
 | [CH17.COR008](Chapters/CH17.md) | From the linear rail estimate to a square-root gain | proved | CH17.THM008, CH17.THM003, CH17.LEM001, CH17.PROP001, CH16.PROP001 | partial |
+| [CH18.LEM001](Chapters/CH18.md) | The exact cost of a circular test | proved | CH05.LEM001 | partial |
+| [CH18.THM001](Chapters/CH18.md) | Weighted integration with the grid bias kept signed | proved | CH18.LEM001, CH14.PROP002, CH05.THM002, CH16.PROP001, CH17.LEM001 | partial |
+| [CH18.PROP001](Chapters/CH18.md) | Filling holes at the exact cost of row information | proved | CH14.PROP003, CH18.THM001 | partial |
+| [CH18.COR001](Chapters/CH18.md) | A geometric criterion and a row witness | proved | CH18.PROP001, CH18.LEM001, CH05.COR002, CH05.THM002 | partial |
+| [CH18.LEM002](Chapters/CH18.md) | From a staircase to one common primitive | proved | CH18.LEM001, CH14.THM001 | partial |
+| [CH18.THM002](Chapters/CH18.md) | Bidirectional arithmetic volume rigidity | proved | CH18.LEM002, CH18.THM001, CH14.THM001, CH05.THM002 | partial |
+| [CH18.PROP002](Chapters/CH18.md) | Product saving on rectangles and a test at two integers | proved | CH18.THM002, CH05.PROP001, CH05.THM002 | partial |
+| [CH18.COR002](Chapters/CH18.md) | A quantitative condition on a ragged edge | proved | CH18.THM002, CH18.LEM002, CH05.PROP001, CH05.THM002 | partial |
+| [CH18.LEM003](Chapters/CH18.md) | An exact primitive for both square conventions | proved | CH14.LEM001, CH18.LEM001, CH18.THM001 | partial |
+| [CH18.THM003](Chapters/CH18.md) | A single signed profile for every test of bounded variation | proved | CH18.LEM002, CH18.THM002, CH05.PROP001, CH05.THM002, CH14.COR002 | partial |
+| [CH18.PROP003](Chapters/CH18.md) | Enough primes enter in a doubling window | proved | CH05.PROP001 | partial |
+| [CH18.COR003](Chapters/CH18.md) | Positive mean spin and the limiting signed law | proved | CH18.LEM003, CH18.THM003, CH18.PROP003, CH05.PROP003 | partial |
+| [CH18.LEM004](Chapters/CH18.md) | The loss incurred by a sector of positive length | proved | CH14.LEM002, CH05.PROP001 | partial |
+| [CH18.THM004](Chapters/CH18.md) | Exact sector discrepancy of a long moving window | proved | CH18.LEM004, CH18.THM003, CH18.LEM002, CH05.PROP001, CH05.THM002, CH05.LEM001 | partial |
+| [CH18.PROP004](Chapters/CH18.md) | A finite certificate and stability under deletions | proved | CH18.THM004, CH18.LEM004, CH05.LEM001 | partial |
+| [CH18.COR004](Chapters/CH18.md) | Two different angular scales in the same volume | proved | CH18.THM004, CH18.PROP004, CH18.COR003, CH18.THM003, CH14.COR002 | partial |
+| [CH18.LEM005](Chapters/CH18.md) | Removing the repeated prime coordinates | proved | CH05.LEM001 | partial |
+| [CH18.THM005](Chapters/CH18.md) | Two boundaries for a volume of prime tuples | proved | CH18.LEM005, CH05.THM002, CH05.LEM001, CH01.LEM001, CH01.PROP001, CH14.LEM002, CH18.LEM001 | partial |
+| [CH18.PROP005](Chapters/CH18.md) | How many centred factors can cooperate? | proved | CH18.LEM005, CH18.THM005, CH05.THM002 | partial |
+| [CH18.COR005](Chapters/CH18.md) | Preserving both marginals while forcing agreement | proved | CH18.LEM005, CH05.COR002, CH05.PROP001 | partial |
+| [CH18.LEM006](Chapters/CH18.md) | Variation of the inverse difference on a band | proved | CH14.LEM006 | partial |
+| [CH18.THM006](Chapters/CH18.md) | Multiplication of the wave savings | proved | CH18.LEM006, CH05.THM002, CH05.COR002 | partial |
+| [CH18.PROP006](Chapters/CH18.md) | A binomial boundary for repeated boxes | proved | CH18.THM006, CH01.PROP002 | partial |
+| [CH18.COR006](Chapters/CH18.md) | Exponential approach to the mixture of prime clocks | proved | CH18.PROP006, CH01.LEM003, CH14.LEM002, CH05.PROP001 | partial |
+| [CH18.LEM007](Chapters/CH18.md) | The exact box error on a digit clock | proved | CH01.PROP001 | partial |
+| [CH18.THM007](Chapters/CH18.md) | A simultaneous extremum on the zero faces | proved | CH18.LEM007, CH05.THM003 | partial |
+| [CH18.PROP007](Chapters/CH18.md) | Sharp run maximum for a digit character | proved | CH18.THM007 | partial |
+| [CH18.COR007](Chapters/CH18.md) | Two length scales under a moving cutoff | proved | CH18.THM007, CH18.PROP007, CH05.PROP001, CH14.COR002 | partial |
+| [CH18.LEM008](Chapters/CH18.md) | A finite list for all angular sectors | proved | CH05.LEM001, CH05.THM002 | partial |
+| [CH18.THM008](Chapters/CH18.md) | Sharp bidirectional rigidity with a shared phase in each column | proved | CH18.LEM008 | partial |
+| [CH18.PROP008](Chapters/CH18.md) | The least pointwise constant forced by a volume score | proved | CH18.THM008, CH05.THM002 | partial |
+| [CH18.COR008](Chapters/CH18.md) | An unmeasured row improves both bounds | proved | CH14.LEM001, CH18.LEM008, CH18.THM008, CH18.PROP008 | partial |
 
 ## Approved objectives
 
@@ -475,7 +507,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH15](Chapters/CH15.md) | protected arithmetic mixing theorem | CH07, CH09, CH10, CH13 | 32 |
 | [CH16](Chapters/CH16.md) | multidimensional arithmetic volume theorem | CH01, CH02, CH04, CH06, CH07 | 32 |
 | [CH17](Chapters/CH17.md) | compounded boundary-energy theorem | CH01, CH04, CH13, CH14, CH16 | 32 |
-| [CH18](Chapters/CH18.md) | bidirectional arithmetic volume rigidity theorem | CH05, CH14, CH16, CH17 | 0 |
+| [CH18](Chapters/CH18.md) | bidirectional arithmetic volume rigidity theorem | CH05, CH14, CH16, CH17 | 32 |
 | [CH19](Chapters/CH19.md) | grand cooperation theorem of Primorial Theory | CH06, CH07, CH08, CH09, CH12, CH13, CH14, CH15, CH16, CH17, CH18 | 0 |
 | [CH20](Chapters/CH20.md) | Legendre window mixing theorem | CH16, CH17, CH18, CH19 | 0 |
 | [CH21](Chapters/CH21.md) | uniform short-window Primorial theorem | CH16, CH17, CH18, CH19, CH20 | 0 |

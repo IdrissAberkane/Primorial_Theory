@@ -48,6 +48,16 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 
 **Arithmodynamics** studies these entropies, constrained transformations and expenditure. A permutation, a coordinate average and a refinement of an observation are three different operations. Specify the measure before and after each operation. In particular, entropy and normalized Haarness have different denominators under refinement. See [GEN#P06][], [ARC#s03][], [ARC#s09][] and [ARC#s10][].
 
+### Integrated CCT in [Chapter 18](../Chapters/CH18.md)
+
+| Notation | Convention |
+|---|---|
+| $s,x_{nq},H_n$ | $s=0$ includes the prime square and $s=1$ excludes it. The angle is $[n]_q/q$. $H_n$ is the largest unnormalized sector count error on any consecutive band of the full odd row. |
+| $V(f),J(w),S_f,D_f$ | Half circular variation, half line variation with zero extension, signed count relative to continuous length, and the part due to uniform prime grids. Use real projections for complex tests. |
+| $P_q,F,m_f$ | Integer primitive after subtracting the clock mean, continuous primitive after subtracting the integral, and mean of the continuous primitive. |
+| $\mathcal O,\mathcal B,T,Z$ | In Parts C–D the interval is $[N,N+L)$. Old primes are active at $N$. The others enter strictly before the upper cut. $T$ sums the newly admitted primes. $Z$ counts divisibilities among all observed cells. |
+| $\mathcal P,C_*(s)$ | In Part H a phase distribution is shared along each column. Here $s$ denotes a proposed score. The minimum scale concerns expected sector constraints. |
+
 ### Multiscale boundaries in [Chapter 17](../Chapters/CH17.md)
 
 | Notation | Convention |
