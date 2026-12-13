@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 016.3 · 13 December 2026 · [Pascal V4](Sessions/016.3.md)**
+
+[Chapter 4](Chapters/CH04.md) adds CH04.PROP007 and CH04.COR005 at local tag session-016.3. Equations (49)–(53) give the one-based V phase, the exact precision needed at each embedded level and the matching C and A pair. [Figure 4.20](Figures/Original/CH04-20.svg) displays all nine pairs at precision two.
+
 **Checkpoint 016.2 · 13 December 2026 · [Interactive Muhammad polytopes](Sessions/016.2.md)**
 
 The offline companion to Chapter 9 displays budgets 0 through 9, exact word intersections and mixed conic cuts. Its [build script](Tools/Muhammad/build.py) uses the embedded Three.js distribution from Pascal V3. The chapter sequence and research claims are unchanged.
@@ -62,9 +66,9 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
 | [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md) and [CH15](Chapters/CH15.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 374 manuscript results. Session 016 adds 32 results. |
-| [Proof audit](PROOF_AUDIT.md) | 374 written proofs with partial formal coverage, including two worked examples. The first 342 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 2,415 checked theorems in 134 units, 112 certificates and 216 reproducible chapter figures. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 376 manuscript results. Session 016.3 adds two results. |
+| [Proof audit](PROOF_AUDIT.md) | 376 written proofs with partial formal coverage, including two worked examples. The first 374 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 2,421 checked theorems in 135 units, 113 certificates and 217 reproducible chapter figures. |
 
 **Chapter 15 scope.** The backward test (4) is necessary and sufficient for independent column choices and mass intervals. With coupled choices it gives a sufficient bound. The sharp filling law (6) and packet test (8) account for the changing total. The inverse loses one trit per completed X, with two distinct stationary laws according to the observation time. Equations (17)–(24) treat a prepared forward packet and the effect of replacing its Jacobian weight. Equations (25)–(40) separate independent digit mixing from actual binary concentration at growing X ceilings.
 

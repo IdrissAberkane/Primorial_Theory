@@ -382,6 +382,8 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH15.THM008](Chapters/CH15.md) | A lower bound on every missing number from its parity record | proved | CH15.LEM008, CH03.THM002 | partial |
 | [CH15.PROP008](Chapters/CH15.md) | Three infinite seed-mass bounds by exact summation | proved | CH15.THM008, CH03.THM002, CH01.LEM001 | partial |
 | [CH15.COR008](Chapters/CH15.md) | Permanent protection below 0.86 percentage points | proved | CH15.COR001, CH15.PROP008, CH14.LEM007, CH03.THM002 | partial |
+| [CH04.PROP007](Chapters/CH04.md) | Recovering a nested Pascal tope from one phase | proved | CH01.LEM005, CH04.PROP001, CH04.PROP004 | partial |
+| [CH04.COR005](Chapters/CH04.md) | The unique matching pair of embedded phases | proved | CH04.PROP007, CH01.LEM005, CH04.PROP004 | partial |
 
 ## Approved objectives
 
@@ -392,7 +394,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH01](Chapters/CH01.md) | hereditary Primorial fractal theorem | — | 13 |
 | [CH02](Chapters/CH02.md) | Primorial symmetry algebra | CH01 | 13 |
 | [CH03](Chapters/CH03.md) | relative arithmetic dimensionality and complexity-inversion theorem | CH01, CH02 | 14 |
-| [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 26 |
+| [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 28 |
 | [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 16 |
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 19 |

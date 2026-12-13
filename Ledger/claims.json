@@ -10971,5 +10971,61 @@
     ],
     "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR008",
     "supersedes": null
+  },
+  {
+    "id": "CH04.PROP007",
+    "title": "Recovering a nested Pascal tope from one phase",
+    "hypotheses": "Positive odd root. One-based precision k at least one. Formal ordered first-X attachments to depth r including the loop. Observe all parent sites or just the first three per line.",
+    "status": "proved",
+    "sources": [
+      "DIA.L03",
+      "DIA.L05",
+      "VX.L04",
+      "VX.L05"
+    ],
+    "uses": [
+      "CH01.LEM005",
+      "CH04.PROP001",
+      "CH04.PROP004"
+    ],
+    "figures": [
+      "Figures/Original/CH04-20.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TopeLabels.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_topes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 016.3 · 13 December 2026 · CH04.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH04.COR005",
+    "title": "The unique matching pair of embedded phases",
+    "hypotheses": "Formal launches on one positive odd V-ray. Pair each C with its following A and take 3^k consecutive pairs at precision k at least one.",
+    "status": "proved",
+    "sources": [
+      "VX.L04",
+      "VX.L05"
+    ],
+    "uses": [
+      "CH04.PROP007",
+      "CH01.LEM005",
+      "CH04.PROP004"
+    ],
+    "figures": [
+      "Figures/Original/CH04-20.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TopeLabels.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch04_topes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 016.3 · 13 December 2026 · CH04.COR005",
+    "supersedes": null
   }
 ]
