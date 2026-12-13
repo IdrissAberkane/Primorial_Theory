@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-17-title pt23-17-desc">
+<title id="pt23-17-title">A four-state clock passes the adjacent-pair test</title>
+<desc id="pt23-17-desc">The states 6100, 2100, 4100 and 8100 give the cyclic word 1001. Each adjacent bit pair occurs once. Two steps apart, the bits always differ.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.17</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">A four-state clock passes the adjacent-pair test</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Square each state and read the central four digits. Record 1 for a state of at least 5000.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="105" y="173" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">State</text>
+<text x="310" y="173" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Eight-digit square</text>
+<text x="510" y="173" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Bit</text>
+<text x="693" y="173" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">One step apart</text>
+<text x="873" y="173" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Two steps apart</text>
+<text x="105" y="222" font-size="24" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">6100</text>
+<rect x="253" y="194" width="114" height="40" rx="6" fill="#DBF0E9"/>
+<text x="222.5" y="222" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">3</text>
+<text x="247.5" y="222" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">7</text>
+<text x="272.5" y="222" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="297.5" y="222" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="322.5" y="222" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="347.5" y="222" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="372.5" y="222" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<text x="397.5" y="222" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<text x="510" y="222" font-size="24" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="634" y="194" width="118" height="40" rx="6" fill="#E1ECFB"/>
+<text x="693" y="222" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="814" y="194" width="118" height="40" rx="6" fill="#FCE5D5"/>
+<text x="873" y="222" font-size="23" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">10</text>
+<text x="105" y="284" font-size="24" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2100</text>
+<rect x="253" y="256" width="114" height="40" rx="6" fill="#DBF0E9"/>
+<text x="222.5" y="284" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<text x="247.5" y="284" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">4</text>
+<text x="272.5" y="284" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="297.5" y="284" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="322.5" y="284" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="347.5" y="284" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="372.5" y="284" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<text x="397.5" y="284" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<text x="510" y="284" font-size="24" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="634" y="256" width="118" height="40" rx="6" fill="#E1ECFB"/>
+<text x="693" y="284" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">00</text>
+<rect x="814" y="256" width="118" height="40" rx="6" fill="#FCE5D5"/>
+<text x="873" y="284" font-size="23" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">01</text>
+<text x="105" y="346" font-size="24" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4100</text>
+<rect x="253" y="318" width="114" height="40" rx="6" fill="#DBF0E9"/>
+<text x="222.5" y="346" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">1</text>
+<text x="247.5" y="346" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">6</text>
+<text x="272.5" y="346" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<text x="297.5" y="346" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="322.5" y="346" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="347.5" y="346" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="372.5" y="346" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<text x="397.5" y="346" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<text x="510" y="346" font-size="24" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="634" y="318" width="118" height="40" rx="6" fill="#E1ECFB"/>
+<text x="693" y="346" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">01</text>
+<rect x="814" y="318" width="118" height="40" rx="6" fill="#FCE5D5"/>
+<text x="873" y="346" font-size="23" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">01</text>
+<text x="105" y="408" font-size="24" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">8100</text>
+<rect x="253" y="380" width="114" height="40" rx="6" fill="#DBF0E9"/>
+<text x="222.5" y="408" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">6</text>
+<text x="247.5" y="408" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">5</text>
+<text x="272.5" y="408" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<text x="297.5" y="408" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="322.5" y="408" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="347.5" y="408" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="372.5" y="408" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<text x="397.5" y="408" font-size="23" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<text x="510" y="408" font-size="24" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="634" y="380" width="118" height="40" rx="6" fill="#E1ECFB"/>
+<text x="693" y="408" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="814" y="380" width="118" height="40" rx="6" fill="#FCE5D5"/>
+<text x="873" y="408" font-size="23" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">10</text>
+<line x1="40" y1="440" x2="960" y2="440" stroke="#CCD9DB" stroke-width="1"/>
+<text x="55" y="472" font-size="17" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">The last square returns the clock to 6100.</text>
+<text x="693" y="472" font-size="17" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">4 distinct pairs</text>
+<text x="873" y="472" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">2 distinct pairs</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">From a uniform phase the third bit is independent of the second and always opposite to the first.</text>
+</g>
+</svg>

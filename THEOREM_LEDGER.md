@@ -698,6 +698,16 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH09.PROP008](Chapters/CH09.md) | The price of testing five trits | proved | CH03.PROP003, CH04.PROP004, CH09.THM007, CH09.THM018 | partial |
 | [CH09.THM019](Chapters/CH09.md) | Iterated folds with any prescribed A and C pattern | proved | CH04.PROP001, CH07.LEM002, CH09.COR006 | partial |
 | [CH09.THM020](Chapters/CH09.md) | Complete phase coverage at one subpower V budget | proved | CH01.LEM005, CH03.THM002, CH04.PROP001, CH06.COR001, CH07.COR001, CH09.THM010, CH09.COR002, CH09.THM015 | partial |
+| [CH23.LEM009](Chapters/CH23.md) | The concealed integer is the mixing variable | proved | CH01.LEM001, CH23.LEM007 | partial |
+| [CH23.THM009](Chapters/CH23.md) | Two majorities detect hidden disagreement at the sharp scale | proved | CH23.LEM009 | partial |
+| [CH23.THM010](Chapters/CH23.md) | A predictive form of the Chinese Central Theorem | proved | CH23.LEM009, CH05.THM002, CH05.COR002, CH23.PROP007 | partial |
+| [CH23.PROP009](Chapters/CH23.md) | The price of changing sides along a prime row | proved | CH05.THM002, CH05.COR002 | partial |
+| [CH23.COR009](Chapters/CH23.md) | The switching threshold in a Legendre window | proved | CH23.PROP009, CH14.LEM001, CH18.THM001, CH20.LEM007, CH05.PROP003 | partial |
+| [CH23.PROP010](Chapters/CH23.md) | The price of drawing distinct primes | proved | CH05.THM002 | partial |
+| [CH23.LEM010](Chapters/CH23.md) | A fair history in a nearly absent volume | proved | CH05.PROP001, CH21.LEM001, CH21.LEM004, CH23.LEM009, CH23.THM009 | partial |
+| [CH23.THM011](Chapters/CH23.md) | Fixing the clocks once for every Legendre window | proved | CH23.LEM010, CH05.PROP001, CH01.LEM001 | partial |
+| [CH23.COR010](Chapters/CH23.md) | The exact transition from fair prediction to detection | proved | CH23.LEM009, CH23.LEM010, CH23.THM011 | partial |
+| [CH23.COR011](Chapters/CH23.md) | A conservation law for changes of prediction | proved | CH23.LEM009, CH23.THM010, CH23.LEM010 | partial |
 
 ## Approved objectives
 
@@ -727,7 +737,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH20](Chapters/CH20.md) | Legendre window mixing theorem | CH16, CH17, CH18, CH19 | 32 |
 | [CH21](Chapters/CH21.md) | uniform short-window Primorial theorem | CH16, CH17, CH18, CH19, CH20 | 32 |
 | [CH22](Chapters/CH22.md) | collective spectral rigidity theorem | CH16, CH17, CH20, CH21 | 32 |
-| [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 32 |
+| [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 42 |
 | [CH24](Chapters/CH24.md) | applications, exact limits and classified inventory | CH03, CH07, CH09, CH15, CH19, CH20, CH21, CH22, CH23 | 34 |
 
 ## Conditional uses of the CCT rate

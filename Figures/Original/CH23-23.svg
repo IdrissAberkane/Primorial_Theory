@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-23-title pt23-23-desc">
+<title id="pt23-23-title">Where the initial variance goes</title>
+<desc id="pt23-23-desc">The initial price of one half moves to five eighths or three eighths. After two answers the possible prices are seven tenths, one half and three tenths. The expected posterior variance and mean squared displacement sum to one sixteenth at every depth.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.23</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Where the initial variance goes</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The hidden price is 1/4 or 3/4 with equal weight. Each answer updates the price of the next yes.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0.7">PRICE AFTER EACH HISTORY</text>
+<text x="505" y="166" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0.7">MEAN SHARES OF THE INITIAL 1/16</text>
+<line x1="476" y1="156" x2="476" y2="475" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="255" y1="215" x2="146" y2="308" stroke="#516779" stroke-width="1.8"/>
+<line x1="255" y1="215" x2="364" y2="308" stroke="#516779" stroke-width="1.8"/>
+<line x1="146" y1="308" x2="92" y2="408" stroke="#516779" stroke-width="1.8"/>
+<line x1="146" y1="308" x2="200" y2="408" stroke="#516779" stroke-width="1.8"/>
+<line x1="364" y1="308" x2="310" y2="408" stroke="#516779" stroke-width="1.8"/>
+<line x1="364" y1="308" x2="418" y2="408" stroke="#516779" stroke-width="1.8"/>
+<rect x="212" y="194" width="86" height="42" rx="6" fill="#E1ECFB"/>
+<text x="255" y="222" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1/2</text>
+<rect x="103" y="287" width="86" height="42" rx="6" fill="#DBF0E9"/>
+<text x="146" y="315" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">5/8</text>
+<text x="146" y="351" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="321" y="287" width="86" height="42" rx="6" fill="#DBF0E9"/>
+<text x="364" y="315" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3/8</text>
+<text x="364" y="351" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="49" y="387" width="86" height="42" rx="6" fill="#DBF0E9"/>
+<text x="92" y="415" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">7/10</text>
+<text x="92" y="451" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">++</text>
+<rect x="157" y="387" width="86" height="42" rx="6" fill="#E1ECFB"/>
+<text x="200" y="415" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1/2</text>
+<text x="200" y="451" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">+−</text>
+<rect x="267" y="387" width="86" height="42" rx="6" fill="#E1ECFB"/>
+<text x="310" y="415" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1/2</text>
+<text x="310" y="451" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">−+</text>
+<rect x="375" y="387" width="86" height="42" rx="6" fill="#DBF0E9"/>
+<text x="418" y="415" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3/10</text>
+<text x="418" y="451" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">−−</text>
+<text x="255" y="481" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">+ means yes.   − means no.</text>
+<rect x="506" y="191" width="15" height="14" rx="2" fill="#006E66"/>
+<text x="529" y="204" font-size="16" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">Posterior variance</text>
+<rect x="710" y="191" width="15" height="14" rx="2" fill="#215EA6"/>
+<text x="733" y="204" font-size="16" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">Squared displacement</text>
+<text x="507" y="237" font-size="15" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Replies</text>
+<text x="951" y="237" font-size="15" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">Remaining</text>
+<text x="532" y="269" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="577" y="251" width="282.0" height="25" rx="0" fill="#006E66"/>
+<rect x="859.0" y="251" width="0.0" height="25" rx="0" fill="#215EA6"/>
+<text x="951" y="269" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">100.00%</text>
+<text x="532" y="308" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="577" y="290" width="211.5" height="25" rx="0" fill="#006E66"/>
+<rect x="788.5" y="290" width="70.5" height="25" rx="0" fill="#215EA6"/>
+<text x="951" y="308" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">75.00%</text>
+<text x="532" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="577" y="329" width="169.2" height="25" rx="0" fill="#006E66"/>
+<rect x="746.2" y="329" width="112.80000000000001" height="25" rx="0" fill="#215EA6"/>
+<text x="951" y="347" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">60.00%</text>
+<text x="532" y="386" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="577" y="368" width="111.424" height="25" rx="0" fill="#006E66"/>
+<rect x="688.424" y="368" width="170.576" height="25" rx="0" fill="#215EA6"/>
+<text x="951" y="386" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">39.51%</text>
+<text x="532" y="425" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="577" y="407" width="52.534" height="25" rx="0" fill="#006E66"/>
+<rect x="629.534" y="407" width="229.466" height="25" rx="0" fill="#215EA6"/>
+<text x="951" y="425" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">18.63%</text>
+<text x="532" y="464" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">16</text>
+<rect x="577" y="446" width="13.294" height="25" rx="0" fill="#006E66"/>
+<rect x="590.294" y="446" width="268.706" height="25" rx="0" fill="#215EA6"/>
+<text x="951" y="464" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">4.71%</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">After two replies, mean posterior variance plus mean squared displacement gives 3/80 + 1/40 = 1/16.</text>
+</g>
+</svg>

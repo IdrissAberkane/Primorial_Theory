@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 025.2 · 13 December 2026 · [The de Finetti Angle](Sessions/025.2.md)**
+
+[Chapter 23, Part I](Chapters/CH23.md#de-finetti-angle) adds ten results, equations (65)–(84) and Figures 23.17–23.23. The CCT confines posterior arc prices after any feasible history. In the fixed Legendre window an anonymous binary history with replacement approaches fair signs for $k=o(K)$, uniformly in the near-balanced colouring of each odd prime. Equation (81) gives the limiting TV at order $K$ under (79). The usual unflipped cut satisfies the upper bound. The normal limit is proved for almost every fixed orientation for each chosen family of tick sets. Equation (83) identifies the total mean squared change in prediction over all time. Equation (84) bounds the price of ever leaving a fixed neighbourhood of Haar. The approved sequence and the two open entries are unchanged.
+
 **Checkpoint 025.1 · 13 December 2026 · [Iterated folding and the path to 27](Sessions/025.1.md)**
 
 [Chapter 9](Chapters/CH09.md) adds four results. At six, seven and eight Vs the path to 27 tests all three lifts of tick 40 modulo 729. Equations (94)–(99) prove the exact costs and the first complete wheels. Equations (100)–(102) handle any prescribed horizontal pattern. Equations (103)–(113) construct one A birth and one C birth per phase at a common exact V cost below every prescribed positive power of the phase modulus, with depth chosen for that power. The universal construction has large constants. The eight-book sequence and the two open entries are unchanged.

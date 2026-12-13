@@ -544,6 +544,15 @@ Each [chapter figure](../Chapters/CH23.md) is a self-contained SVG. Run its gene
 | [23.14](Original/CH23-14.svg) | [Part G](../Tools/ch23_observers.py) | One reading at seven levels of precision |
 | [23.15](Original/CH23-15.svg) | [Part H](../Tools/ch23_envelopes.py) | How much can a mean budget change the even share? |
 | [23.16](Original/CH23-16.svg) | [Part H](../Tools/ch23_envelopes.py) | Two averages that erase all memory together |
+| [23.17](Original/CH23-17.svg) | [Prices](../Tools/ch23_prices.py) | A four-state clock at two spacings |
+| [23.18](Original/CH23-18.svg) | [Prices](../Tools/ch23_prices.py) | Agreement of majorities on one hidden row |
+| [23.19](Original/CH23-19.svg) | [Ordered readings](../Tools/ch23_ordered.py) | Gains from switching sides along rows and columns |
+| [23.20](Original/CH23-20.svg) | [Distinct primes](../Tools/ch23_finite.py) | Four questions and eight primes at 529 |
+| [23.21](Original/CH23-21.svg) | [Prices](../Tools/ch23_prices.py) | The Legendre window and the entire wheel at 13 |
+| [23.22](Original/CH23-22.svg) | [Prices](../Tools/ch23_prices.py) | The limiting normal comparison for fixed orientations satisfying (79) |
+| [23.23](Original/CH23-23.svg) | [Posterior variance](../Tools/ch23_budget.py) | How much can the forecast change? |
+
+[The de Finetti Angle](../Chapters/CH23.md#de-finetti-angle) uses the seven additions in [Session 025.2](../Sessions/025.2.md). Figure 23.21 is an exact count for the unflipped cut. Figure 23.22 uses the analytic limit in (81) and its numerical values.
 
 ## Session 024.1
 

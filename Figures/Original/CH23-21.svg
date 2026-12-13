@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-21-title pt23-21-desc">
+<title id="pt23-21-title">Five prime clocks in the Legendre window</title>
+<desc id="pt23-21-desc">Bars show population shares for sums from minus five to five in steps of two. Counts in the window are [1, 13, 42, 53, 34, 13]. Counts in the wheel are [360, 2592, 7382, 10408, 7272, 2016].</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.21</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Five prime clocks in the Legendre window</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For q = 3, 5, 7, 11, 13 the sign is positive when twice the least residue is below q. No sign is flipped.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="104" y="154" width="18" height="15" rx="2" fill="#006E66"/>
+<text x="132" y="168" font-size="17" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">Legendre window   ·   14 to 169</text>
+<rect x="531" y="154" width="18" height="15" rx="2" fill="#215EA6"/>
+<text x="559" y="168" font-size="17" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">Full wheel   ·   30,030 rows</text>
+<line x1="95" y1="390" x2="957" y2="390" stroke="#CCD9DB" stroke-width="1"/>
+<text x="85" y="395" font-size="14" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">0%</text>
+<line x1="95" y1="343" x2="957" y2="343" stroke="#CCD9DB" stroke-width="1"/>
+<text x="85" y="348" font-size="14" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">10%</text>
+<line x1="95" y1="296" x2="957" y2="296" stroke="#CCD9DB" stroke-width="1"/>
+<text x="85" y="301" font-size="14" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">20%</text>
+<line x1="95" y1="249" x2="957" y2="249" stroke="#CCD9DB" stroke-width="1"/>
+<text x="85" y="254" font-size="14" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">30%</text>
+<line x1="95" y1="202" x2="957" y2="202" stroke="#CCD9DB" stroke-width="1"/>
+<text x="85" y="207" font-size="14" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">40%</text>
+<rect x="116" y="386.99" width="46" height="3.01" rx="2" fill="#006E66"/>
+<text x="139" y="377.99" font-size="15" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="168" y="384.37" width="46" height="5.63" rx="2" fill="#215EA6"/>
+<text x="191" y="375.37" font-size="15" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">360</text>
+<text x="165" y="418" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">−5</text>
+<rect x="260" y="350.83" width="46" height="39.17" rx="2" fill="#006E66"/>
+<text x="283" y="341.83" font-size="15" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="312" y="349.43" width="46" height="40.57" rx="2" fill="#215EA6"/>
+<text x="335" y="340.43" font-size="15" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2592</text>
+<text x="309" y="418" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">−3</text>
+<rect x="404" y="263.46" width="46" height="126.54" rx="2" fill="#006E66"/>
+<text x="427" y="254.45999999999998" font-size="15" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">42</text>
+<rect x="456" y="274.46" width="46" height="115.54" rx="2" fill="#215EA6"/>
+<text x="479" y="265.46" font-size="15" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">7382</text>
+<text x="453" y="418" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="548" y="230.32" width="46" height="159.68" rx="2" fill="#006E66"/>
+<text x="571" y="221.32" font-size="15" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">53</text>
+<rect x="600" y="227.1" width="46" height="162.9" rx="2" fill="#215EA6"/>
+<text x="623" y="218.1" font-size="15" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">10408</text>
+<text x="597" y="418" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="692" y="287.56" width="46" height="102.44" rx="2" fill="#006E66"/>
+<text x="715" y="278.56" font-size="15" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">34</text>
+<rect x="744" y="276.19" width="46" height="113.81" rx="2" fill="#215EA6"/>
+<text x="767" y="267.19" font-size="15" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">7272</text>
+<text x="741" y="418" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">+3</text>
+<rect x="836" y="350.83" width="46" height="39.17" rx="2" fill="#006E66"/>
+<text x="859" y="341.83" font-size="15" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="888" y="358.45" width="46" height="31.55" rx="2" fill="#215EA6"/>
+<text x="911" y="349.45" font-size="15" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2016</text>
+<text x="885" y="418" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">+5</text>
+<text x="526" y="459" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Sum of the five signs on one row</text>
+<text x="526" y="482" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Heights give percentages. Labels give row counts.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Draw primes uniformly with replacement. On a fixed row of sum +3 the chance of a + is 4/5.</text>
+</g>
+</svg>

@@ -468,6 +468,18 @@ The written arguments establish the general results. The [finite checks](../Sess
 | [MasterObservers](Checked/MasterObservers.lean) | 12 | Repeated readings and unit-grid separation | [Report](MasterObservers.md) |
 | [MasterEnvelopes](Checked/MasterEnvelopes.lean) | 15 | Shared prices, whole batches and complementary averages | [Report](MasterEnvelopes.md) |
 
+### The de Finetti Angle
+
+[Session 025.2](../Sessions/025.2.md) adds five units and 56 checked components for [Chapter 23, Part I](../Chapters/CH23.md#de-finetti-angle). The finite identities support the written proofs. The analytic estimates and limits are outside the formal coverage.
+
+| Unit | Theorems | Checked components | Record |
+|---|---:|---|---|
+| [DeFinettiPrices](Checked/DeFinettiPrices.lean) | 16 | Coherence, histories, middle squares, majorities and affinities | [Report](DeFinettiPrices.md) |
+| [OrderedPrices](Checked/OrderedPrices.lean) | 8 | Block gain, reflections and two end losses | [Report](OrderedPrices.md) |
+| [FinitePrices](Checked/FinitePrices.lean) | 8 | Sampling distinct primes, extension obstruction and count comparisons | [Report](FinitePrices.md) |
+| [LegendrePrices](Checked/LegendrePrices.lean) | 16 | Energy bounds, sign overlap, interpolation and convexity of word prices | [Report](LegendrePrices.md) |
+| [PredictionBudget](Checked/PredictionBudget.lean) | 8 | Conditional means, variance conservation and finite sums | [Report](PredictionBudget.md) |
+
 ## Session 024.1
 
 [PhaseProduct](PhaseProduct.md) verifies the joint Pascal count, leading quotient and common binary height identities with the [standalone file](Checked/PhaseProduct.lean).

@@ -16,6 +16,8 @@
 
 **Between Chapters 23 and 24.** The [author’s reminder](Sessions/016.1.md) was delivered once with [Session 024](Sessions/024.md). The three additions are separate from the approved chapter briefs.
 
+[The de Finetti Angle](Chapters/CH23.md#de-finetti-angle) is now Part I of Chapter 23. [Session 025.2](Sessions/025.2.md) gives the predictive CCT and the Legendre-window thresholds. The Mersenne Transform and the complete theory of Chinese overshoots are separate additions.
+
 ## The five principal objectives
 
 The [approved sequence](Archive/S12.md) names five principal objectives. The two central research questions in Book VI are **volume rigidity** and **cooperation of symmetries**.

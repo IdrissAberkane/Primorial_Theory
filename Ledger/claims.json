@@ -20155,5 +20155,285 @@
     ],
     "review": "PROOF_AUDIT.md · Session 025.1 · 13 December 2026 · CH09.THM020",
     "supersedes": null
+  },
+  {
+    "id": "CH23.LEM009",
+    "title": "The concealed integer is the mixing variable",
+    "hypotheses": "Coherent two-sided prices on finite states. One shared row, independent relabelling of addresses in each draw slot and positive-price histories. Infinite representation assumes consistency at every length.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S07.05",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH23.LEM007"
+    ],
+    "figures": [
+      "Figures/Original/CH23-17.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DeFinettiPrices.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_prices.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.LEM009",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM009",
+    "title": "Two majorities detect hidden disagreement at the sharp scale",
+    "hypotheses": "A mixture of repeated Bernoulli readings with replacement on one hidden row, k ≥ 2. Compare the entire word with independent fair bits.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.05",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.LEM009"
+    ],
+    "figures": [
+      "Figures/Original/CH23-18.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DeFinettiPrices.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_prices.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.THM009",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM010",
+    "title": "A predictive form of the Chinese Central Theorem",
+    "hypotheses": "One concealed row and sector questions chosen from earlier answers, fresh anonymous draws with replacement. Positive minimum cell length for the upper bound. Large integers on the full relative rows for the CCT application.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S07.05",
+      "ARC.S08.04",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.LEM009",
+      "CH05.THM002",
+      "CH05.COR002",
+      "CH23.PROP007"
+    ],
+    "figures": [
+      "Figures/Original/CH23-18.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DeFinettiPrices.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_prices.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.THM010",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP009",
+    "title": "The price of changing sides along a prime row",
+    "hypotheses": "Ordered odd-prime rows under either cutoff. Unit stakes can adapt before each display with at most b constant blocks. Full row normalization.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S08.04",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH05.THM002",
+      "CH05.COR002"
+    ],
+    "figures": [
+      "Figures/Original/CH23-19.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrderedPrices.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_ordered.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.PROP009",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR009",
+    "title": "The switching threshold in a Legendre window",
+    "hypotheses": "Finite relative masks, then fixed and moving Legendre windows with an independent budget per odd prime column. Prime number theorem for the limit.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.04",
+      "ARC.S08.05",
+      "GEN.P31"
+    ],
+    "uses": [
+      "CH23.PROP009",
+      "CH14.LEM001",
+      "CH18.THM001",
+      "CH20.LEM007",
+      "CH05.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH23-19.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrderedPrices.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_ordered.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.COR009",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP010",
+    "title": "The price of drawing distinct primes",
+    "hypotheses": "Fixed binary row of K distinct odd primes and uniform reading without replacement. Compare k ≤ K/2 answers to sampling with replacement and, on the full relative row, to independent fair bits.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.00",
+      "ARC.S08.01"
+    ],
+    "uses": [
+      "CH05.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH23-20.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FinitePrices.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_finite.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.PROP010",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.LEM010",
+    "title": "A fair history in a nearly absent volume",
+    "hypotheses": "One equally weighted integer from the fixed Legendre window and k independent hidden prime labels with replacement. Each odd prime clock has one more tick of one colour than the other. The translated version allows any prior of specified largest atom.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S07.05",
+      "GEN.P06",
+      "GEN.P10",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH05.PROP001",
+      "CH21.LEM001",
+      "CH21.LEM004",
+      "CH23.LEM009",
+      "CH23.THM009"
+    ],
+    "figures": [
+      "Figures/Original/CH23-21.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendrePrices.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_prices.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.LEM010",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM011",
+    "title": "Fixing the clocks once for every Legendre window",
+    "hypotheses": "A fixed colouring per odd prime for all cutoffs. Product weights on orientations only to select one sequence. Equal weights on the integers in each window.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "GEN.P06",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH23.LEM010",
+      "CH05.PROP001",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-22.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendrePrices.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_prices.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.THM011",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR010",
+    "title": "The exact transition from fair prediction to detection",
+    "hypotheses": "Any fixed orientation giving (79) and the repeated anonymous protocol of (78). The ratio of the number of draws to the number of odd prime clocks tends to c, including zero and infinity.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.05",
+      "GEN.P10",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.LEM009",
+      "CH23.LEM010",
+      "CH23.THM011"
+    ],
+    "figures": [
+      "Figures/Original/CH23-22.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendrePrices.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_prices.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.COR010",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR011",
+    "title": "A conservation law for changes of prediction",
+    "hypotheses": "One fixed binary question repeated on a shared row with replacement. Use only feasible histories. The crossing test is the supremum of finite-horizon prices.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.05",
+      "ARC.S08.08",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.LEM009",
+      "CH23.THM010",
+      "CH23.LEM010"
+    ],
+    "figures": [
+      "Figures/Original/CH23-23.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PredictionBudget.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_budget.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.COR011",
+    "supersedes": null
   }
 ]

@@ -77,6 +77,15 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | $p,K,J,k,B$ in G | Cutoff, numbers of fixed and moving odd prime columns, number of draws on one hidden survivor and maximum number of arcs per draw. |
 | $z,C,y_j,s_j(f),R_f$ in (59) | Input packet shares, joint constraints $Cz\le0$, output yield, centred and scaled test score per packet, and largest achievable ratio of total score to total yield. |
 | $\mathcal F,d_f,L_i,\eta_i$ in (63)–(64) | Signed family of terminal observations, positive test scale, composite centred transfer and optimal TV coefficient on signed errors of sum zero. Use the specified reference probability as the scale for relative event error. |
+| $\pi_r,\nu_r,L_r(h)$ in (65)–(66) | Initial price of a hidden row, empirical fractions of its answers and conditional price of a history on it. Each slot has a fresh anonymous address with replacement. |
+| $\theta,\delta,z,V$ in (67)–(68) | Row price of a yes, its deviation from one half, the deviation times $\sqrt k$ clipped to the interval $[-1,1]$, and its clipped second moment. |
+| $\alpha,D,a,B$ in (69)–(70) | Angle between square roots of price vectors, largest row arc discrepancy, minimum permitted arc length and maximum number of cells. |
+| $G_b,T_b$ in (71)–(74) | Best spin gain on one row with at most $b$ constant blocks, and best total with a separate budget of $b$ blocks per column. Exact multiples give zero. |
+| $P_k,Q_k$ in (75)–(76) | Laws of binary answers on one row with distinct primes and with replacement respectively. A zero residue belongs to the first half. |
+| $p,P,I_p,K,b_q,\varepsilon_q$ in (77)–(82) | Cutoff, full primorial, integer window $(p,p^2]$, number of odd primes, binary colouring of a prime clock and its fixed orientation. Every integer is eligible. |
+| $P_{p,k},U_k,U_P^{\rm wheel}$ in (78) | Price vector of the $k$ shared-row answers, independent fair signs and uniform measure on the complete wheel. For a translated interval of width $H$, $M$ is the reciprocal of its largest row price. |
+| $Z_p,R,T,c$ in (79)–(82) | Signed row total divided by $\sqrt K$, mean product of two rows across primes, reported sum divided by $\sqrt k$, and limit of $k/K$. |
+| $m_t,v_t$ in (83)–(84) | Conditional mean and variance of the hidden row fraction after $t$ answers. The next bit has variance $m_t(1-m_t)$. |
 
 ### Taboo spectra in [Chapter 22](../Chapters/CH22.md)
 
