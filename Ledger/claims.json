@@ -19021,5 +19021,999 @@
     ],
     "review": "PROOF_AUDIT.md · Session 024.2 · 13 December 2026 · CH09.COR006",
     "supersedes": null
+  },
+  {
+    "id": "CH24.LEM001",
+    "title": "The fewest sites that can escape detection",
+    "hypotheses": "Two probability laws on one CRT wheel, all cylinders of order at most t, strictly fewer than d coordinates.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "ISO.R43",
+      "GEN.P32"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.THM001",
+      "CH23.COR008"
+    ],
+    "figures": [
+      "Figures/Original/CH24-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierRecovery.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_recovery.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.THM001",
+    "title": "Rigidity at the first invisible size",
+    "hypotheses": "Zero readings and exactly two to the power t+1 sites of nonzero difference.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "DIA.L39",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH24.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH24-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierRecovery.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_recovery.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.PROP001",
+    "title": "Shortest interval at minimal support",
+    "hypotheses": "Integer representatives of a minimal support with pairwise coprime moduli.",
+    "status": "proved",
+    "sources": [
+      "ISO.R42",
+      "GEN.P10",
+      "ARC.S03.12"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH24.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH24-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierRecovery.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_recovery.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.COR001",
+    "title": "Shortest interval with unlimited support",
+    "hypotheses": "Two probabilities supported in the same integer interval, arbitrary support size.",
+    "status": "proved",
+    "sources": [
+      "ISO.R43",
+      "GEN.P10",
+      "ARC.S03.10"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.LEM003",
+      "CH24.LEM001",
+      "CH24.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH24-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierRecovery.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_recovery.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.LEM002",
+    "title": "The same prime list at both ends",
+    "hypotheses": "Fixed lower prime fraction, scaled numerator with divisor at most the thirtieth root, all consecutive bands and all sectors. Use the full prime count in the error.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH05.LEM001",
+      "CH05.LEM002",
+      "CH05.LEM003",
+      "CH05.LEM004",
+      "CH05.LEM005",
+      "CH05.LEM006",
+      "CH05.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH24-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierPrimes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_primes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.THM002",
+    "title": "From prime incidences to distinct integers",
+    "hypotheses": "Uniform short intervals ending at n with T tending to infinity. The prime band stays above a fixed positive multiple of the square root.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH24.LEM002",
+      "CH05.PROP001",
+      "CH20.LEM006"
+    ],
+    "figures": [
+      "Figures/Original/CH24-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierPrimes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_primes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.PROP002",
+    "title": "The location and size of the prime divisor",
+    "hypotheses": "Fixed positive relative band of nonzero width. Uniform draw among distinct hit integers with arbitrary tie breaking.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH24.LEM002",
+      "CH24.THM002",
+      "CH05.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH24-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierPrimes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_primes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.COR002",
+    "title": "A hidden prime clock and an exact primality test",
+    "hypotheses": "One fixed unknown integer with fresh independent hidden prime clocks in a fixed relative band. Exact recovery requires the indicated upper bound on interval length.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH24.LEM002",
+      "CH23.PROP007",
+      "CH20.LEM006",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH24-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierPrimes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_primes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.LEM003",
+    "title": "The two ends of the sieve count",
+    "hypotheses": "Real centred periodic score. Free finite support, unit total and half the variation at most $1/x$ including the two ends.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.LEM002",
+      "CH22.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH24-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierSieve.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_sieve.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.THM003",
+    "title": "Sharp relative accuracy at every starting integer",
+    "hypotheses": "Positive integer effective length $x$, unit steps, fixed cap on labels per prime and positive predicted mass in relative estimates.",
+    "status": "proved",
+    "sources": [
+      "ISO.R42",
+      "ISO.R43",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH24.LEM003",
+      "CH22.COR007",
+      "CH22.THM004",
+      "CH21.COR005"
+    ],
+    "figures": [
+      "Figures/Original/CH24-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierSieve.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_sieve.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.PROP003",
+    "title": "The largest variance under the same cap",
+    "hypotheses": "Zero sieve, uniform translation and weights fixed in advance. The supremum runs over all admissible fixed profiles.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH22.LEM003",
+      "CH22.THM003",
+      "CH22.COR003",
+      "CH24.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH24-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierSieve.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_sieve.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.COR003",
+    "title": "How much can be removed after the sieve is read?",
+    "hypotheses": "Arbitrary fractional deletion of a prescribed share after seeing the shift. Both relative RMS and worst error start from the original variation cap.",
+    "status": "proved",
+    "sources": [
+      "GEN.P24",
+      "ISO.R27",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH24.THM003",
+      "CH24.PROP003",
+      "CH23.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH24-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierSieve.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_sieve.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.LEM004",
+    "title": "The binary block forced by one ternary turn",
+    "hypotheses": "A cut in a legal word in the positive carrier, unpruned for the suffix launch class. The period is determined by the number of horizontal actions still to come.",
+    "status": "proved",
+    "sources": [
+      "PFM.L05",
+      "PFM.L22",
+      "PFM.L23",
+      "VX.L04"
+    ],
+    "uses": [
+      "CH01.THM004",
+      "CH03.LEM002",
+      "CH03.COR001",
+      "CH03.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH24-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_rigidity.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.THM004",
+    "title": "The exact generating function for two complexity measures",
+    "hypotheses": "Reduced nonempty words from 1 with any prescribed horizontal pattern and all legal waits, counting distinct endpoints.",
+    "status": "proved",
+    "sources": [
+      "PFM.L22",
+      "PFM.L23",
+      "VX.L04",
+      "DIA.L20"
+    ],
+    "uses": [
+      "CH24.LEM004",
+      "CH03.THM002",
+      "CH03.COR001",
+      "CH08.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH24-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_rigidity.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.PROP004",
+    "title": "The complexity law at a fixed vertical expenditure",
+    "hypotheses": "Uniform endpoints at fixed pattern, positive horizontal depth k and exact V cost v at least three times k.",
+    "status": "proved",
+    "sources": [
+      "VX.L04",
+      "PFM.L22",
+      "DIA.L20",
+      "GEN.P27"
+    ],
+    "uses": [
+      "CH24.THM004",
+      "CH03.THM002",
+      "CH08.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH24-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_rigidity.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.COR004",
+    "title": "A non-Gaussian limit for growing horizontal depth",
+    "hypotheses": "Growing horizontal depth k and exact vertical cost v with k times three to the power k little-oh of v. Arbitrary prescribed patterns.",
+    "status": "proved",
+    "sources": [
+      "PFM.L22",
+      "DIA.L20",
+      "GEN.P27"
+    ],
+    "uses": [
+      "CH24.PROP004",
+      "CH24.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH24-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_rigidity.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.LEM005",
+    "title": "A complete test for stationary Haar",
+    "hypotheses": "Fixed binary width, one nontrivial denominator D between half and all of the carrier modulus, full clock reserved and independent binary Haar.",
+    "status": "proved",
+    "sources": [
+      "GEN.P14",
+      "GEN.P21",
+      "GEN.P22",
+      "ISO.R35"
+    ],
+    "uses": [
+      "CH07.LEM003",
+      "CH07.THM004",
+      "CH07.LEM005",
+      "CH07.COR004"
+    ],
+    "figures": [
+      "Figures/Original/CH24-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierDynamics.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_dynamics.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.THM005",
+    "title": "The exact split between two possible root counts",
+    "hypotheses": "The tables of (34), positive integer parent, all reduced descendants at a fixed depth.",
+    "status": "proved",
+    "sources": [
+      "GEN.P14",
+      "GEN.P17",
+      "ISO.R35"
+    ],
+    "uses": [
+      "CH24.LEM005",
+      "CH07.THM004",
+      "CH07.COR003",
+      "CH07.THM003",
+      "CH07.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH24-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierDynamics.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_dynamics.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.PROP005",
+    "title": "Exact memory when all contracting labels are hidden",
+    "hypotheses": "Independent binary Haar and any initial ternary law. Reveal every unit label but only the positions of the contracting steps.",
+    "status": "proved",
+    "sources": [
+      "GEN.P21",
+      "GEN.P22",
+      "ISO.R20",
+      "ISO.R35"
+    ],
+    "uses": [
+      "CH24.LEM005",
+      "CH07.LEM005",
+      "CH15.LEM002",
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH24-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierDynamics.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_dynamics.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.COR005",
+    "title": "Arbitrarily many dense numerical components at exact equilibrium",
+    "hypotheses": "Each prescribed pair of positive consecutive component counts. In (40) fix the system and ternary precision before letting time grow.",
+    "status": "proved",
+    "sources": [
+      "GEN.P14",
+      "GEN.P17",
+      "GEN.P21",
+      "ISO.R20",
+      "ISO.R35"
+    ],
+    "uses": [
+      "CH24.THM005",
+      "CH24.PROP005",
+      "CH15.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH24-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierDynamics.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_dynamics.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.LEM006",
+    "title": "An upper bound for the number of continuations",
+    "hypotheses": "Any positive input, exact horizontal and V counts, formal root loop allowed. Extra Vs after the last X are included.",
+    "status": "proved",
+    "sources": [
+      "PFM.L05",
+      "PFM.L23",
+      "GEN.P23"
+    ],
+    "uses": [
+      "CH07.COR001",
+      "CH07.LEM002",
+      "CH09.LEM006"
+    ],
+    "figures": [
+      "Figures/Original/CH24-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierPhases.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_phases.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.THM006",
+    "title": "One V per five bits leaves exponentially small density",
+    "hypotheses": "Reduced paths from one. Uniform numerical interval of half-coordinates through two to the H, V ceiling H/5, no X ceiling.",
+    "status": "proved",
+    "sources": [
+      "PFM.L05",
+      "PFM.L06",
+      "PFM.L23",
+      "GEN.P32"
+    ],
+    "uses": [
+      "CH24.LEM006",
+      "CH07.COR001",
+      "CH07.LEM003",
+      "CH07.THM006",
+      "CH09.LEM005",
+      "CH09.THM007"
+    ],
+    "figures": [
+      "Figures/Original/CH24-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierPhases.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_phases.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.PROP006",
+    "title": "Exponential supply within the sparse section",
+    "hypotheses": "Births from one at ternary precision q. The height ceiling must fit both costs in (46).",
+    "status": "proved",
+    "sources": [
+      "PFM.L05",
+      "ISO.R21",
+      "GEN.P23"
+    ],
+    "uses": [
+      "CH09.THM015",
+      "CH09.COR006",
+      "CH09.LEM005",
+      "CH09.THM008",
+      "CH24.THM006"
+    ],
+    "figures": [
+      "Figures/Original/CH24-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierPhases.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_phases.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.COR006",
+    "title": "Exact mixed phases with vanishing numerical occupation",
+    "hypotheses": "Selectable equal counts of distinct reached outputs, at the joint readout and ceilings of (47).",
+    "status": "proved",
+    "sources": [
+      "PFM.L23",
+      "GEN.P23",
+      "GEN.P32",
+      "ISO.R22"
+    ],
+    "uses": [
+      "CH24.PROP006",
+      "CH24.THM006",
+      "CH09.COR006",
+      "CH23.LEM006",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH24-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierPhases.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_phases.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.LEM007",
+    "title": "The signed reading and the mass still missing",
+    "hypotheses": "Cumulative individual X depth from 1 with all terminal V allowed. Physical exponent 9/8 and depth at least 377.",
+    "status": "proved",
+    "sources": [
+      "DIA.L33",
+      "PFM.L24",
+      "PFM.L25",
+      "VX.T02",
+      "VX.L11"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH15.LEM007",
+      "CH15.LEM008",
+      "CH15.PROP008"
+    ],
+    "figures": [
+      "Figures/Original/CH24-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierHurwitz.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_hurwitz.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.THM007",
+    "title": "Exact equilibrium and two recurrent tests",
+    "hypotheses": "Actual limiting law, or individual finite successes at depths at least 377 with positive missing mass.",
+    "status": "proved",
+    "sources": [
+      "PFM.L24",
+      "PFM.L25",
+      "PFM.L26",
+      "ISO.R27",
+      "GEN.P24"
+    ],
+    "uses": [
+      "CH24.LEM007",
+      "CH13.COR007",
+      "CH15.COR007",
+      "CH15.COR008",
+      "CH23.COR008"
+    ],
+    "figures": [
+      "Figures/Original/CH24-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierHurwitz.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_hurwitz.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.PROP007",
+    "title": "A signed test on five trits of missing seeds",
+    "hypotheses": "Permanent missing seeds only. Functions on 81 residues and upper envelopes on 243. Compare unnormalized seed mass.",
+    "status": "proved",
+    "sources": [
+      "DIA.L31",
+      "DIA.L33",
+      "PFM.L25",
+      "PFM.L26",
+      "VX.L10"
+    ],
+    "uses": [
+      "CH24.LEM007",
+      "CH15.LEM007",
+      "CH15.THM008",
+      "CH15.PROP008",
+      "CH23.LEM008",
+      "CH23.COR008"
+    ],
+    "figures": [
+      "Figures/Original/CH24-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierHurwitz.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_hurwitz.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.COR007",
+    "title": "A single colour suffices at the limit",
+    "hypotheses": "Actual limiting reduced closure at 9/8. Membership of every odd is equivalent to the stated one-sided test.",
+    "status": "proved",
+    "sources": [
+      "PFM.L24",
+      "PFM.L25",
+      "DIA.L33",
+      "ISO.R27",
+      "VX.L11"
+    ],
+    "uses": [
+      "CH24.LEM007",
+      "CH24.THM007",
+      "CH24.PROP007",
+      "CH15.COR008"
+    ],
+    "figures": [
+      "Figures/Original/CH24-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierHurwitz.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_hurwitz.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.LEM008",
+    "title": "The exact mass concealed inside a residue",
+    "hypotheses": "Physical law on positive odds, s above one, nonempty subset and odd modulus.",
+    "status": "proved",
+    "sources": [
+      "DIA.L25",
+      "DIA.L41",
+      "PFM.L25",
+      "VX.L11"
+    ],
+    "uses": [
+      "CH01.THM001",
+      "CH11.LEM001",
+      "CH23.COR008"
+    ],
+    "figures": [
+      "Figures/Original/CH24-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierDetection.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_detection.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.THM008",
+    "title": "A single weighted residue recovers numerical coverage",
+    "hypotheses": "Fixed s above one and a retained root. Moving odd moduli diverge. Cumulative reduced X ceilings for the reach criterion.",
+    "status": "proved",
+    "sources": [
+      "PFM.L24",
+      "GEN.P17",
+      "VX.L01",
+      "VX.T02"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH11.LEM007",
+      "CH24.LEM008"
+    ],
+    "figures": [
+      "Figures/Original/CH24-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierDetection.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_detection.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.PROP008",
+    "title": "A strict certificate for a numerical prefix",
+    "hypotheses": "Union of full seed rays containing 1 and a certified upper bound on the root observation.",
+    "status": "proved",
+    "sources": [
+      "DIA.L33",
+      "PFM.L05",
+      "PFM.L25",
+      "VX.L10"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH15.LEM007",
+      "CH15.COR008",
+      "CH24.THM008"
+    ],
+    "figures": [
+      "Figures/Original/CH24-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierDetection.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_detection.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.COR008",
+    "title": "Exponential mass convergence and logarithmic first hits",
+    "hypotheses": "Only reached odds enter the late mass. Fixed s above one. Natural logarithms and extended limits.",
+    "status": "proved",
+    "sources": [
+      "PFM.L05",
+      "PFM.L06",
+      "VX.L01",
+      "VX.L11"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH11.LEM001",
+      "CH15.LEM008",
+      "CH24.THM008"
+    ],
+    "figures": [
+      "Figures/Original/CH24-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierDetection.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_detection.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR008",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.CONJ001",
+    "title": "Polynomial stability below the first invisible size",
+    "hypotheses": "Open. Order-t readings and signed support below the first invisible size, with a constant and degree independent of all moduli.",
+    "status": "open",
+    "sources": [
+      "ARC.S03.12",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH24.LEM001",
+      "CH24.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH24-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierRecovery.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_recovery.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.CONJ001",
+    "supersedes": null
+  },
+  {
+    "id": "CH24.CONJ002",
+    "title": "Exponential decay of the late Hurwitz mass",
+    "hypotheses": "Open. Late mass relative to the actual reached population at exponent 9/8.",
+    "status": "open",
+    "sources": [
+      "PFM.L05",
+      "PFM.L06",
+      "VX.L01"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH24.COR008"
+    ],
+    "figures": [
+      "Figures/Original/CH24-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FrontierDetection.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch24_detection.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.CONJ002",
+    "supersedes": null
   }
 ]

@@ -1,16 +1,18 @@
 # Primorial Theory · Where the manuscript stands
 
-**13 December 2026 · [Session 024](Sessions/024.md) · [Book VIII reminder](Sessions/016.1.md)**
+**13 December 2026 · [Session 025](Sessions/025.md) · [Closing inventory](Chapters/CH24.md#inventory)**
 
-**23 of 24 chapters have manuscript text.** [The master theorem of arithmetic Haarness](Chapters/CH23.md) opens Book VIII. The fraction $23/24$ measures chapters drafted. It gives no estimate of the difficulty of future results.
+**All 24 approved chapters have manuscript text.** [The master theorem of arithmetic Haarness](Chapters/CH23.md) and [Applications, exact limits and research frontier](Chapters/CH24.md) complete Book VIII. The sequence is complete. The open mathematical questions are identified separately.
 
 [Approved roadmap](ROADMAP.md) · [Current state](STATE.md) · [Theorem ledger](THEOREM_LEDGER.md) · [Proof audit](PROOF_AUDIT.md)
 
-## One chapter to write
+## Book VIII conclusions
 
-| Book | Chapter | What the chapter must settle | Results already available |
-|---|---|---|---|
-| VIII | [24 · Applications and exact limits](Chapters/CH24.md) | Inventory prime, sieve, Diophantine and mixed-radix applications. Separate unconditional results, conditional implications and conjectures. Revisit numerical reach and the Hurwitz criterion. | [CH13.COR007](Chapters/CH13.md), [CH14.THM008](Chapters/CH14.md) and [CH15.COR007–008](Chapters/CH15.md) give explicit tests and bounds on the ACV side. [CH23.COR008](Chapters/CH23.md#general-primorial-haarness) supplies the signed propagation and joint volume estimates. |
+| Question | Results |
+|---|---|
+| Which errors can a reading hide? | [CH23.COR008](Chapters/CH23.md#general-primorial-haarness) gives exact signed propagation. [Chapter 24](Chapters/CH24.md) classifies minimal invisible differences and gives the least interval span for unrestricted support in (7). |
+| Where does the theory apply? | Chapter 24 gives the short-interval prime divisor law (13), weighted sieve thresholds (19)–(24), the joint complexity limit (31)–(32) and the classification of numerical components at fixed inverse equilibrium (35)–(40). |
+| What is open? | Full ACV reach, recurrence of the tests in (52), polynomial stability below the first invisible size and exponential decay of late mass. The last two have separate open entries in the ledger. |
 
 **Between Chapters 23 and 24.** The [author’s reminder](Sessions/016.1.md) was delivered once with [Session 024](Sessions/024.md). The three additions are separate from the approved chapter briefs.
 
@@ -30,8 +32,8 @@ The [approved sequence](Archive/S12.md) names five principal objectives. The two
 
 **Short windows.** For $P=\prod_{q\le p}q$ and an interval of $L\le P$ consecutive integers, the complete CRT vector has $L$ distinct values among $P$. The uniform law on this support is at total variation distance $1-L/P$ from joint Haar, by summing the excess on the support. Thus a window can be very close to uniform on every prime separately and very far from uniform on all primes jointly. Every prospective bound must specify its observation.
 
-**ACV.** At exponent $9/8$, [Chapter 15, equation (63)](Chapters/CH15.md) puts the cumulative colour law within $0.0086$ of the full weighted odd law from X ceiling 395 onward. This is a fixed positive tolerance against a nonuniform reference. Equation (56) gives a separate sufficient route to full reach if a conditional trit test succeeds infinitely often. That recurrence and full reach are open.
+**ACV.** In [Chapter 24](Chapters/CH24.md) a section with at most $H/5$ Vs supplies complete selected phase packets but occupies an exponentially small fraction of the half-coordinates through $2^H$. At exponent $9/8$ with unrestricted Vs, [Chapter 15](Chapters/CH15.md) bounds the colour error from the full weighted odd law by $0.0086$ from X ceiling 395 onward. At the limit, Chapter 24 proves $W_\infty/H>0.965$ and $\Delta_\infty<0.0039$, with $H$ now denoting full odd mass. Full reach is equivalent to $p_{\infty,A}\ge p_A^*$ by (56). The sign test is unresolved.
 
 ## Verification and delivery
 
-The [ledger](THEOREM_LEDGER.md) separates 160 imported results from 643 manuscript results. The [formal reports](Lean/README.md) identify precisely which components Lean checks. The proofs also use written arguments and reproducible computations. The [assembly specification](Foundations/ASSEMBLY.md) is reserved for the requested single self-contained offline HTML. Assembly awaits explicit instruction.
+The [ledger](THEOREM_LEDGER.md) separates 160 imported results from 684 proved manuscript results and two open conjectures. The [formal reports](Lean/README.md) identify precisely which components Lean checks. The proofs also use written arguments and reproducible computations. The [assembly specification](Foundations/ASSEMBLY.md) is reserved for the requested single self-contained offline HTML. Assembly awaits explicit instruction.

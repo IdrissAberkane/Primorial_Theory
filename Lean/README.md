@@ -471,3 +471,18 @@ The written arguments establish the general results. The [finite checks](../Sess
 ## Session 024.1
 
 [PhaseProduct](PhaseProduct.md) verifies the joint Pascal count, leading quotient and common binary height identities with the [standalone file](Checked/PhaseProduct.lean).
+
+## Chapter 24 · Applications, exact limits and research frontier
+
+[Chapter 24](../Chapters/CH24.md) adds eight units and 109 checked components. [Session 025](../Sessions/025.md) separates these components from the written arguments and the independent computations.
+
+| Unit | Theorems | Checked components | Record |
+|---|---:|---|---|
+| [FrontierRecovery](Checked/FrontierRecovery.lean) | 12 | Sparse support, binary squares, interval lifts and the example on 385 | [Report](FrontierRecovery.md) |
+| [FrontierPrimes](Checked/FrontierPrimes.lean) | 14 | Endpoint subtraction, sieve identities and hidden clock examples | [Report](FrontierPrimes.md) |
+| [FrontierSieve](Checked/FrontierSieve.lean) | 14 | Interval scores, boundary caps, variance and deletion | [Report](FrontierSieve.md) |
+| [FrontierRigidity](Checked/FrontierRigidity.lean) | 15 | Binary rotations, complexity counts and simplex errors | [Report](FrontierRigidity.md) |
+| [FrontierDynamics](Checked/FrontierDynamics.lean) | 14 | Multiplicities, fixed roots, fibre loss and explicit tables | [Report](FrontierDynamics.md) |
+| [FrontierPhases](Checked/FrontierPhases.lean) | 14 | Legal budgets and finite phase counts | [Report](FrontierPhases.md) |
+| [FrontierHurwitz](Checked/FrontierHurwitz.lean) | 14 | Physical mass inequalities and finite trit tests | [Report](FrontierHurwitz.md) |
+| [FrontierDetection](Checked/FrontierDetection.lean) | 12 | Signed cancellation, root comparison and late arrival | [Report](FrontierDetection.md) |

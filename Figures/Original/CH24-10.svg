@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt24-10-title pt24-10-desc">
+<title id="pt24-10-title">Two trees or one, the same curves</title>
+<desc id="pt24-10-desc">Left, the occupied fraction of binary cells halves at each depth. Right, exact distance to uniform for the inverse with unit letters exposed and contracting letters hidden, at three precisions.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 24      ·      FIG. 24.10</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Two trees or one, the same curves</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For either table, compare the forward layer at one root with the inverse from a point start.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="274" y="171" font-size="22" fill="#102D47" font-weight="660" text-anchor="middle" letter-spacing="0">Occupied binary fraction</text>
+<line x1="94" y1="394" x2="451" y2="394" stroke="#CCD9DB" stroke-width="1.4"/>
+<text x="82" y="399" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">0</text>
+<line x1="94" y1="347" x2="451" y2="347" stroke="#CCD9DB" stroke-width="1.4"/>
+<text x="82" y="352" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">0.125</text>
+<line x1="94" y1="300" x2="451" y2="300" stroke="#CCD9DB" stroke-width="1.4"/>
+<text x="82" y="305" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">0.25</text>
+<line x1="94" y1="253" x2="451" y2="253" stroke="#CCD9DB" stroke-width="1.4"/>
+<text x="82" y="258" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">0.375</text>
+<line x1="94" y1="206" x2="451" y2="206" stroke="#CCD9DB" stroke-width="1.4"/>
+<text x="82" y="211" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">0.5</text>
+<text x="94" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">1</text>
+<text x="145" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">2</text>
+<text x="196" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">3</text>
+<text x="247" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">4</text>
+<text x="298" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">5</text>
+<text x="349" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">6</text>
+<text x="400" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">7</text>
+<text x="451" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">8</text>
+<circle cx="94" cy="229.5" r="4.2" fill="#215EA6"/>
+<line x1="94" y1="229.5" x2="145" y2="311.75" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="145" cy="311.75" r="4.2" fill="#215EA6"/>
+<line x1="145" y1="311.75" x2="196" y2="352.875" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="196" cy="352.875" r="4.2" fill="#215EA6"/>
+<line x1="196" y1="352.875" x2="247" y2="373.438" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="247" cy="373.438" r="4.2" fill="#215EA6"/>
+<line x1="247" y1="373.438" x2="298" y2="383.719" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="298" cy="383.719" r="4.2" fill="#215EA6"/>
+<line x1="298" y1="383.719" x2="349" y2="388.859" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="349" cy="388.859" r="4.2" fill="#215EA6"/>
+<line x1="349" y1="388.859" x2="400" y2="391.43" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="400" cy="391.43" r="4.2" fill="#215EA6"/>
+<line x1="400" y1="391.43" x2="451" y2="392.715" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="451" cy="392.715" r="4.2" fill="#215EA6"/>
+<text x="761" y="171" font-size="22" fill="#102D47" font-weight="660" text-anchor="middle" letter-spacing="0">Worst inverse TV</text>
+<line x1="581" y1="394" x2="938" y2="394" stroke="#CCD9DB" stroke-width="1.4"/>
+<text x="569" y="399" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">0</text>
+<line x1="581" y1="347" x2="938" y2="347" stroke="#CCD9DB" stroke-width="1.4"/>
+<text x="569" y="352" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">0.25</text>
+<line x1="581" y1="300" x2="938" y2="300" stroke="#CCD9DB" stroke-width="1.4"/>
+<text x="569" y="305" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">0.5</text>
+<line x1="581" y1="253" x2="938" y2="253" stroke="#CCD9DB" stroke-width="1.4"/>
+<text x="569" y="258" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">0.75</text>
+<line x1="581" y1="206" x2="938" y2="206" stroke="#CCD9DB" stroke-width="1.4"/>
+<text x="569" y="211" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">1</text>
+<text x="581" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">1</text>
+<text x="632" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">2</text>
+<text x="683" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">3</text>
+<text x="734" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">4</text>
+<text x="785" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">5</text>
+<text x="836" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">6</text>
+<text x="887" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">7</text>
+<text x="938" y="419" font-size="15" fill="#516779" font-weight="620" text-anchor="middle" letter-spacing="0">8</text>
+<circle cx="581" cy="210.255" r="4.2" fill="#102D47"/>
+<line x1="581" y1="210.255" x2="632" y2="229.403" stroke="#102D47" stroke-width="2.4"/>
+<circle cx="632" cy="229.403" r="4.2" fill="#102D47"/>
+<line x1="632" y1="229.403" x2="683" y2="267.798" stroke="#102D47" stroke-width="2.4"/>
+<circle cx="683" cy="267.798" r="4.2" fill="#102D47"/>
+<line x1="683" y1="267.798" x2="734" y2="307.488" stroke="#102D47" stroke-width="2.4"/>
+<circle cx="734" cy="307.488" r="4.2" fill="#102D47"/>
+<line x1="734" y1="307.488" x2="785" y2="339.137" stroke="#102D47" stroke-width="2.4"/>
+<circle cx="785" cy="339.137" r="4.2" fill="#102D47"/>
+<line x1="785" y1="339.137" x2="836" y2="361.101" stroke="#102D47" stroke-width="2.4"/>
+<circle cx="836" cy="361.101" r="4.2" fill="#102D47"/>
+<line x1="836" y1="361.101" x2="887" y2="375.079" stroke="#102D47" stroke-width="2.4"/>
+<circle cx="887" cy="375.079" r="4.2" fill="#102D47"/>
+<line x1="887" y1="375.079" x2="938" y2="383.463" stroke="#102D47" stroke-width="2.4"/>
+<circle cx="938" cy="383.463" r="4.2" fill="#102D47"/>
+<circle cx="581" cy="244.296" r="4.2" fill="#A74024"/>
+<line x1="581" y1="244.296" x2="632" y2="297.661" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="632" cy="297.661" r="4.2" fill="#A74024"/>
+<line x1="632" y1="297.661" x2="683" y2="338.357" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="683" cy="338.357" r="4.2" fill="#A74024"/>
+<line x1="683" y1="338.357" x2="734" y2="363.753" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="734" cy="363.753" r="4.2" fill="#A74024"/>
+<line x1="734" y1="363.753" x2="785" y2="378.184" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="785" cy="378.184" r="4.2" fill="#A74024"/>
+<line x1="785" y1="378.184" x2="836" y2="385.95" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="836" cy="385.95" r="4.2" fill="#A74024"/>
+<line x1="836" y1="385.95" x2="887" y2="389.984" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="887" cy="389.984" r="4.2" fill="#A74024"/>
+<line x1="887" y1="389.984" x2="938" y2="392.027" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="938" cy="392.027" r="4.2" fill="#A74024"/>
+<circle cx="581" cy="339.167" r="4.2" fill="#006E66"/>
+<line x1="581" y1="339.167" x2="632" y2="370.01" stroke="#006E66" stroke-width="2.4"/>
+<circle cx="632" cy="370.01" r="4.2" fill="#006E66"/>
+<line x1="632" y1="370.01" x2="683" y2="383.505" stroke="#006E66" stroke-width="2.4"/>
+<circle cx="683" cy="383.505" r="4.2" fill="#006E66"/>
+<line x1="683" y1="383.505" x2="734" y2="389.408" stroke="#006E66" stroke-width="2.4"/>
+<circle cx="734" cy="389.408" r="4.2" fill="#006E66"/>
+<line x1="734" y1="389.408" x2="785" y2="391.991" stroke="#006E66" stroke-width="2.4"/>
+<circle cx="785" cy="391.991" r="4.2" fill="#006E66"/>
+<line x1="785" y1="391.991" x2="836" y2="393.121" stroke="#006E66" stroke-width="2.4"/>
+<circle cx="836" cy="393.121" r="4.2" fill="#006E66"/>
+<line x1="836" y1="393.121" x2="887" y2="393.615" stroke="#006E66" stroke-width="2.4"/>
+<circle cx="887" cy="393.615" r="4.2" fill="#006E66"/>
+<line x1="887" y1="393.615" x2="938" y2="393.832" stroke="#006E66" stroke-width="2.4"/>
+<circle cx="938" cy="393.832" r="4.2" fill="#006E66"/>
+<text x="273" y="456" font-size="17" fill="#215EA6" font-weight="630" text-anchor="middle" letter-spacing="0">Depth in reduced letters</text>
+<text x="760" y="448" font-size="16" fill="#102D47" font-weight="630" text-anchor="middle" letter-spacing="0">Inverse steps</text>
+<circle cx="604" cy="472" r="5" fill="#006E66"/>
+<text x="615" y="478" font-size="16" fill="#006E66" font-weight="630" text-anchor="start" letter-spacing="0">1 trit</text>
+<circle cx="720" cy="472" r="5" fill="#A74024"/>
+<text x="731" y="478" font-size="16" fill="#A74024" font-weight="630" text-anchor="start" letter-spacing="0">3 trits</text>
+<circle cx="836" cy="472" r="5" fill="#102D47"/>
+<text x="847" y="478" font-size="16" fill="#102D47" font-weight="630" text-anchor="start" letter-spacing="0">5 trits</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Read one digit block per step. On the right the record names every unit letter and marks the other steps.</text>
+</g>
+</svg>

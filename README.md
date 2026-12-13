@@ -62,7 +62,9 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 23 · The master theorem of arithmetic Haarness](Chapters/CH23.md) opens Book VIII. The [general Primorial Haarness theorem](Chapters/CH23.md#general-primorial-haarness) traces a final discrepancy back to the exact votes, boundaries and choices that can affect it. For additive boxes it gives the joint order of loss when digit distributions and physical weights change together. [Session 024](Sessions/024.md) records its scope and checks.
 
-Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
+[Chapter 24 · Applications, exact limits and research frontier](Chapters/CH24.md) closes Book VIII. It opens with two disjoint lists having identical pairwise CRT histograms and ends with a one-colour criterion for numerical reach. The [closing inventory](Chapters/CH24.md#inventory) separates proved estimates, computations, conditional applications and two open conjectures. [Session 025](Sessions/025.md) records the checks.
+
+Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. All 24 chapters have manuscript text. Further questions extend the relevant chapter in place.
 
 | Book | Subject | Chapter files |
 |---|---|---|

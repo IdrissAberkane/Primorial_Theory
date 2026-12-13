@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt24-5-title pt24-5-desc">
+<title id="pt24-5-title">How much error can one boundary carry?</title>
+<desc id="pt24-5-desc">The positive and negative envelopes both reach eight fifths. The shaded comparison uses length six.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 24      ·      FIG. 24.5</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How much error can one boundary carry?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Sieve by 2, 3 and 5. Each dot gives the largest signed count deviation at one interval length.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="45" y="164" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">SURPLUS</text>
+<text x="468" y="164" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">At six     7/5</text>
+<line x1="80" y1="435.0" x2="470" y2="435.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="440.0" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0</text>
+<line x1="80" y1="381.4" x2="470" y2="381.4" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="386.4" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2/5</text>
+<line x1="80" y1="327.8" x2="470" y2="327.8" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="332.8" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">4/5</text>
+<line x1="80" y1="274.2" x2="470" y2="274.2" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="279.2" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">6/5</text>
+<line x1="80" y1="220.6" x2="470" y2="220.6" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="225.6" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">8/5</text>
+<text x="80" y="460" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">0</text>
+<text x="158" y="460" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">6</text>
+<text x="236" y="460" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">12</text>
+<text x="314" y="460" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">18</text>
+<text x="392" y="460" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">24</text>
+<text x="470" y="460" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">30</text>
+<line x1="80" y1="435.0" x2="93" y2="336.73" stroke="#006E66" stroke-width="2.8"/>
+<line x1="93" y1="336.73" x2="119" y2="274.2" stroke="#006E66" stroke-width="2.8"/>
+<line x1="158" y1="247.4" x2="158" y2="435.0" stroke="#215EA6" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="158" cy="247.4" r="5" fill="#215EA6"/>
+<line x1="119" y1="274.2" x2="197" y2="220.6" stroke="#006E66" stroke-width="2.8"/>
+<line x1="197" y1="220.6" x2="470" y2="220.6" stroke="#006E66" stroke-width="2.8"/>
+<circle cx="80" cy="435.0" r="4" fill="#006E66"/>
+<circle cx="93" cy="336.73" r="4" fill="#006E66"/>
+<circle cx="106" cy="372.47" r="3.2" fill="#006E66"/>
+<circle cx="119" cy="274.2" r="4" fill="#006E66"/>
+<circle cx="132" cy="309.93" r="3.2" fill="#006E66"/>
+<circle cx="145" cy="345.67" r="3.2" fill="#006E66"/>
+<circle cx="158" cy="381.4" r="3.2" fill="#006E66"/>
+<circle cx="171" cy="283.13" r="3.2" fill="#006E66"/>
+<circle cx="184" cy="318.87" r="3.2" fill="#006E66"/>
+<circle cx="197" cy="220.6" r="4" fill="#006E66"/>
+<circle cx="210" cy="256.33" r="3.2" fill="#006E66"/>
+<circle cx="223" cy="292.07" r="3.2" fill="#006E66"/>
+<circle cx="236" cy="327.8" r="3.2" fill="#006E66"/>
+<circle cx="249" cy="229.53" r="3.2" fill="#006E66"/>
+<circle cx="262" cy="265.27" r="3.2" fill="#006E66"/>
+<circle cx="275" cy="301.0" r="3.2" fill="#006E66"/>
+<circle cx="288" cy="336.73" r="3.2" fill="#006E66"/>
+<circle cx="301" cy="238.47" r="3.2" fill="#006E66"/>
+<circle cx="314" cy="274.2" r="3.2" fill="#006E66"/>
+<circle cx="327" cy="309.93" r="3.2" fill="#006E66"/>
+<circle cx="340" cy="345.67" r="3.2" fill="#006E66"/>
+<circle cx="353" cy="247.4" r="3.2" fill="#006E66"/>
+<circle cx="366" cy="283.13" r="3.2" fill="#006E66"/>
+<circle cx="379" cy="318.87" r="3.2" fill="#006E66"/>
+<circle cx="392" cy="354.6" r="3.2" fill="#006E66"/>
+<circle cx="405" cy="256.33" r="3.2" fill="#006E66"/>
+<circle cx="418" cy="292.07" r="3.2" fill="#006E66"/>
+<circle cx="431" cy="327.8" r="3.2" fill="#006E66"/>
+<circle cx="444" cy="363.53" r="3.2" fill="#006E66"/>
+<circle cx="457" cy="399.27" r="3.2" fill="#006E66"/>
+<circle cx="470" cy="435.0" r="3.2" fill="#006E66"/>
+<text x="275" y="486" font-size="16" fill="#203C53" font-weight="550" text-anchor="middle" letter-spacing="0">Interval length</text>
+<text x="517" y="164" font-size="15" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="1">DEFICIT</text>
+<text x="940" y="164" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">At six     27/20</text>
+<line x1="552" y1="435.0" x2="942" y2="435.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="542" y="440.0" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0</text>
+<line x1="552" y1="381.4" x2="942" y2="381.4" stroke="#CCD9DB" stroke-width="1"/>
+<text x="542" y="386.4" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2/5</text>
+<line x1="552" y1="327.8" x2="942" y2="327.8" stroke="#CCD9DB" stroke-width="1"/>
+<text x="542" y="332.8" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">4/5</text>
+<line x1="552" y1="274.2" x2="942" y2="274.2" stroke="#CCD9DB" stroke-width="1"/>
+<text x="542" y="279.2" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">6/5</text>
+<line x1="552" y1="220.6" x2="942" y2="220.6" stroke="#CCD9DB" stroke-width="1"/>
+<text x="542" y="225.6" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">8/5</text>
+<text x="552" y="460" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">0</text>
+<text x="630" y="460" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">6</text>
+<text x="708" y="460" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">12</text>
+<text x="786" y="460" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">18</text>
+<text x="864" y="460" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">24</text>
+<text x="942" y="460" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">30</text>
+<line x1="552" y1="435.0" x2="617" y2="256.33" stroke="#A74024" stroke-width="2.8"/>
+<line x1="630" y1="254.1" x2="630" y2="435.0" stroke="#215EA6" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="630" cy="254.1" r="5" fill="#215EA6"/>
+<line x1="617" y1="256.33" x2="825" y2="220.6" stroke="#A74024" stroke-width="2.8"/>
+<line x1="825" y1="220.6" x2="942" y2="220.6" stroke="#A74024" stroke-width="2.8"/>
+<circle cx="552" cy="435.0" r="4" fill="#A74024"/>
+<circle cx="565" cy="399.27" r="3.2" fill="#A74024"/>
+<circle cx="578" cy="363.53" r="3.2" fill="#A74024"/>
+<circle cx="591" cy="327.8" r="3.2" fill="#A74024"/>
+<circle cx="604" cy="292.07" r="3.2" fill="#A74024"/>
+<circle cx="617" cy="256.33" r="4" fill="#A74024"/>
+<circle cx="630" cy="354.6" r="3.2" fill="#A74024"/>
+<circle cx="643" cy="318.87" r="3.2" fill="#A74024"/>
+<circle cx="656" cy="283.13" r="3.2" fill="#A74024"/>
+<circle cx="669" cy="247.4" r="3.2" fill="#A74024"/>
+<circle cx="682" cy="345.67" r="3.2" fill="#A74024"/>
+<circle cx="695" cy="309.93" r="3.2" fill="#A74024"/>
+<circle cx="708" cy="274.2" r="3.2" fill="#A74024"/>
+<circle cx="721" cy="238.47" r="3.2" fill="#A74024"/>
+<circle cx="734" cy="336.73" r="3.2" fill="#A74024"/>
+<circle cx="747" cy="301.0" r="3.2" fill="#A74024"/>
+<circle cx="760" cy="265.27" r="3.2" fill="#A74024"/>
+<circle cx="773" cy="229.53" r="3.2" fill="#A74024"/>
+<circle cx="786" cy="327.8" r="3.2" fill="#A74024"/>
+<circle cx="799" cy="292.07" r="3.2" fill="#A74024"/>
+<circle cx="812" cy="256.33" r="3.2" fill="#A74024"/>
+<circle cx="825" cy="220.6" r="4" fill="#A74024"/>
+<circle cx="838" cy="318.87" r="3.2" fill="#A74024"/>
+<circle cx="851" cy="283.13" r="3.2" fill="#A74024"/>
+<circle cx="864" cy="381.4" r="3.2" fill="#A74024"/>
+<circle cx="877" cy="345.67" r="3.2" fill="#A74024"/>
+<circle cx="890" cy="309.93" r="3.2" fill="#A74024"/>
+<circle cx="903" cy="274.2" r="3.2" fill="#A74024"/>
+<circle cx="916" cy="372.47" r="3.2" fill="#A74024"/>
+<circle cx="929" cy="336.73" r="3.2" fill="#A74024"/>
+<circle cx="942" cy="435.0" r="3.2" fill="#A74024"/>
+<text x="747" y="486" font-size="16" fill="#203C53" font-weight="550" text-anchor="middle" letter-spacing="0">Interval length</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At length six the blue marks allow a mixture of intervals. A single flat run reaches only 2/5 above or 3/5 below.</text>
+</g>
+</svg>

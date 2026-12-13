@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt24-8-title pt24-8-desc">
+<title id="pt24-8-title">The cost of a long wait in SG runs</title>
+<desc id="pt24-8-desc">Run densities alternate around one half. The signed differences are one half, minus one sixth, one eighteenth and so on.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 24      ·      FIG. 24.8</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The cost of a long wait in SG runs</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Count the horizontal actions still to come. One period contributes exactly the fraction shown on the left.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="44" y="162" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">A OR C LEFT</text>
+<text x="378" y="162" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">RUN FRACTION</text>
+<text x="697" y="162" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">EXACT</text>
+<text x="867" y="162" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">LESS ½</text>
+<line x1="166" y1="192" x2="166" y2="464" stroke="#CCD9DB" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="166" y="186" font-size="14" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="280" y1="192" x2="280" y2="464" stroke="#CCD9DB" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="280" y="186" font-size="14" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">¼</text>
+<line x1="394" y1="192" x2="394" y2="464" stroke="#006E66" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="394" y="186" font-size="14" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">½</text>
+<line x1="508" y1="192" x2="508" y2="464" stroke="#CCD9DB" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="508" y="186" font-size="14" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">¾</text>
+<line x1="622" y1="192" x2="622" y2="464" stroke="#CCD9DB" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="622" y="186" font-size="14" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="92" y="220" font-size="18" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="166" y1="214" x2="622" y2="214" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="394" y1="214" x2="622.0" y2="214" stroke="#006E66" stroke-width="5"/>
+<circle cx="622.0" cy="214" r="6" fill="#006E66"/>
+<text x="697" y="220" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="792" y="198" width="150" height="32" rx="5" fill="#DBF0E9"/>
+<text x="867" y="220" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+1/2</text>
+<text x="92" y="259" font-size="18" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="166" y1="253" x2="622" y2="253" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="394" y1="253" x2="318.0" y2="253" stroke="#A74024" stroke-width="5"/>
+<circle cx="318.0" cy="253" r="6" fill="#A74024"/>
+<text x="697" y="259" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1/3</text>
+<rect x="792" y="237" width="150" height="32" rx="5" fill="#FCE5D5"/>
+<text x="867" y="259" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−1/6</text>
+<text x="92" y="298" font-size="18" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="166" y1="292" x2="622" y2="292" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="394" y1="292" x2="419.33333333333337" y2="292" stroke="#006E66" stroke-width="5"/>
+<circle cx="419.33333333333337" cy="292" r="6" fill="#006E66"/>
+<text x="697" y="298" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5/9</text>
+<rect x="792" y="276" width="150" height="32" rx="5" fill="#DBF0E9"/>
+<text x="867" y="298" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+1/18</text>
+<text x="92" y="337" font-size="18" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="166" y1="331" x2="622" y2="331" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="394" y1="331" x2="385.55555555555554" y2="331" stroke="#A74024" stroke-width="5"/>
+<circle cx="385.55555555555554" cy="331" r="6" fill="#A74024"/>
+<text x="697" y="337" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">13/27</text>
+<rect x="792" y="315" width="150" height="32" rx="5" fill="#FCE5D5"/>
+<text x="867" y="337" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−1/54</text>
+<text x="92" y="376" font-size="18" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="166" y1="370" x2="622" y2="370" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="394" y1="370" x2="396.81481481481484" y2="370" stroke="#006E66" stroke-width="5"/>
+<circle cx="396.81481481481484" cy="370" r="6" fill="#006E66"/>
+<text x="697" y="376" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">41/81</text>
+<rect x="792" y="354" width="150" height="32" rx="5" fill="#DBF0E9"/>
+<text x="867" y="376" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+1/162</text>
+<text x="92" y="415" font-size="18" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="166" y1="409" x2="622" y2="409" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="394" y1="409" x2="393.0617283950617" y2="409" stroke="#A74024" stroke-width="5"/>
+<circle cx="393.0617283950617" cy="409" r="6" fill="#A74024"/>
+<text x="697" y="415" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">121/243</text>
+<rect x="792" y="393" width="150" height="32" rx="5" fill="#FCE5D5"/>
+<text x="867" y="415" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−1/486</text>
+<text x="92" y="454" font-size="18" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<line x1="166" y1="448" x2="622" y2="448" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="394" y1="448" x2="394.3127572016461" y2="448" stroke="#006E66" stroke-width="5"/>
+<circle cx="394.3127572016461" cy="448" r="6" fill="#006E66"/>
+<text x="697" y="454" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">365/729</text>
+<rect x="792" y="432" width="150" height="32" rx="5" fill="#DBF0E9"/>
+<text x="867" y="454" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+1/1458</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Each earlier wait has one third of the preceding influence on the run fraction, with the opposite sign.</text>
+</g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt24-1-title pt24-1-desc">
+<title id="pt24-1-title">Eight sites hidden from all two-clock readings</title>
+<desc id="pt24-1-desc">The eight subset sums of 77, 55 and 35 have alternating signs. The two rows differ by 35, and vertically paired entries have equal residue modulo 35 and opposite sign.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 24      ·      FIG. 24.1</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Eight sites hidden from all two-clock readings</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Use the clocks 5, 7 and 11. The two populations each put a quarter of their mass at four sites.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="151" y="169" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="151" y1="239" x2="151" y2="353" stroke="#215EA6" stroke-width="2"/>
+<rect x="62" y="188" width="178" height="70" rx="8" fill="#DBF0E9"/>
+<text x="151" y="232" font-size="30" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<circle cx="88" cy="223" r="5" fill="#006E66"/>
+<rect x="62" y="346" width="178" height="70" rx="8" fill="#FCE5D5"/>
+<text x="151" y="390" font-size="30" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">35</text>
+<circle cx="88" cy="381" r="5" fill="#A74024"/>
+<rect x="79" y="283" width="144" height="36" rx="6" fill="#E1ECFB"/>
+<text x="151" y="307" font-size="18" fill="#215EA6" font-weight="640" text-anchor="middle" letter-spacing="0">0 mod 35</text>
+<text x="383" y="169" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">77</text>
+<line x1="383" y1="239" x2="383" y2="353" stroke="#215EA6" stroke-width="2"/>
+<rect x="294" y="188" width="178" height="70" rx="8" fill="#FCE5D5"/>
+<text x="383" y="232" font-size="30" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">77</text>
+<circle cx="320" cy="223" r="5" fill="#A74024"/>
+<rect x="294" y="346" width="178" height="70" rx="8" fill="#DBF0E9"/>
+<text x="383" y="390" font-size="30" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">112</text>
+<circle cx="320" cy="381" r="5" fill="#006E66"/>
+<rect x="311" y="283" width="144" height="36" rx="6" fill="#E1ECFB"/>
+<text x="383" y="307" font-size="18" fill="#215EA6" font-weight="640" text-anchor="middle" letter-spacing="0">7 mod 35</text>
+<text x="615" y="169" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">77 + 55</text>
+<line x1="615" y1="239" x2="615" y2="353" stroke="#215EA6" stroke-width="2"/>
+<rect x="526" y="188" width="178" height="70" rx="8" fill="#DBF0E9"/>
+<text x="615" y="232" font-size="30" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">132</text>
+<circle cx="552" cy="223" r="5" fill="#006E66"/>
+<rect x="526" y="346" width="178" height="70" rx="8" fill="#FCE5D5"/>
+<text x="615" y="390" font-size="30" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">167</text>
+<circle cx="552" cy="381" r="5" fill="#A74024"/>
+<rect x="543" y="283" width="144" height="36" rx="6" fill="#E1ECFB"/>
+<text x="615" y="307" font-size="18" fill="#215EA6" font-weight="640" text-anchor="middle" letter-spacing="0">27 mod 35</text>
+<text x="847" y="169" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">55</text>
+<line x1="847" y1="239" x2="847" y2="353" stroke="#215EA6" stroke-width="2"/>
+<rect x="758" y="188" width="178" height="70" rx="8" fill="#FCE5D5"/>
+<text x="847" y="232" font-size="30" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">55</text>
+<circle cx="784" cy="223" r="5" fill="#A74024"/>
+<rect x="758" y="346" width="178" height="70" rx="8" fill="#DBF0E9"/>
+<text x="847" y="390" font-size="30" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">90</text>
+<circle cx="784" cy="381" r="5" fill="#006E66"/>
+<rect x="775" y="283" width="144" height="36" rx="6" fill="#E1ECFB"/>
+<text x="847" y="307" font-size="18" fill="#215EA6" font-weight="640" text-anchor="middle" letter-spacing="0">20 mod 35</text>
+<circle cx="91" cy="459" r="7" fill="#006E66"/>
+<text x="108" y="466" font-size="19" fill="#006E66" font-weight="660" text-anchor="start" letter-spacing="0">Even number of increments</text>
+<circle cx="530" cy="459" r="7" fill="#A74024"/>
+<text x="547" y="466" font-size="19" fill="#A74024" font-weight="660" text-anchor="start" letter-spacing="0">Odd number of increments</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Adding 35 changes only the clock modulo 11. The other two clocks report the same pair on each vertical line.</text>
+</g>
+</svg>

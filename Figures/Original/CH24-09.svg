@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt24-9-title pt24-9-desc">
+<title id="pt24-9-title">One choice changes the parent of two</title>
+<desc id="pt24-9-desc">The clock excludes offset 9 in the first column. At class 5, selecting 14 instead of 5 gives a second fixed point. Each of the two cases occurs in thirty-two stationary tables.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 24      ·      FIG. 24.9</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One choice changes the parent of two</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The contracting letters must cover all nine classes. Choose one offset per column.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="44" y="174" font-size="20" fill="#102D47" font-weight="630" text-anchor="start" letter-spacing="0">Class mod 9</text>
+<text x="44" y="238" font-size="20" fill="#102D47" font-weight="630" text-anchor="start" letter-spacing="0">First offset</text>
+<text x="44" y="301" font-size="20" fill="#102D47" font-weight="630" text-anchor="start" letter-spacing="0">Second offset</text>
+<text x="254" y="174" font-size="19" fill="#102D47" font-weight="640" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="221" y="205" width="66" height="47" rx="6" fill="#102D47"/>
+<text x="254" y="237" font-size="22" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="221" y="268" width="66" height="47" rx="6" fill="#FCFCF8"/>
+<line x1="236" y1="293" x2="272" y2="293" stroke="#516779" stroke-width="2"/>
+<text x="254" y="300" font-size="22" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">9</text>
+<text x="336" y="174" font-size="19" fill="#102D47" font-weight="640" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="303" y="205" width="66" height="47" rx="6" fill="#E1ECFB"/>
+<text x="336" y="237" font-size="22" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="303" y="268" width="66" height="47" rx="6" fill="#E1ECFB"/>
+<text x="336" y="300" font-size="22" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">10</text>
+<text x="418" y="174" font-size="19" fill="#102D47" font-weight="640" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="385" y="205" width="66" height="47" rx="6" fill="#E1ECFB"/>
+<text x="418" y="237" font-size="22" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="385" y="268" width="66" height="47" rx="6" fill="#E1ECFB"/>
+<text x="418" y="300" font-size="22" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">11</text>
+<text x="500" y="174" font-size="19" fill="#102D47" font-weight="640" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="467" y="205" width="66" height="47" rx="6" fill="#E1ECFB"/>
+<text x="500" y="237" font-size="22" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="467" y="268" width="66" height="47" rx="6" fill="#E1ECFB"/>
+<text x="500" y="300" font-size="22" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">12</text>
+<text x="582" y="174" font-size="19" fill="#102D47" font-weight="640" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="549" y="205" width="66" height="47" rx="6" fill="#E1ECFB"/>
+<text x="582" y="237" font-size="22" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="549" y="268" width="66" height="47" rx="6" fill="#E1ECFB"/>
+<text x="582" y="300" font-size="22" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">13</text>
+<text x="664" y="174" font-size="19" fill="#102D47" font-weight="640" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="631" y="205" width="66" height="47" rx="6" fill="#DBF0E9"/>
+<text x="664" y="237" font-size="22" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="631" y="268" width="66" height="47" rx="6" fill="#FCE5D5"/>
+<text x="664" y="300" font-size="22" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">14</text>
+<text x="746" y="174" font-size="19" fill="#102D47" font-weight="640" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="713" y="205" width="66" height="47" rx="6" fill="#E1ECFB"/>
+<text x="746" y="237" font-size="22" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="713" y="268" width="66" height="47" rx="6" fill="#E1ECFB"/>
+<text x="746" y="300" font-size="22" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">15</text>
+<text x="828" y="174" font-size="19" fill="#102D47" font-weight="640" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="795" y="205" width="66" height="47" rx="6" fill="#102D47"/>
+<text x="828" y="237" font-size="22" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">7</text>
+<text x="828" y="300" font-size="19" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">—</text>
+<text x="910" y="174" font-size="19" fill="#102D47" font-weight="640" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="877" y="205" width="66" height="47" rx="6" fill="#102D47"/>
+<text x="910" y="237" font-size="22" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">8</text>
+<text x="910" y="300" font-size="19" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">—</text>
+<line x1="40" y1="188" x2="960" y2="188" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="45" y="345" width="441" height="124" rx="9" fill="#DBF0E9"/>
+<text x="266" y="382" font-size="20" fill="#006E66" font-weight="620" text-anchor="middle" letter-spacing="0">Choose offset 5 on label 3</text>
+<text x="266" y="420" font-size="26" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">Parent of 2 is 1</text>
+<text x="266" y="449" font-size="17" fill="#006E66" font-weight="580" text-anchor="middle" letter-spacing="0">32 tables</text>
+<rect x="514" y="345" width="441" height="124" rx="9" fill="#FCE5D5"/>
+<text x="735" y="382" font-size="20" fill="#A74024" font-weight="620" text-anchor="middle" letter-spacing="0">Choose offset 14 on label 2</text>
+<text x="735" y="420" font-size="26" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">Parent of 2 is 2</text>
+<text x="735" y="449" font-size="17" fill="#A74024" font-weight="580" text-anchor="middle" letter-spacing="0">32 tables</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The clock rules out 9. Dark cells are compulsory. The five blue columns give two choices each.</text>
+</g>
+</svg>

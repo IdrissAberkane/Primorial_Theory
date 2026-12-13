@@ -544,3 +544,26 @@ Each [chapter figure](../Chapters/CH23.md) is a self-contained SVG. Run its gene
 ## Session 024.1
 
 [8.17](Original/CH08-17.svg) lists the second waits for all nine phase pairs. [8.18](Original/CH08-18.svg) shows the multiplicities and common heights of successive observation blocks.
+
+## Chapter 24 · Applications, exact limits and research frontier
+
+Each [chapter figure](../Chapters/CH24.md) is a self-contained SVG. Run its generator with Python 3 and the option `-B` to reproduce the saved bytes. Use `--write` only when deliberately revising the plate. The [shared layout](../Tools/ch24_plate.py) uses the same dimensions as Chapter 23.
+
+| Plate | Generator | Mathematical content |
+|---|---|---|
+| [24.1](Original/CH24-01.svg) | [Part A](../Tools/ch24_recovery.py) | Eight sites hidden from all two-clock readings |
+| [24.2](Original/CH24-02.svg) | [Part A](../Tools/ch24_recovery.py) | Saving 22 positions by using more sites |
+| [24.3](Original/CH24-03.svg) | [Part B](../Tools/ch24_primes.py) | When two primes mark the same integer |
+| [24.4](Original/CH24-04.svg) | [Part B](../Tools/ch24_primes.py) | What four sectors lose |
+| [24.5](Original/CH24-05.svg) | [Part C](../Tools/ch24_sieve.py) | How much error can one boundary carry? |
+| [24.6](Original/CH24-06.svg) | [Part C](../Tools/ch24_sieve.py) | Which votes can be removed? |
+| [24.7](Original/CH24-07.svg) | [Part D](../Tools/ch24_rigidity.py) | Where the vertical letters enter the binary word |
+| [24.8](Original/CH24-08.svg) | [Part D](../Tools/ch24_rigidity.py) | The cost of a long wait in SG runs |
+| [24.9](Original/CH24-09.svg) | [Part E](../Tools/ch24_dynamics.py) | One choice changes the parent of two |
+| [24.10](Original/CH24-10.svg) | [Part E](../Tools/ch24_dynamics.py) | Two trees or one, the same curves |
+| [24.11](Original/CH24-11.svg) | [Part F](../Tools/ch24_phases.py) | The last nine bits can miss all eight Vs |
+| [24.12](Original/CH24-12.svg) | [Part F](../Tools/ch24_phases.py) | Twelve cells with the same number of votes |
+| [24.13](Original/CH24-13.svg) | [Part G](../Tools/ch24_hurwitz.py) | Which population carries the error? |
+| [24.14](Original/CH24-14.svg) | [Part G](../Tools/ch24_hurwitz.py) | The missing seeds must reproduce their own mass |
+| [24.15](Original/CH24-15.svg) | [Part H](../Tools/ch24_detection.py) | How the root can hide an omission |
+| [24.16](Original/CH24-16.svg) | [Part H](../Tools/ch24_detection.py) | What it costs to miss a seed |

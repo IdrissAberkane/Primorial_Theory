@@ -48,6 +48,20 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 
 **Arithmodynamics** studies these entropies, constrained transformations and expenditure. A permutation, a coordinate average and a refinement of an observation are three different operations. Specify the measure before and after each operation. In particular, entropy and normalized Haarness have different denominators under refinement. See [GEN#P06][], [ARC#s03][], [ARC#s09][] and [ARC#s10][].
 
+### Applications and exact limits in [Chapter 24](../Chapters/CH24.md)
+
+| Notation | Convention |
+|---|---|
+| $b,\epsilon_t,M_t$ in A | Signed difference of two probability laws, greatest absolute cylinder difference on at most $t$ coordinates, first span of nonuniqueness with unrestricted support. A span $L$ contains $L+1$ integers. |
+| $X,\Delta,E,T$ in B | $\sqrt n$, $X^{-7/82}\log^{175/82}(2X)$, $\pi(X)\Delta$ and $H/(X\Delta)$ for interval length $H$. Band primes lie above $\alpha X$ with fixed $\alpha>0$. |
+| $x,B_2,B_\infty$ in C | Reciprocal cap on half the variation of the weights, and worst relative sieve errors in root mean square over translations or at a single translation. |
+| $R,m,\alpha_r$ in D | SG runs, SG digits and the limiting run fraction for a long V wait with $r$ horizontal actions still to come. |
+| $B,D,c$ in E | Binary block size, nonunit denominator and $B-D$. The inverse is driven by independent uniform binary labels. |
+| $u,v(u),H$ in F | Half-coordinate $(x+1)/2$, reduced V cost with infinite cost if unreached, bit ceiling for $u\le2^H$. $U(Q)$ here is the cumulative V budget of CH09.COR006. |
+| $H,W_k,U_k,\Delta_k$ in G | At $s=9/8$ the full odd weight, reached and outstanding weights with at most $k$ individual Xs, and maximum colour error from the full weighted odd reference. V runs are unrestricted. Colour order A, B, C means odd residues 2, 0, 1 modulo three. |
+| $\delta,E_q,\eta_q$ in H | At fixed $s>1$ the missing fraction, the projected TV and the signed reading of the class of 1 in (59). $E_q$ here differs from the affine correction $E_k$ in G. |
+| $D_k,d,\lambda_s$ in H | Late weight divided by full weight, upper limiting ratio of reduced depth to $\log(3x+1)$ among reached odds, and lower exponential rate of the late fraction. Always $U_k/H=U_\infty/H+D_k$. |
+
 ### Arithmetic Haarness in [Chapter 23](../Chapters/CH23.md)
 
 | Notation | Convention |
