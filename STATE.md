@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 016.1 · 13 December 2026 · [Book VIII reminder](Sessions/016.1.md)**
+
+**Pending after Chapter 23.** When reporting completion of [Chapter 23](Chapters/CH23.md), remind the author to add the **de Finetti Angle**, the **Mersenne Transform** and a **complete theory of Chinese overshoots** before [Chapter 24](Chapters/CH24.md). Record delivery in that session and update the [roadmap status](ROADMAP_STATUS.md) so the reminder is given once.
+
 **Checkpoint 016 · 13 December 2026 · Protected arithmetic mixing**
 
 [Session 016](Sessions/016.md) closes Book V with [CH15](Chapters/CH15.md), local tag `chapter-15`. Its 32 results have 94 direct dependencies, sixteen coloured figures and eight Lean units. [Roadmap status](ROADMAP_STATUS.md) maps the nine approved briefs still to write to the results they can use. The first 15 of 24 chapters have manuscript text.

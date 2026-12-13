@@ -1,6 +1,6 @@
 # Primorial Theory · Where the manuscript stands
 
-**13 December 2026 · [Session 016](Sessions/016.md)**
+**13 December 2026 · [Session 016](Sessions/016.md) · [Book VIII reminder](Sessions/016.1.md)**
 
 **15 of 24 chapters have manuscript text.** Book V now closes with the [protected arithmetic mixing theorem](Chapters/CH15.md). Nine chapters in Books VI–VIII still contain their approved briefs only. The fraction $15/24=62.5\%$ measures chapters drafted. It assigns no estimate of time or difficulty to the unsolved problems.
 
@@ -18,6 +18,7 @@
 | VII | [21 · General short windows](Chapters/CH21.md) | Give bounds uniform in the starting point for intervals and suitable progressions with $p\ll L\ll P$. State which observables and resolutions they cover. | [CH01.THM002](Chapters/CH01.md) and [CH14.THM005–006](Chapters/CH14.md) give energy and packet estimates. A mean over translations needs further argument to become a uniform bound. |
 | VII | [22 · Taboo spectra](Chapters/CH22.md) | Treat forbidden residues, simultaneous divisibility and higher correlations. Explain how small marginal errors coexist with the relative coprimality ratio tending to $e^\gamma/2$ in the Legendre window. | The [approved benchmark](Chapters/CH22.md) specifies the comparison. The support and interaction calculations in [Chapter 1](Chapters/CH01.md) distinguish individual from joint observations. |
 | VIII | [23 · Master theorem](Chapters/CH23.md) | Combine the quantitative bounds by population, observation, resolution, boundary, symmetry, precision and expenditure. Identify sharp cases and propagation of errors. | [CH15.THM001](Chapters/CH15.md) gives an exact survival test when additions and transport choices vary independently. Chapters 16–22 must supply volume estimates to feed into the synthesis. |
+| VIII | **After 23, before 24** | **Remind the author** to introduce the **de Finetti Angle** and the **Mersenne Transform**, and to develop a **complete theory of Chinese overshoots**. | [Session 016.1](Sessions/016.1.md) · Pending reminder. |
 | VIII | [24 · Applications and exact limits](Chapters/CH24.md) | Inventory prime, sieve, Diophantine and mixed-radix applications. Separate unconditional results, conditional implications and conjectures. Revisit numerical reach and the Hurwitz criterion. | [CH13.COR007](Chapters/CH13.md), [CH14.THM008](Chapters/CH14.md) and [CH15.COR007–008](Chapters/CH15.md) give explicit tests and bounds on the ACV side. |
 
 ## The five principal objectives
