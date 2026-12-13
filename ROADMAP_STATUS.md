@@ -1,18 +1,18 @@
 # Primorial Theory · Where the manuscript stands
 
-**13 December 2026 · [Session 023](Sessions/023.md) · [Book VIII reminder](Sessions/016.1.md)**
+**13 December 2026 · [Session 024](Sessions/024.md) · [Book VIII reminder](Sessions/016.1.md)**
 
-**22 of 24 chapters have manuscript text.** [Taboo spectra and collective arithmetic observables](Chapters/CH22.md) closes Book VII. The fraction $22/24$ measures chapters drafted. It gives no estimate of the difficulty of future results.
+**23 of 24 chapters have manuscript text.** [The master theorem of arithmetic Haarness](Chapters/CH23.md) opens Book VIII. The fraction $23/24$ measures chapters drafted. It gives no estimate of the difficulty of future results.
 
 [Approved roadmap](ROADMAP.md) · [Current state](STATE.md) · [Theorem ledger](THEOREM_LEDGER.md) · [Proof audit](PROOF_AUDIT.md)
 
-## Two chapters to write
+## One chapter to write
 
 | Book | Chapter | What the chapter must settle | Results already available |
 |---|---|---|---|
-| VIII | [23 · Master theorem](Chapters/CH23.md) | Combine the quantitative bounds by population, observation, resolution, boundary, symmetry, precision and expenditure. Identify sharp cases and propagation of errors. | [CH15.THM001](Chapters/CH15.md) gives an exact survival test when additions and transport choices vary independently. [CH16.THM003–004](Chapters/CH16.md) distinguish uniform tiling from coverage. [CH17.THM008](Chapters/CH17.md) gives joint estimates under free placement. [CH18.PROP008](Chapters/CH18.md) gives an inverse test for a proposed score under expected sector constraints. [CH19.COR008](Chapters/CH19.md) combines inherited labels and spin estimates with explicit mass denominators. [CH20.COR008](Chapters/CH20.md) distinguishes exact angles from arcs. [CH21.COR008](Chapters/CH21.md#short-window) gives the observation thresholds and a bound for signed sums of boxes. [CH22.COR008](Chapters/CH22.md#collective-rigidity) gives the exact and rounded tests for translated sieve counts and separates the relative error for a random start from the maximum over starts. |
-| VIII | **After 23, before 24** | **Remind the author** to introduce the **de Finetti Angle** and the **Mersenne Transform**, and to develop a **complete theory of Chinese overshoots**. | [Session 016.1](Sessions/016.1.md) · Pending reminder. |
-| VIII | [24 · Applications and exact limits](Chapters/CH24.md) | Inventory prime, sieve, Diophantine and mixed-radix applications. Separate unconditional results, conditional implications and conjectures. Revisit numerical reach and the Hurwitz criterion. | [CH13.COR007](Chapters/CH13.md), [CH14.THM008](Chapters/CH14.md) and [CH15.COR007–008](Chapters/CH15.md) give explicit tests and bounds on the ACV side. |
+| VIII | [24 · Applications and exact limits](Chapters/CH24.md) | Inventory prime, sieve, Diophantine and mixed-radix applications. Separate unconditional results, conditional implications and conjectures. Revisit numerical reach and the Hurwitz criterion. | [CH13.COR007](Chapters/CH13.md), [CH14.THM008](Chapters/CH14.md) and [CH15.COR007–008](Chapters/CH15.md) give explicit tests and bounds on the ACV side. [CH23.COR008](Chapters/CH23.md#general-primorial-haarness) supplies the signed propagation and joint volume estimates. |
+
+**Between Chapters 23 and 24.** The [author’s reminder](Sessions/016.1.md) was delivered once with [Session 024](Sessions/024.md). The three additions are separate from the approved chapter briefs.
 
 ## The five principal objectives
 
@@ -34,4 +34,4 @@ The [approved sequence](Archive/S12.md) names five principal objectives. The two
 
 ## Verification and delivery
 
-The [ledger](THEOREM_LEDGER.md) separates 160 imported results from 610 manuscript results. The [formal reports](Lean/README.md) identify precisely which components Lean checks. The proofs also use written arguments and reproducible computations. The [assembly specification](Foundations/ASSEMBLY.md) is reserved for the requested single self-contained offline HTML. Assembly awaits explicit instruction.
+The [ledger](THEOREM_LEDGER.md) separates 160 imported results from 643 manuscript results. The [formal reports](Lean/README.md) identify precisely which components Lean checks. The proofs also use written arguments and reproducible computations. The [assembly specification](Foundations/ASSEMBLY.md) is reserved for the requested single self-contained offline HTML. Assembly awaits explicit instruction.

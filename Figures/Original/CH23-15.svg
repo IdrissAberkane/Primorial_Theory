@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-15-title pt23-15-desc">
+<title id="pt23-15-title">How much can a mean budget change the even share?</title>
+<desc id="pt23-15-desc">The excess over one half rises from zero under a per-packet cap to three eighths when half the packets may be B. The table shows the attainable excess and gap for whole packets.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.15</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How much can a mean budget change the even share?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">A costs 0 and gives one even and one odd vote. B costs 2 and gives six even votes. The budget is 1.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="19" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Excess even share</text>
+<text x="507" y="166" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">3t / (2 + 4t)</text>
+<line x1="540" y1="151" x2="540" y2="475" stroke="#CCD9DB" stroke-width="1"/>
+<text x="570" y="166" font-size="19" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">N whole packets at mean cost at most 1</text>
+<line x1="84" y1="421" x2="489" y2="421" stroke="#CCD9DB" stroke-width="1"/>
+<text x="72" y="426" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0</text>
+<line x1="84" y1="352" x2="489" y2="352" stroke="#CCD9DB" stroke-width="1"/>
+<text x="72" y="357" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1/8</text>
+<line x1="84" y1="283" x2="489" y2="283" stroke="#CCD9DB" stroke-width="1"/>
+<text x="72" y="288" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1/4</text>
+<line x1="84" y1="214" x2="489" y2="214" stroke="#CCD9DB" stroke-width="1"/>
+<text x="72" y="219" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">3/8</text>
+<line x1="84.0" y1="214" x2="84.0" y2="421" stroke="#CCD9DB" stroke-width="1"/>
+<text x="84.0" y="446" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="185.25" y1="214" x2="185.25" y2="421" stroke="#CCD9DB" stroke-width="1"/>
+<text x="185.25" y="446" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1/8</text>
+<line x1="286.5" y1="214" x2="286.5" y2="421" stroke="#CCD9DB" stroke-width="1"/>
+<text x="286.5" y="446" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1/4</text>
+<line x1="387.75" y1="214" x2="387.75" y2="421" stroke="#CCD9DB" stroke-width="1"/>
+<text x="387.75" y="446" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3/8</text>
+<line x1="489.0" y1="214" x2="489.0" y2="421" stroke="#CCD9DB" stroke-width="1"/>
+<text x="489.0" y="446" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1/2</text>
+<polyline points="84.0,421.0 89.062,415.889 94.125,410.902 99.188,406.036 104.25,401.286 109.312,396.647 114.375,392.116 119.438,387.69 124.5,383.364 129.562,379.135 134.625,375.0 139.688,370.956 144.75,367.0 149.812,363.129 154.875,359.34 159.938,355.632 165.0,352.0 170.062,348.443 175.125,344.959 180.188,341.545 185.25,338.2 190.312,334.921 195.375,331.706 200.438,328.553 205.5,325.462 210.562,322.429 215.625,319.453 220.688,316.533 225.75,313.667 230.812,310.853 235.875,308.091 240.938,305.378 246.0,302.714 251.062,300.097 256.125,297.526 261.188,295.0 266.25,292.517 271.312,290.077 276.375,287.678 281.438,285.319 286.5,283.0 291.562,280.719 296.625,278.475 301.688,276.268 306.75,274.097 311.812,271.96 316.875,269.857 321.938,267.787 327.0,265.75 332.062,263.744 337.125,261.769 342.188,259.824 347.25,257.909 352.312,256.023 357.375,254.164 362.438,252.333 367.5,250.529 372.562,248.752 377.625,247.0 382.688,245.273 387.75,243.571 392.812,241.894 397.875,240.239 402.938,238.608 408.0,237.0 413.062,235.414 418.125,233.849 423.188,232.306 428.25,230.784 433.312,229.282 438.375,227.8 443.438,226.338 448.5,224.895 453.562,223.471 458.625,222.065 463.688,220.677 468.75,219.308 473.812,217.955 478.875,216.62 483.938,215.302 489.0,214.0" fill="none" stroke="#006E66" stroke-width="4"/>
+<circle cx="84" cy="421" r="6" fill="#A74024"/>
+<circle cx="489" cy="214" r="6" fill="#006E66"/>
+<text x="135" y="409" font-size="17" fill="#A74024" font-weight="650" text-anchor="start" letter-spacing="0">Cap on each packet</text>
+<text x="489" y="202" font-size="17" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">Mean cap</text>
+<text x="286" y="478" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Fraction t of packets chosen as B</text>
+<text x="602" y="201" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">N</text>
+<text x="687" y="201" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">B count</text>
+<text x="797" y="201" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Excess</text>
+<text x="907" y="201" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Gap</text>
+<rect x="570" y="211" width="390" height="34" rx="4" fill="#E1ECFB"/>
+<text x="602" y="235" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="687" y="235" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="797" y="235" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<text x="907" y="235" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">3/8</text>
+<rect x="570" y="249" width="390" height="34" rx="4" fill="#DBF0E9"/>
+<text x="602" y="273" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="687" y="273" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="797" y="273" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">3/8</text>
+<text x="907" y="273" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="570" y="287" width="390" height="34" rx="4" fill="#E1ECFB"/>
+<text x="602" y="311" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="687" y="311" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="797" y="311" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">3/10</text>
+<text x="907" y="311" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">3/40</text>
+<rect x="570" y="325" width="390" height="34" rx="4" fill="#DBF0E9"/>
+<text x="602" y="349" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="687" y="349" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="797" y="349" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">3/8</text>
+<text x="907" y="349" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="570" y="363" width="390" height="34" rx="4" fill="#E1ECFB"/>
+<text x="602" y="387" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<text x="687" y="387" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="797" y="387" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1/3</text>
+<text x="907" y="387" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1/24</text>
+<rect x="570" y="401" width="390" height="34" rx="4" fill="#E1ECFB"/>
+<text x="602" y="425" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">7</text>
+<text x="687" y="425" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="797" y="425" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">9/26</text>
+<text x="907" y="425" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">3/104</text>
+<rect x="570" y="439" width="390" height="34" rx="4" fill="#E1ECFB"/>
+<text x="602" y="463" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">9</text>
+<text x="687" y="463" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="797" y="463" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">6/17</text>
+<text x="907" y="463" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">3/136</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The best mix uses ⌊N/2⌋ B packets. The gap below 3/8 is zero for even N and 3/(16N − 8) for odd N.</text>
+</g>
+</svg>

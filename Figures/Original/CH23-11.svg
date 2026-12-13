@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-11-title pt23-11-desc">
+<title id="pt23-11-title">How many trits do two observations cost?</title>
+<desc id="pt23-11-desc">The four by four array of auxiliary strings shows eleven records at total X cost at most two. Tightening the first stage cap to one removes the bottom left cell.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.11</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How many trits do two observations cost?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Read two bits at each stage. The minimum X count is the number of zeroes in both strings.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="46" y="166" font-size="13" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">STAGE 1</text>
+<text x="300" y="166" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">STAGE 2</text>
+<text x="78" y="251" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">11</text>
+<text x="158" y="197" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="114" y="216" width="88" height="52" rx="5" fill="#E1ECFB"/>
+<text x="158" y="250" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="209" y="216" width="88" height="52" rx="5" fill="#E1ECFB"/>
+<text x="253" y="250" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="304" y="216" width="88" height="52" rx="5" fill="#E1ECFB"/>
+<text x="348" y="250" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="399" y="216" width="88" height="52" rx="5" fill="#DBF0E9"/>
+<text x="443" y="250" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="78" y="311" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">10</text>
+<text x="253" y="197" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="114" y="276" width="88" height="52" rx="5" fill="#E1ECFB"/>
+<text x="158" y="310" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="209" y="276" width="88" height="52" rx="5" fill="#DBF0E9"/>
+<text x="253" y="310" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="304" y="276" width="88" height="52" rx="5" fill="#DBF0E9"/>
+<text x="348" y="310" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="399" y="276" width="88" height="52" rx="5" fill="#FCE5D5"/>
+<text x="443" y="310" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="78" y="371" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">01</text>
+<text x="348" y="197" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">01</text>
+<rect x="114" y="336" width="88" height="52" rx="5" fill="#E1ECFB"/>
+<text x="158" y="370" font-size="23" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="209" y="336" width="88" height="52" rx="5" fill="#DBF0E9"/>
+<text x="253" y="370" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="304" y="336" width="88" height="52" rx="5" fill="#DBF0E9"/>
+<text x="348" y="370" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="399" y="336" width="88" height="52" rx="5" fill="#FCE5D5"/>
+<text x="443" y="370" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="78" y="431" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">00</text>
+<text x="443" y="197" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">00</text>
+<rect x="111" y="393" width="94" height="58" rx="7" fill="#6B4E9B"/>
+<rect x="114" y="396" width="88" height="52" rx="5" fill="#DBF0E9"/>
+<text x="158" y="430" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="209" y="396" width="88" height="52" rx="5" fill="#FCE5D5"/>
+<text x="253" y="430" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="304" y="396" width="88" height="52" rx="5" fill="#FCE5D5"/>
+<text x="348" y="430" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="399" y="396" width="88" height="52" rx="5" fill="#FCE5D5"/>
+<text x="443" y="430" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="300" y="481" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Minimum X count in a joint record</text>
+<line x1="526" y1="153" x2="526" y2="478" stroke="#CCD9DB" stroke-width="1"/>
+<text x="562" y="166" font-size="13" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">TOTAL COST</text>
+<text x="706" y="166" font-size="13" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">RECORDS</text>
+<text x="604" y="206" font-size="19" fill="#006E66" font-weight="660" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="662" y="188" width="41" height="22" rx="4" fill="#006E66"/>
+<text x="931" y="206" font-size="19" fill="#102D47" font-weight="680" text-anchor="middle" letter-spacing="0">1</text>
+<text x="604" y="250" font-size="19" fill="#006E66" font-weight="660" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="662" y="232" width="164" height="22" rx="4" fill="#006E66"/>
+<text x="931" y="250" font-size="19" fill="#102D47" font-weight="680" text-anchor="middle" letter-spacing="0">4</text>
+<text x="604" y="294" font-size="19" fill="#006E66" font-weight="660" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="662" y="276" width="246" height="22" rx="4" fill="#006E66"/>
+<text x="931" y="294" font-size="19" fill="#102D47" font-weight="680" text-anchor="middle" letter-spacing="0">6</text>
+<text x="604" y="338" font-size="19" fill="#A74024" font-weight="660" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="662" y="320" width="164" height="22" rx="4" fill="#A74024"/>
+<text x="931" y="338" font-size="19" fill="#102D47" font-weight="680" text-anchor="middle" letter-spacing="0">4</text>
+<text x="604" y="382" font-size="19" fill="#A74024" font-weight="660" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="662" y="364" width="41" height="22" rx="4" fill="#A74024"/>
+<text x="931" y="382" font-size="19" fill="#102D47" font-weight="680" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="562" y="409" width="189" height="49" rx="6" fill="#DBF0E9"/>
+<text x="656" y="441" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">11 admitted</text>
+<rect x="760" y="409" width="189" height="49" rx="6" fill="#FCE5D5"/>
+<text x="854" y="441" font-size="20" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">5 excluded</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">With a first-stage ceiling of one X, the outlined record also disappears. The error rises from 5/16 to 6/16.</text>
+</g>
+</svg>

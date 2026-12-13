@@ -17760,5 +17760,993 @@
     ],
     "review": "PROOF_AUDIT.md · Session 023.1 · 13 December 2026 · CH09.THM015",
     "supersedes": null
+  },
+  {
+    "id": "CH23.LEM001",
+    "title": "Carrying a signed error through changing totals",
+    "hypotheses": "Fixed nonnegative transfers on finite sets with signed additions, nonnegative realized masses and positive final total.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "GEN.P23",
+      "GEN.P32",
+      "ISO.R22",
+      "ISO.R27"
+    ],
+    "uses": [
+      "CH13.THM001",
+      "CH15.LEM001",
+      "CH17.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH23-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterPrecision.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_precision.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM001",
+    "title": "Two pairs suffice to witness missing precision",
+    "hypotheses": "Unrestricted launch laws of positive yield, a fixed finite transfer and at most the specified TV between reported laws.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "GEN.P06",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH23.LEM001",
+      "CH15.THM001",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterPrecision.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_precision.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP001",
+    "title": "The least sufficient input modulus",
+    "hypotheses": "One test on a cyclic source with a fixed transfer. Sufficiency means knowing the answer whenever the yield is positive.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P15",
+      "ISO.R26",
+      "ISO.R37"
+    ],
+    "uses": [
+      "CH23.THM001",
+      "CH01.LEM003",
+      "CH13.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterPrecision.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_precision.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR001",
+    "title": "The exact price of a hidden change of weight",
+    "hypotheses": "Positive yields and constant individual normalized scores within each reported cell.",
+    "status": "proved",
+    "sources": [
+      "GEN.P24",
+      "GEN.P32",
+      "ISO.R27"
+    ],
+    "uses": [
+      "CH23.THM001",
+      "CH23.PROP001",
+      "CH15.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterPrecision.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_precision.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.LEM002",
+    "title": "Two intervals suffice for any prescribed score",
+    "hypotheses": "Nonnegative real weights on a finite progression, positive total, prescribed cap on half the variation including both endpoints. Arbitrary real score.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R38",
+      "GEN.P05"
+    ],
+    "uses": [
+      "CH21.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_windows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM002",
+    "title": "The sharp weighted progression envelope",
+    "hypotheses": "Any integer step and positive modulus. Total variation against uniform on the accessible coset or on all cells.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P04",
+      "ISO.R38",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH23.LEM002",
+      "CH21.LEM001",
+      "CH16.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_windows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP002",
+    "title": "Best and worst cuts at fixed retained mass",
+    "hypotheses": "Fixed capacities and retained mass. Allow fractional retention or individually removable unit votes, without a new boundary constraint.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "GEN.P24",
+      "ISO.R27",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH23.THM002",
+      "CH21.LEM001",
+      "CH15.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_windows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR002",
+    "title": "Effective length at a growing resolution",
+    "hypotheses": "Coset reference and the maximum over weights. The transition uses a unit step, the full prime list and length little-oh of the primorial.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P02",
+      "ISO.R38",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.THM002",
+      "CH21.COR001",
+      "CH21.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_windows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.LEM003",
+    "title": "The smallest set of sides visible through an error",
+    "hypotheses": "Finite cyclic quotient, a fixed input law and every translate of finitely many tests. Replaced digits can be jointly distributed independently of the rest.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "GEN.P06",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH01.LEM003",
+      "CH01.PROP002",
+      "CH16.LEM001",
+      "CH16.LEM002",
+      "CH17.THM001",
+      "CH22.COR008"
+    ],
+    "figures": [
+      "Figures/Original/CH23-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterBoxes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_boxes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM003",
+    "title": "The exact order of loss under independent perturbations",
+    "hypotheses": "Independent digit laws with specified replacement rates. Positive integral exponents and fixed data for the expansion.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "GEN.P31",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH23.LEM003",
+      "CH01.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH23-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterBoxes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_boxes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP003",
+    "title": "Exact worst discrepancy when each side makes complete turns",
+    "hypotheses": "Complete turns on each side. Point input and all events for the TV formula.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "GEN.P06",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH23.THM003",
+      "CH01.LEM003",
+      "CH17.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterBoxes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_boxes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR003",
+    "title": "Minimum volume for a prescribed order of protection",
+    "hypotheses": "Prescribed steps with freely selectable lengths, point input and equal rates. Optional caps and nondecreasing costs in the finite minimum.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "GEN.P06",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH23.LEM003",
+      "CH23.THM003",
+      "CH16.THM003",
+      "CH16.COR003"
+    ],
+    "figures": [
+      "Figures/Original/CH23-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterBoxes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_boxes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.LEM004",
+    "title": "The excess on an affine fibre",
+    "hypotheses": "Finite affine records under uniform counting. Later questions may depend on the answers already received.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "GEN.P05",
+      "ISO.R37",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH16.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH23-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterFibres.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_fibres.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM004",
+    "title": "The sharp joint budget for all conditional errors",
+    "hypotheses": "Fixed actual row masses and free nonnegative weights. Conditional distances concern occupied rows only.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "ISO.R39",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH23-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterFibres.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_fibres.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP004",
+    "title": "When votes are indivisible",
+    "hypotheses": "Fixed integer row counts, equal votes with repetitions and lower bounds on conditional TV.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH23.LEM004",
+      "CH23.THM004",
+      "CH17.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterFibres.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_fibres.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR004",
+    "title": "One divisor population optimal at every nested reading",
+    "hypotheses": "Full divisor intervals covering the whole modulus with coprime base. Every nested pair of divisors, worst conditioning residue.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "GEN.P04",
+      "GEN.P05",
+      "ISO.R37",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH16.LEM006",
+      "CH16.COR006",
+      "CH23.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH23-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterFibres.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_fibres.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.LEM005",
+    "title": "The first unequal moment",
+    "hypotheses": "Fixed finite nonnegative offset masses at positive odd baselines, odd modulus and fixed positive physical exponent.",
+    "status": "proved",
+    "sources": [
+      "GEN.P31",
+      "DIA.L41",
+      "DIA.L42"
+    ],
+    "uses": [
+      "CH06.LEM003",
+      "CH13.PROP007"
+    ],
+    "figures": [
+      "Figures/Original/CH23-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterWeights.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_weights.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM005",
+    "title": "The divisibility price of physical cancellation",
+    "hypotheses": "Integer address multiplicities and fixed odd modulus. The order concerns a common translation and TV against the entire quotient.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P31",
+      "ISO.R30",
+      "DIA.L42"
+    ],
+    "uses": [
+      "CH23.LEM005",
+      "CH01.LEM003",
+      "CH06.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterWeights.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_weights.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP005",
+    "title": "The least possible first-order coefficient",
+    "hypotheses": "Volume QC with C positive and not divisible by the odd modulus Q. Minimize over fixed offsets without a span cap.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P31",
+      "DIA.L41"
+    ],
+    "uses": [
+      "CH23.LEM005",
+      "CH23.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH23-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterWeights.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_weights.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR005",
+    "title": "The best cut at a fixed legal expenditure",
+    "hypotheses": "A fixed padded legal horizontal pattern, full final timing axes and whole votes. The root varies in the stated progression.",
+    "status": "proved",
+    "sources": [
+      "DIA.L42",
+      "DIA.L43",
+      "DIA.L44",
+      "DIA.L45",
+      "GEN.P29",
+      "GEN.P31"
+    ],
+    "uses": [
+      "CH23.THM005",
+      "CH06.COR001",
+      "CH06.THM006",
+      "CH06.THM007",
+      "CH19.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH23-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterWeights.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_weights.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.LEM006",
+    "title": "The least trit cost of each recorded history",
+    "hypotheses": "Positive half-coordinates and full ACV integrality cylinders. Restart the carrier decoder at each checkpoint.",
+    "status": "proved",
+    "sources": [
+      "GEN.P15",
+      "GEN.P29",
+      "ISO.R26"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH07.LEM003",
+      "CH07.THM006"
+    ],
+    "figures": [
+      "Figures/Original/CH23-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterLegal.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_legal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM006",
+    "title": "The exact error under cumulative trit ceilings",
+    "hypotheses": "Source uniform at the final X ceiling plus the retained trits. Cumulative caps, word multipliers and address multiplicities. Positive density bounds for robustness.",
+    "status": "proved",
+    "sources": [
+      "GEN.P15",
+      "GEN.P23",
+      "ISO.R22",
+      "ISO.R26",
+      "ISO.R28"
+    ],
+    "uses": [
+      "CH23.LEM006",
+      "CH07.THM005",
+      "CH15.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH23-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterLegal.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_legal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP006",
+    "title": "The additional price of an average expenditure constraint",
+    "hypotheses": "The same prepared law and hard ceilings with a mean X cost constraint under the normalized output law.",
+    "status": "proved",
+    "sources": [
+      "GEN.P15",
+      "GEN.P30",
+      "ISO.R26"
+    ],
+    "uses": [
+      "CH23.LEM006",
+      "CH23.THM006"
+    ],
+    "figures": [
+      "Figures/Original/CH23-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterLegal.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_legal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR006",
+    "title": "Finite waiting on the actual ray from one",
+    "hypotheses": "Positive initial waits on the actual ray from one. Select distinct endpoints under a single suffix cap. Averaged bound uses a uniform shift over a full ternary period.",
+    "status": "proved",
+    "sources": [
+      "GEN.P15",
+      "GEN.P29",
+      "ISO.R26",
+      "ISO.R28",
+      "ISO.R29"
+    ],
+    "uses": [
+      "CH23.LEM006",
+      "CH23.THM006",
+      "CH07.LEM002",
+      "CH07.THM003",
+      "CH07.COR001",
+      "CH07.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH23-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterLegal.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_legal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.LEM007",
+    "title": "The largest reported prime is sufficient",
+    "hypotheses": "One hidden row uniformly chosen among the zero-menu survivors. Draw odd prime labels independently with replacement on that row.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "GEN.P10",
+      "ISO.R40",
+      "ISO.R41"
+    ],
+    "uses": [
+      "CH20.LEM006",
+      "CH20.COR008",
+      "CH22.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH23-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterObservers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_observers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM007",
+    "title": "Exact separation from repeated readings of one survivor",
+    "hypotheses": "Cutoff tending to infinity. Uniform additive estimate for all positive draw counts. The relative tail estimate concerns the limiting curve.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.LEM007",
+      "CH20.LEM006",
+      "CH22.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH23-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterObservers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_observers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP007",
+    "title": "Sector readings after the sieve",
+    "hypotheses": "Each new original angle is classified in at most B arcs chosen from previous answers. The row stays hidden and the observer is common to both rules.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "GEN.P10",
+      "ISO.R42",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.LEM007",
+      "CH21.THM004",
+      "CH22.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH23-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterObservers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_observers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR007",
+    "title": "The sharp sector budget after unit multiplication",
+    "hypotheses": "Fixed positive number of draws with fresh independent hidden unit multipliers. Sector budgets little-oh of pK or growing faster than pK.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "ISO.R37",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.LEM007",
+      "CH23.THM007",
+      "CH23.PROP007",
+      "CH01.LEM001",
+      "CH21.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterObservers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_observers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.LEM008",
+    "title": "The least bound certified by a list of observations",
+    "hypotheses": "A finite list of two-sided linear observations of one probability relative to a fixed reference. Real weights are allowed.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "GEN.P06",
+      "ISO.R39",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH18.THM008",
+      "CH18.PROP008",
+      "CH23.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterEnvelopes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_envelopes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM008",
+    "title": "Sharp envelopes with a common expenditure budget",
+    "hypotheses": "Finite admissible packet lists with linear joint restrictions, positive feasible output mass and a fixed terminal score and scale.",
+    "status": "proved",
+    "sources": [
+      "GEN.P23",
+      "GEN.P24",
+      "GEN.P29",
+      "GEN.P30",
+      "ISO.R22",
+      "ISO.R27",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.LEM008",
+      "CH23.THM001",
+      "CH15.THM001",
+      "CH18.PROP008",
+      "CH19.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterEnvelopes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_envelopes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP008",
+    "title": "The exact eventual correction for whole packets",
+    "hypotheses": "Fixed finite list with rational constraints on whole packet counts. The score and the yields may be real.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P30",
+      "ISO.R38",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.THM008",
+      "CH17.COR001",
+      "CH23.PROP004"
+    ],
+    "figures": [
+      "Figures/Original/CH23-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterEnvelopes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_envelopes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR008",
+    "title": "The general Primorial Haarness theorem",
+    "hypotheses": "Realized finite histories or families with specified legal operations, observations, scales and positive final mass. Exact prices use divisible packet weights with the stated constraints.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P02",
+      "GEN.P03",
+      "GEN.P04",
+      "GEN.P05",
+      "GEN.P06",
+      "GEN.P10",
+      "GEN.P15",
+      "GEN.P23",
+      "GEN.P24",
+      "GEN.P28",
+      "GEN.P29",
+      "GEN.P30",
+      "GEN.P31",
+      "GEN.P32",
+      "ISO.R22",
+      "ISO.R26",
+      "ISO.R27",
+      "ISO.R28",
+      "ISO.R29",
+      "ISO.R30",
+      "ISO.R37",
+      "ISO.R38",
+      "ISO.R39",
+      "ISO.R40",
+      "ISO.R41",
+      "ISO.R42",
+      "ISO.R43",
+      "DIA.L41",
+      "DIA.L42",
+      "DIA.L43",
+      "DIA.L44",
+      "DIA.L45"
+    ],
+    "uses": [
+      "CH01.LEM003",
+      "CH01.THM001",
+      "CH10.LEM001",
+      "CH15.COR007",
+      "CH15.COR008",
+      "CH17.THM002",
+      "CH19.COR008",
+      "CH21.LEM001",
+      "CH21.COR001",
+      "CH21.PROP002",
+      "CH22.COR008",
+      "CH23.LEM001",
+      "CH23.THM001",
+      "CH23.PROP001",
+      "CH23.COR001",
+      "CH23.THM002",
+      "CH23.PROP002",
+      "CH23.COR002",
+      "CH23.LEM003",
+      "CH23.THM003",
+      "CH23.COR003",
+      "CH23.THM004",
+      "CH23.PROP004",
+      "CH23.COR004",
+      "CH23.LEM005",
+      "CH23.THM005",
+      "CH23.COR005",
+      "CH23.THM006",
+      "CH23.PROP006",
+      "CH23.COR006",
+      "CH23.THM007",
+      "CH23.PROP007",
+      "CH23.COR007",
+      "CH23.LEM008",
+      "CH23.THM008",
+      "CH23.PROP008"
+    ],
+    "figures": [
+      "Figures/Original/CH23-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MasterEnvelopes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_envelopes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR008",
+    "supersedes": null
   }
 ]

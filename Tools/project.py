@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',34),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32),('CH15',32),('CH16',32),('CH17',32),('CH18',32),('CH19',32),('CH20',32),('CH21',32),('CH22',32)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',34),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32),('CH15',32),('CH16',32),('CH17',32),('CH18',32),('CH19',32),('CH20',32),('CH21',32),('CH22',32),('CH23',32)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -327,7 +327,15 @@ def main():
                        'Tools/ch22_moments.py','Tools/ch22_phases.py',
                        'Tools/ch22_variance.py','Tools/ch22_blocks.py',
                        'Tools/ch22_rough.py','Tools/ch22_poisson.py',
-                       'Tools/ch22_extremes.py','Tools/ch22_rigidity.py'):
+                       'Tools/ch22_extremes.py','Tools/ch22_rigidity.py',
+                       'Certificates/ch23_precision.py','Certificates/ch23_windows.py',
+                       'Certificates/ch23_boxes.py','Certificates/ch23_fibres.py',
+                       'Certificates/ch23_weights.py','Certificates/ch23_legal.py',
+                       'Certificates/ch23_observers.py','Certificates/ch23_envelopes.py',
+                       'Tools/ch23_precision.py','Tools/ch23_windows.py',
+                       'Tools/ch23_boxes.py','Tools/ch23_fibres.py',
+                       'Tools/ch23_weights.py','Tools/ch23_legal.py',
+                       'Tools/ch23_observers.py','Tools/ch23_envelopes.py'):
             subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
 if __name__=='__main__':
     main()

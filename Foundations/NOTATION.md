@@ -48,6 +48,22 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 
 **Arithmodynamics** studies these entropies, constrained transformations and expenditure. A permutation, a coordinate average and a refinement of an observation are three different operations. Specify the measure before and after each operation. In particular, entropy and normalized Haarness have different denominators under refinement. See [GEN#P06][], [ARC#s03][], [ARC#s09][] and [ARC#s10][].
 
+### Arithmetic Haarness in [Chapter 23](../Chapters/CH23.md)
+
+| Notation | Convention |
+|---|---|
+| $x_i,m_i,c_i,P_i$ in A and H | Realized column of masses, its total, a reference probability and the centring operator $P_i z=z-c_i\sum z$. Require $m_n>0$ at the final observation. |
+| $K_i,b_i,s_i,g_i$ in (1) | Nonnegative transfer, signed correction, newly generated signed discrepancy in mass units, and terminal test transported backwards. |
+| $a,b,\pi,D_\epsilon$ in (3)–(8) | Numerator and yield per launch, available input reading and the largest change in the normalized answer for reported laws within TV $\epsilon$. In (6) $Q_*$ is the least sufficient modulus. |
+| $W,D,x,R$ in B | Weight, cap on half the variation with zero exterior values, effective length $W/D$, and accessible period $Q/\gcd(Q,d)$. |
+| $C_D,p_i$ in C and H | Sides whose uniform geometric sum vanishes at order $D$, and independent probabilities of replacing the corresponding digit laws. |
+| $a_i,s_i,b_i,m_i$ in D | Reference and observed row probabilities, reference child mass and number of accessible children. Conditioning requires positive row mass. |
+| $H,s,r$ in E | Physical baseline $3y_0+1$, fixed positive weight exponent and first degree with unequal moments across residue cells of the fixed offsets. Here $Q$ is odd. |
+| $M,Q,K_i,B$ in F | Total number of requested bits, final ternary modulus, cumulative X ceilings and cap on the output mean X count. Here $H$ counts launch ticks. |
+| $p,K,J,k,B$ in G | Cutoff, numbers of fixed and moving odd prime columns, number of draws on one hidden survivor and maximum number of arcs per draw. |
+| $z,C,y_j,s_j(f),R_f$ in (59) | Input packet shares, joint constraints $Cz\le0$, output yield, centred and scaled test score per packet, and largest achievable ratio of total score to total yield. |
+| $\mathcal F,d_f,L_i,\eta_i$ in (63)–(64) | Signed family of terminal observations, positive test scale, composite centred transfer and optimal TV coefficient on signed errors of sum zero. Use the specified reference probability as the scale for relative event error. |
+
 ### Taboo spectra in [Chapter 22](../Chapters/CH22.md)
 
 | Notation | Convention |

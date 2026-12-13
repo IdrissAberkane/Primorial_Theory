@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-16-title pt23-16-desc">
+<title id="pt23-16-title">Two averages that erase all memory together</title>
+<desc id="pt23-16-desc">A parity average sends zero to 0, 2 and 4. A separate average modulo three sends zero to 0 and 3. The composition gives every cell one sixth for every starting point. Each step alone can keep two inputs disjoint.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.16</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Two averages that erase all memory together</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Start at zero modulo six. Each step draws uniformly from the class of its input for that step.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="172" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Operation</text>
+<text x="267" y="172" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="340" y="172" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="413" y="172" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="486" y="172" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="559" y="172" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="632" y="172" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="768" y="157" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">TV from</text>
+<text x="768" y="177" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">uniform</text>
+<text x="904" y="157" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Worst pair</text>
+<text x="904" y="177" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">TV</text>
+<text x="40" y="224" font-size="19" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="0">Point at zero</text>
+<rect x="234" y="191" width="66" height="50" rx="5" fill="#E7ECEF"/>
+<text x="267" y="224" font-size="22" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="340" y="223" font-size="18" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">0</text>
+<text x="413" y="223" font-size="18" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">0</text>
+<text x="486" y="223" font-size="18" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">0</text>
+<text x="559" y="223" font-size="18" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">0</text>
+<text x="632" y="223" font-size="18" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">0</text>
+<text x="768" y="224" font-size="22" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">5/6</text>
+<text x="904" y="224" font-size="22" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="40" y="286" font-size="19" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">Parity only</text>
+<rect x="234" y="253" width="66" height="50" rx="5" fill="#E1ECFB"/>
+<text x="267" y="286" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1/3</text>
+<text x="340" y="285" font-size="18" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="380" y="253" width="66" height="50" rx="5" fill="#E1ECFB"/>
+<text x="413" y="286" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1/3</text>
+<text x="486" y="285" font-size="18" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="526" y="253" width="66" height="50" rx="5" fill="#E1ECFB"/>
+<text x="559" y="286" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1/3</text>
+<text x="632" y="285" font-size="18" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">0</text>
+<text x="768" y="286" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1/2</text>
+<text x="904" y="286" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="40" y="348" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">Modulo 3 only</text>
+<rect x="234" y="315" width="66" height="50" rx="5" fill="#EEE8F9"/>
+<text x="267" y="348" font-size="22" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">1/2</text>
+<text x="340" y="347" font-size="18" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">0</text>
+<text x="413" y="347" font-size="18" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="453" y="315" width="66" height="50" rx="5" fill="#EEE8F9"/>
+<text x="486" y="348" font-size="22" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">1/2</text>
+<text x="559" y="347" font-size="18" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">0</text>
+<text x="632" y="347" font-size="18" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">0</text>
+<text x="768" y="348" font-size="22" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">2/3</text>
+<text x="904" y="348" font-size="22" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="40" y1="379" x2="960" y2="379" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="424" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">Parity, then mod 3</text>
+<rect x="234" y="391" width="66" height="50" rx="5" fill="#DBF0E9"/>
+<text x="267" y="424" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1/6</text>
+<rect x="307" y="391" width="66" height="50" rx="5" fill="#DBF0E9"/>
+<text x="340" y="424" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1/6</text>
+<rect x="380" y="391" width="66" height="50" rx="5" fill="#DBF0E9"/>
+<text x="413" y="424" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1/6</text>
+<rect x="453" y="391" width="66" height="50" rx="5" fill="#DBF0E9"/>
+<text x="486" y="424" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1/6</text>
+<rect x="526" y="391" width="66" height="50" rx="5" fill="#DBF0E9"/>
+<text x="559" y="424" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1/6</text>
+<rect x="599" y="391" width="66" height="50" rx="5" fill="#DBF0E9"/>
+<text x="632" y="424" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1/6</text>
+<text x="768" y="424" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="904" y="424" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="40" y="478" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Worst pair TV compares the output laws from the two most distinguishable starting cells.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Starting cells 0 and 1 stay disjoint under either step alone. After both steps every input gives the same law.</text>
+</g>
+</svg>

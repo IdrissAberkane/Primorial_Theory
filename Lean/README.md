@@ -452,3 +452,18 @@ The written arguments establish the general results. The [finite checks](../Sess
 | [TabooPoisson](Checked/TabooPoisson.lean) | 15 | Independent thinning, moment comparisons and gap counts | [Report](TabooPoisson.md) |
 | [TabooExtremes](Checked/TabooExtremes.lean) | 15 | Missing patterns and the product threshold | [Report](TabooExtremes.md) |
 | [TabooRigidity](Checked/TabooRigidity.lean) | 18 | Local inversion, direction factors and the rounding test | [Report](TabooRigidity.md) |
+
+## Chapter 23 · The master theorem of arithmetic Haarness
+
+[Chapter 23](../Chapters/CH23.md) adds eight units and 109 checked components. [Session 024](../Sessions/024.md) separates these components from the written arguments and the independent computations.
+
+| Unit | Theorems | Checked components | Record |
+|---|---:|---|---|
+| [MasterPrecision](Checked/MasterPrecision.lean) | 14 | Centred scores, support comparisons, precision and hidden yields | [Report](MasterPrecision.md) |
+| [MasterWindows](Checked/MasterWindows.lean) | 12 | Weighted segments, progression envelopes and sharp cuts | [Report](MasterWindows.md) |
+| [MasterBoxes](Checked/MasterBoxes.lean) | 15 | Side contamination and costs of redundant cancellation | [Report](MasterBoxes.md) |
+| [MasterFibres](Checked/MasterFibres.lean) | 13 | Conditional counts and discrete row budgets | [Report](MasterFibres.md) |
+| [MasterWeights](Checked/MasterWeights.lean) | 14 | Moment tests, polynomial cancellation and fixed legal cuts | [Report](MasterWeights.md) |
+| [MasterLegal](Checked/MasterLegal.lean) | 14 | Cumulative trit ceilings, averages and finite waits | [Report](MasterLegal.md) |
+| [MasterObservers](Checked/MasterObservers.lean) | 12 | Repeated readings and unit-grid separation | [Report](MasterObservers.md) |
+| [MasterEnvelopes](Checked/MasterEnvelopes.lean) | 15 | Shared prices, whole batches and complementary averages | [Report](MasterEnvelopes.md) |

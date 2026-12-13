@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-8-title pt23-8-desc">
+<title id="pt23-8-title">Which digits still carry a divisibility bias?</title>
+<desc id="pt23-8-desc">A matrix of nested moduli and the three conditional distributions of the second trit.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.8</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Which digits still carry a divisibility bias?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The divisor population covers all 45 cells. Each entry is the largest conditional TV over the disclosed residues.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="41" y="167" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">DISCLOSE  B     /     THEN READ  R</text>
+<text x="46" y="209" font-size="17" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">B</text>
+<text x="133" y="209" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="214" y="209" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="295" y="209" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<text x="376" y="209" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">9</text>
+<text x="457" y="209" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">15</text>
+<text x="538" y="209" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">45</text>
+<text x="52" y="247" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="95" y="223" width="76" height="37" rx="4" fill="#EDF0EF"/>
+<text x="133" y="247" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="176" y="223" width="76" height="37" rx="4" fill="#E1ECFB"/>
+<text x="214" y="247" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1/3</text>
+<rect x="257" y="223" width="76" height="37" rx="4" fill="#E1ECFB"/>
+<text x="295" y="247" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">3/10</text>
+<rect x="338" y="223" width="76" height="37" rx="4" fill="#E1ECFB"/>
+<text x="376" y="247" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1/3</text>
+<rect x="419" y="223" width="76" height="37" rx="4" fill="#FCE5D5"/>
+<text x="457" y="247" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">11/30</text>
+<rect x="500" y="223" width="76" height="37" rx="4" fill="#FCE5D5"/>
+<text x="538" y="247" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">17/45</text>
+<text x="52" y="290" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="133" y="290" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<rect x="176" y="266" width="76" height="37" rx="4" fill="#EDF0EF"/>
+<text x="214" y="290" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<text x="295" y="290" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<rect x="338" y="266" width="76" height="37" rx="4" fill="#DBF0E9"/>
+<text x="376" y="290" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1/6</text>
+<rect x="419" y="266" width="76" height="37" rx="4" fill="#E1ECFB"/>
+<text x="457" y="290" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">3/10</text>
+<rect x="500" y="266" width="76" height="37" rx="4" fill="#E1ECFB"/>
+<text x="538" y="290" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">3/10</text>
+<text x="52" y="333" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<text x="133" y="333" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<text x="214" y="333" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<rect x="257" y="309" width="76" height="37" rx="4" fill="#EDF0EF"/>
+<text x="295" y="333" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<text x="376" y="333" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<rect x="419" y="309" width="76" height="37" rx="4" fill="#E1ECFB"/>
+<text x="457" y="333" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1/3</text>
+<rect x="500" y="309" width="76" height="37" rx="4" fill="#E1ECFB"/>
+<text x="538" y="333" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1/3</text>
+<text x="52" y="376" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">9</text>
+<text x="133" y="376" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<text x="214" y="376" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<text x="295" y="376" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<rect x="338" y="352" width="76" height="37" rx="4" fill="#EDF0EF"/>
+<text x="376" y="376" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<text x="457" y="376" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<rect x="500" y="352" width="76" height="37" rx="4" fill="#E1ECFB"/>
+<text x="538" y="376" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">3/10</text>
+<text x="52" y="419" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">15</text>
+<text x="133" y="419" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<text x="214" y="419" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<text x="295" y="419" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<text x="376" y="419" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<rect x="419" y="395" width="76" height="37" rx="4" fill="#EDF0EF"/>
+<text x="457" y="419" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="500" y="395" width="76" height="37" rx="4" fill="#DBF0E9"/>
+<text x="538" y="419" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1/6</text>
+<text x="52" y="462" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">45</text>
+<text x="133" y="462" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<text x="214" y="462" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<text x="295" y="462" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<text x="376" y="462" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<text x="457" y="462" font-size="17" fill="#CCD9DB" font-weight="500" text-anchor="middle" letter-spacing="0">–</text>
+<rect x="500" y="438" width="76" height="37" rx="4" fill="#EDF0EF"/>
+<text x="538" y="462" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="606" y1="151" x2="606" y2="479" stroke="#CCD9DB" stroke-width="1"/>
+<text x="630" y="167" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">THE NEXT TRIT</text>
+<text x="630" y="205" font-size="16" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">First trit</text>
+<text x="740" y="205" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="805" y="205" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="870" y="205" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="935" y="205" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">TV</text>
+<text x="659" y="252" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="710" y="226" width="60" height="42" rx="5" fill="#FCE5D5"/>
+<text x="740" y="252" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">1/2</text>
+<rect x="775" y="226" width="60" height="42" rx="5" fill="#DBF0E9"/>
+<text x="805" y="252" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1/4</text>
+<rect x="840" y="226" width="60" height="42" rx="5" fill="#DBF0E9"/>
+<text x="870" y="252" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1/4</text>
+<rect x="905" y="226" width="60" height="42" rx="5" fill="#EEE8F9"/>
+<text x="935" y="252" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">1/6</text>
+<text x="659" y="312" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="710" y="286" width="60" height="42" rx="5" fill="#DBF0E9"/>
+<text x="740" y="312" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1/3</text>
+<rect x="775" y="286" width="60" height="42" rx="5" fill="#DBF0E9"/>
+<text x="805" y="312" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1/3</text>
+<rect x="840" y="286" width="60" height="42" rx="5" fill="#DBF0E9"/>
+<text x="870" y="312" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1/3</text>
+<rect x="905" y="286" width="60" height="42" rx="5" fill="#EEE8F9"/>
+<text x="935" y="312" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<text x="659" y="372" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="710" y="346" width="60" height="42" rx="5" fill="#DBF0E9"/>
+<text x="740" y="372" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1/3</text>
+<rect x="775" y="346" width="60" height="42" rx="5" fill="#DBF0E9"/>
+<text x="805" y="372" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1/3</text>
+<rect x="840" y="346" width="60" height="42" rx="5" fill="#DBF0E9"/>
+<text x="870" y="372" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1/3</text>
+<rect x="905" y="346" width="60" height="42" rx="5" fill="#EEE8F9"/>
+<text x="935" y="372" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<text x="629" y="435" font-size="17" fill="#102D47" font-weight="530" text-anchor="start" letter-spacing="0">A nonzero first trit fixes the valuation.</text>
+<text x="629" y="460" font-size="17" fill="#102D47" font-weight="530" text-anchor="start" letter-spacing="0">The next trit is then uniform.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Only nested moduli are compared. Reading all the way from 1 to 45 gives a distance of 17/45.</text>
+</g>
+</svg>

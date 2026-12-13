@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-6-title pt23-6-desc">
+<title id="pt23-6-title">Two cancellations at every order</title>
+<desc id="pt23-6-desc">At resolution twelve the lengths are twelve, six and two. At thirty the lengths are fifteen, ten and six.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.6</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Two cancellations at every order</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Give one prime factor to each of the first two visible sides in every row. Each column multiplies its factors.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="500" y1="151" x2="500" y2="479" stroke="#CCD9DB" stroke-width="1"/>
+<text x="39" y="164" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">RESOLUTION  12</text>
+<text x="90" y="202" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Level</text>
+<text x="195" y="202" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Step 1</text>
+<text x="300" y="202" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Step 2</text>
+<text x="405" y="202" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Step 3</text>
+<text x="90" y="245" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="147" y="219" width="96" height="40" rx="6" fill="#DBF0E9"/>
+<text x="195" y="245" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">× 2</text>
+<rect x="252" y="219" width="96" height="40" rx="6" fill="#EEF1F2"/>
+<text x="300" y="245" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">–</text>
+<rect x="357" y="219" width="96" height="40" rx="6" fill="#DBF0E9"/>
+<text x="405" y="245" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">× 2</text>
+<text x="90" y="295" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="147" y="269" width="96" height="40" rx="6" fill="#DBF0E9"/>
+<text x="195" y="295" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">× 2</text>
+<rect x="252" y="269" width="96" height="40" rx="6" fill="#DBF0E9"/>
+<text x="300" y="295" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">× 2</text>
+<rect x="357" y="269" width="96" height="40" rx="6" fill="#FCE5D5"/>
+<text x="405" y="295" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">Spare</text>
+<text x="90" y="345" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="147" y="319" width="96" height="40" rx="6" fill="#E1ECFB"/>
+<text x="195" y="345" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">× 3</text>
+<rect x="252" y="319" width="96" height="40" rx="6" fill="#E1ECFB"/>
+<text x="300" y="345" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">× 3</text>
+<rect x="357" y="319" width="96" height="40" rx="6" fill="#EEF1F2"/>
+<text x="405" y="345" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">–</text>
+<line x1="39" y1="376" x2="457" y2="376" stroke="#CCD9DB" stroke-width="1"/>
+<text x="90" y="414" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Length</text>
+<rect x="147" y="388" width="96" height="40" rx="6" fill="#102D47"/>
+<text x="195" y="414" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="252" y="388" width="96" height="40" rx="6" fill="#102D47"/>
+<text x="300" y="414" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="357" y="388" width="96" height="40" rx="6" fill="#102D47"/>
+<text x="405" y="414" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="248" y="467" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">12 × 6 × 2 = 144 addresses</text>
+<text x="539" y="164" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">RESOLUTION  30</text>
+<text x="590" y="202" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Level</text>
+<text x="695" y="202" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Step 2</text>
+<text x="800" y="202" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Step 3</text>
+<text x="905" y="202" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Step 5</text>
+<text x="590" y="245" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="647" y="219" width="96" height="40" rx="6" fill="#EEF1F2"/>
+<text x="695" y="245" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">–</text>
+<rect x="752" y="219" width="96" height="40" rx="6" fill="#DBF0E9"/>
+<text x="800" y="245" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">× 2</text>
+<rect x="857" y="219" width="96" height="40" rx="6" fill="#DBF0E9"/>
+<text x="905" y="245" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">× 2</text>
+<text x="590" y="295" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="647" y="269" width="96" height="40" rx="6" fill="#E1ECFB"/>
+<text x="695" y="295" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">× 3</text>
+<rect x="752" y="269" width="96" height="40" rx="6" fill="#EEF1F2"/>
+<text x="800" y="295" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">–</text>
+<rect x="857" y="269" width="96" height="40" rx="6" fill="#E1ECFB"/>
+<text x="905" y="295" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">× 3</text>
+<text x="590" y="345" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="647" y="319" width="96" height="40" rx="6" fill="#EEE8F9"/>
+<text x="695" y="345" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">× 5</text>
+<rect x="752" y="319" width="96" height="40" rx="6" fill="#EEE8F9"/>
+<text x="800" y="345" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">× 5</text>
+<rect x="857" y="319" width="96" height="40" rx="6" fill="#EEF1F2"/>
+<text x="905" y="345" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">–</text>
+<line x1="539" y1="376" x2="957" y2="376" stroke="#CCD9DB" stroke-width="1"/>
+<text x="590" y="414" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Length</text>
+<rect x="647" y="388" width="96" height="40" rx="6" fill="#102D47"/>
+<text x="695" y="414" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="752" y="388" width="96" height="40" rx="6" fill="#102D47"/>
+<text x="800" y="414" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="857" y="388" width="96" height="40" rx="6" fill="#102D47"/>
+<text x="905" y="414" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<text x="748" y="467" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">15 × 10 × 6 = 900 addresses</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">A dash marks an invisible step. The spare step is visible, but two earlier sides already took the prime factor.</text>
+</g>
+</svg>

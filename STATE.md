@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 024 · 13 December 2026 · [The master theorem of arithmetic Haarness](Sessions/024.md)**
+
+[Chapter 23](Chapters/CH23.md) opens Book VIII at local tag `chapter-23`. Its 32 results have 134 direct dependencies, sixteen coloured figures and eight Lean units. The [Chapter 9 addition](Sessions/023.1.md) is preserved. The [roadmap status](ROADMAP_STATUS.md) records the Chapter 23 reminder.
+
 **Checkpoint 023.1 · 13 December 2026 · [Optimality of Fibonacci–Muhammad](Sessions/023.1.md)**
 
 [Chapter 9](Chapters/CH09.md) adds CH09.THM015. Every point at exactly $B+1$ Vs supplies two distinct births per phase modulo $q$ by the ceiling $B+3q$. Equations (75)–(77) give a strict improvement for every $B\ge0$ and identify the lower and upper exponential rates of each fixed phase with those of the full rows from 1. Equation (78) gives the exact trit counts through nineteen Vs. The single-X threshold remains sharp. This follow-up leaves the Book VIII sequence unchanged.
@@ -70,7 +74,7 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 
 **Checkpoint 016.1 · 13 December 2026 · [Book VIII reminder](Sessions/016.1.md)**
 
-**Pending after Chapter 23.** When reporting completion of [Chapter 23](Chapters/CH23.md), remind the author to add the **de Finetti Angle**, the **Mersenne Transform** and a **complete theory of Chinese overshoots** before [Chapter 24](Chapters/CH24.md). Record delivery in that session and update the [roadmap status](ROADMAP_STATUS.md) so the reminder is given once.
+**Delivered with Chapter 23.** The [one-time author reminder](Sessions/016.1.md) is recorded in [Session 024](Sessions/024.md). Do not repeat it. The proposed material has not been incorporated by this notice.
 
 **Checkpoint 016 · 13 December 2026 · Protected arithmetic mixing**
 
@@ -125,10 +129,12 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 | Record | Current scope |
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
-| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md), [CH15](Chapters/CH15.md), [CH16](Chapters/CH16.md), [CH17](Chapters/CH17.md), [CH18](Chapters/CH18.md), [CH19](Chapters/CH19.md), [CH20](Chapters/CH20.md), [CH21](Chapters/CH21.md) and [CH22](Chapters/CH22.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 611 manuscript results. Session 023.1 adds one result. |
-| [Proof audit](PROOF_AUDIT.md) | 611 entries with partial formal coverage. All 610 previous entries retain their prior scope. |
-| [Verification](Lean/README.md) | 3,268 checked theorems in 195 units, 172 Python certificates, one C census and 340 reproducible chapter figures. |
+| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md), [CH15](Chapters/CH15.md), [CH16](Chapters/CH16.md), [CH17](Chapters/CH17.md), [CH18](Chapters/CH18.md), [CH19](Chapters/CH19.md), [CH20](Chapters/CH20.md), [CH21](Chapters/CH21.md), [CH22](Chapters/CH22.md) and [CH23](Chapters/CH23.md) have manuscript text. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 643 manuscript results. Session 024 adds 32 results. |
+| [Proof audit](PROOF_AUDIT.md) | 643 entries with partial formal coverage. All 611 previous entries retain their prior scope. |
+| [Verification](Lean/README.md) | 3,377 checked theorems in 203 units, 180 Python certificates, one C census and 356 reproducible chapter figures. |
+
+**Chapter 23 scope.** The [general Primorial Haarness theorem](Chapters/CH23.md#general-primorial-haarness) is (63)–(64) and the joint estimate that follows. Local errors have signed mass, the actual final mass supplies the denominator and the observation determines the price. Use (4)–(6) to test whether the reported input precision suffices. For a finite list of divisible packets, (59) is exact under joint linear constraints. Equation (61) is eventual for fixed rational constraints and a fixed score on whole packets. The joint product estimate uses all events, independent digit changes before weighting, odd modulus and fixed integer box. Equations (43) and (46) concern prepared launches with selectable word weights. Equations (47)–(48) concern selected distinct endpoints from the actual ray. In (51)–(56) the draws share a hidden survivor. The sector transition (55) additionally assumes fresh hidden unit multipliers and fixed draw count. No numerical reach follows from phase balance alone.
 
 **Chapter 22 scope.** The [collective spectral rigidity theorem](Chapters/CH22.md#collective-rigidity) gives the exact test (63) on the active product and the integer rounding criterion (64) for the full zero menu. For $p\ge7$ the possible remainders are exactly $0,\pm1,\pm2$ modulo $P$. Equation (1) counts simultaneous survivors by unions of forbidden sets. For positive density, (11) recovers the menu up to translation. Equation (60) gives the sharp uniform inverse constant for a singleton taboo. For singleton menus and a uniform start, a unit progression minimizes the variance among equal votes by (17). Its relative RMS vanishes exactly when $L\rho\to\infty$. The Legendre count has ratio $e^\gamma/2$ by (36), using the prime number theorem and Mertens' product. The worst relative error over all starts for this same zero menu vanishes exactly when $u=\log L/\log p\to\infty$ for $1\le L<P$. Equation (55) gives the second logarithmic term for fixed label cap. The growing-cap upper bound (27) requires $\kappa=o(u)$.
 
@@ -178,4 +184,4 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 
 **Chapter 5 scope.** CH05.THM001 proves the proposed exponent $1/48$. CH05.THM002 improves it to $7/164$ with a logarithmic factor and hence $1/24$ without it. Use the complete prime count through $\sqrt n$ for angular errors and the complete odd-prime count for spin confinement. At a prime square the inclusive list adds one zero. For a band mean reinstate the factor in CH05.COR002. The horizontal estimates in ARC §§07–08 are available. Vertical sector counts require a finite-grid correction. The weighted assertion in GEN.P31 has its own audit entry. For a fixed layer distinguish a common cutoff on prime bases from a ceiling on moduli, as in CH05.COR003 and PROP003. Earlier orientation and dimension conventions are recorded in [Session 004](Sessions/004.md) and [Session 003](Sessions/003.md).
 
-Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. On “next”, continue with [CH23 · The master theorem of arithmetic Haarness](Chapters/CH23.md) in Book VIII. Final offline HTML assembly remains deferred.
+Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. On “next”, continue with [CH24 · Applications, exact limits and research frontier](Chapters/CH24.md) in Book VIII. Final offline HTML assembly remains deferred.

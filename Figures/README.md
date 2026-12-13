@@ -513,3 +513,26 @@ Each [chapter figure](../Chapters/CH22.md) is a self-contained SVG. Run its gene
 | [22.14](Original/CH22-14.svg) | [Part G](../Tools/ch22_extremes.py) | The same count error in two complementary runs |
 | [22.15](Original/CH22-15.svg) | [Part H](../Tools/ch22_rigidity.py) | A missing cell seen through thirty translations |
 | [22.16](Original/CH22-16.svg) | [Part H](../Tools/ch22_rigidity.py) | How two directions share 209 visits |
+
+## Chapter 23 · The master theorem of arithmetic Haarness
+
+Each [chapter figure](../Chapters/CH23.md) is a self-contained SVG. Run its generator with Python 3 and the option `-B` to reproduce the saved bytes. Use `--write` only when deliberately revising the plate. The [shared layout](../Tools/ch23_plate.py) uses the same dimensions as Chapter 22.
+
+| Plate | Generator | Mathematical content |
+|---|---|---|
+| [23.1](Original/CH23-01.svg) | [Part A](../Tools/ch23_precision.py) | Two equal parity splits yield different final shares |
+| [23.2](Original/CH23-02.svg) | [Part A](../Tools/ch23_precision.py) | How much can the hidden copies change the answer? |
+| [23.3](Original/CH23-03.svg) | [Part B](../Tools/ch23_windows.py) | A complete turn can hide two unfinished turns |
+| [23.4](Original/CH23-04.svg) | [Part B](../Tools/ch23_windows.py) | Which eight votes should survive the cut? |
+| [23.5](Original/CH23-05.svg) | [Part C](../Tools/ch23_boxes.py) | How many sides must change to reveal a wave? |
+| [23.6](Original/CH23-06.svg) | [Part C](../Tools/ch23_boxes.py) | Two cancellations at every order |
+| [23.7](Original/CH23-07.svg) | [Part D](../Tools/ch23_fibres.py) | How many votes must cross the uniform quota? |
+| [23.8](Original/CH23-08.svg) | [Part D](../Tools/ch23_fibres.py) | Which digits still carry a divisibility bias? |
+| [23.9](Original/CH23-09.svg) | [Part E](../Tools/ch23_weights.py) | Which moment exposes the imbalance? |
+| [23.10](Original/CH23-10.svg) | [Part E](../Tools/ch23_weights.py) | A complete line protects one power of height |
+| [23.11](Original/CH23-11.svg) | [Part F](../Tools/ch23_legal.py) | How many trits do two observations cost? |
+| [23.12](Original/CH23-12.svg) | [Part F](../Tools/ch23_legal.py) | Which cells can six launches reach? |
+| [23.13](Original/CH23-13.svg) | [Part G](../Tools/ch23_observers.py) | What the largest of two primes reveals |
+| [23.14](Original/CH23-14.svg) | [Part G](../Tools/ch23_observers.py) | One reading at seven levels of precision |
+| [23.15](Original/CH23-15.svg) | [Part H](../Tools/ch23_envelopes.py) | How much can a mean budget change the even share? |
+| [23.16](Original/CH23-16.svg) | [Part H](../Tools/ch23_envelopes.py) | Two averages that erase all memory together |

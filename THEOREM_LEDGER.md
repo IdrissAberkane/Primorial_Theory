@@ -619,6 +619,38 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH22.PROP008](Chapters/CH22.md) | How several directions reduce the translated variance | proved | CH16.LEM002, CH17.THM008, CH21.LEM002, CH21.COR008, CH22.LEM002, CH22.LEM008 | partial |
 | [CH22.COR008](Chapters/CH22.md) | The collective spectral rigidity theorem | proved | CH01.LEM001, CH16.LEM002, CH21.LEM001, CH21.COR001, CH22.LEM001, CH22.THM001, CH22.THM002, CH22.LEM003, CH22.THM003, CH22.COR003, CH22.THM004, CH22.PROP004, CH22.COR004, CH22.THM005, CH22.PROP005, CH22.THM006, CH22.COR007, CH22.LEM008, CH22.THM008, CH22.PROP008 | partial |
 | [CH09.THM015](Chapters/CH09.md) | Two births per phase from every point of a Muhammad row | proved | CH07.COR001, CH09.LEM001, CH09.THM001, CH09.THM003, CH09.LEM006, CH09.THM008, CH09.THM012, CH09.PROP006, CH09.PROP007 | partial |
+| [CH23.LEM001](Chapters/CH23.md) | Carrying a signed error through changing totals | proved | CH13.THM001, CH15.LEM001, CH17.THM002 | partial |
+| [CH23.THM001](Chapters/CH23.md) | Two pairs suffice to witness missing precision | proved | CH23.LEM001, CH15.THM001, CH01.LEM001 | partial |
+| [CH23.PROP001](Chapters/CH23.md) | The least sufficient input modulus | proved | CH23.THM001, CH01.LEM003, CH13.THM001 | partial |
+| [CH23.COR001](Chapters/CH23.md) | The exact price of a hidden change of weight | proved | CH23.THM001, CH23.PROP001, CH15.PROP001 | partial |
+| [CH23.LEM002](Chapters/CH23.md) | Two intervals suffice for any prescribed score | proved | CH21.LEM001 | partial |
+| [CH23.THM002](Chapters/CH23.md) | The sharp weighted progression envelope | proved | CH23.LEM002, CH21.LEM001, CH16.PROP001 | partial |
+| [CH23.PROP002](Chapters/CH23.md) | Best and worst cuts at fixed retained mass | proved | CH23.THM002, CH21.LEM001, CH15.PROP001 | partial |
+| [CH23.COR002](Chapters/CH23.md) | Effective length at a growing resolution | proved | CH23.THM002, CH21.COR001, CH21.THM001 | partial |
+| [CH23.LEM003](Chapters/CH23.md) | The smallest set of sides visible through an error | proved | CH01.LEM003, CH01.PROP002, CH16.LEM001, CH16.LEM002, CH17.THM001, CH22.COR008 | partial |
+| [CH23.THM003](Chapters/CH23.md) | The exact order of loss under independent perturbations | proved | CH23.LEM003, CH01.PROP002 | partial |
+| [CH23.PROP003](Chapters/CH23.md) | Exact worst discrepancy when each side makes complete turns | proved | CH23.THM003, CH01.LEM003, CH17.THM001 | partial |
+| [CH23.COR003](Chapters/CH23.md) | Minimum volume for a prescribed order of protection | proved | CH23.LEM003, CH23.THM003, CH16.THM003, CH16.COR003 | partial |
+| [CH23.LEM004](Chapters/CH23.md) | The excess on an affine fibre | proved | CH01.LEM001, CH16.THM005 | partial |
+| [CH23.THM004](Chapters/CH23.md) | The sharp joint budget for all conditional errors | proved | CH23.LEM004 | partial |
+| [CH23.PROP004](Chapters/CH23.md) | When votes are indivisible | proved | CH23.LEM004, CH23.THM004, CH17.COR001 | partial |
+| [CH23.COR004](Chapters/CH23.md) | One divisor population optimal at every nested reading | proved | CH01.LEM001, CH16.LEM006, CH16.COR006, CH23.LEM004 | partial |
+| [CH23.LEM005](Chapters/CH23.md) | The first unequal moment | proved | CH06.LEM003, CH13.PROP007 | partial |
+| [CH23.THM005](Chapters/CH23.md) | The divisibility price of physical cancellation | proved | CH23.LEM005, CH01.LEM003, CH06.LEM001 | partial |
+| [CH23.PROP005](Chapters/CH23.md) | The least possible first-order coefficient | proved | CH23.LEM005, CH23.THM005 | partial |
+| [CH23.COR005](Chapters/CH23.md) | The best cut at a fixed legal expenditure | proved | CH23.THM005, CH06.COR001, CH06.THM006, CH06.THM007, CH19.LEM004 | partial |
+| [CH23.LEM006](Chapters/CH23.md) | The least trit cost of each recorded history | proved | CH07.LEM001, CH07.LEM003, CH07.THM006 | partial |
+| [CH23.THM006](Chapters/CH23.md) | The exact error under cumulative trit ceilings | proved | CH23.LEM006, CH07.THM005, CH15.THM003 | partial |
+| [CH23.PROP006](Chapters/CH23.md) | The additional price of an average expenditure constraint | proved | CH23.LEM006, CH23.THM006 | partial |
+| [CH23.COR006](Chapters/CH23.md) | Finite waiting on the actual ray from one | proved | CH23.LEM006, CH23.THM006, CH07.LEM002, CH07.THM003, CH07.COR001, CH07.PROP003 | partial |
+| [CH23.LEM007](Chapters/CH23.md) | The largest reported prime is sufficient | proved | CH20.LEM006, CH20.COR008, CH22.THM005 | partial |
+| [CH23.THM007](Chapters/CH23.md) | Exact separation from repeated readings of one survivor | proved | CH23.LEM007, CH20.LEM006, CH22.THM005 | partial |
+| [CH23.PROP007](Chapters/CH23.md) | Sector readings after the sieve | proved | CH23.LEM007, CH21.THM004, CH22.THM005 | partial |
+| [CH23.COR007](Chapters/CH23.md) | The sharp sector budget after unit multiplication | proved | CH23.LEM007, CH23.THM007, CH23.PROP007, CH01.LEM001, CH21.LEM001 | partial |
+| [CH23.LEM008](Chapters/CH23.md) | The least bound certified by a list of observations | proved | CH18.THM008, CH18.PROP008, CH23.LEM001 | partial |
+| [CH23.THM008](Chapters/CH23.md) | Sharp envelopes with a common expenditure budget | proved | CH23.LEM008, CH23.THM001, CH15.THM001, CH18.PROP008, CH19.THM001 | partial |
+| [CH23.PROP008](Chapters/CH23.md) | The exact eventual correction for whole packets | proved | CH23.THM008, CH17.COR001, CH23.PROP004 | partial |
+| [CH23.COR008](Chapters/CH23.md) | The general Primorial Haarness theorem | proved | CH01.LEM003, CH01.THM001, CH10.LEM001, CH15.COR007, CH15.COR008, CH17.THM002, CH19.COR008, CH21.LEM001, CH21.COR001, CH21.PROP002, CH22.COR008, CH23.LEM001, CH23.THM001, CH23.PROP001, CH23.COR001, CH23.THM002, CH23.PROP002, CH23.COR002, CH23.LEM003, CH23.THM003, CH23.COR003, CH23.THM004, CH23.PROP004, CH23.COR004, CH23.LEM005, CH23.THM005, CH23.COR005, CH23.THM006, CH23.PROP006, CH23.COR006, CH23.THM007, CH23.PROP007, CH23.COR007, CH23.LEM008, CH23.THM008, CH23.PROP008 | partial |
 
 ## Approved objectives
 
@@ -648,7 +680,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH20](Chapters/CH20.md) | Legendre window mixing theorem | CH16, CH17, CH18, CH19 | 32 |
 | [CH21](Chapters/CH21.md) | uniform short-window Primorial theorem | CH16, CH17, CH18, CH19, CH20 | 32 |
 | [CH22](Chapters/CH22.md) | collective spectral rigidity theorem | CH16, CH17, CH20, CH21 | 32 |
-| [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 0 |
+| [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 32 |
 | [CH24](Chapters/CH24.md) | applications, exact limits and classified inventory | CH03, CH07, CH09, CH15, CH19, CH20, CH21, CH22, CH23 | 0 |
 
 ## Conditional uses of the CCT rate
