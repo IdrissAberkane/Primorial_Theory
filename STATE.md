@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 014.1 · 13 December 2026 · The Muhammad polytope**
+
+[Session 014.1](Sessions/014.1.md) adds CH09.THM012 and CH09.PROP006 to [Chapter 9](Chapters/CH09.md) at local tag `session-014.1`. Equations (54)–(59) give the coordinates of the full V ceiling and prove the gain of one affine dimension per V. Equations (60)–(61) identify the third hull and its six forbidden sites. The first three positive budgets give 2, 6, 18 sites carrying 3, 9, 27 distinct endpoints. The mixed X termination question keeps its earlier scope. The next approved chapter is unchanged.
+
 **Checkpoint 014 · 13 December 2026 · The discrete arithmetic conservation theorem**
 
 [Session 014](Sessions/014.md) adds [CH13](Chapters/CH13.md) at local tag `chapter-13` and opens Book V. The 32 new results have 86 direct dependencies, sixteen coloured figures and eight Lean units. The Chapter 11 follow-up at Session 013.1 is included in full.
@@ -42,9 +46,9 @@
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
 | [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md) and [CH13](Chapters/CH13.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 306 manuscript results. Session 014 adds 32 results. |
-| [Proof audit](PROOF_AUDIT.md) | 306 written proofs with partial formal coverage, including two worked examples. The first 274 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 2,112 checked theorems in 116 units, 94 certificates and 180 reproducible chapter figures. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 308 manuscript results. Session 014.1 adds two results. |
+| [Proof audit](PROOF_AUDIT.md) | 308 written proofs with partial formal coverage, including two worked examples. The first 306 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 2,123 checked theorems in 117 units, 95 certificates and 182 reproducible chapter figures. |
 
 **Chapter 13 scope.** Equations (1)–(8) fix the order of composition, classify conserved linear observations and recover a population from prescribed signed defects. Use (10)–(16) to measure joint sectors by independent shifts. The single quadratic test in (19) characterizes preservation of every congruence level. Equations (23)–(24) compare all invariant real quadratic forms of the SG and ACV permutations at moduli coprime to six. Equations (25)–(32) resolve the information retained by mirror losses and correlations.
 

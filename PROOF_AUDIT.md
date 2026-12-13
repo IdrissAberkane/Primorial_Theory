@@ -595,3 +595,12 @@ The proofs use finite arithmetic and character orthogonality, elementary trigono
 **ACV scope.** The amplification example uses the specific selection in CH11.PROP009. It permits exact later balance after a temporary increase in squared discrepancy. Expenditure 19 in (46) starts at the shared input. Formula (56) proves a criterion at exponent 9/8. Its required sign has not been established. Equations (57)–(64) compare all admissible edges and use symmetric, undirected differences. They establish rigidity and a sharp spectral order without any reachability hypothesis.
 
 **Verification.** Eight [Lean units](Lean/README.md) add 150 declarations with partial coverage. The complete finite enumerations, real and complex estimates, limiting arguments and transfers across all resolutions use the written proofs and linked computations. [Session 014](Sessions/014.md) specifies the verification scope and current proof obligations.
+
+## 13 December 2026 · Session 014.1 · The Muhammad polytope
+
+**Review by Codex.** Follow-up to [Chapter 9](Chapters/CH09.md), using the supplied Pascal Polytope V3 run convention for comparison. No earlier claim changes. [Checked declarations](Lean/MuhammadGeometry.md) use Lean 4.36.0 and Std. [Integer tests](Certificates/ch09_geometry.py) compare two coordinate systems, keeping every actual V count through the stated ceilings.
+
+| ID | Hypotheses reviewed | Conclusion and limits |
+|---|---|---|
+| CH09.THM012 | Positive odd root 1, loop removed, finite words, $t\le v$, permitted terminal Vs. | The label $t$ ensures lossless grouping. Contraction counts one site per ray. The explicit triangular basis works without assuming bounded X runs. Formula (59) uses birth phases. It gives no universal termination or exact column lengths. Lean checks the launch calculation. |
+| CH09.PROP006 | Same reduced paths. Hull in the raw X-run coordinates with unit increments. | The triangle and affine upper plane are both attained at the three base corners. The prism is combinatorial. All six missing sites are on the side $a=1$. The lattice census and first three complete rows are checked in Lean. The real hull proof uses convex combinations. No extrapolation of the initial tripling. |

@@ -314,6 +314,8 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH13.THM008](Chapters/CH13.md) | Rigidity of continuous ACV invariants | proved | CH13.LEM008, CH01.LEM001 | partial |
 | [CH13.PROP008](Chapters/CH13.md) | Mean-square rigidity at every odd modulus | proved | CH13.LEM008, CH13.THM008 | partial |
 | [CH13.COR008](Chapters/CH13.md) | The logarithmic loss is necessary | proved | CH13.THM008, CH13.PROP008, CH01.LEM003 | partial |
+| [CH09.THM012](Chapters/CH09.md) | One independent run coordinate per V | proved | CH07.COR001, CH08.THM001, CH09.THM001, CH09.THM007 | partial |
+| [CH09.PROP006](Chapters/CH09.md) | The triangular prism and its first six forbidden sites | proved | CH09.THM012 | partial |
 
 ## Approved objectives
 
@@ -329,7 +331,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 19 |
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 29 |
-| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 26 |
+| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 28 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 35 |
 | [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 32 |

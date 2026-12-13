@@ -187,6 +187,8 @@ The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourie
 | [9.12](Original/CH09-12.svg) | [Mixing radius](../Tools/ch09_radius.py) | Two sufficient height estimates for counting discrepancy at fixed accuracy. |
 | [9.13](Original/CH09-13.svg) | [Vertical cuts](../Tools/ch09_cuts.py) | Two prefix labels each supply the same complete table of ordered trit readings. |
 | [9.14](Original/CH09-14.svg) | [Vertical cuts](../Tools/ch09_cuts.py) | The least V budgets covering all targets when eight X actions are available. |
+| [9.15](Original/CH09-15.svg) | [Geometry](../Tools/ch09_geometry.py) | The two-V ceiling has nine endpoints in six horizontal run coordinates. |
+| [9.16](Original/CH09-16.svg) | [Geometry](../Tools/ch09_geometry.py) | The triangular prism contains eighteen legal sites and six forbidden ones. |
 
 ## Chapter 10 · The first and second principles
 

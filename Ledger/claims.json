@@ -9059,5 +9059,59 @@
     ],
     "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR008",
     "supersedes": null
+  },
+  {
+    "id": "CH09.THM012",
+    "title": "One independent run coordinate per V",
+    "hypotheses": "Reduced odd root 1. All finite paths at most v Vs including terminal waits. Site labels carry actual V counts. No bounded-run assumption.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L02",
+      "PFM.L04",
+      "PFM.L07"
+    ],
+    "uses": [
+      "CH07.COR001",
+      "CH08.THM001",
+      "CH09.THM001",
+      "CH09.THM007"
+    ],
+    "figures": [
+      "Figures/Original/CH09-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MuhammadGeometry.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_geometry.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014.1 · 13 December 2026 · CH09.THM012",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.PROP006",
+    "title": "The triangular prism and its first six forbidden sites",
+    "hypotheses": "Reduced root 1. Ordinary convex hull in raw horizontal run lengths. Exact third layer and its zero-extension face.",
+    "status": "proved",
+    "sources": [
+      "PFM.L02"
+    ],
+    "uses": [
+      "CH09.THM012"
+    ],
+    "figures": [
+      "Figures/Original/CH09-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MuhammadGeometry.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_geometry.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014.1 · 13 December 2026 · CH09.PROP006",
+    "supersedes": null
   }
 ]
