@@ -1,10 +1,10 @@
 # Primorial Theory · Current state
 
-**Checkpoint 014.1 · 13 December 2026 · The Muhammad polytope**
+**Checkpoint 015 · 13 December 2026 · Arithmetic Gauss–Green theorem**
 
-[Session 014.1](Sessions/014.1.md) adds CH09.THM012 and CH09.PROP006 to [Chapter 9](Chapters/CH09.md) at local tag `session-014.1`. Equations (54)–(59) give the coordinates of the full V ceiling and prove the gain of one affine dimension per V. Equations (60)–(61) identify the third hull and its six forbidden sites. The first three positive budgets give 2, 6, 18 sites carrying 3, 9, 27 distinct endpoints. The mixed X termination question keeps its earlier scope. The next approved chapter is unchanged.
+[Session 015](Sessions/015.md) adds [CH14](Chapters/CH14.md) at local tag `chapter-14` in Book V. The 32 results have 80 direct dependencies, sixteen coloured figures and eight Lean units. All previous chapters and follow-ups are preserved.
 
-**Checkpoint 014 · 13 December 2026 · The discrete arithmetic conservation theorem**
+[Session 014.1](Sessions/014.1.md) adds CH09.THM012 and CH09.PROP006 to [Chapter 9](Chapters/CH09.md) at local tag `session-014.1`. Equations (54)–(59) give the coordinates of the full V ceiling and prove the gain of one affine dimension per V. Equations (60)–(61) identify the third hull and its six forbidden sites. The first three positive budgets give 2, 6, 18 sites carrying 3, 9, 27 distinct endpoints. The mixed X termination question keeps its earlier scope.
 
 [Session 014](Sessions/014.md) adds [CH13](Chapters/CH13.md) at local tag `chapter-13` and opens Book V. The 32 new results have 86 direct dependencies, sixteen coloured figures and eight Lean units. The Chapter 11 follow-up at Session 013.1 is included in full.
 
@@ -45,10 +45,14 @@
 | Record | Current scope |
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
-| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md) and [CH13](Chapters/CH13.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 308 manuscript results. Session 014.1 adds two results. |
-| [Proof audit](PROOF_AUDIT.md) | 308 written proofs with partial formal coverage, including two worked examples. The first 306 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 2,123 checked theorems in 117 units, 95 certificates and 182 reproducible chapter figures. |
+| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md) and [CH14](Chapters/CH14.md) have manuscript text. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 340 manuscript results. Session 015 adds 32 results. |
+| [Proof audit](PROOF_AUDIT.md) | 340 written proofs with partial formal coverage, including two worked examples. The first 308 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 2,260 checked theorems in 125 units, 103 certificates and 198 reproducible chapter figures. |
+
+**Chapter 14 scope.** The weighted Gauss–Green identity (3) includes the inside boundary of every hole. The minimum mean squared edge energy on a full period is $B+r/12+o(r)$ in (8) for $r$ distinct odd primes. Equations (11)–(16) treat relative regions and the atom at angle zero. Equations (19) and (21) give optimal joint consequences of run bounds, with (24) showing an unbounded advantage over choosing one direction everywhere. The interval fluctuation law (27) gives a Gaussian limit precisely when the largest variance share vanishes, under uniform translation through the complete common period.
+
+**Packets and windows.** Equations (33)–(48) treat finite volumes, clipped parameter boxes, strides with one-spin discrepancy and sharp mixed difference constants. The rail current (49) quantifies both alignment and cancellation. The lift average (55) fixes the launch weights. The test (60) for full reach requires sublinear net current in every fixed initial window, a condition still open. Equations (63)–(64) unconditionally control the most recent half of the available bit count in parent steps for reached A endpoints in each fixed ternary phase. The earlier parent heights are unrestricted.
 
 **Chapter 13 scope.** Equations (1)–(8) fix the order of composition, classify conserved linear observations and recover a population from prescribed signed defects. Use (10)–(16) to measure joint sectors by independent shifts. The single quadratic test in (19) characterizes preservation of every congruence level. Equations (23)–(24) compare all invariant real quadratic forms of the SG and ACV permutations at moduli coprime to six. Equations (25)–(32) resolve the information retained by mirror losses and correlations.
 
@@ -76,4 +80,4 @@
 
 **Chapter 5 scope.** CH05.THM001 proves the proposed exponent $1/48$. CH05.THM002 improves it to $7/164$ with a logarithmic factor and hence $1/24$ without it. Use the complete prime count through $\sqrt n$ for angular errors and the complete odd-prime count for spin confinement. At a prime square the inclusive list adds one zero. For a band mean reinstate the factor in CH05.COR002. The horizontal estimates in ARC §§07–08 are available. Vertical sector counts require a finite-grid correction. The weighted assertion in GEN.P31 has its own audit entry. For a fixed layer distinguish a common cutoff on prime bases from a ceiling on moduli, as in CH05.COR003 and PROP003. Earlier orientation and dimension conventions are recorded in [Session 004](Sessions/004.md) and [Session 003](Sessions/003.md).
 
-Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH14 · Gauss–Green and arithmetic fluid mechanics](Chapters/CH14.md) in Book V. Wait for the user's direction. Final offline HTML assembly remains deferred.
+Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH15 · Irreversibility and hereditary mixingness](Chapters/CH15.md) in Book V. Wait for the user's direction. Final offline HTML assembly remains deferred.

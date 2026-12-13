@@ -303,3 +303,20 @@ The [integer pressure computation](../Certificates/ch11_pressure.py) checks (60)
 | [ResidueRigidity](Checked/ResidueRigidity.lean) | 18 | Seven comparisons, digit costs, walk degrees and Fourier tent norms. | [Report](ResidueRigidity.md) |
 
 [Session 014](../Sessions/014.md) lists the separate computations. The Fourier and limiting arguments, the full word census and the general classification and spectral estimates use the written proofs and computational certificates. Formal coverage remains partial.
+
+## Chapter 14 · 13 December 2026
+
+[Chapter 14](../Chapters/CH14.md) adds 137 checked declarations in eight units. Each of the 32 results has a verbatim snippet. The reports record compiler output, proof scope and SHA-256 digests.
+
+| Unit | Theorems | Checked components | Record |
+|---|---:|---|---|
+| [SpinCurl](Checked/SpinCurl.lean) | 15 | Spin differences, weighted seams, gradients and variance algebra. | [Report](SpinCurl.md) |
+| [DoubleBoundary](Checked/DoubleBoundary.lean) | 20 | Integer and prime bands, endpoints, folded weights and clipped windows. | [Report](DoubleBoundary.md) |
+| [HybridCut](Checked/HybridCut.lean) | 15 | Flow balances, signed corrections, cut crossings and rounding. | [Report](HybridCut.md) |
+| [SpinFluctuation](Checked/SpinFluctuation.lean) | 16 | Shifted spins, symmetry, even moments and variance comparisons. | [Report](SpinFluctuation.md) |
+| [VolumeFlux](Checked/VolumeFlux.lean) | 18 | Incidences, steps on a clock and legal packet spacing. | [Report](VolumeFlux.md) |
+| [MixedCurrent](Checked/MixedCurrent.lean) | 23 | Adjoints, cyclic differences, extreme comparisons and parity. | [Report](MixedCurrent.md) |
+| [RailCurrent](Checked/RailCurrent.lean) | 16 | Clock increments, dipoles, ternary phases and tail grouping. | [Report](RailCurrent.md) |
+| [WindowCurrent](Checked/WindowCurrent.lean) | 14 | Entrance counts, level cuts, parent steps and exponent comparisons. | [Report](WindowCurrent.md) |
+
+[Session 015](../Sessions/015.md) records the exact finite computations. The general Fourier and probability arguments, flow optimization, integral representation and asymptotic statements rely on the written proofs. Formal coverage remains partial.

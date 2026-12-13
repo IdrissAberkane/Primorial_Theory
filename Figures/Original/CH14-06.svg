@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt14-6-title pt14-6-desc">
+<title id="pt14-6-title">Counting around a corner</title>
+<desc id="pt14-6-desc">The primes 3, 5 and 7 give zero, one, zero at 126. For prime 3 the next four integers give one, minus one, zero, one. Each part costs one and both attain their price.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 14      ·      FIG. 14.6</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Counting around a corner</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Read the three primes at 126. Then follow the prime 3 through the next four integers.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="171" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">THE SEVEN CELLS</text>
+<text x="643" y="171" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">UPPER BOUNDS</text>
+<rect x="105" y="191" width="85" height="244" rx="11" fill="#DBF0E9"/>
+<rect x="195" y="355" width="354" height="80" rx="11" fill="#E1ECFB"/>
+<text x="147" y="403" font-size="27" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="70" y="401" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">q = 3</text>
+<text x="147" y="465" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">126</text>
+<text x="147" y="321" font-size="27" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="70" y="319" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">q = 5</text>
+<text x="147" y="239" font-size="27" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="70" y="237" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">q = 7</text>
+<text x="237" y="403" font-size="27" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="237" y="465" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">127</text>
+<text x="327" y="403" font-size="27" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="327" y="465" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">128</text>
+<text x="417" y="403" font-size="27" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="417" y="465" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">129</text>
+<text x="507" y="403" font-size="27" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="507" y="465" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">130</text>
+<line x1="115" y1="272" x2="180" y2="272" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="115" y1="354" x2="180" y2="354" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="282" y1="361" x2="282" y2="429" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="372" y1="361" x2="372" y2="429" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="462" y1="361" x2="462" y2="429" stroke="#FFFFFF" stroke-width="2"/>
+<text x="228" y="230" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">Prime band</text>
+<text x="228" y="258" font-size="19" fill="#006E66" font-weight="500" text-anchor="start" letter-spacing="0">0 + 1 + 0 = 1</text>
+<text x="228" y="307" font-size="19" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">Integer run</text>
+<text x="228" y="334" font-size="19" fill="#215EA6" font-weight="500" text-anchor="start" letter-spacing="0">1 − 1 + 0 + 1 = 1</text>
+<line x1="598" y1="156" x2="598" y2="477" stroke="#CCD9DB" stroke-width="1"/>
+<text x="643" y="215" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Prime bands alone</text>
+<rect x="643" y="227" width="240" height="19" rx="4" fill="#006E66"/>
+<text x="900" y="244" font-size="20" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">5</text>
+<text x="643" y="304" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Integer runs alone</text>
+<rect x="643" y="316" width="144" height="19" rx="4" fill="#215EA6"/>
+<text x="804" y="333" font-size="20" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">3</text>
+<text x="643" y="393" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Mixed cut</text>
+<rect x="643" y="405" width="96" height="19" rx="4" fill="#6B4E9B"/>
+<text x="756" y="422" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">2</text>
+<text x="643" y="468" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">Actual sum  =  2</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The two long pieces each carry +1. The mixed cut is sharp for the actual arithmetic spins.</text>
+</g>
+</svg>

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt14-11-title pt14-11-desc">
+<title id="pt14-11-title">Eleven cells leave six signed corners</title>
+<desc id="pt14-11-desc">On the seven-cycle label grid, an L has three positive and three negative mixed corners. The weighted corner sum is 42 divided by 7.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 14      ·      FIG. 14.11</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Eleven cells leave six signed corners</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The two forward differences of a periodic primitive recover the spin of each cell.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="44" y="168" font-size="15" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="1.5">CELL SPIN</text>
+<text x="424" y="168" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">q = 7</text>
+<rect x="92" y="321" width="62" height="62" rx="0" fill="#DBF0E9"/>
+<text x="123" y="359" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="154" y="259" width="62" height="62" rx="0" fill="#DBF0E9"/>
+<text x="185" y="297" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="340" y="383" width="62" height="62" rx="0" fill="#FCE5D5"/>
+<text x="371" y="421" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="92" y="383" width="62" height="62" rx="0" fill="#E4E9ED"/>
+<text x="123" y="421" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="154" y="321" width="62" height="62" rx="0" fill="#DBF0E9"/>
+<text x="185" y="359" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="92" y="197" width="62" height="62" rx="0" fill="#DBF0E9"/>
+<text x="123" y="235" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="216" y="383" width="62" height="62" rx="0" fill="#DBF0E9"/>
+<text x="247" y="421" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="278" y="383" width="62" height="62" rx="0" fill="#DBF0E9"/>
+<text x="309" y="421" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="92" y="259" width="62" height="62" rx="0" fill="#DBF0E9"/>
+<text x="123" y="297" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="154" y="383" width="62" height="62" rx="0" fill="#DBF0E9"/>
+<text x="185" y="421" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="154" y="197" width="62" height="62" rx="0" fill="#FCE5D5"/>
+<text x="185" y="235" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<line x1="92" y1="445" x2="92" y2="197" stroke="#CCD9DB" stroke-width="1"/>
+<text x="92" y="476" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="154" y1="445" x2="154" y2="197" stroke="#CCD9DB" stroke-width="1"/>
+<text x="154" y="476" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="216" y1="445" x2="216" y2="197" stroke="#CCD9DB" stroke-width="1"/>
+<text x="216" y="476" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="278" y1="445" x2="278" y2="197" stroke="#CCD9DB" stroke-width="1"/>
+<text x="278" y="476" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="340" y1="445" x2="340" y2="197" stroke="#CCD9DB" stroke-width="1"/>
+<text x="340" y="476" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="402" y1="445" x2="402" y2="197" stroke="#CCD9DB" stroke-width="1"/>
+<text x="402" y="476" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="92" y1="445" x2="402" y2="445" stroke="#CCD9DB" stroke-width="1"/>
+<text x="58" y="450" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="92" y1="383" x2="402" y2="383" stroke="#CCD9DB" stroke-width="1"/>
+<text x="58" y="388" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="92" y1="321" x2="402" y2="321" stroke="#CCD9DB" stroke-width="1"/>
+<text x="58" y="326" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="92" y1="259" x2="402" y2="259" stroke="#CCD9DB" stroke-width="1"/>
+<text x="58" y="264" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="92" y1="197" x2="402" y2="197" stroke="#CCD9DB" stroke-width="1"/>
+<text x="58" y="202" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="426" y="476" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">i</text>
+<text x="39" y="201" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">j</text>
+<line x1="92" y1="445" x2="402" y2="445" stroke="#102D47" stroke-width="2"/>
+<line x1="402" y1="445" x2="402" y2="383" stroke="#102D47" stroke-width="2"/>
+<line x1="402" y1="383" x2="216" y2="383" stroke="#102D47" stroke-width="2"/>
+<line x1="216" y1="383" x2="216" y2="197" stroke="#102D47" stroke-width="2"/>
+<line x1="216" y1="197" x2="92" y2="197" stroke="#102D47" stroke-width="2"/>
+<line x1="92" y1="197" x2="92" y2="445" stroke="#102D47" stroke-width="2"/>
+<circle cx="92" cy="445" r="14" fill="#FCFCF8"/>
+<circle cx="92" cy="445" r="12" fill="#006E66"/>
+<text x="92" y="451" font-size="19" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<circle cx="402" cy="445" r="14" fill="#FCFCF8"/>
+<circle cx="402" cy="445" r="12" fill="#A74024"/>
+<text x="402" y="451" font-size="19" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<circle cx="216" cy="383" r="14" fill="#FCFCF8"/>
+<circle cx="216" cy="383" r="12" fill="#A74024"/>
+<text x="216" y="389" font-size="19" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<circle cx="402" cy="383" r="14" fill="#FCFCF8"/>
+<circle cx="402" cy="383" r="12" fill="#006E66"/>
+<text x="402" y="389" font-size="19" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<circle cx="92" cy="197" r="14" fill="#FCFCF8"/>
+<circle cx="92" cy="197" r="12" fill="#A74024"/>
+<text x="92" y="203" font-size="19" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<circle cx="216" cy="197" r="14" fill="#FCFCF8"/>
+<circle cx="216" cy="197" r="12" fill="#006E66"/>
+<text x="216" y="203" font-size="19" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<line x1="465" y1="158" x2="465" y2="468" stroke="#CCD9DB" stroke-width="1"/>
+<text x="503" y="168" font-size="15" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="1.5">SIGNED CORNER SUM</text>
+<text x="553" y="204" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Site</text>
+<text x="671" y="204" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Sign</text>
+<text x="790" y="204" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">7Ψ</text>
+<text x="900" y="204" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Product</text>
+<line x1="505" y1="217" x2="948" y2="217" stroke="#CCD9DB" stroke-width="1"/>
+<text x="553" y="241" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">(0, 0)</text>
+<text x="671" y="241" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="790" y="241" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">+9</text>
+<text x="900" y="241" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">+9</text>
+<line x1="505" y1="251" x2="948" y2="251" stroke="#CCD9DB" stroke-width="1"/>
+<text x="553" y="275" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">(5, 1)</text>
+<text x="671" y="275" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="790" y="275" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">+11</text>
+<text x="900" y="275" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">+11</text>
+<line x1="505" y1="285" x2="948" y2="285" stroke="#CCD9DB" stroke-width="1"/>
+<text x="553" y="309" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">(2, 4)</text>
+<text x="671" y="309" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="790" y="309" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">+11</text>
+<text x="900" y="309" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">+11</text>
+<line x1="505" y1="319" x2="948" y2="319" stroke="#CCD9DB" stroke-width="1"/>
+<text x="553" y="343" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">(5, 0)</text>
+<text x="671" y="343" font-size="17" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="790" y="343" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">+6</text>
+<text x="900" y="343" font-size="17" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">−6</text>
+<line x1="505" y1="353" x2="948" y2="353" stroke="#CCD9DB" stroke-width="1"/>
+<text x="553" y="377" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">(2, 1)</text>
+<text x="671" y="377" font-size="17" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="790" y="377" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">−11</text>
+<text x="900" y="377" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">+11</text>
+<line x1="505" y1="387" x2="948" y2="387" stroke="#CCD9DB" stroke-width="1"/>
+<text x="553" y="411" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">(0, 4)</text>
+<text x="671" y="411" font-size="17" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="790" y="411" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">−6</text>
+<text x="900" y="411" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">+6</text>
+<line x1="505" y1="421" x2="948" y2="421" stroke="#102D47" stroke-width="1.5"/>
+<text x="506" y="461" font-size="20" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Charge</text>
+<text x="935" y="461" font-size="22" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">42 / 7  =  6</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The re-entrant corner at (2, 1) supplies +11 to the scaled sum. Omitting it would change the charge.</text>
+</g>
+</svg>

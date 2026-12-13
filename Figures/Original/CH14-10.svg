@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt14-10-title pt14-10-desc">
+<title id="pt14-10-title">Ordering residues to control the boundary</title>
+<desc id="pt14-10-desc">At eleven the spin paths for steps one and five reach heights five and one. The legal packet at seven has total spin minus one before removing the central plus, minus two afterwards.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 14      ·      FIG. 14.10</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Ordering residues to control the boundary</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The stride changes the height of a partial sum. The shape of the cut changes how often we pay for it.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="555" y1="155" x2="555" y2="477" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="171" font-size="21" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Cumulative spin at q = 11</text>
+<text x="585" y="171" font-size="21" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Legal outputs at q = 7</text>
+<text x="53" y="399" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="75" y1="394" x2="515" y2="394" stroke="#CCD9DB" stroke-width="1"/>
+<text x="53" y="363" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="75" y1="358" x2="515" y2="358" stroke="#CCD9DB" stroke-width="1"/>
+<text x="53" y="327" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="75" y1="322" x2="515" y2="322" stroke="#CCD9DB" stroke-width="1"/>
+<text x="53" y="291" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="75" y1="286" x2="515" y2="286" stroke="#CCD9DB" stroke-width="1"/>
+<text x="53" y="255" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="75" y1="250" x2="515" y2="250" stroke="#CCD9DB" stroke-width="1"/>
+<text x="53" y="219" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="75" y1="214" x2="515" y2="214" stroke="#CCD9DB" stroke-width="1"/>
+<text x="75" y="421" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="115" y="421" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="155" y="421" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="195" y="421" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="235" y="421" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="275" y="421" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<text x="315" y="421" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<text x="355" y="421" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">7</text>
+<text x="395" y="421" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">8</text>
+<text x="435" y="421" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">9</text>
+<text x="475" y="421" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<text x="515" y="421" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">11</text>
+<line x1="75" y1="394" x2="115" y2="394" stroke="#A74024" stroke-width="3"/>
+<circle cx="75" cy="394" r="5" fill="#A74024"/>
+<line x1="115" y1="394" x2="155" y2="358" stroke="#A74024" stroke-width="3"/>
+<circle cx="115" cy="394" r="5" fill="#A74024"/>
+<line x1="155" y1="358" x2="195" y2="322" stroke="#A74024" stroke-width="3"/>
+<circle cx="155" cy="358" r="5" fill="#A74024"/>
+<line x1="195" y1="322" x2="235" y2="286" stroke="#A74024" stroke-width="3"/>
+<circle cx="195" cy="322" r="5" fill="#A74024"/>
+<line x1="235" y1="286" x2="275" y2="250" stroke="#A74024" stroke-width="3"/>
+<circle cx="235" cy="286" r="5" fill="#A74024"/>
+<line x1="275" y1="250" x2="315" y2="214" stroke="#A74024" stroke-width="3"/>
+<circle cx="275" cy="250" r="5" fill="#A74024"/>
+<line x1="315" y1="214" x2="355" y2="250" stroke="#A74024" stroke-width="3"/>
+<circle cx="315" cy="214" r="5" fill="#A74024"/>
+<line x1="355" y1="250" x2="395" y2="286" stroke="#A74024" stroke-width="3"/>
+<circle cx="355" cy="250" r="5" fill="#A74024"/>
+<line x1="395" y1="286" x2="435" y2="322" stroke="#A74024" stroke-width="3"/>
+<circle cx="395" cy="286" r="5" fill="#A74024"/>
+<line x1="435" y1="322" x2="475" y2="358" stroke="#A74024" stroke-width="3"/>
+<circle cx="435" cy="322" r="5" fill="#A74024"/>
+<line x1="475" y1="358" x2="515" y2="394" stroke="#A74024" stroke-width="3"/>
+<circle cx="475" cy="358" r="5" fill="#A74024"/>
+<circle cx="515" cy="394" r="5" fill="#A74024"/>
+<line x1="75" y1="394" x2="115" y2="394" stroke="#006E66" stroke-width="3"/>
+<circle cx="75" cy="394" r="3" fill="#006E66"/>
+<line x1="115" y1="394" x2="155" y2="358" stroke="#006E66" stroke-width="3"/>
+<circle cx="115" cy="394" r="3" fill="#006E66"/>
+<line x1="155" y1="358" x2="195" y2="394" stroke="#006E66" stroke-width="3"/>
+<circle cx="155" cy="358" r="3" fill="#006E66"/>
+<line x1="195" y1="394" x2="235" y2="358" stroke="#006E66" stroke-width="3"/>
+<circle cx="195" cy="394" r="3" fill="#006E66"/>
+<line x1="235" y1="358" x2="275" y2="394" stroke="#006E66" stroke-width="3"/>
+<circle cx="235" cy="358" r="3" fill="#006E66"/>
+<line x1="275" y1="394" x2="315" y2="358" stroke="#006E66" stroke-width="3"/>
+<circle cx="275" cy="394" r="3" fill="#006E66"/>
+<line x1="315" y1="358" x2="355" y2="394" stroke="#006E66" stroke-width="3"/>
+<circle cx="315" cy="358" r="3" fill="#006E66"/>
+<line x1="355" y1="394" x2="395" y2="358" stroke="#006E66" stroke-width="3"/>
+<circle cx="355" cy="394" r="3" fill="#006E66"/>
+<line x1="395" y1="358" x2="435" y2="394" stroke="#006E66" stroke-width="3"/>
+<circle cx="395" cy="358" r="3" fill="#006E66"/>
+<line x1="435" y1="394" x2="475" y2="358" stroke="#006E66" stroke-width="3"/>
+<circle cx="435" cy="394" r="3" fill="#006E66"/>
+<line x1="475" y1="358" x2="515" y2="394" stroke="#006E66" stroke-width="3"/>
+<circle cx="475" cy="358" r="3" fill="#006E66"/>
+<circle cx="515" cy="394" r="3" fill="#006E66"/>
+<text x="346" y="225" font-size="17" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">Step 1</text>
+<text x="270" y="347" font-size="17" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">Step 5</text>
+<text x="295" y="460" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Number of observations from residue 0</text>
+<text x="586" y="207" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">n = 59 + 32 t₁ + 172 t₂</text>
+<text x="623" y="237" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="679" y="237" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="735" y="237" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="791" y="237" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="847" y="237" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="882" y="237" font-size="16" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">t₁</text>
+<text x="586" y="389" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="598" y="358" width="50" height="50" rx="3" fill="#DBF0E9"/>
+<text x="623" y="390" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="654" y="358" width="50" height="50" rx="3" fill="#E1ECFB"/>
+<text x="679" y="390" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="710" y="358" width="50" height="50" rx="3" fill="#FCE5D5"/>
+<text x="735" y="390" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="766" y="358" width="50" height="50" rx="3" fill="#DBF0E9"/>
+<text x="791" y="390" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="822" y="358" width="50" height="50" rx="3" fill="#FCE5D5"/>
+<text x="847" y="390" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<text x="911" y="389" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="586" y="333" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="598" y="302" width="50" height="50" rx="3" fill="#E1ECFB"/>
+<text x="623" y="334" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="654" y="302" width="50" height="50" rx="3" fill="#FCE5D5"/>
+<text x="679" y="334" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="710" y="302" width="50" height="50" rx="3" fill="#DBF0E9"/>
+<text x="735" y="334" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="766" y="302" width="50" height="50" rx="3" fill="#FCE5D5"/>
+<text x="791" y="334" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="822" y="302" width="50" height="50" rx="3" fill="#DBF0E9"/>
+<text x="847" y="334" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<text x="911" y="333" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="586" y="277" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="598" y="246" width="50" height="50" rx="3" fill="#FCE5D5"/>
+<text x="623" y="278" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="654" y="246" width="50" height="50" rx="3" fill="#DBF0E9"/>
+<text x="679" y="278" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="710" y="246" width="50" height="50" rx="3" fill="#FCE5D5"/>
+<text x="735" y="278" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="766" y="246" width="50" height="50" rx="3" fill="#DBF0E9"/>
+<text x="791" y="278" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="822" y="246" width="50" height="50" rx="3" fill="#FCE5D5"/>
+<text x="847" y="278" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<text x="911" y="277" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="586" y="237" font-size="16" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">t₂</text>
+<line x1="709" y1="301" x2="709" y2="353" stroke="#6B4E9B" stroke-width="3"/>
+<line x1="709" y1="301" x2="761" y2="301" stroke="#6B4E9B" stroke-width="3"/>
+<line x1="761" y1="301" x2="761" y2="353" stroke="#6B4E9B" stroke-width="3"/>
+<line x1="709" y1="353" x2="761" y2="353" stroke="#6B4E9B" stroke-width="3"/>
+<text x="585" y="451" font-size="17" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">Remove the marked positive cell.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The middle run splits. Three runs become four and the packet sum at 7 changes from −1 to −2.</text>
+</g>
+</svg>

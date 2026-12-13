@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt14-9-title pt14-9-desc">
+<title id="pt14-9-title">A cavity and a diagonal cut</title>
+<desc id="pt14-9-desc">Three horizontal layers have nine, eight and nine cells. The cavity flux is minus one. The spin sums on the two five-cell diagonals at prime seven are zero and one.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 14      ·      FIG. 14.9</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">A cavity and a diagonal cut</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">A missing cube exposes six faces. On a prime slice, a diagonal step joins cells into longer runs.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="515" y1="155" x2="515" y2="477" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="171" font-size="21" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The 26 occupied cells</text>
+<text x="545" y="171" font-size="21" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Two runs at q = 7</text>
+<text x="107" y="210" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Layer 0</text>
+<rect x="49" y="228" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="49" y="267" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="49" y="306" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="88" y="228" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="88" y="267" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="88" y="306" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="127" y="228" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="127" y="267" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="127" y="306" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<line x1="164" y1="228" x2="164" y2="343" stroke="#006E66" stroke-width="3"/>
+<text x="107" y="376" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">+9</text>
+<text x="260" y="210" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Layer 1</text>
+<rect x="202" y="228" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="202" y="267" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="202" y="306" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="241" y="228" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="241" y="267" width="37" height="37" rx="2" fill="#FCE5D5"/>
+<line x1="241" y1="267" x2="241" y2="304" stroke="#A74024" stroke-width="3"/>
+<line x1="278" y1="267" x2="278" y2="304" stroke="#A74024" stroke-width="3"/>
+<text x="259" y="292" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">∅</text>
+<rect x="241" y="306" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="280" y="228" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="280" y="267" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="280" y="306" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<line x1="317" y1="228" x2="317" y2="343" stroke="#006E66" stroke-width="3"/>
+<text x="260" y="376" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">+8</text>
+<text x="413" y="210" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Layer 2</text>
+<rect x="355" y="228" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="355" y="267" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="355" y="306" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="394" y="228" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="394" y="267" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="394" y="306" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="433" y="228" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="433" y="267" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<rect x="433" y="306" width="37" height="37" rx="2" fill="#DBF0E9"/>
+<line x1="470" y1="228" x2="470" y2="343" stroke="#006E66" stroke-width="3"/>
+<text x="413" y="376" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">+9</text>
+<text x="40" y="420" font-size="17" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">Exterior</text>
+<text x="174" y="420" font-size="17" fill="#203C53" font-weight="400" text-anchor="start" letter-spacing="0">9 faces × 3   +   9 faces × 0   =   27</text>
+<text x="40" y="453" font-size="17" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">Cavity</text>
+<text x="174" y="453" font-size="17" fill="#203C53" font-weight="400" text-anchor="start" letter-spacing="0">1 face × 1   −   1 face × 2   =   −1</text>
+<text x="564" y="423" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="580" y="400" width="36" height="36" rx="3" fill="#DBF0E9"/>
+<text x="598" y="425" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<circle cx="638" cy="418" r="2" fill="#CCD9DB"/>
+<circle cx="678" cy="418" r="2" fill="#CCD9DB"/>
+<circle cx="718" cy="418" r="2" fill="#CCD9DB"/>
+<circle cx="758" cy="418" r="2" fill="#CCD9DB"/>
+<text x="564" y="383" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="580" y="360" width="36" height="36" rx="3" fill="#DBF0E9"/>
+<text x="598" y="385" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="620" y="360" width="36" height="36" rx="3" fill="#FCE5D5"/>
+<text x="638" y="385" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<circle cx="678" cy="378" r="2" fill="#CCD9DB"/>
+<circle cx="718" cy="378" r="2" fill="#CCD9DB"/>
+<circle cx="758" cy="378" r="2" fill="#CCD9DB"/>
+<text x="564" y="343" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<circle cx="598" cy="338" r="2" fill="#CCD9DB"/>
+<rect x="620" y="320" width="36" height="36" rx="3" fill="#FCE5D5"/>
+<text x="638" y="345" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="660" y="320" width="36" height="36" rx="3" fill="#E1ECFB"/>
+<text x="678" y="345" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<circle cx="718" cy="338" r="2" fill="#CCD9DB"/>
+<circle cx="758" cy="338" r="2" fill="#CCD9DB"/>
+<text x="564" y="303" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<circle cx="598" cy="298" r="2" fill="#CCD9DB"/>
+<circle cx="638" cy="298" r="2" fill="#CCD9DB"/>
+<rect x="660" y="280" width="36" height="36" rx="3" fill="#DBF0E9"/>
+<text x="678" y="305" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="700" y="280" width="36" height="36" rx="3" fill="#DBF0E9"/>
+<text x="718" y="305" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<circle cx="758" cy="298" r="2" fill="#CCD9DB"/>
+<text x="564" y="263" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<circle cx="598" cy="258" r="2" fill="#CCD9DB"/>
+<circle cx="638" cy="258" r="2" fill="#CCD9DB"/>
+<circle cx="678" cy="258" r="2" fill="#CCD9DB"/>
+<rect x="700" y="240" width="36" height="36" rx="3" fill="#FCE5D5"/>
+<text x="718" y="265" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<rect x="740" y="240" width="36" height="36" rx="3" fill="#FCE5D5"/>
+<text x="758" y="265" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<text x="564" y="223" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<circle cx="598" cy="218" r="2" fill="#CCD9DB"/>
+<circle cx="638" cy="218" r="2" fill="#CCD9DB"/>
+<circle cx="678" cy="218" r="2" fill="#CCD9DB"/>
+<circle cx="718" cy="218" r="2" fill="#CCD9DB"/>
+<rect x="740" y="200" width="36" height="36" rx="3" fill="#DBF0E9"/>
+<text x="758" y="225" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<text x="598" y="460" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="638" y="460" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="678" y="460" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="718" y="460" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="758" y="460" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="563" y="197" font-size="16" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">t₂</text>
+<text x="797" y="460" font-size="16" fill="#203C53" font-weight="600" text-anchor="start" letter-spacing="0">t₁</text>
+<line x1="783" y1="258" x2="814" y2="258" stroke="#006E66" stroke-width="2"/>
+<text x="825" y="264" font-size="18" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">Sum     0</text>
+<line x1="783" y1="218" x2="814" y2="218" stroke="#215EA6" stroke-width="2"/>
+<text x="825" y="224" font-size="18" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">Sum  +1</text>
+<text x="809" y="329" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Step (1, 1)</text>
+<text x="809" y="358" font-size="17" fill="#203C53" font-weight="400" text-anchor="start" letter-spacing="0">adds 3 to n.</text>
+<text x="809" y="396" font-size="17" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">Cost ≤ 2</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">For F = (z₁, 0, 0) the flux is 27 − 1 = 26. The diagonal packet has total spin +1 on ten cells.</text>
+</g>
+</svg>

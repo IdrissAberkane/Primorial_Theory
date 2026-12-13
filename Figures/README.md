@@ -296,3 +296,26 @@ The [sixteen plates](../Chapters/CH13.md) use [common settings](../Tools/ch13_pl
 | [13.14](Original/CH13-14.svg) | [Charge](../Tools/ch13_charge.py) | Signed errors and the physical comparison above one percent. |
 | [13.15](Original/CH13-15.svg) | [Rigid](../Tools/ch13_rigid.py) | A pair of legal paths and a route modulo 72. |
 | [13.16](Original/CH13-16.svg) | [Rigid](../Tools/ch13_rigid.py) | Fourier tent coefficients and the C difference. |
+
+## Chapter 14 · Gauss–Green and arithmetic fluid mechanics
+
+The sixteen plates in [Chapter 14](../Chapters/CH14.md) share the [layout](../Tools/ch14_plate.py). Each generator verifies the stored SVG by default. Pass `--write` to regenerate a pair.
+
+| Plate | Generator | Subject |
+|---|---|---|
+| [14.1](Original/CH14-01.svg) | [Curl](../Tools/ch14_curl.py) | Circulation around a missing cell |
+| [14.2](Original/CH14-02.svg) | [Curl](../Tools/ch14_curl.py) | The energy saved by a second direction |
+| [14.3](Original/CH14-03.svg) | [Bands](../Tools/ch14_bands.py) | Two sums through a prime square |
+| [14.4](Original/CH14-04.svg) | [Bands](../Tools/ch14_bands.py) | Where can both clocks attain their bounds? |
+| [14.5](Original/CH14-05.svg) | [Hybrid](../Tools/ch14_hybrid.py) | Two directions, one correction |
+| [14.6](Original/CH14-06.svg) | [Hybrid](../Tools/ch14_hybrid.py) | Counting around a corner |
+| [14.7](Original/CH14-07.svg) | [Tide](../Tools/ch14_tide.py) | Four spins through a full period |
+| [14.8](Original/CH14-08.svg) | [Tide](../Tools/ch14_tide.py) | Adding primes one spin at a time |
+| [14.9](Original/CH14-09.svg) | [Volume](../Tools/ch14_volume.py) | A cavity and a diagonal cut |
+| [14.10](Original/CH14-10.svg) | [Volume](../Tools/ch14_volume.py) | Ordering residues to control the boundary |
+| [14.11](Original/CH14-11.svg) | [Mixed](../Tools/ch14_mixed.py) | Eleven cells leave six signed corners |
+| [14.12](Original/CH14-12.svg) | [Mixed](../Tools/ch14_mixed.py) | Spin attains the largest variation ratio |
+| [14.13](Original/CH14-13.svg) | [Rails](../Tools/ch14_rails.py) | The same clock can cancel or reinforce |
+| [14.14](Original/CH14-14.svg) | [Rails](../Tools/ch14_rails.py) | Tail damping varies with the lifted root |
+| [14.15](Original/CH14-15.svg) | [Window](../Tools/ch14_window.py) | Two cuts of the same eight odd integers |
+| [14.16](Original/CH14-16.svg) | [Window](../Tools/ch14_window.py) | How high do three parent steps go? |

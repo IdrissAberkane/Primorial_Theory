@@ -9113,5 +9113,891 @@
     ],
     "review": "PROOF_AUDIT.md · Session 014.1 · 13 December 2026 · CH09.PROP006",
     "supersedes": null
+  },
+  {
+    "id": "CH14.LEM001",
+    "title": "Two primitives and an exact interval maximum",
+    "hypotheses": "Every integer and odd prime, any finite integer run and any constant real mixing coefficient.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.07",
+      "ARC.S08.01",
+      "ARC.S08.04",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH05.LEM001",
+      "CH01.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH14-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinCurl.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_curl.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.THM001",
+    "title": "Arithmetic Gauss–Green theorem",
+    "hypotheses": "Arbitrary real edge field and finitely supported signed cells, including holes and variable choices of the two primitives.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.05",
+      "ARC.S08.06",
+      "ARC.S09.05"
+    ],
+    "uses": [
+      "CH14.LEM001",
+      "CH13.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH14-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinCurl.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_curl.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.PROP001",
+    "title": "Which vector potential uses the least energy?",
+    "hypotheses": "On a finite rectangular torus a real curl is realizable exactly at zero mean. Energy is the mean squared edge norm.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.03",
+      "ARC.S08.06",
+      "ARC.S09.05"
+    ],
+    "uses": [
+      "CH14.THM001",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH14-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinCurl.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_curl.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.COR001",
+    "title": "The two leading energy terms on a primorial period",
+    "hypotheses": "Complete common period of any r distinct odd primes in cyclic order. The two-term estimate is uniform as r tends to infinity.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.11",
+      "ARC.S08.04",
+      "ARC.S08.06"
+    ],
+    "uses": [
+      "CH14.LEM001",
+      "CH14.PROP001",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH14-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinCurl.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_curl.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.LEM002",
+    "title": "The exact sector error of one run",
+    "hypotheses": "One run of L consecutive integers at an odd clock q has exact sector count discrepancy L/q plus r(q−r)/q for r the remainder of L.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R38",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH01.PROP001",
+      "CH05.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH14-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DoubleBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_bands.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.THM002",
+    "title": "The CCT double-boundary theorem",
+    "hypotheses": "Any finite relative odd region at either cutoff obeys the better of the complete row CCT bound and the sum of residual run bounds for spin and sector counts. Angular levels recover the mean.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S08.04",
+      "ARC.S08.05",
+      "ARC.S08.06"
+    ],
+    "uses": [
+      "CH05.LEM001",
+      "CH05.THM002",
+      "CH05.COR002",
+      "CH14.LEM001",
+      "CH14.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH14-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DoubleBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_bands.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.PROP002",
+    "title": "Weighted boundaries and simultaneous equality",
+    "hypotheses": "Nonnegative weights admit a row variation estimate and a folded vertical estimate. For two or more active primes the vertical sector bound is exact precisely when each centred clock has a maximising singleton at zero.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.04",
+      "ARC.S08.05",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH14.THM002",
+      "CH14.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH14-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DoubleBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_bands.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.COR002",
+    "title": "A moving square-root horizon",
+    "hypotheses": "Complete relative rows over a moving window of length at most its starting point obey two uniform scales. For lengths growing faster than N divided by log N log log N the common grid term gives the leading discrepancy and twice the centre deficit.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S08.04",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH05.PROP001",
+      "CH14.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH14-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DoubleBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_bands.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.LEM003",
+    "title": "A network for simultaneous run bounds",
+    "hypotheses": "Finite domain with all contiguous subinterval tests in each direction and finite nonnegative capacities.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.04",
+      "ARC.S08.05",
+      "ARC.S08.06"
+    ],
+    "uses": [
+      "CH14.THM001",
+      "CH14.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH14-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HybridCut.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_hybrid.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.THM003",
+    "title": "Sharp joint boundary bound by a minimum cut",
+    "hypotheses": "Maximum absolute total among all real arrays satisfying the specified strip and cell bounds. Integral prices allow an integral witness.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.05",
+      "ARC.S08.06",
+      "ARC.S08.08"
+    ],
+    "uses": [
+      "CH14.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH14-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HybridCut.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_hybrid.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.PROP003",
+    "title": "Signed weights and integral optimal decompositions",
+    "hypotheses": "Arbitrary real masks on a finite ambient domain with the same constraints. An integer mask admits an integral minimizing decomposition.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.05",
+      "ARC.S09.02"
+    ],
+    "uses": [
+      "CH14.LEM003",
+      "CH14.THM003",
+      "CH14.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH14-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HybridCut.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_hybrid.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.COR003",
+    "title": "Unbounded improvement on relative prime regions",
+    "hypotheses": "Relative odd prime domains. Directional prices are prefix range and half-cycle height. Length clipping is included.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S08.04",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH14.THM003",
+      "CH14.THM002",
+      "CH14.LEM001",
+      "CH05.COR002"
+    ],
+    "figures": [
+      "Figures/Original/CH14-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HybridCut.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_hybrid.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.LEM004",
+    "title": "The covariance of two translates",
+    "hypotheses": "For a fixed finite weighted region translated by one uniform complete period, the within-prime covariance depends only on cyclic separation. The extrema add over distinct primes.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R38",
+      "ARC.S08.04",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH14.LEM001",
+      "CH14.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH14-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinFluctuation.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_tide.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.THM004",
+    "title": "The complete law for one interval in each fixed-prime slice",
+    "hypotheses": "A single interval per prime has an exact symmetric law, a sharp comparison between root mean square and the Euclidean norm of weighted endpoint sizes, and fourth moment below nine fifths of squared variance for a nonzero slice.",
+    "status": "proved",
+    "sources": [
+      "ISO.R19",
+      "GEN.P01",
+      "ARC.S08.04",
+      "ARC.S08.06"
+    ],
+    "uses": [
+      "CH14.LEM001",
+      "CH14.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH14-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinFluctuation.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_tide.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.PROP004",
+    "title": "A maximal bound with the exact variance",
+    "hypotheses": "Weighted intervals under complete translation have an optimal variance coefficient for the exponential bound and a two-sided maximal inequality in any prescribed order.",
+    "status": "proved",
+    "sources": [
+      "ISO.R38",
+      "ARC.S08.04",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH14.LEM004",
+      "CH14.THM004"
+    ],
+    "figures": [
+      "Figures/Original/CH14-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinFluctuation.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_tide.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.COR004",
+    "title": "Exactly when the normalized current becomes Gaussian",
+    "hypotheses": "A sequence of standardized complete-period interval currents with positive variance tends to the standard normal law exactly when its largest variance share vanishes.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.04",
+      "ARC.S08.06",
+      "ISO.R19"
+    ],
+    "uses": [
+      "CH14.THM004",
+      "CH14.PROP004"
+    ],
+    "figures": [
+      "Figures/Original/CH14-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpinFluctuation.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_tide.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.LEM005",
+    "title": "Signed incidence in every dimension",
+    "hypotheses": "Real finite top chains of oriented unit lattice cubes in any positive dimension, including signed overlaps and cavities.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.06",
+      "ARC.S09.02"
+    ],
+    "uses": [
+      "CH14.THM001",
+      "CH13.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH14-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VolumeFlux.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_volume.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.THM005",
+    "title": "Two boundary estimates for an affine packet",
+    "hypotheses": "Finite affine parameter packets with a separate odd-prime index, counted by address. Only the prime estimate needs the relative cutoff.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.04",
+      "ARC.S08.05",
+      "ARC.S08.06",
+      "ISO.R30",
+      "ISO.R38",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH14.LEM005",
+      "CH14.LEM001",
+      "CH01.PROP001",
+      "CH05.COR002"
+    ],
+    "figures": [
+      "Figures/Original/CH14-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VolumeFlux.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_volume.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.PROP005",
+    "title": "Which strides cost only one spin?",
+    "hypotheses": "Odd prime q, nonzero step, all starting residues and lengths, real periodic primitives.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R38",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH14.THM005",
+      "CH14.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH14-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VolumeFlux.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_volume.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.COR005",
+    "title": "Legal packets with simultaneous cancellation and a spacing cost",
+    "hypotheses": "Unpruned fixed ACV word and legal odd seed, finite box, prescribed finite nonempty set of odd primes, freely chosen offsets and strides.",
+    "status": "proved",
+    "sources": [
+      "ISO.R10",
+      "ISO.R30",
+      "ISO.R38",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH14.PROP005",
+      "CH14.THM005",
+      "CH06.LEM002",
+      "CH07.COR001",
+      "CH13.LEM006"
+    ],
+    "figures": [
+      "Figures/Original/CH14-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VolumeFlux.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_volume.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.LEM006",
+    "title": "Line balance and signed corners",
+    "hypotheses": "A real array on a finite product of equal cycles has a periodic mixed primitive exactly under zero sums on every coordinate line. The adjoint retains signed corners after arbitrary clipping.",
+    "status": "proved",
+    "sources": [
+      "GEN.P31",
+      "ISO.R12",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH06.PROP003",
+      "CH13.LEM002",
+      "CH14.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH14-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MixedCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_mixed.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.THM006",
+    "title": "Sharp variation constants for an additive packet",
+    "hypotheses": "For additive output with every stride invertible, oscillation and translated kernel distance give the exact test and TV constants per unit mixed variation over nonnegative weights.",
+    "status": "proved",
+    "sources": [
+      "ISO.R30",
+      "DIA.L29",
+      "GEN.P31",
+      "ISO.R12"
+    ],
+    "uses": [
+      "CH14.LEM006",
+      "CH07.COR001",
+      "CH13.PROP007"
+    ],
+    "figures": [
+      "Figures/Original/CH14-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MixedCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_mixed.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.PROP006",
+    "title": "Spin detects the extremal error in every even order",
+    "hypotheses": "In even dimension with unit steps all equal to one on an odd cycle, the inverse Laplacian kernels strictly decrease radially. Half-cycle separation maximizes TV and an oriented pair saturates the spin test.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.05",
+      "GEN.P31",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH14.THM006",
+      "CH14.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH14-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MixedCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_mixed.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.COR006",
+    "title": "The parity correction and the large-cycle limit",
+    "hypotheses": "The order-two TV constant has an exact parity correction. For fixed even order the rescaled constant tends along odd moduli to an explicit alternating sum.",
+    "status": "proved",
+    "sources": [
+      "GEN.P31",
+      "ISO.R30",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH14.PROP006",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH14-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MixedCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_mixed.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.LEM007",
+    "title": "Start and exit currents on the ternary clock",
+    "hypotheses": "For finite total rail mass with a common geometric ratio, the centered start and exit current determines Haar discrepancy and its complete tick spectrum.",
+    "status": "proved",
+    "sources": [
+      "DIA.L29",
+      "GEN.P26",
+      "ISO.R10",
+      "ISO.R19"
+    ],
+    "uses": [
+      "CH01.LEM005",
+      "CH03.THM002",
+      "CH07.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH14-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RailCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_rails.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.THM007",
+    "title": "Sharp conversion of boundary imbalance into total variation",
+    "hypotheses": "The sharp inverse total variation constant is the response of one dipole between the two nearest half-cycle ticks.",
+    "status": "proved",
+    "sources": [
+      "GEN.P26",
+      "ISO.R19",
+      "DIA.L29"
+    ],
+    "uses": [
+      "CH14.LEM007"
+    ],
+    "figures": [
+      "Figures/Original/CH14-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RailCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_rails.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.PROP007",
+    "title": "Resolving the six piano keys at every conductor",
+    "hypotheses": "A fixed weighted family at common X-depth has a slope decomposition at every primitive conductor and an inverse charge for every suffix placement.",
+    "status": "proved",
+    "sources": [
+      "DIA.L34",
+      "DIA.L35",
+      "PFM.L17",
+      "ISO.R10"
+    ],
+    "uses": [
+      "CH13.LEM006",
+      "CH13.LEM007",
+      "CH14.LEM007"
+    ],
+    "figures": [
+      "Figures/Original/CH14-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RailCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_rails.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.COR007",
+    "title": "Exact damping after lifting and completing the terminal tail",
+    "hypotheses": "Geometric V completion has an exact lift-averaged energy formula and a scalar factor when each sign supplies at most one slope per conductor.",
+    "status": "proved",
+    "sources": [
+      "DIA.L29",
+      "DIA.L34",
+      "PFM.L17"
+    ],
+    "uses": [
+      "CH13.THM003",
+      "CH14.LEM007",
+      "CH14.PROP007"
+    ],
+    "figures": [
+      "Figures/Original/CH14-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RailCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_rails.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.LEM008",
+    "title": "A one-sided order hidden in the equal entrance counts",
+    "hypotheses": "Whole ambient odd binary band with j at least one. Physical exponent fixed and positive.",
+    "status": "proved",
+    "sources": [
+      "DIA.L37",
+      "ISO.R12"
+    ],
+    "uses": [
+      "CH03.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH14-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.THM008",
+    "title": "The missing population as an oriented boundary current",
+    "hypotheses": "Finite numerical windows crossed with levels zero through K. Delete the root loop, allow infinite depth and keep weights beyond the boundary.",
+    "status": "proved",
+    "sources": [
+      "DIA.L38",
+      "GEN.P26",
+      "ISO.R12"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH13.PROP007"
+    ],
+    "figures": [
+      "Figures/Original/CH14-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.PROP008",
+    "title": "A sharp inverse law for recent high excursions",
+    "hypotheses": "Complete band with m at most half the available j bits. The lower estimate requires log base two of H below the tilted mean times m.",
+    "status": "proved",
+    "sources": [
+      "DIA.L37",
+      "GEN.P26"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH12.PROP004"
+    ],
+    "figures": [
+      "Figures/Original/CH14-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH14.COR008",
+    "title": "A recent height ceiling preserving almost every reached A in each phase",
+    "hypotheses": "Actual reached A endpoints in each fixed ternary phase. Only the most recent floor of j over two parent steps are restricted.",
+    "status": "proved",
+    "sources": [
+      "GEN.P26",
+      "ISO.R12"
+    ],
+    "uses": [
+      "CH14.PROP008",
+      "CH11.PROP008",
+      "CH11.THM008"
+    ],
+    "figures": [
+      "Figures/Original/CH14-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WindowCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch14_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR008",
+    "supersedes": null
   }
 ]

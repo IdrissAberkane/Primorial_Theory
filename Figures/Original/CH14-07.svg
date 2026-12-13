@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt14-7-title pt14-7-desc">
+<title id="pt14-7-title">Four spins through a full period</title>
+<desc id="pt14-7-desc">Cyclic sums for length four modulo thirteen. The values plus four and minus four each occur three times. Every intermediate integer occurs just once.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 14      ·      FIG. 14.7</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Four spins through a full period</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The starting residue moves one step at a time. Each of the thirteen starts has the same weight.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="167" font-size="20" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Window sum by start</text>
+<line x1="572" y1="153" x2="572" y2="471" stroke="#CCD9DB" stroke-width="1"/>
+<text x="602" y="167" font-size="20" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Starts per sum</text>
+<line x1="72" y1="213" x2="542" y2="213" stroke="#CCD9DB" stroke-width="1"/>
+<text x="60" y="218" font-size="15" fill="#516779" font-weight="400" text-anchor="end" letter-spacing="0">4</text>
+<line x1="72" y1="261" x2="542" y2="261" stroke="#CCD9DB" stroke-width="1"/>
+<text x="60" y="266" font-size="15" fill="#516779" font-weight="400" text-anchor="end" letter-spacing="0">2</text>
+<line x1="72" y1="309" x2="542" y2="309" stroke="#516779" stroke-width="1"/>
+<text x="60" y="314" font-size="15" fill="#516779" font-weight="400" text-anchor="end" letter-spacing="0">0</text>
+<line x1="72" y1="357" x2="542" y2="357" stroke="#CCD9DB" stroke-width="1"/>
+<text x="60" y="362" font-size="15" fill="#516779" font-weight="400" text-anchor="end" letter-spacing="0">−2</text>
+<line x1="72" y1="405" x2="542" y2="405" stroke="#CCD9DB" stroke-width="1"/>
+<text x="60" y="410" font-size="15" fill="#516779" font-weight="400" text-anchor="end" letter-spacing="0">−4</text>
+<line x1="89.0" y1="309" x2="89.0" y2="237" stroke="#006E66" stroke-width="3"/>
+<circle cx="89.0" cy="237" r="6" fill="#006E66"/>
+<text x="89.0" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="74.0" y="451" width="30" height="27" rx="4" fill="#E1ECFB"/>
+<text x="89.0" y="471" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="125.5" y1="309" x2="125.5" y2="213" stroke="#006E66" stroke-width="3"/>
+<circle cx="125.5" cy="213" r="6" fill="#006E66"/>
+<text x="125.5" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="110.5" y="451" width="30" height="27" rx="4" fill="#DBF0E9"/>
+<text x="125.5" y="471" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<line x1="162.0" y1="309" x2="162.0" y2="213" stroke="#006E66" stroke-width="3"/>
+<circle cx="162.0" cy="213" r="6" fill="#006E66"/>
+<text x="162.0" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="147.0" y="451" width="30" height="27" rx="4" fill="#DBF0E9"/>
+<text x="162.0" y="471" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<line x1="198.5" y1="309" x2="198.5" y2="213" stroke="#006E66" stroke-width="3"/>
+<circle cx="198.5" cy="213" r="6" fill="#006E66"/>
+<text x="198.5" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="183.5" y="451" width="30" height="27" rx="4" fill="#DBF0E9"/>
+<text x="198.5" y="471" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<line x1="235.0" y1="309" x2="235.0" y2="261" stroke="#006E66" stroke-width="3"/>
+<circle cx="235.0" cy="261" r="6" fill="#006E66"/>
+<text x="235.0" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="220.0" y="451" width="30" height="27" rx="4" fill="#DBF0E9"/>
+<text x="235.0" y="471" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<line x1="271.5" y1="309" x2="271.5" y2="309" stroke="#516779" stroke-width="3"/>
+<circle cx="271.5" cy="309" r="6" fill="#516779"/>
+<text x="271.5" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="256.5" y="451" width="30" height="27" rx="4" fill="#DBF0E9"/>
+<text x="271.5" y="471" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<line x1="308.0" y1="309" x2="308.0" y2="357" stroke="#A74024" stroke-width="3"/>
+<circle cx="308.0" cy="357" r="6" fill="#A74024"/>
+<text x="308.0" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="293.0" y="451" width="30" height="27" rx="4" fill="#DBF0E9"/>
+<text x="308.0" y="471" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+</text>
+<line x1="344.5" y1="309" x2="344.5" y2="405" stroke="#A74024" stroke-width="3"/>
+<circle cx="344.5" cy="405" r="6" fill="#A74024"/>
+<text x="344.5" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="329.5" y="451" width="30" height="27" rx="4" fill="#FCE5D5"/>
+<text x="344.5" y="471" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<line x1="381.0" y1="309" x2="381.0" y2="405" stroke="#A74024" stroke-width="3"/>
+<circle cx="381.0" cy="405" r="6" fill="#A74024"/>
+<text x="381.0" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="366.0" y="451" width="30" height="27" rx="4" fill="#FCE5D5"/>
+<text x="381.0" y="471" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<line x1="417.5" y1="309" x2="417.5" y2="405" stroke="#A74024" stroke-width="3"/>
+<circle cx="417.5" cy="405" r="6" fill="#A74024"/>
+<text x="417.5" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="402.5" y="451" width="30" height="27" rx="4" fill="#FCE5D5"/>
+<text x="417.5" y="471" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<line x1="454.0" y1="309" x2="454.0" y2="381" stroke="#A74024" stroke-width="3"/>
+<circle cx="454.0" cy="381" r="6" fill="#A74024"/>
+<text x="454.0" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="439.0" y="451" width="30" height="27" rx="4" fill="#FCE5D5"/>
+<text x="454.0" y="471" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<line x1="490.5" y1="309" x2="490.5" y2="333" stroke="#A74024" stroke-width="3"/>
+<circle cx="490.5" cy="333" r="6" fill="#A74024"/>
+<text x="490.5" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="475.5" y="451" width="30" height="27" rx="4" fill="#FCE5D5"/>
+<text x="490.5" y="471" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<line x1="527.0" y1="309" x2="527.0" y2="285" stroke="#006E66" stroke-width="3"/>
+<circle cx="527.0" cy="285" r="6" fill="#006E66"/>
+<text x="527.0" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="512.0" y="451" width="30" height="27" rx="4" fill="#FCE5D5"/>
+<text x="527.0" y="471" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−</text>
+<text x="40" y="436" font-size="16" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="0">t</text>
+<text x="40" y="471" font-size="15" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">s(t)</text>
+<line x1="632" y1="349" x2="960" y2="349" stroke="#CCD9DB" stroke-width="1"/>
+<text x="619" y="354" font-size="15" fill="#516779" font-weight="400" text-anchor="end" letter-spacing="0">1</text>
+<line x1="632" y1="288" x2="960" y2="288" stroke="#CCD9DB" stroke-width="1"/>
+<text x="619" y="293" font-size="15" fill="#516779" font-weight="400" text-anchor="end" letter-spacing="0">2</text>
+<line x1="632" y1="227" x2="960" y2="227" stroke="#CCD9DB" stroke-width="1"/>
+<text x="619" y="232" font-size="15" fill="#516779" font-weight="400" text-anchor="end" letter-spacing="0">3</text>
+<rect x="637.0" y="227" width="26" height="183" rx="3" fill="#A74024"/>
+<text x="650.0" y="217" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="650.0" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">−4</text>
+<rect x="673.5" y="349" width="26" height="61" rx="3" fill="#A74024"/>
+<text x="686.5" y="339" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="686.5" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">−3</text>
+<rect x="710.0" y="349" width="26" height="61" rx="3" fill="#A74024"/>
+<text x="723.0" y="339" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="723.0" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">−2</text>
+<rect x="746.5" y="349" width="26" height="61" rx="3" fill="#A74024"/>
+<text x="759.5" y="339" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="759.5" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="783.0" y="349" width="26" height="61" rx="3" fill="#516779"/>
+<text x="796.0" y="339" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="796.0" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="819.5" y="349" width="26" height="61" rx="3" fill="#006E66"/>
+<text x="832.5" y="339" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="832.5" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="856.0" y="349" width="26" height="61" rx="3" fill="#006E66"/>
+<text x="869.0" y="339" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="869.0" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="892.5" y="349" width="26" height="61" rx="3" fill="#006E66"/>
+<text x="905.5" y="339" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="905.5" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="929.0" y="227" width="26" height="183" rx="3" fill="#006E66"/>
+<text x="942.0" y="217" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="942.0" y="436" font-size="15" fill="#203C53" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="632" y1="410" x2="960" y2="410" stroke="#516779" stroke-width="1"/>
+<text x="796" y="471" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Window sum</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At starts 1, 2 and 3 all four spins are positive. At starts 7, 8 and 9 they are all negative.</text>
+</g>
+</svg>

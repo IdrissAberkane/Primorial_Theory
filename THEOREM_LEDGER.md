@@ -316,6 +316,38 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH13.COR008](Chapters/CH13.md) | The logarithmic loss is necessary | proved | CH13.THM008, CH13.PROP008, CH01.LEM003 | partial |
 | [CH09.THM012](Chapters/CH09.md) | One independent run coordinate per V | proved | CH07.COR001, CH08.THM001, CH09.THM001, CH09.THM007 | partial |
 | [CH09.PROP006](Chapters/CH09.md) | The triangular prism and its first six forbidden sites | proved | CH09.THM012 | partial |
+| [CH14.LEM001](Chapters/CH14.md) | Two primitives and an exact interval maximum | proved | CH05.LEM001, CH01.LEM004 | partial |
+| [CH14.THM001](Chapters/CH14.md) | Arithmetic Gauss–Green theorem | proved | CH14.LEM001, CH13.THM001 | partial |
+| [CH14.PROP001](Chapters/CH14.md) | Which vector potential uses the least energy? | proved | CH14.THM001, CH01.LEM003 | partial |
+| [CH14.COR001](Chapters/CH14.md) | The two leading energy terms on a primorial period | proved | CH14.LEM001, CH14.PROP001, CH01.LEM003 | partial |
+| [CH14.LEM002](Chapters/CH14.md) | The exact sector error of one run | proved | CH01.PROP001, CH05.LEM001 | partial |
+| [CH14.THM002](Chapters/CH14.md) | The CCT double-boundary theorem | proved | CH05.LEM001, CH05.THM002, CH05.COR002, CH14.LEM001, CH14.LEM002 | partial |
+| [CH14.PROP002](Chapters/CH14.md) | Weighted boundaries and simultaneous equality | proved | CH14.THM002, CH14.LEM002 | partial |
+| [CH14.COR002](Chapters/CH14.md) | A moving square-root horizon | proved | CH05.PROP001, CH14.THM002 | partial |
+| [CH14.LEM003](Chapters/CH14.md) | A network for simultaneous run bounds | proved | CH14.THM001, CH14.THM002 | partial |
+| [CH14.THM003](Chapters/CH14.md) | Sharp joint boundary bound by a minimum cut | proved | CH14.LEM003 | partial |
+| [CH14.PROP003](Chapters/CH14.md) | Signed weights and integral optimal decompositions | proved | CH14.LEM003, CH14.THM003, CH14.PROP002 | partial |
+| [CH14.COR003](Chapters/CH14.md) | Unbounded improvement on relative prime regions | proved | CH14.THM003, CH14.THM002, CH14.LEM001, CH05.COR002 | partial |
+| [CH14.LEM004](Chapters/CH14.md) | The covariance of two translates | proved | CH01.LEM001, CH14.LEM001, CH14.THM001 | partial |
+| [CH14.THM004](Chapters/CH14.md) | The complete law for one interval in each fixed-prime slice | proved | CH14.LEM001, CH14.LEM004 | partial |
+| [CH14.PROP004](Chapters/CH14.md) | A maximal bound with the exact variance | proved | CH14.LEM004, CH14.THM004 | partial |
+| [CH14.COR004](Chapters/CH14.md) | Exactly when the normalized current becomes Gaussian | proved | CH14.THM004, CH14.PROP004 | partial |
+| [CH14.LEM005](Chapters/CH14.md) | Signed incidence in every dimension | proved | CH14.THM001, CH13.THM001 | partial |
+| [CH14.THM005](Chapters/CH14.md) | Two boundary estimates for an affine packet | proved | CH14.LEM005, CH14.LEM001, CH01.PROP001, CH05.COR002 | partial |
+| [CH14.PROP005](Chapters/CH14.md) | Which strides cost only one spin? | proved | CH14.THM005, CH14.LEM001 | partial |
+| [CH14.COR005](Chapters/CH14.md) | Legal packets with simultaneous cancellation and a spacing cost | proved | CH14.PROP005, CH14.THM005, CH06.LEM002, CH07.COR001, CH13.LEM006 | partial |
+| [CH14.LEM006](Chapters/CH14.md) | Line balance and signed corners | proved | CH06.PROP003, CH13.LEM002, CH14.LEM001 | partial |
+| [CH14.THM006](Chapters/CH14.md) | Sharp variation constants for an additive packet | proved | CH14.LEM006, CH07.COR001, CH13.PROP007 | partial |
+| [CH14.PROP006](Chapters/CH14.md) | Spin detects the extremal error in every even order | proved | CH14.THM006, CH14.LEM001 | partial |
+| [CH14.COR006](Chapters/CH14.md) | The parity correction and the large-cycle limit | proved | CH14.PROP006, CH01.LEM003 | partial |
+| [CH14.LEM007](Chapters/CH14.md) | Start and exit currents on the ternary clock | proved | CH01.LEM005, CH03.THM002, CH07.LEM002 | partial |
+| [CH14.THM007](Chapters/CH14.md) | Sharp conversion of boundary imbalance into total variation | proved | CH14.LEM007 | partial |
+| [CH14.PROP007](Chapters/CH14.md) | Resolving the six piano keys at every conductor | proved | CH13.LEM006, CH13.LEM007, CH14.LEM007 | partial |
+| [CH14.COR007](Chapters/CH14.md) | Exact damping after lifting and completing the terminal tail | proved | CH13.THM003, CH14.LEM007, CH14.PROP007 | partial |
+| [CH14.LEM008](Chapters/CH14.md) | A one-sided order hidden in the equal entrance counts | proved | CH03.THM002 | partial |
+| [CH14.THM008](Chapters/CH14.md) | The missing population as an oriented boundary current | proved | CH03.THM002, CH13.PROP007 | partial |
+| [CH14.PROP008](Chapters/CH14.md) | A sharp inverse law for recent high excursions | proved | CH03.THM002, CH12.PROP004 | partial |
+| [CH14.COR008](Chapters/CH14.md) | A recent height ceiling preserving almost every reached A in each phase | proved | CH14.PROP008, CH11.PROP008, CH11.THM008 | partial |
 
 ## Approved objectives
 
@@ -336,7 +368,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 35 |
 | [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 32 |
 | [CH13](Chapters/CH13.md) | discrete arithmetic conservation theorem | CH01, CH02, CH04, CH07, CH10 | 32 |
-| [CH14](Chapters/CH14.md) | arithmetic Gauss–Green theorem | CH05, CH13 | 0 |
+| [CH14](Chapters/CH14.md) | arithmetic Gauss–Green theorem | CH05, CH13 | 32 |
 | [CH15](Chapters/CH15.md) | protected arithmetic mixing theorem | CH07, CH09, CH10, CH13 | 0 |
 | [CH16](Chapters/CH16.md) | multidimensional arithmetic volume theorem | CH01, CH02, CH04, CH06, CH07 | 0 |
 | [CH17](Chapters/CH17.md) | compounded boundary-energy theorem | CH01, CH04, CH13, CH14, CH16 | 0 |

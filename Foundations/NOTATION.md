@@ -48,6 +48,21 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 
 **Arithmodynamics** studies these entropies, constrained transformations and expenditure. A permutation, a coordinate average and a refinement of an observation are three different operations. Specify the measure before and after each operation. In particular, entropy and normalized Haarness have different denominators under refinement. See [GEN#P06][], [ARC#s03][], [ARC#s09][] and [ARC#s10][].
 
+### Vorticity and currents in [Chapter 14](../Chapters/CH14.md)
+
+| Notation | Convention |
+|---|---|
+| $s_q(n),G(n,q),H(n,j)$ | Spin at an odd prime, complete-period primitive along integers, and prefix over primes strictly before index $j$. A multiple of the prime has spin zero. |
+| $R_n,R^j,\Gamma(R)$ | Relative rows fix the integer $n$. The other slices fix $q_j$. Draw integers rightwards and prime indices upwards. Total spin adds all cells once. |
+| $A_1,A_2,\partial w$ | Positive edges point right and up. Counterclockwise curl is $\Delta_nA_2-\Delta_jA_1$. Zero-extended weights give their signed edge multiplicities in (3). |
+| $E_*,B,R_0$ | Minimum normalized energy on the torus, compulsory average contribution and explicit correction cost in (7). No moving cutoff is applied. |
+| $K_o,\mathcal E,W/M$ | Full odd-prime count, the CCT rate and the mean of reciprocal primes over the region. Either square cutoff is fixed throughout a calculation. |
+| $\mathcal F(D),A_n,B_j,d_z$ | All arrays feasible for the prime band, integer run and individual cell limits in (17). In (21) directional variation counts both end jumps with no factor of one half inside the definition. |
+| $T,Y_q,d_q,u_q$ | In (25)–(32) one common uniform translation, interval sum, shortest residual length and individual share of total variance. |
+| $\mathcal B_q,D,D_a^*,V(W)$ | In (34)–(48) the best directional cost, product of forward differences, adjoint on the output cycle and mixed variation of parameter weights. |
+| $\tau,\rho,B,E_Q$ | In (49)–(56) the V tick starting at 1, geometric tail ratio, centred rail current and exact conductor energy. For physical weights at $s=9/8$ the ratio is $4^{-9/8}$. |
+| $B_L,P,\Phi_K^w,E_m(L,H)$ | In (57)–(64) use $L<u\le2L$ with $u=(x+1)/2$, parent map, signed incoming minus outgoing missing current and the set with at least one of the first $m$ parents above $LH$. |
+
 ### Conservation in [Chapter 13](../Chapters/CH13.md)
 
 | Notation | Convention |

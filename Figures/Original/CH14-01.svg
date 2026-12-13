@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt14-1-title pt14-1-desc">
+<title id="pt14-1-title">Circulation around a missing cell</title>
+<desc id="pt14-1-desc">The outside boundary goes counterclockwise and contributes plus two. A clockwise path around the removed positive spin at integer 51 and prime 5 contributes minus one. Both the surviving row and column sums give a total of one.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 14      ·      FIG. 14.1</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Circulation around a missing cell</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each tile shows a spin. The two paths keep the fourteen retained cells on the left.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="65" y="174" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Prime</text>
+<text x="539" y="174" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">At fixed q</text>
+<text x="151" y="174" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">49</text>
+<text x="151" y="454" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="117" y="196" width="68" height="68" rx="0" fill="#E1ECFB"/>
+<text x="151" y="238" font-size="24" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="117" y="268" width="68" height="68" rx="0" fill="#FCE5D5"/>
+<text x="151" y="310" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="117" y="340" width="68" height="68" rx="0" fill="#DBF0E9"/>
+<text x="151" y="382" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="223" y="174" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">50</text>
+<text x="223" y="454" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="189" y="196" width="68" height="68" rx="0" fill="#DBF0E9"/>
+<text x="223" y="238" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="189" y="268" width="68" height="68" rx="0" fill="#E1ECFB"/>
+<text x="223" y="310" font-size="24" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="189" y="340" width="68" height="68" rx="0" fill="#FCE5D5"/>
+<text x="223" y="382" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="295" y="174" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">51</text>
+<text x="295" y="454" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="261" y="196" width="68" height="68" rx="0" fill="#DBF0E9"/>
+<text x="295" y="238" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="295" y="299" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="295" y="315" font-size="14" fill="#6B4E9B" font-weight="600" text-anchor="middle" letter-spacing="0">out</text>
+<rect x="261" y="340" width="68" height="68" rx="0" fill="#E1ECFB"/>
+<text x="295" y="382" font-size="24" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="367" y="174" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">52</text>
+<text x="367" y="454" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">+3</text>
+<rect x="333" y="196" width="68" height="68" rx="0" fill="#DBF0E9"/>
+<text x="367" y="238" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="333" y="268" width="68" height="68" rx="0" fill="#DBF0E9"/>
+<text x="367" y="310" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="333" y="340" width="68" height="68" rx="0" fill="#DBF0E9"/>
+<text x="367" y="382" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="439" y="174" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">53</text>
+<text x="439" y="454" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">−3</text>
+<rect x="405" y="196" width="68" height="68" rx="0" fill="#FCE5D5"/>
+<text x="439" y="238" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="405" y="268" width="68" height="68" rx="0" fill="#FCE5D5"/>
+<text x="439" y="310" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="405" y="340" width="68" height="68" rx="0" fill="#FCE5D5"/>
+<text x="439" y="382" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="65" y="237" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<text x="539" y="237" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">+2</text>
+<text x="65" y="309" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="539" y="309" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="65" y="381" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="539" y="381" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="115" y1="410" x2="475" y2="410" stroke="#102D47" stroke-width="4"/>
+<circle cx="115" cy="410" r="2" fill="#102D47"/>
+<polygon points="306,410 288,402 288,418" fill="#102D47"/>
+<line x1="475" y1="410" x2="475" y2="194" stroke="#102D47" stroke-width="4"/>
+<circle cx="475" cy="410" r="2" fill="#102D47"/>
+<polygon points="475,291 467,309 483,309" fill="#102D47"/>
+<line x1="475" y1="194" x2="115" y2="194" stroke="#102D47" stroke-width="4"/>
+<circle cx="475" cy="194" r="2" fill="#102D47"/>
+<polygon points="284,194 302,202 302,186" fill="#102D47"/>
+<line x1="115" y1="194" x2="115" y2="410" stroke="#102D47" stroke-width="4"/>
+<circle cx="115" cy="194" r="2" fill="#102D47"/>
+<polygon points="115,313 123,295 107,295" fill="#102D47"/>
+<line x1="259" y1="266" x2="331" y2="266" stroke="#6B4E9B" stroke-width="4"/>
+<circle cx="259" cy="266" r="2" fill="#6B4E9B"/>
+<polygon points="306,266 288,258 288,274" fill="#6B4E9B"/>
+<line x1="331" y1="266" x2="331" y2="338" stroke="#6B4E9B" stroke-width="4"/>
+<circle cx="331" cy="266" r="2" fill="#6B4E9B"/>
+<polygon points="331,313 339,295 323,295" fill="#6B4E9B"/>
+<line x1="331" y1="338" x2="259" y2="338" stroke="#6B4E9B" stroke-width="4"/>
+<circle cx="331" cy="338" r="2" fill="#6B4E9B"/>
+<polygon points="284,338 302,346 302,330" fill="#6B4E9B"/>
+<line x1="259" y1="338" x2="259" y2="266" stroke="#6B4E9B" stroke-width="4"/>
+<circle cx="259" cy="338" r="2" fill="#6B4E9B"/>
+<polygon points="259,291 251,309 267,309" fill="#6B4E9B"/>
+<text x="65" y="446" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">At fixed n</text>
+<text x="65" y="464" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">total</text>
+<text x="539" y="454" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<line x1="607" y1="156" x2="607" y2="476" stroke="#CCD9DB" stroke-width="1"/>
+<text x="643" y="183" font-size="21" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Outer loop</text>
+<text x="947" y="183" font-size="24" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">+2</text>
+<text x="643" y="215" font-size="17" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Counterclockwise</text>
+<text x="643" y="292" font-size="21" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">Inner loop</text>
+<text x="947" y="292" font-size="24" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">−1</text>
+<text x="643" y="324" font-size="17" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Clockwise at n = 51, q = 5</text>
+<line x1="643" y1="368" x2="947" y2="368" stroke="#CCD9DB" stroke-width="1"/>
+<text x="643" y="409" font-size="21" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">Net circulation</text>
+<text x="947" y="409" font-size="24" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">+1</text>
+<text x="643" y="451" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">2 − 1 = 0 + 0 + 1 + 3 − 3</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Integers increase to the right and primes increase upward. The missing spin splits the run at 5.</text>
+</g>
+</svg>
