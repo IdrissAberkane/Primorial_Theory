@@ -651,6 +651,12 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH23.THM008](Chapters/CH23.md) | Sharp envelopes with a common expenditure budget | proved | CH23.LEM008, CH23.THM001, CH15.THM001, CH18.PROP008, CH19.THM001 | partial |
 | [CH23.PROP008](Chapters/CH23.md) | The exact eventual correction for whole packets | proved | CH23.THM008, CH17.COR001, CH23.PROP004 | partial |
 | [CH23.COR008](Chapters/CH23.md) | The general Primorial Haarness theorem | proved | CH01.LEM003, CH01.THM001, CH10.LEM001, CH15.COR007, CH15.COR008, CH17.THM002, CH19.COR008, CH21.LEM001, CH21.COR001, CH21.PROP002, CH22.COR008, CH23.LEM001, CH23.THM001, CH23.PROP001, CH23.COR001, CH23.THM002, CH23.PROP002, CH23.COR002, CH23.LEM003, CH23.THM003, CH23.COR003, CH23.THM004, CH23.PROP004, CH23.COR004, CH23.LEM005, CH23.THM005, CH23.COR005, CH23.THM006, CH23.PROP006, CH23.COR006, CH23.THM007, CH23.PROP007, CH23.COR007, CH23.LEM008, CH23.THM008, CH23.PROP008 | partial |
+| [CH08.THM014](Chapters/CH08.md) | Every phase vector at one physical height | proved | CH07.LEM002, CH07.COR001, CH08.THM001 | partial |
+| [CH08.COR006](Chapters/CH08.md) | Uniform control when the number of observations grows | proved | CH08.THM014, CH07.COR001 | partial |
+| [CH08.LEM007](Chapters/CH08.md) | The exact quotient of a legal ACV word | proved | CH07.LEM001, CH08.THM002 | partial |
+| [CH08.THM015](Chapters/CH08.md) | Sharp budgets for eight horizontal moves at a common height | proved | CH08.LEM007, CH08.THM001, CH07.COR001, CH09.THM011 | partial |
+| [CH08.THM016](Chapters/CH08.md) | Independent successive phases from every Muhammad row | proved | CH08.THM014, CH08.THM015, CH09.THM008, CH09.PROP002, CH09.THM012, CH07.COR001 | partial |
+| [CH08.THM017](Chapters/CH08.md) | Whole populations at arbitrary joint budgets | proved | CH08.THM014, CH08.LEM007, CH07.COR001, CH08.THM001 | partial |
 
 ## Approved objectives
 
@@ -665,7 +671,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 16 |
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 26 |
-| [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 29 |
+| [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 35 |
 | [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 34 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 35 |

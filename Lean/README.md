@@ -467,3 +467,7 @@ The written arguments establish the general results. The [finite checks](../Sess
 | [MasterLegal](Checked/MasterLegal.lean) | 14 | Cumulative trit ceilings, averages and finite waits | [Report](MasterLegal.md) |
 | [MasterObservers](Checked/MasterObservers.lean) | 12 | Repeated readings and unit-grid separation | [Report](MasterObservers.md) |
 | [MasterEnvelopes](Checked/MasterEnvelopes.lean) | 15 | Shared prices, whole batches and complementary averages | [Report](MasterEnvelopes.md) |
+
+## Session 024.1
+
+[PhaseProduct](PhaseProduct.md) verifies the joint Pascal count, leading quotient and common binary height identities with the [standalone file](Checked/PhaseProduct.lean).

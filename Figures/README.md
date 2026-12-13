@@ -536,3 +536,7 @@ Each [chapter figure](../Chapters/CH23.md) is a self-contained SVG. Run its gene
 | [23.14](Original/CH23-14.svg) | [Part G](../Tools/ch23_observers.py) | One reading at seven levels of precision |
 | [23.15](Original/CH23-15.svg) | [Part H](../Tools/ch23_envelopes.py) | How much can a mean budget change the even share? |
 | [23.16](Original/CH23-16.svg) | [Part H](../Tools/ch23_envelopes.py) | Two averages that erase all memory together |
+
+## Session 024.1
+
+[8.17](Original/CH08-17.svg) lists the second waits for all nine phase pairs. [8.18](Original/CH08-18.svg) shows the multiplicities and common heights of successive observation blocks.

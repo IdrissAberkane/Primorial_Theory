@@ -492,3 +492,7 @@ For colour masses $W_{m,r}$ and their sum $W_m>0$, $\Delta_m=\max_r\lvert W_{m,r
 [VX#discrepancy]: ../Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#discrepancy
 [VX#iteration]: ../Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#iteration
 [VX#reference]: ../Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html#reference
+
+## Joint transcripts in Chapter 8
+
+CH08.THM014–THM017 use odd inputs $x$, $H(x)=\lfloor\log_2 x\rfloor$, observed resolutions $q_i$ and an exact number $v$ of V moves per block. The table for the $29/10$ bound uses the half-coordinate $u=(x+1)/2$.

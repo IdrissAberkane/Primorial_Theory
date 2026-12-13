@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 024.1 · 13 December 2026 · [Joint Pascal and Muhammad phase histories](Sessions/024.1.md)**
+
+[Chapter 8](Chapters/CH08.md) adds six results on complete height boxes, growing depth, the exact leading quotient and common-height births. The manuscript sequence is unchanged.
+
 **Checkpoint 024 · 13 December 2026 · [The master theorem of arithmetic Haarness](Sessions/024.md)**
 
 [Chapter 23](Chapters/CH23.md) opens Book VIII at local tag `chapter-23`. Its 32 results have 134 direct dependencies, sixteen coloured figures and eight Lean units. The [Chapter 9 addition](Sessions/023.1.md) is preserved. The [roadmap status](ROADMAP_STATUS.md) records the Chapter 23 reminder.

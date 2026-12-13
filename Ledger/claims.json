@@ -18748,5 +18748,178 @@
     ],
     "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR008",
     "supersedes": null
+  },
+  {
+    "id": "CH08.THM014",
+    "title": "Every phase vector at one physical height",
+    "hypotheses": "Reduced legal boxes. Exact physical height at the final stop. Consecutive settings per prefix.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L02",
+      "PFM.L03",
+      "DIA.L16"
+    ],
+    "uses": [
+      "CH07.LEM002",
+      "CH07.COR001",
+      "CH08.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-17.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseProduct.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_joint.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.THM014",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.COR006",
+    "title": "Uniform control when the number of observations grows",
+    "hypotheses": "Distinct endpoints from 1. Exact positive X depth. Fixed physical height or a ceiling on V at births.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L03",
+      "DIA.L16"
+    ],
+    "uses": [
+      "CH08.THM014",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-17.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseProduct.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_joint.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.LEM007",
+    "title": "The exact quotient of a legal ACV word",
+    "hypotheses": "Algebraic words on nonnegative integral representatives. Positive leading quotient for the height identity.",
+    "status": "proved",
+    "sources": [
+      "PFM.L16",
+      "PFM.L01"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH08.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH08-18.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseProduct.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_joint.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.THM015",
+    "title": "Sharp budgets for eight horizontal moves at a common height",
+    "hypotheses": "Odd hosts from 6561. Exact eight X, exact V, terminal X. Common rise over all hosts and labels. Six powers of three.",
+    "status": "proved",
+    "sources": [
+      "PFM.L02",
+      "PFM.L03",
+      "ISO.R07"
+    ],
+    "uses": [
+      "CH08.LEM007",
+      "CH08.THM001",
+      "CH07.COR001",
+      "CH09.THM011"
+    ],
+    "figures": [
+      "Figures/Original/CH08-18.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseProduct.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_joint.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.THM015",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.THM016",
+    "title": "Independent successive phases from every Muhammad row",
+    "hypotheses": "Finite parent family. Prescribed common repetitions per target. Reached endpoints from reduced root 1.",
+    "status": "proved",
+    "sources": [
+      "PFM.L03",
+      "PFM.L04",
+      "PFM.L08",
+      "ISO.R07"
+    ],
+    "uses": [
+      "CH08.THM014",
+      "CH08.THM015",
+      "CH09.THM008",
+      "CH09.PROP002",
+      "CH09.THM012",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-18.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseProduct.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_joint.py",
+      "Certificates/ch09_potential.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.THM016",
+    "supersedes": null
+  },
+  {
+    "id": "CH08.THM017",
+    "title": "Whole populations at arbitrary joint budgets",
+    "hypotheses": "Every legal exact-budget block with a final X. The strong joint bound uses a starting value at least three raised to the total depth.",
+    "status": "proved",
+    "sources": [
+      "PFM.L03",
+      "PFM.L04",
+      "DIA.L16"
+    ],
+    "uses": [
+      "CH08.THM014",
+      "CH08.LEM007",
+      "CH07.COR001",
+      "CH08.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH08-18.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseProduct.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch08_joint.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.THM017",
+    "supersedes": null
   }
 ]

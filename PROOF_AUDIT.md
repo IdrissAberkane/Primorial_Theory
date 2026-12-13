@@ -1075,3 +1075,16 @@ Reviewed by Codex from the [game arithmetic](Tools/Graft/math.js) and the [Chapt
 | CH23.COR008 | Realized finite histories or families with specified legal operations, observations, scales and positive final mass. Exact prices use divisible packet weights with the stated constraints. | Carry the signed pairing through each change of total and compare a two-point source with the full composite. For a fixed box and odd modulus, alternating differences give the sharp mixed order for independent replacements before physical weighting. Use all events. Prior asymptotic and legal supply hypotheses are retained. |
 
 **Evidence.** [Session 024](Sessions/024.md) records eight finite checks and the sixteen figures. The [Lean reports](Lean/README.md) identify 109 checked components in eight units using Lean 4.36.0 with Std. The 134 direct links are manuscript dependencies. Sharpness in the chapter is indexed by the admissible population and observation. The signed propagation law is exact for each history. Its norm estimate gives the sharp single-source coefficient. The joint price criterion concerns the specified divisible packet model. The correction for indivisible packets assumes fixed rational constraints. The prime asymptotics and the prepared and reached populations keep their own hypotheses.
+
+## 13 December 2026 · Session 024.1 · Joint phase coordinates
+
+Codex, arithmetic and finite-computation review. The address uniqueness convention is CH07.COR001. No earlier claim changes. [Lean 4.36.0 check](Lean/PhaseProduct.md) and [exact certificate](Certificates/ch08_joint.py) complement the proofs in Chapter 8. The potential table retains its CH09.THM008 evidence. Prefix-conditioned selection gives equal multiplicities in a subfamily. Bounds on the full simplex use every address.
+
+| Claim | Domain | Evidence |
+|---|---|---|
+| CH08.THM014 | Reduced legal boxes. Exact physical height at the final stop. Consecutive settings per prefix. | Joint count and exact height from the recursive box definition. |
+| CH08.COR006 | Distinct endpoints from 1. Exact positive X depth. Fixed physical height or a ceiling on V at births. | Integer cutoffs of the height simplex. |
+| CH08.LEM007 | Algebraic words on nonnegative integral representatives. Positive leading quotient for the height identity. | Dyadic band from the input quotient. |
+| CH08.THM015 | Odd hosts from 6561. Exact eight X, exact V, terminal X. Common rise over all hosts and labels. Six powers of three. | The two C counts and exact height rise. The finite coefficient calculation is checked separately. |
+| CH08.THM016 | Finite parent family. Prescribed common repetitions per target. Reached endpoints from reduced root 1. | Product count and propagation of the growth potential. The large finite table is checked separately. |
+| CH08.THM017 | Every legal exact-budget block with a final X. The strong joint bound uses a starting value at least three raised to the total depth. | Penultimate exchange and forced cumulative C counts. The bounds on all block populations are written proofs. |
