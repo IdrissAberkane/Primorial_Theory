@@ -161,6 +161,7 @@ function qa(){
    f.fire('pointermove',e);assert(!$('tooltip').hidden);fresh($('tooltip').innerHTML,'Tooltip');
    f.fire('pointerdown',e);f.fire('pointerup',e);drain();
  }
+ const edge=(a,b)=>a.x+','+a.y+' -> '+b.x+','+b.y;
  // Record actual strokes and first-generation labels in the fitted canvas.
  function fittedDrawing(){
    const ctx=$('back').getContext('2d'),fg=$('front').getContext('2d'),lines=new Set(),labels=new Set();
@@ -185,14 +186,76 @@ function qa(){
    return {lines,labels};
  }
  function checkCumulative(){
-   assert(S.cumulative&&model.cumulative&&!S.tree,'Cumulative should be the initial view');
+   assert(S.cumulative&&model.cumulative&&!S.tree&&!S.blocks&&model.diagonal&&!S.binary,'Diagonals should be the initial view');
    assert.equal($('cumulative').getAttribute('aria-pressed'),'true');
-   // Exercise every initial node through the actual pointer handler.
+   checkProjection(false);
+   checkBinary();
+   $('blocks').click();drain();
+   assert(S.blocks&&S.cumulative&&!model.diagonal&&!S.tree);
+   assert.equal($('blocks').getAttribute('aria-pressed'),'true');
+   checkProjection(true);
+   $('sites').click();drain();assert(!S.cumulative&&!S.tree);polyChecks();
+ }
+ function checkBinary(){
+   // Derive bit lengths from the endpoints, independently of any displayed
+   // height, word length or floating-point estimate.
+   for(const [w,h] of [[900,480],[370,335]]){
+     size(w,h);
+     for(let v=0;v<=9;v++){
+       chooseV(v);drain();
+       if(v)$('layerButtons').querySelector('[data-layer="'+(v-1)+'"]').click();
+       drain();
+       const selected=S.selected,layer=S.layer;
+       if(v){
+         const key=$('side').querySelector('[data-act="height"]');
+         assert(key,'Inspector needs a simultaneous binary-height overview');
+         const band=ACV.capped(v).filter(n=>n.x.toString(2).length===selected.bits);
+         assert(key.getAttribute('aria-label').includes(nf(band.length)+' endpoints of length '+selected.bits));
+         if(v<=3)for(const item of band)assert(heightKey(selected).includes('>'+item.x+'</text>'));
+         if(w===370)key.click();else $('binary').click();
+       }else $('binary').click();
+       drain();polyChecks();
+       assert(S.binary&&model.binary&&S.selected===selected&&S.layer===layer);
+       assert.equal($('binary').getAttribute('aria-pressed'),'true');
+       const {lines}=fittedDrawing(),bands=new Map(),centers=new Set(),at=new Map();
+       for(const o of poly.getScreen()){
+         const n=model.nodes[o.index],bits=n.x.toString(2).length;
+         at.set(n,o);
+         assert.equal(n.bits,bits,'Wrong binary length for '+n.x);
+         if(bands.has(bits))assert.equal(o.y,bands.get(bits),'Misaligned binary row at '+n.x);
+         else bands.set(bits,o.y);
+         assert(o.x>=0&&o.x<=w&&o.y>=0&&o.y<=h,'Binary row outside viewport at '+n.x);
+         centers.add(o.x+','+o.y);
+       }
+       assert.equal(centers.size,ACV.capped(v).length,'Collapsed binary centers at budget '+v);
+       for(const [n,o] of at){
+         const prev=n.idx?ACV.rows[n.v][n.idx-1]:null;
+         for(const from of new Set([n.parent,prev]))if(from){
+           const p=at.get(from);
+           assert(lines.has(edge(p,o))||lines.has(edge(o,p)),'Missing link to '+n.x+' in binary projection');
+         }
+       }
+       let below=Infinity;
+       for(const bits of [...bands.keys()].sort((a,b)=>a-b)){
+         assert(bands.get(bits)<below,'Larger binary lengths must appear higher on screen');
+         below=bands.get(bits);
+       }
+       $('axis').click();drain();
+       assert(!S.binary&&!model.binary&&model.diagonal&&S.selected===selected&&S.layer===layer);
+       assert.equal($('axis').getAttribute('aria-pressed'),'true');
+     }
+     $('binary').click();drain();$('cumulative').click();drain();
+     assert(model.diagonal&&!S.binary&&!model.binary,'Cumulative should reopen the direct axes');
+     console.log('Exact binary lengths, row order and alignment passed at',w+'×'+h,'for budgets 0–9');
+   }
+   size(900,480);chooseV(3);selectNode(listByX.get('25'));drain();
+ }
+ function checkProjection(blocks){
+   // Exercise each endpoint of M3 through the actual pointer handler.
    for(const o of poly.getScreen()){
      pointer(o);assert.equal(S.selected.x.toString(),o.value);
      assert.equal(viewNode,S.selected);
    }
-   const edge=(a,b)=>a.x+','+a.y+' -> '+b.x+','+b.y;
    const counts=[1,3,9,27,68,198,597,1783,5374,16058];
    for(const [w,h] of [[900,480],[370,335]]){
      size(w,h);chooseV(0);drain();
@@ -201,14 +264,17 @@ function qa(){
        const before=S.selected;
        $('budgets').querySelector('[data-budget="'+v+'"]').click();drain();
        assert.equal(S.v,v);assert(S.cumulative&&model.cumulative&&!S.tree);
+       assert.equal(S.blocks,blocks);assert.equal(Boolean(model.diagonal),!blocks);
        assert(S.selected===before&&viewNode===before,'Growing the budget changed the selected endpoint');
        const {lines,labels}=fittedDrawing();polyChecks();
        for(const x of v?['1','5','3']:['1'])assert(labels.has(x),'Missing label '+x+' at budget '+v);
        const screen=poly.getScreen(),at=new Map(screen.map(o=>[o.value,o]));
        assert.equal(screen.length,counts[v]);assert.equal(at.size,counts[v]);
        assert.deepEqual(model.layers,counts.slice(0,v+1));
-       assert.deepEqual(model.points.slice(0,previous.length),previous,'A previous polytope moved in 3D');
-       previous=model.points.map(p=>p.slice());
+       if(blocks){
+         assert.deepEqual(model.points.slice(0,previous.length),previous,'A previous polytope moved in 3D');
+         previous=model.points.map(p=>p.slice());
+       }
        const centers=new Set();
        for(const n of ACV.capped(v)){
          const o=at.get(String(n.x));
@@ -224,29 +290,82 @@ function qa(){
            const parent=model.coords[p.index];
            assert(address.every((q,i)=>q-parent[i]===Number(i===n.v-1)),'Non-unit edge to '+n.x);
            assert(lines.has(edge(p,o))||lines.has(edge(o,p)),'Undrawn link '+n.parent.x+' → '+n.x+' at budget '+v);
+           if(!blocks){
+             if(n.word.endsWith('V'))assert(o.x>p.x&&Math.abs(o.y-p.y)<1e-7,'Expected V rightward to '+n.x);
+             else assert(o.y<p.y&&Math.abs(o.x-p.x)<1e-7,'Expected X upward to '+n.x);
+           }
          }
        }
        assert.equal(centers.size,counts[v],'Collapsed endpoints at budget '+v);
+       if(!blocks){
+         // Follow each entire exact-V row, including bridges that are not
+         // parent-child links. Checking only the arithmetic tree misses these.
+         let traced=0,bridges=0;
+         for(let j=0;j<=v;j++){
+           const row=ACV.rows[j];
+           assert.equal(row.length,counts[j]-(counts[j-1]||0));
+           for(let k=1;k<row.length;k++){
+             const a=at.get(String(row[k-1].x)),b=at.get(String(row[k].x));
+             assert(lines.has(edge(a,b))||lines.has(edge(b,a)),
+               'Missing diagonal '+j+' segment '+a.value+' → '+b.value+' at budget '+v);
+             traced++;
+             if(row[k].parent!==row[k-1])bridges++;
+           }
+         }
+         assert.equal(traced,counts[v]-(v+1));
+         assert.equal(bridges,v?counts[v-1]-v:0);
+         const buttons=$('layerButtons').querySelectorAll('[data-layer]').map(b=>b.dataset.layer);
+         if(v)assert.deepEqual(buttons,['all',...Array.from({length:v+1},(_,i)=>String(i))]);
+         if(v===3){
+           // M3 has 26 parent links and six extra bridges. Removing bridges
+           // must preserve the arithmetic graph, all word positions and focus.
+           assert(S.bridges);$('bridges').click();drain();
+           assert(!S.bridges&&S.selected===before);
+           const tree=fittedDrawing().lines;
+           for(const n of ACV.capped(v)){
+             const o=at.get(String(n.x));
+             if(n.parent){
+               const p=at.get(String(n.parent.x));
+               assert(tree.has(edge(p,o))||tree.has(edge(o,p)),'Disabling bridges lost the edge to '+n.x);
+             }
+             if(n.idx&&n.word.endsWith('V')){
+               const q=at.get(String(ACV.rows[n.v][n.idx-1].x));
+               assert(!tree.has(edge(q,o))&&!tree.has(edge(o,q)),'Bridge to '+n.x+' was not disabled');
+             }
+           }
+           $('bridges').click();drain();assert(S.bridges&&S.selected===before);
+           assert.deepEqual(fittedDrawing().lines,lines,'Toggling bridges changed the drawing');
+         }
+       }
        if(v===1)pointer(at.get('3'));
        if(v>=1)assert.equal(S.selected.x,3n);
      }
-     // Emphasizing an embedded M_j recenters it without changing the enclosing M_9.
-     for(const j of [1,0,2,3,4,5,6,7,8]){
+     // Block emphasis selects the embedded M_j. Diagonal emphasis selects
+     // precisely the words with j V letters, leaving the full family in view.
+     for(const j of blocks?[1,0,2,3,4,5,6,7,8]:[1,0,2,3,4,5,6,7,8,9]){
        if(j===1)$('layerButtons').querySelector('[data-layer="1"]').click();
        else{$('layerSelect').value=String(j);$('layerSelect').fire('change')}
        drain();
        assert.equal(S.layer,j);assert.equal(S.v,9);assert.equal(model.nodes.length,counts[9]);
        assert.equal($('layerSelect').value,String(j));assert(S.selected.v<=j);
-       assert.equal($('layerTotal').textContent,nf(counts[j])+' of '+nf(counts[9]));
+       assert.equal($('layerTotal').textContent,nf(blocks?counts[j]:ACV.rows[j].length)+' of '+nf(counts[9]));
        const shown=new Set(poly.getScreen().filter(o=>o.x>=0&&o.x<=w&&o.y>=0&&o.y<=h).map(o=>o.value));
-       for(const n of ACV.capped(j))assert(shown.has(String(n.x)),'Emphasis cropped '+n.x+' in M'+j);
+       for(const n of ACV.capped(blocks?j:9))assert(shown.has(String(n.x)),'Emphasis cropped '+n.x+' in M'+j);
+       if(!blocks){
+         const row=ACV.rows[j],first=S.selected,index=row.indexOf(first);
+         assert(index>=0,'Emphasis did not choose a member of diagonal '+j);
+         $('side').querySelector('[data-act="next"]').click();drain();
+         assert(S.selected===row[(index+1)%row.length]&&S.layer===j,'Next left diagonal '+j);
+         $('side').querySelector('[data-act="prev"]').click();drain();
+         assert(S.selected===first&&S.layer===j,'Previous left diagonal '+j);
+       }
      }
      $('layerButtons').querySelector('[data-layer="all"]').click();drain();
      assert.equal(S.layer,null);assert.equal(poly.getScreen().length,counts[9]);
-     console.log('Cumulative fit at',w+'×'+h,'passed for budgets 0–9 through 16,058 endpoints and 16,057 links');
+     console.log(blocks?'Nested 3D blocks':'Horizontal V, vertical X and 16,048 same-budget segments',
+       'at',w+'×'+h,'passed for budgets 0–9 through 16,058 endpoints and 16,057 links');
    }
    size(900,480);chooseV(3);selectNode(listByX.get('25'));drain();
-   $('sites').click();drain();assert(!S.cumulative&&!S.tree);polyChecks();
  }
  function checkAllGaps(){
    let holes=0,groups=0,sites=0;
@@ -389,7 +508,7 @@ function interactionChecks(fresh){
    assert(cellEl()&&cellEl().getAttribute('aria-pressed')==='true');
    if(C.page>0){const orig=C.page;act('nextPage');assert.equal(C.page,0);act('prevPage');assert.equal(C.page,orig)}
    click('[data-open="'+n.word+'"]',$('side'));
-   assert.equal(S.mode,'poly');assert.equal(S.v,retain);assert(S.selected===n&&viewNode===n&&!S.tree&&S.cumulative);
+   assert.equal(S.mode,'poly');assert.equal(S.v,retain);assert(S.selected===n&&viewNode===n&&!S.tree&&S.cumulative&&model.diagonal);
    const chosen=poly.getScreen().find(o=>o.value===n.x.toString());
    assert(chosen,'Missing selected endpoint on return from conics');
    if(retain>4)assert(Math.hypot(chosen.x-$('front').clientWidth/2,chosen.y-$('front').clientHeight/2)<1);

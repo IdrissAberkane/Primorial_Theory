@@ -98,3 +98,57 @@ body.expanded .work{height:calc(100dvh - 70px)}
  #polyControls .group:nth-child(3){flex:0 1 101px}
  .brand .micro{font-size:8px;letter-spacing:.8px}
 }
+
+/* Coordinate switch and zoom tools stay clear of all the plotted words. */
+.stage:has(#axisRow:not([hidden])){
+ display:grid;grid-template-columns:minmax(0,1fr) max-content;grid-template-rows:auto auto minmax(0,1fr) auto auto;
+ grid-template-areas:"head head" "axes zoom" "picture picture" "layers layers" "key key"
+}
+.stagehead{grid-area:head}#viewport{grid-area:picture}#layerBox{grid-area:layers}.stagefoot{grid-area:key}
+#axisRow{display:flex;align-items:center;gap:14px;padding:10px 0 7px 24px;grid-area:axes}
+#axisRow .seg{flex:none;padding:2px}
+#axisRow button{font-size:12px;padding:3px 12px;min-height:26px}
+#axisNote{color:var(--muted);font-size:12px}
+.stage:has(#axisRow:not([hidden])) #zoomers{grid-area:zoom;position:static;display:flex;align-items:center;padding:10px 24px 7px 6px}
+#axisRow:not([hidden])~#zoomers .icon{min-height:30px;width:31px;height:31px}
+.keyEdge.realX:before{border-top:solid 2px #80decf}
+.keyEdge.join:before{border-top:2px dashed #f6c477}
+#layerTotal{white-space:nowrap}
+#layerButtons button{flex:none}
+@media(min-width:1650px){#axisRow{padding-left:32px}.stage:has(#axisRow:not([hidden])) #zoomers{padding-right:32px}}
+@media(max-width:1210px){#axisRow{padding-left:16px}.stage:has(#axisRow:not([hidden])) #zoomers{padding-right:16px}}
+@media(min-width:901px) and (max-width:1070px){
+ #polyControls .group:nth-child(2) .seg button{font-size:11.5px;padding-inline:5px}
+ #polyControls .group:nth-child(3) select{width:114px}
+}
+@media(min-width:691px) and (max-width:1150px){
+ #layerButtons:has(:nth-child(10)){display:none}
+ #layerButtons:has(:nth-child(10))+#layerSelect{display:block;min-height:28px;padding-block:2px}
+}
+@media(max-width:690px){
+ .work .stage:has(#axisRow:not([hidden])){height:clamp(532px,76svh,700px)}
+ #axisRow{padding:9px 0 7px 12px}
+ #axisRow button{padding-inline:9px;font-size:12px}
+ .stage:has(#axisRow:not([hidden])) #zoomers{padding:9px 12px 7px 0}
+ #axisNote{display:none}
+ #polyControls .group:nth-child(2) .seg button{flex:auto}
+ #polyControls .group:nth-child(3){flex:0 1 109px}
+ #polyControls .group:nth-child(3) select{padding-left:6px;padding-right:17px}
+}
+@media(max-width:430px){
+ #polyControls .group:nth-child(2) .seg button{font-size:11px;padding-inline:3px}
+ #polyControls .group:nth-child(3){flex:0 1 99px}
+ #polyControls .group:nth-child(3) select{font-size:10px}
+ #axisRow button{padding-inline:8px;font-size:11.5px}
+}
+@media(max-width:358px){
+ #polyControls .group:nth-child(2) .seg button{font-size:10px;padding-inline:2px}
+ #polyControls .group:nth-child(3){flex:0 1 84px}
+ #axisRow:not([hidden])~#zoomers .icon{width:27px}
+}
+.heightKey{display:block;width:100%;margin:12px 0;padding:9px 9px 7px;background:#0d1621;text-align:left}
+.heightKey .between,.heightKey .between span{display:flex;align-items:center}
+.heightKey b{font-size:12px;font-weight:550}
+.heightKey .between span{font-size:11px;color:var(--mint);gap:3px}
+.heightKey .between svg{width:12px;height:12px}
+.heightKey .bands{width:100%;height:auto;max-height:208px;margin:6px auto 0}

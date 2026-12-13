@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 017.2 · 13 December 2026 · [Muhammad diagonals and binary height](Sessions/017.2.md)**
+
+The [Chapter 9](Chapters/CH09.md) companion adds two linked readings of the same cumulative words. The first puts V to the right and X upward. The second aligns equal binary digit counts. Both trace each exact V diagonal.
+
 **Checkpoint 017.1 · 13 December 2026 · [Cumulative Muhammad polytopes](Sessions/017.1.md)**
 
 The [Chapter 9](Chapters/CH09.md) interactive companion now opens in the cumulative representation, with one marker per endpoint through the chosen V budget. The contracted sites and conic intersections are still available.

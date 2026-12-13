@@ -1,6 +1,7 @@
 
 const $=id=>document.getElementById(id),nf=n=>Number(n).toLocaleString('en-US'), round=(x,p=3)=>Number(x.toFixed(p)).toString().replace('-','−');
 const icons={
+ bridge:'M3 19V12M4 12l2-1m2-1 2-1m2-1 2-1m2-1 2-1M20 5v8M5 19a2 2 0 1 1-4 0 2 2 0 0 1 4 0m17-6a2 2 0 1 1-4 0 2 2 0 0 1 4 0',
  cube:'M12 2 3 7v10l9 5 9-5V7L12 2Zm0 10 9-5M12 12 3 7m9 5v10',
  conic:'M3 3q18 9 0 18M21 3Q3 12 21 21M2 12h20',
  book:'M12 6c-3-2-6-2-10-2v15q7-1 10 2 3-3 10-2V4c-4 0-7 0-10 2Zm0 0v15',
@@ -28,7 +29,7 @@ const nav=(a,b)=>`<div class="navpair"><button class="icon" data-act="${a}" aria
 const names=['Point','Segment','Right triangle','Triangular prism'];
 const limits=ACV.rows.map(r=>r.reduce((n,x)=>Math.max(n,x.k),0));
 const listByX=new Map(ACV.capped(9).map(n=>[n.x.toString(),n]));
-const S={mode:'poly',v:3,tree:false,cumulative:true,layer:null,mod:3,labels:true,hull:true,gaps:true,spin:false,selected:listByX.get('25'),scope:'cap',gap:null,section:0};
+const S={mode:'poly',v:3,tree:false,cumulative:true,blocks:false,binary:false,bridges:true,layer:null,mod:3,labels:true,hull:true,gaps:true,spin:false,selected:listByX.get('25'),scope:'cap',gap:null,section:0};
 const C={mode:'grid',space:false,k:2,v:2,eps:-.5,B:4,limit:6,mirror:false,reflectCut:true,region:false,page:0,counts:(k,v)=>ACV.cell(k,v).length};
 const slicesCache=new Map();
 let model,sections,viewNode,redraw=0,previousKey='',wordFocus=null;
@@ -38,7 +39,7 @@ function showTip(hit,x,y){
  const tooltip=$('tooltip');
  if(!hit){tooltip.hidden=true;return}
  const n=hit.node;
- tooltip.innerHTML=n?`${tag(n.phase)} <strong>${n.x}</strong> · ${n.k} X · ${n.v} V<br><span class="mono">${compress(n.word)||'Root'}</span>`:`Forbidden site · ${tuple(hit.gap)}`;
+ tooltip.innerHTML=n?`${tag(n.phase)} <strong>${n.x}</strong> · ${n.bits} bit${n.bits===1?'':'s'} · ${n.k} X · ${n.v} V<br><span class="mono">${compress(n.word)||'Root'}</span>`:`Forbidden site · ${tuple(hit.gap)}`;
  tooltip.hidden=false;tooltip.style.left=Math.max(2,Math.min(x+15,$('viewport').clientWidth-tooltip.offsetWidth-5))+'px';
  tooltip.style.top=Math.max(2,Math.min(y+13,$('viewport').clientHeight-tooltip.offsetHeight-5))+'px';
 }
@@ -59,10 +60,10 @@ function sectionFor(n){
 }
 function updateModel(){
  sections=getSections(S.v);
- const key=S.v+'|'+S.tree+'|'+S.cumulative+'|'+(S.tree||S.cumulative?0:S.section);
+ const key=S.v+'|'+S.tree+'|'+S.cumulative+'|'+S.blocks+'|'+S.binary+'|'+(S.tree||S.cumulative?0:S.section);
  if(key!==previousKey){
    previousKey=key;
-   if(S.cumulative)model=nesting.model(S.v);
+   if(S.cumulative)model=S.blocks?nesting.model(S.v):diagonalLayout.model(S.v,S.binary);
    else if(S.tree)model={tree:true,v:S.v,nodes:ACV.capped(S.v),hull:{holes:[]}};
    else{
      const group=sections[S.section]||sections[0];
@@ -90,13 +91,13 @@ function chooseV(v){
 function selectNode(n,focus=false){
  if(!n)return;
  if(n.v>S.v)S.v=n.v;
- if(S.cumulative&&S.layer!==null&&n.v>S.layer)S.layer=null;
+ if(S.cumulative&&S.layer!==null&&(S.blocks?n.v>S.layer:n.v!==S.layer))S.layer=null;
  S.gap=null;S.selected=n;S.section=sectionFor(n);
  render();$('side').scrollTop=0;
  if(focus)poly.focus();
 }
 function stepNode(d){
- const list=model.nodes,i=list.indexOf(viewNode);
+ const list=model.diagonal&&S.layer!==null?ACV.rows[S.layer]:model.nodes,i=list.indexOf(viewNode);
  const n=list[(i+d+list.length)%list.length];selectNode(n);
  if((S.tree||S.cumulative)&&model.nodes.length>150)poly.focus();
 }
@@ -110,21 +111,29 @@ function layerPanel(){
  const box=$('layerBox');
  box.hidden=!S.cumulative||S.v===0;
  if(box.hidden)return;
- const levels=Array.from({length:S.v},(_,i)=>i);
+ const exact=!!model.diagonal;
+ $('layerLabel').textContent=exact?'Diagonal':'Emphasize';
+ $('layerSelect').setAttribute('aria-label',exact?'Select a V diagonal':'Emphasize a cumulative polytope');
+ const title=exact?diagonalLayout.name:M;
+ const members=j=>exact?ACV.rows[j]:ACV.capped(j);
+ const levels=Array.from({length:S.v+(exact?1:0)},(_,i)=>i);
  const key=S.layer===null?'all':String(S.layer);
  const names=['all',...levels.map(String)];
- $('layerButtons').innerHTML=names.map(d=>`<button data-layer="${d}" aria-pressed="${key===d}" title="${d==='all'?'Show every layer':'Emphasize '+M(+d)+' · '+nf(ACV.capped(+d).length)+' endpoints'}">${d==='all'?'All':M(+d)}</button>`).join('');
- $('layerSelect').innerHTML=names.map(d=>`<option value="${d}">${d==='all'?'All levels':M(+d)+' · '+nf(ACV.capped(+d).length)}</option>`).join('');
+ $('layerButtons').innerHTML=names.map(d=>`<button data-layer="${d}" aria-pressed="${key===d}" title="${d==='all'?'Show every layer':'Emphasize '+title(+d)+' · '+nf(members(+d).length)+' endpoints'}">${d==='all'?'All':title(+d)}</button>`).join('');
+ $('layerSelect').innerHTML=names.map(d=>`<option value="${d}">${d==='all'?'All levels':title(+d)+' · '+nf(members(+d).length)}</option>`).join('');
  $('layerSelect').value=key;
- $('layerTotal').textContent=key==='all'?'':nf(ACV.capped(S.layer).length)+' of '+nf(model.nodes.length);
+ $('layerTotal').textContent=key==='all'?'':nf(members(S.layer).length)+' of '+nf(model.nodes.length);
 }
 function highlight(d){
  S.layer=d==='all'?null:+d;
  S.spin=false;
- if(S.layer!==null&&S.selected.v>S.layer)while(S.selected.v>S.layer)S.selected=S.selected.parent;
+ if(S.layer!==null){
+   while(S.selected.v>S.layer)S.selected=S.selected.parent;
+   if(model.diagonal&&S.selected.v!==S.layer)S.selected=siteOf(S.selected,S.layer);
+ }
  S.section=sectionFor(S.selected);
  render(true);
- if(S.layer!==null&&S.v>3)poly.frameLayer(S.layer);
+ if(S.blocks&&S.layer!==null&&S.v>3)poly.frameLayer(S.layer);
 }
 function txtSelection(){
  const list=ACV.rows[S.v],holes=model.hull.holes.length;
@@ -143,9 +152,18 @@ function txtSelection(){
    $('overline').textContent='Cumulative  /  V ≤ '+S.v;
    $('stageTitle').textContent=S.v===0?'Root · '+M(0):'Muhammad polytope '+M(S.v);
    $('caption').innerHTML=S.v?`<b>${nf(earlier)}</b> inherited + <b>${nf(list.length)}</b> new = <b>${nf(model.nodes.length)}</b> endpoints${S.v>3?' · 3D projection':''}`:'One endpoint · empty word';
-   $('legend').innerHTML+=(S.v?'<span class="keyEdge">V</span><span class="keyEdge solid">X</span><span class="keyEdge first">M₁</span>':'');
+   if(!model.diagonal)$('legend').innerHTML+=(S.v?'<span class="keyEdge">V</span><span class="keyEdge solid">X</span><span class="keyEdge first">M₁</span>':'');
    $('lower').innerHTML=metric('Inherited',nf(earlier))+metric('New at '+S.v+' V',nf(list.length))+metric('Cumulative',nf(model.nodes.length))+metric('Max X',limits[S.v])+`<button class="action" data-act="intersect">View intersection ${ico('arrow')}</button>`;
  }
+}
+function diagonalText(){
+ const j=S.layer??S.v, t=diagonalLayout.name(j), nb=ACV.rows[j].length;
+ $('overline').textContent='Cumulative  /  V ≤ '+S.v;
+ $('stageTitle').textContent='Muhammad polytope '+M(S.v);
+ $('caption').innerHTML=`<b style="color:${diagonalLayout.tint(j,model)}">${t}</b> · exactly ${j} V · <b>${nf(nb)}</b> endpoint${nb===1?'':'s'} · <b>${nf(model.nodes.length)}</b> total`;
+ $('hint').textContent='Drag to pan · Scroll to zoom';
+ $('legend').innerHTML+=(S.v?`<span class="keyEdge solid">V</span><span class="keyEdge realX">X</span>${S.bridges&&S.v>1?'<span class="keyEdge join">Diagonal guide</span>':''}`:'');
+ $('axisNote').textContent=S.binary?'Equal bit lengths share a row':'Mint rings · '+S.selected.bits+(S.selected.bits===1?' bit':' bits');
 }
 function massPanel(){
  const scope=S.scope, a=ACV.stats(scope==='exact'?ACV.rows[S.v]:ACV.capped(S.v)), other=scope==='rest';
@@ -157,6 +175,39 @@ function massPanel(){
  <div class="pairs">${pair('Total mass',total.toPrecision(6))}${pair('Deviation σ',fmtPC(sig))}</div>
  <p class="note">${other?'All positive odds outside this V ceiling.':'All '+nf(a.n)+' endpoints in the chosen population.'} Weighted by <span class="mathline" style="font-size:14px">(3<i>x</i> + 1)<sup>−9/8</sup></span>.</p><button class="linkButton" data-act="mass">How mass is counted ${ico('right')}</button></section>`;
 }
+
+// Keep the actual bit-length rows in sight even while V is horizontal.
+const bitRows=new Map();
+function heightKey(n){
+ if(!model.diagonal||model.binary||!model.v)return '';
+ if(!bitRows.has(model.v)){
+   const grouped=Array.from({length:model.maxBits},()=>[]);
+   for(const a of model.nodes)grouped[a.bits-1].push(a);
+   for(const row of grouped)row.sort((a,b)=>a.x<b.x?-1:a.x>b.x?1:0);
+   bitRows.set(model.v,grouped);
+ }
+ const rows=bitRows.get(model.v),count=rows[n.bits-1].length;
+ const pitch=Math.max(9,Math.min(20,198/rows.length)),height=pitch*rows.length+4;
+ const shapes=rows.map((row,i)=>{
+  const y=2+pitch*(rows.length-i-.5),cur=i+1===n.bits;
+  const step=Math.min(28,220/Math.max(1,row.length));
+  let marks=cur?`<rect y="${y-pitch/2}" x="0" width="260" height="${pitch}" rx="4" fill="#214044"/>`:'';
+  if(cur||pitch>=12||i%2===0)marks+=`<text x="27" y="${y+.6}" text-anchor="end" fill="${cur?'#94f4e3':'#91a7bc'}">${i+1}b</text>`;
+  if(row.length>110){
+    marks+=`<path d="M37 ${y}h212" stroke="#688aa3" stroke-width="4" stroke-linecap="round"/><rect x="115" y="${y-4.5}" width="43" height="9" fill="#132536"/><text x="136" y="${y+.5}" fill="#bcd1de">${nf(row.length)}</text>`;
+    if(cur)marks+=`<circle cx="${37+212*row.indexOf(n)/(row.length-1)}" cy="${y}" r="2.6" fill="#90f3de" stroke="#142231"/>`;
+    return marks;
+  }
+  return marks+row.map((a,k)=>{
+    const x=34+(k+.5)*step,c=ACV.color(a,S.mod),ring=a===n?' stroke="#99fff2" stroke-width="1.5"':'';
+    if(pitch>=16&&step>=String(a.x).length*6.6+7)
+      return `<rect x="${x-(step-2)/2}" y="${y-7.5}" width="${step-2}" height="15" rx="4" fill="${c}" fill-opacity=".29"${ring}/><text x="${x}" y="${y+.55}" fill="#f3f9ff">${a.x}</text>`;
+    return `<circle cx="${x}" cy="${y}" r="${Math.min(4,step*.39,pitch*.33)}" fill="${c}"${ring}/>`;
+  }).join('');
+ }).join('');
+ return `<button type="button" class="heightKey" data-act="height" title="Open binary height" aria-label="Open binary height. ${nf(count)} endpoints of length ${n.bits}."><span class="between"><b>Binary height</b><span>${nf(count)} at ${n.bits} bit${n.bits===1?'':'s'} ${ico('right')}</span></span><svg class="bands" viewBox="0 0 260 ${height}" text-anchor="middle" dominant-baseline="central" font-size="${Math.min(11,pitch*.86)}" font-weight="550" aria-hidden="true">${shapes}</svg></button>`;
+}
+
 function inspector(){
  const n=S.selected,p=n.phase, t=n.x%BigInt(S.mod),b=t>BigInt((S.mod-1)/2)?t-BigInt(S.mod):t;
  const chain=[];for(let a=n;a;a=a.parent)chain.push(a);chain.reverse();
@@ -164,7 +215,7 @@ function inspector(){
  const rule=n.x===1n?'The initial C loop is removed. V gives 5.':p==='B'?'B blocks X. A V step is still possible.':`Next X · ${p}(${n.x}) = ${((p==='A'?2n:4n)*n.x-1n)/3n}`;
  return `<section class="panel"><div class="between"><div class="micro">Selected endpoint</div>${nav('prev','next')}</div>
  <div class="readout"><span class="ball" style="--dot:${colors[p]}"></span><span class="num">${n.x}</span>${tag(p)}<button class="icon" data-act="focus" title="Center selected site" aria-label="Center selected site" style="margin-left:auto">${ico('focus')}</button></div>
- <p class="narrow">${rule}</p><div class="pairs">${pair('Word counts',n.k+' X · '+n.v+' V')+(S.cumulative?pair('Block lengths',tuple(blockAddress(n,S.v)))+pair('First appears in',M(n.v)):pair('Run coordinates',tuple(n.h)))+pair('Balanced mod '+S.mod,(b>0n?'+':'')+String(b).replace('-','−'))+pair('Hurwitz weight',n.weight.toPrecision(5))}</div>
+ <p class="narrow">${rule}</p>${heightKey(n)}<div class="pairs">${pair('Word counts',n.k+' X · '+n.v+' V')+pair('Binary length',n.bits+' bit'+(n.bits===1?'':'s'))+pair('Binary value',n.x.toString(2)+'<sub>2</sub>')+(model.diagonal?pair('Diagonal',diagonalLayout.name(n.v)+' · '+nf(n.idx+1)+' / '+nf(ACV.rows[n.v].length)):'')+(S.cumulative?pair('Block lengths',tuple(blockAddress(n,S.v)))+pair('First appears in',M(n.v)):pair('Run coordinates',tuple(n.h)))+pair('Balanced mod '+S.mod,(b>0n?'+':'')+String(b).replace('-','−'))+pair('Hurwitz weight',n.weight.toPrecision(5))}</div>
  <div class="sectionLabel">Legal word from 1</div><div class="word" aria-label="${n.word||'Root'}">${ops(n.word)}</div>
  <div class="path">${chain.map(a=>`<strong style="color:${colors[a.phase]}">${a.x}</strong>`).join('<span>→</span>')}</div>
  ${stack.length>1?`<div class="sectionLabel">${S.cumulative?'V chain':'Same site · trailing V steps'}</div><div class="siteStack">${stack.map(a=>`<button data-word="${a.word}" aria-pressed="${a===n}">${dot(a.phase)}${a.x}</button>`).join('<span class="small">→</span>')}</div>${!S.tree&&!S.cumulative&&n.v<S.v?`<p class="note">The full-budget label for this site is ${viewNode.x}.</p>`:''}`:''}
@@ -191,7 +242,10 @@ function panelPoly(){
  'The first site stops at 21. The other gives 13, 17, 11, 7 and 9. The two legs have lengths 1 and 4.',
  'Six columns have lengths 2, 3, 0, 0, 3 and 4. The launches at 69 and 45 are blocked. Select a crossed ring to see why.'
  ];
- const note=S.cumulative?
+ const note=model.diagonal?(S.binary?
+   'Each row contains numbers of one binary length. V raises the length by two bits. X can change it by one or leave it unchanged. The brighter band follows the selected endpoint.':
+   'Every V moves right. Every X moves up. The gold trace joins all words using the full V budget. A dashed section connects two runs on the same diagonal. Select a diagonal below the drawing to follow it with the arrows.'):
+   S.cumulative?
    (S.v===0?blocks[0]:'The gold segment joins 1, 5 and 3. Each V opens the next coordinate at 1. Each X adds one to it. Earlier words keep zero in every unused coordinate.'+(S.v>3?' Higher axes are projected into 3D. Emphasize a smaller polytope to inspect it in place.':'')):
    S.tree?'Every node is a distinct odd integer. Solid edges are X steps. Dashed edges spend one V. Zoom in to separate dense rows.':blocks[S.v]||'The prefix fixes the first '+(S.v-3)+' run lengths. This hull is computed from the occupied sites of the displayed section. Counts below the plot cover the whole budget.';
  $('side').innerHTML=(S.gap?gapPanel():inspector())+massPanel()+`<section class="panel"><h3>${S.tree?'Reading the tree':'Reading the geometry'}</h3><p>${note}</p><button class="linkButton" data-act="about">Open field guide ${ico('right')}</button></section>`;
@@ -199,11 +253,15 @@ function panelPoly(){
 function renderPoly(reset){
  updateModel();
  $('budgets').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.budget===S.v)));
- seg('tree',S.tree);seg('sites',!S.tree&&!S.cumulative);seg('cumulative',S.cumulative);layerPanel();$('mod').value=S.mod;
+ seg('tree',S.tree);seg('sites',!S.tree&&!S.cumulative);seg('cumulative',!!model.diagonal);seg('blocks',S.blocks);layerPanel();
+ $('axisRow').hidden=!model.diagonal;seg('axis',!S.binary);seg('binary',S.binary);
+ $('bridges').hidden=!model.diagonal||S.v<2;seg('bridges',S.bridges);
+ $('front').setAttribute('aria-label',model.diagonal?'Muhammad diagonals. Drag to pan, use the arrows to follow a diagonal and plus or minus to zoom.':'Polytope. Drag to orbit, use arrow keys to select nodes and plus or minus to zoom.');
+ $('mod').value=S.mod;
  for(const prop of ['labels','spin','hull','gaps'])seg(prop,S[prop]);
- $('spin').hidden=S.tree||S.v<3;$('hull').hidden=S.tree||S.v<2;$('gaps').hidden=S.tree||!model.hull.holes.length;
+ $('spin').hidden=model.diagonal||S.tree||S.v<3;$('hull').hidden=model.diagonal||S.tree||S.v<2;$('gaps').hidden=S.tree||!model.hull.holes.length;
  $('sliceBox').hidden=S.tree||S.cumulative||S.v<=3;$('slice').value=S.section;
- $('zoomers').hidden=false;txtSelection();panelPoly();poly.show(model,S,viewNode,reset);
+ $('zoomers').hidden=false;txtSelection();if(model.diagonal)diagonalText();panelPoly();poly.show(model,S,viewNode,reset);
 }
 
 
@@ -263,7 +321,7 @@ function drawActive(){
 function renderConic(){
  const {space,k,v,eps,B,mirror}=C, grid=C.mode==='grid';
  C.limit=Math.max(6,k,v);
- $('sliceBox').hidden=true;$('layerBox').hidden=true;$('zoomers').hidden=!space;$('conicOpts').hidden=space;
+ $('sliceBox').hidden=true;$('layerBox').hidden=true;$('axisRow').hidden=true;$('zoomers').hidden=!space;$('conicOpts').hidden=space;
  $('plot').toggleAttribute('hidden',space);$('cone').hidden=!space;
  $('cx').value=k;$('cv').value=v;seg('flat',!space);seg('space',space);seg('reflect',grid?mirror:C.reflectCut);$('region').hidden=!grid;seg('region',C.region);
  seg('grid',grid);seg('cut',!grid);
@@ -294,7 +352,7 @@ function render(reset=false){
 
 
 function openPoly(n){
- S.mode='poly';S.tree=false;S.cumulative=true;S.layer=null;S.v=Math.max(S.v,n.v);S.gap=null;S.selected=n;S.section=sectionFor(n);S.spin=false;
+ S.mode='poly';S.tree=false;S.cumulative=true;S.blocks=false;S.layer=null;S.v=Math.max(S.v,n.v);S.gap=null;S.selected=n;S.section=sectionFor(n);S.spin=false;
  render(true);if(S.v>4)poly.focus();$('side').scrollTop=0;window.scrollTo(0,0);
 }
 function changePage(d){
@@ -338,6 +396,7 @@ document.addEventListener('click',e=>{
     case 'mass':return guide(2);
     case 'prev':return stepNode(-1);
     case 'next':return stepNode(1);
+    case 'height':S.binary=true;S.spin=false;render(true);$('side').scrollTop=0;window.scrollTo(0,0);return;
     case 'focus':S.spin=false;render();poly.focus();return;
     case 'ungap':S.gap=null;return panelPoly();
     case 'intersect':{
@@ -354,10 +413,13 @@ document.addEventListener('click',e=>{
     case 'pivot':C.B=4;return pickCell(2,2,listByX.get('17'));
   }
  }
- if(['spin','hull','gaps','labels'].includes(id)){
+ if(id==='binary'||id==='axis'){
+   S.binary=id==='binary';S.spin=false;render(true);return;
+ }
+ if(['spin','hull','gaps','labels','bridges'].includes(id)){
    S[id]=!S[id];if(id==='gaps'&&!S.gaps)S.gap=null;return render();
  }
- if(id==='tree'||id==='sites'||id==='cumulative'){S.tree=id==='tree';S.cumulative=id==='cumulative';S.layer=null;S.section=sectionFor(S.selected);S.spin=false;S.gap=null;render(true);return}
+ if(['tree','sites','cumulative','blocks'].includes(id)){S.tree=id==='tree';S.blocks=id==='blocks';S.binary=false;S.cumulative=id==='cumulative'||S.blocks;S.layer=null;S.section=sectionFor(S.selected);S.spin=false;S.gap=null;render(true);return}
  if(id==='grid'||id==='cut'){C.mode=id;renderConic();$('side').scrollTop=0;return}
  if(id==='space'||id==='flat'){C.space=id==='space';return renderConic()}
  if(id==='region'){C.region=!C.region;return renderConic()}
@@ -401,19 +463,29 @@ function guide(i){
 
 const guidePages=[
  `<h3>One V opens one coordinate</h3>
- <p>Start at the odd integer 1. Delete the loop C(1) = 1. Read words from left to right. V always sends <i>x</i> to 4<i>x</i> + 1. Each X means the one horizontal move allowed by the current residue.</p>
+ <p>Start at the odd integer 1. Delete the loop C(1) = 1. Read words from left to right. V always sends <i>x</i> to 4<i>x</i> + 1. Each X means the one A or C move allowed by the current residue.</p>
  <table><thead><tr><th>Phase</th><th>Residue mod 3</th><th>Next X</th></tr></thead><tbody>
  <tr><td>${tag('A')}</td><td>−1</td><td>(2<i>x</i> − 1) / 3</td></tr>
  <tr><td>${tag('B')}</td><td>0</td><td>Blocked</td></tr>
  <tr><td>${tag('C')}</td><td>+1</td><td>(4<i>x</i> − 1) / 3</td></tr></tbody></table>
- <h3>Cumulative · keep every endpoint</h3>
+ <h3>Read the diagonals</h3>
+ <p>Each diagonal gathers every reduced word with exactly the same number of Vs. The largest diagonal index is the current V ceiling. Earlier diagonals stay in the picture.</p>
+ ${equation('D<sub>j</sub> = { w ∣ #V(w) = j }<br>M<sub>v</sub> = D₀ ⊔ D₁ ⊔ ··· ⊔ D<sub>v</sub>')}
+ <p><strong>V → X ↑</strong> draws a V step horizontally to a new column. Each consecutive A or C action then moves vertically upward in that column. The horizontal level of a word is its order after adding enough trailing Vs to reach the ceiling. Spacing leaves room for descendants. Only the direction of an edge encodes its letter.</p>
+ <p>Read the columns from left to right and each column from bottom to top. At two Vs the diagonal starts with 21, crosses to 13, then climbs through 17, 11, 7 and 9. The dashed link between 21 and 13 marks the change of column. It spends no letter. The solid links represent legal steps.</p>
+ <p>Select any diagonal below the plot. The arrows in the inspector now move between its members. Choose <strong>All</strong> to restore every diagonal at full brightness. The connecting line button toggles the dashed guides.</p>
+ <h3>Binary height</h3>
+ <p>The small chart in the inspector groups the endpoints by digit length, with the smallest values first. Dense rows show counts. Select the chart or <strong>Binary height</strong> to expand it and see the connections. Each band is one bit high. The selected band is shaded. For example, 17, 21 and 25 are all in the five-bit band. In the action view, mint rings mark other visible numbers of the same length. At small scales, zoom in for the individual labels and rings. A label of 5b means five binary digits.</p>
+ ${equation('ℓ(x) = ⌊log₂ x⌋ + 1<br>2<sup>ℓ − 1</sup> ≤ x &lt; 2<sup>ℓ</sup>')}
+ <p>V writes 01 on the right of the binary number and always adds two bits. That is why a V edge rises by two rows in this view. The same words, diagonals and selection pass between the two layouts. In the height view, horizontal spacing separates labels within each diagonal.</p>
+ <h3>3D blocks · keep every endpoint</h3>
  <p>Each V begins a block. Count that V and the consecutive X letters that follow it. The length of an active block is 1 + <i>h</i>, where <i>h</i> counts only X. A zero marks an unused block. The numbers in the inspector are in chronological order.</p>
  ${equation('M₀ ⊂ M₁ ⊂ M₂ ⊂ M₃ ⊂ ···')}
  <p>The coordinates of a shorter word keep their values at every larger budget. All the older endpoints lie on the face where the newest coordinate is zero. At budget 3 the first segment is visible in gold.</p>
  <table><thead><tr><th>Word</th><th>Endpoint</th><th>Block lengths</th></tr></thead><tbody>
  ${['','V','VA','VV','VAV','VVV','VAVV'].map(w=>{const n=ACV.get(w);return `<tr><td>${w||'Root'}</td><td>${dot(n.phase)} ${n.x}</td><td class="mono">${tuple(blockAddress(n,3))}</td></tr>`}).join('')}</tbody></table>
  <p>Dashed edges spend a V. Solid edges take an X. Select <strong>Emphasize</strong> to trace an embedded polytope. The later endpoints fade and the selected subpolytope comes into focus. <strong>All</strong> restores the full view.</p>
- <p>The first three block directions are perpendicular, with spacing adjusted for readability. From dimension 4 on, each further axis has a fixed 3D direction. The outlines show the silhouettes of the projected hulls. Rotating or zooming separates nearby labels. Intersections between projected lines have no arithmetic meaning.</p>
+ <p>In 3D blocks, the first three block directions are perpendicular, with spacing adjusted for readability. From dimension 4 on, each further axis has a fixed 3D direction. The outlines show the silhouettes of the projected hulls. Rotating or zooming separates nearby labels. Intersections between projected lines have no arithmetic meaning.</p>
  <h3>Sites · merge trailing Vs</h3>
  ${equation('V X<sup>h₁</sup> V X<sup>h₂</sup> ··· V X<sup>hᵥ</sup> &nbsp;↦&nbsp; (h₁, h₂, …, hᵥ)')}
  <p>Count consecutive X steps after each V, allowing zero. With <i>v</i> V steps, every site carries the endpoint at exactly that budget. Ending a word sooner and padding the unused coordinates with zeros gives the same site. The inspector retains every such label. For instance, 1, 5, 21 and 85 share the origin at budget 3.</p>

@@ -12,7 +12,7 @@ const ACV=(()=>{
     const c=(parent?.c??0)+(op==='C'?1:0);
     const k=a+c, idx=rows[v].length;
     const axis=op==='V'?parent.axis:v-1;
-    const node={x,word,h,v,k,a,c,phase:phases[Number(x%3n)],
+    const node={x,word,h,v,k,a,c,bits:x.toString(2).length,phase:phases[Number(x%3n)],
       weight:Math.pow(Number(3n*x+1n),-s),idx,stack:null,parent,treeParent,axis};
     node.stack=op==='V'?[...parent.stack,node]:[node];
     rows[v].push(node);

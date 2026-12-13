@@ -4,7 +4,7 @@ function makePoly(pick,tip,navigate){
  const el=id=>document.getElementById(id), back=el('back'), front=el('front'), gl=el('gl');
  const bg=back.getContext('2d'), fg=front.getContext('2d'), T=window.THREE;
  let renderer,scene,camera,mesh,mat,view, W=0,H=0,dpr=1, az,alt,mag,dx,dy,unit=1,base=1,focus=[0,0,0], pts=[],links=[],gaps=[],frame=0,last=0,over=null,pickables=[],active=true;
- let state={},model=null, selected=null,spin=false;
+ let diagFrame=null,state={},model=null, selected=null,spin=false;
  const clamp=(n,l,h)=>Math.max(l,Math.min(h,n));
  function init(){
    if(!T) return;
@@ -77,6 +77,10 @@ function makePoly(pick,tip,navigate){
  }
  function fit(){
    basis();
+   if(model.diagonal){
+     diagFrame=diagonalLayout.fit(model,W,H);
+     pts=diagFrame.out;focus=[0,0,0];base=1;return;
+   }
    if(model.cumulative){
      let x0=Infinity,x1=-Infinity,y0=Infinity,y1=-Infinity;
      for(const p of pts){
@@ -127,9 +131,9 @@ function makePoly(pick,tip,navigate){
    az=angle;alt=elev;
  }
  function reset(){
-   const flat=model.tree||model.v<3;
+   const flat=model.diagonal||model.tree||model.v<3;
    az=flat?0:-.705;alt=flat?0:.445;mag=1;dx=0;dy=0;
-   if(model.cumulative){
+   if(!model.diagonal&&model.cumulative){
      az=model.v===1?-Math.PI/2:model.v===2?0:nesting.yaw;
      alt=model.v===1?0:model.v===2?Math.PI/2:nesting.pitch;
    }
@@ -150,7 +154,8 @@ function makePoly(pick,tip,navigate){
    basis();unit=base*mag;
    const tree=model.tree,hull=model.hull,labels=state.labels;
    const cum=!!model.cumulative,layer=cum?state.layer:null;
-   const muted=n=>layer!=null&&n.v>layer;
+   const diag=!!model.diagonal;
+   const muted=n=>layer!=null&&(diag?n.v!==layer:n.v>layer);
    const priority=n=>cum&&(n.v<=1||n.v===layer)&&!muted(n);
    const emphasized=n=>n===selected||n===over?.node;
    const pts2=pts.map((p,i)=>({...project(p),node:model.nodes[i],i}));
@@ -165,7 +170,8 @@ function makePoly(pick,tip,navigate){
    const firstSpacing=cum&&model.v>0?Math.hypot(pts2[0].x-pts2[1].x,pts2[0].y-pts2[1].y):Infinity;
    const sel=selected, chain=new Set();
    let u=sel;while(u){chain.add(u);u=(tree||cum)?u.parent:u.treeParent}
-   if(cum&&state.hull)drawNestedShells(bg,pts2,model,layer,ln);
+   if(diag)diagonalLayout.diagram(bg,model,pts2,state,diagFrame,selected,W,H,mag,dx,dy,ln);
+   if(!diag&&cum&&state.hull)drawNestedShells(bg,pts2,model,layer,ln);
    if(!cum&&!tree&&state.hull){
     for(const face of hull.faces){
       const [a,b,c]=face.map(i=>pts2[i]);
@@ -175,7 +181,7 @@ function makePoly(pick,tip,navigate){
     for(const [a,b] of hull.edges)ln(bg,pts2[a],pts2[b],'rgba(147,204,218,.61)',1.3,[5,6]);
    }
    let deferred=[];
-   for(const [a,b,op] of links){
+   if(!diag)for(const [a,b,op] of links){
     const p=pts2[a],q=pts2[b];
     if(Math.max(p.x,q.x)<-1||Math.min(p.x,q.x)>W+1||Math.max(p.y,q.y)<-1||Math.min(p.y,q.y)>H+1)continue;
     if(chain.has(q.node)||priority(q.node)){deferred.push([p,q,op]);continue}
@@ -229,7 +235,18 @@ function makePoly(pick,tip,navigate){
    for(const o of visible){
      const n=o.node, activeNode=n===sel, hover=over?.node===n;
      o.r=activeNode?Math.max(5,r*1.09):r;
-     if(cum){
+     if(diag){
+       const g=diagFrame.cols[n.v],step=g.step*mag;
+       const next=pts2[o.i+1],prev=pts2[o.i-1];
+       let nearest=step;
+       for(const q of [prev,next])if(q&&q.node.v===n.v)nearest=Math.min(nearest,Math.hypot(q.x-o.x,q.y-o.y));
+       if(model.binary)nearest=Math.min(nearest,diagFrame.dy*mag);
+       o.r=model.v===0?Math.min(39,W/10):clamp(nearest*(model.binary?.41:.359),1.15,n.v<=1?21:18);
+       if(n.v<2&&model.v>0)o.r=Math.max(Math.min(8,step*.42),o.r);
+       if(muted(n)&&!activeNode&&!hover)o.r=Math.max(1,o.r*.76);
+       if(activeNode||hover)o.r=Math.max(o.r,4);
+       o.step=step;
+     }else if(cum){
        if(layer!==null&&n.v<=layer&&layer<=3)o.r=Math.max(o.r,Math.min(22,unit*.319));
        if(n.v<=1&&model.v>0){
          const railRadius=clamp(unit*.445,9.5,model.v<2?27:16);
@@ -256,7 +273,8 @@ function makePoly(pick,tip,navigate){
       try{renderer.render(scene,camera)}catch(e){renderer=null;gl.hidden=true;request();return}
    }
    const stamps=[];
-   if(labels){
+   if(labels&&diag)paintWordLabels(fg,visible,model,sel,over,muted,W,H);
+   if(labels&&!diag){
      for(const o of [...visible].reverse()){
        const n=o.node, value=n.x.toString(), hot=n===sel||over?.node===n||cum&&n.v<=1;
        if(muted(n)&&!hot)continue;
@@ -273,7 +291,9 @@ function makePoly(pick,tip,navigate){
      }
    }
    for(const o of visible){
-    if(cum&&o.node.v<=1&&!muted(o.node))circ(fg,o,o.r+(o.r<8?.65:2),null,'#f3c883da',o.r<8?1:1.45);
+    if(diag&&o.r>=5&&(!muted(o.node)||o.node===sel)&&o.node.v===(layer??model.v))circ(fg,o,o.r+1.5,null,diagonalLayout.tint(o.node.v,model),1.2);
+    if(!diag&&cum&&o.node.v<=1&&!muted(o.node))circ(fg,o,o.r+(o.r<8?.65:2),null,'#f3c883da',o.r<8?1:1.45);
+    if(diag&&!model.binary&&o.node!==sel&&o.node.bits===sel.bits&&!muted(o.node)&&o.r>=5) circ(fg,o,o.r+3.1,null,"#81dfd2bd",1.3);
     if(o.node===sel){circ(fg,o,o.r+4.2,null,'#edfaf6',1.6);circ(fg,o,o.r+7.5,null,'#8fe9db55',1)}
     else if(over?.node===o.node)circ(fg,o,o.r+3.1,null,'#f3fcffdd',1.2);
    }
@@ -288,7 +308,7 @@ function makePoly(pick,tip,navigate){
  }
  const pointers=new Map();
  function zoom(q,x=W/2,y=H/2){
-   const prev=mag;mag=clamp(mag*q,.22,model?.tree?Math.max(10,38/base):model.cumulative?Math.max(10,135/base):8);
+   const prev=mag;mag=clamp(mag*q,.22,model?.diagonal?Math.max(40,42/Math.min(diagFrame.dy,diagFrame.cols[model.v].step)):model?.tree?Math.max(10,38/base):model.cumulative?Math.max(10,135/base):8);
    dx=(dx+W/2-x)*mag/prev+x-W/2;dy=(dy+H/2-y)*mag/prev+y-H/2;request();
  }
  function clear(){over=null;tip();request()}
@@ -296,7 +316,7 @@ function makePoly(pick,tip,navigate){
  front.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-clamp(e.deltaY*(e.deltaMode===1?16:1),-180,180)*.0024),...pixel(e));clear()},{passive:false});
  front.onpointerdown=e=>{
    front.setPointerCapture(e.pointerId);const [x,y]=pixel(e);
-   pointers.set(e.pointerId,{x,y,x0:x,y0:y,drag:false,pan:e.shiftKey||e.button===1||model.tree||model.v<3});
+   pointers.set(e.pointerId,{x,y,x0:x,y0:y,drag:false,pan:e.shiftKey||e.button===1||model.diagonal||model.tree||model.v<3});
    if(pointers.size>1)for(const p of pointers.values())p.drag=true;
    clear();
  };
@@ -329,12 +349,12 @@ function makePoly(pick,tip,navigate){
   else if(e.key==='Home'||e.key==='0')reset();else zoom(e.key==='-'?.8:1.25);
  };
  return {show(m,s,sel,refit=false){
-   active=true;selected=sel;state=s;spin=!!(s.spin&&!m.tree&&m.v>=3);
+   active=true;selected=sel;state=s;spin=!!(s.spin&&!m.diagonal&&!m.tree&&m.v>=3);
    if(m!==model||refit){layout(m);over=null;reset()}request()
  },pause(){active=false;spin=false;over=null;tip()},zoom,reset,resize:request,
- focus(){const i=model.nodes.indexOf(selected);if(i<0)return;basis();mag=Math.max(1,Math.min((model.cumulative?94:38)/base,model.tree?50000:model.cumulative?16:7));const [x,y]=coord(pts[i]);dx=-x*base*mag;dy=y*base*mag;request()},
+ focus(){const i=model.nodes.indexOf(selected);if(i<0)return;basis();mag=model.diagonal?Math.max(1.2,38/Math.min(diagFrame.dy,diagFrame.cols[selected.v].step)):Math.max(1,Math.min((model.cumulative?94:38)/base,model.tree?50000:model.cumulative?16:7));const [x,y]=coord(pts[i]);dx=-x*base*mag;dy=y*base*mag;request()},
  frameLayer(t){
-   if(!model.cumulative||t===null)return;
+   if(!model.cumulative||model.diagonal||t===null)return;
    basis();
    let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;
    for(let i=0;i<model.layers[t];i++){
