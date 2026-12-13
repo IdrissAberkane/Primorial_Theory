@@ -48,6 +48,20 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 
 **Arithmodynamics** studies these entropies, constrained transformations and expenditure. A permutation, a coordinate average and a refinement of an observation are three different operations. Specify the measure before and after each operation. In particular, entropy and normalized Haarness have different denominators under refinement. See [GEN#P06][], [ARC#s03][], [ARC#s09][] and [ARC#s10][].
 
+### Protection and physical mass in [Chapter 15](../Chapters/CH15.md)
+
+| Notation | Convention |
+|---|---|
+| $c,M_c(x),T$ | Probability reference, largest mass in its proportions, and total mass. Compare $M_c(x)/T$ only after specifying the denominator. $v^s$ prices a terminal event at stage $s$ in (3). |
+| $K_r,\nu_r,\mu_r$ in §B | Inverse X transition on ternary residues at precision $r$, stationary law observed at X epochs, and ordinary stationary law. $x=2u-1$ is the odd coordinate. The binary carrier is initially independent Haar. |
+| $J_w,t$ in §C | $3^{k_w}2^{-e_w}$ for a legal suffix, and the exponent applied to this weight. The physical comparison uses $Z(x)=3x+1$. The Jacobian preparation uses $t=1$. |
+| $M,Q$ in §D | Number of equiprobable digit histories and ambient modulus. A fresh digit is independent of the current phase unless a conditional entropy deficit is specified. |
+| $\mathcal P_K(H),N_K(H),M_K(H),\ell$ in §E | Reduced reached section through X ceiling $K$ with final $u\le2^H$, endpoint count, occupied V-ray count and terminal V length. Its counting law gives one vote per distinct endpoint. |
+| $H,q$ in §F | Lower edge in $Z$ of a physical band and the packet modulus $3^r$. The guaranteed relative reserve applies to the selected descendants. |
+| $\mathcal R_k,\mathscr D_k,U_k$ in §§G–H | Positive odds reached from 1 through X ceiling $k$ with no height or V limit, their complement among positive odds, and the complement’s physical mass at $s=9/8$. In §G, $\mu_k$ and $\nu_k$ describe missing points and missing births. |
+| $d,S,R_n$ in §H | Odd inputs before first hit of 1, the one-bit iteration in (57), and the maximum reciprocal slope of a parity prefix. The local $S$ differs from the SG letter. For reached odd $x>1$ one has $\kappa(x)=d(x)-1$. |
+| $H,p^*,W,p$ in §H | Full positive odd mass and its colour law, then retained mass and its colour law. Use A, B, C order with residues $2,0,1$ modulo three. Weight both laws by $(3x+1)^{-9/8}$. |
+
 ### Vorticity and currents in [Chapter 14](../Chapters/CH14.md)
 
 | Notation | Convention |

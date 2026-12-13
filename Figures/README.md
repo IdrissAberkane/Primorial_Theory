@@ -321,3 +321,26 @@ The sixteen plates in [Chapter 14](../Chapters/CH14.md) share the [layout](../To
 | [14.14](Original/CH14-14.svg) | [Rails](../Tools/ch14_rails.py) | Tail damping varies with the lifted root |
 | [14.15](Original/CH14-15.svg) | [Window](../Tools/ch14_window.py) | Two cuts of the same eight odd integers |
 | [14.16](Original/CH14-16.svg) | [Window](../Tools/ch14_window.py) | How high do three parent steps go? |
+
+## Chapter 15 · Irreversibility and hereditary mixingness
+
+The [chapter](../Chapters/CH15.md) uses sixteen plates drawn with a [shared SVG module](../Tools/ch15_plate.py). Each generator checks the stored pair against its mathematical construction.
+
+| Figure | Generator | Title |
+|---|---|---|
+| [15.1](Original/CH15-01.svg) | [Safety](../Tools/ch15_safety.py) | Can the top output exceed the limit? |
+| [15.2](Original/CH15-02.svg) | [Safety](../Tools/ch15_safety.py) | How much imbalance can still appear? |
+| [15.3](Original/CH15-03.svg) | [Inverse](../Tools/ch15_inverse.py) | What survives three inverse X moves? |
+| [15.4](Original/CH15-04.svg) | [Inverse](../Tools/ch15_inverse.py) | Erasing the start leaves a biased equilibrium |
+| [15.5](Original/CH15-05.svg) | [Forward](../Tools/ch15_forward.py) | Nine timings supply both coordinates |
+| [15.6](Original/CH15-06.svg) | [Forward](../Tools/ch15_forward.py) | How accurately must the word price fit? |
+| [15.7](Original/CH15-07.svg) | [Spectrum](../Tools/ch15_spectrum.py) | Nine histories, two prime projections |
+| [15.8](Original/CH15-08.svg) | [Spectrum](../Tools/ch15_spectrum.py) | The effect of overlap and digit bias |
+| [15.9](Original/CH15-09.svg) | [Binary](../Tools/ch15_binary.py) | How long is the final run of V moves? |
+| [15.10](Original/CH15-10.svg) | [Binary](../Tools/ch15_binary.py) | Reading four bits and one trit together |
+| [15.11](Original/CH15-11.svg) | [Packets](../Tools/ch15_packets.py) | Three triples, nine distinct phases |
+| [15.12](Original/CH15-12.svg) | [Packets](../Tools/ch15_packets.py) | A complete packet after one A step |
+| [15.13](Original/CH15-13.svg) | [Renewal](../Tools/ch15_renewal.py) | How the terminal wait changes a trit |
+| [15.14](Original/CH15-14.svg) | [Renewal](../Tools/ch15_renewal.py) | Ten renewals bring the bound below one |
+| [15.15](Original/CH15-15.svg) | [Shield](../Tools/ch15_shield.py) | The strongest barrier occurs at step 22 |
+| [15.16](Original/CH15-16.svg) | [Shield](../Tools/ch15_shield.py) | All six colour bounds clear the threshold |

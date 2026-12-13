@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt15-1-title pt15-1-desc">
+<title id="pt15-1-title">Can the top output exceed the limit?</title>
+<desc id="pt15-1-desc">The first input can send two units or one to the top and one to the bottom per unit of mass. The second input sends one to the bottom. The upper and lower scores are two fifths and minus three fifths. The maximizing input sends six to the top and five to the bottom.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 15      ·      FIG. 15.1</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Can the top output exceed the limit?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The target share is 1/2 and the tolerance is 1/10. The upper limit is therefore 3/5.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="169" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.1">MASS FLOWS RIGHT</text>
+<text x="589" y="169" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="1.1">SCORES RETURN LEFT</text>
+<line x1="613" y1="154" x2="613" y2="473" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="40" y="195" width="166" height="88" rx="9" fill="#DBF0E9"/>
+<text x="123" y="226" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">x  in  [1, 3]</text>
+<text x="123" y="260" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1/5</text>
+<rect x="40" y="356" width="166" height="88" rx="9" fill="#FCE5D5"/>
+<text x="123" y="387" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">y  in  [2, 4]</text>
+<text x="123" y="421" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−3/5</text>
+<rect x="425" y="195" width="164" height="88" rx="9" fill="#DBF0E9"/>
+<text x="507" y="226" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Top</text>
+<text x="507" y="260" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+2/5</text>
+<rect x="425" y="356" width="164" height="88" rx="9" fill="#FCE5D5"/>
+<text x="507" y="387" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Bottom</text>
+<text x="507" y="421" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−3/5</text>
+<line x1="206" y1="239" x2="421" y2="239" stroke="#006E66" stroke-width="3"/>
+<line x1="421" y1="239" x2="411.0" y2="244.0" stroke="#006E66" stroke-width="3"/>
+<line x1="421" y1="239" x2="411.0" y2="234.0" stroke="#006E66" stroke-width="3"/>
+<rect x="293.5" y="225.0" width="40" height="28" rx="4" fill="#FCFCF8"/>
+<text x="313.5" y="245.0" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">× 2</text>
+<line x1="206" y1="262" x2="421" y2="376" stroke="#215EA6" stroke-width="3"/>
+<line x1="421" y1="376" x2="409.82285112096037" y2="375.7328990157582" stroke="#215EA6" stroke-width="3"/>
+<line x1="421" y1="376" x2="414.5073914599696" y2="366.8980203062232" stroke="#215EA6" stroke-width="3"/>
+<rect x="293.5" y="305.0" width="40" height="28" rx="4" fill="#FCFCF8"/>
+<text x="313.5" y="325.0" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">× 1</text>
+<line x1="206" y1="400" x2="421" y2="400" stroke="#215EA6" stroke-width="3"/>
+<line x1="421" y1="400" x2="411.0" y2="405.0" stroke="#215EA6" stroke-width="3"/>
+<line x1="421" y1="400" x2="411.0" y2="395.0" stroke="#215EA6" stroke-width="3"/>
+<rect x="293.5" y="386.0" width="40" height="28" rx="4" fill="#FCFCF8"/>
+<text x="313.5" y="406.0" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">× 1</text>
+<text x="315" y="472" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Selected multipliers on the three outgoing paths</text>
+<text x="640" y="169" font-size="14" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="1.1">BACKWARD TEST</text>
+<text x="640" y="206" font-size="19" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Two choices for x</text>
+<text x="640" y="237" font-size="18" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">(2, 1)</text>
+<text x="710" y="237" font-size="18" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">2 × 2/5 − 3/5 = +1/5</text>
+<text x="640" y="267" font-size="18" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">(1, 1)</text>
+<text x="710" y="267" font-size="18" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">1 × 2/5 − 3/5 = −1/5</text>
+<line x1="640" y1="288" x2="960" y2="288" stroke="#CCD9DB" stroke-width="1"/>
+<text x="640" y="320" font-size="19" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Use x = 3 and y = 2</text>
+<text x="640" y="351" font-size="18" fill="#6B4E9B" font-weight="600" text-anchor="start" letter-spacing="0">3 × 1/5 − 2 × 3/5 = −3/5</text>
+<rect x="640" y="375" width="320" height="77" rx="8" fill="#E1ECFB"/>
+<text x="800" y="404" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Output masses  (6, 5)</text>
+<text x="800" y="435" font-size="24" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">6/11  &lt;  3/5</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Even the largest signed excess is negative. Every admissible input keeps the top share below 3/5.</text>
+</g>
+</svg>

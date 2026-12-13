@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt15-6-title pt15-6-desc">
+<title id="pt15-6-title">How accurately must the word price fit?</title>
+<desc id="pt15-6-desc">For an uncorrected exponent the distance approaches one. On the critical scale the distance approaches 0.383. Under compensation the ideal model is exactly Haar.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 15      ·      FIG. 15.6</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How accurately must the word price fit?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Joint distance from Haar for the binary model in (19), with one residual trit and s = 9/8.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<circle cx="85" cy="166" r="5" fill="#A74024"/>
+<text x="99" y="171" font-size="17" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">Raw  ·  t = 9/8</text>
+<circle cx="340" cy="166" r="5" fill="#215EA6"/>
+<text x="354" y="171" font-size="17" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">Critical  ·  t = 1 + 2/(√m log 3)</text>
+<circle cx="723" cy="166" r="5" fill="#006E66"/>
+<text x="737" y="171" font-size="17" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">Corrected  ·  t = 1</text>
+<line x1="95" y1="420" x2="896" y2="420" stroke="#CCD9DB" stroke-width="1"/>
+<text x="79" y="425" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0</text>
+<line x1="95" y1="368" x2="896" y2="368" stroke="#CCD9DB" stroke-width="1"/>
+<text x="79" y="373" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.25</text>
+<line x1="95" y1="316" x2="896" y2="316" stroke="#CCD9DB" stroke-width="1"/>
+<text x="79" y="321" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.5</text>
+<line x1="95" y1="264" x2="896" y2="264" stroke="#CCD9DB" stroke-width="1"/>
+<text x="79" y="269" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.75</text>
+<line x1="95" y1="212" x2="896" y2="212" stroke="#CCD9DB" stroke-width="1"/>
+<text x="79" y="217" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1</text>
+<text x="95" y="449" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">16</text>
+<text x="195" y="449" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">32</text>
+<text x="295" y="449" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">64</text>
+<text x="395" y="449" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">128</text>
+<text x="495" y="449" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">256</text>
+<text x="595" y="449" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">512</text>
+<text x="695" y="449" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1024</text>
+<text x="795" y="449" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2048</text>
+<text x="895" y="449" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4096</text>
+<text x="494" y="480" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Carrier precision m in bits</text>
+<circle cx="95" cy="397.0103" r="4.6" fill="#A74024"/>
+<line x1="95" y1="397.0103" x2="195" y2="387.6975" stroke="#A74024" stroke-width="2.7"/>
+<circle cx="195" cy="387.6975" r="4.6" fill="#A74024"/>
+<line x1="195" y1="387.6975" x2="295" y2="375.0291" stroke="#A74024" stroke-width="2.7"/>
+<circle cx="295" cy="375.0291" r="4.6" fill="#A74024"/>
+<line x1="295" y1="375.0291" x2="395" y2="357.109" stroke="#A74024" stroke-width="2.7"/>
+<circle cx="395" cy="357.109" r="4.6" fill="#A74024"/>
+<line x1="395" y1="357.109" x2="495" y2="333.1899" stroke="#A74024" stroke-width="2.7"/>
+<circle cx="495" cy="333.1899" r="4.6" fill="#A74024"/>
+<line x1="495" y1="333.1899" x2="595" y2="302.9882" stroke="#A74024" stroke-width="2.7"/>
+<circle cx="595" cy="302.9882" r="4.6" fill="#A74024"/>
+<line x1="595" y1="302.9882" x2="695" y2="268.6028" stroke="#A74024" stroke-width="2.7"/>
+<circle cx="695" cy="268.6028" r="4.6" fill="#A74024"/>
+<line x1="695" y1="268.6028" x2="795" y2="237.0666" stroke="#A74024" stroke-width="2.7"/>
+<circle cx="795" cy="237.0666" r="4.6" fill="#A74024"/>
+<line x1="795" y1="237.0666" x2="895" y2="217.8459" stroke="#A74024" stroke-width="2.7"/>
+<circle cx="895" cy="217.8459" r="4.6" fill="#A74024"/>
+<text x="908" y="222.8459" font-size="15" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">0.972</text>
+<circle cx="95" cy="341.7148" r="4.6" fill="#215EA6"/>
+<line x1="95" y1="341.7148" x2="195" y2="340.0506" stroke="#215EA6" stroke-width="2.7"/>
+<circle cx="195" cy="340.0506" r="4.6" fill="#215EA6"/>
+<line x1="195" y1="340.0506" x2="295" y2="340.6494" stroke="#215EA6" stroke-width="2.7"/>
+<circle cx="295" cy="340.6494" r="4.6" fill="#215EA6"/>
+<line x1="295" y1="340.6494" x2="395" y2="340.3848" stroke="#215EA6" stroke-width="2.7"/>
+<circle cx="395" cy="340.3848" r="4.6" fill="#215EA6"/>
+<line x1="395" y1="340.3848" x2="495" y2="340.4205" stroke="#215EA6" stroke-width="2.7"/>
+<circle cx="495" cy="340.4205" r="4.6" fill="#215EA6"/>
+<line x1="495" y1="340.4205" x2="595" y2="340.3359" stroke="#215EA6" stroke-width="2.7"/>
+<circle cx="595" cy="340.3359" r="4.6" fill="#215EA6"/>
+<line x1="595" y1="340.3359" x2="695" y2="340.3681" stroke="#215EA6" stroke-width="2.7"/>
+<circle cx="695" cy="340.3681" r="4.6" fill="#215EA6"/>
+<line x1="695" y1="340.3681" x2="795" y2="340.3484" stroke="#215EA6" stroke-width="2.7"/>
+<circle cx="795" cy="340.3484" r="4.6" fill="#215EA6"/>
+<line x1="795" y1="340.3484" x2="895" y2="340.3557" stroke="#215EA6" stroke-width="2.7"/>
+<circle cx="895" cy="340.3557" r="4.6" fill="#215EA6"/>
+<text x="908" y="345.3557" font-size="15" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">0.383</text>
+<circle cx="95" cy="420.0" r="4.6" fill="#006E66"/>
+<line x1="95" y1="420.0" x2="195" y2="420.0" stroke="#006E66" stroke-width="2.7"/>
+<circle cx="195" cy="420.0" r="4.6" fill="#006E66"/>
+<line x1="195" y1="420.0" x2="295" y2="420.0" stroke="#006E66" stroke-width="2.7"/>
+<circle cx="295" cy="420.0" r="4.6" fill="#006E66"/>
+<line x1="295" y1="420.0" x2="395" y2="420.0" stroke="#006E66" stroke-width="2.7"/>
+<circle cx="395" cy="420.0" r="4.6" fill="#006E66"/>
+<line x1="395" y1="420.0" x2="495" y2="420.0" stroke="#006E66" stroke-width="2.7"/>
+<circle cx="495" cy="420.0" r="4.6" fill="#006E66"/>
+<line x1="495" y1="420.0" x2="595" y2="420.0" stroke="#006E66" stroke-width="2.7"/>
+<circle cx="595" cy="420.0" r="4.6" fill="#006E66"/>
+<line x1="595" y1="420.0" x2="695" y2="420.0" stroke="#006E66" stroke-width="2.7"/>
+<circle cx="695" cy="420.0" r="4.6" fill="#006E66"/>
+<line x1="695" y1="420.0" x2="795" y2="420.0" stroke="#006E66" stroke-width="2.7"/>
+<circle cx="795" cy="420.0" r="4.6" fill="#006E66"/>
+<line x1="795" y1="420.0" x2="895" y2="420.0" stroke="#006E66" stroke-width="2.7"/>
+<circle cx="895" cy="420.0" r="4.6" fill="#006E66"/>
+<text x="908" y="425.0" font-size="15" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">0.000</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At each plotted precision the actual physical packet differs from the model by less than 0.002 in TV.</text>
+</g>
+</svg>

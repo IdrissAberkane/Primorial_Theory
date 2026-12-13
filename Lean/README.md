@@ -322,3 +322,20 @@ The [integer pressure computation](../Certificates/ch11_pressure.py) checks (60)
 | [WindowCurrent](Checked/WindowCurrent.lean) | 14 | Entrance counts, level cuts, parent steps and exponent comparisons. | [Report](WindowCurrent.md) |
 
 [Session 015](../Sessions/015.md) records the exact finite computations. The general Fourier and probability arguments, flow optimization, integral representation and asymptotic statements rely on the written proofs. Formal coverage remains partial.
+
+## Chapter 15 · 13 December 2026
+
+[Irreversibility and hereditary mixingness](../Chapters/CH15.md) includes one excerpt per result. The eight checked units contain 144 theorems under Lean 4.36.0 with Std.
+
+| Unit | Theorems | Checked components | Record |
+|---|---:|---|---|
+| [ProtectedMixing](Checked/ProtectedMixing.lean) | 15 | Balanced reserves, backward choices, interval support and mass caps. | [Report](ProtectedMixing.md) |
+| [InverseMemory](Checked/InverseMemory.lean) | 19 | Inverse bit costs, affine differences, rank and overlap algebra. | [Report](InverseMemory.md) |
+| [ForwardSurvival](Checked/ForwardSurvival.lean) | 19 | Seed arithmetic, prefix exponents, weight and contrast comparisons. | [Report](ForwardSurvival.md) |
+| [SpectralSurvival](Checked/SpectralSurvival.lean) | 20 | Energy identities, balanced counts, intersections and entropy budgets. | [Report](SpectralSurvival.md) |
+| [BinaryPolarization](Checked/BinaryPolarization.lean) | 18 | Height inequalities, rail counts, inverse cuts and overlap calculations. | [Report](BinaryPolarization.md) |
+| [PhasePackets](Checked/PhasePackets.lean) | 20 | Lift spacing, exchange constants, rotation estimates and mass comparisons. | [Report](PhasePackets.md) |
+| [RenewalProtection](Checked/RenewalProtection.lean) | 18 | Parent check through 2,047, conditional choices, telescoping and exception budgets. | [Report](RenewalProtection.md) |
+| [PhysicalShield](Checked/PhysicalShield.lean) | 15 | Parity records, peak budget, overflow bound and signed comparisons. | [Report](PhysicalShield.md) |
+
+[Session 016](../Sessions/016.md) identifies the separate finite checks. The analytic proofs, optimization over arbitrary spaces, exhaustive induction below $2^{31}$ and interval summations are outside these Lean statements. The [first-hit certificate](../Certificates/ch15_shield.py) uses NumPy when available. It also has a slower standard-library path. Formal coverage remains partial.

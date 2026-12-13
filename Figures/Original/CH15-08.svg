@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt15-8-title pt15-8-desc">
+<title id="pt15-8-title">The effect of overlap and digit bias</title>
+<desc id="pt15-8-desc">For consecutive shifts the six nonzero differences occur two, one, zero, zero, one and two times. With square shifts each occurs once. The tilted distribution from two ternary digits moves mass into residues zero and one.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 15      ·      FIG. 15.8</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The effect of overlap and digit bias</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The same seven phases allow two different tests. The left varies the shifts. The right varies the weights.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="489" y1="155" x2="489" y2="478" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="170" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">01    DIFFERENCES OF SHIFTS</text>
+<text x="518" y="170" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">02    WEIGHT OF THE NINE HISTORIES</text>
+<text x="40" y="206" font-size="17" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Difference modulo 7</text>
+<text x="82" y="239" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="147" y="239" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="212" y="239" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="277" y="239" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="342" y="239" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<text x="407" y="239" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="53" y="250" width="58" height="43" rx="6" fill="#215EA6"/>
+<text x="82" y="279" font-size="19" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="118" y="250" width="58" height="43" rx="6" fill="#E1ECFB"/>
+<text x="147" y="279" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="183" y="250" width="58" height="43" rx="6" fill="#E1ECFB"/>
+<text x="212" y="279" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="248" y="250" width="58" height="43" rx="6" fill="#E1ECFB"/>
+<text x="277" y="279" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="313" y="250" width="58" height="43" rx="6" fill="#E1ECFB"/>
+<text x="342" y="279" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="378" y="250" width="58" height="43" rx="6" fill="#215EA6"/>
+<text x="407" y="279" font-size="19" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="245" y="317" font-size="17" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">Shifts   0, 1, 2</text>
+<rect x="53" y="339" width="58" height="43" rx="6" fill="#DBF0E9"/>
+<text x="82" y="368" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="118" y="339" width="58" height="43" rx="6" fill="#DBF0E9"/>
+<text x="147" y="368" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="183" y="339" width="58" height="43" rx="6" fill="#DBF0E9"/>
+<text x="212" y="368" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="248" y="339" width="58" height="43" rx="6" fill="#DBF0E9"/>
+<text x="277" y="368" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="313" y="339" width="58" height="43" rx="6" fill="#DBF0E9"/>
+<text x="342" y="368" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="378" y="339" width="58" height="43" rx="6" fill="#DBF0E9"/>
+<text x="407" y="368" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="245" y="406" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">Shifts   1, 2, 4</text>
+<text x="248" y="462" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">The squares give equal overlaps.</text>
+<text x="518" y="207" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Mass in units of 1/180</text>
+<rect x="768" y="194" width="13" height="13" rx="2" fill="#215EA6"/>
+<text x="787" y="206" font-size="16" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">Fresh</text>
+<rect x="866" y="194" width="13" height="13" rx="2" fill="#A74024"/>
+<text x="885" y="206" font-size="16" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">Tilted</text>
+<line x1="552" y1="406" x2="955" y2="406" stroke="#CCD9DB" stroke-width="1"/>
+<text x="543" y="412" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0</text>
+<line x1="552" y1="346" x2="955" y2="346" stroke="#CCD9DB" stroke-width="1"/>
+<text x="543" y="352" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">20</text>
+<line x1="552" y1="286" x2="955" y2="286" stroke="#CCD9DB" stroke-width="1"/>
+<text x="543" y="292" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">40</text>
+<rect x="561" y="286" width="18" height="120" rx="2" fill="#215EA6"/>
+<text x="570" y="279" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">40</text>
+<rect x="618" y="286" width="18" height="120" rx="2" fill="#215EA6"/>
+<text x="627" y="279" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">40</text>
+<rect x="675" y="346" width="18" height="60" rx="2" fill="#215EA6"/>
+<text x="684" y="339" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">20</text>
+<rect x="732" y="346" width="18" height="60" rx="2" fill="#215EA6"/>
+<text x="741" y="339" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">20</text>
+<rect x="789" y="346" width="18" height="60" rx="2" fill="#215EA6"/>
+<text x="798" y="339" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">20</text>
+<rect x="846" y="346" width="18" height="60" rx="2" fill="#215EA6"/>
+<text x="855" y="339" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">20</text>
+<rect x="903" y="346" width="18" height="60" rx="2" fill="#215EA6"/>
+<text x="912" y="339" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">20</text>
+<rect x="583" y="256" width="18" height="150" rx="2" fill="#A74024"/>
+<text x="592" y="249" font-size="14" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">50</text>
+<text x="581" y="428" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="640" y="256" width="18" height="150" rx="2" fill="#A74024"/>
+<text x="649" y="249" font-size="14" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">50</text>
+<text x="638" y="428" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="697" y="358" width="18" height="48" rx="2" fill="#A74024"/>
+<text x="706" y="351" font-size="14" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">16</text>
+<text x="695" y="428" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="754" y="358" width="18" height="48" rx="2" fill="#A74024"/>
+<text x="763" y="351" font-size="14" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">16</text>
+<text x="752" y="428" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="811" y="358" width="18" height="48" rx="2" fill="#A74024"/>
+<text x="820" y="351" font-size="14" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">16</text>
+<text x="809" y="428" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="868" y="358" width="18" height="48" rx="2" fill="#A74024"/>
+<text x="877" y="351" font-size="14" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">16</text>
+<text x="866" y="428" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="925" y="358" width="18" height="48" rx="2" fill="#A74024"/>
+<text x="934" y="351" font-size="14" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">16</text>
+<text x="923" y="428" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<text x="752" y="462" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Residues 0 and 1 gain a total of 1/9.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">On the right the total variation from Haar rises from 10/63 to 17/63.</text>
+</g>
+</svg>

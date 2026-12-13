@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt15-4-title pt15-4-desc">
+<title id="pt15-4-title">Erasing the start leaves a biased equilibrium</title>
+<desc id="pt15-4-desc">Exact stationary distributions for the first seven trits show increasing mean squares. At seven trits the X observations give 4.466 and ordinary steps give 2.959.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 15      ·      FIG. 15.4</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Erasing the start leaves a biased equilibrium</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each bar shows the mean squared ternary density relative to Haar. Uniform mass has value one.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="64" y="159" width="15" height="15" rx="2" fill="#006E66"/>
+<text x="90" y="172" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">X observations</text>
+<rect x="292" y="159" width="15" height="15" rx="2" fill="#215EA6"/>
+<text x="318" y="172" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Every inverse letter</text>
+<line x1="715" y1="166" x2="745" y2="166" stroke="#A74024" stroke-width="2.4" stroke-dasharray="6 4"/>
+<text x="756" y="172" font-size="17" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">Haar reference</text>
+<line x1="62" y1="428" x2="955" y2="428" stroke="#516779" stroke-width="1"/>
+<text x="48" y="433" font-size="14" fill="#516779" font-weight="400" text-anchor="end" letter-spacing="0">0</text>
+<line x1="62" y1="383" x2="955" y2="383" stroke="#CCD9DB" stroke-width="1"/>
+<text x="48" y="388" font-size="14" fill="#516779" font-weight="400" text-anchor="end" letter-spacing="0">1</text>
+<line x1="62" y1="338" x2="955" y2="338" stroke="#CCD9DB" stroke-width="1"/>
+<text x="48" y="343" font-size="14" fill="#516779" font-weight="400" text-anchor="end" letter-spacing="0">2</text>
+<line x1="62" y1="293" x2="955" y2="293" stroke="#CCD9DB" stroke-width="1"/>
+<text x="48" y="298" font-size="14" fill="#516779" font-weight="400" text-anchor="end" letter-spacing="0">3</text>
+<line x1="62" y1="248" x2="955" y2="248" stroke="#CCD9DB" stroke-width="1"/>
+<text x="48" y="253" font-size="14" fill="#516779" font-weight="400" text-anchor="end" letter-spacing="0">4</text>
+<line x1="62" y1="203" x2="955" y2="203" stroke="#CCD9DB" stroke-width="1"/>
+<text x="48" y="208" font-size="14" fill="#516779" font-weight="400" text-anchor="end" letter-spacing="0">5</text>
+<rect x="70" y="383.0" width="38" height="45.0" rx="3" fill="#006E66"/>
+<text x="89" y="375.0" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1.00</text>
+<rect x="118" y="383.0" width="38" height="45.0" rx="3" fill="#215EA6"/>
+<text x="137" y="375.0" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1.00</text>
+<text x="113" y="453" font-size="16" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="182" y="353.0" width="38" height="75.0" rx="3" fill="#006E66"/>
+<text x="201" y="345.0" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1.67</text>
+<rect x="230" y="370.14300000000003" width="38" height="57.857" rx="3" fill="#215EA6"/>
+<text x="249" y="362.14300000000003" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1.29</text>
+<text x="225" y="453" font-size="16" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="294" y="331.571" width="38" height="96.429" rx="3" fill="#006E66"/>
+<text x="313" y="323.571" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2.14</text>
+<rect x="342" y="357.68" width="38" height="70.32" rx="3" fill="#215EA6"/>
+<text x="361" y="349.68" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1.56</text>
+<text x="337" y="453" font-size="16" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="406" y="310.801" width="38" height="117.199" rx="3" fill="#006E66"/>
+<text x="425" y="302.801" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2.60</text>
+<rect x="454" y="345.147" width="38" height="82.853" rx="3" fill="#215EA6"/>
+<text x="473" y="337.147" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1.84</text>
+<text x="449" y="453" font-size="16" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="518" y="289.911" width="38" height="138.089" rx="3" fill="#006E66"/>
+<text x="537" y="281.911" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3.07</text>
+<rect x="566" y="332.578" width="38" height="95.422" rx="3" fill="#215EA6"/>
+<text x="585" y="324.578" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2.12</text>
+<text x="561" y="453" font-size="16" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="630" y="268.96299999999997" width="38" height="159.037" rx="3" fill="#006E66"/>
+<text x="649" y="260.96299999999997" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3.53</text>
+<rect x="678" y="319.991" width="38" height="108.009" rx="3" fill="#215EA6"/>
+<text x="697" y="311.991" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2.40</text>
+<text x="673" y="453" font-size="16" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="742" y="247.985" width="38" height="180.015" rx="3" fill="#006E66"/>
+<text x="761" y="239.985" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4.00</text>
+<rect x="790" y="307.423" width="38" height="120.577" rx="3" fill="#215EA6"/>
+<text x="809" y="299.423" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2.68</text>
+<text x="785" y="453" font-size="16" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="854" y="227.038" width="38" height="200.962" rx="3" fill="#006E66"/>
+<text x="873" y="219.038" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4.47</text>
+<rect x="902" y="294.84299999999996" width="38" height="133.157" rx="3" fill="#215EA6"/>
+<text x="921" y="286.84299999999996" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2.96</text>
+<text x="897" y="453" font-size="16" fill="#203C53" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<line x1="62" y1="383" x2="955" y2="383" stroke="#A74024" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="507" y="481" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Ternary digits observed</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Both mean squares diverge with precision. Neither equilibrium puts positive mass on any single point.</text>
+</g>
+</svg>

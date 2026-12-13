@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt15-5-title pt15-5-desc">
+<title id="pt15-5-title">Nine timings supply both coordinates</title>
+<desc id="pt15-5-desc">The nine half-coordinate residues modulo nine supply one A, one C and three V outputs per trit. The Jacobian-weighted masses of the odd and even columns are equal.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 15      ·      FIG. 15.5</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Nine timings supply both coordinates</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each seed starts at 1, spends 25 Vs and places its single A at a different legal wait.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="167" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">PREWAIT AND SEED</text>
+<text x="533" y="167" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">CONTINUATIONS AT EACH TRIT</text>
+<line x1="493" y1="150" x2="493" y2="474" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="40" y="189" width="132" height="79" rx="8" fill="#E8EDED"/>
+<text x="52" y="212" font-size="14" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">wait 1</text>
+<text x="52" y="248" font-size="28" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="0">5</text>
+<text x="92" y="247" font-size="15" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">mod 9</text>
+<rect x="184" y="189" width="132" height="79" rx="8" fill="#DBF0E9"/>
+<text x="196" y="212" font-size="14" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">wait 4</text>
+<text x="196" y="248" font-size="28" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">3</text>
+<text x="236" y="247" font-size="15" fill="#006E66" font-weight="500" text-anchor="start" letter-spacing="0">mod 9</text>
+<rect x="328" y="189" width="132" height="79" rx="8" fill="#E1ECFB"/>
+<text x="340" y="212" font-size="14" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">wait 7</text>
+<text x="340" y="248" font-size="28" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">1</text>
+<text x="380" y="247" font-size="15" fill="#215EA6" font-weight="500" text-anchor="start" letter-spacing="0">mod 9</text>
+<rect x="40" y="280" width="132" height="79" rx="8" fill="#E8EDED"/>
+<text x="52" y="303" font-size="14" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">wait 10</text>
+<text x="52" y="339" font-size="28" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="0">8</text>
+<text x="92" y="338" font-size="15" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">mod 9</text>
+<rect x="184" y="280" width="132" height="79" rx="8" fill="#DBF0E9"/>
+<text x="196" y="303" font-size="14" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">wait 13</text>
+<text x="196" y="339" font-size="28" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">6</text>
+<text x="236" y="338" font-size="15" fill="#006E66" font-weight="500" text-anchor="start" letter-spacing="0">mod 9</text>
+<rect x="328" y="280" width="132" height="79" rx="8" fill="#E1ECFB"/>
+<text x="340" y="303" font-size="14" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">wait 16</text>
+<text x="340" y="339" font-size="28" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">4</text>
+<text x="380" y="338" font-size="15" fill="#215EA6" font-weight="500" text-anchor="start" letter-spacing="0">mod 9</text>
+<rect x="40" y="371" width="132" height="79" rx="8" fill="#E8EDED"/>
+<text x="52" y="394" font-size="14" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">wait 19</text>
+<text x="52" y="430" font-size="28" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="0">2</text>
+<text x="92" y="429" font-size="15" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">mod 9</text>
+<rect x="184" y="371" width="132" height="79" rx="8" fill="#DBF0E9"/>
+<text x="196" y="394" font-size="14" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">wait 22</text>
+<text x="196" y="430" font-size="28" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">0</text>
+<text x="236" y="429" font-size="15" fill="#006E66" font-weight="500" text-anchor="start" letter-spacing="0">mod 9</text>
+<rect x="328" y="371" width="132" height="79" rx="8" fill="#E1ECFB"/>
+<text x="340" y="394" font-size="14" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">wait 25</text>
+<text x="340" y="430" font-size="28" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">7</text>
+<text x="380" y="429" font-size="15" fill="#215EA6" font-weight="500" text-anchor="start" letter-spacing="0">mod 9</text>
+<text x="40" y="477" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The nine residues occur once each.</text>
+<text x="707" y="211" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">Even</text>
+<text x="877" y="211" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">Odd</text>
+<text x="535" y="262" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Trit 0</text>
+<rect x="625" y="231" width="163" height="49" rx="5" fill="#DBF0E9"/>
+<text x="706.5" y="262" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1 A</text>
+<rect x="798" y="231" width="77" height="49" rx="5" fill="#E1ECFB"/>
+<text x="836.5" y="262" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1 C</text>
+<rect x="878" y="231" width="77" height="49" rx="5" fill="#EEE8F9"/>
+<text x="916.5" y="262" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">3 V</text>
+<text x="535" y="320" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Trit 1</text>
+<rect x="625" y="289" width="163" height="49" rx="5" fill="#DBF0E9"/>
+<text x="706.5" y="320" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1 A</text>
+<rect x="798" y="289" width="77" height="49" rx="5" fill="#E1ECFB"/>
+<text x="836.5" y="320" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1 C</text>
+<rect x="878" y="289" width="77" height="49" rx="5" fill="#EEE8F9"/>
+<text x="916.5" y="320" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">3 V</text>
+<text x="535" y="378" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Trit 2</text>
+<rect x="625" y="347" width="163" height="49" rx="5" fill="#DBF0E9"/>
+<text x="706.5" y="378" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1 A</text>
+<rect x="798" y="347" width="77" height="49" rx="5" fill="#E1ECFB"/>
+<text x="836.5" y="378" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1 C</text>
+<rect x="878" y="347" width="77" height="49" rx="5" fill="#EEE8F9"/>
+<text x="916.5" y="378" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">3 V</text>
+<text x="535" y="445" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Mass</text>
+<text x="707" y="445" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3/2</text>
+<text x="877" y="445" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">3/4 + 3/4</text>
+<text x="798" y="445" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">=</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">After weighting, each of the six joint cells receives exactly one sixth of the total mass.</text>
+</g>
+</svg>

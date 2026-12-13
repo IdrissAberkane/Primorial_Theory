@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt15-9-title pt15-9-desc">
+<title id="pt15-9-title">How long is the final run of V moves?</title>
+<desc id="pt15-9-desc">For the three heights 60, 120, 240 the survival probabilities approach the cubic. An exponential curve shows the separate limit for growing depth.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 15      ·      FIG. 15.9</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How long is the final run of V moves?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The ceiling is two X moves. Divide the final wait by a = H / 6, where H is the height in bits.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="86" y1="438.0" x2="659" y2="438.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="72" y="444.0" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0%</text>
+<line x1="86" y1="371.75" x2="659" y2="371.75" stroke="#CCD9DB" stroke-width="1"/>
+<text x="72" y="377.75" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">25%</text>
+<line x1="86" y1="305.5" x2="659" y2="305.5" stroke="#CCD9DB" stroke-width="1"/>
+<text x="72" y="311.5" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">50%</text>
+<line x1="86" y1="239.25" x2="659" y2="239.25" stroke="#CCD9DB" stroke-width="1"/>
+<text x="72" y="245.25" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">75%</text>
+<line x1="86" y1="173.0" x2="659" y2="173.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="72" y="179.0" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">100%</text>
+<line x1="86.0" y1="438" x2="86.0" y2="445" stroke="#516779" stroke-width="1"/>
+<text x="86.0" y="463" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="181.5" y1="438" x2="181.5" y2="445" stroke="#516779" stroke-width="1"/>
+<text x="181.5" y="463" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0.5</text>
+<line x1="277.0" y1="438" x2="277.0" y2="445" stroke="#516779" stroke-width="1"/>
+<text x="277.0" y="463" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="372.5" y1="438" x2="372.5" y2="445" stroke="#516779" stroke-width="1"/>
+<text x="372.5" y="463" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1.5</text>
+<line x1="468.0" y1="438" x2="468.0" y2="445" stroke="#516779" stroke-width="1"/>
+<text x="468.0" y="463" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="563.5" y1="438" x2="563.5" y2="445" stroke="#516779" stroke-width="1"/>
+<text x="563.5" y="463" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2.5</text>
+<line x1="659.0" y1="438" x2="659.0" y2="445" stroke="#516779" stroke-width="1"/>
+<text x="659.0" y="463" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="86" y="156" font-size="15" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Share with wait at least a × x</text>
+<text x="678" y="463" font-size="15" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">x</text>
+<polyline points="86.00,173.00 90.78,179.54 95.55,185.92 100.33,192.15 105.10,198.22 109.88,204.14 114.65,209.91 119.42,215.54 124.20,221.04 128.97,226.39 133.75,231.62 138.53,236.71 143.30,241.68 148.07,246.53 152.85,251.26 157.62,255.87 162.40,260.37 167.18,264.75 171.95,269.03 176.72,273.20 181.50,277.27 186.28,281.24 191.05,285.11 195.82,288.88 200.60,292.56 205.38,296.16 210.15,299.66 214.93,303.07 219.70,306.40 224.47,309.65 229.25,312.82 234.03,315.91 238.80,318.93 243.57,321.87 248.35,324.74 253.12,327.53 257.90,330.26 262.68,332.92 267.45,335.51 272.23,338.04 277.00,340.51 281.77,342.92 286.55,345.27 291.32,347.56 296.10,349.79 300.88,351.97 305.65,354.09 310.43,356.16 315.20,358.18 319.98,360.15 324.75,362.08 329.52,363.95 334.30,365.78 339.07,367.56 343.85,369.30 348.62,371.00 353.40,372.65 358.18,374.27 362.95,375.84 367.73,377.37 372.50,378.87 377.27,380.33 382.05,381.75 386.82,383.14 391.60,384.50 396.38,385.82 401.15,387.11 405.93,388.36 410.70,389.59 415.48,390.78 420.25,391.95 425.02,393.09 429.80,394.20 434.57,395.28 439.35,396.33 444.12,397.36 448.90,398.36 453.68,399.34 458.45,400.30 463.23,401.23 468.00,402.14 472.77,403.02 477.55,403.89 482.33,404.73 487.10,405.55 491.88,406.35 496.65,407.13 501.42,407.89 506.20,408.64 510.98,409.36 515.75,410.07 520.52,410.76 525.30,411.43 530.08,412.09 534.85,412.73 539.62,413.35 544.40,413.96 549.17,414.55 553.95,415.13 558.73,415.70 563.50,416.25 568.27,416.78 573.05,417.31 577.83,417.82 582.60,418.32 587.38,418.80 592.15,419.28 596.92,419.74 601.70,420.19 606.48,420.63 611.25,421.06 616.02,421.48 620.80,421.89 625.58,422.28 630.35,422.67 635.12,423.05 639.90,423.42 644.67,423.78 649.45,424.13 654.23,424.47 659.00,424.81" stroke="#6B4E9B" stroke-width="2.5" stroke-dasharray="6 5" fill="none"/>
+<polyline points="86.00,173.00 90.78,179.57 95.55,186.03 100.33,192.38 105.10,198.63 109.88,204.76 114.65,210.80 119.42,216.72 124.20,222.55 128.97,228.26 133.75,233.88 138.53,239.40 143.30,244.81 148.07,250.13 152.85,255.35 157.62,260.47 162.40,265.49 167.18,270.42 171.95,275.26 176.72,280.00 181.50,284.64 186.28,289.20 191.05,293.66 195.82,298.04 200.60,302.32 205.38,306.52 210.15,310.62 214.93,314.65 219.70,318.58 224.47,322.44 229.25,326.20 234.03,329.89 238.80,333.49 243.57,337.01 248.35,340.46 253.12,343.82 257.90,347.11 262.68,350.31 267.45,353.44 272.23,356.50 277.00,359.48 281.77,362.39 286.55,365.22 291.32,367.99 296.10,370.68 300.88,373.30 305.65,375.86 310.43,378.34 315.20,380.76 319.98,383.11 324.75,385.40 329.52,387.62 334.30,389.78 339.07,391.88 343.85,393.91 348.62,395.88 353.40,397.80 358.18,399.65 362.95,401.45 367.73,403.19 372.50,404.88 377.27,406.50 382.05,408.08 386.82,409.60 391.60,411.07 396.38,412.49 401.15,413.85 405.93,415.17 410.70,416.44 415.48,417.66 420.25,418.83 425.02,419.96 429.80,421.04 434.57,422.08 439.35,423.07 444.12,424.03 448.90,424.94 453.68,425.81 458.45,426.64 463.23,427.43 468.00,428.19 472.77,428.90 477.55,429.59 482.33,430.23 487.10,430.85 491.88,431.42 496.65,431.97 501.42,432.49 506.20,432.97 510.98,433.43 515.75,433.86 520.52,434.26 525.30,434.63 530.08,434.98 534.85,435.30 539.62,435.60 544.40,435.88 549.17,436.13 553.95,436.37 558.73,436.58 563.50,436.77 568.27,436.95 573.05,437.11 577.83,437.25 582.60,437.37 587.38,437.48 592.15,437.58 596.92,437.66 601.70,437.74 606.48,437.80 611.25,437.85 616.02,437.89 620.80,437.92 625.58,437.95 630.35,437.97 635.12,437.98 639.90,437.99 644.67,438.00 649.45,438.00 654.23,438.00 659.00,438.00" stroke="#102D47" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<line x1="702" y1="164" x2="702" y2="465" stroke="#CCD9DB" stroke-width="1"/>
+<text x="735" y="180" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">AT  x = 1</text>
+<rect x="120.2" y="215.29518072289156" width="8" height="8" rx="0" fill="#A74024"/>
+<rect x="158.4" y="255.84337349397595" width="8" height="8" rx="0" fill="#A74024"/>
+<rect x="196.6" y="290.96385542168673" width="8" height="8" rx="0" fill="#A74024"/>
+<rect x="234.8" y="321.08232931726906" width="8" height="8" rx="0" fill="#A74024"/>
+<rect x="273.0" y="346.83734939759034" width="8" height="8" rx="0" fill="#A74024"/>
+<rect x="311.2" y="368.2289156626506" width="8" height="8" rx="0" fill="#A74024"/>
+<rect x="349.4" y="385.78915662650604" width="8" height="8" rx="0" fill="#A74024"/>
+<rect x="387.6" y="399.9437751004016" width="8" height="8" rx="0" fill="#A74024"/>
+<rect x="425.8" y="410.90562248995985" width="8" height="8" rx="0" fill="#A74024"/>
+<rect x="464.0" y="419.3132530120482" width="8" height="8" rx="0" fill="#A74024"/>
+<rect x="502.20000000000005" y="425.37951807228916" width="8" height="8" rx="0" fill="#A74024"/>
+<rect x="540.4" y="429.4236947791165" width="8" height="8" rx="0" fill="#A74024"/>
+<rect x="578.6" y="431.8714859437751" width="8" height="8" rx="0" fill="#A74024"/>
+<rect x="616.8" y="433.3614457831325" width="8" height="8" rx="0" fill="#A74024"/>
+<rect x="655.0" y="433.89357429718876" width="8" height="8" rx="0" fill="#A74024"/>
+<rect x="739" y="207" width="9" height="9" rx="0" fill="#A74024"/>
+<text x="763" y="217" font-size="17" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">H = 60</text>
+<text x="956" y="217" font-size="17" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">32.89%</text>
+<circle cx="124.2" cy="220.86245665063205" r="4.2" fill="#215EA6"/>
+<circle cx="162.4" cy="262.5734981541559" r="4.2" fill="#215EA6"/>
+<circle cx="200.6" cy="298.5629824365142" r="4.2" fill="#215EA6"/>
+<circle cx="238.8" cy="329.2755901107506" r="4.2" fill="#215EA6"/>
+<circle cx="277.0" cy="355.08188835440205" r="4.2" fill="#215EA6"/>
+<circle cx="315.2" cy="376.47102584181675" r="4.2" fill="#215EA6"/>
+<circle cx="353.4" cy="393.81356975053137" r="4.2" fill="#215EA6"/>
+<circle cx="391.6" cy="407.5393780064884" r="4.2" fill="#215EA6"/>
+<circle cx="429.8" cy="418.07830853563036" r="4.2" fill="#215EA6"/>
+<circle cx="468.0" cy="425.86021926389975" r="4.2" fill="#215EA6"/>
+<circle cx="506.20000000000005" cy="431.28532274303615" r="4.2" fill="#215EA6"/>
+<circle cx="544.4" cy="434.783476898982" r="4.2" fill="#215EA6"/>
+<circle cx="582.6" cy="436.7993623447813" r="4.2" fill="#215EA6"/>
+<circle cx="620.8" cy="437.7035462579707" r="4.2" fill="#215EA6"/>
+<circle cx="659.0" cy="437.98517731289854" r="4.2" fill="#215EA6"/>
+<circle cx="744" cy="246" r="5" fill="#215EA6"/>
+<text x="763" y="252" font-size="17" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">H = 120</text>
+<text x="956" y="252" font-size="17" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">31.29%</text>
+<path d="M 124.2 216.68889217243546 l 5 9 h -10 Z" fill="#006E66"/>
+<path d="M 162.4 259.0188024084814 l 5 9 h -10 Z" fill="#006E66"/>
+<path d="M 200.6 295.42828118650954 l 5 9 h -10 Z" fill="#006E66"/>
+<path d="M 238.8 326.3676258727051 l 5 9 h -10 Z" fill="#006E66"/>
+<path d="M 277.0 352.2812603893465 l 5 9 h -10 Z" fill="#006E66"/>
+<path d="M 315.2 373.6136086587123 l 5 9 h -10 Z" fill="#006E66"/>
+<path d="M 353.4 390.8110524177164 l 5 9 h -10 Z" fill="#006E66"/>
+<path d="M 391.6 404.31997340327285 l 5 9 h -10 Z" fill="#006E66"/>
+<path d="M 429.8 414.5828377230246 l 5 9 h -10 Z" fill="#006E66"/>
+<path d="M 468.0 422.0479849285213 l 5 9 h -10 Z" fill="#006E66"/>
+<path d="M 506.20000000000005 427.1637545713125 l 5 9 h -10 Z" fill="#006E66"/>
+<path d="M 544.4 430.3686971297699 l 5 9 h -10 Z" fill="#006E66"/>
+<path d="M 582.6 432.1131099700787 l 5 9 h -10 Z" fill="#006E66"/>
+<path d="M 620.8 432.8414170145174 l 5 9 h -10 Z" fill="#006E66"/>
+<path d="M 659.0 432.9980421853644 l 5 9 h -10 Z" fill="#006E66"/>
+<path d="M 744 275 l 6 11 h -12 Z" fill="#006E66"/>
+<text x="763" y="287" font-size="17" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">H = 240</text>
+<text x="956" y="287" font-size="17" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">30.46%</text>
+<line x1="735" y1="313" x2="956" y2="313" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="735" y1="344" x2="759" y2="344" stroke="#102D47" stroke-width="3"/>
+<text x="770" y="350" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">K = 2 limit</text>
+<text x="956" y="350" font-size="17" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">29.63%</text>
+<text x="770" y="375" font-size="16" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">(1 − x / 3)³</text>
+<line x1="735" y1="414" x2="759" y2="414" stroke="#6B4E9B" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="770" y="420" font-size="16" fill="#6B4E9B" font-weight="600" text-anchor="start" letter-spacing="0">K grows</text>
+<text x="956" y="420" font-size="17" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">36.79%</text>
+<text x="770" y="445" font-size="16" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">exp(−x)</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At H = 240, exactly 41,229 of the 135,355 endpoints end in a run of at least 40 Vs.</text>
+</g>
+</svg>

@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 016 · 13 December 2026 · Protected arithmetic mixing**
+
+[Session 016](Sessions/016.md) closes Book V with [CH15](Chapters/CH15.md), local tag `chapter-15`. Its 32 results have 94 direct dependencies, sixteen coloured figures and eight Lean units. [Roadmap status](ROADMAP_STATUS.md) maps the nine approved briefs still to write to the results they can use. The first 15 of 24 chapters have manuscript text.
+
 **Checkpoint 015.1 · 13 December 2026 · Pascal and Muhammad conic sections**
 
 [Session 015.1](Sessions/015.1.md) adds CH09.THM013 and CH09.COR004 to [Chapter 9](Chapters/CH09.md) at local tag `session-015.1`. Equations (62)–(65) put the two exact budgets on orthogonal confocal parabolas, with the length of the word as radius. Equation (66) guarantees occupancy at every pair with at least as many Vs as Xs. The conics describe the joint counts, with legal paths retained at the intersections.
@@ -49,10 +53,14 @@
 | Record | Current scope |
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
-| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md) and [CH14](Chapters/CH14.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 342 manuscript results. Session 015.1 adds two results. |
-| [Proof audit](PROOF_AUDIT.md) | 342 written proofs with partial formal coverage, including two worked examples. The first 340 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 2,271 checked theorems in 126 units, 104 certificates and 200 reproducible chapter figures. |
+| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md) and [CH15](Chapters/CH15.md) have manuscript text. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 374 manuscript results. Session 016 adds 32 results. |
+| [Proof audit](PROOF_AUDIT.md) | 374 written proofs with partial formal coverage, including two worked examples. The first 342 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 2,415 checked theorems in 134 units, 112 certificates and 216 reproducible chapter figures. |
+
+**Chapter 15 scope.** The backward test (4) is necessary and sufficient for independent column choices and mass intervals. With coupled choices it gives a sufficient bound. The sharp filling law (6) and packet test (8) account for the changing total. The inverse loses one trit per completed X, with two distinct stationary laws according to the observation time. Equations (17)–(24) treat a prepared forward packet and the effect of replacing its Jacobian weight. Equations (25)–(40) separate independent digit mixing from actual binary concentration at growing X ceilings.
+
+**Coverage and physical mass.** Equations (41)–(48) put disjoint reached packets in narrow bands. The relative balance within the selected population gives an absolute reserve for any larger population. Equation (56) supplies a ten-trit contraction test with weighted exceptions. Its recurrence is open. Independently, the finite first-hit induction (57), parity barrier (60) and seed bounds (61) give (63) for every cumulative X ceiling of at least 395 and the limiting closure from 1. At exponent $9/8$, over 96.1% of the full weighted odd mass is secured and the colour TV error from its full reference is below $0.0086$. The reference is nonuniform. The estimate does not give full reach.
 
 **Chapter 14 scope.** The weighted Gauss–Green identity (3) includes the inside boundary of every hole. The minimum mean squared edge energy on a full period is $B+r/12+o(r)$ in (8) for $r$ distinct odd primes. Equations (11)–(16) treat relative regions and the atom at angle zero. Equations (19) and (21) give optimal joint consequences of run bounds, with (24) showing an unbounded advantage over choosing one direction everywhere. The interval fluctuation law (27) gives a Gaussian limit precisely when the largest variance share vanishes, under uniform translation through the complete common period.
 
@@ -84,4 +92,4 @@
 
 **Chapter 5 scope.** CH05.THM001 proves the proposed exponent $1/48$. CH05.THM002 improves it to $7/164$ with a logarithmic factor and hence $1/24$ without it. Use the complete prime count through $\sqrt n$ for angular errors and the complete odd-prime count for spin confinement. At a prime square the inclusive list adds one zero. For a band mean reinstate the factor in CH05.COR002. The horizontal estimates in ARC §§07–08 are available. Vertical sector counts require a finite-grid correction. The weighted assertion in GEN.P31 has its own audit entry. For a fixed layer distinguish a common cutoff on prime bases from a ceiling on moduli, as in CH05.COR003 and PROP003. Earlier orientation and dimension conventions are recorded in [Session 004](Sessions/004.md) and [Session 003](Sessions/003.md).
 
-Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH15 · Irreversibility and hereditary mixingness](Chapters/CH15.md) in Book V. Wait for the user's direction. Final offline HTML assembly remains deferred.
+Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH16 · The geometry of arithmetic volumes](Chapters/CH16.md) in Book VI. Wait for the user's direction. Final offline HTML assembly remains deferred.
