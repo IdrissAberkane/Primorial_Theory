@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 020.1 · 13 December 2026 · [ACV Graft](Sessions/020.1.md)**
+
+The [Chapter 7](Chapters/CH07.md) companion illustrates CH07.LEM001 and CH07.COR001 by copying a verified tree from 0 to 3, then copying its inner fork to 35. The playable board holds 2,047 integers. The example leaves the mathematical ledger, proof statuses and approved chapter sequence unchanged.
+
 **Checkpoint 020 · 13 December 2026 · [The grand cooperation of symmetries](Sessions/020.md)**
 
 [Chapter 19](Chapters/CH19.md) closes Book VI at local tag `chapter-19`. Its 32 results have 102 direct dependencies, sixteen coloured figures and eight Lean units. [Roadmap status](ROADMAP_STATUS.md) tracks the five subsequent briefs. The user’s “next” means continue the manuscript with the next approved chapter.
