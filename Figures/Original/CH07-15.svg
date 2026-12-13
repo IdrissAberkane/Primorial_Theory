@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="286" viewBox="0 0 1000 286" role="img" aria-labelledby="CH07-15-title CH07-15-desc">
+<title id="CH07-15-title">A unique return in every row</title>
+<desc id="CH07-15-desc">The pre-A residue 8 is the sole one that returns to the A class. The three input classes lie above residue 2 modulo 3.</desc>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="286" rx="12" fill="#F2F5F5"/>
+<text x="24" y="36" font-size="23" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">A unique return in every row</text>
+<text x="975" y="35" font-size="16" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">ACV     /     7.15</text>
+<line x1="24" y1="53" x2="976" y2="53" stroke="#CCD9DB" stroke-width="1"/>
+<text x="106" y="88" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Start mod 9</text>
+<text x="303" y="88" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">A</text>
+<text x="488" y="88" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">VVVA</text>
+<text x="675" y="88" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">VVVVVVA</text>
+<text x="882" y="88" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Returning exit</text>
+<text x="106" y="133" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="224" y="105" width="158" height="43" rx="7" fill="#E1E9EB"/>
+<text x="303" y="133" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="409" y="105" width="158" height="43" rx="7" fill="#E1E9EB"/>
+<text x="488" y="133" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="596" y="105" width="158" height="43" rx="7" fill="#2464AF"/>
+<text x="675" y="133" font-size="21" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<text x="882" y="133" font-size="21" fill="#2464AF" font-weight="700" text-anchor="middle" letter-spacing="0">VVVVVVA</text>
+<text x="106" y="189" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="224" y="161" width="158" height="43" rx="7" fill="#E1E9EB"/>
+<text x="303" y="189" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="409" y="161" width="158" height="43" rx="7" fill="#2464AF"/>
+<text x="488" y="189" font-size="21" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<text x="882" y="189" font-size="21" fill="#2464AF" font-weight="700" text-anchor="middle" letter-spacing="0">VVVA</text>
+<rect x="596" y="161" width="158" height="43" rx="7" fill="#E1E9EB"/>
+<text x="675" y="189" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="106" y="245" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="224" y="217" width="158" height="43" rx="7" fill="#2464AF"/>
+<text x="303" y="245" font-size="21" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<text x="882" y="245" font-size="21" fill="#2464AF" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="409" y="217" width="158" height="43" rx="7" fill="#E1E9EB"/>
+<text x="488" y="245" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="596" y="217" width="158" height="43" rx="7" fill="#E1E9EB"/>
+<text x="675" y="245" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+</g>
+</svg>

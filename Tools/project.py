@@ -195,6 +195,7 @@ def main():
                        'Tools/ch06_boundary.py','Tools/ch06_geometry.py',
                        'Tools/ch06_physical.py','Tools/ch06_transport.py',
                        'Certificates/ch07_backwards.py','Certificates/ch07_descent.py',
+                       'Certificates/ch07_graft.py','Tools/ch07_graft.py',
                        'Certificates/ch07_exchange.py','Certificates/ch07_grid.py',
                        'Certificates/ch07_regeneration.py','Certificates/ch07_seams.py',
                        'Certificates/ch07_steering.py','Tools/ch07_descent.py',

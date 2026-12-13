@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="286" viewBox="0 0 1000 286" role="img" aria-labelledby="CH07-13-title CH07-13-desc">
+<title id="CH07-13-title">The fork repeats every three launches, its colours every nine</title>
+<desc id="CH07-13-desc">Launch index n on the V ray from 0. Output colours are shown only for legal VVA.</desc>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="286" rx="12" fill="#F2F5F5"/>
+<text x="24" y="36" font-size="23" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The fork repeats every three launches, its colours every nine</text>
+<text x="975" y="35" font-size="16" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">ACV     /     7.13</text>
+<line x1="24" y1="53" x2="976" y2="53" stroke="#CCD9DB" stroke-width="1"/>
+<text x="24" y="105" font-size="19" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">V tick</text>
+<text x="24" y="169" font-size="19" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Host</text>
+<text x="24" y="233" font-size="19" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">VVA output</text>
+<rect x="159" y="68" width="42" height="194" rx="6" fill="#DEE8F1"/>
+<text x="180" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<circle cx="180" cy="162" r="16" fill="#C84845"/>
+<text x="180" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="164" y="210" width="32" height="32" rx="5" fill="#C84845"/>
+<text x="180" y="232" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<text x="225" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<circle cx="225" cy="162" r="16" fill="#057F5D"/>
+<text x="225" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<text x="225" y="233" font-size="21" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">·</text>
+<text x="270" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<circle cx="270" cy="162" r="16" fill="#2464AF"/>
+<text x="270" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="270" y="233" font-size="21" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">·</text>
+<rect x="294" y="68" width="42" height="194" rx="6" fill="#DEE8F1"/>
+<text x="315" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<circle cx="315" cy="162" r="16" fill="#C84845"/>
+<text x="315" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="299" y="210" width="32" height="32" rx="5" fill="#2464AF"/>
+<text x="315" y="232" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="360" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<circle cx="360" cy="162" r="16" fill="#057F5D"/>
+<text x="360" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<text x="360" y="233" font-size="21" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">·</text>
+<text x="405" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<circle cx="405" cy="162" r="16" fill="#2464AF"/>
+<text x="405" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="405" y="233" font-size="21" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">·</text>
+<rect x="429" y="68" width="42" height="194" rx="6" fill="#DEE8F1"/>
+<text x="450" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<circle cx="450" cy="162" r="16" fill="#C84845"/>
+<text x="450" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="434" y="210" width="32" height="32" rx="5" fill="#057F5D"/>
+<text x="450" y="232" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<text x="495" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<circle cx="495" cy="162" r="16" fill="#057F5D"/>
+<text x="495" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<text x="495" y="233" font-size="21" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">·</text>
+<text x="540" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">8</text>
+<circle cx="540" cy="162" r="16" fill="#2464AF"/>
+<text x="540" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="540" y="233" font-size="21" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">·</text>
+<rect x="564" y="68" width="42" height="194" rx="6" fill="#DEE8F1"/>
+<text x="585" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">9</text>
+<circle cx="585" cy="162" r="16" fill="#C84845"/>
+<text x="585" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="569" y="210" width="32" height="32" rx="5" fill="#C84845"/>
+<text x="585" y="232" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<text x="630" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<circle cx="630" cy="162" r="16" fill="#057F5D"/>
+<text x="630" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<text x="630" y="233" font-size="21" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">·</text>
+<text x="675" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">11</text>
+<circle cx="675" cy="162" r="16" fill="#2464AF"/>
+<text x="675" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="675" y="233" font-size="21" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">·</text>
+<rect x="699" y="68" width="42" height="194" rx="6" fill="#DEE8F1"/>
+<text x="720" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">12</text>
+<circle cx="720" cy="162" r="16" fill="#C84845"/>
+<text x="720" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="704" y="210" width="32" height="32" rx="5" fill="#2464AF"/>
+<text x="720" y="232" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="765" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">13</text>
+<circle cx="765" cy="162" r="16" fill="#057F5D"/>
+<text x="765" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<text x="765" y="233" font-size="21" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">·</text>
+<text x="810" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">14</text>
+<circle cx="810" cy="162" r="16" fill="#2464AF"/>
+<text x="810" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="810" y="233" font-size="21" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">·</text>
+<rect x="834" y="68" width="42" height="194" rx="6" fill="#DEE8F1"/>
+<text x="855" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">15</text>
+<circle cx="855" cy="162" r="16" fill="#C84845"/>
+<text x="855" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="839" y="210" width="32" height="32" rx="5" fill="#057F5D"/>
+<text x="855" y="232" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<text x="900" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">16</text>
+<circle cx="900" cy="162" r="16" fill="#057F5D"/>
+<text x="900" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<text x="900" y="233" font-size="21" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">·</text>
+<text x="945" y="105" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">17</text>
+<circle cx="945" cy="162" r="16" fill="#2464AF"/>
+<text x="945" y="168" font-size="17" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="945" y="233" font-size="21" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">·</text>
+</g>
+</svg>

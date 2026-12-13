@@ -547,6 +547,13 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH20.THM008](Chapters/CH20.md) | The sharp grid loss and its unique limiting length | proved | CH20.LEM008, CH20.LEM007, CH18.LEM004 | partial |
 | [CH20.PROP008](Chapters/CH20.md) | The exact angular discrepancy of all three regions | proved | CH20.THM008, CH20.COR007, CH20.LEM007, CH18.LEM004, CH18.PROP004 | partial |
 | [CH20.COR008](Chapters/CH20.md) | The Legendre window mixing theorem | proved | CH20.LEM007, CH20.THM007, CH20.PROP007, CH20.PROP008, CH20.THM001, CH20.COR001, CH20.THM002, CH20.COR003, CH20.COR004, CH20.THM005, CH20.COR005, CH20.LEM006, CH20.COR006 | partial |
+| [CH07.PROP004](Chapters/CH07.md) | Which grafts change the board? | proved | CH03.THM002, CH07.COR001 | partial |
+| [CH07.THM008](Chapters/CH07.md) | A single residue certifies an entire tree | proved | CH07.LEM001, CH07.LEM002, CH07.PROP004 | partial |
+| [CH07.THM009](Chapters/CH07.md) | How long can the same exit repeat? | proved | CH07.PROP004, CH07.THM008 | partial |
+| [CH07.COR005](Chapters/CH07.md) | How a card can keep reproducing | proved | CH07.THM008, CH07.THM009 | partial |
+| [CH07.PROP005](Chapters/CH07.md) | A tiling by the opening fork | proved | CH07.PROP004, CH07.THM008, CH07.THM009 | partial |
+| [CH07.THM010](Chapters/CH07.md) | Aperiodic order and its exact diffraction | proved | CH07.PROP005, CH07.THM008 | partial |
+| [CH07.COR006](Chapters/CH07.md) | What repeats across the whole tree? | proved | CH07.LEM001, CH07.COR001, CH07.THM008, CH07.PROP005 | partial |
 
 ## Approved objectives
 
@@ -560,7 +567,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 28 |
 | [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 16 |
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
-| [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 19 |
+| [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 26 |
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 29 |
 | [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 33 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |

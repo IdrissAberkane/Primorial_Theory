@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="286" viewBox="0 0 1000 286" role="img" aria-labelledby="CH07-14-title CH07-14-desc">
+<title id="CH07-14-title">The same tree has two kinds of exit</title>
+<desc id="CH07-14-desc">The VVA chain stops at an A. The VVV chain keeps landing on B vertices.</desc>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="286" rx="12" fill="#F2F5F5"/>
+<text x="24" y="36" font-size="23" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The same tree has two kinds of exit</text>
+<text x="975" y="35" font-size="16" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">ACV     /     7.14</text>
+<line x1="24" y1="53" x2="976" y2="53" stroke="#CCD9DB" stroke-width="1"/>
+<text x="30" y="125" font-size="25" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">VVA</text>
+<circle cx="175" cy="118" r="35" fill="#C84845"/>
+<text x="175" y="124" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="218" y1="118" x2="311" y2="118" stroke="#516779" stroke-width="2"/>
+<line x1="303" y1="113" x2="312" y2="118" stroke="#516779" stroke-width="2"/>
+<line x1="303" y1="123" x2="312" y2="118" stroke="#516779" stroke-width="2"/>
+<circle cx="357" cy="118" r="35" fill="#C84845"/>
+<text x="357" y="124" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="400" y1="118" x2="493" y2="118" stroke="#516779" stroke-width="2"/>
+<line x1="485" y1="113" x2="494" y2="118" stroke="#516779" stroke-width="2"/>
+<line x1="485" y1="123" x2="494" y2="118" stroke="#516779" stroke-width="2"/>
+<circle cx="539" cy="118" r="35" fill="#2464AF"/>
+<text x="539" y="124" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">35</text>
+<text x="622" y="126" font-size="23" fill="#2464AF" font-weight="650" text-anchor="start" letter-spacing="0">A at 35 stops the chain</text>
+<text x="30" y="224" font-size="25" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">VVV</text>
+<circle cx="175" cy="217" r="35" fill="#C84845"/>
+<text x="175" y="223" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="218" y1="217" x2="311" y2="217" stroke="#516779" stroke-width="2"/>
+<line x1="303" y1="212" x2="312" y2="217" stroke="#516779" stroke-width="2"/>
+<line x1="303" y1="222" x2="312" y2="217" stroke="#516779" stroke-width="2"/>
+<circle cx="357" cy="217" r="35" fill="#C84845"/>
+<text x="357" y="223" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">21</text>
+<line x1="400" y1="217" x2="493" y2="217" stroke="#516779" stroke-width="2"/>
+<line x1="485" y1="212" x2="494" y2="217" stroke="#516779" stroke-width="2"/>
+<line x1="485" y1="222" x2="494" y2="217" stroke="#516779" stroke-width="2"/>
+<circle cx="539" cy="217" r="35" fill="#C84845"/>
+<text x="539" y="223" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">1365</text>
+<text x="622" y="225" font-size="23" fill="#C84845" font-weight="650" text-anchor="start" letter-spacing="0">B at every return</text>
+</g>
+</svg>

@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 021.1 · 13 December 2026 · [The rules of ACV Graft](Sessions/021.1.md)**
+
+[Chapter 7](Chapters/CH07.md) adds seven results, (39)–(56). A connector containing X cannot repeat forever on a reached path. A branching card can force aperiodic continuation. The two-colour reading on successive B tiles has an exact mismatch law and pure point diffraction. This follow-up leaves the Book VII sequence unchanged.
+
 **Checkpoint 021 · 13 December 2026 · [The Legendre window](Sessions/021.md)**
 
 [Chapter 20](Chapters/CH20.md) opens Book VII at local tag `chapter-20`. Its 32 results have 115 direct dependencies, sixteen coloured figures and eight Lean units. The independent [ACV Graft update](Sessions/020.1.md) is preserved. [Roadmap status](ROADMAP_STATUS.md) tracks the four subsequent briefs.
@@ -110,9 +114,9 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
 | [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md), [CH15](Chapters/CH15.md), [CH16](Chapters/CH16.md), [CH17](Chapters/CH17.md), [CH18](Chapters/CH18.md), [CH19](Chapters/CH19.md) and [CH20](Chapters/CH20.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 539 manuscript results. Session 021 adds 32 results. |
-| [Proof audit](PROOF_AUDIT.md) | 539 entries with partial formal coverage. All 507 previous entries retain their prior scope. |
-| [Verification](Lean/README.md) | 3,002 checked theorems in 176 units, 154 certificates and 300 reproducible chapter figures. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 546 manuscript results. Session 021.1 adds seven results. |
+| [Proof audit](PROOF_AUDIT.md) | 546 entries with partial formal coverage. All 539 previous entries retain their prior scope. |
+| [Verification](Lean/README.md) | 3,026 checked theorems in 178 units, 155 certificates and 307 reproducible chapter figures. |
 
 **Chapter 20 scope.** In $(p,p^2]$, (1)–(8) describe the entropy and TV of subprimorials. Equation (11) gives the maximal exact-support Fourier mean square. Equations (17)–(24) concern midpoint mirrors and their joint conductor law. At fixed cutoff $p$ the full row mixes in sectors exactly when $n/p\to\infty$ in (31). The moving cutoff mixes throughout. The tuple estimates (35) and (39) distinguish typical and exceptional choices. The sieve in (41)–(48) includes two and uses uniform integers. Use odd-prime cells in (49)–(64). The two boundaries give different signed spin and mean constants. The sharp wedge grid loss in (59) uses the prime number theorem in fixed progressions. In (63) the TV of the two exact angle distributions tends to $1/(3\sqrt3)$, while the single-sector difference vanishes.
 

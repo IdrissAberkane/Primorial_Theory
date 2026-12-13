@@ -459,3 +459,7 @@ Each [chapter figure](../Chapters/CH20.md) is a self-contained SVG. Run its gene
 | [20.14](Original/CH20-14.svg) | [Part G](../Tools/ch20_circulation.py) | The two large spin terms almost cancel |
 | [20.15](Original/CH20-15.svg) | [Part H](../Tools/ch20_sectors.py) | Where the wedge loses the least |
 | [20.16](Original/CH20-16.svg) | [Part H](../Tools/ch20_sectors.py) | How much of the cutoff change is visible? |
+
+## Chapter 7 · Grafting · 13 December 2026
+
+The [generator](../Tools/ch07_graft.py) reproduces the [two histories](Original/CH07-12.svg), [residue rule](Original/CH07-13.svg), [two exits](Original/CH07-14.svg), [forced continuation](Original/CH07-15.svg), [stopping colours](Original/CH07-16.svg), [sharp spectrum](Original/CH07-17.svg) and [local types](Original/CH07-18.svg). Run it without arguments to verify all seven plates.

@@ -418,3 +418,7 @@ The written arguments establish the general results. The [finite checks](../Sess
 | [LegendreSieve](Checked/LegendreSieve.lean) | 16 | Survival counts and inclusion-exclusion identities | [Report](LegendreSieve.md) |
 | [LegendreCurrent](Checked/LegendreCurrent.lean) | 12 | Run endpoints, spin signs and mean shifts | [Report](LegendreCurrent.md) |
 | [LegendreSectors](Checked/LegendreSectors.lean) | 11 | Sieve arithmetic, grid spacing, merges and deletion costs | [Report](LegendreSectors.md) |
+
+## Chapter 7 · Grafting · 13 December 2026
+
+[GraftLaw](GraftLaw.md) checks fourteen component theorems on affine displacements, successive returns and shifts. [GraftColour](GraftColour.md) checks ten concerning the opening fork, the returning A card and the cleared arithmetic of the signed correlations. The seven excerpts in [Chapter 7](../Chapters/CH07.md) also use [Exchange](Exchange.md). The full combinatorial and spectral arguments are written proofs.

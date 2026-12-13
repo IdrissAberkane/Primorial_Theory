@@ -926,3 +926,19 @@ The proofs use finite arithmetic and character orthogonality, elementary trigono
 | CH20.COR008 | Odd-prime cells with the uniform law in each region. Integer, tuple, mirror and taboo statements use their separately specified populations. | At nonzero angles the denominator identifies the column. Bound the sign-changing columns before merging zero ticks. Compare sector probabilities through the missing wedge, preserving all three mass denominators. |
 
 **Evidence.** [Session 021](Sessions/021.md) records eight finite checks and the sixteen figures. The [Lean reports](Lean/README.md) identify 108 checked components in eight units using Lean 4.36.0 with Std. The 115 direct links are manuscript dependencies. The asymptotic statements and the general estimates have written proofs. The chapter identifies its inputs from prime distribution and probability. Uniform integers and uniform cells have different sampling laws.
+
+## Session 021.1 · 13 December 2026 · ACV Graft
+
+Reviewed by Codex from the [game arithmetic](Tools/Graft/math.js) and the [Chapter 7](Chapters/CH07.md) derivations. Seven proved statements have partial formal coverage. The earlier claims retain their statements and statuses.
+
+| Record | Scope checked and qualifications |
+|---|---|
+| CH07.PROP004 | Unique reduced parent, legal union of prefixes, history dependence of the collection and exhaustion by singletons. The actual engine reproduces the six-vertex example. |
+| CH07.THM008 | The deepest branch forces one congruence. Appending a depth-L card after j divisions raises K to max(K, j+L) when compatible. A further trit fixes every colour. V is a full cycle at each precision. Numerical bounds, the loop and positive gain are separate game tests. |
+| CH07.THM009 | Displacements across successive hosts give (44). The exponent counts transfers between hosts. A nonempty block containing X cannot repeat indefinitely on a reduced reached path. A pure V connector of the correct length can. |
+| CH07.COR005 | The returning cylinders form a disjoint cover after removing containment. Arbitrary prescribed finite choices consume the sum of their X costs. The three-leaf example has exactly one continuation at each step. |
+| CH07.PROP005 | Place one opening fork at every B vertex and single letters elsewhere. Unique incoming paths make this an edge partition. The first terminal colour depends on an unbounded but finite number of trits at each site. |
+| CH07.THM010 | Each layer occupies two classes and has primitive frequency support at that layer only. The unresolved density bounds the omitted autocorrelation uniformly. The diffraction formula applies in the signed B-tile index, the full V index and the extended signs on the formal odd lattice. No Euclidean diffraction is inferred from the drawing. |
+| CH07.COR006 | Formal suffix classes intersect all future residues by the Chinese remainder theorem. Every interior patch is reached with bounded wait. The uncoloured occupation implication uses invariance, including the formal loop, and does not assume or establish full reach. |
+
+[Lean 4.36.0](Lean/README.md) checks 24 new component theorems. The [certificate](Certificates/ch07_graft.py) checks concrete histories, finite return schedules, correlations, Fourier coefficients and local types. The limiting argument is a written proof. The two-colour reading is specified here as a mathematical observation of the original game. The interface and archived sources are unchanged.

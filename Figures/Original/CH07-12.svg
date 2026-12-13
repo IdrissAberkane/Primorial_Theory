@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="286" viewBox="0 0 1000 286" role="img" aria-labelledby="CH07-12-title CH07-12-desc">
+<title id="CH07-12-title">The order of two drops changes the collection</title>
+<desc id="CH07-12-desc">The A and V fork at 5 is saved only when 21 arrives before 13.</desc>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="286" rx="12" fill="#F2F5F5"/>
+<text x="24" y="36" font-size="23" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The order of two drops changes the collection</text>
+<text x="975" y="35" font-size="16" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">ACV     /     7.12</text>
+<line x1="24" y1="53" x2="976" y2="53" stroke="#CCD9DB" stroke-width="1"/>
+<text x="25" y="82" font-size="20" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">21 before 13</text>
+<line x1="104" y1="135" x2="223" y2="135" stroke="#215EA6" stroke-width="3" stroke-dasharray="4 6"/>
+<line x1="104" y1="135" x2="104" y2="208" stroke="#102D47" stroke-width="3"/>
+<line x1="223" y1="135" x2="223" y2="208" stroke="#516779" stroke-width="3" stroke-dasharray="3 6"/>
+<circle cx="104" cy="135" r="20" fill="#2464AF"/>
+<text x="104" y="141" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<circle cx="223" cy="135" r="20" fill="#C84845"/>
+<text x="223" y="141" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<circle cx="104" cy="208" r="20" fill="#C84845"/>
+<text x="104" y="214" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">21</text>
+<circle cx="223" cy="208" r="19" fill="#FCFCF8" stroke="#516779" stroke-width="2"/>
+<text x="223" y="214" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">13</text>
+<text x="164" y="125" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="283" y="138" font-size="25" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">16 cards</text>
+<text x="283" y="174" font-size="19" fill="#203C53" font-weight="400" text-anchor="start" letter-spacing="0">24 playable pairs</text>
+<text x="25" y="260" font-size="18" fill="#203C53" font-weight="400" text-anchor="start" letter-spacing="0">The fork at 5 is saved.</text>
+<line x1="500" y1="67" x2="500" y2="266" stroke="#CCD9DB" stroke-width="1"/>
+<text x="515" y="82" font-size="20" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">13 before 21</text>
+<line x1="594" y1="135" x2="713" y2="135" stroke="#215EA6" stroke-width="3" stroke-dasharray="4 6"/>
+<line x1="594" y1="135" x2="594" y2="208" stroke="#516779" stroke-width="3" stroke-dasharray="3 6"/>
+<line x1="713" y1="135" x2="713" y2="208" stroke="#102D47" stroke-width="3"/>
+<circle cx="594" cy="135" r="20" fill="#2464AF"/>
+<text x="594" y="141" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<circle cx="713" cy="135" r="20" fill="#C84845"/>
+<text x="713" y="141" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<circle cx="594" cy="208" r="19" fill="#FCFCF8" stroke="#516779" stroke-width="2"/>
+<text x="594" y="214" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">21</text>
+<circle cx="713" cy="208" r="20" fill="#057F5D"/>
+<text x="713" y="214" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<text x="654" y="125" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="773" y="138" font-size="25" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">13 cards</text>
+<text x="773" y="174" font-size="19" fill="#203C53" font-weight="400" text-anchor="start" letter-spacing="0">21 playable pairs</text>
+<text x="515" y="260" font-size="18" fill="#203C53" font-weight="400" text-anchor="start" letter-spacing="0">At 5 the A branch already extends to 13.</text>
+</g>
+</svg>

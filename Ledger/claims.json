@@ -15660,5 +15660,195 @@
     ],
     "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR008",
     "supersedes": null
+  },
+  {
+    "id": "CH07.PROP004",
+    "title": "Which grafts change the board?",
+    "hypotheses": "Reached reduced ACV tree from 0, prefix-closed board and legal positive-gain drops. Single letters always available. The finishing claim assumes a finite ceiling.",
+    "status": "proved",
+    "sources": [
+      "GEN.P16",
+      "GEN.P17"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH07-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Exchange.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_graft.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.THM008",
+    "title": "A single residue certifies an entire tree",
+    "hypotheses": "One finite certified tree of X-depth K. Arithmetic transfer precedes the fold, ceiling and gain tests. Exact ray periods and language separation use starts above 1.",
+    "status": "proved",
+    "sources": [
+      "GEN.P11",
+      "GEN.P12",
+      "PFM.L16"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH07.LEM002",
+      "CH07.PROP004"
+    ],
+    "figures": [
+      "Figures/Original/CH07-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/GraftLaw.lean",
+      "Lean/Checked/Exchange.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_graft.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.THM009",
+    "title": "How long can the same exit repeat?",
+    "hypotheses": "Fixed compatible start and nonempty exit on the unbounded carrier. The no-cycle conclusion uses reduced reached paths.",
+    "status": "proved",
+    "sources": [
+      "GEN.P18",
+      "PFM.L16"
+    ],
+    "uses": [
+      "CH07.PROP004",
+      "CH07.THM008"
+    ],
+    "figures": [
+      "Figures/Original/CH07-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/GraftLaw.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_graft.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.THM009",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.COR005",
+    "title": "How a card can keep reproducing",
+    "hypotheses": "Unbounded arithmetic host class. The infinite examples use legal reduced branches at reached vertices.",
+    "status": "proved",
+    "sources": [
+      "GEN.P11",
+      "GEN.P18"
+    ],
+    "uses": [
+      "CH07.THM008",
+      "CH07.THM009"
+    ],
+    "figures": [
+      "Figures/Original/CH07-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/GraftColour.lean",
+      "Lean/Checked/GraftLaw.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_graft.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.PROP005",
+    "title": "A tiling by the opening fork",
+    "hypotheses": "All reached edges without a ceiling. Consecutive B launches on a V ray, read at the first non-B colour along repeated VVA.",
+    "status": "proved",
+    "sources": [
+      "GEN.P16",
+      "GEN.P18"
+    ],
+    "uses": [
+      "CH07.PROP004",
+      "CH07.THM008",
+      "CH07.THM009"
+    ],
+    "figures": [
+      "Figures/Original/CH07-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/GraftColour.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_graft.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.THM010",
+    "title": "Aperiodic order and its exact diffraction",
+    "hypotheses": "Full family of finite permissions above 1. Unit spacing in the index of consecutive B tiles, in the full V index, or on all formal odd hosts with the extended stopping signs.",
+    "status": "proved",
+    "sources": [
+      "GEN.P12"
+    ],
+    "uses": [
+      "CH07.PROP005",
+      "CH07.THM008"
+    ],
+    "figures": [
+      "Figures/Original/CH07-17.svg"
+    ],
+    "lean": [
+      "Lean/Checked/GraftColour.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_graft.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.THM010",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.COR006",
+    "title": "What repeats across the whole tree?",
+    "hypotheses": "Formal positive half-coordinate for the local period, interior reached tree away from the entrance for patch recurrence, unbounded reduced reach for the occupation equivalence.",
+    "status": "proved",
+    "sources": [
+      "GEN.P11",
+      "GEN.P16",
+      "GEN.P17"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH07.COR001",
+      "CH07.THM008",
+      "CH07.PROP005"
+    ],
+    "figures": [
+      "Figures/Original/CH07-18.svg"
+    ],
+    "lean": [
+      "Lean/Checked/GraftLaw.lean",
+      "Lean/Checked/Exchange.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch07_graft.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.COR006",
+    "supersedes": null
   }
 ]
