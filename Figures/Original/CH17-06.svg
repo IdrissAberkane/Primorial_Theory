@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt17-6-title pt17-6-desc">
+<title id="pt17-6-title">A start cancels an exit at the same tick</title>
+<desc id="pt17-6-desc">The first pair of rails starts at zero and two. Its net jumps add to zero with one repeated cell and one empty cell. The pair starting at zero and three fills every cell once and has no net jumps.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 17      ·      FIG. 17.6</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">A start cancels an exit at the same tick</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Two rails of length three. Each start adds one and the first tick after each rail subtracts one.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="500" y1="151" x2="500" y2="473" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="173" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">STARTS AT 0 AND 2</text>
+<text x="40" y="214" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Tick</text>
+<text x="158" y="214" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="213" y="214" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="268" y="214" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="323" y="214" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="378" y="214" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="433" y="214" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="40" y="263" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Start</text>
+<rect x="134" y="238" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="158" y="264" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="189" y="238" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="213" y="264" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<rect x="244" y="238" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="268" y="264" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="299" y="238" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="323" y="264" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<rect x="354" y="238" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="378" y="264" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<rect x="409" y="238" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="433" y="264" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<text x="40" y="312" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Exit</text>
+<rect x="134" y="287" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="158" y="313" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<rect x="189" y="287" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="213" y="313" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<rect x="244" y="287" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="268" y="313" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<rect x="299" y="287" width="48" height="38" rx="6" fill="#FCE5D5"/>
+<text x="323" y="313" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="354" y="287" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="378" y="313" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<rect x="409" y="287" width="48" height="38" rx="6" fill="#FCE5D5"/>
+<text x="433" y="313" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="40" y="361" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Net</text>
+<rect x="134" y="336" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="158" y="362" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="189" y="336" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="213" y="362" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="244" y="336" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="268" y="362" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="299" y="336" width="48" height="38" rx="6" fill="#FCE5D5"/>
+<text x="323" y="362" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="354" y="336" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="378" y="362" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="409" y="336" width="48" height="38" rx="6" fill="#FCE5D5"/>
+<text x="433" y="362" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="40" y="410" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Visits</text>
+<rect x="134" y="385" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="158" y="411" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="189" y="385" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="213" y="411" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="244" y="385" width="48" height="38" rx="6" fill="#EEE8F9"/>
+<text x="268" y="411" font-size="19" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="299" y="385" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="323" y="411" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="354" y="385" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="378" y="411" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="409" y="385" width="48" height="38" rx="6" fill="#FCE5D5"/>
+<text x="433" y="411" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="40" y1="435" x2="473" y2="435" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="468" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">TV = 1/6</text>
+<text x="261" y="468" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Energy = 1/3</text>
+<text x="520" y="173" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">STARTS AT 0 AND 3</text>
+<text x="520" y="214" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Tick</text>
+<text x="638" y="214" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="693" y="214" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="748" y="214" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="803" y="214" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="858" y="214" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="913" y="214" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="520" y="263" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Start</text>
+<rect x="614" y="238" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="638" y="264" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="669" y="238" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="693" y="264" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<rect x="724" y="238" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="748" y="264" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<rect x="779" y="238" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="803" y="264" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="834" y="238" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="858" y="264" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<rect x="889" y="238" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="913" y="264" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<text x="520" y="312" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Exit</text>
+<rect x="614" y="287" width="48" height="38" rx="6" fill="#FCE5D5"/>
+<text x="638" y="313" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="669" y="287" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="693" y="313" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<rect x="724" y="287" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="748" y="313" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<rect x="779" y="287" width="48" height="38" rx="6" fill="#FCE5D5"/>
+<text x="803" y="313" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="834" y="287" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="858" y="313" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<rect x="889" y="287" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="913" y="313" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0"></text>
+<text x="520" y="361" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Net</text>
+<rect x="614" y="336" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="638" y="362" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="669" y="336" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="693" y="362" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="724" y="336" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="748" y="362" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="779" y="336" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="803" y="362" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="834" y="336" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="858" y="362" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="889" y="336" width="48" height="38" rx="6" fill="#E9EEEC"/>
+<text x="913" y="362" font-size="19" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<text x="520" y="410" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Visits</text>
+<rect x="614" y="385" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="638" y="411" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="669" y="385" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="693" y="411" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="724" y="385" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="748" y="411" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="779" y="385" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="803" y="411" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="834" y="385" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="858" y="411" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="889" y="385" width="48" height="38" rx="6" fill="#DBF0E9"/>
+<text x="913" y="411" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="520" y1="435" x2="953" y2="435" stroke="#CCD9DB" stroke-width="1"/>
+<text x="520" y="468" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">TV = 0</text>
+<text x="741" y="468" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Energy = 0</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">On the right all net jumps vanish. Six visits shared equally among six cells give a height of one.</text>
+</g>
+</svg>

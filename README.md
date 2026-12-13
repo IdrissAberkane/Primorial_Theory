@@ -48,6 +48,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 16 · The geometry of arithmetic volumes](Chapters/CH16.md) opens Book VI. Equal residue counts are equivalent to a partition of the parameter box into rectangular bijections. Cyclic gaps give the exact cost of covering every cell at least $k$ times. [Session 017](Sessions/017.md) also treats affine slices, divisor intervals, legal Baker pairs and pruned radix trees.
 
+[Chapter 17 · The multiscale boundary tensor](Chapters/CH17.md) computes the discrepancy of superposed rails from their signed boundaries. For $M$ freely placed progressions of invertible steps and $N$ total votes, one placement gives $E_Q\le Q\sqrt M/(4N)$ along any chain of quotients. [Session 018](Sessions/018.md) also records exact Pascal–Muhammad layers and the cost of incompatible observations.
+
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
 | Book | Subject | Chapter files |

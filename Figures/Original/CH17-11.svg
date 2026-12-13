@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt17-11-title pt17-11-desc">
+<title id="pt17-11-title">The slowest wave around a six-cycle</title>
+<desc id="pt17-11-desc">The orbit 1, 3, 2, 6, 4, 5 surrounds zero. Three successive copies move a cosine one place and retain four ninths of its energy.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 17      ·      FIG. 17.11</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The slowest wave around a six-cycle</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Multiplication by 3 modulo 7 fixes zero. Each moving residue passes its weight to the next.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="238.713" y1="203.0" x2="295.004" y2="235.5" stroke="#516779" stroke-width="2"/>
+<polygon points="295.004,235.5 287.97774218750004,225.6698828125 282.97774218750004,234.3301171875" fill="#516779" stroke="#516779" stroke-width="1.5"/>
+<circle cx="211.0" cy="187.0" r="25" fill="#DBF0E9"/>
+<text x="211.0" y="195.0" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="321.851" y1="283.0" x2="321.851" y2="348.0" stroke="#516779" stroke-width="2"/>
+<polygon points="321.851,348.0 326.851,337.0 316.851,337.0" fill="#516779" stroke="#516779" stroke-width="1.5"/>
+<circle cx="321.851" cy="251.0" r="25" fill="#DBF0E9"/>
+<text x="321.851" y="259.0" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="294.138" y1="395.0" x2="237.847" y2="427.5" stroke="#516779" stroke-width="2"/>
+<polygon points="237.847,427.5 249.87325781250001,426.3301171875 244.87325781250001,417.6698828125" fill="#516779" stroke="#516779" stroke-width="1.5"/>
+<circle cx="321.851" cy="379.0" r="25" fill="#FCE5D5"/>
+<text x="321.851" y="387.0" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="183.287" y1="427.0" x2="126.996" y2="394.5" stroke="#516779" stroke-width="2"/>
+<polygon points="126.996,394.5 134.0222578125,404.3301171875 139.0222578125,395.6698828125" fill="#516779" stroke="#516779" stroke-width="1.5"/>
+<circle cx="211.0" cy="443.0" r="25" fill="#FCE5D5"/>
+<text x="211.0" y="451.0" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<line x1="100.149" y1="347.0" x2="100.149" y2="282.0" stroke="#516779" stroke-width="2"/>
+<polygon points="100.149,282.0 95.149,293.0 105.149,293.0" fill="#516779" stroke="#516779" stroke-width="1.5"/>
+<circle cx="100.149" cy="379.0" r="25" fill="#FCE5D5"/>
+<text x="100.149" y="387.0" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="127.862" y1="235.0" x2="184.153" y2="202.5" stroke="#516779" stroke-width="2"/>
+<polygon points="184.153,202.5 172.12674218749999,203.6698828125 177.12674218749999,212.3301171875" fill="#516779" stroke="#516779" stroke-width="1.5"/>
+<circle cx="100.149" cy="251.0" r="25" fill="#DBF0E9"/>
+<text x="100.149" y="259.0" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<circle cx="211" cy="315" r="22" fill="#102D47"/>
+<text x="211" y="322" font-size="21" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="211" y="363" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">fixed</text>
+<line x1="389" y1="160" x2="389" y2="468" stroke="#CCD9DB" stroke-width="1"/>
+<text x="420" y="181" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">RESIDUES IN ORBIT ORDER</text>
+<rect x="423" y="199" width="84" height="44" rx="6" fill="#EEF1F2"/>
+<text x="465" y="228.0" font-size="21" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="513" y="199" width="84" height="44" rx="6" fill="#EEF1F2"/>
+<text x="555" y="228.0" font-size="21" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="603" y="199" width="84" height="44" rx="6" fill="#EEF1F2"/>
+<text x="645" y="228.0" font-size="21" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="693" y="199" width="84" height="44" rx="6" fill="#EEF1F2"/>
+<text x="735" y="228.0" font-size="21" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="783" y="199" width="84" height="44" rx="6" fill="#EEF1F2"/>
+<text x="825" y="228.0" font-size="21" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="873" y="199" width="84" height="44" rx="6" fill="#EEF1F2"/>
+<text x="915" y="228.0" font-size="21" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<text x="420" y="288" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Before    ·    9 × defect</text>
+<rect x="423" y="302" width="84" height="44" rx="6" fill="#DBF0E9"/>
+<text x="465" y="331.0" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+6</text>
+<rect x="513" y="302" width="84" height="44" rx="6" fill="#DBF0E9"/>
+<text x="555" y="331.0" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+3</text>
+<rect x="603" y="302" width="84" height="44" rx="6" fill="#FCE5D5"/>
+<text x="645" y="331.0" font-size="21" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−3</text>
+<rect x="693" y="302" width="84" height="44" rx="6" fill="#FCE5D5"/>
+<text x="735" y="331.0" font-size="21" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−6</text>
+<rect x="783" y="302" width="84" height="44" rx="6" fill="#FCE5D5"/>
+<text x="825" y="331.0" font-size="21" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−3</text>
+<rect x="873" y="302" width="84" height="44" rx="6" fill="#DBF0E9"/>
+<text x="915" y="331.0" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+3</text>
+<text x="420" y="391" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">After three copies    ·    9 × defect</text>
+<rect x="423" y="405" width="84" height="44" rx="6" fill="#DBF0E9"/>
+<text x="465" y="434.0" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+2</text>
+<rect x="513" y="405" width="84" height="44" rx="6" fill="#DBF0E9"/>
+<text x="555" y="434.0" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+4</text>
+<rect x="603" y="405" width="84" height="44" rx="6" fill="#DBF0E9"/>
+<text x="645" y="434.0" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+2</text>
+<rect x="693" y="405" width="84" height="44" rx="6" fill="#FCE5D5"/>
+<text x="735" y="434.0" font-size="21" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−2</text>
+<rect x="783" y="405" width="84" height="44" rx="6" fill="#FCE5D5"/>
+<text x="825" y="434.0" font-size="21" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−4</text>
+<rect x="873" y="405" width="84" height="44" rx="6" fill="#FCE5D5"/>
+<text x="915" y="434.0" font-size="21" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−2</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Both rows use the same scale. The sum of squares drops from 108 to 48, exactly four ninths of the initial value.</text>
+</g>
+</svg>

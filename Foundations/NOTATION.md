@@ -48,6 +48,17 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 
 **Arithmodynamics** studies these entropies, constrained transformations and expenditure. A permutation, a coordinate average and a refinement of an observation are three different operations. Specify the measure before and after each operation. In particular, entropy and normalized Haarness have different denominators under refinement. See [GEN#P06][], [ARC#s03][], [ARC#s09][] and [ARC#s10][].
 
+### Multiscale boundaries in [Chapter 17](../Chapters/CH17.md)
+
+| Notation | Convention |
+|---|---|
+| $D_Q,E_Q,C_Q$ | Density minus one, TV from uniform and centred density energy at divisor $Q$ of $P$. The density uses normalized Haar measure. $C_Q$ equals $\mathcal F_Q$ of Chapter 1. |
+| $F_d,H_d$ | Exact-order component of the signed density and its squared norm. $H_1=0$. At square-free $d=Q_S>1$, $H_d$ agrees with the full interaction energy on $S$. |
+| $\Psi_Q(B)$ | Best upper bound for TV under energy budget $B$ over all probability laws. Equation (8) treats an integer number of votes. |
+| $G_Q,G_d^\circ$ | Gram matrices in count units of the centred rail densities and of their order-$d$ projections. Divide quadratic forms by squared total mass. |
+| $v,k,q$ in §G | Free V count, exact X count and ternary modulus. In the reduced tree from 1, total V count is $v+1$. The last gap belongs to the free count. |
+| $L_{a,b},V_{a,b}$ in §H | New energy from $a$ to $b$ with $a\mid b$, and the sum of those increments for individual packets weighted by squared shares. Internal positions of a translated packet stay fixed. |
+
 ### Arithmetic volumes in [Chapter 16](../Chapters/CH16.md)
 
 | Notation | Convention |

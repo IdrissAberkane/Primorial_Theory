@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt17-13-title pt17-13-desc">
+<title id="pt17-13-title">Three launches cancel one trit</title>
+<desc id="pt17-13-desc">The seven first waits are 3h for h from 0 to 6. Read down the columns, adding three to h. The first column cancels. The second has only zeros. The third leaves the vector 2, minus 1, minus 1.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 17      ·      FIG. 17.13</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Three launches cancel one trit</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Start at 5 with pattern AC and 20 free Vs. Each entry gives three times the centred counts modulo 3.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.1">WAIT INDEX</text>
+<text x="315" y="166" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">h = 0   mod 3</text>
+<text x="574" y="166" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">h = 1   mod 3</text>
+<text x="833" y="166" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">h = 2   mod 3</text>
+<text x="40" y="219" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">First copy</text>
+<rect x="198" y="183" width="234" height="60" rx="8" fill="#DBF0E9"/>
+<text x="211" y="218" font-size="15" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">h = 0</text>
+<line x1="270" y1="197" x2="270" y2="229" stroke="#FCFCF8" stroke-width="2"/>
+<text x="298" y="220" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="350" y="220" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="402" y="220" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="457" y="183" width="234" height="60" rx="8" fill="#E1ECFB"/>
+<text x="470" y="218" font-size="15" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">h = 1</text>
+<line x1="529" y1="197" x2="529" y2="229" stroke="#FCFCF8" stroke-width="2"/>
+<text x="557" y="220" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="609" y="220" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="661" y="220" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="716" y="183" width="234" height="60" rx="8" fill="#FCE5D5"/>
+<text x="729" y="218" font-size="15" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">h = 2</text>
+<line x1="788" y1="197" x2="788" y2="229" stroke="#FCFCF8" stroke-width="2"/>
+<text x="816" y="220" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="868" y="220" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="920" y="220" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−2</text>
+<text x="40" y="297" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Second copy</text>
+<rect x="198" y="261" width="234" height="60" rx="8" fill="#DBF0E9"/>
+<text x="211" y="296" font-size="15" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">h = 3</text>
+<line x1="270" y1="275" x2="270" y2="307" stroke="#FCFCF8" stroke-width="2"/>
+<text x="298" y="298" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="350" y="298" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="402" y="298" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="457" y="261" width="234" height="60" rx="8" fill="#E1ECFB"/>
+<text x="470" y="296" font-size="15" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">h = 4</text>
+<line x1="529" y1="275" x2="529" y2="307" stroke="#FCFCF8" stroke-width="2"/>
+<text x="557" y="298" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="609" y="298" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="661" y="298" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="716" y="261" width="234" height="60" rx="8" fill="#FCE5D5"/>
+<text x="729" y="296" font-size="15" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">h = 5</text>
+<line x1="788" y1="275" x2="788" y2="307" stroke="#FCFCF8" stroke-width="2"/>
+<text x="816" y="298" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="868" y="298" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−2</text>
+<text x="920" y="298" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="40" y="375" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Third copy</text>
+<rect x="198" y="339" width="234" height="60" rx="8" fill="#DBF0E9"/>
+<text x="211" y="374" font-size="15" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">h = 6</text>
+<line x1="270" y1="353" x2="270" y2="385" stroke="#FCFCF8" stroke-width="2"/>
+<text x="298" y="376" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="350" y="376" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="402" y="376" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="574" y="374" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">outside the budget</text>
+<text x="833" y="374" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">outside the budget</text>
+<line x1="40" y1="421" x2="960" y2="421" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="460" font-size="17" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Column sum</text>
+<text x="315" y="460" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0    0    0</text>
+<text x="574" y="460" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0    0    0</text>
+<text x="833" y="460" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2    −1    −1</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The 28 legal words give counts (10, 9, 9). Only the orange column contributes to the imbalance.</text>
+</g>
+</svg>

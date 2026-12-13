@@ -356,3 +356,20 @@ The [integer pressure computation](../Certificates/ch11_pressure.py) checks (60)
 | [RecursiveVolume](Checked/RecursiveVolume.lean) | 17 | Legality guards, branch loss, distinct digits and the two-level threshold. | [Report](RecursiveVolume.md) |
 
 The full counting, Fourier, optimization, divisor and recursive arguments are in the written proofs. Formal coverage is partial. [Session 017](../Sessions/017.md) records the separate finite calculations.
+
+## Chapter 17 · 13 December 2026
+
+[The multiscale boundary tensor](../Chapters/CH17.md) adds eight units with 121 checked theorems. Each manuscript claim includes one excerpt from its unit.
+
+| Unit | Theorems | Checked components | Record |
+|---|---:|---|---|
+| [BoundaryTensor](Checked/BoundaryTensor.lean) | 12 | Fibre inequalities, divisor inversion, integer cuts and balancing. | [Report](BoundaryTensor.md) |
+| [BoundaryTransport](Checked/BoundaryTransport.lean) | 16 | Hidden input, cross terms, clipped optimizers and the ACV threshold. | [Report](BoundaryTransport.md) |
+| [RailGram](Checked/RailGram.lean) | 12 | Signed overlaps, the floor indicator and the cyclic second difference. | [Report](RailGram.md) |
+| [CubeBoundary](Checked/CubeBoundary.lean) | 19 | Order averages, dilations, prime minima and the six-cell game. | [Report](CubeBoundary.md) |
+| [MirrorChoice](Checked/MirrorChoice.lean) | 15 | Pair sums, refinement gains, variance and optimal rail positions. | [Report](MirrorChoice.md) |
+| [SpiralBoundary](Checked/SpiralBoundary.lean) | 14 | Affine cycles, temporal orders and the nested prefix bound. | [Report](SpiralBoundary.md) |
+| [PascalBoundary](Checked/PascalBoundary.lean) | 18 | Wait rotations, sibling errors, strict lifts and blocked steps. | [Report](PascalBoundary.md) |
+| [JointPlacement](Checked/JointPlacement.lean) | 15 | Squared norms, incompatible phases, counting and the rail bound. | [Report](JointPlacement.md) |
+
+The written arguments establish the general results. The [finite checks](../Sessions/018.md) exercise a separate set of cases. Formal coverage is partial.

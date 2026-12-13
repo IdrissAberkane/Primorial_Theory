@@ -367,3 +367,26 @@ The [sixteen figures](../Chapters/CH16.md) share a [layout and geometry check](.
 | [16.14](Original/CH16-14.svg) | [Part G](../Tools/ch16_baker.py) | One ordering balances every ternary quotient |
 | [16.15](Original/CH16-15.svg) | [Part H](../Tools/ch16_recursive.py) | How many hits can a prefix deletion erase? |
 | [16.16](Original/CH16-16.svg) | [Part H](../Tools/ch16_recursive.py) | One more digit protects all five phases |
+
+## Chapter 17 · The multiscale boundary tensor
+
+The [shared layout](../Tools/ch17_plate.py) checks numerical coordinates. Each generator compares the computed SVGs with the saved pair, or regenerates them with `--write`.
+
+| Plate | Generator | Subject |
+|---|---|---|
+| [17.1](Original/CH17-01.svg) | [Part A](../Tools/ch17_tensor.py) | Move the starts, keep the prime counts |
+| [17.2](Original/CH17-02.svg) | [Part A](../Tools/ch17_tensor.py) | Six votes on five cells |
+| [17.3](Original/CH17-03.svg) | [Part B](../Tools/ch17_transport.py) | A hidden digit cancels two visible charges |
+| [17.4](Original/CH17-04.svg) | [Part B](../Tools/ch17_transport.py) | The first new surplus on the nine-cell clock |
+| [17.5](Original/CH17-05.svg) | [Part C](../Tools/ch17_gram.py) | What a common cell costs |
+| [17.6](Original/CH17-06.svg) | [Part C](../Tools/ch17_gram.py) | A start cancels an exit at the same tick |
+| [17.7](Original/CH17-07.svg) | [Part D](../Tools/ch17_cube.py) | Four copies of the same two-point rail |
+| [17.8](Original/CH17-08.svg) | [Part D](../Tools/ch17_cube.py) | A packet that resists every pair of switches |
+| [17.9](Original/CH17-09.svg) | [Part E](../Tools/ch17_mirror.py) | One mirror, three resolutions |
+| [17.10](Original/CH17-10.svg) | [Part E](../Tools/ch17_mirror.py) | Two positions balance every quotient |
+| [17.11](Original/CH17-11.svg) | [Part F](../Tools/ch17_spiral.py) | The slowest wave around a six-cycle |
+| [17.12](Original/CH17-12.svg) | [Part F](../Tools/ch17_spiral.py) | One stride serves two levels |
+| [17.13](Original/CH17-13.svg) | [Part G](../Tools/ch17_pascal.py) | Three launches cancel one trit |
+| [17.14](Original/CH17-14.svg) | [Part G](../Tools/ch17_pascal.py) | Four exact layers share a uniform histogram |
+| [17.15](Original/CH17-15.svg) | [Part H](../Tools/ch17_placement.py) | Two nested choices, one conflict |
+| [17.16](Original/CH17-16.svg) | [Part H](../Tools/ch17_placement.py) | Sixteen rails can fill both halves evenly |

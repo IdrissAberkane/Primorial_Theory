@@ -419,6 +419,38 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH09.PROP007](Chapters/CH09.md) | Column growth and the angle on the screen | proved | CH09.THM012, CH09.THM001 | partial |
 | [CH09.THM014](Chapters/CH09.md) | Perpendicular V directions and the inherited face | proved | CH09.THM012, CH09.PROP006 | partial |
 | [CH09.COR005](Chapters/CH09.md) | Ternary levels of the Muhammad family | proved | CH07.LEM002, CH09.THM008, CH09.THM012, CH09.THM014 | partial |
+| [CH17.LEM001](Chapters/CH17.md) | How much imbalance can one refinement hide? | proved | CH01.THM001 | partial |
+| [CH17.THM001](Chapters/CH17.md) | Exact orders of a single signed population | proved | CH01.LEM003, CH13.LEM002, CH17.LEM001 | partial |
+| [CH17.PROP001](Chapters/CH17.md) | Best possible TV bound from a quadratic budget | proved | CH17.THM001 | partial |
+| [CH17.COR001](Chapters/CH17.md) | The sharp envelope for indivisible votes | proved | CH17.PROP001, CH16.PROP001 | partial |
+| [CH17.LEM002](Chapters/CH17.md) | Three signed contributions to one update | proved | CH13.LEM003, CH17.LEM001 | partial |
+| [CH17.THM002](Chapters/CH17.md) | Transport through a changing sequence of resolutions | proved | CH17.LEM002, CH17.THM001 | partial |
+| [CH17.PROP002](Chapters/CH17.md) | Worst output with a prescribed fine energy budget | proved | CH17.LEM002 | partial |
+| [CH17.COR002](Chapters/CH17.md) | A sharp plateau for one legal ACV choice | proved | CH17.LEM002, CH17.PROP002, CH03.LEM001 | partial |
+| [CH17.LEM003](Chapters/CH17.md) | Centre each signed contribution at the actual mass | proved | CH16.PROP001, CH16.COR001, CH01.PROP001 | partial |
+| [CH17.THM003](Chapters/CH17.md) | Pair intersections determine the whole energy tensor | proved | CH17.LEM003, CH17.THM001, CH17.COR001, CH16.PROP001 | partial |
+| [CH17.PROP003](Chapters/CH17.md) | Pair costs in logarithmically many divisions | proved | CH17.THM003 | partial |
+| [CH17.COR003](Chapters/CH17.md) | A common direction needs only the endpoints | proved | CH17.THM003, CH14.LEM007, CH14.THM007 | partial |
+| [CH17.LEM004](Chapters/CH17.md) | The energy left by a prescribed cube | proved | CH06.LEM001, CH17.THM001 | partial |
+| [CH17.THM004](Chapters/CH17.md) | The optimal choice after observing the boundary | proved | CH17.LEM004, CH17.THM001, CH01.LEM003 | partial |
+| [CH17.PROP004](Chapters/CH17.md) | One dilation suffices on a prime wheel | proved | CH17.THM004, CH17.LEM004, CH15.PROP004 | partial |
+| [CH17.COR004](Chapters/CH17.md) | The sharp compound loss at six cells | proved | CH17.LEM004, CH17.THM004 | partial |
+| [CH17.LEM005](Chapters/CH17.md) | The cost of a mirror is a sum count | proved | CH13.LEM004, CH16.LEM001 | partial |
+| [CH17.THM005](Chapters/CH17.md) | A single mirror with a saving along an entire chain | proved | CH17.LEM005 | partial |
+| [CH17.PROP005](Chapters/CH17.md) | A weighted choice on the divisor lattice | proved | CH17.LEM005, CH17.THM001, CH01.LEM003 | partial |
+| [CH17.COR005](Chapters/CH17.md) | All common optima for two parallel rails | proved | CH17.LEM005, CH01.PROP001, CH16.PROP001 | partial |
+| [CH17.LEM006](Chapters/CH17.md) | The part of the error that no rotation can move | proved | CH04.LEM001, CH04.THM001, CH01.LEM003 | partial |
+| [CH17.THM006](Chapters/CH17.md) | Sharp energy loss for an incomplete turn | proved | CH17.LEM006 | partial |
+| [CH17.PROP006](Chapters/CH17.md) | Exact savings from changing the generator | proved | CH17.LEM006, CH16.THM006, CH01.PROP001 | partial |
+| [CH17.COR006](Chapters/CH17.md) | One stride for every digit of a nested spiral | proved | CH04.THM001, CH17.LEM006, CH17.PROP006 | partial |
+| [CH17.LEM007](Chapters/CH17.md) | Three first waits erase the last observed trit | proved | CH07.LEM002, CH08.THM005, CH09.THM013 | partial |
+| [CH17.THM007](Chapters/CH17.md) | Compounding the savings through all horizontal letters | proved | CH17.LEM007, CH07.LEM002, CH17.LEM001, CH17.THM001 | partial |
+| [CH17.PROP007](Chapters/CH17.md) | The boundary at the opposite end of the period | proved | CH08.LEM004, CH08.THM005 | partial |
+| [CH17.COR007](Chapters/CH17.md) | Simultaneous balanced layers in the reduced tree | proved | CH17.PROP007, CH08.THM005, CH07.COR001, CH09.THM013 | partial |
+| [CH17.LEM008](Chapters/CH17.md) | The energy available at the next digit | proved | CH17.THM001 | partial |
+| [CH17.THM008](Chapters/CH17.md) | The compounded boundary-energy theorem | proved | CH17.LEM008, CH17.PROP001, CH17.THM003 | partial |
+| [CH17.PROP008](Chapters/CH17.md) | A logarithmic loss is necessary for rigid packets | proved | CH17.THM008, CH01.LEM003 | partial |
+| [CH17.COR008](Chapters/CH17.md) | From the linear rail estimate to a square-root gain | proved | CH17.THM008, CH17.THM003, CH17.LEM001, CH17.PROP001, CH16.PROP001 | partial |
 
 ## Approved objectives
 
@@ -442,7 +474,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH14](Chapters/CH14.md) | arithmetic Gauss–Green theorem | CH05, CH13 | 32 |
 | [CH15](Chapters/CH15.md) | protected arithmetic mixing theorem | CH07, CH09, CH10, CH13 | 32 |
 | [CH16](Chapters/CH16.md) | multidimensional arithmetic volume theorem | CH01, CH02, CH04, CH06, CH07 | 32 |
-| [CH17](Chapters/CH17.md) | compounded boundary-energy theorem | CH01, CH04, CH13, CH14, CH16 | 0 |
+| [CH17](Chapters/CH17.md) | compounded boundary-energy theorem | CH01, CH04, CH13, CH14, CH16 | 32 |
 | [CH18](Chapters/CH18.md) | bidirectional arithmetic volume rigidity theorem | CH05, CH14, CH16, CH17 | 0 |
 | [CH19](Chapters/CH19.md) | grand cooperation theorem of Primorial Theory | CH06, CH07, CH08, CH09, CH12, CH13, CH14, CH15, CH16, CH17, CH18 | 0 |
 | [CH20](Chapters/CH20.md) | Legendre window mixing theorem | CH16, CH17, CH18, CH19 | 0 |

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt17-7-title pt17-7-desc">
+<title id="pt17-7-title">Four copies of the same two-point rail</title>
+<desc id="pt17-7-desc">Counts and the fraction of input energy retained for three dilations. The second dilation fills every cell. The three fractions average to one eighth.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 17      ·      FIG. 17.7</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Four copies of the same two-point rail</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each switch is used half the time. The steps u and 2u move the rail {0, 1} around seven cells.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="170" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">STEPS</text>
+<text x="203" y="170" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="250" y="170" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="297" y="170" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="344" y="170" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="391" y="170" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="438" y="170" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="485" y="170" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="580" y="170" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">FRACTION OF ENERGY RETAINED</text>
+<text x="580" y="199" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="580" y1="211" x2="580" y2="440" stroke="#CCD9DB" stroke-width="1"/>
+<text x="655" y="199" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5/80</text>
+<line x1="655" y1="211" x2="655" y2="440" stroke="#CCD9DB" stroke-width="1"/>
+<text x="730" y="199" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">10/80</text>
+<line x1="730" y1="211" x2="730" y2="440" stroke="#CCD9DB" stroke-width="1"/>
+<text x="805" y="199" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">15/80</text>
+<line x1="805" y1="211" x2="805" y2="440" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="255" font-size="21" fill="#A74024" font-weight="650" text-anchor="start" letter-spacing="0">1  and  2</text>
+<rect x="183" y="222" width="40" height="50" rx="6" fill="#DBF0E9"/>
+<text x="203" y="255" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="230" y="222" width="40" height="50" rx="6" fill="#E1ECFB"/>
+<text x="250" y="255" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="277" y="222" width="40" height="50" rx="6" fill="#E1ECFB"/>
+<text x="297" y="255" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="324" y="222" width="40" height="50" rx="6" fill="#E1ECFB"/>
+<text x="344" y="255" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="371" y="222" width="40" height="50" rx="6" fill="#DBF0E9"/>
+<text x="391" y="255" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="418" y="222" width="40" height="50" rx="6" fill="#FCE5D5"/>
+<text x="438" y="255" font-size="21" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="465" y="222" width="40" height="50" rx="6" fill="#FCE5D5"/>
+<text x="485" y="255" font-size="21" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="580" y="235" width="255" height="24" rx="4" fill="#A74024"/>
+<text x="848" y="254" font-size="19" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">17/80</text>
+<text x="40" y="333" font-size="21" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">2  and  4</text>
+<rect x="183" y="300" width="40" height="50" rx="6" fill="#E1ECFB"/>
+<text x="203" y="333" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="230" y="300" width="40" height="50" rx="6" fill="#DBF0E9"/>
+<text x="250" y="333" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="277" y="300" width="40" height="50" rx="6" fill="#DBF0E9"/>
+<text x="297" y="333" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="324" y="300" width="40" height="50" rx="6" fill="#DBF0E9"/>
+<text x="344" y="333" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="371" y="300" width="40" height="50" rx="6" fill="#DBF0E9"/>
+<text x="391" y="333" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="418" y="300" width="40" height="50" rx="6" fill="#DBF0E9"/>
+<text x="438" y="333" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="465" y="300" width="40" height="50" rx="6" fill="#DBF0E9"/>
+<text x="485" y="333" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="580" y="313" width="45" height="24" rx="4" fill="#006E66"/>
+<text x="638" y="332" font-size="19" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">3/80</text>
+<text x="40" y="411" font-size="21" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">3  and  6</text>
+<rect x="183" y="378" width="40" height="50" rx="6" fill="#E1ECFB"/>
+<text x="203" y="411" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="230" y="378" width="40" height="50" rx="6" fill="#DBF0E9"/>
+<text x="250" y="411" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="277" y="378" width="40" height="50" rx="6" fill="#DBF0E9"/>
+<text x="297" y="411" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="324" y="378" width="40" height="50" rx="6" fill="#E1ECFB"/>
+<text x="344" y="411" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="371" y="378" width="40" height="50" rx="6" fill="#DBF0E9"/>
+<text x="391" y="411" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="418" y="378" width="40" height="50" rx="6" fill="#FCE5D5"/>
+<text x="438" y="411" font-size="21" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="465" y="378" width="40" height="50" rx="6" fill="#DBF0E9"/>
+<text x="485" y="411" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="580" y="391" width="150" height="24" rx="4" fill="#215EA6"/>
+<text x="743" y="410" font-size="19" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">10/80</text>
+<line x1="730" y1="213" x2="730" y2="452" stroke="#102D47" stroke-width="1.8" stroke-dasharray="4 4"/>
+<text x="730" y="475" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Mean  =  1/8</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The steps 2 and 4 visit all seven cells. Only cell 0 is repeated, so the total variation is 3/28.</text>
+</g>
+</svg>

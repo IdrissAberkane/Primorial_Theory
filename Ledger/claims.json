@@ -11992,5 +11992,888 @@
     ],
     "review": "PROOF_AUDIT.md · Session 017.4 · 13 December 2026 · CH09.COR005",
     "supersedes": null
+  },
+  {
+    "id": "CH17.LEM001",
+    "title": "How much imbalance can one refinement hide?",
+    "hypotheses": "A fixed weighted probability at a finite refinement R=mQ, including empty fibres.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "ISO.R39",
+      "ARC.S03.07"
+    ],
+    "uses": [
+      "CH01.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BoundaryTensor.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_tensor.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.THM001",
+    "title": "Exact orders of a single signed population",
+    "hypotheses": "One probability law projected to every divisor of P, with Haar on each quotient.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "ISO.R30",
+      "ISO.R37",
+      "ARC.S03.12",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH01.LEM003",
+      "CH13.LEM002",
+      "CH17.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BoundaryTensor.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_tensor.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.PROP001",
+    "title": "Best possible TV bound from a quadratic budget",
+    "hypotheses": "All probabilities on Q cells under a nonnegative upper bound on the centred density energy.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.11",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH17.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BoundaryTensor.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_tensor.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.COR001",
+    "title": "The sharp envelope for indivisible votes",
+    "hypotheses": "A feasible energy budget and N positive unit votes on Q cells, Q at least two.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R19"
+    ],
+    "uses": [
+      "CH17.PROP001",
+      "CH16.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BoundaryTensor.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_tensor.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.LEM002",
+    "title": "Three signed contributions to one update",
+    "hypotheses": "Finite stochastic map from N cells to S cells. Input observed at a divisor Q of N. The sharp local coefficient assumes positive coarse masses and a nonconstant event score within some fibre.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "ISO.R22",
+      "ARC.S03.14",
+      "ARC.S09.02"
+    ],
+    "uses": [
+      "CH13.LEM003",
+      "CH17.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BoundaryTransport.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_transport.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.THM002",
+    "title": "Transport through a changing sequence of resolutions",
+    "hypotheses": "Finite chain of fixed stochastic kernels with arbitrary compatible fine spaces and observed divisor at each time. The universal loss test compares a single observed output with the full incoming energy.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P23",
+      "ARC.S09.03",
+      "ARC.S09.07"
+    ],
+    "uses": [
+      "CH17.LEM002",
+      "CH17.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BoundaryTransport.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_transport.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.PROP002",
+    "title": "Worst output with a prescribed fine energy budget",
+    "hypotheses": "Fixed finite kernel, fixed input fibre masses, nonnegative radius, all probability laws in the indicated quadratic ball.",
+    "status": "proved",
+    "sources": [
+      "GEN.P23",
+      "ISO.R22",
+      "ARC.S03.15"
+    ],
+    "uses": [
+      "CH17.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH17-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BoundaryTransport.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_transport.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.COR002",
+    "title": "A sharp plateau for one legal ACV choice",
+    "hypotheses": "One deterministic ACV step, V on B and X otherwise. Haar input modulo Q a positive power of three and bounded energy modulo 3Q. Count the transported masses.",
+    "status": "proved",
+    "sources": [
+      "GEN.P23",
+      "GEN.P29",
+      "ISO.R22"
+    ],
+    "uses": [
+      "CH17.LEM002",
+      "CH17.PROP002",
+      "CH03.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BoundaryTransport.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_transport.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.LEM003",
+    "title": "Centre each signed contribution at the actual mass",
+    "hypotheses": "Finite linear combination of rail histograms with nonnegative final cell masses of positive total.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P31",
+      "DIA.L29",
+      "DIA.L38"
+    ],
+    "uses": [
+      "CH16.PROP001",
+      "CH16.COR001",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RailGram.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_gram.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.THM003",
+    "title": "Pair intersections determine the whole energy tensor",
+    "hypotheses": "Same signed representation at every quotient. Residual arcs require unit strides. The full histogram formula allows arbitrary strides.",
+    "status": "proved",
+    "sources": [
+      "ISO.R19",
+      "ISO.R38",
+      "GEN.P26",
+      "ARC.S03.11"
+    ],
+    "uses": [
+      "CH17.LEM003",
+      "CH17.THM001",
+      "CH17.COR001",
+      "CH16.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RailGram.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_gram.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.PROP003",
+    "title": "Pair costs in logarithmically many divisions",
+    "hypotheses": "A pair of progressions with invertible steps at Q greater than one.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "ARC.S03.07"
+    ],
+    "uses": [
+      "CH17.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH17-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RailGram.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_gram.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.COR003",
+    "title": "A common direction needs only the endpoints",
+    "hypotheses": "Common invertible step and signed rail coefficients as in (17).",
+    "status": "proved",
+    "sources": [
+      "GEN.P26",
+      "DIA.L35",
+      "ARC.S09.02"
+    ],
+    "uses": [
+      "CH17.THM003",
+      "CH14.LEM007",
+      "CH14.THM007"
+    ],
+    "figures": [
+      "Figures/Original/CH17-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RailGram.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_gram.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.LEM004",
+    "title": "The energy left by a prescribed cube",
+    "hypotheses": "Any probability on a finite cyclic group of order Q greater than one, with independent fair switches and exact copies of the input.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "ISO.R30",
+      "DIA.L42"
+    ],
+    "uses": [
+      "CH06.LEM001",
+      "CH17.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CubeBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_cube.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.THM004",
+    "title": "The optimal choice after observing the boundary",
+    "hypotheses": "A nonempty menu of direction lists closed under unit dilation. The input law is observed before a common design is selected.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "ISO.R30",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH17.LEM004",
+      "CH17.THM001",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH17-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CubeBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_cube.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.PROP004",
+    "title": "One dilation suffices on a prime wheel",
+    "hypotheses": "Prime modulus and all binary direction lists of a fixed positive length. One common multiplier can depend on the input law.",
+    "status": "proved",
+    "sources": [
+      "ISO.R19",
+      "ISO.R38",
+      "GEN.P04"
+    ],
+    "uses": [
+      "CH17.THM004",
+      "CH17.LEM004",
+      "CH15.PROP004"
+    ],
+    "figures": [
+      "Figures/Original/CH17-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CubeBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_cube.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.COR004",
+    "title": "The sharp compound loss at six cells",
+    "hypotheses": "Modulus six, all direction lists, any positive number of independent fair switches.",
+    "status": "proved",
+    "sources": [
+      "ISO.R30",
+      "GEN.P06",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH17.LEM004",
+      "CH17.THM004"
+    ],
+    "figures": [
+      "Figures/Original/CH17-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/CubeBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_cube.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.LEM005",
+    "title": "The cost of a mirror is a sum count",
+    "hypotheses": "Two finite probability laws, a freely positioned full reflection of the second, and a labelled mixture of positive proportions.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.04",
+      "ARC.S09.02",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH13.LEM004",
+      "CH16.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorChoice.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_mirror.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.THM005",
+    "title": "A single mirror with a saving along an entire chain",
+    "hypotheses": "One strictly increasing divisor chain and unrestricted choice of each successive lift of the mirror parameter.",
+    "status": "proved",
+    "sources": [
+      "ARC.S09.02",
+      "GEN.P02",
+      "ISO.R37"
+    ],
+    "uses": [
+      "CH17.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH17-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorChoice.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_mirror.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.PROP005",
+    "title": "A weighted choice on the divisor lattice",
+    "hypotheses": "Nonnegative weights on all divisors of one modulus, using the same two laws and one mirror parameter throughout.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "GEN.P06",
+      "ISO.R37"
+    ],
+    "uses": [
+      "CH17.LEM005",
+      "CH17.THM001",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH17-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorChoice.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_mirror.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.COR005",
+    "title": "All common optima for two parallel rails",
+    "hypotheses": "Two positive rail lengths, one common step coprime to the full modulus, equal votes and unrestricted reflection of the second rail.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R38",
+      "ARC.S03.08"
+    ],
+    "uses": [
+      "CH17.LEM005",
+      "CH01.PROP001",
+      "CH16.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorChoice.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_mirror.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.LEM006",
+    "title": "The part of the error that no rotation can move",
+    "hypotheses": "One affine rotation with a fixed centre on a finite cyclic group, applied to equally weighted copies of a probability law. Stride coprime to the period.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.01",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH04.LEM001",
+      "CH04.THM001",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH17-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpiralBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_spiral.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.THM006",
+    "title": "Sharp energy loss for an incomplete turn",
+    "hypotheses": "As in (41), for any positive number of copies. Sharpness for each fixed allowed stride requires rotation period greater than one.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.01",
+      "ARC.S04.04",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH17.LEM006"
+    ],
+    "figures": [
+      "Figures/Original/CH17-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpiralBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_spiral.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.PROP006",
+    "title": "Exact savings from changing the generator",
+    "hypotheses": "One rotation, a uniform unit stride and any positive number of labelled copies. The bound in (46) requires prime-power temporal order.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.01",
+      "GEN.P01",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH17.LEM006",
+      "CH16.THM006",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpiralBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_spiral.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.COR006",
+    "title": "One stride for every digit of a nested spiral",
+    "hypotheses": "Odd prime q, multiplier u with v_q(u−1)=1, finite nested tower and an invariant restriction on the class of the centre. T at least two.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.01",
+      "ARC.S04.05",
+      "GEN.P03"
+    ],
+    "uses": [
+      "CH04.THM001",
+      "CH17.LEM006",
+      "CH17.PROP006"
+    ],
+    "figures": [
+      "Figures/Original/CH17-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SpiralBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_spiral.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.LEM007",
+    "title": "Three first waits erase the last observed trit",
+    "hypotheses": "Positive odd root, prescribed pattern of at least two Xs, exact free V budget including the terminal gap, q a power of three above one.",
+    "status": "proved",
+    "sources": [
+      "DIA.L35",
+      "ISO.R19",
+      "GEN.P26"
+    ],
+    "uses": [
+      "CH07.LEM002",
+      "CH08.THM005",
+      "CH09.THM013"
+    ],
+    "figures": [
+      "Figures/Original/CH17-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PascalBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_pascal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.THM007",
+    "title": "Compounding the savings through all horizontal letters",
+    "hypotheses": "Same schedules at depth at least one, counted equally. Differences compare siblings. Normalized inequalities use a positive actual total.",
+    "status": "proved",
+    "sources": [
+      "DIA.L35",
+      "GEN.P26",
+      "GEN.P27",
+      "ISO.R25"
+    ],
+    "uses": [
+      "CH17.LEM007",
+      "CH07.LEM002",
+      "CH17.LEM001",
+      "CH17.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PascalBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_pascal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.PROP007",
+    "title": "The boundary at the opposite end of the period",
+    "hypotheses": "Fixed positive depth and pattern, including terminal waits. Negative waits are evaluated on ternary residues only.",
+    "status": "proved",
+    "sources": [
+      "DIA.L35",
+      "GEN.P26"
+    ],
+    "uses": [
+      "CH08.LEM004",
+      "CH08.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH17-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PascalBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_pascal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.COR007",
+    "title": "Simultaneous balanced layers in the reduced tree",
+    "hypotheses": "Reduced root 1, equal counts of distinct endpoints at the exact budgets of (55), depth at least two.",
+    "status": "proved",
+    "sources": [
+      "GEN.P27",
+      "ISO.R25"
+    ],
+    "uses": [
+      "CH17.PROP007",
+      "CH08.THM005",
+      "CH07.COR001",
+      "CH09.THM013"
+    ],
+    "figures": [
+      "Figures/Original/CH17-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PascalBoundary.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_pascal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.LEM008",
+    "title": "The energy available at the next digit",
+    "hypotheses": "Positive packet shares summing to one and independent uniform lifts from a divisor A to B.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "ARC.S03.13",
+      "ARC.S09.03"
+    ],
+    "uses": [
+      "CH17.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/JointPlacement.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_placement.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.THM008",
+    "title": "The compounded boundary-energy theorem",
+    "hypotheses": "Finitely many prescribed divisors of P. Each packet translates freely subject only to the initial residue. Internal geometry and weights are fixed.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.08",
+      "ARC.S03.13",
+      "GEN.P02",
+      "GEN.P26",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH17.LEM008",
+      "CH17.PROP001",
+      "CH17.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH17-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/JointPlacement.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_placement.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.PROP008",
+    "title": "A logarithmic loss is necessary for rigid packets",
+    "hypotheses": "Worst case over freely translatable rigid packets and requested quotients. The lower construction uses incomparable products on a sufficiently large primorial.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.10",
+      "ARC.S03.12",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH17.THM008",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH17-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/JointPlacement.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_placement.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH17.COR008",
+    "title": "From the linear rail estimate to a square-root gain",
+    "hypotheses": "Individually movable arithmetic progressions with unit steps modulo P and equal votes. Distinct lifts have unrestricted numerical room.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P02",
+      "GEN.P26",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH17.THM008",
+      "CH17.THM003",
+      "CH17.LEM001",
+      "CH17.PROP001",
+      "CH16.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH17-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/JointPlacement.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch17_placement.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR008",
+    "supersedes": null
   }
 ]

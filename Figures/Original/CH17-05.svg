@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt17-5-title pt17-5-desc">
+<title id="pt17-5-title">What a common cell costs</title>
+<desc id="pt17-5-desc">The first rail starts at zero and takes steps of two. When the start of the second rail moves from one to three, the tails overlap once instead of twice. The cross entry falls from two to minus five.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 17      ·      FIG. 17.5</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">What a common cell costs</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each rail makes a full turn modulo seven. The coloured cells show the extra visits after that turn.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="169" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">RESIDUE</text>
+<text x="211" y="169" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="271" y="169" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="331" y="169" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="391" y="169" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="451" y="169" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="511" y="169" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="571" y="169" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="805" y="169" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">GRAM MATRIX</text>
+<line x1="646" y1="150" x2="646" y2="475" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="212" font-size="17" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">Start 0, step 2</text>
+<rect x="185" y="187" width="52" height="38" rx="5" fill="#EEE8F9"/>
+<text x="211" y="213" font-size="20" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="245" y="187" width="52" height="38" rx="5" fill="#E9EEEC"/>
+<rect x="305" y="187" width="52" height="38" rx="5" fill="#DBF0E9"/>
+<text x="331" y="213" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="365" y="187" width="52" height="38" rx="5" fill="#E9EEEC"/>
+<rect x="425" y="187" width="52" height="38" rx="5" fill="#EEE8F9"/>
+<text x="451" y="213" font-size="20" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="485" y="187" width="52" height="38" rx="5" fill="#E9EEEC"/>
+<rect x="545" y="187" width="52" height="38" rx="5" fill="#E9EEEC"/>
+<rect x="708" y="187" width="92" height="38" rx="5" fill="#E9EEEC"/>
+<text x="754" y="213" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="810" y="187" width="92" height="38" rx="5" fill="#FCE5D5"/>
+<text x="856" y="213" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="40" y="256" font-size="17" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">Start 1, step 3</text>
+<rect x="185" y="231" width="52" height="38" rx="5" fill="#EEE8F9"/>
+<text x="211" y="257" font-size="20" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="245" y="231" width="52" height="38" rx="5" fill="#E1ECFB"/>
+<text x="271" y="257" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="305" y="231" width="52" height="38" rx="5" fill="#E9EEEC"/>
+<rect x="365" y="231" width="52" height="38" rx="5" fill="#E1ECFB"/>
+<text x="391" y="257" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="425" y="231" width="52" height="38" rx="5" fill="#EEE8F9"/>
+<text x="451" y="257" font-size="20" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="485" y="231" width="52" height="38" rx="5" fill="#E9EEEC"/>
+<rect x="545" y="231" width="52" height="38" rx="5" fill="#E9EEEC"/>
+<rect x="708" y="231" width="92" height="38" rx="5" fill="#FCE5D5"/>
+<text x="754" y="257" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="810" y="231" width="92" height="38" rx="5" fill="#E9EEEC"/>
+<text x="856" y="257" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">12</text>
+<text x="40" y="308" font-size="16" fill="#6B4E9B" font-weight="600" text-anchor="start" letter-spacing="0">Common cells</text>
+<line x1="192" y1="279" x2="230" y2="279" stroke="#6B4E9B" stroke-width="2.2"/>
+<text x="211" y="309" font-size="21" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">↑</text>
+<line x1="432" y1="279" x2="470" y2="279" stroke="#6B4E9B" stroke-width="2.2"/>
+<text x="451" y="309" font-size="21" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">↑</text>
+<text x="805" y="308" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">TV = 2/21</text>
+<text x="40" y="369" font-size="17" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">Start 0, step 2</text>
+<rect x="185" y="344" width="52" height="38" rx="5" fill="#DBF0E9"/>
+<text x="211" y="370" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="245" y="344" width="52" height="38" rx="5" fill="#E9EEEC"/>
+<rect x="305" y="344" width="52" height="38" rx="5" fill="#EEE8F9"/>
+<text x="331" y="370" font-size="20" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="365" y="344" width="52" height="38" rx="5" fill="#E9EEEC"/>
+<rect x="425" y="344" width="52" height="38" rx="5" fill="#DBF0E9"/>
+<text x="451" y="370" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="485" y="344" width="52" height="38" rx="5" fill="#E9EEEC"/>
+<rect x="545" y="344" width="52" height="38" rx="5" fill="#E9EEEC"/>
+<rect x="708" y="344" width="92" height="38" rx="5" fill="#E9EEEC"/>
+<text x="754" y="370" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="810" y="344" width="92" height="38" rx="5" fill="#DBF0E9"/>
+<text x="856" y="370" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">−5</text>
+<text x="40" y="413" font-size="17" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">Start 3, step 3</text>
+<rect x="185" y="388" width="52" height="38" rx="5" fill="#E9EEEC"/>
+<rect x="245" y="388" width="52" height="38" rx="5" fill="#E9EEEC"/>
+<rect x="305" y="388" width="52" height="38" rx="5" fill="#EEE8F9"/>
+<text x="331" y="414" font-size="20" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="365" y="388" width="52" height="38" rx="5" fill="#E1ECFB"/>
+<text x="391" y="414" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="425" y="388" width="52" height="38" rx="5" fill="#E9EEEC"/>
+<rect x="485" y="388" width="52" height="38" rx="5" fill="#E1ECFB"/>
+<text x="511" y="414" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="545" y="388" width="52" height="38" rx="5" fill="#E1ECFB"/>
+<text x="571" y="414" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="708" y="388" width="92" height="38" rx="5" fill="#DBF0E9"/>
+<text x="754" y="414" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">−5</text>
+<rect x="810" y="388" width="92" height="38" rx="5" fill="#E9EEEC"/>
+<text x="856" y="414" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">12</text>
+<text x="40" y="465" font-size="16" fill="#6B4E9B" font-weight="600" text-anchor="start" letter-spacing="0">Common cell</text>
+<line x1="312" y1="436" x2="350" y2="436" stroke="#6B4E9B" stroke-width="2.2"/>
+<text x="331" y="466" font-size="21" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">↑</text>
+<text x="805" y="465" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">TV = 1/21</text>
+<line x1="40" y1="327" x2="958" y2="327" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The diagonal entries stay at 12. The two cross entries change from +2 to −5, halving the energy.</text>
+</g>
+</svg>

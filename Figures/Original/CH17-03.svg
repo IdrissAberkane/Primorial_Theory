@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt17-3-title pt17-3-desc">
+<title id="pt17-3-title">A hidden digit cancels two visible charges</title>
+<desc id="pt17-3-desc">The inherited charge one eighth and generated charge one quarter cancel against the hidden charge minus three eighths. The next step halves them all and generates one half.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 17      ·      FIG. 17.3</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">A hidden digit cancels two visible charges</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Signed density at output 0. The other cell has the same contributions with signs reversed.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="175" font-size="22" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">First output</text>
+<line x1="295" y1="191" x2="295" y2="396" stroke="#516779" stroke-width="1"/>
+<text x="40" y="220" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Inherited</text>
+<rect x="295" y="202" width="27.5" height="26" rx="3" fill="#215EA6"/>
+<text x="473" y="221" font-size="18" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">+1/8</text>
+<text x="40" y="270" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Generated</text>
+<rect x="295" y="252" width="55.0" height="26" rx="3" fill="#006E66"/>
+<text x="473" y="271" font-size="18" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">+1/4</text>
+<text x="40" y="320" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Hidden</text>
+<rect x="212.5" y="302" width="82.5" height="26" rx="3" fill="#A74024"/>
+<text x="473" y="321" font-size="18" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">−3/8</text>
+<text x="40" y="370" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">New charge</text>
+<text x="473" y="371" font-size="18" fill="#516779" font-weight="700" text-anchor="end" letter-spacing="0">0</text>
+<line x1="40" y1="408" x2="473" y2="408" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="453" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Total density defect</text>
+<text x="473" y="454" font-size="24" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">0</text>
+<text x="520" y="175" font-size="22" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Second output</text>
+<line x1="775" y1="191" x2="775" y2="396" stroke="#516779" stroke-width="1"/>
+<text x="520" y="220" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Inherited</text>
+<rect x="775" y="202" width="13.75" height="26" rx="3" fill="#215EA6"/>
+<text x="953" y="221" font-size="18" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">+1/16</text>
+<text x="520" y="270" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Generated</text>
+<rect x="775" y="252" width="27.5" height="26" rx="3" fill="#006E66"/>
+<text x="953" y="271" font-size="18" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">+1/8</text>
+<text x="520" y="320" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Hidden</text>
+<rect x="733.75" y="302" width="41.25" height="26" rx="3" fill="#A74024"/>
+<text x="953" y="321" font-size="18" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">−3/16</text>
+<text x="520" y="370" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">New charge</text>
+<rect x="775" y="352" width="110.0" height="26" rx="3" fill="#6B4E9B"/>
+<text x="953" y="371" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">+1/2</text>
+<line x1="520" y1="408" x2="953" y2="408" stroke="#CCD9DB" stroke-width="1"/>
+<text x="520" y="453" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Total density defect</text>
+<text x="953" y="454" font-size="24" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">+1/2</text>
+<line x1="495" y1="155" x2="495" y2="470" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The second rule halves each earlier charge and sends half of cell 1 to cell 0.</text>
+</g>
+</svg>
