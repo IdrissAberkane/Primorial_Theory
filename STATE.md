@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 020 · 13 December 2026 · [The grand cooperation of symmetries](Sessions/020.md)**
+
+[Chapter 19](Chapters/CH19.md) closes Book VI at local tag `chapter-19`. Its 32 results have 102 direct dependencies, sixteen coloured figures and eight Lean units. [Roadmap status](ROADMAP_STATUS.md) tracks the five subsequent briefs. The user’s “next” means continue the manuscript with the next approved chapter.
+
 **Checkpoint 019 · 13 December 2026 · [The integrated CCT and arithmetic volume rigidity](Sessions/019.md)**
 
 [Chapter 18](Chapters/CH18.md) continues Book VI at local tag `chapter-18`. Its 32 results have 95 direct dependencies, sixteen coloured figures and eight Lean units. [Roadmap status](ROADMAP_STATUS.md) tracks the six subsequent briefs.
@@ -97,10 +101,12 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 | Record | Current scope |
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
-| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md), [CH15](Chapters/CH15.md), [CH16](Chapters/CH16.md), [CH17](Chapters/CH17.md) and [CH18](Chapters/CH18.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 475 manuscript results. Session 019 adds 32 results. |
-| [Proof audit](PROOF_AUDIT.md) | 475 entries with partial formal coverage. All 443 previous entries retain their prior scope. |
-| [Verification](Lean/README.md) | 2,778 checked theorems in 160 units, 138 certificates and 268 reproducible chapter figures. |
+| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md), [CH15](Chapters/CH15.md), [CH16](Chapters/CH16.md), [CH17](Chapters/CH17.md), [CH18](Chapters/CH18.md) and [CH19](Chapters/CH19.md) have manuscript text. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 507 manuscript results. Session 020 adds 32 results. |
+| [Proof audit](PROOF_AUDIT.md) | 507 entries with partial formal coverage. All 475 previous entries retain their prior scope. |
+| [Verification](Lean/README.md) | 2,894 checked theorems in 168 units, 146 certificates and 284 reproducible chapter figures. |
+
+**Chapter 19 scope.** Equations (1)–(8) account for every atom in a fractional packing. In (19)–(24) disjoint exchanges control clipped physical annuli for full horizontal patterns, including growing precision and depth. Parts D–F give weighted box estimates, repeated angular masks and the exact joint packet quotas in the stated family. Equations (49)–(60) give entropy bounds inside actual sibling fibres. Equation (63) applies to any inherited label, including the missing set, with the whole interval as denominator and growing depth for the rates. Equation (64) is relative to selected disjoint descendants. Neither implies full reach.
 
 **Chapter 18 scope.** Equations (12)–(16) bound the signed error using the actual cuts. Under the moving square root, (19) gives the leading signed density after grid subtraction, (23) the eventual positive mean spin on doubling windows, and (27) the exact zero-count identity. The constant in (24) uses the prime number theorem. For complete prime tuples use (36), for repeated boxes (47), and for several digits of one prime (52)–(56). The optimum in (60) concerns expected constraints and (64) shows the deterministic distinction.
 
@@ -142,4 +148,4 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 
 **Chapter 5 scope.** CH05.THM001 proves the proposed exponent $1/48$. CH05.THM002 improves it to $7/164$ with a logarithmic factor and hence $1/24$ without it. Use the complete prime count through $\sqrt n$ for angular errors and the complete odd-prime count for spin confinement. At a prime square the inclusive list adds one zero. For a band mean reinstate the factor in CH05.COR002. The horizontal estimates in ARC §§07–08 are available. Vertical sector counts require a finite-grid correction. The weighted assertion in GEN.P31 has its own audit entry. For a fixed layer distinguish a common cutoff on prime bases from a ceiling on moduli, as in CH05.COR003 and PROP003. Earlier orientation and dimension conventions are recorded in [Session 004](Sessions/004.md) and [Session 003](Sessions/003.md).
 
-Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH19 · The grand cooperation of symmetries](Chapters/CH19.md) in Book VI. Wait for the user's direction. Final offline HTML assembly remains deferred.
+Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. On “next”, continue with [CH20 · The Legendre window $(p,p^2]$](Chapters/CH20.md) in Book VII. Final offline HTML assembly remains deferred.

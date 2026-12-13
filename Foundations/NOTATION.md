@@ -48,6 +48,18 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 
 **Arithmodynamics** studies these entropies, constrained transformations and expenditure. A permutation, a coordinate average and a refinement of an observation are three different operations. Specify the measure before and after each operation. In particular, entropy and normalized Haarness have different denominators under refinement. See [GEN#P06][], [ARC#s03][], [ARC#s09][] and [ARC#s10][].
 
+### Cooperation of symmetries in [Chapter 19](../Chapters/CH19.md)
+
+| Notation | Convention |
+|---|---|
+| $w_i,p_{ij},x_j,R$ | Capacity of atom $i$, packet probability at the atom, assigned packet mass and total unused capacity. Different occurrences share one capacity when the population counts distinct endpoints. |
+| $T^k y,G_i,e_i,B_i$ | Ancestor under the accelerated map on odd integers, successive valuations, cumulative expenditure and offset satisfying $2^{e_i}T^i y=3^i y+B_i$. Include the loop at one in the backward coding experiment. |
+| $F_k,p_F,D_k(Q),R_k(Q)$ | The pair $([B_k]_{3^k},e_k)$, the sibling residue law conditional on this pair, mean total variation and mean fraction left by complete transversals. Average after conditioning with the original binary frequencies. |
+| $v,g_i,P_i,j_i$ | Further Vs after reaching 5, gap counts including both ends, legal step $3^{k-i+1}$ and quotient within a pair of gaps in (17). Parts C and D use $q=3^r$. |
+| $C_{k,m},\Delta_{k,r}^{(m)},A_j(m)$ | Add the observation $[B_k]_m$ to the retained data, measure the entropy deficit in the next $r$ trits, and bound the deficit at the coprime clock using $j$ early costs. All entropies use natural logs. |
+| $S(y),P_N,H_N,\Omega_N(d)$ | Inclusive odd-prime spin sum, prime count through $\sqrt N$, largest absolute normalized spin on the doubling interval and a bound for normalized spin variation at distance $d$. |
+| $m,L$ | Part F uses binary precision and spare V count. In (63) the letters refer to the factor of $Q$ coprime to six and the interval length in odd slots. Equation (64) resumes the notation of Part F. |
+
 ### Integrated CCT in [Chapter 18](../Chapters/CH18.md)
 
 | Notation | Convention |

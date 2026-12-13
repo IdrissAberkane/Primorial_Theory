@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt19-9-title pt19-9-desc">
+<title id="pt19-9-title">Where the repeated holes go</title>
+<desc id="pt19-9-desc">Two copies of the heights 3, 2, 1, 0 add to 5, 3, 1, 0, 3 on clock five. Ticks 4 and 0 collect the full excess of five quarters.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 19      ·      FIG. 19.9</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Where the repeated holes go</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Keep 400 and 404 in the interval from 400 to 407. Heights use units of one quarter.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="364" y="164" font-size="16" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">Block 1</text>
+<rect x="180" y="178" width="87" height="36" rx="5" fill="#006E66"/>
+<text x="223" y="202" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">400</text>
+<text x="223" y="244" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="273" y="178" width="87" height="36" rx="5" fill="#DBF0E9"/>
+<text x="316" y="202" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">401</text>
+<text x="316" y="244" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="366" y="178" width="87" height="36" rx="5" fill="#DBF0E9"/>
+<text x="409" y="202" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">402</text>
+<text x="409" y="244" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="459" y="178" width="87" height="36" rx="5" fill="#DBF0E9"/>
+<text x="502" y="202" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">403</text>
+<text x="502" y="244" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="758" y="164" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">Block 2</text>
+<rect x="574" y="178" width="87" height="36" rx="5" fill="#215EA6"/>
+<text x="617" y="202" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">404</text>
+<text x="617" y="244" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="667" y="178" width="87" height="36" rx="5" fill="#E1ECFB"/>
+<text x="710" y="202" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">405</text>
+<text x="710" y="244" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="760" y="178" width="87" height="36" rx="5" fill="#E1ECFB"/>
+<text x="803" y="202" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">406</text>
+<text x="803" y="244" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="853" y="178" width="87" height="36" rx="5" fill="#E1ECFB"/>
+<text x="896" y="202" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">407</text>
+<text x="896" y="244" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="40" y="202" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Integer</text>
+<text x="40" y="243" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Height × 4</text>
+<line x1="40" y1="262" x2="960" y2="262" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="297" font-size="17" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">After folding  /  modulo 5</text>
+<rect x="53" y="307" width="98" height="173" rx="6" fill="#FCE5D5"/>
+<rect x="70" y="375" width="64" height="47" rx="2" fill="#006E66"/>
+<rect x="70" y="343" width="64" height="31" rx="2" fill="#215EA6"/>
+<text x="102" y="334" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="102" y="449" font-size="15" fill="#102D47" font-weight="550" text-anchor="middle" letter-spacing="0">Tick 0</text>
+<text x="102" y="472" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">+2</text>
+<rect x="178" y="391" width="64" height="31" rx="2" fill="#006E66"/>
+<rect x="178" y="375" width="64" height="15" rx="2" fill="#215EA6"/>
+<text x="210" y="366" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="210" y="449" font-size="15" fill="#102D47" font-weight="550" text-anchor="middle" letter-spacing="0">Tick 1</text>
+<text x="210" y="472" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">−2</text>
+<rect x="286" y="407" width="64" height="15" rx="2" fill="#006E66"/>
+<text x="318" y="398" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="318" y="449" font-size="15" fill="#102D47" font-weight="550" text-anchor="middle" letter-spacing="0">Tick 2</text>
+<text x="318" y="472" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">−2</text>
+<text x="426" y="414" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="426" y="449" font-size="15" fill="#102D47" font-weight="550" text-anchor="middle" letter-spacing="0">Tick 3</text>
+<text x="426" y="472" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="485" y="307" width="98" height="173" rx="6" fill="#FCE5D5"/>
+<rect x="502" y="375" width="64" height="47" rx="2" fill="#215EA6"/>
+<text x="534" y="366" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="534" y="449" font-size="15" fill="#102D47" font-weight="550" text-anchor="middle" letter-spacing="0">Tick 4</text>
+<text x="534" y="472" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">+3</text>
+<line x1="607" y1="289" x2="607" y2="472" stroke="#CCD9DB" stroke-width="1"/>
+<text x="636" y="317" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Signed change × 4</text>
+<text x="636" y="350" font-size="17" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Subtract the previous pile.</text>
+<text x="636" y="379" font-size="17" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Ticks 4 and 0 gain together.</text>
+<text x="636" y="433" font-size="30" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">3 + 2 = 5</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The largest sector excess is (5 − 0) / 4 = 5/4. The zero pile at tick 3 fixes the starting edge.</text>
+</g>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt19-10-title pt19-10-desc">
+<title id="pt19-10-title">Ancestry and ternary phase in one window</title>
+<desc id="pt19-10-desc">Three dyadic positions appear in each block. Every group of three on a row visits all three trits. The six integers in trit zero recur at spacing 48.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 19      ·      FIG. 19.10</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Ancestry and ternary phase in one window</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Odds from 401 to 495. Keep leaves C and VA after reading at least two binary digits.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="153" y="149" width="383" height="36" rx="5" fill="#EEE8F9"/>
+<text x="344" y="173" font-size="17" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">First 48 integers</text>
+<rect x="579" y="149" width="383" height="36" rx="5" fill="#EEE8F9"/>
+<text x="770" y="173" font-size="17" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">Next 48 integers</text>
+<text x="40" y="173" font-size="17" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Leaf</text>
+<text x="40" y="235" font-size="22" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">C</text>
+<text x="40" y="261" font-size="14" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Offset 1</text>
+<rect x="153" y="204" width="123" height="74" rx="6" fill="#FCE5D5"/>
+<text x="214" y="236" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">401</text>
+<text x="214" y="261" font-size="15" fill="#A74024" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 2</text>
+<rect x="283" y="204" width="123" height="74" rx="6" fill="#006E66"/>
+<text x="344" y="236" font-size="22" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">417</text>
+<text x="344" y="261" font-size="15" fill="#FCFCF8" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 0</text>
+<rect x="413" y="204" width="123" height="74" rx="6" fill="#E1ECFB"/>
+<text x="474" y="236" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">433</text>
+<text x="474" y="261" font-size="15" fill="#215EA6" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 1</text>
+<rect x="579" y="204" width="123" height="74" rx="6" fill="#FCE5D5"/>
+<text x="640" y="236" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">449</text>
+<text x="640" y="261" font-size="15" fill="#A74024" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 2</text>
+<rect x="709" y="204" width="123" height="74" rx="6" fill="#006E66"/>
+<text x="770" y="236" font-size="22" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">465</text>
+<text x="770" y="261" font-size="15" fill="#FCFCF8" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 0</text>
+<rect x="839" y="204" width="123" height="74" rx="6" fill="#E1ECFB"/>
+<text x="900" y="236" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">481</text>
+<text x="900" y="261" font-size="15" fill="#215EA6" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 1</text>
+<text x="40" y="333" font-size="22" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">VA</text>
+<text x="40" y="359" font-size="14" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Offset 3</text>
+<rect x="153" y="302" width="123" height="74" rx="6" fill="#E1ECFB"/>
+<text x="214" y="334" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">403</text>
+<text x="214" y="359" font-size="15" fill="#215EA6" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 1</text>
+<rect x="283" y="302" width="123" height="74" rx="6" fill="#FCE5D5"/>
+<text x="344" y="334" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">419</text>
+<text x="344" y="359" font-size="15" fill="#A74024" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 2</text>
+<rect x="413" y="302" width="123" height="74" rx="6" fill="#006E66"/>
+<text x="474" y="334" font-size="22" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">435</text>
+<text x="474" y="359" font-size="15" fill="#FCFCF8" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 0</text>
+<rect x="579" y="302" width="123" height="74" rx="6" fill="#E1ECFB"/>
+<text x="640" y="334" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">451</text>
+<text x="640" y="359" font-size="15" fill="#215EA6" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 1</text>
+<rect x="709" y="302" width="123" height="74" rx="6" fill="#FCE5D5"/>
+<text x="770" y="334" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">467</text>
+<text x="770" y="359" font-size="15" fill="#A74024" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 2</text>
+<rect x="839" y="302" width="123" height="74" rx="6" fill="#006E66"/>
+<text x="900" y="334" font-size="22" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">483</text>
+<text x="900" y="359" font-size="15" fill="#FCFCF8" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 0</text>
+<text x="40" y="431" font-size="22" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">C</text>
+<text x="40" y="457" font-size="14" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Offset 9</text>
+<rect x="153" y="400" width="123" height="74" rx="6" fill="#E1ECFB"/>
+<text x="214" y="432" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">409</text>
+<text x="214" y="457" font-size="15" fill="#215EA6" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 1</text>
+<rect x="283" y="400" width="123" height="74" rx="6" fill="#FCE5D5"/>
+<text x="344" y="432" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">425</text>
+<text x="344" y="457" font-size="15" fill="#A74024" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 2</text>
+<rect x="413" y="400" width="123" height="74" rx="6" fill="#006E66"/>
+<text x="474" y="432" font-size="22" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">441</text>
+<text x="474" y="457" font-size="15" fill="#FCFCF8" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 0</text>
+<rect x="579" y="400" width="123" height="74" rx="6" fill="#E1ECFB"/>
+<text x="640" y="432" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">457</text>
+<text x="640" y="457" font-size="15" fill="#215EA6" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 1</text>
+<rect x="709" y="400" width="123" height="74" rx="6" fill="#FCE5D5"/>
+<text x="770" y="432" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">473</text>
+<text x="770" y="457" font-size="15" fill="#A74024" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 2</text>
+<rect x="839" y="400" width="123" height="74" rx="6" fill="#006E66"/>
+<text x="900" y="432" font-size="22" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">489</text>
+<text x="900" y="457" font-size="15" fill="#FCFCF8" font-weight="500" text-anchor="middle" letter-spacing="0">Trit 0</text>
+<line x1="558" y1="152" x2="558" y2="473" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Each row contains two complete triples. The dark cells select trit zero within the chosen leaves.</text>
+</g>
+</svg>

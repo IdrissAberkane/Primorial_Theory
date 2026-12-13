@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt19-14-title pt19-14-desc">
+<title id="pt19-14-title">One complete triple and one unused sibling</title>
+<desc id="pt19-14-desc">First costs 1, 7, 13 and 19 give next trits 0, 2, 1 and 0. Reflection gives sibling residues 1, 2, 0 and 1. The first three siblings form a complete triple.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 19      ·      FIG. 19.14</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One complete triple and one unused sibling</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">All four paths end at ancestor 17 in two steps. The total cost is 20 and the offset is 5 modulo 9.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="103" y="171" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Costs</text>
+<text x="253" y="171" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Offset B</text>
+<text x="400" y="171" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">B mod 27</text>
+<text x="532" y="171" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Next trit</text>
+<text x="718" y="171" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Sibling y</text>
+<text x="892" y="171" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">y mod 3</text>
+<rect x="40" y="192" width="919" height="42" rx="6" fill="#DBF0E9"/>
+<text x="103" y="220" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1 + 19</text>
+<text x="253" y="220" font-size="20" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<text x="400" y="220" font-size="20" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<text x="532" y="220" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="718" y="220" font-size="20" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1,980,643</text>
+<text x="892" y="220" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="40" y="245" width="919" height="42" rx="6" fill="#DBF0E9"/>
+<text x="103" y="273" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">7 + 13</text>
+<text x="253" y="273" font-size="20" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">131</text>
+<text x="400" y="273" font-size="20" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">23</text>
+<text x="532" y="273" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="718" y="273" font-size="20" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1,980,629</text>
+<text x="892" y="273" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="40" y="298" width="919" height="42" rx="6" fill="#DBF0E9"/>
+<text x="103" y="326" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">13 + 7</text>
+<text x="253" y="326" font-size="20" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">8,195</text>
+<text x="400" y="326" font-size="20" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">14</text>
+<text x="532" y="326" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="718" y="326" font-size="20" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1,979,733</text>
+<text x="892" y="326" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="40" y1="351" x2="958" y2="351" stroke="#516779" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="40" y="363" width="919" height="42" rx="6" fill="#FCE5D5"/>
+<text x="103" y="391" font-size="20" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">19 + 1</text>
+<text x="253" y="391" font-size="20" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">524,291</text>
+<text x="400" y="391" font-size="20" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<text x="532" y="391" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="718" y="391" font-size="20" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1,922,389</text>
+<text x="892" y="391" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<circle cx="51" cy="458" r="5" fill="#006E66"/>
+<text x="64" y="464" font-size="18" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">Full packet   ·   three votes</text>
+<circle cx="374" cy="458" r="5" fill="#A74024"/>
+<text x="387" y="464" font-size="18" fill="#A74024" font-weight="650" text-anchor="start" letter-spacing="0">Unused   ·   one vote</text>
+<circle cx="665" cy="458" r="5" fill="#102D47"/>
+<text x="678" y="464" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">TV of all four   ·   1/6</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">To read the last column, subtract the next trit from one modulo three. Each path weighs 1/4 in this fibre.</text>
+</g>
+</svg>

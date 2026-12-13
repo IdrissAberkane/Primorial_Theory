@@ -52,6 +52,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 18 · The integrated CCT and arithmetic volume rigidity](Chapters/CH18.md) applies the CCT at the two ends of a volume. In doubling windows the mean spin is eventually positive and has order $N^{-1/2}$. The largest angular sector discrepancy equals the fraction of cells at zero for sufficiently long windows. [Session 019](Sessions/019.md) also records the tensor tests, their geometric hypotheses and the inverse bound for prescribed row constraints.
 
+[Chapter 19 · The grand cooperation of symmetries](Chapters/CH19.md) closes Book VI. It partitions whole legal sections into balanced packets, bounds the uncovered mass after a numerical cut and combines residue cancellation with the variation of prime spin. [Session 020](Sessions/020.md) distinguishes the estimate for arbitrary ancestral labels on an interval from the relative estimate on selected descendants of 1.
+
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
 | Book | Subject | Chapter files |

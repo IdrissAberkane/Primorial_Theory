@@ -388,3 +388,18 @@ The written arguments establish the general results. The [finite checks](../Sess
 | [WaveVolume](Checked/WaveVolume.lean) | 11 | Differences, box powers and angular examples | [Report](WaveVolume.md) |
 | [DigitVolume](Checked/DigitVolume.lean) | 11 | Tick counts, zero faces and digit phases | [Report](DigitVolume.md) |
 | [PhaseRigidity](Checked/PhaseRigidity.lean) | 12 | Shifted scores, active tests and extremizers | [Report](PhaseRigidity.md) |
+
+## Chapter 19 · The grand cooperation of symmetries
+
+[Chapter 19](../Chapters/CH19.md) adds eight units and 116 checked components. [Session 020](../Sessions/020.md) separates these components from the written arguments and the independent computations.
+
+| Unit | Theorems | Checked components | Record |
+|---|---:|---|---|
+| [PacketCover](Checked/PacketCover.lean) | 16 | Capacity identities, prices, whole votes and layer costs | [Report](PacketCover.md) |
+| [SiblingFibres](Checked/SiblingFibres.lean) | 15 | Positive lifts, translated fibres, end cuts and complement bounds | [Report](SiblingFibres.md) |
+| [ExchangeShells](Checked/ExchangeShells.lean) | 12 | Paired seats, corners, shell and layer identities | [Report](ExchangeShells.md) |
+| [PhysicalBoxes](Checked/PhysicalBoxes.lean) | 15 | Prefix products, mixed drops and deletion comparisons | [Report](PhysicalBoxes.md) |
+| [PacketCuts](Checked/PacketCuts.lean) | 12 | Folded differences, period prices and conditional counts | [Report](PacketCuts.md) |
+| [FertileBlocks](Checked/FertileBlocks.lean) | 15 | Legal budgets, leaf costs and physical quotas | [Report](FertileBlocks.md) |
+| [SiblingEntropy](Checked/SiblingEntropy.lean) | 19 | Offset identities, lifted digits and integer bounds | [Report](SiblingEntropy.md) |
+| [GrandCooperation](Checked/GrandCooperation.lean) | 12 | Pair switches, threshold counts and signed spin identities | [Report](GrandCooperation.md) |

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt19-4-title pt19-4-desc">
+<title id="pt19-4-title">Where to stop the expenditure count</title>
+<desc id="pt19-4-desc">The tail shrinks with the cutoff. The endpoint charge rises. The two smallest totals are at 13 and 14 bits.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 19      ·      FIG. 19.4</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Where to stop the expenditure count</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Three odd steps in any run of 32,768 odd integers. A taller bar means a larger error allowance.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="100" y="149" width="14" height="14" rx="3" fill="#006E66"/>
+<text x="123" y="162" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Expenditure above cutoff</text>
+<rect x="405" y="149" width="14" height="14" rx="3" fill="#A74024"/>
+<text x="428" y="162" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Siblings at the two ends</text>
+<text x="945" y="162" font-size="16" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">Total in percent</text>
+<line x1="88" y1="431" x2="952" y2="431" stroke="#CCD9DB" stroke-width="1"/>
+<text x="77" y="436" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0%</text>
+<line x1="88" y1="383" x2="952" y2="383" stroke="#CCD9DB" stroke-width="1"/>
+<text x="77" y="388" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2%</text>
+<line x1="88" y1="335" x2="952" y2="335" stroke="#CCD9DB" stroke-width="1"/>
+<text x="77" y="340" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">4%</text>
+<line x1="88" y1="287" x2="952" y2="287" stroke="#CCD9DB" stroke-width="1"/>
+<text x="77" y="292" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">6%</text>
+<line x1="88" y1="239" x2="952" y2="239" stroke="#CCD9DB" stroke-width="1"/>
+<text x="77" y="244" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">8%</text>
+<rect x="109" y="215.375" width="56" height="215.625" rx="0" fill="#006E66"/>
+<rect x="109" y="203.0703125" width="56" height="12.3046875" rx="0" fill="#A74024"/>
+<text x="137" y="195.0703125" font-size="16" fill="#102D47" font-weight="680" text-anchor="middle" letter-spacing="0">9.50</text>
+<text x="137" y="462" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="204" y="299.75" width="56" height="131.25" rx="0" fill="#006E66"/>
+<rect x="204" y="282.171875" width="56" height="17.578125" rx="0" fill="#A74024"/>
+<text x="232" y="274.171875" font-size="16" fill="#102D47" font-weight="680" text-anchor="middle" letter-spacing="0">6.20</text>
+<text x="232" y="462" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="299" y="352.484375" width="56" height="78.515625" rx="0" fill="#006E66"/>
+<rect x="299" y="328.314453125" width="56" height="24.169921875" rx="0" fill="#A74024"/>
+<text x="327" y="320.314453125" font-size="16" fill="#102D47" font-weight="680" text-anchor="middle" letter-spacing="0">4.28</text>
+<text x="327" y="462" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="394" y="384.7109375" width="56" height="46.2890625" rx="0" fill="#006E66"/>
+<rect x="394" y="352.484375" width="56" height="32.2265625" rx="0" fill="#A74024"/>
+<text x="422" y="344.484375" font-size="16" fill="#102D47" font-weight="680" text-anchor="middle" letter-spacing="0">3.27</text>
+<text x="422" y="462" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="489" y="404.046875" width="56" height="26.953125" rx="0" fill="#006E66"/>
+<rect x="489" y="362.15234375" width="56" height="41.89453125" rx="0" fill="#A74024"/>
+<text x="517" y="354.15234375" font-size="16" fill="#102D47" font-weight="680" text-anchor="middle" letter-spacing="0">2.87</text>
+<rect x="487" y="440" width="60" height="31" rx="7" fill="#EEE8F9"/>
+<text x="517" y="462" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="584" y="415.47265625" width="56" height="15.52734375" rx="0" fill="#006E66"/>
+<rect x="584" y="362.15234375" width="56" height="53.3203125" rx="0" fill="#A74024"/>
+<text x="612" y="354.15234375" font-size="16" fill="#102D47" font-weight="680" text-anchor="middle" letter-spacing="0">2.87</text>
+<rect x="582" y="440" width="60" height="31" rx="7" fill="#EEE8F9"/>
+<text x="612" y="462" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">14</text>
+<rect x="679" y="422.1376953125" width="56" height="8.8623046875" rx="0" fill="#006E66"/>
+<rect x="679" y="355.4873046875" width="56" height="66.650390625" rx="0" fill="#A74024"/>
+<text x="707" y="347.4873046875" font-size="16" fill="#102D47" font-weight="680" text-anchor="middle" letter-spacing="0">3.15</text>
+<text x="707" y="462" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="774" y="425.98291015625" width="56" height="5.01708984375" rx="0" fill="#006E66"/>
+<rect x="774" y="343.95166015625" width="56" height="82.03125" rx="0" fill="#A74024"/>
+<text x="802" y="335.95166015625" font-size="16" fill="#102D47" font-weight="680" text-anchor="middle" letter-spacing="0">3.63</text>
+<text x="802" y="462" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">16</text>
+<rect x="869" y="428.18017578125" width="56" height="2.81982421875" rx="0" fill="#006E66"/>
+<rect x="869" y="328.57080078125" width="56" height="99.609375" rx="0" fill="#A74024"/>
+<text x="897" y="320.57080078125" font-size="16" fill="#102D47" font-weight="680" text-anchor="middle" letter-spacing="0">4.27</text>
+<text x="897" y="462" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">17</text>
+<text x="77" y="461" font-size="16" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">Bits</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Either 13 or 14 bits costs 940 votes at most, in addition to the intrinsic sibling discrepancy.</text>
+</g>
+</svg>

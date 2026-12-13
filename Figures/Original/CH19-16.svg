@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt19-16-title pt19-16-desc">
+<title id="pt19-16-title">How much spin cancels inside sibling triples?</title>
+<desc id="pt19-16-desc">Among 728 selected triples the absolute terms of the spin contrast total 15,828. Taking differences first reduces that to 4,132 and summing with signs gives 1,368. The two uncovered groups contribute 62,701 and 55,076.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 19      ·      FIG. 19.16</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How much spin cancels inside sibling triples?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Odd inputs from 2²⁰ to 2²¹, with eight accelerated steps. Select ancestors congruent to 1 modulo 3.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="173" font-size="21" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">728 selected triples</text>
+<text x="40" y="204" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">The contrast uses coefficients 0, +1, −1.</text>
+<text x="40" y="235" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Separate magnitudes</text>
+<text x="456" y="235" font-size="19" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">15,828</text>
+<rect x="40" y="246" width="416" height="17" rx="4" fill="#EDF2F3"/>
+<rect x="40" y="246" width="416.0" height="17" rx="4" fill="#215EA6"/>
+<text x="40" y="305" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Paired magnitudes</text>
+<text x="456" y="305" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">4,132</text>
+<rect x="40" y="316" width="416" height="17" rx="4" fill="#EDF2F3"/>
+<rect x="40" y="316" width="108.6" height="17" rx="4" fill="#006E66"/>
+<text x="40" y="375" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Signed total</text>
+<text x="456" y="375" font-size="19" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">1,368</text>
+<rect x="40" y="386" width="416" height="17" rx="4" fill="#EDF2F3"/>
+<rect x="40" y="386" width="35.95" height="17" rx="4" fill="#A74024"/>
+<line x1="490" y1="153" x2="490" y2="473" stroke="#CCD9DB" stroke-width="1"/>
+<text x="517" y="173" font-size="21" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One ancestor   ·   105,097</text>
+<text x="517" y="204" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Same total exponent 16 in the first block.</text>
+<text x="563" y="244" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Residue</text>
+<text x="677" y="244" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Input</text>
+<text x="797" y="244" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Spin</text>
+<text x="913" y="244" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Term</text>
+<rect x="517" y="259" width="442" height="36" rx="4" fill="#EDF2F3"/>
+<text x="563" y="283" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<text x="677" y="283" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">1,049,751</text>
+<text x="797" y="283" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<text x="913" y="283" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="517" y="302" width="442" height="36" rx="4" fill="#DBF0E9"/>
+<text x="563" y="326" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="677" y="326" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1,049,749</text>
+<text x="797" y="326" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">−4</text>
+<text x="913" y="326" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">−4</text>
+<rect x="517" y="345" width="442" height="36" rx="4" fill="#FCE5D5"/>
+<text x="563" y="369" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="677" y="369" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">1,049,741</text>
+<text x="797" y="369" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">11</text>
+<text x="913" y="369" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−11</text>
+<text x="518" y="421" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Triple contrast</text>
+<text x="943" y="421" font-size="20" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">−15</text>
+<line x1="40" y1="440" x2="960" y2="440" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="475" font-size="17" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Full contrast</text>
+<text x="960" y="475" font-size="18" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">1,368 from triples   +   62,701 unmatched   +   55,076 above 16   =   119,145</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Each block holds 65,536 odd inputs. Match by rank within each residue at fixed ancestor and exponent.</text>
+</g>
+</svg>

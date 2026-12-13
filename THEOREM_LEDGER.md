@@ -483,6 +483,38 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH18.THM008](Chapters/CH18.md) | Sharp bidirectional rigidity with a shared phase in each column | proved | CH18.LEM008 | partial |
 | [CH18.PROP008](Chapters/CH18.md) | The least pointwise constant forced by a volume score | proved | CH18.THM008, CH05.THM002 | partial |
 | [CH18.COR008](Chapters/CH18.md) | An unmeasured row improves both bounds | proved | CH14.LEM001, CH18.LEM008, CH18.THM008, CH18.PROP008 | partial |
+| [CH19.LEM001](Chapters/CH19.md) | Counting each available vote once | proved | CH16.LEM001, CH01.THM001 | partial |
+| [CH19.THM001](Chapters/CH19.md) | The best certificate from a prescribed packet list | proved | CH19.LEM001, CH18.THM008 | partial |
+| [CH19.PROP001](Chapters/CH19.md) | A strict gain from combining two families of progressions | proved | CH01.PROP001, CH19.THM001 | partial |
+| [CH19.COR001](Chapters/CH19.md) | The exact cost when all transversals are available | proved | CH19.LEM001, CH19.THM001, CH16.LEM001 | partial |
+| [CH19.LEM002](Chapters/CH19.md) | The exact location of a sibling fibre | proved | CH03.THM002, CH07.COR001 | partial |
+| [CH19.THM002](Chapters/CH19.md) | Packing the odds with an arbitrary inherited label | proved | CH19.COR001, CH19.LEM002 | partial |
+| [CH19.PROP002](Chapters/CH19.md) | Every deeper merger preserves the acquired balance | proved | CH19.LEM002, CH19.THM002 | partial |
+| [CH19.COR002](Chapters/CH19.md) | A Pascal boundary for physical weights | proved | CH19.THM002, CH06.LEM003, CH13.LEM001 | partial |
+| [CH19.LEM003](Chapters/CH19.md) | Disjoint exchanges and the order of the integers | proved | CH03.THM002, CH06.THM001, CH06.COR001 | partial |
+| [CH19.THM003](Chapters/CH19.md) | An explicit packet boundary for every numerical cut | proved | CH19.LEM003, CH19.COR001, CH06.COR001 | partial |
+| [CH19.PROP003](Chapters/CH19.md) | The physical annulus with every legal placement included | proved | CH19.THM003, CH19.LEM001, CH12.PROP004, CH03.THM002 | partial |
+| [CH19.COR003](Chapters/CH19.md) | Growing depth and growing ternary precision together | proved | CH19.PROP003, CH03.THM002 | partial |
+| [CH19.LEM004](Chapters/CH19.md) | Complementing the long sides of a prefix box | proved | CH06.COR001, CH06.PROP003, CH14.LEM006 | partial |
+| [CH19.THM004](Chapters/CH19.md) | A physical bound using only the shorter sides | proved | CH19.LEM004, CH06.THM006 | partial |
+| [CH19.PROP004](Chapters/CH19.md) | The sharp physical constant on three colours | proved | CH19.LEM004, CH19.THM004, CH06.COR001 | partial |
+| [CH19.COR004](Chapters/CH19.md) | How much of a physical box can be removed? | proved | CH19.PROP004, CH06.COR004 | partial |
+| [CH19.LEM005](Chapters/CH19.md) | The exact price of a repeated pattern at one clock | proved | CH18.LEM001, CH18.THM001 | partial |
+| [CH19.THM005](Chapters/CH19.md) | A cost independent of the number of repeated blocks | proved | CH19.LEM005, CH01.LEM003 | partial |
+| [CH19.PROP005](Chapters/CH19.md) | The product saving survives gaps | proved | CH19.LEM005, CH19.THM005, CH18.PROP002, CH18.LEM002, CH05.THM002 | partial |
+| [CH19.COR005](Chapters/CH19.md) | Uniform angular control inside each ancestry and trit class | proved | CH19.PROP005, CH07.COR001, CH07.LEM003, CH18.THM001 | partial |
+| [CH19.LEM006](Chapters/CH19.md) | Equalizing the costs of unequal suffixes | proved | CH07.LEM001, CH07.LEM002, CH07.LEM003, CH07.COR001, CH06.COR001 | partial |
+| [CH19.THM006](Chapters/CH19.md) | The exact number of complete packets | proved | CH19.LEM006, CH07.LEM003, CH07.THM006 | partial |
+| [CH19.PROP006](Chapters/CH19.md) | Exact Baker proportions with indivisible endpoints | proved | CH19.LEM006, CH19.THM006, CH07.THM005 | partial |
+| [CH19.COR006](Chapters/CH19.md) | Reproduction from 1 with a physical mass guarantee | proved | CH19.LEM006, CH19.THM006, CH19.PROP006, CH09.THM008, CH09.PROP005, CH06.COR001, CH07.COR001 | partial |
+| [CH19.LEM007](Chapters/CH19.md) | The information in a block of new trits | proved | CH15.LEM002, CH19.LEM002, CH19.THM002 | partial |
+| [CH19.THM007](Chapters/CH19.md) | Several disjoint blocks pay for the same final error | proved | CH19.LEM007 | partial |
+| [CH19.PROP007](Chapters/CH19.md) | An explicit entropy bound from binary separation | proved | CH19.THM007, CH19.LEM007 | partial |
+| [CH19.COR007](Chapters/CH19.md) | The sharp loss in extracting balanced siblings | proved | CH19.COR001, CH19.THM002, CH19.LEM007, CH19.PROP007 | partial |
+| [CH19.LEM008](Chapters/CH19.md) | Equal-cost switches on the other odd clocks | proved | CH19.LEM007, CH01.LEM003 | partial |
+| [CH19.THM008](Chapters/CH19.md) | Joint Haarness inside the actual ancestor fibres | proved | CH19.LEM002, CH19.THM002, CH19.LEM007, CH19.PROP007, CH19.COR007, CH19.LEM008 | partial |
+| [CH19.PROP008](Chapters/CH19.md) | Spin transported across a packet | proved | CH05.COR002, CH05.THM002, CH05.PROP001, CH13.LEM001, CH19.LEM001 | partial |
+| [CH19.COR008](Chapters/CH19.md) | The grand cooperation theorem for arithmetic volumes | proved | CH19.THM002, CH19.COR002, CH19.THM008, CH19.PROP008, CH19.COR006, CH19.THM006, CH03.THM002, CH05.PROP001 | partial |
 
 ## Approved objectives
 
@@ -508,7 +540,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH16](Chapters/CH16.md) | multidimensional arithmetic volume theorem | CH01, CH02, CH04, CH06, CH07 | 32 |
 | [CH17](Chapters/CH17.md) | compounded boundary-energy theorem | CH01, CH04, CH13, CH14, CH16 | 32 |
 | [CH18](Chapters/CH18.md) | bidirectional arithmetic volume rigidity theorem | CH05, CH14, CH16, CH17 | 32 |
-| [CH19](Chapters/CH19.md) | grand cooperation theorem of Primorial Theory | CH06, CH07, CH08, CH09, CH12, CH13, CH14, CH15, CH16, CH17, CH18 | 0 |
+| [CH19](Chapters/CH19.md) | grand cooperation theorem of Primorial Theory | CH06, CH07, CH08, CH09, CH12, CH13, CH14, CH15, CH16, CH17, CH18 | 32 |
 | [CH20](Chapters/CH20.md) | Legendre window mixing theorem | CH16, CH17, CH18, CH19 | 0 |
 | [CH21](Chapters/CH21.md) | uniform short-window Primorial theorem | CH16, CH17, CH18, CH19, CH20 | 0 |
 | [CH22](Chapters/CH22.md) | collective spectral rigidity theorem | CH16, CH17, CH20, CH21 | 0 |

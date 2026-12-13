@@ -413,3 +413,26 @@ Each [chapter figure](../Chapters/CH18.md) is a self-contained SVG. Run its gene
 | [18.14](Original/CH18-14.svg) | [Part G](../Tools/ch18_digits.py) | A higher digit can double the longest chord |
 | [18.15](Original/CH18-15.svg) | [Part H](../Tools/ch18_phase.py) | Five starts for one pair of visits |
 | [18.16](Original/CH18-16.svg) | [Part H](../Tools/ch18_phase.py) | The row that never enters the score |
+
+## Chapter 19 · The grand cooperation of symmetries
+
+Each [chapter figure](../Chapters/CH19.md) is a self-contained SVG. Run its generator with Python 3 and the option `-B` to reproduce the saved bytes. Use `--write` only when deliberately revising the plate. The [shared layout](../Tools/ch19_plate.py) uses the same dimensions as Chapter 18.
+
+| Plate | Generator | Mathematical content |
+|---|---|---|
+| [19.1](Original/CH19-01.svg) | [Part A](../Tools/ch19_cover.py) | Two triples share the middle votes |
+| [19.2](Original/CH19-02.svg) | [Part A](../Tools/ch19_cover.py) | Keep drawing from the surviving labels |
+| [19.3](Original/CH19-03.svg) | [Part B](../Tools/ch19_siblings.py) | Three odd integers meet at 47 |
+| [19.4](Original/CH19-04.svg) | [Part B](../Tools/ch19_siblings.py) | Where to stop the expenditure count |
+| [19.5](Original/CH19-05.svg) | [Part C](../Tools/ch19_exchange.py) | What survives a cut through the box? |
+| [19.6](Original/CH19-06.svg) | [Part C](../Tools/ch19_exchange.py) | A second exchange reduces the leftover share |
+| [19.7](Original/CH19-07.svg) | [Part D](../Tools/ch19_physical.py) | Fifty-six visits reduce to two |
+| [19.8](Original/CH19-08.svg) | [Part D](../Tools/ch19_physical.py) | The cost of one missing vertex |
+| [19.9](Original/CH19-09.svg) | [Part E](../Tools/ch19_cuts.py) | Where the repeated holes go |
+| [19.10](Original/CH19-10.svg) | [Part E](../Tools/ch19_cuts.py) | Ancestry and ternary phase in one window |
+| [19.11](Original/CH19-11.svg) | [Part F](../Tools/ch19_fertile.py) | Five layers cross all eight binary cells |
+| [19.12](Original/CH19-12.svg) | [Part F](../Tools/ch19_fertile.py) | What a common C count can supply |
+| [19.13](Original/CH19-13.svg) | [Part G](../Tools/ch19_entropy.py) | Three separate tests of the same bias |
+| [19.14](Original/CH19-14.svg) | [Part G](../Tools/ch19_entropy.py) | One complete triple and one unused sibling |
+| [19.15](Original/CH19-15.svg) | [Part H](../Tools/ch19_cooperation.py) | Three swaps at the same expenditure |
+| [19.16](Original/CH19-16.svg) | [Part H](../Tools/ch19_cooperation.py) | How much spin cancels inside sibling triples? |

@@ -13778,5 +13778,941 @@
     ],
     "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR008",
     "supersedes": null
+  },
+  {
+    "id": "CH19.LEM001",
+    "title": "Counting each available vote once",
+    "hypotheses": "Finite nonnegative capacities and probability columns on identified atoms with Q at least two.",
+    "status": "proved",
+    "sources": [
+      "DIA.L29",
+      "DIA.L30",
+      "DIA.L41",
+      "PFM.L05"
+    ],
+    "uses": [
+      "CH16.LEM001",
+      "CH01.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH19-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PacketCover.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_cover.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.THM001",
+    "title": "The best certificate from a prescribed packet list",
+    "hypotheses": "Finite prescribed column list and certified TV costs between zero and one minus the uniform point mass.",
+    "status": "proved",
+    "sources": [
+      "DIA.L29",
+      "DIA.L30",
+      "GEN.P23",
+      "GEN.P29",
+      "ARC.S03.15"
+    ],
+    "uses": [
+      "CH19.LEM001",
+      "CH18.THM008"
+    ],
+    "figures": [
+      "Figures/Original/CH19-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PacketCover.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_cover.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.PROP001",
+    "title": "A strict gain from combining two families of progressions",
+    "hypotheses": "Arithmetic triples in the indicated six-point sets, with equal capacities and observations modulo three.",
+    "status": "proved",
+    "sources": [
+      "ISO.R19",
+      "ISO.R29",
+      "GEN.P29",
+      "DIA.L29"
+    ],
+    "uses": [
+      "CH01.PROP001",
+      "CH19.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH19-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PacketCover.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_cover.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.COR001",
+    "title": "The exact cost when all transversals are available",
+    "hypotheses": "All full transversals, or all partial transversals with the stated charge, on finite weighted cells.",
+    "status": "proved",
+    "sources": [
+      "GEN.P23",
+      "DIA.L30",
+      "ISO.R30",
+      "GEN.P32"
+    ],
+    "uses": [
+      "CH19.LEM001",
+      "CH19.THM001",
+      "CH16.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH19-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PacketCover.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_cover.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.LEM002",
+    "title": "The exact location of a sibling fibre",
+    "hypotheses": "Positive odds with the accelerated map retaining its loop at one. Fixed positive depth and valuation list.",
+    "status": "proved",
+    "sources": [
+      "PFM.L19",
+      "GEN.P13",
+      "GEN.P28"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH19-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SiblingFibres.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_siblings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.THM002",
+    "title": "Packing the odds with an arbitrary inherited label",
+    "hypotheses": "Odd modulus and a run of consecutive positive odds. Label between zero and one fixed by the ancestor at the stated depth.",
+    "status": "proved",
+    "sources": [
+      "DIA.L29",
+      "GEN.P23",
+      "GEN.P28",
+      "GEN.P29"
+    ],
+    "uses": [
+      "CH19.COR001",
+      "CH19.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH19-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SiblingFibres.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_siblings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.PROP002",
+    "title": "Every deeper merger preserves the acquired balance",
+    "hypotheses": "Independent geometric expenditures. A cutoff increase by a positive integer in the truncated comparison.",
+    "status": "proved",
+    "sources": [
+      "GEN.P23",
+      "GEN.P24",
+      "GEN.P32"
+    ],
+    "uses": [
+      "CH19.LEM002",
+      "CH19.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH19-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SiblingFibres.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_siblings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.COR002",
+    "title": "A Pascal boundary for physical weights",
+    "hypotheses": "Finite nonnegative weights on the odds with positive total and zero extension. Same inherited label.",
+    "status": "proved",
+    "sources": [
+      "DIA.L29",
+      "DIA.L41",
+      "GEN.P28",
+      "GEN.P31"
+    ],
+    "uses": [
+      "CH19.THM002",
+      "CH06.LEM003",
+      "CH13.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH19-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SiblingFibres.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_siblings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.LEM003",
+    "title": "Disjoint exchanges and the order of the integers",
+    "hypotheses": "Reduced paths through 5 with a fixed horizontal pattern and fixed further V count. Disjoint selected gap pairs.",
+    "status": "proved",
+    "sources": [
+      "DIA.L15",
+      "DIA.L40",
+      "PFM.L02",
+      "ARC.S03.13"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH06.THM001",
+      "CH06.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH19-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ExchangeShells.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.THM003",
+    "title": "An explicit packet boundary for every numerical cut",
+    "hypotheses": "All placements of one pattern at fixed expenditure, any numerical interval and a common power of three at least three.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L04",
+      "DIA.L16",
+      "DIA.L17",
+      "DIA.L41"
+    ],
+    "uses": [
+      "CH19.LEM003",
+      "CH19.COR001",
+      "CH06.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH19-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ExchangeShells.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.PROP003",
+    "title": "The physical annulus with every legal placement included",
+    "hypotheses": "Entire physical annulus in one pattern, nonnegative exponent and first shell above twice the lower threshold with at least three Vs per X.",
+    "status": "proved",
+    "sources": [
+      "DIA.L29",
+      "DIA.L30",
+      "PFM.L05",
+      "GEN.P26",
+      "ISO.R25"
+    ],
+    "uses": [
+      "CH19.THM003",
+      "CH19.LEM001",
+      "CH12.PROP004",
+      "CH03.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH19-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ExchangeShells.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.COR003",
+    "title": "Growing depth and growing ternary precision together",
+    "hypotheses": "Any nonempty union of distinct patterns in the depth range (23), with common ternary modulus and fixed exponent.",
+    "status": "proved",
+    "sources": [
+      "DIA.L42",
+      "DIA.L44",
+      "DIA.L45",
+      "PFM.L26"
+    ],
+    "uses": [
+      "CH19.PROP003",
+      "CH03.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH19-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ExchangeShells.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.LEM004",
+    "title": "Complementing the long sides of a prefix box",
+    "hypotheses": "Independent legal cumulative timings at fixed pattern and V count, all q settings per moving seat, positive exponent.",
+    "status": "proved",
+    "sources": [
+      "DIA.L15",
+      "DIA.L40",
+      "GEN.P31",
+      "ISO.R12"
+    ],
+    "uses": [
+      "CH06.COR001",
+      "CH06.PROP003",
+      "CH14.LEM006"
+    ],
+    "figures": [
+      "Figures/Original/CH19-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhysicalBoxes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_physical.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.THM004",
+    "title": "A physical bound using only the shorter sides",
+    "hypotheses": "Same complete physical box and the shorter side lengths of its proper prefix products.",
+    "status": "proved",
+    "sources": [
+      "DIA.L42",
+      "ISO.R12",
+      "ISO.R30",
+      "GEN.P31"
+    ],
+    "uses": [
+      "CH19.LEM004",
+      "CH06.THM006"
+    ],
+    "figures": [
+      "Figures/Original/CH19-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhysicalBoxes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_physical.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.PROP004",
+    "title": "The sharp physical constant on three colours",
+    "hypotheses": "A legal box as in (25) with three settings per moving seat, physical exponent strictly positive.",
+    "status": "proved",
+    "sources": [
+      "DIA.L40",
+      "DIA.L42",
+      "DIA.L44",
+      "ISO.R12"
+    ],
+    "uses": [
+      "CH19.LEM004",
+      "CH19.THM004",
+      "CH06.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH19-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhysicalBoxes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_physical.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.COR004",
+    "title": "How much of a physical box can be removed?",
+    "hypotheses": "Arbitrary discrete probability law and fractional deletion of strictly less than its total mass.",
+    "status": "proved",
+    "sources": [
+      "DIA.L29",
+      "DIA.L30",
+      "GEN.P24"
+    ],
+    "uses": [
+      "CH19.PROP004",
+      "CH06.COR004"
+    ],
+    "figures": [
+      "Figures/Original/CH19-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhysicalBoxes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_physical.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.LEM005",
+    "title": "The exact price of a repeated pattern at one clock",
+    "hypotheses": "Nonnegative pattern of positive mass repeated for a whole number of periods on an integer strip. One odd prime.",
+    "status": "proved",
+    "sources": [
+      "DIA.L29",
+      "GEN.P31",
+      "ARC.S03.07"
+    ],
+    "uses": [
+      "CH18.LEM001",
+      "CH18.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH19-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PacketCuts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_cuts.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.THM005",
+    "title": "A cost independent of the number of repeated blocks",
+    "hypotheses": "Repeated pattern and odd primes up to the stated bound coprime to its period.",
+    "status": "proved",
+    "sources": [
+      "ISO.R30",
+      "GEN.P31",
+      "ARC.S03.11"
+    ],
+    "uses": [
+      "CH19.LEM005",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH19-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PacketCuts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_cuts.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.PROP005",
+    "title": "The product saving survives gaps",
+    "hypotheses": "Nonempty consecutive allowed band throughout the strip. The product rate uses the broad band and size conditions of (38).",
+    "status": "proved",
+    "sources": [
+      "GEN.P29",
+      "ARC.S07.05",
+      "ARC.S08.06"
+    ],
+    "uses": [
+      "CH19.LEM005",
+      "CH19.THM005",
+      "CH18.PROP002",
+      "CH18.LEM002",
+      "CH05.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH19-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PacketCuts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_cuts.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.COR005",
+    "title": "Uniform angular control inside each ancestry and trit class",
+    "hypotheses": "Complete ACV stopping leaves in a positive integer strip with period as in (39). Angular estimate under (40).",
+    "status": "proved",
+    "sources": [
+      "GEN.P29",
+      "DIA.L14",
+      "ARC.S05.02",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH19.PROP005",
+      "CH07.COR001",
+      "CH07.LEM003",
+      "CH18.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH19-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PacketCuts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_cuts.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.LEM006",
+    "title": "Equalizing the costs of unequal suffixes",
+    "hypotheses": "Reduced parent ending in V. Prescribed binary and ternary precisions and the extra budgets in (41).",
+    "status": "proved",
+    "sources": [
+      "DIA.L14",
+      "DIA.L16",
+      "DIA.L17",
+      "ISO.R18",
+      "GEN.P15"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH07.LEM002",
+      "CH07.LEM003",
+      "CH07.COR001",
+      "CH06.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH19-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FertileBlocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_fertile.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.THM006",
+    "title": "The exact number of complete packets",
+    "hypotheses": "The finite menu in (42), unlabelled binary cells at common expenditure and ordinary integer votes.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L03",
+      "DIA.L17",
+      "ISO.R26",
+      "GEN.P15"
+    ],
+    "uses": [
+      "CH19.LEM006",
+      "CH07.LEM003",
+      "CH07.THM006"
+    ],
+    "figures": [
+      "Figures/Original/CH19-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FertileBlocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_fertile.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.PROP006",
+    "title": "Exact Baker proportions with indivisible endpoints",
+    "hypotheses": "Same menu with exact labelled Baker proportions and indivisible endpoints.",
+    "status": "proved",
+    "sources": [
+      "GEN.P15",
+      "ISO.R26",
+      "ISO.R36",
+      "DIA.L18"
+    ],
+    "uses": [
+      "CH19.LEM006",
+      "CH19.THM006",
+      "CH07.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH19-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FertileBlocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_fertile.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.COR006",
+    "title": "Reproduction from 1 with a physical mass guarantee",
+    "hypotheses": "Parents from the strengthened Fibonacci construction at fixed V count. Selected disjoint descendant packets at common added budgets.",
+    "status": "proved",
+    "sources": [
+      "PFM.L03",
+      "PFM.L04",
+      "DIA.L41",
+      "DIA.L43",
+      "GEN.P23"
+    ],
+    "uses": [
+      "CH19.LEM006",
+      "CH19.THM006",
+      "CH19.PROP006",
+      "CH09.THM008",
+      "CH09.PROP005",
+      "CH06.COR001",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH19-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FertileBlocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_fertile.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.LEM007",
+    "title": "The information in a block of new trits",
+    "hypotheses": "Independent geometric step costs. First trit block beyond the retained precision with a coprime side observation.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L19",
+      "ISO.R22",
+      "GEN.P15"
+    ],
+    "uses": [
+      "CH15.LEM002",
+      "CH19.LEM002",
+      "CH19.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH19-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SiblingEntropy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_entropy.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.THM007",
+    "title": "Several disjoint blocks pay for the same final error",
+    "hypotheses": "A suffix of positive depth n and b spare steps covering at least one requested trit block.",
+    "status": "proved",
+    "sources": [
+      "DIA.L14",
+      "ISO.R26",
+      "ISO.R28"
+    ],
+    "uses": [
+      "CH19.LEM007"
+    ],
+    "figures": [
+      "Figures/Original/CH19-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SiblingEntropy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_entropy.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.PROP007",
+    "title": "An explicit entropy bound from binary separation",
+    "hypotheses": "Positive depth and arbitrary integer modulus in the entropy estimate. The uniform rate assumes the stated split and precision.",
+    "status": "proved",
+    "sources": [
+      "PFM.L05",
+      "PFM.L19",
+      "ISO.R22"
+    ],
+    "uses": [
+      "CH19.THM007",
+      "CH19.LEM007"
+    ],
+    "figures": [
+      "Figures/Original/CH19-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SiblingEntropy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_entropy.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.COR007",
+    "title": "The sharp loss in extracting balanced siblings",
+    "hypotheses": "Fibres of the conditional trit law with equal votes per exponent list at fixed cost.",
+    "status": "proved",
+    "sources": [
+      "DIA.L29",
+      "DIA.L30",
+      "GEN.P23",
+      "ISO.R26"
+    ],
+    "uses": [
+      "CH19.COR001",
+      "CH19.THM002",
+      "CH19.LEM007",
+      "CH19.PROP007"
+    ],
+    "figures": [
+      "Figures/Original/CH19-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/SiblingEntropy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_entropy.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.LEM008",
+    "title": "Equal-cost switches on the other odd clocks",
+    "hypotheses": "Unordered adjacent pairs of geometric exponents and a modulus coprime to six.",
+    "status": "proved",
+    "sources": [
+      "DIA.L14",
+      "DIA.L19",
+      "ISO.R27",
+      "GEN.P25"
+    ],
+    "uses": [
+      "CH19.LEM007",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH19-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/GrandCooperation.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_cooperation.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.THM008",
+    "title": "Joint Haarness inside the actual ancestor fibres",
+    "hypotheses": "Odd joint modulus and a split into an early switch block and an independent later block of positive depth.",
+    "status": "proved",
+    "sources": [
+      "ISO.R22",
+      "ISO.R26",
+      "ISO.R28",
+      "GEN.P27",
+      "PFM.L19"
+    ],
+    "uses": [
+      "CH19.LEM002",
+      "CH19.THM002",
+      "CH19.LEM007",
+      "CH19.PROP007",
+      "CH19.COR007",
+      "CH19.LEM008"
+    ],
+    "figures": [
+      "Figures/Original/CH19-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/GrandCooperation.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_cooperation.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.PROP008",
+    "title": "Spin transported across a packet",
+    "hypotheses": "Complete inclusive odd-prime rows in a doubling interval, groups of bounded diameter and total mass positive.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.05",
+      "ARC.S08.06",
+      "ARC.S09.02",
+      "GEN.P31"
+    ],
+    "uses": [
+      "CH05.COR002",
+      "CH05.THM002",
+      "CH05.PROP001",
+      "CH13.LEM001",
+      "CH19.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH19-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/GrandCooperation.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_cooperation.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH19.COR008",
+    "title": "The grand cooperation theorem for arithmetic volumes",
+    "hypotheses": "Whole consecutive odd interval with a depth-dependent ancestral label, or the selected common-cost descendants of Part F with physical weights.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.13",
+      "ARC.S10.01",
+      "GEN.P25",
+      "GEN.P29",
+      "GEN.P31",
+      "PFM.L04",
+      "DIA.L45"
+    ],
+    "uses": [
+      "CH19.THM002",
+      "CH19.COR002",
+      "CH19.THM008",
+      "CH19.PROP008",
+      "CH19.COR006",
+      "CH19.THM006",
+      "CH03.THM002",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH19-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/GrandCooperation.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch19_cooperation.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR008",
+    "supersedes": null
   }
 ]

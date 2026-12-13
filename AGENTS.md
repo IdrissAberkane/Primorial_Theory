@@ -4,6 +4,8 @@ This is the persistent manuscript for the Polytopes project. Work directly in th
 
 ## On resuming
 
+When the user says “next”, continue the manuscript with the next approved chapter from STATE.md. Record the work in the same way as an explicit chapter request.
+
 1. Read [STATE.md](STATE.md), the last session entry, the relevant chapter and its approved brief. Inspect the worktree and preserve uncommitted user work.
 2. Consult [notation](Foundations/NOTATION.md), the [ledger](THEOREM_LEDGER.md), the [audit](PROOF_AUDIT.md) and the exact source anchors required for the question. Use the mathematical corpus and local reasoning unless the user requests external research. Keep arguments elementary where possible.
 3. ARC §12, approved in §13, governs the eight books and 24 prompts. Earlier outlines are historical. The user controls the sequence and scope. Do not generate the final HTML until requested.

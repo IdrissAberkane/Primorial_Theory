@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt19-8-title pt19-8-desc">
+<title id="pt19-8-title">The cost of one missing vertex</title>
+<desc id="pt19-8-desc">At each of the nine legal settings the letter marks the final colour. Removing the earliest A endpoint lowers its share to about 24.5 percent. Both B and C exceed 37 percent.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 19      ·      FIG. 19.8</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The cost of one missing vertex</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">From 5, use A then C with 25 Vs. Columns give the wait before A and rows the cumulative wait before C.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="151" y="187" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="92" y="243" font-size="18" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">19</text>
+<rect x="112" y="203" width="77" height="67" rx="6" fill="#E1ECFB"/>
+<text x="151" y="245" font-size="25" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<line x1="122" y1="261" x2="179" y2="212" stroke="#102D47" stroke-width="3"/>
+<text x="236" y="187" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="197" y="203" width="77" height="67" rx="6" fill="#DBF0E9"/>
+<text x="236" y="245" font-size="25" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<text x="321" y="187" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">18</text>
+<rect x="282" y="203" width="77" height="67" rx="6" fill="#FBE0E3"/>
+<text x="321" y="245" font-size="25" fill="#A02E3E" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<text x="92" y="318" font-size="18" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">22</text>
+<rect x="112" y="278" width="77" height="67" rx="6" fill="#FBE0E3"/>
+<text x="151" y="320" font-size="25" fill="#A02E3E" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="197" y="278" width="77" height="67" rx="6" fill="#E1ECFB"/>
+<text x="236" y="320" font-size="25" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="282" y="278" width="77" height="67" rx="6" fill="#DBF0E9"/>
+<text x="321" y="320" font-size="25" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<text x="92" y="393" font-size="18" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">25</text>
+<rect x="112" y="353" width="77" height="67" rx="6" fill="#DBF0E9"/>
+<text x="151" y="395" font-size="25" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="197" y="353" width="77" height="67" rx="6" fill="#FBE0E3"/>
+<text x="236" y="395" font-size="25" fill="#A02E3E" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="282" y="353" width="77" height="67" rx="6" fill="#E1ECFB"/>
+<text x="321" y="395" font-size="25" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="233" y="467" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Crossed cell removed</text>
+<line x1="403" y1="157" x2="403" y2="471" stroke="#CCD9DB" stroke-width="1"/>
+<text x="430" y="177" font-size="21" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Physical share at exponent 9/8</text>
+<text x="713" y="216" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">All nine</text>
+<text x="886" y="216" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Eight retained</text>
+<rect x="429" y="240" width="50" height="45" rx="6" fill="#E1ECFB"/>
+<text x="454" y="270" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="495" y="269" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Residue 2</text>
+<text x="713" y="270" font-size="21" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">33.333%</text>
+<rect x="813" y="240" width="147" height="45" rx="6" fill="#E1ECFB"/>
+<text x="886" y="270" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">24.538%</text>
+<rect x="429" y="307" width="50" height="45" rx="6" fill="#FBE0E3"/>
+<text x="454" y="337" font-size="22" fill="#A02E3E" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<text x="495" y="336" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Residue 0</text>
+<text x="713" y="337" font-size="21" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">33.333%</text>
+<rect x="813" y="307" width="147" height="45" rx="6" fill="#FBE0E3"/>
+<text x="886" y="337" font-size="21" fill="#A02E3E" font-weight="700" text-anchor="middle" letter-spacing="0">37.731%</text>
+<rect x="429" y="374" width="50" height="45" rx="6" fill="#DBF0E9"/>
+<text x="454" y="404" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<text x="495" y="403" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Residue 1</text>
+<text x="713" y="404" font-size="21" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">33.333%</text>
+<rect x="813" y="374" width="147" height="45" rx="6" fill="#DBF0E9"/>
+<text x="886" y="404" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">37.731%</text>
+<text x="430" y="471" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The deleted vertex holds 11.655% of the mass.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The three full shares agree to the precision shown. Their total variation from thirds is about 4.04 × 10⁻¹⁵.</text>
+</g>
+</svg>

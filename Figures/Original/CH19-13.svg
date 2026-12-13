@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt19-13-title pt19-13-desc">
+<title id="pt19-13-title">Three separate tests of the same bias</title>
+<desc id="pt19-13-desc">The three rows condition on six, eight and ten trits, respectively. Their disjoint pairs of tested trits are 7 and 8, 9 and 10, and 11 and 12. Trit 13 is unused.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 19      ·      FIG. 19.13</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Three separate tests of the same bias</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each row uses the same six-step offset. Revealing j earlier steps moves the test by j trits.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="41" y="173" font-size="17" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Initial steps</text>
+<text x="547" y="173" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Trit position in the six-step offset, least significant first</text>
+<text x="51" y="229" font-size="20" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">j = 0</text>
+<rect x="151" y="201" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="178" y="229" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="213" y="201" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="240" y="229" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="275" y="201" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="302" y="229" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="337" y="201" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="364" y="229" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="399" y="201" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="426" y="229" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="461" y="201" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="488" y="229" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">6</text>
+<line x1="529" y1="245" x2="571" y2="245" stroke="#006E66" stroke-width="3"/>
+<rect x="523" y="201" width="54" height="41" rx="5" fill="#DBF0E9"/>
+<text x="550" y="229" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<line x1="591" y1="245" x2="633" y2="245" stroke="#006E66" stroke-width="3"/>
+<rect x="585" y="201" width="54" height="41" rx="5" fill="#DBF0E9"/>
+<text x="612" y="229" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="647" y="201" width="54" height="41" rx="5" fill="#F2F4F2"/>
+<text x="674" y="229" font-size="20" fill="#78838B" font-weight="450" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="709" y="201" width="54" height="41" rx="5" fill="#F2F4F2"/>
+<text x="736" y="229" font-size="20" fill="#78838B" font-weight="450" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="771" y="201" width="54" height="41" rx="5" fill="#F2F4F2"/>
+<text x="798" y="229" font-size="20" fill="#78838B" font-weight="450" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="833" y="201" width="54" height="41" rx="5" fill="#F2F4F2"/>
+<text x="860" y="229" font-size="20" fill="#78838B" font-weight="450" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="895" y="201" width="54" height="41" rx="5" fill="#F2F4F2"/>
+<text x="922" y="229" font-size="20" fill="#78838B" font-weight="450" text-anchor="middle" letter-spacing="0">13</text>
+<text x="51" y="291" font-size="20" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">j = 2</text>
+<rect x="151" y="263" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="178" y="291" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="213" y="263" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="240" y="291" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="275" y="263" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="302" y="291" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="337" y="263" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="364" y="291" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="399" y="263" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="426" y="291" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="461" y="263" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="488" y="291" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="523" y="263" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="550" y="291" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="585" y="263" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="612" y="291" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">8</text>
+<line x1="653" y1="307" x2="695" y2="307" stroke="#215EA6" stroke-width="3"/>
+<rect x="647" y="263" width="54" height="41" rx="5" fill="#E1ECFB"/>
+<text x="674" y="291" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<line x1="715" y1="307" x2="757" y2="307" stroke="#215EA6" stroke-width="3"/>
+<rect x="709" y="263" width="54" height="41" rx="5" fill="#E1ECFB"/>
+<text x="736" y="291" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="771" y="263" width="54" height="41" rx="5" fill="#F2F4F2"/>
+<text x="798" y="291" font-size="20" fill="#78838B" font-weight="450" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="833" y="263" width="54" height="41" rx="5" fill="#F2F4F2"/>
+<text x="860" y="291" font-size="20" fill="#78838B" font-weight="450" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="895" y="263" width="54" height="41" rx="5" fill="#F2F4F2"/>
+<text x="922" y="291" font-size="20" fill="#78838B" font-weight="450" text-anchor="middle" letter-spacing="0">13</text>
+<text x="51" y="353" font-size="20" fill="#6B4E9B" font-weight="650" text-anchor="start" letter-spacing="0">j = 4</text>
+<rect x="151" y="325" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="178" y="353" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="213" y="325" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="240" y="353" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="275" y="325" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="302" y="353" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="337" y="325" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="364" y="353" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="399" y="325" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="426" y="353" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="461" y="325" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="488" y="353" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="523" y="325" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="550" y="353" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="585" y="325" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="612" y="353" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="647" y="325" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="674" y="353" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="709" y="325" width="54" height="41" rx="5" fill="#E7ECEE"/>
+<text x="736" y="353" font-size="20" fill="#516779" font-weight="450" text-anchor="middle" letter-spacing="0">10</text>
+<line x1="777" y1="369" x2="819" y2="369" stroke="#6B4E9B" stroke-width="3"/>
+<rect x="771" y="325" width="54" height="41" rx="5" fill="#EEE8F9"/>
+<text x="798" y="353" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<line x1="839" y1="369" x2="881" y2="369" stroke="#6B4E9B" stroke-width="3"/>
+<rect x="833" y="325" width="54" height="41" rx="5" fill="#EEE8F9"/>
+<text x="860" y="353" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="895" y="325" width="54" height="41" rx="5" fill="#F2F4F2"/>
+<text x="922" y="353" font-size="20" fill="#78838B" font-weight="450" text-anchor="middle" letter-spacing="0">13</text>
+<line x1="519" y1="191" x2="519" y2="376" stroke="#516779" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="891" y1="191" x2="891" y2="376" stroke="#516779" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="330" y="402" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">First six trits always known</text>
+<text x="705" y="402" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Three pairs tested once each</text>
+<text x="924" y="402" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Unused</text>
+<rect x="168" y="425" width="176" height="43" rx="6" fill="#DBF0E9"/>
+<text x="256" y="453" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">Trits 7 and 8</text>
+<text x="400" y="454" font-size="24" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="456" y="425" width="176" height="43" rx="6" fill="#E1ECFB"/>
+<text x="544" y="453" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">Trits 9 and 10</text>
+<text x="688" y="454" font-size="24" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">+</text>
+<rect x="744" y="425" width="176" height="43" rx="6" fill="#EEE8F9"/>
+<text x="832" y="453" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">Trits 11 and 12</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The sum of these three conditional entropy deficits is at least three times the final two-trit deficit.</text>
+</g>
+</svg>

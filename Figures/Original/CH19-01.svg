@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt19-1-title pt19-1-desc">
+<title id="pt19-1-title">Two triples share the middle votes</title>
+<desc id="pt19-1-desc">The triples zero to two and one to three each contribute one and a half. The two unused halves occupy integers zero and three, which have the same residue modulo three.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 19      ·      FIG. 19.1</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Two triples share the middle votes</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each integer has one vote. Both packets take half a vote from each of their three positions.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="168" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">ATOM CAPACITY</text>
+<text x="630" y="168" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">MASS AT EACH RESIDUE</text>
+<line x1="584" y1="150" x2="584" y2="475" stroke="#CCD9DB" stroke-width="1"/>
+<text x="164" y="208" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">n = 0</text>
+<rect x="116" y="226" width="96" height="79" rx="6" fill="#DBF0E9"/>
+<text x="164" y="273" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">A   ½</text>
+<rect x="116" y="310" width="96" height="79" rx="6" fill="#FCE5D5"/>
+<text x="164" y="357" font-size="20" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">Left   ½</text>
+<text x="164" y="447" font-size="20" fill="#102D47" font-weight="660" text-anchor="middle" letter-spacing="0">0</text>
+<text x="272" y="208" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">n = 1</text>
+<rect x="224" y="226" width="96" height="79" rx="6" fill="#DBF0E9"/>
+<text x="272" y="273" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">A   ½</text>
+<rect x="224" y="310" width="96" height="79" rx="6" fill="#E1ECFB"/>
+<text x="272" y="357" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">B   ½</text>
+<text x="272" y="447" font-size="20" fill="#102D47" font-weight="660" text-anchor="middle" letter-spacing="0">2</text>
+<text x="380" y="208" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">n = 2</text>
+<rect x="332" y="226" width="96" height="79" rx="6" fill="#DBF0E9"/>
+<text x="380" y="273" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">A   ½</text>
+<rect x="332" y="310" width="96" height="79" rx="6" fill="#E1ECFB"/>
+<text x="380" y="357" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">B   ½</text>
+<text x="380" y="447" font-size="20" fill="#102D47" font-weight="660" text-anchor="middle" letter-spacing="0">0</text>
+<text x="488" y="208" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">n = 3</text>
+<rect x="440" y="226" width="96" height="79" rx="6" fill="#E1ECFB"/>
+<text x="488" y="273" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">B   ½</text>
+<rect x="440" y="310" width="96" height="79" rx="6" fill="#FCE5D5"/>
+<text x="488" y="357" font-size="20" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">Left   ½</text>
+<text x="488" y="447" font-size="20" fill="#102D47" font-weight="660" text-anchor="middle" letter-spacing="0">0</text>
+<text x="40" y="272" font-size="16" fill="#516779" font-weight="550" text-anchor="start" letter-spacing="0">First ½</text>
+<text x="40" y="355" font-size="16" fill="#516779" font-weight="550" text-anchor="start" letter-spacing="0">Next ½</text>
+<line x1="40" y1="411" x2="545" y2="411" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="447" font-size="17" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Price</text>
+<text x="791" y="208" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="855" y="208" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="919" y="208" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="630" y="260" font-size="17" fill="#006E66" font-weight="610" text-anchor="start" letter-spacing="0">Packet A</text>
+<rect x="762" y="231" width="58" height="46" rx="6" fill="#DBF0E9"/>
+<text x="791" y="260" font-size="20" fill="#006E66" font-weight="640" text-anchor="middle" letter-spacing="0">½</text>
+<rect x="826" y="231" width="58" height="46" rx="6" fill="#DBF0E9"/>
+<text x="855" y="260" font-size="20" fill="#006E66" font-weight="640" text-anchor="middle" letter-spacing="0">½</text>
+<rect x="890" y="231" width="58" height="46" rx="6" fill="#DBF0E9"/>
+<text x="919" y="260" font-size="20" fill="#006E66" font-weight="640" text-anchor="middle" letter-spacing="0">½</text>
+<text x="630" y="316" font-size="17" fill="#215EA6" font-weight="610" text-anchor="start" letter-spacing="0">Packet B</text>
+<rect x="762" y="287" width="58" height="46" rx="6" fill="#E1ECFB"/>
+<text x="791" y="316" font-size="20" fill="#215EA6" font-weight="640" text-anchor="middle" letter-spacing="0">½</text>
+<rect x="826" y="287" width="58" height="46" rx="6" fill="#E1ECFB"/>
+<text x="855" y="316" font-size="20" fill="#215EA6" font-weight="640" text-anchor="middle" letter-spacing="0">½</text>
+<rect x="890" y="287" width="58" height="46" rx="6" fill="#E1ECFB"/>
+<text x="919" y="316" font-size="20" fill="#215EA6" font-weight="640" text-anchor="middle" letter-spacing="0">½</text>
+<text x="630" y="372" font-size="17" fill="#A74024" font-weight="610" text-anchor="start" letter-spacing="0">Left over</text>
+<rect x="762" y="343" width="58" height="46" rx="6" fill="#FCE5D5"/>
+<text x="791" y="372" font-size="20" fill="#A74024" font-weight="640" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="826" y="343" width="58" height="46" rx="6" fill="#F0F2EF"/>
+<text x="855" y="372" font-size="20" fill="#516779" font-weight="640" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="890" y="343" width="58" height="46" rx="6" fill="#F0F2EF"/>
+<text x="919" y="372" font-size="20" fill="#516779" font-weight="640" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="630" y1="411" x2="956" y2="411" stroke="#CCD9DB" stroke-width="1"/>
+<text x="630" y="447" font-size="17" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Total</text>
+<text x="791" y="447" font-size="20" fill="#102D47" font-weight="660" text-anchor="middle" letter-spacing="0">2</text>
+<text x="855" y="447" font-size="20" fill="#102D47" font-weight="660" text-anchor="middle" letter-spacing="0">1</text>
+<text x="919" y="447" font-size="20" fill="#102D47" font-weight="660" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">A price of two at integer 1 covers both packets. The three packed votes save exactly two units of error.</text>
+</g>
+</svg>

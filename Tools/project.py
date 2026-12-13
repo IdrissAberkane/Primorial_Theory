@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',30),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32),('CH15',32),('CH16',32),('CH17',32),('CH18',32)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',30),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32),('CH15',32),('CH16',32),('CH17',32),('CH18',32),('CH19',32)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -293,7 +293,15 @@ def main():
                        'Tools/ch18_masks.py','Tools/ch18_endpoints.py',
                        'Tools/ch18_birth.py','Tools/ch18_zero.py',
                        'Tools/ch18_tuples.py','Tools/ch18_waves.py',
-                       'Tools/ch18_digits.py','Tools/ch18_phase.py'):
+                       'Tools/ch18_digits.py','Tools/ch18_phase.py',
+                       'Certificates/ch19_cover.py','Certificates/ch19_siblings.py',
+                       'Certificates/ch19_exchange.py','Certificates/ch19_physical.py',
+                       'Certificates/ch19_cuts.py','Certificates/ch19_fertile.py',
+                       'Certificates/ch19_entropy.py','Certificates/ch19_cooperation.py',
+                       'Tools/ch19_cover.py','Tools/ch19_siblings.py',
+                       'Tools/ch19_exchange.py','Tools/ch19_physical.py',
+                       'Tools/ch19_cuts.py','Tools/ch19_fertile.py',
+                       'Tools/ch19_entropy.py','Tools/ch19_cooperation.py'):
             subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
 if __name__=='__main__':
     main()
