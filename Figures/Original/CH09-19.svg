@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt9-19-title pt9-19-desc">
+<title id="pt9-19-title">Why the diagonals flatten</title>
+<desc id="pt9-19-desc">Secants from the two-V to the nine-V diagonals. The number of columns increases from two to 3591. Heights use the order at nine Vs.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 09      ·      FIG. 9.19</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Why the diagonals flatten</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each new horizontal column begins at one endpoint of the previous diagonal.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="12" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">V COUNT</text>
+<text x="40" y="192" font-size="12" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">COLUMNS</text>
+<text x="173.6324638334575" y="167" font-size="17" fill="#7752A4" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="173.6324638334575" y="193" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="147.8199945289146" y="209" width="51.624938609085774" height="221" rx="3" fill="#EAF1F4"/>
+<line x1="160.22622918118606" y1="430" x2="187.03869848572893" y2="278.9881119535711" stroke="#7752A4" stroke-width="3.8"/>
+<circle cx="160.22622918118606" cy="430" r="4" fill="#7752A4"/>
+<circle cx="187.03869848572893" cy="278.9881119535711" r="4" fill="#7752A4"/>
+<line x1="187.03869848572893" y1="278.9881119535711" x2="187.03869848572893" y2="430" stroke="#7752A4" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="227.61973569982013" y="167" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="227.61973569982013" y="193" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="201.44493313800038" y="209" width="52.34960512363946" height="221" rx="3" fill="#EAF1F4"/>
+<line x1="204.97406689830368" y1="430" x2="250.26540450133655" y2="239.83993260320136" stroke="#006E66" stroke-width="3.8"/>
+<circle cx="204.97406689830368" cy="430" r="4" fill="#006E66"/>
+<circle cx="250.26540450133655" cy="239.83993260320136" r="4" fill="#006E66"/>
+<line x1="250.26540450133655" y1="239.83993260320136" x2="250.26540450133655" y2="430" stroke="#006E66" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="282.86130544090605" y="167" font-size="17" fill="#2567B5" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="282.86130544090605" y="193" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">18</text>
+<rect x="255.79453826163984" y="209" width="54.133534358532366" height="221" rx="3" fill="#EAF1F4"/>
+<line x1="256.3538031049324" y1="430" x2="309.36880777687963" y2="217.22830665543387" stroke="#2567B5" stroke-width="3.8"/>
+<circle cx="256.3538031049324" cy="430" r="4" fill="#2567B5"/>
+<circle cx="309.36880777687963" cy="217.22830665543387" r="4" fill="#2567B5"/>
+<line x1="309.36880777687963" y1="217.22830665543387" x2="309.36880777687963" y2="430" stroke="#2567B5" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="340.44306103169316" y="167" font-size="17" fill="#C74439" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="340.44306103169316" y="193" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">41</text>
+<rect x="311.9280726201722" y="209" width="57.02997682304187" height="221" rx="3" fill="#EAF1F4"/>
+<line x1="311.64795038630683" y1="430" x2="369.23817167707944" y2="212.86249180941684" stroke="#C74439" stroke-width="3.8"/>
+<circle cx="311.64795038630683" cy="430" r="4" fill="#C74439"/>
+<circle cx="369.23817167707944" cy="212.86249180941684" r="4" fill="#C74439"/>
+<line x1="369.23817167707944" y1="212.86249180941684" x2="369.23817167707944" y2="430" stroke="#C74439" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="404.1229541776845" y="167" font-size="17" fill="#09805D" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<text x="404.1229541776845" y="193" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">130</text>
+<rect x="370.95804944321407" y="209" width="66.32980946894087" height="221" rx="3" fill="#EAF1F4"/>
+<line x1="370.22085640271" y1="430" x2="438.025051952659" y2="210.45305625760554" stroke="#09805D" stroke-width="3.8"/>
+<circle cx="370.22085640271" cy="430" r="4" fill="#09805D"/>
+<circle cx="438.025051952659" cy="210.45305625760554" r="4" fill="#09805D"/>
+<line x1="438.025051952659" y1="210.45305625760554" x2="438.025051952659" y2="430" stroke="#09805D" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="483.915650938496" y="167" font-size="17" fill="#7752A4" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<text x="483.915650938496" y="193" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">399</text>
+<rect x="439.28785891215495" y="209" width="89.2555840526821" height="221" rx="3" fill="#EAF1F4"/>
+<line x1="438.402214280642" y1="430" x2="529.42908759635" y2="210.18534119629317" stroke="#7752A4" stroke-width="3.8"/>
+<circle cx="438.402214280642" cy="430" r="4" fill="#7752A4"/>
+<circle cx="529.42908759635" cy="210.18534119629317" r="4" fill="#7752A4"/>
+<line x1="529.42908759635" y1="210.18534119629317" x2="529.42908759635" y2="430" stroke="#7752A4" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="602.6824620178311" y="167" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<text x="602.6824620178311" y="193" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1,186</text>
+<rect x="530.543442964837" y="209" width="144.27803810598823" height="221" rx="3" fill="#EAF1F4"/>
+<line x1="529.6051116149661" y1="430" x2="675.7598124206962" y2="210.0205934662548" stroke="#006E66" stroke-width="3.8"/>
+<circle cx="529.6051116149661" cy="430" r="4" fill="#006E66"/>
+<circle cx="675.7598124206962" cy="210.0205934662548" r="4" fill="#006E66"/>
+<line x1="675.7598124206962" y1="210.0205934662548" x2="675.7598124206962" y2="430" stroke="#006E66" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="817.9107405354126" y="167" font-size="17" fill="#B46015" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<text x="817.9107405354126" y="193" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3,591</text>
+<rect x="676.8214810708253" y="209" width="282.17851892917474" height="221" rx="3" fill="#EAF1F4"/>
+<line x1="675.8610492299632" y1="430" x2="959.960431840862" y2="210.0" stroke="#B46015" stroke-width="3.8"/>
+<circle cx="675.8610492299632" cy="430" r="4" fill="#B46015"/>
+<circle cx="959.960431840862" cy="210.0" r="4" fill="#B46015"/>
+<line x1="959.960431840862" y1="210.0" x2="959.960431840862" y2="430" stroke="#B46015" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="40" y="232" font-size="14" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Rank at</text>
+<text x="40" y="251" font-size="14" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">nine Vs</text>
+<text x="40" y="430" font-size="14" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">0</text>
+<text x="40" y="470" font-size="16" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each segment joins the first and last points. Column spacing follows the front view.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">With unit height and one unit between column centres, the slope goes from 1 to 1/3590.</text>
+</g>
+</svg>

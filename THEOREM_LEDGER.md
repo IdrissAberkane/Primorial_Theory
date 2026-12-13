@@ -416,6 +416,9 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH16.THM008](Chapters/CH16.md) | Exact loss under local and global branch limits | proved | CH16.LEM008 | partial |
 | [CH16.PROP008](Chapters/CH16.md) | A sharp coverage test for pruned mixed radices | proved | CH16.THM008, CH03.PROP001, CH01.PROP001 | partial |
 | [CH16.COR008](Chapters/CH16.md) | Two generations suffice at the sharp radix | proved | CH16.PROP008 | partial |
+| [CH09.PROP007](Chapters/CH09.md) | Column growth and the angle on the screen | proved | CH09.THM012, CH09.THM001 | partial |
+| [CH09.THM014](Chapters/CH09.md) | Perpendicular V directions and the inherited face | proved | CH09.THM012, CH09.PROP006 | partial |
+| [CH09.COR005](Chapters/CH09.md) | Ternary levels of the Muhammad family | proved | CH07.LEM002, CH09.THM008, CH09.THM012, CH09.THM014 | partial |
 
 ## Approved objectives
 
@@ -431,7 +434,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 19 |
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 29 |
-| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 30 |
+| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 33 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 35 |
 | [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 32 |

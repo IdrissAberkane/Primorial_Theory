@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 017.4 · 13 December 2026 · [Orthogonal V launches and ternary levels](Sessions/017.4.md)**
+
+[Chapter 9](Chapters/CH09.md) now records exact row growth, the nine-V slope calculation, the perpendicular launch coordinates and full renewal at powers of three. No HTML was generated.
+
 **Checkpoint 017.3 · 13 December 2026 · [Orbit the Muhammad polytopes](Sessions/017.3.md)**
 
 The [Chapter 9](Chapters/CH09.md) companion adds drag rotation to both diagonal views and keeps the original front projections available on reset.

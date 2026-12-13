@@ -213,6 +213,7 @@ def main():
                        'Certificates/ch09_cuts.py','Certificates/ch09_extremum.py',
                        'Certificates/ch09_geometry.py','Tools/ch09_geometry.py',
                        'Certificates/ch09_conics.py','Tools/ch09_conics.py',
+                       'Certificates/ch09_orthogonal.py','Tools/ch09_orthogonal.py',
                        'Certificates/ch09_lift.py','Certificates/ch09_mountain.py',
                        'Certificates/ch09_potential.py','Certificates/ch09_radius.py',
                        'Certificates/ch09_rank.py','Tools/ch09_costs.py',

@@ -11912,5 +11912,85 @@
     ],
     "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR008",
     "supersedes": null
+  },
+  {
+    "id": "CH09.PROP007",
+    "title": "Column growth and the angle on the screen",
+    "hypotheses": "Finite exact V rows, root loop suppressed. Front layout through nine Vs for the screen statement.",
+    "status": "proved",
+    "sources": [
+      "PFM.L02",
+      "PFM.L04"
+    ],
+    "uses": [
+      "CH09.THM012",
+      "CH09.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH09-19.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrthogonalLaunch.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_orthogonal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017.4 · 13 December 2026 · CH09.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM014",
+    "title": "Perpendicular V directions and the inherited face",
+    "hypotheses": "Positive odd root 1, reduced finite words. Exact-V hulls in their own affine spans, cumulative labels retained.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L02"
+    ],
+    "uses": [
+      "CH09.THM012",
+      "CH09.PROP006"
+    ],
+    "figures": [
+      "Figures/Original/CH09-20.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrthogonalLaunch.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_orthogonal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017.4 · 13 December 2026 · CH09.THM014",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.COR005",
+    "title": "Ternary levels of the Muhammad family",
+    "hypotheses": "All X continuations after each V. Finite rows for rank compression. Pure V for the trit displacement.",
+    "status": "proved",
+    "sources": [
+      "PFM.L02",
+      "PFM.L04"
+    ],
+    "uses": [
+      "CH07.LEM002",
+      "CH09.THM008",
+      "CH09.THM012",
+      "CH09.THM014"
+    ],
+    "figures": [
+      "Figures/Original/CH09-21.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrthogonalLaunch.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_orthogonal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017.4 · 13 December 2026 · CH09.COR005",
+    "supersedes": null
   }
 ]

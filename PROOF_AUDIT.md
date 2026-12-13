@@ -752,3 +752,13 @@ The proofs use finite arithmetic and character orthogonality, elementary trigono
 | CH16.COR008 | Constant radix, modulus at least two, at least one permitted deletion per parent but fewer than the radix, with no global cap. | Two levels suffice at the smaller threshold. Below it a target can be avoided at every depth. Coverage does not assert equal weights. |
 
 **Verification scope.** The eight [Lean units](Lean/README.md) check the indicated local arguments and examples using Lean 4.36.0 with Std. The general theorems use the written proofs. The independent [finite calculations](Sessions/017.md) check the examples and bounded families. Numerical checks alone are never used to establish a universal assertion. In particular (47) concerns complete divisor intervals, and (56) concerns selected reached pairs. Neither gives a uniformity claim for arbitrary subfamilies. The six manuscript sources and approved briefs have not been revised.
+
+## Session 017.4 · 13 December 2026 · Orthogonal V launches
+
+**Review by Codex.** Follow-up to [Chapter 9](Chapters/CH09.md). The [Lean record](Lean/OrthogonalLaunch.md) gives compiler scope for eight declarations with Lean 4.36.0 and Std. The [certificate](Certificates/ch09_orthogonal.py) checks the finite counts, the secant factors, retrieval and step rules, fixed-prefix sections, the two nontrivial ternary scales through nine Vs and sample pure waits. The source programs and previous results keep their meanings.
+
+| ID | Population and scope | Evidence and limits |
+|---|---|---|
+| CH09.PROP007 | Exact finite V rows from 1. Screen claim restricted to D₂ through D₉ in the nine-V front action projection. | Every finite column gives one B. V carries the previous Bs to Cs. The Lean implication assumes these count data. Integer comparison proves the eight-factor test. Screen angles depend on projection and calibration. No extension of the phase theorem to arbitrary angles. |
+| CH09.THM014 | All finite reduced words. The exact-V hull and the hull over a ceiling have different dimensions. | A list decoder, two step identities and the last-run criterion are checked. The affine map and face argument are in the text. Prefix sections keep their own roots, and congruence of translated sets is not assumed. Folding initial Cs is specific to the root loop. |
+| CH09.COR005 | Full X closure after every V. Grouping by powers of three allows all intermediate X actions. | Lean checks the iteration identity. The trit calculation concerns the pure V string only. The finite rank code is an injection, with no affine equivalence implied. The lower bound at 27 uses (37) and counts terminally padded births plus one. No general finiteness hypothesis is introduced. |
