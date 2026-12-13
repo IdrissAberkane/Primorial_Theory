@@ -282,6 +282,38 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH11.THM009](Chapters/CH11.md) | What one generation inherits | proved | CH06.THM002, CH07.THM005, CH11.LEM003 | partial |
 | [CH11.PROP009](Chapters/CH11.md) | Two complete copies at the original precision | proved | CH01.LEM005, CH06.THM002, CH11.THM009, CH07.COR001 | partial |
 | [CH11.THM010](Chapters/CH11.md) | Haar balance forces doubling in consecutive physical bands | proved | CH08.THM013, CH07.COR001, CH08.LEM002, CH11.THM009, CH11.LEM003, CH08.PROP005 | partial |
+| [CH13.LEM001](Chapters/CH13.md) | The signed defect and its composition | proved | CH01.LEM004 | partial |
+| [CH13.THM001](Chapters/CH13.md) | The discrete arithmetic conservation theorem | proved | CH13.LEM001, CH12.LEM004 | partial |
+| [CH13.PROP001](Chapters/CH13.md) | Which signed readings come from one population? | proved | CH13.LEM001, CH13.THM001 | partial |
+| [CH13.COR001](Chapters/CH13.md) | The sharp cost of approximate invariance | proved | CH13.LEM001, CH13.THM001, CH13.PROP001 | partial |
+| [CH13.LEM002](Chapters/CH13.md) | The orthogonal Noether–Hypercube decomposition | proved | CH01.LEM001, CH01.LEM003, CH01.THM002 | partial |
+| [CH13.THM002](Chapters/CH13.md) | Recovering every sector energy from mixed defects | proved | CH13.LEM001, CH13.LEM002 | partial |
+| [CH13.PROP002](Chapters/CH13.md) | Sharp joint controls from directional tests | proved | CH13.LEM002, CH13.THM002 | partial |
+| [CH13.COR002](Chapters/CH13.md) | Measuring exact prime-power conductors by restricted shifts | proved | CH01.LEM003, CH13.THM002 | partial |
+| [CH13.LEM003](Chapters/CH13.md) | When does a change of coordinates transport the defect? | proved | CH13.LEM001, CH01.THM001 | partial |
+| [CH13.THM003](Chapters/CH13.md) | A single quadratic test for the full hierarchy | proved | CH01.LEM001, CH01.LEM003, CH13.COR002, CH13.LEM003 | partial |
+| [CH13.PROP003](Chapters/CH13.md) | Repairing a permutation from failed pair tests | proved | CH13.THM003, CH01.LEM001 | partial |
+| [CH13.COR003](Chapters/CH13.md) | All quadratic invariants of an affine μ-arithmetic | proved | CH01.LEM003, CH03.LEM002, CH04.THM001, CH13.THM003 | partial |
+| [CH13.LEM004](Chapters/CH13.md) | The loss as the mirror moves | proved | CH13.LEM001, CH01.LEM003, CH02.THM001 | partial |
+| [CH13.THM004](Chapters/CH13.md) | The exact ambiguity of all squared mirror losses | proved | CH13.LEM004, CH01.LEM003, CH02.LEM004 | partial |
+| [CH13.PROP004](Chapters/CH13.md) | Aligned ACV columns at every lag and conditioning depth | proved | CH02.PROP002, CH01.LEM003 | partial |
+| [CH13.COR004](Chapters/CH13.md) | Correlation and dimension of the shifted columns | proved | CH13.PROP004, CH02.PROP002, CH01.LEM003 | partial |
+| [CH13.LEM005](Chapters/CH13.md) | A conservation identity at each residual conductor | proved | CH07.THM001, CH01.LEM003, CH13.LEM001 | partial |
+| [CH13.THM005](Chapters/CH13.md) | Exact loss when overlapping Baker images are pooled | proved | CH07.THM001, CH12.LEM003, CH13.LEM005 | partial |
+| [CH13.PROP005](Chapters/CH13.md) | When do legal suffixes preserve the extremes? | proved | CH06.THM002, CH10.LEM005 | partial |
+| [CH13.COR005](Chapters/CH13.md) | Sharp amplification before the selected ACV row becomes Haar | proved | CH11.PROP009, CH13.PROP005 | partial |
+| [CH13.LEM006](Chapters/CH13.md) | Reading both ends of a word from its remainder | proved | CH08.LEM005, CH08.COR004, CH01.PROP003, CH07.LEM002 | partial |
+| [CH13.THM006](Chapters/CH13.md) | Simultaneous exchanges preserve every output gap | proved | CH13.LEM006, CH07.COR001 | partial |
+| [CH13.PROP006](Chapters/CH13.md) | The first eleven consecutive outputs at a common cost | proved | CH13.LEM006, CH13.THM006, CH07.COR001, CH01.PROP003 | partial |
+| [CH13.COR006](Chapters/CH13.md) | Repeating consecutive blocks at one multiplier height | proved | CH13.PROP006, CH07.LEM002, CH07.LEM001 | partial |
+| [CH13.LEM007](Chapters/CH13.md) | Charges at the last root trit | proved | CH03.LEM001, CH07.LEM002 | partial |
+| [CH13.THM007](Chapters/CH13.md) | Exact growth of the contribution of each root trit | proved | CH13.LEM007, CH07.LEM002, CH03.LEM001, CH01.LEM003 | partial |
+| [CH13.PROP007](Chapters/CH13.md) | Signed numerical windows and the cost of physical weighting | proved | CH03.THM002, CH08.THM010, CH06.PROP003, CH06.THM003 | partial |
+| [CH13.COR007](Chapters/CH13.md) | A signed criterion for full reach at the working exponent | proved | CH13.PROP007, CH08.THM004, CH08.THM010, CH03.THM002 | partial |
+| [CH13.LEM008](Chapters/CH13.md) | A unit translation from seven legal edges | proved | CH13.THM006, CH01.LEM001 | partial |
+| [CH13.THM008](Chapters/CH13.md) | Rigidity of continuous ACV invariants | proved | CH13.LEM008, CH01.LEM001 | partial |
+| [CH13.PROP008](Chapters/CH13.md) | Mean-square rigidity at every odd modulus | proved | CH13.LEM008, CH13.THM008 | partial |
+| [CH13.COR008](Chapters/CH13.md) | The logarithmic loss is necessary | proved | CH13.THM008, CH13.PROP008, CH01.LEM003 | partial |
 
 ## Approved objectives
 
@@ -301,7 +333,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 35 |
 | [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 32 |
-| [CH13](Chapters/CH13.md) | discrete arithmetic conservation theorem | CH01, CH02, CH04, CH07, CH10 | 0 |
+| [CH13](Chapters/CH13.md) | discrete arithmetic conservation theorem | CH01, CH02, CH04, CH07, CH10 | 32 |
 | [CH14](Chapters/CH14.md) | arithmetic Gauss–Green theorem | CH05, CH13 | 0 |
 | [CH15](Chapters/CH15.md) | protected arithmetic mixing theorem | CH07, CH09, CH10, CH13 | 0 |
 | [CH16](Chapters/CH16.md) | multidimensional arithmetic volume theorem | CH01, CH02, CH04, CH06, CH07 | 0 |

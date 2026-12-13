@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt13-5-title pt13-5-desc">
+<title id="pt13-5-title">What a pair of residues can detect</title>
+<desc id="pt13-5-desc">The original pair shares its first and second binary digits. The new pair agrees only modulo three. On thirty cells, a parity test already forces two repairs.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 13      ·      FIG. 13.5</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">What a pair of residues can detect</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Left, the pair 0 and 4 modulo twelve after swapping 0 and 1. Right, the same swap on thirty cells.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">SHARED RESIDUE CLASSES</text>
+<text x="540" y="165" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">FAILED ORDERED PAIRS</text>
+<line x1="505" y1="154" x2="505" y2="478" stroke="#CCD9DB" stroke-width="1"/>
+<text x="240" y="206" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">Before   (0, 4)</text>
+<text x="392" y="206" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">After   (1, 4)</text>
+<text x="45" y="261" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">Modulo 2</text>
+<rect x="175" y="234" width="130" height="42" rx="5" fill="#DBF0E9"/>
+<text x="240" y="261" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">Equal</text>
+<rect x="327" y="234" width="130" height="42" rx="5" fill="#FCE5D5"/>
+<text x="392" y="261" font-size="17" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">Different</text>
+<text x="45" y="316" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">Modulo 4</text>
+<rect x="175" y="289" width="130" height="42" rx="5" fill="#DBF0E9"/>
+<text x="240" y="316" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">Equal</text>
+<rect x="327" y="289" width="130" height="42" rx="5" fill="#FCE5D5"/>
+<text x="392" y="316" font-size="17" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">Different</text>
+<text x="45" y="371" font-size="17" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">Modulo 3</text>
+<rect x="175" y="344" width="130" height="42" rx="5" fill="#FCE5D5"/>
+<text x="240" y="371" font-size="17" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">Different</text>
+<rect x="327" y="344" width="130" height="42" rx="5" fill="#DBF0E9"/>
+<text x="392" y="371" font-size="17" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">Equal</text>
+<line x1="44" y1="407" x2="459" y2="407" stroke="#CCD9DB" stroke-width="1"/>
+<text x="45" y="451" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Pair code</text>
+<text x="240" y="451" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1 + 2 = 3</text>
+<text x="392" y="451" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="540" y="206" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Condition on equal inputs modulo d</text>
+<text x="540" y="261" font-size="16" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">d = 2</text>
+<rect x="600" y="244" width="242" height="22" rx="3" fill="#EEF1F2"/>
+<rect x="600" y="244" width="200.7703703703704" height="22" rx="3" fill="#215EA6"/>
+<text x="953" y="261" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">56 / 450</text>
+<text x="540" y="316" font-size="16" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">d = 3</text>
+<rect x="600" y="299" width="242" height="22" rx="3" fill="#EEF1F2"/>
+<rect x="600" y="299" width="193.6" height="22" rx="3" fill="#006E66"/>
+<text x="953" y="316" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">36 / 300</text>
+<text x="540" y="371" font-size="16" fill="#203C53" font-weight="500" text-anchor="start" letter-spacing="0">d = 5</text>
+<rect x="600" y="354" width="242" height="22" rx="3" fill="#EEF1F2"/>
+<rect x="600" y="354" width="179.25925925925924" height="22" rx="3" fill="#006E66"/>
+<text x="953" y="371" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">20 / 180</text>
+<text x="600.0" y="398" font-size="13" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0%</text>
+<text x="680.6666666666666" y="398" font-size="13" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5%</text>
+<text x="761.3333333333334" y="398" font-size="13" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">10%</text>
+<text x="842.0" y="398" font-size="13" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">15%</text>
+<text x="749" y="443" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">30 × (56 / 450) ÷ 2  &gt;  1</text>
+<text x="749" y="471" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">At least two assignments must change.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">One pair can disprove preservation. The simultaneous repair respects every prime-power level.</text>
+</g>
+</svg>

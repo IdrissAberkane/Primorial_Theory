@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt13-4-title pt13-4-desc">
+<title id="pt13-4-title">One more binary digit separates two energies</title>
+<desc id="pt13-4-desc">At residues 0 to 3 modulo four the density minus one is 1, 0, 0, minus 1. Averaging by parity gives half, minus half, half, minus half. The residual has the same energy as this average. Each level contributes 2/15 over all cells.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 13      ·      FIG. 13.4</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One more binary digit separates two energies</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Modulo 60, fix the ternary and quinary residues at 1. Read the four signed deviations from Haar.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="42" y="172" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">DEVIATIONS AT b = c = 1</text>
+<text x="83" y="217" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">a mod 4</text>
+<text x="182" y="217" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Full</text>
+<text x="349" y="217" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Parity mean</text>
+<text x="516" y="217" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Residual</text>
+<text x="83" y="259" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="134" y="234" width="96" height="38" rx="3" fill="#DBF0E9"/>
+<text x="182" y="259" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<rect x="301" y="234" width="96" height="38" rx="3" fill="#DBF0E9"/>
+<text x="349" y="259" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1/2</text>
+<rect x="468" y="234" width="96" height="38" rx="3" fill="#DBF0E9"/>
+<text x="516" y="259" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1/2</text>
+<text x="264" y="258" font-size="20" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">=</text>
+<text x="431" y="258" font-size="20" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">+</text>
+<text x="83" y="306" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="134" y="281" width="96" height="38" rx="3" fill="#E1ECFB"/>
+<text x="182" y="306" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="301" y="281" width="96" height="38" rx="3" fill="#FCE5D5"/>
+<text x="349" y="306" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−1/2</text>
+<rect x="468" y="281" width="96" height="38" rx="3" fill="#DBF0E9"/>
+<text x="516" y="306" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1/2</text>
+<text x="264" y="305" font-size="20" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">=</text>
+<text x="431" y="305" font-size="20" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">+</text>
+<text x="83" y="353" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="134" y="328" width="96" height="38" rx="3" fill="#E1ECFB"/>
+<text x="182" y="353" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="301" y="328" width="96" height="38" rx="3" fill="#DBF0E9"/>
+<text x="349" y="353" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1/2</text>
+<rect x="468" y="328" width="96" height="38" rx="3" fill="#FCE5D5"/>
+<text x="516" y="353" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−1/2</text>
+<text x="264" y="352" font-size="20" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">=</text>
+<text x="431" y="352" font-size="20" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">+</text>
+<text x="83" y="400" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="134" y="375" width="96" height="38" rx="3" fill="#FCE5D5"/>
+<text x="182" y="400" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="301" y="375" width="96" height="38" rx="3" fill="#FCE5D5"/>
+<text x="349" y="400" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−1/2</text>
+<rect x="468" y="375" width="96" height="38" rx="3" fill="#FCE5D5"/>
+<text x="516" y="400" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−1/2</text>
+<text x="264" y="399" font-size="20" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">=</text>
+<text x="431" y="399" font-size="20" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">+</text>
+<text x="332" y="455" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">The parity mean pairs 0 with 2 and 1 with 3.</text>
+<line x1="610" y1="152" x2="610" y2="478" stroke="#CCD9DB" stroke-width="1"/>
+<text x="638" y="172" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">ENERGY OVER ALL 60 RESIDUES</text>
+<text x="638" y="221" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">All nonconstant modes</text>
+<text x="947" y="221" font-size="17" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">4/15</text>
+<rect x="638" y="234" width="310" height="23" rx="0" fill="#E1ECFB"/>
+<rect x="638" y="234" width="155" height="23" rx="0" fill="#215EA6"/>
+<rect x="793" y="234" width="155" height="23" rx="0" fill="#006E66"/>
+<text x="638" y="304" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Exact order 30</text>
+<text x="947" y="304" font-size="17" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">2/15</text>
+<rect x="638" y="317" width="310" height="23" rx="0" fill="#E1ECFB"/>
+<rect x="638" y="317" width="155" height="23" rx="0" fill="#215EA6"/>
+<text x="638" y="387" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Exact order 60</text>
+<text x="947" y="387" font-size="17" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">2/15</text>
+<rect x="638" y="400" width="310" height="23" rx="0" fill="#E1ECFB"/>
+<rect x="638" y="400" width="155" height="23" rx="0" fill="#006E66"/>
+<text x="638" y="462" font-size="20" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">4/15 = 2/15 + 2/15</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">For every other pair (b, c), multiply the displayed deviations by the product of its two prime spins.</text>
+</g>
+</svg>

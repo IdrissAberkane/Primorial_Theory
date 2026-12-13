@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt13-14-title pt13-14-desc">
+<title id="pt13-14-title">Signed errors in numerical windows</title>
+<desc id="pt13-14-desc">The signed boundary term changes sign at finite depth. In the limit each missing odd contributes a positive weight with margin above one percent in every triple from j = 20.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 13      ·      FIG. 13.14</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Signed errors in numerical windows</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Left, the first-depth missing population. Right, the uniform margin in the physical test at s = 9/8.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="499" y1="151" x2="499" y2="480" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0.6">THREE TIMES THE WINDOW ERROR</text>
+<text x="526" y="166" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0.6">LOWER MARGIN BY PARENT TRIPLE</text>
+<text x="54" y="227" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2</text>
+<line x1="62" y1="222" x2="465" y2="222" stroke="#CCD9DB" stroke-width="1"/>
+<text x="54" y="290" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1</text>
+<line x1="62" y1="285" x2="465" y2="285" stroke="#CCD9DB" stroke-width="1"/>
+<text x="54" y="353" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0</text>
+<line x1="62" y1="348" x2="465" y2="348" stroke="#516779" stroke-width="1"/>
+<text x="54" y="416" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">−1</text>
+<line x1="62" y1="411" x2="465" y2="411" stroke="#CCD9DB" stroke-width="1"/>
+<circle cx="74.0" cy="348" r="3" fill="#516779"/>
+<circle cx="92.6" cy="348" r="3" fill="#516779"/>
+<circle cx="111.2" cy="348" r="3" fill="#516779"/>
+<circle cx="129.8" cy="348" r="3" fill="#516779"/>
+<circle cx="148.4" cy="348" r="3" fill="#516779"/>
+<rect x="161.0" y="285" width="12" height="63" rx="1" fill="#006E66"/>
+<rect x="179.60000000000002" y="285" width="12" height="63" rx="1" fill="#006E66"/>
+<rect x="198.20000000000002" y="222" width="12" height="126" rx="1" fill="#006E66"/>
+<circle cx="222.8" cy="348" r="3" fill="#516779"/>
+<circle cx="241.4" cy="348" r="3" fill="#516779"/>
+<circle cx="260.0" cy="348" r="3" fill="#516779"/>
+<circle cx="278.6" cy="348" r="3" fill="#516779"/>
+<rect x="291.20000000000005" y="285" width="12" height="63" rx="1" fill="#006E66"/>
+<rect x="309.8" y="285" width="12" height="63" rx="1" fill="#006E66"/>
+<rect x="328.40000000000003" y="285" width="12" height="63" rx="1" fill="#006E66"/>
+<rect x="347.0" y="285" width="12" height="63" rx="1" fill="#006E66"/>
+<rect x="365.6" y="285" width="12" height="63" rx="1" fill="#006E66"/>
+<rect x="384.20000000000005" y="348" width="12" height="63" rx="1" fill="#A74024"/>
+<rect x="402.8" y="348" width="12" height="63" rx="1" fill="#A74024"/>
+<rect x="421.40000000000003" y="348" width="12" height="63" rx="1" fill="#A74024"/>
+<rect x="440.0" y="348" width="12" height="63" rx="1" fill="#A74024"/>
+<text x="74.0" y="441" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="148.4" y="441" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="204.20000000000002" y="441" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">8</text>
+<text x="278.6" y="441" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">12</text>
+<text x="353.0" y="441" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">16</text>
+<text x="390.20000000000005" y="441" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">18</text>
+<text x="446.0" y="441" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">21</text>
+<text x="204.20000000000002" y="207" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+2</text>
+<text x="266" y="477" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Window size N</text>
+<rect x="585" y="318" width="352" height="96" rx="0" fill="#DBF0E9"/>
+<text x="577" y="419" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0%</text>
+<line x1="585.0" y1="414" x2="937.0" y2="414" stroke="#CCD9DB" stroke-width="1"/>
+<text x="577" y="323" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1%</text>
+<line x1="585.0" y1="318" x2="937.0" y2="318" stroke="#006E66" stroke-width="1"/>
+<text x="577" y="227" font-size="15" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2%</text>
+<line x1="585.0" y1="222" x2="937.0" y2="222" stroke="#CCD9DB" stroke-width="1"/>
+<text x="585.0" y="441" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">20</text>
+<text x="673.0" y="441" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">40</text>
+<text x="761.0" y="441" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">60</text>
+<text x="849.0" y="441" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">80</text>
+<text x="937.0" y="441" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">100</text>
+<polyline points="585.00,305.57 589.40,300.45 593.80,295.79 598.20,291.53 602.60,287.62 607.00,284.03 611.40,280.71 615.80,277.63 620.20,274.77 624.60,272.10 629.00,269.62 633.40,267.29 637.80,265.10 642.20,263.05 646.60,261.12 651.00,259.30 655.40,257.58 659.80,255.95 664.20,254.40 668.60,252.94 673.00,251.54 677.40,250.22 681.80,248.96 686.20,247.75 690.60,246.60 695.00,245.51 699.40,244.45 703.80,243.45 708.20,242.48 712.60,241.56 717.00,240.67 721.40,239.82 725.80,238.99 730.20,238.20 734.60,237.44 739.00,236.71 743.40,236.00 747.80,235.32 752.20,234.66 756.60,234.02 761.00,233.41 765.40,232.81 769.80,232.23 774.20,231.68 778.60,231.13 783.00,230.61 787.40,230.10 791.80,229.61 796.20,229.13 800.60,228.66 805.00,228.21 809.40,227.77 813.80,227.35 818.20,226.93 822.60,226.53 827.00,226.13 831.40,225.75 835.80,225.38 840.20,225.01 844.60,224.66 849.00,224.31 853.40,223.98 857.80,223.65 862.20,223.33 866.60,223.01 871.00,222.71 875.40,222.41 879.80,222.11 884.20,221.83 888.60,221.55 893.00,221.28 897.40,221.01 901.80,220.75 906.20,220.49 910.60,220.24 915.00,220.00 919.40,219.76 923.80,219.52 928.20,219.29 932.60,219.07 937.00,218.85" fill="none" stroke="#215EA6" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="585.0" cy="305.56638970340794" r="4" fill="#215EA6"/>
+<text x="614" y="307" font-size="15" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">1.13%</text>
+<text x="761" y="360" font-size="16" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">Every odd below 121 is reached</text>
+<text x="761" y="383" font-size="16" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">within 42 horizontal letters.</text>
+<text x="761" y="477" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Index j of the parent triple</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The signs at a finite depth can differ. The limiting weighted error is at least 1% of all unreached mass.</text>
+</g>
+</svg>

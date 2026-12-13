@@ -271,3 +271,26 @@ The [sixteen plates](../Chapters/CH12.md) use [common settings](../Tools/ch12_pl
 | [11.17](Original/CH11-17.svg) | [Reproduction](../Certificates/ch11_reproduce.py) | Three lifts from each active parent give one A copy and one C copy modulo 27. |
 | [11.18](Original/CH11-18.svg) | [Reproduction](../Certificates/ch11_reproduce.py) | Limiting branch shares in an actual band under the all-precision Haar hypothesis. |
 | [11.19](Original/CH11-19.svg) | [Reproduction](../Certificates/ch11_reproduce.py) | Three successive powers on the wheel modulo 27. The third has identical rows. |
+
+## Chapter 13 · The Noetherian calculus of Primorial Theory
+
+The [sixteen plates](../Chapters/CH13.md) use [common settings](../Tools/ch13_plate.py). Each generator verifies the existing pair by default. Pass `--write` to reproduce it.
+
+| Figure | Generator | Content |
+|---|---|---|
+| [13.1](Original/CH13-01.svg) | [Flow](../Tools/ch13_flow.py) | Signed defects under reflection and translation. |
+| [13.2](Original/CH13-02.svg) | [Flow](../Tools/ch13_flow.py) | The 126 proper nonempty cuts modulo seven. |
+| [13.3](Original/CH13-03.svg) | [Cube](../Tools/ch13_cube.py) | An interaction invisible in every proper marginal. |
+| [13.4](Original/CH13-04.svg) | [Cube](../Tools/ch13_cube.py) | A mixed sector resolved by prime-power level. |
+| [13.5](Original/CH13-05.svg) | [Change](../Tools/ch13_change.py) | The pair code and the cost of repairing swapped cells. |
+| [13.6](Original/CH13-06.svg) | [Change](../Tools/ch13_change.py) | The two SG frequency orbits and their exchange under A. |
+| [13.7](Original/CH13-07.svg) | [Mirror](../Tools/ch13_mirror.py) | Two distinct densities with identical mirror losses. |
+| [13.8](Original/CH13-08.svg) | [Mirror](../Tools/ch13_mirror.py) | Correlations between shifted ACV columns. |
+| [13.9](Original/CH13-09.svg) | [Strip](../Tools/ch13_strip.py) | Resolving mass on legal input and output strips. |
+| [13.10](Original/CH13-10.svg) | [Strip](../Tools/ch13_strip.py) | Sharp energy amplification and the third selected update. |
+| [13.11](Original/CH13-11.svg) | [Exchange](../Tools/ch13_exchange.py) | Two simultaneous switches preserve adjacency. |
+| [13.12](Original/CH13-12.svg) | [Exchange](../Tools/ch13_exchange.py) | The exact maximum widths and a nine-point packet. |
+| [13.13](Original/CH13-13.svg) | [Charge](../Tools/ch13_charge.py) | Shell corrections and growth at successive trits. |
+| [13.14](Original/CH13-14.svg) | [Charge](../Tools/ch13_charge.py) | Signed errors and the physical comparison above one percent. |
+| [13.15](Original/CH13-15.svg) | [Rigid](../Tools/ch13_rigid.py) | A pair of legal paths and a route modulo 72. |
+| [13.16](Original/CH13-16.svg) | [Rigid](../Tools/ch13_rigid.py) | Fourier tent coefficients and the C difference. |

@@ -8153,5 +8153,911 @@
     ],
     "review": "PROOF_AUDIT.md · Session 013.1 · 12 December 2026 · CH11.THM010",
     "supersedes": null
+  },
+  {
+    "id": "CH13.LEM001",
+    "title": "The signed defect and its composition",
+    "hypotheses": "Finite measures, total maps, or partial moves with one absorbing failure state.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.07",
+      "ARC.S09.01",
+      "ARC.S09.02"
+    ],
+    "uses": [
+      "CH01.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH13-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DefectFlow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_flow.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.THM001",
+    "title": "The discrete arithmetic conservation theorem",
+    "hypotheses": "Labelled legal edges and finite currents. All observable tests can use nonnegative traffic.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.06",
+      "ARC.S09.01",
+      "ARC.S09.02",
+      "ARC.S09.05",
+      "ARC.S10.01"
+    ],
+    "uses": [
+      "CH13.LEM001",
+      "CH12.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH13-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DefectFlow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_flow.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.PROP001",
+    "title": "Which signed readings come from one population?",
+    "hypotheses": "Signed readings for a given finite family of permutations.",
+    "status": "proved",
+    "sources": [
+      "ARC.S09.02",
+      "ARC.S09.07"
+    ],
+    "uses": [
+      "CH13.LEM001",
+      "CH13.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH13-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DefectFlow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_flow.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.COR001",
+    "title": "The sharp cost of approximate invariance",
+    "hypotheses": "Fixed finite permutation action, positive generator weights and fixed orbit masses under averaging.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.06",
+      "ARC.S09.02",
+      "ARC.S09.03"
+    ],
+    "uses": [
+      "CH13.LEM001",
+      "CH13.THM001",
+      "CH13.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH13-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DefectFlow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_flow.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.LEM002",
+    "title": "The orthogonal Noether–Hypercube decomposition",
+    "hypotheses": "Finite product of distinct prime-power axes, normalized Haar reference, any probability law.",
+    "status": "proved",
+    "sources": [
+      "ARC.S09.03",
+      "ARC.S03.12",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.LEM003",
+      "CH01.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH13-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/NoetherCube.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_cube.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.THM002",
+    "title": "Recovering every sector energy from mixed defects",
+    "hypotheses": "Independent uniform shifts including zero on each tested axis of the joint law.",
+    "status": "proved",
+    "sources": [
+      "ARC.S09.02",
+      "ARC.S09.03",
+      "ARC.S03.12"
+    ],
+    "uses": [
+      "CH13.LEM001",
+      "CH13.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH13-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/NoetherCube.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_cube.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.PROP002",
+    "title": "Sharp joint controls from directional tests",
+    "hypotheses": "Joint directional averages for TV. For the weighted bounds all marginals through the stated order are Haar.",
+    "status": "proved",
+    "sources": [
+      "ARC.S09.03",
+      "ARC.S09.07"
+    ],
+    "uses": [
+      "CH13.LEM002",
+      "CH13.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH13-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/NoetherCube.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_cube.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.COR002",
+    "title": "Measuring exact prime-power conductors by restricted shifts",
+    "hypotheses": "Uniform subgroup shifts on a fixed quotient, compatible laws under refinement. Weak convergence tests use every fixed quotient.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "ARC.S05.01",
+      "ARC.S09.03"
+    ],
+    "uses": [
+      "CH01.LEM003",
+      "CH13.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH13-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/NoetherCube.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_cube.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.LEM003",
+    "title": "When does a change of coordinates transport the defect?",
+    "hypotheses": "A fixed observation and two moves, with positive reference on each fine state for the quadratic identity.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.03",
+      "ARC.S04.04",
+      "ARC.S09.02",
+      "ARC.S10.01",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH13.LEM001",
+      "CH01.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH13-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseChange.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_change.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.THM003",
+    "title": "A single quadratic test for the full hierarchy",
+    "hypotheses": "Every probability on one finite quotient, one fixed stochastic rule and named prime-power levels.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "ARC.S03.12",
+      "ARC.S05.01",
+      "ARC.S09.03",
+      "ARC.S10.01"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.LEM003",
+      "CH13.COR002",
+      "CH13.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH13-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseChange.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_change.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.PROP003",
+    "title": "Repairing a permutation from failed pair tests",
+    "hypotheses": "Permutation with uniform conditional pair sampling at each prime-power depth.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.01",
+      "ARC.S09.02",
+      "ARC.S09.03",
+      "ARC.S09.07"
+    ],
+    "uses": [
+      "CH13.THM003",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH13-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseChange.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_change.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.COR003",
+    "title": "All quadratic invariants of an affine μ-arithmetic",
+    "hypotheses": "Real homogeneous quadratic forms, affine permutation group containing translations. The SG and ACV comparison assumes a modulus coprime to six.",
+    "status": "proved",
+    "sources": [
+      "ARC.S04.01",
+      "ARC.S04.03",
+      "ARC.S09.01",
+      "ARC.S10.01",
+      "ISO.R09",
+      "PFM.L18"
+    ],
+    "uses": [
+      "CH01.LEM003",
+      "CH03.LEM002",
+      "CH04.THM001",
+      "CH13.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH13-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhaseChange.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_change.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.LEM004",
+    "title": "The loss as the mirror moves",
+    "hypotheses": "Uniform Haar on a finite cyclic group and a real probability density. All mirror parameters, including odd parameters at even modulus.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.04",
+      "ARC.S03.05",
+      "ARC.S09.02",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH13.LEM001",
+      "CH01.LEM003",
+      "CH02.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH13-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorBalance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_mirror.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.THM004",
+    "title": "The exact ambiguity of all squared mirror losses",
+    "hypotheses": "Rational densities for the conductor sign classification. Arbitrary real densities of mass one for the two signed observations.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.03",
+      "ARC.S03.04",
+      "ARC.S09.03",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH13.LEM004",
+      "CH01.LEM003",
+      "CH02.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH13-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorBalance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_mirror.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.PROP004",
+    "title": "Aligned ACV columns at every lag and conditioning depth",
+    "hypotheses": "Pure unpruned X words at fixed depth from 1, equal row weights and a specified ternary row class.",
+    "status": "proved",
+    "sources": [
+      "DIA.L07",
+      "DIA.L08",
+      "ARC.S09.01"
+    ],
+    "uses": [
+      "CH02.PROP002",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH13-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorBalance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_mirror.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.COR004",
+    "title": "Correlation and dimension of the shifted columns",
+    "hypotheses": "Complete periods of aligned rows at positive depth and precision. The parity average includes every word.",
+    "status": "proved",
+    "sources": [
+      "DIA.L07",
+      "DIA.L08",
+      "ARC.S09.01"
+    ],
+    "uses": [
+      "CH13.PROP004",
+      "CH02.PROP002",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH13-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorBalance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_mirror.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.LEM005",
+    "title": "A conservation identity at each residual conductor",
+    "hypotheses": "Full affine chain with an integral seed and a common signed residual law.",
+    "status": "proved",
+    "sources": [
+      "GEN.P11",
+      "ISO.R15",
+      "ARC.S05.07",
+      "ARC.S09.04"
+    ],
+    "uses": [
+      "CH07.THM001",
+      "CH01.LEM003",
+      "CH13.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH13-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/StripBalance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_strip.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.THM005",
+    "title": "Exact loss when overlapping Baker images are pooled",
+    "hypotheses": "Finite normalized reference mixture of legal strips. Square-integrable branch densities with total mass one.",
+    "status": "proved",
+    "sources": [
+      "GEN.P11",
+      "ISO.R15",
+      "ARC.S09.04"
+    ],
+    "uses": [
+      "CH07.THM001",
+      "CH12.LEM003",
+      "CH13.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH13-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/StripBalance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_strip.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.PROP005",
+    "title": "When do legal suffixes preserve the extremes?",
+    "hypotheses": "Prepared fine mass, full legal domains, fixed positive word weights and labelled outputs.",
+    "status": "proved",
+    "sources": [
+      "GEN.P23",
+      "ISO.R22",
+      "ARC.S05.07"
+    ],
+    "uses": [
+      "CH06.THM002",
+      "CH10.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH13-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/StripBalance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_strip.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.COR005",
+    "title": "Sharp amplification before the selected ACV row becomes Haar",
+    "hypotheses": "Unpruned selected waits of CH11.PROP009. Positive accepted share for the normalized energy identity.",
+    "status": "proved",
+    "sources": [
+      "ISO.R22",
+      "GEN.P23",
+      "ARC.S05.07",
+      "ARC.S09.04"
+    ],
+    "uses": [
+      "CH11.PROP009",
+      "CH13.PROP005"
+    ],
+    "figures": [
+      "Figures/Original/CH13-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/StripBalance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_strip.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.LEM006",
+    "title": "Reading both ends of a word from its remainder",
+    "hypotheses": "Formal odd-coordinate ACV words with a common expenditure and X count.",
+    "status": "proved",
+    "sources": [
+      "PFM.L16",
+      "PFM.L17",
+      "ISO.R11",
+      "ARC.S09.01"
+    ],
+    "uses": [
+      "CH08.LEM005",
+      "CH08.COR004",
+      "CH01.PROP003",
+      "CH07.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH13-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ExchangeLaw.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.THM006",
+    "title": "Simultaneous exchanges preserve every output gap",
+    "hypotheses": "One legal phase and cost pair with disjoint AC or AV sites aligned by both prefix costs.",
+    "status": "proved",
+    "sources": [
+      "ISO.R09",
+      "PFM.L16",
+      "PFM.L18",
+      "PFM.L19",
+      "ARC.S09.01"
+    ],
+    "uses": [
+      "CH13.LEM006",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH13-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ExchangeLaw.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.PROP006",
+    "title": "The first eleven consecutive outputs at a common cost",
+    "hypotheses": "Consecutive odd outputs of one phase at fixed expenditure and depth. The finite census includes all costs through twenty.",
+    "status": "proved",
+    "sources": [
+      "PFM.L16",
+      "PFM.L18",
+      "PFM.L19",
+      "ISO.R09"
+    ],
+    "uses": [
+      "CH13.LEM006",
+      "CH13.THM006",
+      "CH07.COR001",
+      "CH01.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH13-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ExchangeLaw.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.COR006",
+    "title": "Repeating consecutive blocks at one multiplier height",
+    "hypotheses": "A ternary-power width template, fixed wait budget satisfying (47), equal weights and one prescribed suffix.",
+    "status": "proved",
+    "sources": [
+      "GEN.P29",
+      "DIA.L13",
+      "DIA.L14",
+      "PFM.L19"
+    ],
+    "uses": [
+      "CH13.PROP006",
+      "CH07.LEM002",
+      "CH07.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH13-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ExchangeLaw.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_exchange.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.LEM007",
+    "title": "Charges at the last root trit",
+    "hypotheses": "Fixed A/C pattern, exact V budget with terminal slot, all three sibling root classes, no pruning.",
+    "status": "proved",
+    "sources": [
+      "DIA.L35",
+      "ARC.S09.02"
+    ],
+    "uses": [
+      "CH03.LEM001",
+      "CH07.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH13-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ShellCharge.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_charge.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.THM007",
+    "title": "Exact growth of the contribution of each root trit",
+    "hypotheses": "Uniform root modulo the full power of three. For the relative variance fix the pattern of length at least two and let the exact V count grow.",
+    "status": "proved",
+    "sources": [
+      "DIA.L35",
+      "ISO.R11",
+      "GEN.P06",
+      "ARC.S09.03"
+    ],
+    "uses": [
+      "CH13.LEM007",
+      "CH07.LEM002",
+      "CH03.LEM001",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH13-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ShellCharge.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_charge.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.PROP007",
+    "title": "Signed numerical windows and the cost of physical weighting",
+    "hypotheses": "Positive odd windows with reduced depth from 1. The mixed estimate assumes a complete additive ternary box with the indicated characters.",
+    "status": "proved",
+    "sources": [
+      "DIA.L38",
+      "GEN.P31",
+      "ISO.R12",
+      "ARC.S09.02"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH08.THM010",
+      "CH06.PROP003",
+      "CH06.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH13-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ShellCharge.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_charge.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.COR007",
+    "title": "A signed criterion for full reach at the working exponent",
+    "hypotheses": "All positive odds with physical weights at exponent 9/8. The limit is over increasing ceilings on X depth.",
+    "status": "proved",
+    "sources": [
+      "DIA.L38",
+      "ISO.R12",
+      "GEN.P31",
+      "ARC.S09.07"
+    ],
+    "uses": [
+      "CH13.PROP007",
+      "CH08.THM004",
+      "CH08.THM010",
+      "CH03.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH13-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ShellCharge.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_charge.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.LEM008",
+    "title": "A unit translation from seven legal edges",
+    "hypotheses": "All legal edge parameters modulo an odd integer, retaining multiplicity.",
+    "status": "proved",
+    "sources": [
+      "PFM.L18",
+      "ISO.R09",
+      "ARC.S09.02"
+    ],
+    "uses": [
+      "CH13.THM006",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH13-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ResidueRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_rigid.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.THM008",
+    "title": "Rigidity of continuous ACV invariants",
+    "hypotheses": "All positive legal edges. Finite periodic observable or continuous extension to the profinite integers.",
+    "status": "proved",
+    "sources": [
+      "PFM.L18",
+      "GEN.P06",
+      "ARC.S10.01",
+      "ARC.S09.01"
+    ],
+    "uses": [
+      "CH13.LEM008",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH13-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ResidueRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_rigid.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.PROP008",
+    "title": "Mean-square rigidity at every odd modulus",
+    "hypotheses": "Odd modulus above one, uniform edge parameters and the specified symmetric walk.",
+    "status": "proved",
+    "sources": [
+      "PFM.L18",
+      "ISO.R09",
+      "ARC.S09.02"
+    ],
+    "uses": [
+      "CH13.LEM008",
+      "CH13.THM008"
+    ],
+    "figures": [
+      "Figures/Original/CH13-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ResidueRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_rigid.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH13.COR008",
+    "title": "The logarithmic loss is necessary",
+    "hypotheses": "Odd moduli tending to infinity. Complex observables and normalized norms.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "ARC.S09.03",
+      "ARC.S10.01"
+    ],
+    "uses": [
+      "CH13.THM008",
+      "CH13.PROP008",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH13-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ResidueRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch13_rigid.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR008",
+    "supersedes": null
   }
 ]

@@ -36,6 +36,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 12 · Arithmetic path integrals and the principle of least action](Chapters/CH12.md) completes Book IV. The Pascal–CCT theorem measures the multiplicity of every observed prime-spin trajectory at a specified resolution. In the other direction, a single large integer supplies Pascal counts along a legal ACV word when the observed prime varies. The gauge calculation bounds the total affine loss along every simple positive path. [Session 013](Sessions/013.md) records 32 proofs, sixteen figures and eight Lean units.
 
+[Chapter 13 · The Noetherian calculus of Primorial Theory](Chapters/CH13.md) opens Book V. The signed defect recovers the complete test for conservation along legal edges. On finite arithmetic quotients, the chapter identifies the quadratic quantities shared by SG and ACV. On the full profinite space every continuous quantity preserved by every legal ACV edge is constant. On odd moduli the cost of approximate conservation grows logarithmically. [Session 014](Sessions/014.md) records 32 proofs, sixteen figures and eight Lean units.
+
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
 | Book | Subject | Chapter files |
@@ -63,6 +65,8 @@ Run these commands from this directory. The standard checks need Python 3.10 or 
 
 ```sh
 python3 -B Tools/project.py check
+python3 -B Tools/project.py trace CH13.THM001
+python3 -B Tools/project.py trace CH13.COR008
 python3 -B Tools/project.py trace CH12.THM006
 python3 -B Tools/project.py trace CH12.THM007
 python3 -B Tools/project.py trace CH11.THM001

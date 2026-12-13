@@ -284,3 +284,20 @@ The [integer pressure computation](../Certificates/ch11_pressure.py) checks (60)
 | [RenewalRatio](RenewalRatio.md) | 9 | Compositions, adjacent probabilities and the central lower bound |
 
 [Session 013.1](../Sessions/013.1.md) distinguishes these checks from the limit argument and from the hypothesis of balance in all fixed precisions.
+
+## Chapter 13 · 13 December 2026
+
+[Chapter 13](../Chapters/CH13.md) adds 150 checked declarations in eight units. Each of the 32 results links an excerpt from the verified source. Each report gives the file digest and verification scope.
+
+| Unit | Theorems | Checked components | Record |
+|---|---:|---|---|
+| [DefectFlow](Checked/DefectFlow.lean) | 15 | Atomic pairing, current tests, walk sums and inverse data. | [Report](DefectFlow.md) |
+| [NoetherCube](Checked/NoetherCube.lean) | 17 | Commuting averages, mixed differences and subset inversion. | [Report](NoetherCube.md) |
+| [PhaseChange](Checked/PhaseChange.lean) | 18 | Observation squares, pair decoding, repair estimates and the orbits modulo seventeen. | [Report](PhaseChange.md) |
+| [MirrorBalance](Checked/MirrorBalance.lean) | 20 | Moving mirror identities, signed readings and column comparisons. | [Report](MirrorBalance.md) |
+| [StripBalance](Checked/StripBalance.lean) | 21 | Strip multiplicities, pooled second moments and ancestor rectangles. | [Report](StripBalance.md) |
+| [ExchangeLaw](Checked/ExchangeLaw.lean) | 21 | Remainder differences, horizontal shifts and three template progressions. | [Report](ExchangeLaw.md) |
+| [ShellCharge](Checked/ShellCharge.lean) | 20 | Shell charges, weighted arithmetic and signed thresholds. | [Report](ShellCharge.md) |
+| [ResidueRigidity](Checked/ResidueRigidity.lean) | 18 | Seven comparisons, digit costs, walk degrees and Fourier tent norms. | [Report](ResidueRigidity.md) |
+
+[Session 014](../Sessions/014.md) lists the separate computations. The Fourier and limiting arguments, the full word census and the general classification and spectral estimates use the written proofs and computational certificates. Formal coverage remains partial.

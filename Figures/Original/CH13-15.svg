@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt13-15-title pt13-15-desc">
+<title id="pt13-15-title">How two legal paths force a unit shift</title>
+<desc id="pt13-15-desc">Two branches from 4 give 25 and 26. Modulo 72, two V steps carry the unit shift to a shift of 16. Two such comparisons connect residues 5 and 24 in the undirected legal graph.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 13      ·      FIG. 13.15</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How two legal paths force a unit shift</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The half-coordinate u makes consecutive odd outputs into neighbours. All words run left to right.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="162" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">A SINGLE INPUT</text>
+<text x="364" y="162" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">CHRONOLOGICAL ACV MOVES</text>
+<text x="960" y="162" font-size="14" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">ENDPOINTS</text>
+<circle cx="74" cy="244" r="21" fill="#102D47"/>
+<text x="74" y="250" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="100" y1="244" x2="151" y2="207" stroke="#215EA6" stroke-width="2"/>
+<line x1="151" y1="207" x2="343" y2="207" stroke="#215EA6" stroke-width="2"/>
+<line x1="335" y1="202" x2="344" y2="207" stroke="#215EA6" stroke-width="2"/>
+<line x1="335" y1="212" x2="344" y2="207" stroke="#215EA6" stroke-width="2"/>
+<text x="247" y="198" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<circle cx="370" cy="207" r="21" fill="#215EA6"/>
+<text x="370" y="213" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<circle cx="580" cy="207" r="21" fill="#215EA6"/>
+<text x="580" y="213" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">19</text>
+<circle cx="825" cy="207" r="21" fill="#215EA6"/>
+<text x="825" y="213" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">25</text>
+<line x1="396" y1="207" x2="553" y2="207" stroke="#215EA6" stroke-width="2"/>
+<line x1="545" y1="202" x2="554" y2="207" stroke="#215EA6" stroke-width="2"/>
+<line x1="545" y1="212" x2="554" y2="207" stroke="#215EA6" stroke-width="2"/>
+<text x="475" y="198" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<line x1="606" y1="207" x2="798" y2="207" stroke="#215EA6" stroke-width="2"/>
+<line x1="790" y1="202" x2="799" y2="207" stroke="#215EA6" stroke-width="2"/>
+<line x1="790" y1="212" x2="799" y2="207" stroke="#215EA6" stroke-width="2"/>
+<text x="702" y="198" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<line x1="854" y1="207" x2="875" y2="207" stroke="#516779" stroke-width="1.8"/>
+<line x1="100" y1="244" x2="151" y2="282" stroke="#A74024" stroke-width="2"/>
+<line x1="151" y1="282" x2="251" y2="282" stroke="#A74024" stroke-width="2"/>
+<line x1="243" y1="277" x2="252" y2="282" stroke="#A74024" stroke-width="2"/>
+<line x1="243" y1="287" x2="252" y2="282" stroke="#A74024" stroke-width="2"/>
+<text x="201" y="273" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<circle cx="278" cy="282" r="21" fill="#A74024"/>
+<text x="278" y="288" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">15</text>
+<circle cx="452" cy="282" r="21" fill="#A74024"/>
+<text x="452" y="288" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">10</text>
+<circle cx="638" cy="282" r="21" fill="#A74024"/>
+<text x="638" y="288" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">39</text>
+<circle cx="825" cy="282" r="21" fill="#A74024"/>
+<text x="825" y="288" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">26</text>
+<line x1="304" y1="282" x2="425" y2="282" stroke="#A74024" stroke-width="2"/>
+<line x1="417" y1="277" x2="426" y2="282" stroke="#A74024" stroke-width="2"/>
+<line x1="417" y1="287" x2="426" y2="282" stroke="#A74024" stroke-width="2"/>
+<text x="365" y="273" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<line x1="478" y1="282" x2="611" y2="282" stroke="#A74024" stroke-width="2"/>
+<line x1="603" y1="277" x2="612" y2="282" stroke="#A74024" stroke-width="2"/>
+<line x1="603" y1="287" x2="612" y2="282" stroke="#A74024" stroke-width="2"/>
+<text x="545" y="273" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<line x1="664" y1="282" x2="798" y2="282" stroke="#A74024" stroke-width="2"/>
+<line x1="790" y1="277" x2="799" y2="282" stroke="#A74024" stroke-width="2"/>
+<line x1="790" y1="287" x2="799" y2="282" stroke="#A74024" stroke-width="2"/>
+<text x="731" y="273" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<line x1="854" y1="282" x2="875" y2="282" stroke="#516779" stroke-width="1.8"/>
+<line x1="875" y1="207" x2="875" y2="282" stroke="#516779" stroke-width="1.8"/>
+<text x="893" y="252" font-size="23" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">+1</text>
+<line x1="40" y1="324" x2="960" y2="324" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="350" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">THE COMPARISON MODULO 72</text>
+<text x="960" y="350" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">Two vertical steps multiply each shift by 16.</text>
+<circle cx="72" cy="408" r="21" fill="#102D47"/>
+<text x="72" y="414" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<circle cx="208" cy="408" r="21" fill="#006E66"/>
+<text x="208" y="414" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<circle cx="344" cy="408" r="21" fill="#006E66"/>
+<text x="344" y="414" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<circle cx="480" cy="408" r="21" fill="#006E66"/>
+<text x="480" y="414" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">27</text>
+<circle cx="616" cy="408" r="21" fill="#006E66"/>
+<text x="616" y="414" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">35</text>
+<circle cx="752" cy="408" r="21" fill="#006E66"/>
+<text x="752" y="414" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">19</text>
+<circle cx="928" cy="408" r="21" fill="#102D47"/>
+<text x="928" y="414" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">24</text>
+<line x1="98" y1="408" x2="181" y2="408" stroke="#102D47" stroke-width="2"/>
+<line x1="173" y1="403" x2="182" y2="408" stroke="#102D47" stroke-width="2"/>
+<line x1="173" y1="413" x2="182" y2="408" stroke="#102D47" stroke-width="2"/>
+<text x="140" y="399" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">V²</text>
+<text x="140" y="465" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2 edges</text>
+<line x1="234" y1="408" x2="317" y2="408" stroke="#102D47" stroke-width="2"/>
+<line x1="309" y1="403" x2="318" y2="408" stroke="#102D47" stroke-width="2"/>
+<line x1="309" y1="413" x2="318" y2="408" stroke="#102D47" stroke-width="2"/>
+<text x="276" y="399" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<text x="276" y="465" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1 edge</text>
+<line x1="370" y1="408" x2="453" y2="408" stroke="#A74024" stroke-width="2"/>
+<line x1="445" y1="403" x2="454" y2="408" stroke="#A74024" stroke-width="2"/>
+<line x1="445" y1="413" x2="454" y2="408" stroke="#A74024" stroke-width="2"/>
+<text x="412" y="399" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">+16</text>
+<text x="412" y="465" font-size="15" fill="#A74024" font-weight="500" text-anchor="middle" letter-spacing="0">11 edges</text>
+<line x1="506" y1="408" x2="589" y2="408" stroke="#102D47" stroke-width="2"/>
+<line x1="581" y1="403" x2="590" y2="408" stroke="#102D47" stroke-width="2"/>
+<line x1="581" y1="413" x2="590" y2="408" stroke="#102D47" stroke-width="2"/>
+<text x="548" y="399" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">V</text>
+<text x="548" y="465" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1 edge</text>
+<line x1="642" y1="408" x2="725" y2="408" stroke="#A74024" stroke-width="2"/>
+<line x1="717" y1="403" x2="726" y2="408" stroke="#A74024" stroke-width="2"/>
+<line x1="717" y1="413" x2="726" y2="408" stroke="#A74024" stroke-width="2"/>
+<text x="684" y="399" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−16</text>
+<text x="684" y="465" font-size="15" fill="#A74024" font-weight="500" text-anchor="middle" letter-spacing="0">11 edges</text>
+<line x1="778" y1="408" x2="901" y2="408" stroke="#102D47" stroke-width="2"/>
+<line x1="893" y1="403" x2="902" y2="408" stroke="#102D47" stroke-width="2"/>
+<line x1="893" y1="413" x2="902" y2="408" stroke="#102D47" stroke-width="2"/>
+<text x="840" y="399" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">reverse V²</text>
+<text x="840" y="465" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2 edges</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The 28-edge comparison bounds the change of an observable by 28 times its largest legal step.</text>
+</g>
+</svg>

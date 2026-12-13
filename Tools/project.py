@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',26),('CH10',31),('CH11',35),('CH12',32)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',26),('CH10',31),('CH11',35),('CH12',32),('CH13',32)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -241,7 +241,15 @@ def main():
                        'Tools/ch12_spin.py','Tools/ch12_action.py',
                        'Tools/ch12_words.py','Tools/ch12_gauge.py',
                        'Tools/ch12_cylinder.py','Tools/ch12_row.py',
-                       'Tools/ch12_time.py','Tools/ch12_branch.py'):
+                       'Tools/ch12_time.py','Tools/ch12_branch.py',
+                       'Certificates/ch13_flow.py','Certificates/ch13_cube.py',
+                       'Certificates/ch13_change.py','Certificates/ch13_mirror.py',
+                       'Certificates/ch13_strip.py','Certificates/ch13_exchange.py',
+                       'Certificates/ch13_charge.py','Certificates/ch13_rigid.py',
+                       'Tools/ch13_flow.py','Tools/ch13_cube.py',
+                       'Tools/ch13_change.py','Tools/ch13_mirror.py',
+                       'Tools/ch13_strip.py','Tools/ch13_exchange.py',
+                       'Tools/ch13_charge.py','Tools/ch13_rigid.py'):
             subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
 if __name__=='__main__':
     main()

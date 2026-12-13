@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt13-9-title pt13-9-desc">
+<title id="pt13-9-title">The same four layers on two legal strips</title>
+<desc id="pt13-9-desc">Each row groups character energies with the same residual conductor. Dividing the input totals by six and the output totals by three gives 1, 1/9, 2/3 and 2/9.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 13      ·      FIG. 13.9</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The same four layers on two legal strips</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The change of carrier sends 3 + 6t to 1 + 3t. Both sides track the same six values of t modulo 6.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="42" y="164" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">INPUT   ·   MOD 36</text>
+<text x="413" y="164" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">RESIDUAL</text>
+<text x="601" y="164" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">OUTPUT   ·   MOD 18</text>
+<text x="45" y="190" font-size="15" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Conductors</text>
+<text x="383" y="190" font-size="15" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">Sum</text>
+<text x="604" y="190" font-size="15" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Conductors</text>
+<text x="942" y="190" font-size="15" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">Sum</text>
+<text x="490" y="190" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Order  ·  Energy</text>
+<rect x="410" y="207" width="160" height="50" rx="5" fill="#E1ECFB"/>
+<text x="450" y="239" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="486" y1="217" x2="486" y2="247" stroke="#102D47" stroke-width="1"/>
+<text x="528" y="239" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="45" y="225" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">1,  2,  3,  6</text>
+<text x="383" y="225" font-size="17" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">6</text>
+<rect x="45" y="236" width="330" height="12" rx="2" fill="#E1ECFB"/>
+<rect x="45" y="236" width="55.0" height="12" rx="0" fill="#102D47"/>
+<rect x="100.0" y="236" width="55.0" height="12" rx="0" fill="#102D47"/>
+<line x1="100.0" y1="236" x2="100.0" y2="248" stroke="#FCFCF8" stroke-width="1.3"/>
+<rect x="155.0" y="236" width="110.0" height="12" rx="0" fill="#102D47"/>
+<line x1="155.0" y1="236" x2="155.0" y2="248" stroke="#FCFCF8" stroke-width="1.3"/>
+<rect x="265.0" y="236" width="110.0" height="12" rx="0" fill="#102D47"/>
+<line x1="265.0" y1="236" x2="265.0" y2="248" stroke="#FCFCF8" stroke-width="1.3"/>
+<text x="604" y="225" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">1,  3</text>
+<text x="942" y="225" font-size="17" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">3</text>
+<rect x="604" y="236" width="330" height="12" rx="2" fill="#E1ECFB"/>
+<rect x="604" y="236" width="55.0" height="12" rx="0" fill="#102D47"/>
+<rect x="659.0" y="236" width="110.0" height="12" rx="0" fill="#102D47"/>
+<line x1="659.0" y1="236" x2="659.0" y2="248" stroke="#FCFCF8" stroke-width="1.3"/>
+<rect x="410" y="268" width="160" height="50" rx="5" fill="#FCE5D5"/>
+<text x="450" y="300" font-size="20" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="486" y1="278" x2="486" y2="308" stroke="#A74024" stroke-width="1"/>
+<text x="528" y="300" font-size="20" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1/9</text>
+<text x="45" y="286" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">4,  12</text>
+<text x="383" y="286" font-size="17" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">2/3</text>
+<rect x="45" y="297" width="330" height="12" rx="2" fill="#FCE5D5"/>
+<rect x="45" y="297" width="12.222222222222221" height="12" rx="0" fill="#A74024"/>
+<rect x="57.22222222222222" y="297" width="24.444444444444443" height="12" rx="0" fill="#A74024"/>
+<line x1="57.22222222222222" y1="297" x2="57.22222222222222" y2="309" stroke="#FCFCF8" stroke-width="1.3"/>
+<text x="604" y="286" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">2,  6</text>
+<text x="942" y="286" font-size="17" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">1/3</text>
+<rect x="604" y="297" width="330" height="12" rx="2" fill="#FCE5D5"/>
+<rect x="604" y="297" width="6.111111111111111" height="12" rx="0" fill="#A74024"/>
+<rect x="610.1111111111111" y="297" width="12.222222222222221" height="12" rx="0" fill="#A74024"/>
+<line x1="610.1111111111111" y1="297" x2="610.1111111111111" y2="309" stroke="#FCFCF8" stroke-width="1.3"/>
+<rect x="410" y="329" width="160" height="50" rx="5" fill="#DBF0E9"/>
+<text x="450" y="361" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="486" y1="339" x2="486" y2="369" stroke="#006E66" stroke-width="1"/>
+<text x="528" y="361" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2/3</text>
+<text x="45" y="347" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">9,  18</text>
+<text x="383" y="347" font-size="17" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">4</text>
+<rect x="45" y="358" width="330" height="12" rx="2" fill="#DBF0E9"/>
+<rect x="45" y="358" width="110.0" height="12" rx="0" fill="#006E66"/>
+<rect x="155.0" y="358" width="110.0" height="12" rx="0" fill="#006E66"/>
+<line x1="155.0" y1="358" x2="155.0" y2="370" stroke="#FCFCF8" stroke-width="1.3"/>
+<text x="604" y="347" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">9</text>
+<text x="942" y="347" font-size="17" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">2</text>
+<rect x="604" y="358" width="330" height="12" rx="2" fill="#DBF0E9"/>
+<rect x="604" y="358" width="110.0" height="12" rx="0" fill="#006E66"/>
+<rect x="410" y="390" width="160" height="50" rx="5" fill="#EEE8F9"/>
+<text x="450" y="422" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<line x1="486" y1="400" x2="486" y2="430" stroke="#6B4E9B" stroke-width="1"/>
+<text x="528" y="422" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">2/9</text>
+<text x="45" y="408" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">36</text>
+<text x="383" y="408" font-size="17" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">4/3</text>
+<rect x="45" y="419" width="330" height="12" rx="2" fill="#EEE8F9"/>
+<rect x="45" y="419" width="73.33333333333333" height="12" rx="0" fill="#6B4E9B"/>
+<text x="604" y="408" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">18</text>
+<text x="942" y="408" font-size="17" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">2/3</text>
+<rect x="604" y="419" width="330" height="12" rx="2" fill="#EEE8F9"/>
+<rect x="604" y="419" width="36.666666666666664" height="12" rx="0" fill="#6B4E9B"/>
+<text x="212" y="475" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">12  ÷  6  =  2</text>
+<text x="490" y="475" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="776" y="475" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6  ÷  3  =  2</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Bars use one energy scale. White seams separate the conductors contributing to each row.</text>
+</g>
+</svg>

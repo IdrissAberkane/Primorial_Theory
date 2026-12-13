@@ -1,6 +1,8 @@
 # Primorial Theory · Current state
 
-**Checkpoint 013.1 · 12 December 2026 · Haar reproduction and binary doubling**
+**Checkpoint 014 · 13 December 2026 · The discrete arithmetic conservation theorem**
+
+[Session 014](Sessions/014.md) adds [CH13](Chapters/CH13.md) at local tag `chapter-13` and opens Book V. The 32 new results have 86 direct dependencies, sixteen coloured figures and eight Lean units. The Chapter 11 follow-up at Session 013.1 is included in full.
 
 [Session 013.1](Sessions/013.1.md) adds three results to [Chapter 11](Chapters/CH11.md) at local tag session-013.1. Equation (66a) gives two copies and a rank-one power at a selected X depth. Equations (68)–(76) prove conditional doubling in successive binary bands, Haar balance in every fixed relative subinterval and the limiting A, C and V shares.
 
@@ -39,10 +41,14 @@
 | Record | Current scope |
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
-| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md) and [CH12](Chapters/CH12.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 274 manuscript results. Session 013.1 adds three results. |
-| [Proof audit](PROOF_AUDIT.md) | 274 written proofs with partial formal coverage, including two worked examples. The first 271 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 1,962 checked theorems in 108 units, 86 certificates and 164 reproducible chapter figures. |
+| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md) and [CH13](Chapters/CH13.md) have manuscript text. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 306 manuscript results. Session 014 adds 32 results. |
+| [Proof audit](PROOF_AUDIT.md) | 306 written proofs with partial formal coverage, including two worked examples. The first 274 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 2,112 checked theorems in 116 units, 94 certificates and 180 reproducible chapter figures. |
+
+**Chapter 13 scope.** Equations (1)–(8) fix the order of composition, classify conserved linear observations and recover a population from prescribed signed defects. Use (10)–(16) to measure joint sectors by independent shifts. The single quadratic test in (19) characterizes preservation of every congruence level. Equations (23)–(24) compare all invariant real quadratic forms of the SG and ACV permutations at moduli coprime to six. Equations (25)–(32) resolve the information retained by mirror losses and correlations.
+
+**Legal transport and ACV.** The decomposition (40) for CH11.PROP009 permits a sharp energy increase of $(3/2)^h$ before the final update when the accepted share equals its Haar value. The first eleven consecutive outputs at a common cost in (46) have $(e,k)=(19,7)$ starting at 2,563. Equations (51)–(52) separate the effects of individual trits in a symbolic shell. Formula (56) gives an equivalent signed criterion for full reach at $s=9/8$. The required sign is unproved. Every continuous invariant on the profinite half-coordinate under all legal ACV edges is constant. For odd $m$ the symmetric walk in (62) has Poincaré gap of order $(\log m)^{-2}$. These comparisons allow reversal and a change of integer lift.
 
 **Chapter 12 scope.** Equations (1)–(16) treat CRT lifts, endpoint parity and the path action with and without a pin. Equations (17)–(24) separate the phase-mean census from a deterministic construction at the exact V budget. The bound (30) gives $e^{-12}<Z(y)/(2^h Z(x))\le1$ uniformly on all simple positive paths. The loop at 1 excludes this result on unrestricted paths. Equations (33)–(40) resolve the word on a complete legal input cylinder.
 
@@ -66,4 +72,4 @@
 
 **Chapter 5 scope.** CH05.THM001 proves the proposed exponent $1/48$. CH05.THM002 improves it to $7/164$ with a logarithmic factor and hence $1/24$ without it. Use the complete prime count through $\sqrt n$ for angular errors and the complete odd-prime count for spin confinement. At a prime square the inclusive list adds one zero. For a band mean reinstate the factor in CH05.COR002. The horizontal estimates in ARC §§07–08 are available. Vertical sector counts require a finite-grid correction. The weighted assertion in GEN.P31 has its own audit entry. For a fixed layer distinguish a common cutoff on prime bases from a ceiling on moduli, as in CH05.COR003 and PROP003. Earlier orientation and dimension conventions are recorded in [Session 004](Sessions/004.md) and [Session 003](Sessions/003.md).
 
-Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH13 · The Noetherian calculus of Primorial Theory](Chapters/CH13.md) in Book V. Wait for the user's direction. Final offline HTML assembly remains deferred.
+Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH14 · Gauss–Green and arithmetic fluid mechanics](Chapters/CH14.md) in Book V. Wait for the user's direction. Final offline HTML assembly remains deferred.
