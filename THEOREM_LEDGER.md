@@ -694,6 +694,10 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH24.COR008](Chapters/CH24.md) | Exponential mass convergence and logarithmic first hits | proved | CH03.THM002, CH11.LEM001, CH15.LEM008, CH24.THM008 | partial |
 | [CH24.CONJ001](Chapters/CH24.md) | Polynomial stability below the first invisible size | open | CH24.LEM001, CH24.THM001 | partial |
 | [CH24.CONJ002](Chapters/CH24.md) | Exponential decay of the late Hurwitz mass | open | CH03.THM002, CH24.COR008 | partial |
+| [CH09.THM018](Chapters/CH09.md) | Three lifts on the path through 31 to 27 | proved | CH03.PROP002, CH03.PROP003, CH03.LEM003, CH04.PROP001, CH04.PROP004, CH04.EX001, CH07.COR001, CH09.THM007, CH09.PROP004 | partial |
+| [CH09.PROP008](Chapters/CH09.md) | The price of testing five trits | proved | CH03.PROP003, CH04.PROP004, CH09.THM007, CH09.THM018 | partial |
+| [CH09.THM019](Chapters/CH09.md) | Iterated folds with any prescribed A and C pattern | proved | CH04.PROP001, CH07.LEM002, CH09.COR006 | partial |
+| [CH09.THM020](Chapters/CH09.md) | Complete phase coverage at one subpower V budget | proved | CH01.LEM005, CH03.THM002, CH04.PROP001, CH06.COR001, CH07.COR001, CH09.THM010, CH09.COR002, CH09.THM015 | partial |
 
 ## Approved objectives
 
@@ -709,7 +713,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 26 |
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 35 |
-| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 37 |
+| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 41 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 35 |
 | [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 32 |

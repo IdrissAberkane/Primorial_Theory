@@ -199,6 +199,10 @@ The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourie
 | [9.24](Original/CH09-24.svg) | [Steering](../Tools/ch09_steering.py) | Two chosen waits chain the 6,561 ticks. |
 | [9.25](Original/CH09-25.svg) | [Steering](../Tools/ch09_steering.py) | Sharp universal ceilings and the last horizontal action. |
 | [9.26](Original/CH09-26.svg) | [Phase fold](../Tools/ch09_fold.py) | The sharp 13-V split on the 27-wheel from 1. |
+| [9.27](Original/CH09-27.svg) | [Iterated folds](../Tools/ch09_roll.py) | The three seventh trits on one path. |
+| [9.28](Original/CH09-28.svg) | [Iterated folds](../Tools/ch09_roll.py) | Phase coverage under increasing X and V ceilings. |
+| [9.29](Original/CH09-29.svg) | [Iterated folds](../Tools/ch09_roll.py) | Repeated reversal in a signed base-four count. |
+| [9.30](Original/CH09-30.svg) | [Iterated folds](../Tools/ch09_roll.py) | Three groups fill fifteen trits at a fixed V count. |
 
 ## Chapter 10 · The first and second principles
 

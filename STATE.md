@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 025.1 · 13 December 2026 · [Iterated folding and the path to 27](Sessions/025.1.md)**
+
+[Chapter 9](Chapters/CH09.md) adds four results. At six, seven and eight Vs the path to 27 tests all three lifts of tick 40 modulo 729. Equations (94)–(99) prove the exact costs and the first complete wheels. Equations (100)–(102) handle any prescribed horizontal pattern. Equations (103)–(113) construct one A birth and one C birth per phase at a common exact V cost below every prescribed positive power of the phase modulus, with depth chosen for that power. The universal construction has large constants. The eight-book sequence and the two open entries are unchanged.
+
 **Checkpoint 025 · 13 December 2026 · [Applications, exact limits and research frontier](Sessions/025.md)**
 
 [Chapter 24](Chapters/CH24.md) completes the approved eight books at local tag `chapter-24`. The [closing inventory](Chapters/CH24.md#inventory) separates proved applications, quantitative bounds, finite computations, conditional implications and two open conjectures. The 34 new records have 126 direct dependencies. [Session 024.1](Sessions/024.1.md) and [Session 024.2](Sessions/024.2.md) are preserved.
@@ -142,9 +146,9 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
 | [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md), [CH15](Chapters/CH15.md), [CH16](Chapters/CH16.md), [CH17](Chapters/CH17.md), [CH18](Chapters/CH18.md), [CH19](Chapters/CH19.md), [CH20](Chapters/CH20.md), [CH21](Chapters/CH21.md), [CH22](Chapters/CH22.md), [CH23](Chapters/CH23.md) and [CH24](Chapters/CH24.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results, 684 proved manuscript results and two open conjectures. |
-| [Proof audit](PROOF_AUDIT.md) | 686 entries with partial formal coverage. All 652 previous records retain their prior scope. |
-| [Verification](Lean/README.md) | 3,595 theorem declarations in 213 checked units, 190 Python certificates, one C census and 378 reproducible chapter figures. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results, 688 proved manuscript results and two open conjectures. |
+| [Proof audit](PROOF_AUDIT.md) | 690 entries with partial formal coverage. All 686 previous records retain their prior scope. |
+| [Verification](Lean/README.md) | 3,629 theorem declarations in 215 checked units, 193 Python certificates, one C census and 382 reproducible chapter figures. |
 
 **Chapter 24 scope.** The inverse problem for observations of order $t$ has the sharp support threshold $2^{t+1}$ in (1)–(4) and the unrestricted span threshold (7). Prime incidences become a law of distinct integers after the cofactor sieve in (12). The boundary cap in C precedes any adaptive deletion. Equations (27)–(32) count actual addresses at fixed horizontal pattern, and (33)–(40) concern a family of mixed-radix systems. At the V ceiling in (43), the two-X alternative in (45) uses the [Chapter 9 fold](Sessions/024.2.md) to give complete mixed-phase packets for $3^{m+r}=o(H^{4/3})$ while numerical density tends to zero.
 

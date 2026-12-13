@@ -20015,5 +20015,145 @@
     ],
     "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.CONJ002",
     "supersedes": null
+  },
+  {
+    "id": "CH09.THM018",
+    "title": "Three lifts on the path through 31 to 27",
+    "hypotheses": "Reduced root 1, odd coordinates. First V cost for each of the three lifts modulo 2187, with all X depths and V tails.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.02",
+      "DIA.L03",
+      "DIA.L21",
+      "DIA.L22",
+      "PFM.L06",
+      "PFM.L14",
+      "PFM.L15"
+    ],
+    "uses": [
+      "CH03.PROP002",
+      "CH03.PROP003",
+      "CH03.LEM003",
+      "CH04.PROP001",
+      "CH04.PROP004",
+      "CH04.EX001",
+      "CH07.COR001",
+      "CH09.THM007",
+      "CH09.PROP004"
+    ],
+    "figures": [
+      "Figures/Original/CH09-27.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RollPhase.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_roll.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.1 · 13 December 2026 · CH09.THM018",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.PROP008",
+    "title": "The price of testing five trits",
+    "hypotheses": "Reduced root 1. Phase tests with a V ceiling, indicated X ceiling and allowed terminal V tails.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.02",
+      "DIA.L03",
+      "DIA.L21",
+      "PFM.L02",
+      "PFM.L06"
+    ],
+    "uses": [
+      "CH03.PROP003",
+      "CH04.PROP004",
+      "CH09.THM007",
+      "CH09.THM018"
+    ],
+    "figures": [
+      "Figures/Original/CH09-28.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RollPhase.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_roll.py",
+      "Certificates/ch09_signed.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.1 · 13 December 2026 · CH09.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM019",
+    "title": "Iterated folds with any prescribed A and C pattern",
+    "hypotheses": "Prescribed nonempty horizontal word. Positive odd starts above 1 or a compulsory initial V from 1. Variable terminal V tail.",
+    "status": "proved",
+    "sources": [
+      "DIA.L03",
+      "DIA.L11",
+      "VX.L04",
+      "VX.L05",
+      "VX.L06",
+      "PFM.L03",
+      "PFM.L20"
+    ],
+    "uses": [
+      "CH04.PROP001",
+      "CH07.LEM002",
+      "CH09.COR006"
+    ],
+    "figures": [
+      "Figures/Original/CH09-29.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RollBound.lean",
+      "Lean/Checked/RollPhase.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_signed.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.1 · 13 December 2026 · CH09.THM019",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM020",
+    "title": "Complete phase coverage at one subpower V budget",
+    "hypotheses": "Powers of three. Every positive odd input. Exact V count and terminal X. The construction selects the fixed horizontal pattern for each final letter. Constants and depth depend on the chosen exponent.",
+    "status": "proved",
+    "sources": [
+      "DIA.L03",
+      "DIA.L15",
+      "DIA.L16",
+      "DIA.L17",
+      "PFM.L03",
+      "PFM.L04",
+      "PFM.L20"
+    ],
+    "uses": [
+      "CH01.LEM005",
+      "CH03.THM002",
+      "CH04.PROP001",
+      "CH06.COR001",
+      "CH07.COR001",
+      "CH09.THM010",
+      "CH09.COR002",
+      "CH09.THM015"
+    ],
+    "figures": [
+      "Figures/Original/CH09-30.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RollBound.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_moments.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.1 · 13 December 2026 · CH09.THM020",
+    "supersedes": null
   }
 ]

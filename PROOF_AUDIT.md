@@ -1143,3 +1143,16 @@ Codex, arithmetic and finite-computation review. The address uniqueness conventi
 | CH24.CONJ002 | Open. Late mass relative to the actual reached population at exponent 9/8. | The first-hit comparison is proved, and the census is finite. Neither proves a uniform rate or rules out permanent missing mass. |
 
 **Evidence.** [Session 025](Sessions/025.md) records eight finite checks and the sixteen figures. The [Lean reports](Lean/README.md) identify 109 checked components in eight units using Lean 4.36.0 with Std. The 126 direct links are manuscript dependencies. The numerical certificate in Part G bounds the limiting missing population at exponent 9/8. A vanishing late tail alone allows permanent omissions. No open claim is used in a proof.
+
+## Session 025.1 · 13 December 2026 · Repeated phase folding
+
+**Reviewer.** Codex checked the odd-coordinate paths against CH03.PROP002, the earlier pincer calculation, the V clock and the fixed-expenditure expansion. All four entries are proved. The analytical parts use written proofs with partial formal support.
+
+| Claim | Scope | Evidence and limits |
+|---|---|---|
+| CH09.THM018 | Unique reduced trajectory and least V costs of its three launches even as phases modulo 2187. | The five-trit divisibility tests use $2\cdot121+1$, $2429+1$ and $485+1$. The last launch $161+1=162$ has valuation four. Exhaust all 5,374 prefixes and compare the five lifted triples. |
+| CH09.PROP008 | Cumulative V count with X ceiling and allowed terminal V runs. | Up to three Xs enumerate all gaps to the exhibited cost. From four Xs on, an eight-V witness makes the complete finite rows sufficient. Clock comparisons use a fixed resolution and count actual binary digits. |
+| CH09.THM019 | Prescribed horizontal letters. Output may end in V. | At step $i$ work at the modulus $q3^{d-i}$. Each division consumes one trit. The signed digits give a translated interval and the terminal wait fills the remaining gaps. No general optimality assertion for the exponent in (100). |
+| CH09.THM020 | Positive odd starts. Fixed exact V count and common X depth. The method chooses the horizontal sequence, with last A and last C handled separately. | Check parity and order of all positions, the congruence for the first wait and legality at every division. The two subset choices in (110) cancel to precision $L$ when their orders match. For all other orders the valuations differ. In the finite binomial expansion the factorial denominator cannot erase the strict extra valuation. This proves the bijection for all settings. The finite examples replay each division. The depth and large constants depend on the chosen power. |
+
+**Evidence.** [Integer paths](Certificates/ch09_roll.py), [signed digits](Certificates/ch09_signed.py), [fixed costs](Certificates/ch09_moments.py) and [figures](Tools/ch09_roll.py). [RollPhase](Lean/RollPhase.md) and [RollBound](Lean/RollBound.md) contain 34 components checked with Lean 4.36.0 and Std. Neither the unbounded moment construction nor the asymptotic statements are claimed fully formalized. The new conclusions sharpen the phase guarantees in CH09.THM015 and CH09.COR006. The construction in CH24.PROP006 still has its original height restrictions. The two conjectures in Chapter 24 retain their status.

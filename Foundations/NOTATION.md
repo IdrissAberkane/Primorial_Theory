@@ -439,6 +439,10 @@ Endpoint colours in **A, B, C** order are blue, red, green. Their $x$ residues a
 | $\mathcal R,T_k$ in (73) | One V with full subsequent X closure, and its $3^k$-fold iterate. The index $k$ here is a scale. |
 | $p_q(z), d, h$ in (79)–(83) | Zero-based V tick of an odd value, forward separation from C to A, and $(q-1)/2$. Here $q=3^r$. |
 | $F_q(z), U(q), U_{\rm split}(q)$ in (84)–(93) | Least cap for two matched segments from a given start, and least universal cap using all placements of one X with a variable V tail. The split cap adds a contiguous C half followed by a contiguous A half. The birth modulus in (91) is $p=q/3$. |
+| $q_s,x_j$ in (94)–(99) | Odd coordinates throughout. After $s$ As the three visits to tick 40 agree modulo $q_s=3^{6-s}$ and occupy its three lifts. |
+| $D,K,Q,\sigma_i$ in (100)–(102) | Radix for the signed expansion, two factors of the wheel and the orientation of letter $i$. A is negative and C positive. |
+| $d,E_i,T$ in (103)–(113) | Number of horizontal actions, cumulative binary exponent before horizontal position $i$ (numbered from zero) and common exact number of Vs. $E_d$ includes the last horizontal action. |
+| $n,L,\lambda_r,s_r$ in (103)–(113) | The constructed wheel has $nL$ trits. Group $r$ sets the digits from $\lambda_r$ through $\lambda_{r+1}-1$ by a single integer $s_r$. |
 
 ### Relative dimensions and cost conventions in Chapter 3
 
