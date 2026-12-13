@@ -486,3 +486,26 @@ Each [chapter figure](../Chapters/CH21.md) is a self-contained SVG. Run its gene
 | [21.14](Original/CH21-14.svg) | [Part G](../Tools/ch21_transition.py) | Only three lengths beat the zero angle here |
 | [21.15](Original/CH21-15.svg) | [Part H](../Tools/ch21_placement.py) | Five starts on the same clocks |
 | [21.16](Original/CH21-16.svg) | [Part H](../Tools/ch21_placement.py) | Spreading the last seventeen visits |
+
+## Chapter 22 · Taboo spectra and collective arithmetic observables
+
+Each [chapter figure](../Chapters/CH22.md) is a self-contained SVG. Run its generator with Python 3 and the option `-B` to reproduce the saved bytes. Use `--write` only when deliberately revising the plate. The [shared layout](../Tools/ch22_plate.py) uses the same dimensions as Chapter 21.
+
+| Plate | Generator | Mathematical content |
+|---|---|---|
+| [22.1](Original/CH22-01.svg) | [Part A](../Tools/ch22_moments.py) | Can three positions survive together? |
+| [22.2](Original/CH22-02.svg) | [Part A](../Tools/ch22_moments.py) | Which lengths give exactly 26 through 33? |
+| [22.3](Original/CH22-03.svg) | [Part B](../Tools/ch22_phases.py) | Translation cancels in a second difference |
+| [22.4](Original/CH22-04.svg) | [Part B](../Tools/ch22_phases.py) | Identical pair counts, two different triple profiles |
+| [22.5](Original/CH22-05.svg) | [Part C](../Tools/ch22_variance.py) | Variance divided by the expected count |
+| [22.6](Original/CH22-06.svg) | [Part C](../Tools/ch22_variance.py) | All 30,030 placements of the Legendre window |
+| [22.7](Original/CH22-07.svg) | [Part D](../Tools/ch22_blocks.py) | How the relative error is spent |
+| [22.8](Original/CH22-08.svg) | [Part D](../Tools/ch22_blocks.py) | Two tests on thirteen survivors |
+| [22.9](Original/CH22-09.svg) | [Part E](../Tools/ch22_rough.py) | Which products fit above thirteen? |
+| [22.10](Original/CH22-10.svg) | [Part E](../Tools/ch22_rough.py) | The alternating error in zero-taboo survival |
+| [22.11](Original/CH22-11.svg) | [Part F](../Tools/ch22_poisson.py) | What changes when the clock is split? |
+| [22.12](Original/CH22-12.svg) | [Part F](../Tools/ch22_poisson.py) | Counting gaps by empty windows |
+| [22.13](Original/CH22-13.svg) | [Part G](../Tools/ch22_extremes.py) | A missing double hit changes the curvature |
+| [22.14](Original/CH22-14.svg) | [Part G](../Tools/ch22_extremes.py) | The same count error in two complementary runs |
+| [22.15](Original/CH22-15.svg) | [Part H](../Tools/ch22_rigidity.py) | A missing cell seen through thirty translations |
+| [22.16](Original/CH22-16.svg) | [Part H](../Tools/ch22_rigidity.py) | How two directions share 209 visits |

@@ -58,6 +58,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 21 · The general short-window theorem](Chapters/CH21.md) gives the resolution thresholds for translated intervals and arithmetic progressions. A window that balances every prime separately can still omit entire patterns of divisibility. The chapter gives a sharp rate for the full marked record and a stride minimizing the worst sector count at every width. [Session 022](Sessions/022.md) records the estimates, their hypotheses and the independent checks.
 
+[Chapter 22 · Taboo spectra and collective arithmetic observables](Chapters/CH22.md) closes Book VII. At thirteen, the interval $(13,169]$ attains the largest survivor count of any translate. As the cutoff grows, the same choice of endpoints gives a persistent relative deficit. The [collective spectral rigidity theorem](Chapters/CH22.md#collective-rigidity) explains which features of the population can be recovered by translating a single sieve. From cutoff seven onward, simultaneous rounding for a singleton taboo at every prime is possible only within two votes of a multiple of the primorial. [Session 023](Sessions/023.md) records the estimates and their checks.
+
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
 | Book | Subject | Chapter files |

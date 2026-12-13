@@ -586,6 +586,38 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH21.THM008](Chapters/CH21.md) | The limiting fluctuations of an ordinary translated interval | proved | CH21.LEM008, CH21.LEM007, CH20.COR004, CH21.PROP003 | partial |
 | [CH21.PROP008](Chapters/CH21.md) | A stride that minimizes every sector at once | proved | CH01.LEM001, CH21.LEM003, CH21.THM003, CH21.PROP007 | partial |
 | [CH21.COR008](Chapters/CH21.md) | The uniform short-window Primorial theorem | proved | CH01.LEM003, CH05.THM002, CH16.LEM002, CH21.LEM001, CH21.COR001, CH21.LEM002, CH21.THM002, CH21.PROP002, CH21.THM003, CH21.COR003, CH21.THM004, CH21.THM005, CH21.COR005, CH21.LEM006, CH21.THM006, CH21.PROP006, CH21.COR007, CH21.PROP008 | partial |
+| [CH22.LEM001](Chapters/CH22.md) | Which translates can survive together? | proved | CH01.LEM001, CH21.LEM001 | partial |
+| [CH22.THM001](Chapters/CH22.md) | The joint law of translated windows | proved | CH22.LEM001, CH01.PROP001 | partial |
+| [CH22.PROP001](Chapters/CH22.md) | Recovering the spans between survivors | proved | CH22.THM001, CH01.PROP001 | partial |
+| [CH22.COR001](Chapters/CH22.md) | The three lengths with the Legendre range at thirteen | proved | CH22.LEM001, CH22.THM001, CH22.PROP001, CH20.LEM006 | partial |
+| [CH22.LEM002](Chapters/CH22.md) | No missing frequencies on the active product | proved | CH01.LEM001, CH01.LEM003, CH22.LEM001 | partial |
+| [CH22.THM002](Chapters/CH22.md) | One complex third-order measurement per prime | proved | CH22.LEM002, CH22.LEM001, CH01.LEM001, CH01.LEM003 | partial |
+| [CH22.PROP002](Chapters/CH22.md) | Pair counts can agree beyond reflection | proved | CH22.LEM001, CH22.THM001, CH22.THM002, CH01.LEM001 | partial |
+| [CH22.COR002](Chapters/CH22.md) | The sample cost of the compressed observation | proved | CH22.THM002, CH22.PROP002 | partial |
+| [CH22.LEM003](Chapters/CH22.md) | A positive mixture of projection errors | proved | CH22.LEM001, CH01.PROP001, CH01.LEM003, CH21.LEM002 | partial |
+| [CH22.THM003](Chapters/CH22.md) | The variance profile at all lengths | proved | CH22.LEM003, CH20.COR002, CH05.PROP001 | partial |
+| [CH22.PROP003](Chapters/CH22.md) | When the variance is smaller than the approximation error | proved | CH22.LEM003, CH22.THM003, CH21.COR005 | partial |
+| [CH22.COR003](Chapters/CH22.md) | Where the Legendre interval sits among all translations | proved | CH22.LEM003, CH22.THM003, CH20.COR002, CH20.LEM006 | partial |
+| [CH22.LEM004](Chapters/CH22.md) | Alternating bounds for several blocks at once | proved | CH22.LEM001, CH21.LEM005, CH21.THM005 | partial |
+| [CH22.THM004](Chapters/CH22.md) | The uniform relative sieve estimate | proved | CH22.LEM004, CH22.LEM001, CH21.LEM005 | partial |
+| [CH22.PROP004](Chapters/CH22.md) | Simultaneous survival and the price of an extra shift | proved | CH22.LEM001, CH22.THM004 | partial |
+| [CH22.COR004](Chapters/CH22.md) | Every allowed address after survival | proved | CH22.THM004, CH22.PROP004, CH21.LEM005 | partial |
+| [CH22.LEM005](Chapters/CH22.md) | A harmonic count for the smaller product | proved | CH20.LEM006, CH05.PROP001 | partial |
+| [CH22.THM005](Chapters/CH22.md) | The zero-taboo law throughout a polynomial window | proved | CH22.LEM005, CH20.LEM006, CH21.LEM001 | partial |
+| [CH22.PROP005](Chapters/CH22.md) | Both signs of the bias occur in every unit interval | proved | CH22.LEM005, CH22.THM005 | partial |
+| [CH22.COR005](Chapters/CH22.md) | How small can the two extremes become? | proved | CH22.PROP005, CH22.THM005 | partial |
+| [CH22.LEM006](Chapters/CH22.md) | When a clock can delete only one site | proved | CH01.LEM001, CH22.LEM001 | partial |
+| [CH22.THM006](Chapters/CH22.md) | Independent Poisson counts on disjoint intervals | proved | CH22.LEM006, CH22.LEM003, CH20.LEM006 | partial |
+| [CH22.PROP006](Chapters/CH22.md) | The view from a uniformly chosen survivor | proved | CH22.LEM001, CH22.THM006, CH20.LEM006 | partial |
+| [CH22.COR006](Chapters/CH22.md) | The local point process and successive gaps | proved | CH22.THM006, CH22.PROP006, CH22.LEM001 | partial |
+| [CH22.LEM007](Chapters/CH22.md) | Turning missing intersections into a single sieve event | proved | CH01.LEM001, CH21.LEM005, CH21.COR005, CH22.LEM001 | partial |
+| [CH22.THM007](Chapters/CH22.md) | A uniform lower bound including the second logarithm | proved | CH22.LEM007, CH21.COR005, CH05.PROP001 | partial |
+| [CH22.PROP007](Chapters/CH22.md) | Stopping at a product instead of a fixed number of hits | proved | CH21.LEM005, CH21.THM005, CH21.PROP005, CH01.LEM001 | partial |
+| [CH22.COR007](Chapters/CH22.md) | The sharp logarithmic scale for individual events and labelled records | proved | CH22.THM007, CH22.PROP007, CH22.THM004, CH21.PROP005, CH21.COR005 | partial |
+| [CH22.LEM008](Chapters/CH22.md) | The information in one translated test | proved | CH01.LEM003, CH13.LEM002, CH22.LEM002 | partial |
+| [CH22.THM008](Chapters/CH22.md) | The sharp cost of undoing the zero sieve | proved | CH22.LEM008, CH01.LEM001 | partial |
+| [CH22.PROP008](Chapters/CH22.md) | How several directions reduce the translated variance | proved | CH16.LEM002, CH17.THM008, CH21.LEM002, CH21.COR008, CH22.LEM002, CH22.LEM008 | partial |
+| [CH22.COR008](Chapters/CH22.md) | The collective spectral rigidity theorem | proved | CH01.LEM001, CH16.LEM002, CH21.LEM001, CH21.COR001, CH22.LEM001, CH22.THM001, CH22.THM002, CH22.LEM003, CH22.THM003, CH22.COR003, CH22.THM004, CH22.PROP004, CH22.COR004, CH22.THM005, CH22.PROP005, CH22.THM006, CH22.COR007, CH22.LEM008, CH22.THM008, CH22.PROP008 | partial |
 
 ## Approved objectives
 
@@ -614,7 +646,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH19](Chapters/CH19.md) | grand cooperation theorem of Primorial Theory | CH06, CH07, CH08, CH09, CH12, CH13, CH14, CH15, CH16, CH17, CH18 | 32 |
 | [CH20](Chapters/CH20.md) | Legendre window mixing theorem | CH16, CH17, CH18, CH19 | 32 |
 | [CH21](Chapters/CH21.md) | uniform short-window Primorial theorem | CH16, CH17, CH18, CH19, CH20 | 32 |
-| [CH22](Chapters/CH22.md) | collective spectral rigidity theorem | CH16, CH17, CH20, CH21 | 0 |
+| [CH22](Chapters/CH22.md) | collective spectral rigidity theorem | CH16, CH17, CH20, CH21 | 32 |
 | [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 0 |
 | [CH24](Chapters/CH24.md) | applications, exact limits and classified inventory | CH03, CH07, CH09, CH15, CH19, CH20, CH21, CH22, CH23 | 0 |
 

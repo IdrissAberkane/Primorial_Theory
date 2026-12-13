@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt22-7-title pt22-7-desc">
+<title id="pt22-7-title">How the relative error is spent</title>
+<desc id="pt22-7-desc">Two blocks use different truncation depths. Their normalized omissions and the joint counting error add up to less than 8.874 percent.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 22      ·      FIG. 22.7</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How the relative error is spent</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Avoid zero at every prime through 97. Use ten million consecutive integers.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">TWO PRIME BLOCKS</text>
+<text x="162" y="201" font-size="15" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Primes</text>
+<text x="391" y="201" font-size="15" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Depth</text>
+<text x="564" y="201" font-size="15" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Survival</text>
+<text x="752" y="201" font-size="15" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Count C</text>
+<text x="899" y="201" font-size="15" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Cost β</text>
+<rect x="40" y="215" width="920" height="46" rx="6" fill="#DBF0E9"/>
+<text x="162" y="245" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">17 to 97  (19 primes)</text>
+<text x="391" y="245" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="564" y="245" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0.627279</text>
+<text x="752" y="245" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1,160</text>
+<text x="899" y="245" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0.020589</text>
+<rect x="40" y="269" width="920" height="46" rx="6" fill="#EEE8F9"/>
+<text x="162" y="299" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">2 to 13  (6 primes)</text>
+<text x="391" y="299" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<text x="564" y="299" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">0.191808</text>
+<text x="752" y="299" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">63</text>
+<text x="899" y="299" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="middle" letter-spacing="0">0.007118</text>
+<text x="40" y="358" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">UNIFORM UPPER BOUND</text>
+<text x="958" y="359" font-size="23" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">8.8738 %</text>
+<rect x="40" y="379" width="212.97" height="36" rx="3" fill="#006E66"/>
+<rect x="254.97" y="379" width="73.32" height="36" rx="3" fill="#6B4E9B"/>
+<rect x="330.28999999999996" y="379" width="627.71" height="36" rx="3" fill="#215EA6"/>
+<rect x="40" y="444" width="18" height="18" rx="3" fill="#006E66"/>
+<text x="68" y="459" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Large primes</text>
+<text x="292" y="459" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">2.0735 %</text>
+<rect x="345" y="444" width="18" height="18" rx="3" fill="#6B4E9B"/>
+<text x="373" y="459" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Small primes</text>
+<text x="597" y="459" font-size="16" fill="#6B4E9B" font-weight="650" text-anchor="end" letter-spacing="0">0.7265 %</text>
+<rect x="654" y="444" width="18" height="18" rx="3" fill="#215EA6"/>
+<text x="682" y="459" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Interval ends</text>
+<text x="906" y="459" font-size="16" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">6.0739 %</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The count cost uses 73,079 nonconstant assignments. The complete expansion has 33,554,431.</text>
+</g>
+</svg>

@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',30),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32),('CH15',32),('CH16',32),('CH17',32),('CH18',32),('CH19',32),('CH20',32),('CH21',32)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',30),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32),('CH15',32),('CH16',32),('CH17',32),('CH18',32),('CH19',32),('CH20',32),('CH21',32),('CH22',32)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -318,7 +318,15 @@ def main():
                        'Tools/ch21_projection.py','Tools/ch21_spectrum.py',
                        'Tools/ch21_sectors.py','Tools/ch21_rows.py',
                        'Tools/ch21_interactions.py','Tools/ch21_directions.py',
-                       'Tools/ch21_transition.py','Tools/ch21_placement.py'):
+                       'Tools/ch21_transition.py','Tools/ch21_placement.py',
+                       'Certificates/ch22_moments.py','Certificates/ch22_phases.py',
+                       'Certificates/ch22_variance.py','Certificates/ch22_blocks.py',
+                       'Certificates/ch22_rough.py','Certificates/ch22_poisson.py',
+                       'Certificates/ch22_extremes.py','Certificates/ch22_rigidity.py',
+                       'Tools/ch22_moments.py','Tools/ch22_phases.py',
+                       'Tools/ch22_variance.py','Tools/ch22_blocks.py',
+                       'Tools/ch22_rough.py','Tools/ch22_poisson.py',
+                       'Tools/ch22_extremes.py','Tools/ch22_rigidity.py'):
             subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
 if __name__=='__main__':
     main()

@@ -16786,5 +16786,944 @@
     ],
     "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR008",
     "supersedes": null
+  },
+  {
+    "id": "CH22.LEM001",
+    "title": "Which translates can survive together?",
+    "hypotheses": "Arbitrary menus and shifts with one translation conditioned on a divisor of the primorial.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "GEN.P07",
+      "GEN.P08",
+      "ISO.R39",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH21.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH22-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooMoments.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_moments.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.THM001",
+    "title": "The joint law of translated windows",
+    "hypotheses": "Any finite list of windows with integer steps, repetitions allowed. A single random start is shared.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P08",
+      "ISO.R38",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH22.LEM001",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH22-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooMoments.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_moments.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.PROP001",
+    "title": "Recovering the spans between survivors",
+    "hypotheses": "One fixed orbit with its cyclic list of surviving time indices. Lengths may exceed the period.",
+    "status": "proved",
+    "sources": [
+      "GEN.P08",
+      "GEN.P09",
+      "ISO.R40",
+      "ISO.R41"
+    ],
+    "uses": [
+      "CH22.THM001",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH22-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooMoments.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_moments.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.COR001",
+    "title": "The three lengths with the Legendre range at thirteen",
+    "hypotheses": "Zero forbidden at each prime through thirteen. Unit step and every positive integer length.",
+    "status": "proved",
+    "sources": [
+      "GEN.P08",
+      "GEN.P09",
+      "ISO.R40",
+      "ISO.R41"
+    ],
+    "uses": [
+      "CH22.LEM001",
+      "CH22.THM001",
+      "CH22.PROP001",
+      "CH20.LEM006"
+    ],
+    "figures": [
+      "Figures/Original/CH22-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooMoments.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_moments.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.LEM002",
+    "title": "No missing frequencies on the active product",
+    "hypotheses": "Positive density and nonconstant local menus on the active product.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P07",
+      "ISO.R37",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.LEM003",
+      "CH22.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH22-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooPhases.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_phases.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.THM002",
+    "title": "One complex third-order measurement per prime",
+    "hypotheses": "Three independent uniform survivors and one exact complex moment per prime. Translation ambiguity is allowed.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH22.LEM002",
+      "CH22.LEM001",
+      "CH01.LEM001",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH22-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooPhases.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_phases.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.PROP002",
+    "title": "Pair counts can agree beyond reflection",
+    "hypotheses": "All pair correlations with positive density. Different allowed sets can have the same directed differences.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH22.LEM001",
+      "CH22.THM001",
+      "CH22.THM002",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH22-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooPhases.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_phases.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.COR002",
+    "title": "The sample cost of the compressed observation",
+    "hypotheses": "Known local cardinality. Independent compressed triple samples, worst case over menus at a prime.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH22.THM002",
+      "CH22.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH22-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooPhases.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_phases.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.LEM003",
+    "title": "A positive mixture of projection errors",
+    "hypotheses": "One forbidden residue per prime, arbitrary integer multiset and a common uniform translation.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P08",
+      "ISO.R38",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH22.LEM001",
+      "CH01.PROP001",
+      "CH01.LEM003",
+      "CH21.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH22-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooVariance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_variance.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.THM003",
+    "title": "The variance profile at all lengths",
+    "hypotheses": "Unit progression and singleton menus. All positive lengths and a uniform start.",
+    "status": "proved",
+    "sources": [
+      "GEN.P08",
+      "GEN.P10",
+      "ISO.R40",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH22.LEM003",
+      "CH20.COR002",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH22-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooVariance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_variance.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.PROP003",
+    "title": "When the variance is smaller than the approximation error",
+    "hypotheses": "Increasing exponent with length at most half the primorial. Refined estimate when log u is little-oh of log p.",
+    "status": "proved",
+    "sources": [
+      "GEN.P08",
+      "ISO.R40",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH22.LEM003",
+      "CH22.THM003",
+      "CH21.COR005"
+    ],
+    "figures": [
+      "Figures/Original/CH22-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooVariance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_variance.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.COR003",
+    "title": "Where the Legendre interval sits among all translations",
+    "hypotheses": "Singleton menus, unit step, uniform translation. The distinguished Legendre interval uses the zero menu.",
+    "status": "proved",
+    "sources": [
+      "GEN.P08",
+      "GEN.P09",
+      "GEN.P10",
+      "ISO.R41",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH22.LEM003",
+      "CH22.THM003",
+      "CH20.COR002",
+      "CH20.LEM006"
+    ],
+    "figures": [
+      "Figures/Original/CH22-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooVariance.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_variance.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.LEM004",
+    "title": "Alternating bounds for several blocks at once",
+    "hypotheses": "Odd truncations on blocks of moving primes with positive reference mass. Frozen obstructions are treated first.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R38",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH22.LEM001",
+      "CH21.LEM005",
+      "CH21.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH22-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooBlocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_blocks.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.THM004",
+    "title": "The uniform relative sieve estimate",
+    "hypotheses": "Positive mass on the accessible coset, $1\\le L<P$, $\\nu_q\\le\\kappa$ on moving primes and $1\\le\\kappa=o(u)$.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P10",
+      "ISO.R38",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH22.LEM004",
+      "CH22.LEM001",
+      "CH21.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH22-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooBlocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_blocks.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.PROP004",
+    "title": "Simultaneous survival and the price of an extra shift",
+    "hypotheses": "Fixed shifts or growing families with the combined bound of the relative sieve estimate.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P08",
+      "ISO.R40",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH22.LEM001",
+      "CH22.THM004"
+    ],
+    "figures": [
+      "Figures/Original/CH22-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooBlocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_blocks.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.COR004",
+    "title": "Every allowed address after survival",
+    "hypotheses": "Allowed moving addresses modulo Q. Positive combined density with effective exponent log(L/Q)/log p dominating the combined cap.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "GEN.P07",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH22.THM004",
+      "CH22.PROP004",
+      "CH21.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH22-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooBlocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_blocks.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.LEM005",
+    "title": "A harmonic count for the smaller product",
+    "hypotheses": "Fixed number of prime factors counted with multiplicity above the cutoff and bounded logarithmic range.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH20.LEM006",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH22-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooRough.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_rough.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.THM005",
+    "title": "The zero-taboo law throughout a polynomial window",
+    "hypotheses": "Zero menu on the initial interval with real endpoint from p to a fixed power of p.",
+    "status": "proved",
+    "sources": [
+      "GEN.P09",
+      "GEN.P10",
+      "ISO.R38",
+      "ISO.R41",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH22.LEM005",
+      "CH20.LEM006",
+      "CH21.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH22-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooRough.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_rough.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.PROP005",
+    "title": "Both signs of the bias occur in every unit interval",
+    "hypotheses": "Buchstab profile on every real open interval of length one beginning at or above one.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH22.LEM005",
+      "CH22.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH22-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooRough.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_rough.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.COR005",
+    "title": "How small can the two extremes become?",
+    "hypotheses": "Extrema on unit intervals of the limiting centred Buchstab profile. The fixed-exponent limit precedes the large-exponent limit.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH22.PROP005",
+      "CH22.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH22-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooRough.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_rough.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.LEM006",
+    "title": "When a clock can delete only one site",
+    "hypotheses": "Singleton menus and a uniformly translated unit step on a finite set of diameter at most the split point.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH22.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH22-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooPoisson.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_poisson.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.THM006",
+    "title": "Independent Poisson counts on disjoint intervals",
+    "hypotheses": "Disjoint integer intervals under the same translation within the specified diameter. Joint total variation.",
+    "status": "proved",
+    "sources": [
+      "GEN.P08",
+      "GEN.P09",
+      "GEN.P10",
+      "ISO.R41"
+    ],
+    "uses": [
+      "CH22.LEM006",
+      "CH22.LEM003",
+      "CH20.LEM006"
+    ],
+    "figures": [
+      "Figures/Original/CH22-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooPoisson.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_poisson.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.PROP006",
+    "title": "The view from a uniformly chosen survivor",
+    "hypotheses": "Condition on a uniformly chosen survivor at the origin. Local windows on the mean spacing scale.",
+    "status": "proved",
+    "sources": [
+      "ISO.R40",
+      "GEN.P05",
+      "GEN.P08"
+    ],
+    "uses": [
+      "CH22.LEM001",
+      "CH22.THM006",
+      "CH20.LEM006"
+    ],
+    "figures": [
+      "Figures/Original/CH22-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooPoisson.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_poisson.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.COR006",
+    "title": "The local point process and successive gaps",
+    "hypotheses": "Unit steps and singleton menus at growing cutoff. Point processes tested on bounded disjoint intervals.",
+    "status": "proved",
+    "sources": [
+      "GEN.P08",
+      "GEN.P09",
+      "ISO.R41"
+    ],
+    "uses": [
+      "CH22.THM006",
+      "CH22.PROP006",
+      "CH22.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH22-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooPoisson.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_poisson.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.LEM007",
+    "title": "Turning missing intersections into a single sieve event",
+    "hypotheses": "A block in which every product of k distinct primes exceeds the length. Use the interval from one through L.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R40",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH21.LEM005",
+      "CH21.COR005",
+      "CH22.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH22-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooExtremes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_extremes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.THM007",
+    "title": "A uniform lower bound including the second logarithm",
+    "hypotheses": "Lengths below the primorial, separating bounded exponents from exponents tending to infinity.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH22.LEM007",
+      "CH21.COR005",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH22-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooExtremes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_extremes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.PROP007",
+    "title": "Stopping at a product instead of a fixed number of hits",
+    "hypotheses": "Labelled records with a low prime block and an ordered high block. Stop at a product threshold.",
+    "status": "proved",
+    "sources": [
+      "ISO.R38",
+      "GEN.P07",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH21.LEM005",
+      "CH21.THM005",
+      "CH21.PROP005",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH22-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooExtremes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_extremes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.COR007",
+    "title": "The sharp logarithmic scale for individual events and labelled records",
+    "hypotheses": "Fixed positive integer cap, all lengths below P. Relative counts use positive reference mass.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P10",
+      "ISO.R40",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH22.THM007",
+      "CH22.PROP007",
+      "CH22.THM004",
+      "CH21.PROP005",
+      "CH21.COR005"
+    ],
+    "figures": [
+      "Figures/Original/CH22-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooExtremes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_extremes.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.LEM008",
+    "title": "The information in one translated test",
+    "hypotheses": "Positive density and translations across the active product. Projection onto any factor.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P07",
+      "ISO.R37",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH01.LEM003",
+      "CH13.LEM002",
+      "CH22.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH22-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_rigidity.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.THM008",
+    "title": "The sharp cost of undoing the zero sieve",
+    "hypotheses": "Singleton zero menu on a nontrivial projected product. Inverse norm restricted to mean-zero functions.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P07",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH22.LEM008",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH22-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_rigidity.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.PROP008",
+    "title": "How several directions reduce the translated variance",
+    "hypotheses": "Independent uniform box indices counted with multiplicity. Random directions are independent units chosen once per box.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P08",
+      "ISO.R38",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH16.LEM002",
+      "CH17.THM008",
+      "CH21.LEM002",
+      "CH21.COR008",
+      "CH22.LEM002",
+      "CH22.LEM008"
+    ],
+    "figures": [
+      "Figures/Original/CH22-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_rigidity.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH22.COR008",
+    "title": "The collective spectral rigidity theorem",
+    "hypotheses": "Positive-density menus for recovery, singleton menus for integer rounding and the stated asymptotic comparisons.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "GEN.P06",
+      "GEN.P07",
+      "GEN.P08",
+      "GEN.P10",
+      "ISO.R38",
+      "ISO.R39",
+      "ISO.R40",
+      "ISO.R42",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH16.LEM002",
+      "CH21.LEM001",
+      "CH21.COR001",
+      "CH22.LEM001",
+      "CH22.THM001",
+      "CH22.THM002",
+      "CH22.LEM003",
+      "CH22.THM003",
+      "CH22.COR003",
+      "CH22.THM004",
+      "CH22.PROP004",
+      "CH22.COR004",
+      "CH22.THM005",
+      "CH22.PROP005",
+      "CH22.THM006",
+      "CH22.COR007",
+      "CH22.LEM008",
+      "CH22.THM008",
+      "CH22.PROP008"
+    ],
+    "figures": [
+      "Figures/Original/CH22-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TabooRigidity.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch22_rigidity.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR008",
+    "supersedes": null
   }
 ]

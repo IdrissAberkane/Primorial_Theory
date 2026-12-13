@@ -437,3 +437,18 @@ The written arguments establish the general results. The [finite checks](../Sess
 | [WindowDirections](Checked/WindowDirections.lean) | 16 | Waiting budgets, conditional counts and switch arithmetic | [Report](WindowDirections.md) |
 | [WindowTransition](Checked/WindowTransition.lean) | 13 | Tent identities, shifts, minor arc costs and the threshold comparison | [Report](WindowTransition.md) |
 | [WindowPlacement](Checked/WindowPlacement.lean) | 14 | Range errors, covariance, inverse-stride rounding and product bounds | [Report](WindowPlacement.md) |
+
+## Chapter 22 · Taboo spectra and collective arithmetic observables
+
+[Chapter 22](../Chapters/CH22.md) adds eight units and 125 checked components. [Session 023](../Sessions/023.md) separates these components from the written arguments and the independent computations.
+
+| Unit | Theorems | Checked components | Record |
+|---|---:|---|---|
+| [TabooMoments](Checked/TabooMoments.lean) | 16 | Joint counts, repeated visits, spans and moment identities | [Report](TabooMoments.md) |
+| [TabooPhases](Checked/TabooPhases.lean) | 16 | Character products, phase ratios and sampling costs | [Report](TabooPhases.md) |
+| [TabooVariance](Checked/TabooVariance.lean) | 16 | Projection errors, divisor mixtures and profile comparisons | [Report](TabooVariance.md) |
+| [TabooBlocks](Checked/TabooBlocks.lean) | 14 | Alternating brackets, tree weights and conditioning | [Report](TabooBlocks.md) |
+| [TabooRough](Checked/TabooRough.lean) | 15 | Prime factor counts, delay identities and signed extremes | [Report](TabooRough.md) |
+| [TabooPoisson](Checked/TabooPoisson.lean) | 15 | Independent thinning, moment comparisons and gap counts | [Report](TabooPoisson.md) |
+| [TabooExtremes](Checked/TabooExtremes.lean) | 15 | Missing patterns and the product threshold | [Report](TabooExtremes.md) |
+| [TabooRigidity](Checked/TabooRigidity.lean) | 18 | Local inversion, direction factors and the rounding test | [Report](TabooRigidity.md) |

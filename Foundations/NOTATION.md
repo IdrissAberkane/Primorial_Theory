@@ -48,6 +48,21 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 
 **Arithmodynamics** studies these entropies, constrained transformations and expenditure. A permutation, a coordinate average and a refinement of an observation are three different operations. Specify the measure before and after each operation. In particular, entropy and normalized Haarness have different denominators under refinement. See [GEN#P06][], [ARC#s03][], [ARC#s09][] and [ARC#s10][].
 
+### Taboo spectra in [Chapter 22](../Chapters/CH22.md)
+
+| Notation | Convention |
+|---|---|
+| $T_q,\nu_q,B_q,b_q,F,\rho$ | Forbidden set and its size, allowed set and its size, survival indicator and mean over $P$. The zero menu forbids zero at each prime. |
+| $S_L(a,d), C_r$ | Count survivors at $a+dt$ for $0\le t<L$. The joint survival probability $C_r$ uses one common uniform translation of $r$ offsets, including coincidences. |
+| $G,M$ in A | Frozen product $\gcd(P,d)$ and moving period $P/G$. Cyclic spans are measured in time indices on one orbit. |
+| $M,\sigma,A_q(k),\beta_q$ in B and H | Product of primes with $0<\nu_q<q$, uniform survivor probability on the stated group, local Fourier coefficient and the third-order reading $A_q(1)^2A_q(-2)$. These require $\rho>0$. |
+| $D,E_D(L),v_p(L)$ in C | Random divisor including each prime independently with probability $1/(q-1)$, balanced rounding cost and minimum variance divided by $L\rho$. |
+| $u,Y,H,\omega$ | Exponent $\log L/\log p$ (use $\log x/\log p$ for endpoint $x$ in E), limiting logarithmic product, its distribution function in (19) and Buchstab's function in (35). |
+| $V,\kappa,Q$ in D | Survival probability on the accessible coset, bound on the number of forbidden residues per moving prime and product of moving primes disclosed after survival. |
+| $H,X_i,\mathbf P^0$ in F | Mean spacing $1/\rho$, indicator at index $i$ and law given survival at index zero. |
+| $A_\kappa,R_\kappa,R^0,V_\kappa,V_*$ in G | Worst absolute and relative density errors at cap $\kappa$, worst relative error for the full zero menu, worst labelled TV and divisibility TV on $1,\ldots,L$. |
+| $\mu,h,g,g_Q$ in H | Projected probability, centred density $M\mu-1$, relative response at translation $a$ computed with $F(x-a)$, and conditional average given the coordinates of $Q\mid M$. Each box address contributes once, including repeated outputs. |
+
 ### General short windows in [Chapter 21](../Chapters/CH21.md)
 
 | Notation | Convention |

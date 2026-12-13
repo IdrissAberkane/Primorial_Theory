@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt22-14-title pt22-14-desc">
+<title id="pt22-14-title">The same count error in two complementary runs</title>
+<desc id="pt22-14-desc">Seven pairs of complementary lengths and one half cycle have equal maximum absolute count errors within each pair. The relative errors at lengths 64 and 29,966 differ by a factor of 29,966 over 64.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 22      ·      FIG. 22.14</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The same count error in two complementary runs</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Forbid zero at every prime through 13. Each maximum uses all 30,030 starts. Complementary runs fill one cycle.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="87" y="164" font-size="16" fill="#102D47" font-weight="660" text-anchor="middle" letter-spacing="0">L</text>
+<text x="206" y="164" font-size="16" fill="#102D47" font-weight="660" text-anchor="middle" letter-spacing="0">P − L</text>
+<text x="392" y="164" font-size="16" fill="#102D47" font-weight="660" text-anchor="middle" letter-spacing="0">Worst count error</text>
+<text x="684" y="164" font-size="16" fill="#102D47" font-weight="660" text-anchor="middle" letter-spacing="0">Relative at L</text>
+<text x="864" y="164" font-size="16" fill="#102D47" font-weight="660" text-anchor="middle" letter-spacing="0">At P − L</text>
+<text x="87" y="199" font-size="16" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">1</text>
+<text x="206" y="199" font-size="16" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">30,029</text>
+<rect x="294" y="187" width="184" height="12" rx="2" fill="#CCD9DB"/>
+<rect x="294" y="187" width="24.78" height="12" rx="2" fill="#006E66"/>
+<text x="551" y="198" font-size="15" fill="#102D47" font-weight="590" text-anchor="end" letter-spacing="0">0.808</text>
+<text x="684" y="199" font-size="16" fill="#006E66" font-weight="630" text-anchor="middle" letter-spacing="0">421.35417%</text>
+<text x="864" y="199" font-size="16" fill="#215EA6" font-weight="630" text-anchor="middle" letter-spacing="0">0.01403%</text>
+<text x="87" y="235" font-size="16" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">13</text>
+<text x="206" y="235" font-size="16" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">30,017</text>
+<rect x="294" y="223" width="184" height="12" rx="2" fill="#CCD9DB"/>
+<rect x="294" y="223" width="76.87" height="12" rx="2" fill="#006E66"/>
+<text x="551" y="234" font-size="15" fill="#102D47" font-weight="590" text-anchor="end" letter-spacing="0">2.506</text>
+<text x="684" y="235" font-size="16" fill="#006E66" font-weight="630" text-anchor="middle" letter-spacing="0">100.52083%</text>
+<text x="864" y="235" font-size="16" fill="#215EA6" font-weight="630" text-anchor="middle" letter-spacing="0">0.04353%</text>
+<rect x="41" y="248" width="919" height="34" rx="4" fill="#FCE5D5"/>
+<text x="87" y="271" font-size="16" fill="#A74024" font-weight="620" text-anchor="middle" letter-spacing="0">64</text>
+<text x="206" y="271" font-size="16" fill="#A74024" font-weight="620" text-anchor="middle" letter-spacing="0">29,966</text>
+<rect x="294" y="259" width="184" height="12" rx="2" fill="#CCD9DB"/>
+<rect x="294" y="259" width="114.21" height="12" rx="2" fill="#A74024"/>
+<text x="551" y="270" font-size="15" fill="#A74024" font-weight="590" text-anchor="end" letter-spacing="0">3.724</text>
+<text x="684" y="271" font-size="16" fill="#A74024" font-weight="630" text-anchor="middle" letter-spacing="0">30.33854%</text>
+<text x="864" y="271" font-size="16" fill="#A74024" font-weight="630" text-anchor="middle" letter-spacing="0">0.06480%</text>
+<text x="87" y="307" font-size="16" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">156</text>
+<text x="206" y="307" font-size="16" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">29,874</text>
+<rect x="294" y="295" width="184" height="12" rx="2" fill="#CCD9DB"/>
+<rect x="294" y="295" width="120.28" height="12" rx="2" fill="#006E66"/>
+<text x="551" y="306" font-size="15" fill="#102D47" font-weight="590" text-anchor="end" letter-spacing="0">3.922</text>
+<text x="684" y="307" font-size="16" fill="#006E66" font-weight="630" text-anchor="middle" letter-spacing="0">13.10764%</text>
+<text x="864" y="307" font-size="16" fill="#215EA6" font-weight="630" text-anchor="middle" letter-spacing="0">0.06845%</text>
+<text x="87" y="343" font-size="16" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">1,001</text>
+<text x="206" y="343" font-size="16" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">29,029</text>
+<rect x="294" y="331" width="184" height="12" rx="2" fill="#CCD9DB"/>
+<rect x="294" y="331" width="153.33" height="12" rx="2" fill="#006E66"/>
+<text x="551" y="342" font-size="15" fill="#102D47" font-weight="590" text-anchor="end" letter-spacing="0">5.000</text>
+<text x="684" y="343" font-size="16" fill="#006E66" font-weight="630" text-anchor="middle" letter-spacing="0">2.60417%</text>
+<text x="864" y="343" font-size="16" fill="#215EA6" font-weight="630" text-anchor="middle" letter-spacing="0">0.08980%</text>
+<text x="87" y="379" font-size="16" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">5,005</text>
+<text x="206" y="379" font-size="16" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">25,025</text>
+<rect x="294" y="367" width="184" height="12" rx="2" fill="#CCD9DB"/>
+<rect x="294" y="367" width="153.33" height="12" rx="2" fill="#006E66"/>
+<text x="551" y="378" font-size="15" fill="#102D47" font-weight="590" text-anchor="end" letter-spacing="0">5.000</text>
+<text x="684" y="379" font-size="16" fill="#006E66" font-weight="630" text-anchor="middle" letter-spacing="0">0.52083%</text>
+<text x="864" y="379" font-size="16" fill="#215EA6" font-weight="630" text-anchor="middle" letter-spacing="0">0.10417%</text>
+<text x="87" y="415" font-size="16" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">10,010</text>
+<text x="206" y="415" font-size="16" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">20,020</text>
+<rect x="294" y="403" width="184" height="12" rx="2" fill="#CCD9DB"/>
+<rect x="294" y="403" width="153.33" height="12" rx="2" fill="#006E66"/>
+<text x="551" y="414" font-size="15" fill="#102D47" font-weight="590" text-anchor="end" letter-spacing="0">5.000</text>
+<text x="684" y="415" font-size="16" fill="#006E66" font-weight="630" text-anchor="middle" letter-spacing="0">0.26042%</text>
+<text x="864" y="415" font-size="16" fill="#215EA6" font-weight="630" text-anchor="middle" letter-spacing="0">0.13021%</text>
+<text x="87" y="451" font-size="16" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">15,015</text>
+<text x="206" y="451" font-size="16" fill="#102D47" font-weight="620" text-anchor="middle" letter-spacing="0">15,015</text>
+<rect x="294" y="439" width="184" height="12" rx="2" fill="#CCD9DB"/>
+<rect x="294" y="439" width="184.0" height="12" rx="2" fill="#006E66"/>
+<text x="551" y="450" font-size="15" fill="#102D47" font-weight="590" text-anchor="end" letter-spacing="0">6.000</text>
+<text x="684" y="451" font-size="16" fill="#006E66" font-weight="630" text-anchor="middle" letter-spacing="0">0.20833%</text>
+<text x="864" y="451" font-size="16" fill="#215EA6" font-weight="630" text-anchor="middle" letter-spacing="0">0.20833%</text>
+<line x1="41" y1="464" x2="960" y2="464" stroke="#CCD9DB" stroke-width="1"/>
+<text x="500" y="486" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">The length 64 run contains 9 to 16 survivors. Its complement contains 5,744 to 5,751.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At length 64 the worst relative error is 233 / 768. Its complement has the same count error divided by a larger mean.</text>
+</g>
+</svg>
