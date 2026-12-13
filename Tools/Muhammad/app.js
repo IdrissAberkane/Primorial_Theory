@@ -28,7 +28,7 @@ const nav=(a,b)=>`<div class="navpair"><button class="icon" data-act="${a}" aria
 const names=['Point','Segment','Right triangle','Triangular prism'];
 const limits=ACV.rows.map(r=>r.reduce((n,x)=>Math.max(n,x.k),0));
 const listByX=new Map(ACV.capped(9).map(n=>[n.x.toString(),n]));
-const S={mode:'poly',v:3,tree:false,mod:3,labels:true,hull:true,gaps:true,spin:false,selected:listByX.get('25'),scope:'cap',gap:null,section:0};
+const S={mode:'poly',v:3,tree:false,cumulative:true,layer:null,mod:3,labels:true,hull:true,gaps:true,spin:false,selected:listByX.get('25'),scope:'cap',gap:null,section:0};
 const C={mode:'grid',space:false,k:2,v:2,eps:-.5,B:4,limit:6,mirror:false,reflectCut:true,region:false,page:0,counts:(k,v)=>ACV.cell(k,v).length};
 const slicesCache=new Map();
 let model,sections,viewNode,redraw=0,previousKey='',wordFocus=null;
@@ -59,10 +59,11 @@ function sectionFor(n){
 }
 function updateModel(){
  sections=getSections(S.v);
- const key=S.v+'|'+S.tree+'|'+S.section;
+ const key=S.v+'|'+S.tree+'|'+S.cumulative+'|'+(S.tree||S.cumulative?0:S.section);
  if(key!==previousKey){
    previousKey=key;
-   if(S.tree)model={tree:true,v:S.v,nodes:ACV.capped(S.v),hull:{holes:[]}};
+   if(S.cumulative)model=nesting.model(S.v);
+   else if(S.tree)model={tree:true,v:S.v,nodes:ACV.capped(S.v),hull:{holes:[]}};
    else{
      const group=sections[S.section]||sections[0];
      let coords=group.nodes.map(n=>[...n.h.slice(-3),0,0,0].slice(0,3));
@@ -71,11 +72,15 @@ function updateModel(){
    $('slice').innerHTML=sections.map((s,i)=>`<option value="${i}">${i+1}/${sections.length} · ${tuple(s.prefix)} · ${s.nodes.length} sites</option>`).join('');
    showTip();
  }
- viewNode=S.tree?S.selected:siteOf(S.selected,S.v);
+ viewNode=(S.cumulative||S.tree)?S.selected:siteOf(S.selected,S.v);
 }
 function chooseV(v){
  if(v===S.v)return;
- S.v=v;S.gap=null;S.spin=false;
+ S.v=v;S.gap=null;S.spin=false;S.layer=null;
+ if(S.cumulative){
+   while(S.selected.v>v)S.selected=S.selected.parent;
+   S.section=sectionFor(S.selected);render(true);$('side').scrollTop=0;return;
+ }
  const arr=getSections(v);
  S.section=arr.reduce((best,g,i)=>g.nodes.length>arr[best].nodes.length?i:best,0);
  const list=arr[S.section].nodes;
@@ -85,6 +90,7 @@ function chooseV(v){
 function selectNode(n,focus=false){
  if(!n)return;
  if(n.v>S.v)S.v=n.v;
+ if(S.cumulative&&S.layer!==null&&n.v>S.layer)S.layer=null;
  S.gap=null;S.selected=n;S.section=sectionFor(n);
  render();$('side').scrollTop=0;
  if(focus)poly.focus();
@@ -92,12 +98,33 @@ function selectNode(n,focus=false){
 function stepNode(d){
  const list=model.nodes,i=list.indexOf(viewNode);
  const n=list[(i+d+list.length)%list.length];selectNode(n);
- if(S.tree&&model.nodes.length>150)poly.focus();
+ if((S.tree||S.cumulative)&&model.nodes.length>150)poly.focus();
 }
 function chooseSection(i){
  S.section=(i+sections.length)%sections.length;
  const list=sections[S.section].nodes;S.selected=list[Math.floor(list.length/2)];S.gap=null;
  render(true);$('side').scrollTop=0;
+}
+const M=j=>'M'+'₀₁₂₃₄₅₆₇₈₉'[j];
+function layerPanel(){
+ const box=$('layerBox');
+ box.hidden=!S.cumulative||S.v===0;
+ if(box.hidden)return;
+ const levels=Array.from({length:S.v},(_,i)=>i);
+ const key=S.layer===null?'all':String(S.layer);
+ const names=['all',...levels.map(String)];
+ $('layerButtons').innerHTML=names.map(d=>`<button data-layer="${d}" aria-pressed="${key===d}" title="${d==='all'?'Show every layer':'Emphasize '+M(+d)+' · '+nf(ACV.capped(+d).length)+' endpoints'}">${d==='all'?'All':M(+d)}</button>`).join('');
+ $('layerSelect').innerHTML=names.map(d=>`<option value="${d}">${d==='all'?'All levels':M(+d)+' · '+nf(ACV.capped(+d).length)}</option>`).join('');
+ $('layerSelect').value=key;
+ $('layerTotal').textContent=key==='all'?'':nf(ACV.capped(S.layer).length)+' of '+nf(model.nodes.length);
+}
+function highlight(d){
+ S.layer=d==='all'?null:+d;
+ S.spin=false;
+ if(S.layer!==null&&S.selected.v>S.layer)while(S.selected.v>S.layer)S.selected=S.selected.parent;
+ S.section=sectionFor(S.selected);
+ render(true);
+ if(S.layer!==null&&S.v>3)poly.frameLayer(S.layer);
 }
 function txtSelection(){
  const list=ACV.rows[S.v],holes=model.hull.holes.length;
@@ -111,6 +138,14 @@ function txtSelection(){
     (S.gaps&&!S.tree&&holes?'<span><i class="hole">⊗</i> Blocked</span>':'');
  $('lower').innerHTML=metric('V budget',S.v)+metric('Sites at V',nf(list.length))+metric('Endpoints ≤ V',nf(ACV.capped(S.v).length))+metric('Max X',limits[S.v])+
    `<button class="action" data-act="intersect">View intersection ${ico('arrow')}</button>`;
+ if(S.cumulative){
+   const earlier=ACV.capped(S.v-1).length;
+   $('overline').textContent='Cumulative  /  V ≤ '+S.v;
+   $('stageTitle').textContent=S.v===0?'Root · '+M(0):'Muhammad polytope '+M(S.v);
+   $('caption').innerHTML=S.v?`<b>${nf(earlier)}</b> inherited + <b>${nf(list.length)}</b> new = <b>${nf(model.nodes.length)}</b> endpoints${S.v>3?' · 3D projection':''}`:'One endpoint · empty word';
+   $('legend').innerHTML+=(S.v?'<span class="keyEdge">V</span><span class="keyEdge solid">X</span><span class="keyEdge first">M₁</span>':'');
+   $('lower').innerHTML=metric('Inherited',nf(earlier))+metric('New at '+S.v+' V',nf(list.length))+metric('Cumulative',nf(model.nodes.length))+metric('Max X',limits[S.v])+`<button class="action" data-act="intersect">View intersection ${ico('arrow')}</button>`;
+ }
 }
 function massPanel(){
  const scope=S.scope, a=ACV.stats(scope==='exact'?ACV.rows[S.v]:ACV.capped(S.v)), other=scope==='rest';
@@ -129,10 +164,10 @@ function inspector(){
  const rule=n.x===1n?'The initial C loop is removed. V gives 5.':p==='B'?'B blocks X. A V step is still possible.':`Next X · ${p}(${n.x}) = ${((p==='A'?2n:4n)*n.x-1n)/3n}`;
  return `<section class="panel"><div class="between"><div class="micro">Selected endpoint</div>${nav('prev','next')}</div>
  <div class="readout"><span class="ball" style="--dot:${colors[p]}"></span><span class="num">${n.x}</span>${tag(p)}<button class="icon" data-act="focus" title="Center selected site" aria-label="Center selected site" style="margin-left:auto">${ico('focus')}</button></div>
- <p class="narrow">${rule}</p><div class="pairs">${pair('Word counts',n.k+' X · '+n.v+' V')+pair('Run coordinates',tuple(n.h))+pair('Balanced mod '+S.mod,(b>0n?'+':'')+String(b).replace('-','−'))+pair('Hurwitz weight',n.weight.toPrecision(5))}</div>
+ <p class="narrow">${rule}</p><div class="pairs">${pair('Word counts',n.k+' X · '+n.v+' V')+(S.cumulative?pair('Block lengths',tuple(blockAddress(n,S.v)))+pair('First appears in',M(n.v)):pair('Run coordinates',tuple(n.h)))+pair('Balanced mod '+S.mod,(b>0n?'+':'')+String(b).replace('-','−'))+pair('Hurwitz weight',n.weight.toPrecision(5))}</div>
  <div class="sectionLabel">Legal word from 1</div><div class="word" aria-label="${n.word||'Root'}">${ops(n.word)}</div>
  <div class="path">${chain.map(a=>`<strong style="color:${colors[a.phase]}">${a.x}</strong>`).join('<span>→</span>')}</div>
- ${stack.length>1?`<div class="sectionLabel">Same site · trailing V steps</div><div class="siteStack">${stack.map(a=>`<button data-word="${a.word}" aria-pressed="${a===n}">${dot(a.phase)}${a.x}</button>`).join('<span class="small">→</span>')}</div>${!S.tree&&n.v<S.v?`<p class="note">The full-budget label for this site is ${viewNode.x}.</p>`:''}`:''}
+ ${stack.length>1?`<div class="sectionLabel">${S.cumulative?'V chain':'Same site · trailing V steps'}</div><div class="siteStack">${stack.map(a=>`<button data-word="${a.word}" aria-pressed="${a===n}">${dot(a.phase)}${a.x}</button>`).join('<span class="small">→</span>')}</div>${!S.tree&&!S.cumulative&&n.v<S.v?`<p class="note">The full-budget label for this site is ${viewNode.x}.</p>`:''}`:''}
  </section>`
 }
 function gapPanel(){
@@ -156,16 +191,18 @@ function panelPoly(){
  'The first site stops at 21. The other gives 13, 17, 11, 7 and 9. The two legs have lengths 1 and 4.',
  'Six columns have lengths 2, 3, 0, 0, 3 and 4. The launches at 69 and 45 are blocked. Select a crossed ring to see why.'
  ];
- const note=S.tree?'Every node is a distinct odd integer. Solid edges are X steps. Dashed edges spend one V. Zoom in to separate dense rows.':blocks[S.v]||'The prefix fixes the first '+(S.v-3)+' run lengths. This hull is computed from the occupied sites of the displayed section. Counts below the plot cover the whole budget.';
+ const note=S.cumulative?
+   (S.v===0?blocks[0]:'The gold segment joins 1, 5 and 3. Each V opens the next coordinate at 1. Each X adds one to it. Earlier words keep zero in every unused coordinate.'+(S.v>3?' Higher axes are projected into 3D. Emphasize a smaller polytope to inspect it in place.':'')):
+   S.tree?'Every node is a distinct odd integer. Solid edges are X steps. Dashed edges spend one V. Zoom in to separate dense rows.':blocks[S.v]||'The prefix fixes the first '+(S.v-3)+' run lengths. This hull is computed from the occupied sites of the displayed section. Counts below the plot cover the whole budget.';
  $('side').innerHTML=(S.gap?gapPanel():inspector())+massPanel()+`<section class="panel"><h3>${S.tree?'Reading the tree':'Reading the geometry'}</h3><p>${note}</p><button class="linkButton" data-act="about">Open field guide ${ico('right')}</button></section>`;
 }
 function renderPoly(reset){
  updateModel();
  $('budgets').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.budget===S.v)));
- seg('tree',S.tree);seg('sites',!S.tree);$('mod').value=S.mod;
+ seg('tree',S.tree);seg('sites',!S.tree&&!S.cumulative);seg('cumulative',S.cumulative);layerPanel();$('mod').value=S.mod;
  for(const prop of ['labels','spin','hull','gaps'])seg(prop,S[prop]);
  $('spin').hidden=S.tree||S.v<3;$('hull').hidden=S.tree||S.v<2;$('gaps').hidden=S.tree||!model.hull.holes.length;
- $('sliceBox').hidden=S.tree||S.v<=3;$('slice').value=S.section;
+ $('sliceBox').hidden=S.tree||S.cumulative||S.v<=3;$('slice').value=S.section;
  $('zoomers').hidden=false;txtSelection();panelPoly();poly.show(model,S,viewNode,reset);
 }
 
@@ -187,7 +224,7 @@ function cellPanel(){
  <div class="readout"><span class="num">${nf(count)}</span><strong>legal word${count===1?'':'s'}</strong></div>
  <p class="narrow">${k} X · ${v} V${C.mode==='cut'?' · '+(onCut(k,v)?'on this cut':'off this cut'):''}${pages>1?' · page '+(page+1)+' of '+pages:''}</p>
  ${count?`<div class="wordList">${words.slice(start,start+pageSize).map(n=>`<button data-open="${n.word}" title="Open ${n.word||'root'} in Polytopes" aria-pressed="${wordFocus===n}">${dot(n.phase)}<span class="code mono">${compress(n.word)||'Root'}</span><span class="value">${n.x}</span>${ico('arrow')}</button>`).join('')}</div>
- <p class="note">Select a word to open its site in the polytope.</p>`:`<p>${v===0?'Without V the reduced tree stays at 1.': 'The curves cross here, but no reduced word from 1 has this pair of counts.'}</p>`}
+ <p class="note">Select a word to find its endpoint in the cumulative polytope.</p>`:`<p>${v===0?'Without V the reduced tree stays at 1.': 'The curves cross here, but no reduced word from 1 has this pair of counts.'}</p>`}
  <div class="pairs">${pair('Both ceilings',nf(total)+' endpoint'+(total===1?'':'s'))+pair('Counts included','X ≤ '+k+' · V ≤ '+v)+
    (v>=k?pair('Guaranteed at this pair','≥ '+nf(k?2**Math.min(k-1,v-k):1)):'')}</div>
  ${k!==v&&k<=9?`<button class="linkButton" data-act="swap">Swap X and V · ${nf(actual(v,k).length)} word${actual(v,k).length!==1?'s':''} ${ico('arrow')}</button>`:''}</section>`
@@ -226,7 +263,7 @@ function drawActive(){
 function renderConic(){
  const {space,k,v,eps,B,mirror}=C, grid=C.mode==='grid';
  C.limit=Math.max(6,k,v);
- $('sliceBox').hidden=true;$('zoomers').hidden=!space;$('conicOpts').hidden=space;
+ $('sliceBox').hidden=true;$('layerBox').hidden=true;$('zoomers').hidden=!space;$('conicOpts').hidden=space;
  $('plot').toggleAttribute('hidden',space);$('cone').hidden=!space;
  $('cx').value=k;$('cv').value=v;seg('flat',!space);seg('space',space);seg('reflect',grid?mirror:C.reflectCut);$('region').hidden=!grid;seg('region',C.region);
  seg('grid',grid);seg('cut',!grid);
@@ -257,8 +294,8 @@ function render(reset=false){
 
 
 function openPoly(n){
- S.mode='poly';S.tree=false;S.v=n.v;S.gap=null;S.selected=n;S.section=sectionFor(n);S.spin=false;
- render(true);$('side').scrollTop=0;window.scrollTo(0,0);
+ S.mode='poly';S.tree=false;S.cumulative=true;S.layer=null;S.v=Math.max(S.v,n.v);S.gap=null;S.selected=n;S.section=sectionFor(n);S.spin=false;
+ render(true);if(S.v>4)poly.focus();$('side').scrollTop=0;window.scrollTo(0,0);
 }
 function changePage(d){
  const p=Math.ceil(C.counts(C.k,C.v)/pageSize);C.page=(C.page+d+p)%p;
@@ -291,7 +328,8 @@ document.addEventListener('click',e=>{
  if(d.budget!==undefined)return chooseV(+d.budget);
  if(d.guide!==undefined)return guide(+d.guide);
  if(d.adj){const [a,step]=d.adj.split(',');return setNumber($(a),+$(a).value+Number(step))}
- if(d.word!==undefined)return selectNode(ACV.get(d.word));
+ if(d.layer!==undefined)return highlight(d.layer);
+ if(d.word!==undefined)return selectNode(ACV.get(d.word),S.cumulative&&S.v>4);
  if(d.open!==undefined)return openPoly(ACV.get(d.open));
  if(d.eps!==undefined){C.eps=+d.eps;return renderConic()}
  if(d.act){
@@ -319,7 +357,7 @@ document.addEventListener('click',e=>{
  if(['spin','hull','gaps','labels'].includes(id)){
    S[id]=!S[id];if(id==='gaps'&&!S.gaps)S.gap=null;return render();
  }
- if(id==='tree'||id==='sites'){S.tree=id==='tree';S.spin=false;S.gap=null;render(true);return}
+ if(id==='tree'||id==='sites'||id==='cumulative'){S.tree=id==='tree';S.cumulative=id==='cumulative';S.layer=null;S.section=sectionFor(S.selected);S.spin=false;S.gap=null;render(true);return}
  if(id==='grid'||id==='cut'){C.mode=id;renderConic();$('side').scrollTop=0;return}
  if(id==='space'||id==='flat'){C.space=id==='space';return renderConic()}
  if(id==='region'){C.region=!C.region;return renderConic()}
@@ -343,6 +381,7 @@ document.addEventListener('change',e=>{
  const el=e.target;
  switch(el.id){
    case 'scope':S.scope=el.value;panelPoly();break;
+   case 'layerSelect':highlight(el.value);break;
    case 'slice':chooseSection(+el.value);break;
    case 'mod':S.mod=+el.value;render();break;
    case 'cx':case 'cv':setNumber(el,el.value);break;
@@ -367,12 +406,20 @@ const guidePages=[
  <tr><td>${tag('A')}</td><td>−1</td><td>(2<i>x</i> − 1) / 3</td></tr>
  <tr><td>${tag('B')}</td><td>0</td><td>Blocked</td></tr>
  <tr><td>${tag('C')}</td><td>+1</td><td>(4<i>x</i> − 1) / 3</td></tr></tbody></table>
- <h3>From a word to a site</h3>
+ <h3>Cumulative · keep every endpoint</h3>
+ <p>Each V begins a block. Count that V and the consecutive X letters that follow it. The length of an active block is 1 + <i>h</i>, where <i>h</i> counts only X. A zero marks an unused block. The numbers in the inspector are in chronological order.</p>
+ ${equation('M₀ ⊂ M₁ ⊂ M₂ ⊂ M₃ ⊂ ···')}
+ <p>The coordinates of a shorter word keep their values at every larger budget. All the older endpoints lie on the face where the newest coordinate is zero. At budget 3 the first segment is visible in gold.</p>
+ <table><thead><tr><th>Word</th><th>Endpoint</th><th>Block lengths</th></tr></thead><tbody>
+ ${['','V','VA','VV','VAV','VVV','VAVV'].map(w=>{const n=ACV.get(w);return `<tr><td>${w||'Root'}</td><td>${dot(n.phase)} ${n.x}</td><td class="mono">${tuple(blockAddress(n,3))}</td></tr>`}).join('')}</tbody></table>
+ <p>Dashed edges spend a V. Solid edges take an X. Select <strong>Emphasize</strong> to trace an embedded polytope. The later endpoints fade and the selected subpolytope comes into focus. <strong>All</strong> restores the full view.</p>
+ <p>The first three block directions are perpendicular, with spacing adjusted for readability. From dimension 4 on, each further axis has a fixed 3D direction. The outlines show the silhouettes of the projected hulls. Rotating or zooming separates nearby labels. Intersections between projected lines have no arithmetic meaning.</p>
+ <h3>Sites · merge trailing Vs</h3>
  ${equation('V X<sup>h₁</sup> V X<sup>h₂</sup> ··· V X<sup>hᵥ</sup> &nbsp;↦&nbsp; (h₁, h₂, …, hᵥ)')}
  <p>Count consecutive X steps after each V, allowing zero. With <i>v</i> V steps, every site carries the endpoint at exactly that budget. Ending a word sooner and padding the unused coordinates with zeros gives the same site. The inspector retains every such label. For instance, 1, 5, 21 and 85 share the origin at budget 3.</p>
  <p><strong>Full tree</strong> separates the labels again. Each node is one endpoint. A dashed edge spends one V. In <strong>Sites</strong>, those edges contract and the previous polytope occupies the face with last coordinate zero.</p>
  <h3>What is inside the hull?</h3>
- <p>The first shapes are a point, a segment, a right triangle and a triangular prism with an inclined roof. For budget 3 the roof over (a, b) has height 2 + a + b/4. The hull contains 24 lattice points. Six are forbidden because 69 and 45 already block X. Click a crossed ring to see the obstruction.</p>
+ <p>In Sites the first shapes are a point, a segment, a right triangle and a triangular prism with an inclined roof. For budget 3 the roof over (a, b) has height 2 + a + b/4. The hull contains 24 lattice points. Six are forbidden because 69 and 45 already block X. Click a crossed ring to see the obstruction.</p>
  <p>At budgets 4 through 9 the prefix selector fixes the early coordinates. The display takes the convex hull of legal sites in the last three coordinates of that section. Axis lengths are adjusted to separate columns. The arithmetic uses the integer coordinates in the inspector.</p>
  <table><thead><tr><th>V</th><th>Sites</th><th>Endpoints ≤ V</th><th>Max X</th></tr></thead><tbody>${ACV.rows.map((r,v)=>`<tr><td>${v}</td><td>${nf(r.length)}</td><td>${nf(ACV.capped(v).length)}</td><td>${limits[v]}</td></tr>`).join('')}</tbody></table>
  <p>All runs shown here were followed to their first B. These are computed maxima for the displayed budgets. No horizontal cutoff is imposed.</p>

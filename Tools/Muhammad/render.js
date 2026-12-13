@@ -28,7 +28,10 @@ function makePoly(pick,tip,navigate){
  function layout(m){
    model=m;gaps=[];links=[];
    const index=new Map(m.nodes.map((n,i)=>[n,i]));
-   if(m.tree){
+   if(m.cumulative){
+     pts=m.points;
+     m.nodes.forEach((n,i)=>{if(n.parent)links.push([index.get(n.parent),i,n.word.endsWith('V')?'V':'X'])});
+   }else if(m.tree){
      const rails=new Map(), locations=new Map();
      for(const n of m.nodes) if(n.v){
        const p=n.stack[0]; // parent lookup follows the actual letter
@@ -74,6 +77,16 @@ function makePoly(pick,tip,navigate){
  }
  function fit(){
    basis();
+   if(model.cumulative){
+     let x0=Infinity,x1=-Infinity,y0=Infinity,y1=-Infinity;
+     for(const p of pts){
+       const [x,y]=coord(p);x0=Math.min(x,x0);x1=Math.max(x,x1);y0=Math.min(y,y0);y1=Math.max(y,y1)
+     }
+     focus=focus.map((w,j)=>w+sx[j]*(x0+x1)/2+sy[j]*(y0+y1)/2);
+     const margin=model.v<3?44:model.v<=4?36:24;
+     base=Math.max(1,Math.min((W-2*margin-22)/Math.max(x1-x0,.5),(H-2*margin)/Math.max(y1-y0,.5)));
+     return;
+   }
    let xx=0,yy=0;
    for(const p of pts){let [x,y]=coord(p);xx=Math.max(xx,Math.abs(x));yy=Math.max(yy,Math.abs(y))}
    const border=clamp(Math.min(W,H)*.09,26,48);
@@ -116,7 +129,11 @@ function makePoly(pick,tip,navigate){
  function reset(){
    const flat=model.tree||model.v<3;
    az=flat?0:-.705;alt=flat?0:.445;mag=1;dx=0;dy=0;
-   size();initialView();fit();request();
+   if(model.cumulative){
+     az=model.v===1?-Math.PI/2:model.v===2?0:nesting.yaw;
+     alt=model.v===1?0:model.v===2?Math.PI/2:nesting.pitch;
+   }
+   size();if(!model.cumulative)initialView();fit();request();
  }
  function request(){if(!frame&&active)frame=requestAnimationFrame(draw)}
  function ln(ctx,p,q,color,width=1,dash=[]){
@@ -132,6 +149,10 @@ function makePoly(pick,tip,navigate){
    if(spin&&last)az+=Math.min(50,now-last)*.00032;last=now;
    basis();unit=base*mag;
    const tree=model.tree,hull=model.hull,labels=state.labels;
+   const cum=!!model.cumulative,layer=cum?state.layer:null;
+   const muted=n=>layer!=null&&n.v>layer;
+   const priority=n=>cum&&(n.v<=1||n.v===layer)&&!muted(n);
+   const emphasized=n=>n===selected||n===over?.node;
    const pts2=pts.map((p,i)=>({...project(p),node:model.nodes[i],i}));
    const visible=pts2.filter(onscreen);
    const useGL=renderer&&!tree&&visible.length<=240;
@@ -139,10 +160,13 @@ function makePoly(pick,tip,navigate){
    for(const ctx of [bg,fg]){
     ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);ctx.lineJoin='round';ctx.lineCap='round';
    }
-   const r=model.nodes.length===1?Math.min(47,W/9):clamp(unit*(tree?.285:model.v>=4?.218:.286),tree?1.1:4.7,model.nodes.length<7?29:22);
+   const r=model.nodes.length===1?Math.min(47,W/9):cum?
+     clamp(unit*(model.v<=1?.16:model.v===2?.322:model.v===3?.337:model.v===4?.193:model.v===5?.133:.092),1.25,model.v<3?29:22):clamp(unit*(tree?.285:model.v>=4?.218:.286),tree?1.1:4.7,model.nodes.length<7?29:22);
+   const firstSpacing=cum&&model.v>0?Math.hypot(pts2[0].x-pts2[1].x,pts2[0].y-pts2[1].y):Infinity;
    const sel=selected, chain=new Set();
-   let u=sel;while(u){chain.add(u);u=tree?u.parent:u.treeParent}
-   if(!tree&&state.hull){
+   let u=sel;while(u){chain.add(u);u=(tree||cum)?u.parent:u.treeParent}
+   if(cum&&state.hull)drawNestedShells(bg,pts2,model,layer,ln);
+   if(!cum&&!tree&&state.hull){
     for(const face of hull.faces){
       const [a,b,c]=face.map(i=>pts2[i]);
       bg.beginPath();bg.moveTo(a.x,a.y);bg.lineTo(b.x,b.y);bg.lineTo(c.x,c.y);bg.closePath();
@@ -154,11 +178,25 @@ function makePoly(pick,tip,navigate){
    for(const [a,b,op] of links){
     const p=pts2[a],q=pts2[b];
     if(Math.max(p.x,q.x)<-1||Math.min(p.x,q.x)>W+1||Math.max(p.y,q.y)<-1||Math.min(p.y,q.y)>H+1)continue;
-    if(chain.has(q.node)){deferred.push([p,q,op]);continue}
+    if(chain.has(q.node)||priority(q.node)){deferred.push([p,q,op]);continue}
+    if(cum){
+      const dim=muted(q.node),weight=q.node.v<=2||q.node.v===layer;
+      const trans=dim?.085:weight?.98:q.node.v===3?.8:r<4?.19:r<7?.47:.76;
+      bg.globalAlpha=trans;
+      ln(bg,p,q,op==='V'?'#9cc7dd':'#b8d2dc',r<4?.72:op==='V'?1.65:2.1,op==='V'&&r>2.5?[4,4]:[]);
+      bg.globalAlpha=1;
+      continue;
+    }
     const isV=op==='V';
     ln(bg,p,q,isV?'#829cb38f':'#a2b9cbce',r<4?.72:isV?1.25:2.05,isV&&r>3?[4,4]:[]);
    }
    for(const [p,q,op] of deferred){
+     if(cum&&priority(q.node)){
+       const gold=q.node.v<=1;
+       ln(bg,p,q,gold?'#ffcd792e':'#ffce821e',gold?10:4);
+       ln(bg,p,q,gold?'#f6c784':'#ebc48b',gold?2.7:1.75,op==='V'?[6,4]:[]);
+       continue
+     }
      ln(bg,p,q,'#7cddd128',r<5?2:6);
      ln(bg,p,q,'#a6efdf',r<5?1.3:2.45,op==='V'?[4,4]:[]);
    }
@@ -170,6 +208,10 @@ function makePoly(pick,tip,navigate){
      if(o.r>=4)for(const d of [1,-1])ln(bg,{x:o.x-a,y:o.y-a*d},{x:o.x+a,y:o.y+a*d},hot?'#f8c491':'#99b1c2',1.25);
    }
    visible.sort((a,b)=>a.z-b.z);
+   if(cum){
+     for(const o of visible)o.order=emphasized(o.node)?4:o.node.v<=1?3:muted(o.node)?0:o.node.v<=2?2:1;
+     visible.sort((a,b)=>a.order-b.order);
+   }
    pickables=missing.concat(visible);
    if(useGL){
      camera.left=-W/2;camera.right=W/2;camera.top=H/2;camera.bottom=-H/2;camera.position.z=20000;camera.updateProjectionMatrix();mesh.count=visible.length;
@@ -187,14 +229,25 @@ function makePoly(pick,tip,navigate){
    for(const o of visible){
      const n=o.node, activeNode=n===sel, hover=over?.node===n;
      o.r=activeNode?Math.max(5,r*1.09):r;
+     if(cum){
+       if(layer!==null&&n.v<=layer&&layer<=3)o.r=Math.max(o.r,Math.min(22,unit*.319));
+       if(n.v<=1&&model.v>0){
+         const railRadius=clamp(unit*.445,9.5,model.v<2?27:16);
+         o.r=Math.min(Math.max(5.4,firstSpacing*.39),Math.max(railRadius,o.r));
+       }
+       else if(n.v===2)o.r=Math.max(Math.min(11,unit*.34),o.r);
+       if(muted(n)&&!activeNode&&!hover)o.r=Math.max(1,o.r*.67);
+       if(n.v===layer&&n.v>1)o.r=Math.min(28,Math.max(o.r,Math.min(12,unit*(layer<=3?.32:.18))));
+     }
      let color=ACV.color(n,state.mod);
-     if(activeNode||hover||r>5&&visible.length<120){
+     if(muted(n)&&!hover&&!activeNode)color='#'+[1,3,5].map((i,j)=>Math.round([17,26,34][j]+parseInt(color.slice(i,i+2),16)*.28).toString(16).padStart(2,'0')).join('');
+     if(activeNode||hover||priority(n)&&n.v<=1||r>5&&visible.length<120){
        let glow=bg.createRadialGradient(o.x,o.y,0,o.x,o.y,o.r*(activeNode?2.45:1.8));
        glow.addColorStop(0,color+(activeNode?'a2':'5c'));glow.addColorStop(1,color+'00');
        circ(bg,o,o.r*(activeNode?2.45:1.8),glow);
      }
      if(useGL){
-       view.makeScale(o.r,o.r,o.r);view.setPosition(o.x-W/2,H/2-o.y,o.z*unit);mesh.setMatrixAt(order,view);
+       view.makeScale(o.r,o.r,o.r);view.setPosition(o.x-W/2,H/2-o.y,o.z*unit+(cum?o.order*1200:0));mesh.setMatrixAt(order,view);
        mesh.setColorAt(order++,new T.Color().setRGB(...[1,3,5].map(i=>parseInt(color.slice(i,i+2),16)/255)));
      }else fallback(o,o.r,color);
    }
@@ -205,20 +258,22 @@ function makePoly(pick,tip,navigate){
    const stamps=[];
    if(labels){
      for(const o of [...visible].reverse()){
-       const n=o.node, value=n.x.toString(), hot=n===sel||over?.node===n;
-       if(!hot&&(o.r<8.5||visible.length>240))continue;
+       const n=o.node, value=n.x.toString(), hot=n===sel||over?.node===n||cum&&n.v<=1;
+       if(muted(n)&&!hot)continue;
+       if(!hot&&(o.r<7.7||visible.length>240&&!(cum&&(n.v<=2||layer!==null&&n.v<=layer&&layer<=4))))continue;
        if(!hot&&stamps.some(p=>Math.hypot(o.x-p.x,o.y-p.y)<p.r+o.r-3))continue;
        const font=Math.min(18,o.r*.94,2*o.r/(.62*value.length+.34));
-       if(font<9&&!hot)continue;
+       if(font<(cum?8.3:9)&&!hot)continue;
        stamps.push(o);
-       fg.textAlign='center';fg.textBaseline='middle';fg.font='600 '+Math.max(11,font)+'px -apple-system, BlinkMacSystemFont, Arial, sans-serif';
+       fg.textAlign='center';fg.textBaseline='middle';fg.font='600 '+Math.max(cum?9.5:11,font)+'px -apple-system, BlinkMacSystemFont, Arial, sans-serif';
        let yy=o.y+.7;
-       if(font<9){yy=o.y-o.r-15;const ww=fg.measureText(value).width+12;fg.fillStyle='#0a1522ed';fg.fillRect(o.x-ww/2,yy-9,ww,18)}
+       if(font<(cum?8.3:9)&&!(cum&&n.v<=1)){yy=o.y-o.r-15;const ww=fg.measureText(value).width+12;fg.fillStyle='#0a1522ed';fg.fillRect(o.x-ww/2,yy-9,ww,18)}
        fg.lineWidth=2.2;fg.strokeStyle='rgba(12,21,32,.48)';fg.strokeText(value,o.x,yy);
        fg.fillStyle='#fff';fg.fillText(value,o.x,yy);
      }
    }
    for(const o of visible){
+    if(cum&&o.node.v<=1&&!muted(o.node))circ(fg,o,o.r+(o.r<8?.65:2),null,'#f3c883da',o.r<8?1:1.45);
     if(o.node===sel){circ(fg,o,o.r+4.2,null,'#edfaf6',1.6);circ(fg,o,o.r+7.5,null,'#8fe9db55',1)}
     else if(over?.node===o.node)circ(fg,o,o.r+3.1,null,'#f3fcffdd',1.2);
    }
@@ -233,7 +288,7 @@ function makePoly(pick,tip,navigate){
  }
  const pointers=new Map();
  function zoom(q,x=W/2,y=H/2){
-   const prev=mag;mag=clamp(mag*q,.22,model?.tree?Math.max(10,38/base):8);
+   const prev=mag;mag=clamp(mag*q,.22,model?.tree?Math.max(10,38/base):model.cumulative?Math.max(10,135/base):8);
    dx=(dx+W/2-x)*mag/prev+x-W/2;dy=(dy+H/2-y)*mag/prev+y-H/2;request();
  }
  function clear(){over=null;tip();request()}
@@ -277,7 +332,18 @@ function makePoly(pick,tip,navigate){
    active=true;selected=sel;state=s;spin=!!(s.spin&&!m.tree&&m.v>=3);
    if(m!==model||refit){layout(m);over=null;reset()}request()
  },pause(){active=false;spin=false;over=null;tip()},zoom,reset,resize:request,
- focus(){const i=model.nodes.indexOf(selected);if(i<0)return;basis();mag=Math.max(1,Math.min(38/base,model.tree?50000:7));const [x,y]=coord(pts[i]);dx=-x*base*mag;dy=y*base*mag;request()},
+ focus(){const i=model.nodes.indexOf(selected);if(i<0)return;basis();mag=Math.max(1,Math.min((model.cumulative?94:38)/base,model.tree?50000:model.cumulative?16:7));const [x,y]=coord(pts[i]);dx=-x*base*mag;dy=y*base*mag;request()},
+ frameLayer(t){
+   if(!model.cumulative||t===null)return;
+   basis();
+   let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;
+   for(let i=0;i<model.layers[t];i++){
+     const [x,y]=coord(pts[i]);x0=Math.min(x,x0);x1=Math.max(x,x1);
+     y0=Math.min(y,y0);y1=Math.max(y,y1);
+   }
+   mag=Math.max(1,Math.min((W-114)/Math.max(x1-x0,2.4),(H-96)/Math.max(y1-y0,2.4),131)/base);
+   dx=-(x0+x1)*base*mag/2;dy=(y0+y1)*base*mag/2;request();
+ },
  getScreen:()=>pickables.map(o=>({x:o.x,y:o.y,r:o.r,index:o.i,value:o.node?.x.toString(),gap:o.gap})),
- getRenderer:()=>renderer&&!model?.tree?'Three.js WebGL':'Canvas 2D'};
+ getRenderer:()=>renderer&&!gl.hidden&&!model?.tree?'Three.js WebGL':'Canvas 2D'};
 }

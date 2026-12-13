@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 017.1 · 13 December 2026 · [Cumulative Muhammad polytopes](Sessions/017.1.md)**
+
+The [Chapter 9](Chapters/CH09.md) interactive companion now opens in the cumulative representation, with one marker per endpoint through the chosen V budget. The contracted sites and conic intersections are still available.
+
 **Checkpoint 017 · 13 December 2026 · [The geometry of arithmetic volumes](Sessions/017.md)**
 
 [Chapter 16](Chapters/CH16.md) opens Book VI at local tag `chapter-16`. Its 32 results have 70 direct dependencies, sixteen coloured figures and eight Lean units. The preceding Chapter 4 results and Chapter 9 companion are preserved. [Roadmap status](ROADMAP_STATUS.md) tracks the eight subsequent briefs.

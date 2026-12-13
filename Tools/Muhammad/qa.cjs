@@ -1,15 +1,17 @@
 /*
  * Offline smoke runner. Run from this directory using
  * NODE_PATH="$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules" node qa.cjs
+ * Optionally supply the generated HTML path to verify the assembled companion.
  * This tests DOM events, numeric output, Canvas2D fallback and SVG construction,
  * leaving real browser CSS layout, accessibility tree and WebGL to browser testing.
  */
 'use strict';
 const fs=require('node:fs'),assert=require('node:assert/strict');
 const {createCanvas}=require('@napi-rs/canvas');
-process.chdir(__dirname);
 const read=file=>fs.readFileSync(file,'utf8');
-const tpl=read('page.tpl'), files=['engine','hull','chart','cone','render','app'];
+const bundle=process.argv[2]?read(process.argv[2]):null;
+process.chdir(__dirname);
+const source=read('page.tpl'),tpl=bundle||source;
 let width=900,height=480,clock=0,frameId=0;
 const frames=new Map(),resizers=[];
 const requestAnimationFrame=f=>{frames.set(++frameId,f);return frameId};
@@ -129,8 +131,18 @@ document.getElementById=id=>ids.get(id)||document.querySelector('#'+id);
 assert.equal(ids.size,document.querySelectorAll('[id]').length);
 const api={window,document,ResizeObserver,requestAnimationFrame,cancelAnimationFrame,devicePixelRatio:1,
  assert,tick,drain,size,location:window.location};
-let code=tpl.split(/<script>\s*'use strict';/)[1].split('</script>')[0];
-for(const file of files)code=code.replace('/*'+file.toUpperCase()+'*/',()=>read(file+'.js'));
+const appScript=html=>html.split(/<script>\s*'use strict';/)[1].split('</script>')[0];
+const code=appScript(source).replace(/\/\*([A-Z]+)\*\//g,(_,name)=>read(name.toLowerCase()+'.js'));
+if(bundle){
+  assert(appScript(bundle)===code,'The generated program differs from the current source');
+  assert(bundle.includes(read('style.css')),'Missing or stale embedded stylesheet');
+  assert(!/<(?:img|link|script|iframe)\b[^>]*\b(?:src|href)\s*=/i.test(bundle),'Unexpected external resource');
+  const lib=bundle.split('<script>')[1].split('</script>')[0],scope={};
+  require('node:vm').runInNewContext(lib,scope,{timeout:2000});
+  assert(scope.THREE?.Matrix4&&scope.THREE?.Vector3,'Missing embedded Three.js');
+  window.THREE=scope.THREE;
+  console.log('Checked assembled code, CSS and bundled Three.js r'+scope.THREE.REVISION);
+}
 function qa(){
  const fresh=(text,where)=>{assert.doesNotMatch(text,/undefined|NaN|Infinity|\[object Object\]/,where);return text};
  function polyChecks(){
@@ -148,6 +160,93 @@ function qa(){
    const f=$('front'),e={clientX:o.x,clientY:o.y,pointerType:'mouse',pointerId:1,button:0};
    f.fire('pointermove',e);assert(!$('tooltip').hidden);fresh($('tooltip').innerHTML,'Tooltip');
    f.fire('pointerdown',e);f.fire('pointerup',e);drain();
+ }
+ // Record actual strokes and first-generation labels in the fitted canvas.
+ function fittedDrawing(){
+   const ctx=$('back').getContext('2d'),fg=$('front').getContext('2d'),lines=new Set(),labels=new Set();
+   let start,pending;
+   const remember={
+     beginPath(){start=null;pending=[]},
+     moveTo(x,y){start=[x,y]},
+     lineTo(x,y){if(start)pending.push(start.join(',')+' -> '+x+','+y);start=[x,y]},
+     stroke(){if(ctx.globalAlpha>0&&ctx.lineWidth>0)for(const edge of pending||[])lines.add(edge)}
+   };
+   const saved={};
+   for(const method of Object.keys(remember)){
+     saved[method]=ctx[method];
+     ctx[method]=function(...args){
+       remember[method](...args);
+       return saved[method].apply(this,args);
+     };
+   }
+   const drawText=fg.fillText;
+   fg.fillText=function(value,...args){labels.add(String(value));return drawText.call(this,value,...args)};
+   try{poly.reset();drain()}finally{Object.assign(ctx,saved);fg.fillText=drawText}
+   return {lines,labels};
+ }
+ function checkCumulative(){
+   assert(S.cumulative&&model.cumulative&&!S.tree,'Cumulative should be the initial view');
+   assert.equal($('cumulative').getAttribute('aria-pressed'),'true');
+   // Exercise every initial node through the actual pointer handler.
+   for(const o of poly.getScreen()){
+     pointer(o);assert.equal(S.selected.x.toString(),o.value);
+     assert.equal(viewNode,S.selected);
+   }
+   const edge=(a,b)=>a.x+','+a.y+' -> '+b.x+','+b.y;
+   const counts=[1,3,9,27,68,198,597,1783,5374,16058];
+   for(const [w,h] of [[900,480],[370,335]]){
+     size(w,h);chooseV(0);drain();
+     let previous=[];
+     for(let v=0;v<=9;v++){
+       const before=S.selected;
+       $('budgets').querySelector('[data-budget="'+v+'"]').click();drain();
+       assert.equal(S.v,v);assert(S.cumulative&&model.cumulative&&!S.tree);
+       assert(S.selected===before&&viewNode===before,'Growing the budget changed the selected endpoint');
+       const {lines,labels}=fittedDrawing();polyChecks();
+       for(const x of v?['1','5','3']:['1'])assert(labels.has(x),'Missing label '+x+' at budget '+v);
+       const screen=poly.getScreen(),at=new Map(screen.map(o=>[o.value,o]));
+       assert.equal(screen.length,counts[v]);assert.equal(at.size,counts[v]);
+       assert.deepEqual(model.layers,counts.slice(0,v+1));
+       assert.deepEqual(model.points.slice(0,previous.length),previous,'A previous polytope moved in 3D');
+       previous=model.points.map(p=>p.slice());
+       const centers=new Set();
+       for(const n of ACV.capped(v)){
+         const o=at.get(String(n.x));
+         assert(o,'Missing endpoint '+n.x+' at budget '+v);
+         assert(model.nodes[o.index]===n);
+         const address=model.coords[o.index];
+         assert.deepEqual(address,n.h.map(x=>1+x).concat(Array(v-n.v).fill(0)));
+         assert(o.x-o.r>=0&&o.y-o.r>=0&&o.x+o.r<=w&&o.y+o.r<=h,
+             'Clipped endpoint '+n.x+' at budget '+v+' in '+w+'×'+h);
+         centers.add(o.x+','+o.y);
+         if(n.parent){
+           const p=at.get(String(n.parent.x));
+           const parent=model.coords[p.index];
+           assert(address.every((q,i)=>q-parent[i]===Number(i===n.v-1)),'Non-unit edge to '+n.x);
+           assert(lines.has(edge(p,o))||lines.has(edge(o,p)),'Undrawn link '+n.parent.x+' → '+n.x+' at budget '+v);
+         }
+       }
+       assert.equal(centers.size,counts[v],'Collapsed endpoints at budget '+v);
+       if(v===1)pointer(at.get('3'));
+       if(v>=1)assert.equal(S.selected.x,3n);
+     }
+     // Emphasizing an embedded M_j recenters it without changing the enclosing M_9.
+     for(const j of [1,0,2,3,4,5,6,7,8]){
+       if(j===1)$('layerButtons').querySelector('[data-layer="1"]').click();
+       else{$('layerSelect').value=String(j);$('layerSelect').fire('change')}
+       drain();
+       assert.equal(S.layer,j);assert.equal(S.v,9);assert.equal(model.nodes.length,counts[9]);
+       assert.equal($('layerSelect').value,String(j));assert(S.selected.v<=j);
+       assert.equal($('layerTotal').textContent,nf(counts[j])+' of '+nf(counts[9]));
+       const shown=new Set(poly.getScreen().filter(o=>o.x>=0&&o.x<=w&&o.y>=0&&o.y<=h).map(o=>o.value));
+       for(const n of ACV.capped(j))assert(shown.has(String(n.x)),'Emphasis cropped '+n.x+' in M'+j);
+     }
+     $('layerButtons').querySelector('[data-layer="all"]').click();drain();
+     assert.equal(S.layer,null);assert.equal(poly.getScreen().length,counts[9]);
+     console.log('Cumulative fit at',w+'×'+h,'passed for budgets 0–9 through 16,058 endpoints and 16,057 links');
+   }
+   size(900,480);chooseV(3);selectNode(listByX.get('25'));drain();
+   $('sites').click();drain();assert(!S.cumulative&&!S.tree);polyChecks();
  }
  function checkAllGaps(){
    let holes=0,groups=0,sites=0;
@@ -169,6 +268,7 @@ function qa(){
  }
  render(true);drain();
  assert.equal(S.selected.x,25n);assert.equal(S.v,3);polyChecks();
+ checkCumulative();
  assert.deepEqual([model.nodes.length,model.hull.faces.length,model.hull.edges.length,model.hull.holes.length],[18,8,9,6]);
  for(const o of poly.getScreen()){
    pointer(o);
@@ -273,10 +373,14 @@ function interactionChecks(fresh){
  selectNode(ACV.get(''));drain();assert.equal(viewNode.v,3);
  click('[data-word="V"]',$('side'));assert.equal(S.selected.x,5n);
  click('[data-word=""]',$('side'));assert.equal(S.selected.x,1n);
+ click('#cumulative');assert(S.cumulative&&viewNode===S.selected&&viewNode.x===1n);
+ click('#tree');assert(S.tree&&!S.cumulative&&viewNode.x===1n);
+ click('#cumulative');assert(!S.tree&&S.cumulative&&viewNode.x===1n);
  // Round-trip a root, a small cell, a paginated cell, and maximum X.
  const many=ACV.cell(8,9),last=ACV.cell(46,9);
  assert(many.length>5&&last.length>0);
- for(const n of [ACV.get(''),listByX.get('17'),listByX.get('25'),many.at(-1),last.at(-1)]){
+ for(const n of [ACV.get(''),ACV.get('V'),ACV.get('VA'),listByX.get('17'),listByX.get('25'),many.at(-1),last.at(-1),ACV.get('V')]){
+   const retain=Math.max(S.v,n.v);
    selectNode(n);drain();act('intersect');assert.equal(S.mode,'conic');
    assert.equal(C.mode,'grid');assert(!C.space);assert($('scene').hidden&&!$('plot').hidden);
    assert.deepEqual([C.k,C.v],[n.k,n.v]);
@@ -285,9 +389,14 @@ function interactionChecks(fresh){
    assert(cellEl()&&cellEl().getAttribute('aria-pressed')==='true');
    if(C.page>0){const orig=C.page;act('nextPage');assert.equal(C.page,0);act('prevPage');assert.equal(C.page,orig)}
    click('[data-open="'+n.word+'"]',$('side'));
-   assert.equal(S.mode,'poly');assert.equal(S.v,n.v);assert(S.selected===n&&viewNode===n&&!S.tree);
-   assert(poly.getScreen().some(o=>o.value===n.x.toString()));
+   assert.equal(S.mode,'poly');assert.equal(S.v,retain);assert(S.selected===n&&viewNode===n&&!S.tree&&S.cumulative);
+   const chosen=poly.getScreen().find(o=>o.value===n.x.toString());
+   assert(chosen,'Missing selected endpoint on return from conics');
+   if(retain>4)assert(Math.hypot(chosen.x-$('front').clientWidth/2,chosen.y-$('front').clientHeight/2)<1);
  }
+ // Also enter directly from a conic cell above the current V ceiling.
+ chooseV(1);drain();click('#conicTab');pickCell(2,2);drain();
+ click('[data-open="VAVC"]',$('side'));assert.equal(S.v,2);assert(S.cumulative&&S.selected.x===17n);
  click('#conicTab');
  change('cx',100);assert.equal(C.k,46);change('cv',100);assert.equal(C.v,9);
  change('cx',-1);change('cv',-1);assert.deepEqual([C.k,C.v],[0,0]);
