@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt16-14-title pt16-14-desc">
+<title id="pt16-14-title">One ordering balances every ternary quotient</title>
+<desc id="pt16-14-desc">The selected exchange indices 32, 23, 14, 5 and 77 give adjacent pairs of output phases. Modulo nine the loads are two followed by eight ones. Modulo three they are four, three and three.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 16      ·      FIG. 16.14</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One ordering balances every ternary quotient</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">At q = 9, choose the five reached parents whose first outputs start at residues 0, 2, 4, 6 and 8.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="174" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">EXCHANGE INDEX</text>
+<text x="40" y="234" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Outputs mod 9</text>
+<text x="40" y="289" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Outputs mod 3</text>
+<text x="278" y="175" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">j = 32</text>
+<rect x="216" y="206" width="59" height="42" rx="6" fill="#E1ECFB"/>
+<text x="245" y="234" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="216" y="261" width="59" height="42" rx="6" fill="#E1ECFB"/>
+<text x="245" y="289" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="281" y="206" width="59" height="42" rx="6" fill="#DBF0E9"/>
+<text x="310" y="234" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="281" y="261" width="59" height="42" rx="6" fill="#DBF0E9"/>
+<text x="310" y="289" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="428" y="175" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">j = 23</text>
+<rect x="366" y="206" width="59" height="42" rx="6" fill="#E1ECFB"/>
+<text x="395" y="234" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="366" y="261" width="59" height="42" rx="6" fill="#E1ECFB"/>
+<text x="395" y="289" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="431" y="206" width="59" height="42" rx="6" fill="#DBF0E9"/>
+<text x="460" y="234" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="431" y="261" width="59" height="42" rx="6" fill="#DBF0E9"/>
+<text x="460" y="289" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="578" y="175" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">j = 14</text>
+<rect x="516" y="206" width="59" height="42" rx="6" fill="#E1ECFB"/>
+<text x="545" y="234" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="516" y="261" width="59" height="42" rx="6" fill="#E1ECFB"/>
+<text x="545" y="289" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="581" y="206" width="59" height="42" rx="6" fill="#DBF0E9"/>
+<text x="610" y="234" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="581" y="261" width="59" height="42" rx="6" fill="#DBF0E9"/>
+<text x="610" y="289" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="728" y="175" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">j = 5</text>
+<rect x="666" y="206" width="59" height="42" rx="6" fill="#E1ECFB"/>
+<text x="695" y="234" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="666" y="261" width="59" height="42" rx="6" fill="#E1ECFB"/>
+<text x="695" y="289" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="731" y="206" width="59" height="42" rx="6" fill="#DBF0E9"/>
+<text x="760" y="234" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="731" y="261" width="59" height="42" rx="6" fill="#DBF0E9"/>
+<text x="760" y="289" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="878" y="175" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">j = 77</text>
+<rect x="816" y="206" width="59" height="42" rx="6" fill="#E1ECFB"/>
+<text x="845" y="234" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="816" y="261" width="59" height="42" rx="6" fill="#E1ECFB"/>
+<text x="845" y="289" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="881" y="206" width="59" height="42" rx="6" fill="#DBF0E9"/>
+<text x="910" y="234" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="881" y="261" width="59" height="42" rx="6" fill="#DBF0E9"/>
+<text x="910" y="289" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="40" y1="326" x2="960" y2="326" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="357" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">LOADS MOD 9</text>
+<rect x="41" y="422" width="42" height="32" rx="3" fill="#6B4E9B"/>
+<text x="62" y="415" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="62" y="476" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="104" y="438" width="42" height="16" rx="3" fill="#102D47"/>
+<text x="125" y="431" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="125" y="476" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="167" y="438" width="42" height="16" rx="3" fill="#102D47"/>
+<text x="188" y="431" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="188" y="476" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="230" y="438" width="42" height="16" rx="3" fill="#102D47"/>
+<text x="251" y="431" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="251" y="476" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="293" y="438" width="42" height="16" rx="3" fill="#102D47"/>
+<text x="314" y="431" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="314" y="476" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="356" y="438" width="42" height="16" rx="3" fill="#102D47"/>
+<text x="377" y="431" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="377" y="476" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="419" y="438" width="42" height="16" rx="3" fill="#102D47"/>
+<text x="440" y="431" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="440" y="476" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="482" y="438" width="42" height="16" rx="3" fill="#102D47"/>
+<text x="503" y="431" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="503" y="476" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="545" y="438" width="42" height="16" rx="3" fill="#102D47"/>
+<text x="566" y="431" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="566" y="476" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">8</text>
+<text x="676" y="357" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">LOADS MOD 3</text>
+<rect x="677" y="390" width="42" height="64" rx="3" fill="#6B4E9B"/>
+<text x="698" y="383" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="698" y="476" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="777" y="406" width="42" height="48" rx="3" fill="#102D47"/>
+<text x="798" y="399" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="798" y="476" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="877" y="406" width="42" height="48" rx="3" fill="#102D47"/>
+<text x="898" y="399" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="898" y="476" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Blue marks CVC and green marks VAVA. The extra output falls in phase zero at both resolutions.</text>
+</g>
+</svg>

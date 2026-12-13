@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt16-3-title pt16-3-desc">
+<title id="pt16-3-title">Which frequencies survive?</title>
+<desc id="pt16-3-desc">Even positions modulo twelve have one visit each. The order-four coefficients of two binary unit steps have squared magnitude four and the order-two coefficient vanishes.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 16      ·      FIG. 16.3</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Which frequencies survive?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Six addresses reach six even residues. Two binary steps on a smaller clock leave a different pattern.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="172" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">STEPS  4, 6      /      LENGTHS  3, 2      /      MODULO  12</text>
+<rect x="43" y="188" width="71" height="44" rx="6" fill="#DBF0E9"/>
+<text x="78" y="217.0" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="120" y="188" width="71" height="44" rx="6" fill="#EDF0EF"/>
+<text x="155" y="217.0" font-size="21" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="196" y="188" width="71" height="44" rx="6" fill="#DBF0E9"/>
+<text x="232" y="217.0" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="273" y="188" width="71" height="44" rx="6" fill="#EDF0EF"/>
+<text x="308" y="217.0" font-size="21" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="350" y="188" width="71" height="44" rx="6" fill="#DBF0E9"/>
+<text x="385" y="217.0" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="426" y="188" width="71" height="44" rx="6" fill="#EDF0EF"/>
+<text x="462" y="217.0" font-size="21" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="503" y="188" width="71" height="44" rx="6" fill="#DBF0E9"/>
+<text x="538" y="217.0" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="580" y="188" width="71" height="44" rx="6" fill="#EDF0EF"/>
+<text x="615" y="217.0" font-size="21" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="656" y="188" width="71" height="44" rx="6" fill="#DBF0E9"/>
+<text x="692" y="217.0" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="733" y="188" width="71" height="44" rx="6" fill="#EDF0EF"/>
+<text x="768" y="217.0" font-size="21" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="810" y="188" width="71" height="44" rx="6" fill="#DBF0E9"/>
+<text x="845" y="217.0" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="886" y="188" width="71" height="44" rx="6" fill="#EDF0EF"/>
+<text x="922" y="217.0" font-size="21" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">11</text>
+<text x="41" y="267" font-size="18" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Teal cells receive one visit each. On the six-cell coset only the constant mode survives.</text>
+<line x1="40" y1="294" x2="960" y2="294" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="328" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">STEPS  1, 1      /      LENGTHS  2, 2      /      MODULO  4</text>
+<text x="41" y="367" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Index</text>
+<rect x="333" y="339" width="152" height="40" rx="6" fill="#FCFCF8"/>
+<text x="409" y="366.0" font-size="21" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="491" y="339" width="152" height="40" rx="6" fill="#FCFCF8"/>
+<text x="566" y="366.0" font-size="21" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="648" y="339" width="152" height="40" rx="6" fill="#FCFCF8"/>
+<text x="724" y="366.0" font-size="21" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="805" y="339" width="152" height="40" rx="6" fill="#FCFCF8"/>
+<text x="881" y="366.0" font-size="21" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="41" y="415" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Visits at this index</text>
+<rect x="333" y="387" width="152" height="40" rx="6" fill="#E1ECFB"/>
+<text x="409" y="414.0" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="491" y="387" width="152" height="40" rx="6" fill="#E1ECFB"/>
+<text x="566" y="414.0" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="648" y="387" width="152" height="40" rx="6" fill="#E1ECFB"/>
+<text x="724" y="414.0" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="805" y="387" width="152" height="40" rx="6" fill="#E1ECFB"/>
+<text x="881" y="414.0" font-size="21" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<text x="41" y="463" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Squared Fourier sum</text>
+<rect x="333" y="435" width="152" height="40" rx="6" fill="#EDF0EF"/>
+<text x="409" y="462.0" font-size="21" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">16</text>
+<rect x="491" y="435" width="152" height="40" rx="6" fill="#FCE5D5"/>
+<text x="566" y="462.0" font-size="21" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="648" y="435" width="152" height="40" rx="6" fill="#EDF0EF"/>
+<text x="724" y="462.0" font-size="21" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="805" y="435" width="152" height="40" rx="6" fill="#FCE5D5"/>
+<text x="881" y="462.0" font-size="21" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At indices 1 and 3 the order is four. Together they account for all eight units of nonconstant energy.</text>
+</g>
+</svg>

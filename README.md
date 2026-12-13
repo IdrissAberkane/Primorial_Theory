@@ -44,7 +44,9 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 14 · Gauss–Green and arithmetic fluid mechanics](Chapters/CH14.md) identifies total prime spin with oriented circulation for any finite region, including holes. A minimum cut gives the sharp joint consequence of integer and prime interval bounds. The chapter computes the least energy on a full primorial period, proves an exact Gaussian criterion for translated intervals and follows boundary currents through legal ACV words and physical windows. [Session 015](Sessions/015.md) records 32 proofs, sixteen figures and eight Lean units.
 
-[Chapter 15 · Irreversibility and hereditary mixingness](Chapters/CH15.md) gives an exact test for protection under independent transport choices. From root 1, every cumulative X ceiling of at least 395 carries over 96.1% of the full odd Hurwitz mass at exponent $9/8$. The A, B and C shares are within 0.86 percentage points of their full weighted references. [Session 016](Sessions/016.md) closes Book V. The [roadmap status](ROADMAP_STATUS.md) tracks the nine briefs in Books VI–VIII and the mathematical scope of the five principal objectives.
+[Chapter 15 · Irreversibility and hereditary mixingness](Chapters/CH15.md) gives an exact test for protection under independent transport choices. From root 1, every cumulative X ceiling of at least 395 carries over 96.1% of the full odd Hurwitz mass at exponent $9/8$. The A, B and C shares are within 0.86 percentage points of their full weighted references. [Session 016](Sessions/016.md) closes Book V. The [roadmap status](ROADMAP_STATUS.md) tracks the briefs in Books VI–VIII and the mathematical scope of the five principal objectives.
+
+[Chapter 16 · The geometry of arithmetic volumes](Chapters/CH16.md) opens Book VI. Equal residue counts are equivalent to a partition of the parameter box into rectangular bijections. Cyclic gaps give the exact cost of covering every cell at least $k$ times. [Session 017](Sessions/017.md) also treats affine slices, divisor intervals, legal Baker pairs and pruned radix trees.
 
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
@@ -73,6 +75,8 @@ Run these commands from this directory. The standard checks need Python 3.10 or 
 
 ```sh
 python3 -B Tools/project.py check
+python3 -B Tools/project.py trace CH16.THM003
+python3 -B Tools/project.py trace CH16.COR006
 python3 -B Tools/project.py trace CH14.THM001
 python3 -B Tools/project.py trace CH14.THM003
 python3 -B Tools/project.py trace CH13.THM001

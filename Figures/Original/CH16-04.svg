@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt16-4-title pt16-4-desc">
+<title id="pt16-4-title">One vote decides the shape of the histogram</title>
+<desc id="pt16-4-desc">Binary steps one two and three on seven residues produce a second vote at three. Steps one two and four on nine residues leave eight empty.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 16      ·      FIG. 16.4</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One vote decides the shape of the histogram</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Three binary digits give eight addresses. A signed permutation leaves one exceptional residue.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="167" font-size="20" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Steps   1, 2, 3     /     modulo 7</text>
+<text x="957" y="167" font-size="18" fill="#A74024" font-weight="650" text-anchor="end" letter-spacing="0">One surplus at 3</text>
+<text x="200" y="297" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="159" y="230" width="82" height="35" rx="5" fill="#006E66"/>
+<text x="200" y="254" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="300" y="297" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="259" y="230" width="82" height="35" rx="5" fill="#006E66"/>
+<text x="300" y="254" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="400" y="297" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="359" y="230" width="82" height="35" rx="5" fill="#006E66"/>
+<text x="400" y="254" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="500" y="297" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="459" y="230" width="82" height="35" rx="5" fill="#006E66"/>
+<text x="500" y="254" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="459" y="191" width="82" height="35" rx="5" fill="#A74024"/>
+<text x="500" y="215" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="600" y="297" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="559" y="230" width="82" height="35" rx="5" fill="#006E66"/>
+<text x="600" y="254" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="700" y="297" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="659" y="230" width="82" height="35" rx="5" fill="#006E66"/>
+<text x="700" y="254" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="800" y="297" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="759" y="230" width="82" height="35" rx="5" fill="#006E66"/>
+<text x="800" y="254" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="40" y1="315" x2="960" y2="315" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="343" font-size="20" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Steps   1, 2, 4     /     modulo 9</text>
+<text x="957" y="343" font-size="18" fill="#A74024" font-weight="650" text-anchor="end" letter-spacing="0">One vacancy at 8</text>
+<text x="100" y="473" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="59" y="406" width="82" height="35" rx="5" fill="#006E66"/>
+<text x="100" y="430" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="200" y="473" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="159" y="406" width="82" height="35" rx="5" fill="#006E66"/>
+<text x="200" y="430" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="300" y="473" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="259" y="406" width="82" height="35" rx="5" fill="#006E66"/>
+<text x="300" y="430" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="400" y="473" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="359" y="406" width="82" height="35" rx="5" fill="#006E66"/>
+<text x="400" y="430" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="500" y="473" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="459" y="406" width="82" height="35" rx="5" fill="#006E66"/>
+<text x="500" y="430" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="600" y="473" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="559" y="406" width="82" height="35" rx="5" fill="#006E66"/>
+<text x="600" y="430" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="700" y="473" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="659" y="406" width="82" height="35" rx="5" fill="#006E66"/>
+<text x="700" y="430" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="800" y="473" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="759" y="406" width="82" height="35" rx="5" fill="#006E66"/>
+<text x="800" y="430" font-size="18" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="900" y="473" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="859" y="406" width="82" height="35" rx="5" fill="#FCE5D5"/>
+<text x="900" y="430" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Eight visits achieve the integer minimum for both clocks. Folding to any divisor preserves this property.</text>
+</g>
+</svg>

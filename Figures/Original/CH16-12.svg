@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt16-12-title pt16-12-desc">
+<title id="pt16-12-title">Every cell is hit, yet the best TV tends to one</title>
+<desc id="pt16-12-desc">Sixteen bars show the sharp lower bound. It rises from zero for p equal to two, to 30 percent at five and above 97 percent at 53.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 16      ·      FIG. 16.12</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Every cell is hit, yet the best TV tends to one</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Minimum distance to uniform residues among complete divisor intervals covering the primorial through p.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="95" y1="431.0" x2="960" y2="431.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="82" y="436.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0%</text>
+<line x1="95" y1="367.25" x2="960" y2="367.25" stroke="#CCD9DB" stroke-width="1"/>
+<text x="82" y="372.25" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">25%</text>
+<line x1="95" y1="303.5" x2="960" y2="303.5" stroke="#CCD9DB" stroke-width="1"/>
+<text x="82" y="308.5" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">50%</text>
+<line x1="95" y1="239.75" x2="960" y2="239.75" stroke="#CCD9DB" stroke-width="1"/>
+<text x="82" y="244.75" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">75%</text>
+<line x1="95" y1="176.00000000000003" x2="960" y2="176.00000000000003" stroke="#CCD9DB" stroke-width="1"/>
+<text x="82" y="181.00000000000003" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">100%</text>
+<rect x="104" y="431.0" width="36" height="0.0" rx="3" fill="#215EA6"/>
+<text x="122" y="421.0" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0.0</text>
+<text x="122" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="158" y="388.5" width="36" height="42.5" rx="3" fill="#215EA6"/>
+<text x="176" y="378.5" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">16.7</text>
+<text x="176" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="212" y="354.5" width="36" height="76.5" rx="3" fill="#006E66"/>
+<text x="230" y="344.5" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">30.0</text>
+<text x="230" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="266" y="319.89300000000003" width="36" height="111.107" rx="3" fill="#215EA6"/>
+<text x="284" y="309.89300000000003" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">43.6</text>
+<text x="284" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="320" y="291.63300000000004" width="36" height="139.367" rx="3" fill="#215EA6"/>
+<text x="338" y="281.63300000000004" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">54.7</text>
+<text x="338" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="374" y="268.94399999999996" width="36" height="162.056" rx="3" fill="#215EA6"/>
+<text x="392" y="258.94399999999996" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">63.6</text>
+<text x="392" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="428" y="247.963" width="36" height="183.037" rx="3" fill="#215EA6"/>
+<text x="446" y="237.963" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">71.8</text>
+<text x="446" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">17</text>
+<rect x="482" y="232.281" width="36" height="198.719" rx="3" fill="#215EA6"/>
+<text x="500" y="222.281" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">77.9</text>
+<text x="500" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">19</text>
+<rect x="536" y="220.115" width="36" height="210.885" rx="3" fill="#215EA6"/>
+<text x="554" y="210.115" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">82.7</text>
+<text x="554" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">23</text>
+<rect x="590" y="210.189" width="36" height="220.811" rx="3" fill="#215EA6"/>
+<text x="608" y="200.189" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">86.6</text>
+<text x="608" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">29</text>
+<rect x="644" y="202.504" width="36" height="228.496" rx="3" fill="#215EA6"/>
+<text x="662" y="192.504" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">89.6</text>
+<text x="662" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">31</text>
+<rect x="698" y="196.34" width="36" height="234.66" rx="3" fill="#215EA6"/>
+<text x="716" y="186.34" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">92.0</text>
+<text x="716" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">37</text>
+<rect x="752" y="191.529" width="36" height="239.471" rx="3" fill="#215EA6"/>
+<text x="770" y="181.529" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">93.9</text>
+<text x="770" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">41</text>
+<rect x="806" y="187.854" width="36" height="243.146" rx="3" fill="#215EA6"/>
+<text x="824" y="177.854" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">95.4</text>
+<text x="824" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">43</text>
+<rect x="860" y="185.035" width="36" height="245.965" rx="3" fill="#215EA6"/>
+<text x="878" y="175.035" font-size="14" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">96.5</text>
+<text x="878" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">47</text>
+<rect x="914" y="182.871" width="36" height="248.129" rx="3" fill="#006E66"/>
+<text x="932" y="172.871" font-size="14" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">97.3</text>
+<text x="932" y="460" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">53</text>
+<text x="70" y="460" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">p</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At the optimum each new prime divides half the divisors. Among all residues it divides a fraction 1/p.</text>
+</g>
+</svg>

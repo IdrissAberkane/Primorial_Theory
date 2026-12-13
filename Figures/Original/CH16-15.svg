@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt16-15-title pt16-15-desc">
+<title id="pt16-15-title">How many hits can a prefix deletion erase?</title>
+<desc id="pt16-15-desc">The row minima for the least frequent phase go from 11 to 7 to 4 to 2 to 1. At the second level the four live parents each force at least one potential hit.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 16      ·      FIG. 16.15</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How many hits can a prefix deletion erase?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Four ternary digits, seven phases, at most one deletion per parent. The global caps are 1, 2, 2, 1.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="72" y="168" font-size="15" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Level</text>
+<text x="186" y="168" font-size="15" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Deleted</text>
+<text x="294" y="168" font-size="15" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Live</text>
+<text x="399" y="168" font-size="15" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Floor</text>
+<text x="500" y="168" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Minimum hits before any later cuts</text>
+<text x="72" y="213" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="186" y="213" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">–</text>
+<text x="294" y="213" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="399" y="213" font-size="20" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="500" y="193" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="536" y="193" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="572" y="193" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="608" y="193" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="644" y="193" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="680" y="193" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="716" y="193" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="752" y="193" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="788" y="193" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="824" y="193" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="860" y="193" width="30" height="26" rx="4" fill="#006E66"/>
+<text x="930" y="213" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<text x="72" y="266" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="186" y="266" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="294" y="266" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="399" y="266" font-size="20" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="500" y="246" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="536" y="246" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="572" y="246" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="608" y="246" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="644" y="246" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="680" y="246" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="716" y="246" width="30" height="26" rx="4" fill="#215EA6"/>
+<rect x="752" y="246" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="788" y="246" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="824" y="246" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="860" y="246" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<text x="930" y="266" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<text x="72" y="319" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="186" y="319" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="294" y="319" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="399" y="319" font-size="20" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="500" y="299" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="536" y="299" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="572" y="299" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="608" y="299" width="30" height="26" rx="4" fill="#006E66"/>
+<rect x="644" y="299" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="680" y="299" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="716" y="299" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="752" y="299" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="788" y="299" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="824" y="299" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="860" y="299" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<text x="930" y="319" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="72" y="372" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="186" y="372" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="294" y="372" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<text x="399" y="372" font-size="20" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="500" y="352" width="30" height="26" rx="4" fill="#215EA6"/>
+<rect x="536" y="352" width="30" height="26" rx="4" fill="#215EA6"/>
+<rect x="572" y="352" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="608" y="352" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="644" y="352" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="680" y="352" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="716" y="352" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="752" y="352" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="788" y="352" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="824" y="352" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="860" y="352" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<text x="930" y="372" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="72" y="425" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="186" y="425" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="294" y="425" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">29</text>
+<text x="399" y="425" font-size="20" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="500" y="405" width="30" height="26" rx="4" fill="#215EA6"/>
+<rect x="536" y="405" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="572" y="405" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="608" y="405" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="644" y="405" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="680" y="405" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="716" y="405" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="752" y="405" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="788" y="405" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="824" y="405" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<rect x="860" y="405" width="30" height="26" rx="4" fill="#EEE8F9"/>
+<text x="930" y="425" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="45" y="459" width="18" height="15" rx="3" fill="#006E66"/>
+<text x="71" y="473" font-size="15" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Floor from complete periods</text>
+<rect x="359" y="459" width="18" height="15" rx="3" fill="#215EA6"/>
+<text x="385" y="473" font-size="15" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Additional forced hits</text>
+<rect x="645" y="459" width="18" height="15" rx="3" fill="#EEE8F9"/>
+<text x="671" y="473" font-size="15" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Hits lost from the initial eleven</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">All 29 leaves together cover every phase. With one further final cut, 28 leaves can miss a phase.</text>
+</g>
+</svg>

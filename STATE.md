@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 017 · 13 December 2026 · [The geometry of arithmetic volumes](Sessions/017.md)**
+
+[Chapter 16](Chapters/CH16.md) opens Book VI at local tag `chapter-16`. Its 32 results have 70 direct dependencies, sixteen coloured figures and eight Lean units. The preceding Chapter 4 results and Chapter 9 companion are preserved. [Roadmap status](ROADMAP_STATUS.md) tracks the eight subsequent briefs.
+
 **Checkpoint 016.3 · 13 December 2026 · [Pascal V4](Sessions/016.3.md)**
 
 [Chapter 4](Chapters/CH04.md) adds CH04.PROP007 and CH04.COR005 at local tag session-016.3. Equations (49)–(53) give the one-based V phase, the exact precision needed at each embedded level and the matching C and A pair. [Figure 4.20](Figures/Original/CH04-20.svg) displays all nine pairs at precision two.
@@ -65,10 +69,12 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 | Record | Current scope |
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
-| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md) and [CH15](Chapters/CH15.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 376 manuscript results. Session 016.3 adds two results. |
-| [Proof audit](PROOF_AUDIT.md) | 376 written proofs with partial formal coverage, including two worked examples. The first 374 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 2,421 checked theorems in 135 units, 113 certificates and 217 reproducible chapter figures. |
+| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md), [CH15](Chapters/CH15.md) and [CH16](Chapters/CH16.md) have manuscript text. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 408 manuscript results. Session 017 adds 32 results. |
+| [Proof audit](PROOF_AUDIT.md) | 408 entries with partial formal coverage. All 376 previous entries retain their prior scope. |
+| [Verification](Lean/README.md) | 2,540 checked theorems in 143 units, 121 certificates and 233 reproducible chapter figures. |
+
+**Chapter 16 scope.** Equations (1)–(16) distinguish addresses, distinct integers and residues, then evaluate the cost of each surviving character order. Equations (19)–(24) give an exact balance test, the shortest period and the least cost with optional caps. Use (27)–(28) for mere coverage with prescribed multiplicity. Equations (35)–(40) test affine slices. The sharp distance in (47) concerns complete divisor intervals covering all cells. At $q=3^r>1$ the selected reached pairs of (55)–(56) need $(q+1)/2$ parents to cover all phases. The exponent budget is sufficient. Equation (63) is a sharp universal guarantee for the stated digit trees under the per-parent deletion cap.
 
 **Chapter 15 scope.** The backward test (4) is necessary and sufficient for independent column choices and mass intervals. With coupled choices it gives a sufficient bound. The sharp filling law (6) and packet test (8) account for the changing total. The inverse loses one trit per completed X, with two distinct stationary laws according to the observation time. Equations (17)–(24) treat a prepared forward packet and the effect of replacing its Jacobian weight. Equations (25)–(40) separate independent digit mixing from actual binary concentration at growing X ceilings.
 
@@ -104,4 +110,4 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 
 **Chapter 5 scope.** CH05.THM001 proves the proposed exponent $1/48$. CH05.THM002 improves it to $7/164$ with a logarithmic factor and hence $1/24$ without it. Use the complete prime count through $\sqrt n$ for angular errors and the complete odd-prime count for spin confinement. At a prime square the inclusive list adds one zero. For a band mean reinstate the factor in CH05.COR002. The horizontal estimates in ARC §§07–08 are available. Vertical sector counts require a finite-grid correction. The weighted assertion in GEN.P31 has its own audit entry. For a fixed layer distinguish a common cutoff on prime bases from a ceiling on moduli, as in CH05.COR003 and PROP003. Earlier orientation and dimension conventions are recorded in [Session 004](Sessions/004.md) and [Session 003](Sessions/003.md).
 
-Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH16 · The geometry of arithmetic volumes](Chapters/CH16.md) in Book VI. Wait for the user's direction. Final offline HTML assembly remains deferred.
+Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. The next approved brief is [CH17 · The multiscale boundary tensor](Chapters/CH17.md) in Book VI. Wait for the user's direction. Final offline HTML assembly remains deferred.

@@ -11027,5 +11027,890 @@
     ],
     "review": "PROOF_AUDIT.md · Session 016.3 · 13 December 2026 · CH04.COR005",
     "supersedes": null
+  },
+  {
+    "id": "CH16.LEM001",
+    "title": "The cost of forgetting addresses",
+    "hypotheses": "Nonempty finite address list. Equal votes for the sharp bound.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "ISO.R30",
+      "ARC.S03.06"
+    ],
+    "uses": [
+      "CH02.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH16-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AddressCounts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_counts.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.THM001",
+    "title": "The complete occupancy table from bounded differences",
+    "hypotheses": "Integral affine box with positive integer lengths. Integer equality or equality at fixed modulus.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.13",
+      "DIA.L15",
+      "DIA.L40",
+      "DIA.L44"
+    ],
+    "uses": [
+      "CH16.LEM001",
+      "CH01.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH16-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AddressCounts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_counts.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.PROP001",
+    "title": "A finite family of progressions as complete turns and residual arcs",
+    "hypotheses": "A finite pool of unit-vote progressions of arbitrary integer steps. Common resolution, unit steps for the sharp residual criterion.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P02",
+      "ISO.R38",
+      "ARC.S04.04"
+    ],
+    "uses": [
+      "CH16.LEM001",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH16-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AddressCounts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_counts.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.COR001",
+    "title": "Counting a union once at the integer level",
+    "hypotheses": "Finite set union of progressions, including negative and zero steps.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ARC.S03.05"
+    ],
+    "uses": [
+      "CH16.PROP001",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH16-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AddressCounts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_counts.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.LEM002",
+    "title": "The effective quotient and the surviving conductors",
+    "hypotheses": "Independent uniform integer digits. Constant coordinates removed before coset reduction.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "ISO.R30",
+      "ARC.S03.11",
+      "ARC.S03.12",
+      "ARC.S03.13"
+    ],
+    "uses": [
+      "CH01.PROP002",
+      "CH01.COR001",
+      "CH01.LEM003",
+      "CH16.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH16-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ConductorCost.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_energy.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.THM002",
+    "title": "An exact product and a lower bound for each surviving frequency class",
+    "hypotheses": "Positive lengths and a nontrivial surviving order. Raw counts on the reduced cyclic quotient.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.11",
+      "ARC.S04.03",
+      "ARC.S04.04",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH16.LEM002",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH16-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ConductorCost.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_energy.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.PROP002",
+    "title": "How much energy can certify repeated coverage?",
+    "hypotheses": "Integer counts in at least two cells, with k no larger than their mean and fewer than all cells marked.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R38",
+      "ARC.S03.11"
+    ],
+    "uses": [
+      "CH16.THM001",
+      "CH16.THM002",
+      "CH01.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH16-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ConductorCost.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_energy.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.COR002",
+    "title": "A signed permutation gives one exceptional cell",
+    "hypotheses": "Steps are units and multiplication by the corresponding lengths gives a signed permutation.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.13",
+      "GEN.P02",
+      "GEN.P04",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH16.LEM002",
+      "CH16.THM002",
+      "CH16.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH16-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ConductorCost.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_energy.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.LEM003",
+    "title": "Removing a complete direction",
+    "hypotheses": "One digit of arbitrary positive length, with the other addresses counted individually.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "ISO.R30",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH16.LEM002",
+      "CH16.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH16-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RadixTiling.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_tiling.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.THM003",
+    "title": "The multidimensional arithmetic volume theorem",
+    "hypotheses": "Equal-vote affine box on its least coset. The lengths and directions are fixed.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "GEN.P04",
+      "ISO.R30",
+      "ARC.S03.13",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH16.LEM002",
+      "CH16.LEM003",
+      "CH16.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH16-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RadixTiling.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_tiling.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.PROP003",
+    "title": "The least period is independent of every reduction choice",
+    "hypotheses": "Any sequence of strict reductions continued until none applies.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "ARC.S04.03",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH16.THM003",
+      "CH16.LEM002",
+      "CH16.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH16-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RadixTiling.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_tiling.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.COR003",
+    "title": "Minimum cost for exact balance with prescribed directions",
+    "hypotheses": "Lengths selectable from one to the prescribed caps. Nondecreasing separable costs vanishing at length one.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "ISO.R30",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH16.THM003",
+      "CH16.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH16-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RadixTiling.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_tiling.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.LEM004",
+    "title": "The holes left between consecutive starts",
+    "hypotheses": "Any finite multiset of starts, integer last step and positive integral modulus and length.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P04",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH01.PROP001",
+      "CH01.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH16-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DirectionalGaps.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_gaps.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.THM004",
+    "title": "All multiplicities from the ordered gaps",
+    "hypotheses": "Count parameter addresses including repetitions, integer target k at least one.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "GEN.P29",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH16.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH16-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DirectionalGaps.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_gaps.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.PROP004",
+    "title": "Which starts attain every optimal length?",
+    "hypotheses": "A single populated coset with arbitrary placement of a fixed positive number of starts.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH16.LEM004",
+      "CH16.THM004"
+    ],
+    "figures": [
+      "Figures/Original/CH16-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DirectionalGaps.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_gaps.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.COR004",
+    "title": "The unique obstruction one phase short of guaranteed coverage",
+    "hypotheses": "All active directions units, Q at least two. The inverse assertion requires the linear bound strictly below Q.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "ISO.R30",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH16.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH16-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DirectionalGaps.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_gaps.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.LEM005",
+    "title": "A product before conditioning and a sum after it",
+    "hypotheses": "Integer affine label and scalar output modulo Q on a finite parameter box with equal address weights.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "GEN.P05",
+      "ISO.R30",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH01.LEM003",
+      "CH01.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH16-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AffineFibres.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_slices.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.THM005",
+    "title": "The step of a constrained projection",
+    "hypotheses": "Integral restrictions modulo Q, arbitrary integer solutions for support, complete periods for equal counts.",
+    "status": "proved",
+    "sources": [
+      "GEN.P04",
+      "GEN.P05",
+      "ISO.R30",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH16.LEM005",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH16-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AffineFibres.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_slices.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.PROP005",
+    "title": "Energy charged only to accessible cells",
+    "hypotheses": "Arbitrary positive side lengths, counting addresses inside the unrestricted output coset for each row.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "ISO.R30",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH16.LEM005",
+      "CH16.THM005",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH16-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AffineFibres.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_slices.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.COR005",
+    "title": "A sharp integer threshold for covering every slice",
+    "hypotheses": "Integer counts with at least m visits in every attainable label and m at least two.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P05",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH16.PROP005",
+      "CH01.PROP001",
+      "CH16.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH16-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AffineFibres.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_slices.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.LEM006",
+    "title": "An exact histogram on each gcd stratum",
+    "hypotheses": "Every divisor of D receives one vote after multiplication by B. Positive Q, reduction by gcd(B,Q), all gcd layers including zero.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.03",
+      "ARC.S05.01",
+      "GEN.P03",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH02.LEM001",
+      "CH06.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH16-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DivisorVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_divisors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.THM006",
+    "title": "The least multiplicity is already visible on the units",
+    "hypotheses": "Complete divisor interval at arbitrary positive modulus. Count every cell after the base reduction.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.01",
+      "GEN.P04",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH16.LEM006",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH16-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DivisorVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_divisors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.PROP006",
+    "title": "A size bound for divisor covers and its equality test",
+    "hypotheses": "At least k visits at every reduced cell with positive integer k. External exponents are independent full lists starting at zero.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.03",
+      "ARC.S05.01",
+      "ISO.R30"
+    ],
+    "uses": [
+      "CH16.LEM006",
+      "CH16.THM006",
+      "CH06.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH16-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DivisorVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_divisors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.COR006",
+    "title": "A sharp discrepancy floor that tends to one on primorials",
+    "hypotheses": "All equal-weight divisor intervals covering the modulus with coprime base. The limit concerns square-free moduli with increasing prime count.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.03",
+      "ARC.S05.01",
+      "ARC.S08.07",
+      "GEN.P03"
+    ],
+    "uses": [
+      "CH16.LEM006",
+      "CH16.THM006",
+      "CH06.LEM001",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH16-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DivisorVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_divisors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.LEM007",
+    "title": "The least input precision for a legal output",
+    "hypotheses": "Finite input multiset with extra domain restrictions applied, coprime carrier word and integral output modulus q positive.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.02",
+      "GEN.P11",
+      "GEN.P28",
+      "GEN.P29",
+      "PFM.L18",
+      "PFM.L19",
+      "ISO.R10",
+      "ISO.R28",
+      "ISO.R29"
+    ],
+    "uses": [
+      "CH07.LEM001",
+      "CH04.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH16-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BakerVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_baker.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.THM007",
+    "title": "Exact selection under lower and upper phase quotas",
+    "hypotheses": "Integral capacities, consecutive cyclic packets of common positive width, independent parent selection and integer quotas.",
+    "status": "proved",
+    "sources": [
+      "PFM.L18",
+      "PFM.L19",
+      "GEN.P29"
+    ],
+    "uses": [
+      "CH16.LEM007"
+    ],
+    "figures": [
+      "Figures/Original/CH16-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BakerVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_baker.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.PROP007",
+    "title": "One order optimal at every divisor and every prefix",
+    "hypotheses": "One packet available at each start. The minimum uses lower quotas uniform over cells at each divisor.",
+    "status": "proved",
+    "sources": [
+      "GEN.P29",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH16.THM007"
+    ],
+    "figures": [
+      "Figures/Original/CH16-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BakerVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_baker.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.COR007",
+    "title": "Two incomplete legal images at one expenditure",
+    "hypotheses": "Reduced ACV root 1, q a positive power of three above one, two fixed suffixes and the selected parents of (55).",
+    "status": "proved",
+    "sources": [
+      "DIA.L13",
+      "PFM.L18",
+      "PFM.L19",
+      "GEN.P13",
+      "ISO.R34"
+    ],
+    "uses": [
+      "CH07.LEM002",
+      "CH16.LEM007",
+      "CH16.PROP007"
+    ],
+    "figures": [
+      "Figures/Original/CH16-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BakerVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_baker.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.LEM008",
+    "title": "Counting through a sequence of legal prefixes",
+    "hypotheses": "Finite fixed-depth address tree of partial integer affine maps with periodic guards. Full integer recursion permits arbitrary partial maps.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.02",
+      "ARC.S05.05",
+      "GEN.P11"
+    ],
+    "uses": [
+      "CH03.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH16-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RecursiveVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_recursive.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.THM008",
+    "title": "Exact loss under local and global branch limits",
+    "hypotheses": "Equal branching at each level, uncut event totals differing by at most one at each level. Independent upper limits per live parent and per level.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S05.03"
+    ],
+    "uses": [
+      "CH16.LEM008"
+    ],
+    "figures": [
+      "Figures/Original/CH16-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RecursiveVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_recursive.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.PROP008",
+    "title": "A sharp coverage test for pruned mixed radices",
+    "hypotheses": "Prescribed radix schedule with padding, fixed integer root, affine observation on its effective coset, cuts as in (59).",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "GEN.P01",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH16.THM008",
+      "CH03.PROP001",
+      "CH01.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH16-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RecursiveVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_recursive.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH16.COR008",
+    "title": "Two generations suffice at the sharp radix",
+    "hypotheses": "Constant radix, modulus at least two, at least one permitted deletion per parent but fewer than the radix, with no global cap.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH16.PROP008"
+    ],
+    "figures": [
+      "Figures/Original/CH16-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RecursiveVolume.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch16_recursive.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR008",
+    "supersedes": null
   }
 ]

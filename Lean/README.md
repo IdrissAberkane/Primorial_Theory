@@ -339,3 +339,20 @@ The [integer pressure computation](../Certificates/ch11_pressure.py) checks (60)
 | [PhysicalShield](Checked/PhysicalShield.lean) | 15 | Parity records, peak budget, overflow bound and signed comparisons. | [Report](PhysicalShield.md) |
 
 [Session 016](../Sessions/016.md) identifies the separate finite checks. The analytic proofs, optimization over arbitrary spaces, exhaustive induction below $2^{31}$ and interval summations are outside these Lean statements. The [first-hit certificate](../Certificates/ch15_shield.py) uses NumPy when available. It also has a slower standard-library path. Formal coverage remains partial.
+
+## Chapter 16 · 13 December 2026
+
+[The geometry of arithmetic volumes](../Chapters/CH16.md) adds eight units with 119 checked theorems. Each result quotes an excerpt from the indicated unit. The reports give compiler output and file digests.
+
+| Unit | Theorems | Checked components | Record |
+|---|---:|---|---|
+| [AddressCounts](Checked/AddressCounts.lean) | 12 | Fibre bounds, a box histogram, periods, unions and intersection arithmetic. | [Report](AddressCounts.md) |
+| [ConductorCost](Checked/ConductorCost.lean) | 13 | Orders, small Fourier costs, integer balancing and the signed cycle example. | [Report](ConductorCost.md) |
+| [RadixTiling](Checked/RadixTiling.lean) | 13 | Period reduction, unique reconstruction, products and a cost comparison. | [Report](RadixTiling.md) |
+| [DirectionalGaps](Checked/DirectionalGaps.lean) | 17 | Cyclic spacing, coverage thresholds and arithmetic of unit directions. | [Report](DirectionalGaps.md) |
+| [AffineFibres](Checked/AffineFibres.lean) | 15 | Character sums, lifts, integer deficits and an extremal slice. | [Report](AffineFibres.md) |
+| [DivisorVolume](Checked/DivisorVolume.lean) | 15 | Exponent clipping, scaled cancellation, unit counts and total variation. | [Report](DivisorVolume.md) |
+| [BakerVolume](Checked/BakerVolume.lean) | 17 | Legal progressions, phase quotas, cyclic loads and reached pairs. | [Report](BakerVolume.md) |
+| [RecursiveVolume](Checked/RecursiveVolume.lean) | 17 | Legality guards, branch loss, distinct digits and the two-level threshold. | [Report](RecursiveVolume.md) |
+
+The full counting, Fourier, optimization, divisor and recursive arguments are in the written proofs. Formal coverage is partial. [Session 017](../Sessions/017.md) records the separate finite calculations.

@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt16-16-title pt16-16-desc">
+<title id="pt16-16-title">One more digit protects all five phases</title>
+<desc id="pt16-16-desc">Two tables of residues at depth two. In base six all hits of four can be deleted. In base seven two rows each have two hits. At least one hit remains.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 16      ·      FIG. 16.16</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One more digit protects all five phases</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Target 4 modulo 5 from zero. Delete one first digit and one final digit in each remaining row.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="500" y1="152" x2="500" y2="479" stroke="#CCD9DB" stroke-width="1"/>
+<text x="49" y="167" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0.6">BASE 6    /    5 DIGITS RETAINED PER PARENT</text>
+<text x="258" y="197" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Second digit</text>
+<text x="122" y="222" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="170" y="222" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="218" y="222" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="266" y="222" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="314" y="222" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="362" y="222" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<text x="79" y="252" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="101" y="234" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="122" y="253" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="149" y="234" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="170" y="253" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="197" y="234" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="218" y="253" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="245" y="234" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="266" y="253" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="293" y="234" width="42" height="26" rx="4" fill="#FCE5D5"/>
+<text x="314" y="253" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="298" y1="256" x2="330" y2="238" stroke="#A74024" stroke-width="1.5"/>
+<rect x="341" y="234" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="362" y="253" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="79" y="283" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="101" y="265" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="122" y="284" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="149" y="265" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="170" y="284" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="197" y="265" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="218" y="284" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="245" y="265" width="42" height="26" rx="4" fill="#FCE5D5"/>
+<text x="266" y="284" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="250" y1="287" x2="282" y2="269" stroke="#A74024" stroke-width="1.5"/>
+<rect x="293" y="265" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="314" y="284" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="341" y="265" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="362" y="284" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="79" y="314" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="101" y="296" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="122" y="315" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="149" y="296" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="170" y="315" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="197" y="296" width="42" height="26" rx="4" fill="#FCE5D5"/>
+<text x="218" y="315" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="202" y1="318" x2="234" y2="300" stroke="#A74024" stroke-width="1.5"/>
+<rect x="245" y="296" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="266" y="315" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="293" y="296" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="314" y="315" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="341" y="296" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="362" y="315" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="79" y="345" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="101" y="327" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="122" y="346" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="149" y="327" width="42" height="26" rx="4" fill="#FCE5D5"/>
+<text x="170" y="346" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="154" y1="349" x2="186" y2="331" stroke="#A74024" stroke-width="1.5"/>
+<rect x="197" y="327" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="218" y="346" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="245" y="327" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="266" y="346" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="293" y="327" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="314" y="346" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="341" y="327" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="362" y="346" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="79" y="376" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="101" y="358" width="42" height="26" rx="4" fill="#FCE5D5"/>
+<text x="122" y="377" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="106" y1="380" x2="138" y2="362" stroke="#A74024" stroke-width="1.5"/>
+<rect x="149" y="358" width="42" height="26" rx="4" fill="#ECEEEB"/>
+<text x="170" y="377" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="154" y1="380" x2="186" y2="362" stroke="#516779" stroke-width="1.5"/>
+<rect x="197" y="358" width="42" height="26" rx="4" fill="#ECEEEB"/>
+<text x="218" y="377" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="202" y1="380" x2="234" y2="362" stroke="#516779" stroke-width="1.5"/>
+<rect x="245" y="358" width="42" height="26" rx="4" fill="#ECEEEB"/>
+<text x="266" y="377" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="250" y1="380" x2="282" y2="362" stroke="#516779" stroke-width="1.5"/>
+<rect x="293" y="358" width="42" height="26" rx="4" fill="#ECEEEB"/>
+<text x="314" y="377" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="298" y1="380" x2="330" y2="362" stroke="#516779" stroke-width="1.5"/>
+<rect x="341" y="358" width="42" height="26" rx="4" fill="#FCE5D5"/>
+<text x="362" y="377" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="346" y1="380" x2="378" y2="362" stroke="#A74024" stroke-width="1.5"/>
+<text x="79" y="407" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="101" y="389" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="122" y="408" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="149" y="389" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="170" y="408" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="197" y="389" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="218" y="408" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="245" y="389" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="266" y="408" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="293" y="389" width="42" height="26" rx="4" fill="#FCE5D5"/>
+<text x="314" y="408" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="298" y1="411" x2="330" y2="393" stroke="#A74024" stroke-width="1.5"/>
+<rect x="341" y="389" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="362" y="408" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="242" y="476" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">No hit left</text>
+<text x="534" y="167" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0.6">BASE 7    /    6 DIGITS RETAINED PER PARENT</text>
+<text x="743" y="197" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Second digit</text>
+<text x="583" y="222" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="631" y="222" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="679" y="222" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="727" y="222" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="775" y="222" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="823" y="222" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<text x="871" y="222" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<text x="540" y="252" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="562" y="234" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="583" y="253" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="610" y="234" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="631" y="253" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="658" y="234" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="679" y="253" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="706" y="234" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="727" y="253" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="754" y="234" width="42" height="26" rx="4" fill="#FCE5D5"/>
+<text x="775" y="253" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="759" y1="256" x2="791" y2="238" stroke="#A74024" stroke-width="1.5"/>
+<rect x="802" y="234" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="823" y="253" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="850" y="234" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="871" y="253" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="540" y="283" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="562" y="265" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="583" y="284" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="610" y="265" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="631" y="284" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="658" y="265" width="42" height="26" rx="4" fill="#FCE5D5"/>
+<text x="679" y="284" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="663" y1="287" x2="695" y2="269" stroke="#A74024" stroke-width="1.5"/>
+<rect x="706" y="265" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="727" y="284" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="754" y="265" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="775" y="284" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="802" y="265" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="823" y="284" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="850" y="265" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="871" y="284" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="540" y="314" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="562" y="296" width="42" height="26" rx="4" fill="#FCE5D5"/>
+<text x="583" y="315" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="567" y1="318" x2="599" y2="300" stroke="#A74024" stroke-width="1.5"/>
+<rect x="610" y="296" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="631" y="315" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="658" y="296" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="679" y="315" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="706" y="296" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="727" y="315" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="754" y="296" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="775" y="315" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="802" y="296" width="42" height="26" rx="4" fill="#006E66"/>
+<text x="823" y="315" font-size="16" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="850" y="296" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="871" y="315" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="540" y="345" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="562" y="327" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="583" y="346" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="610" y="327" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="631" y="346" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="658" y="327" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="679" y="346" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="706" y="327" width="42" height="26" rx="4" fill="#FCE5D5"/>
+<text x="727" y="346" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="711" y1="349" x2="743" y2="331" stroke="#A74024" stroke-width="1.5"/>
+<rect x="754" y="327" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="775" y="346" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="802" y="327" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="823" y="346" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="850" y="327" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="871" y="346" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="540" y="376" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="562" y="358" width="42" height="26" rx="4" fill="#ECEEEB"/>
+<text x="583" y="377" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="567" y1="380" x2="599" y2="362" stroke="#516779" stroke-width="1.5"/>
+<rect x="610" y="358" width="42" height="26" rx="4" fill="#FCE5D5"/>
+<text x="631" y="377" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="615" y1="380" x2="647" y2="362" stroke="#A74024" stroke-width="1.5"/>
+<rect x="658" y="358" width="42" height="26" rx="4" fill="#ECEEEB"/>
+<text x="679" y="377" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="663" y1="380" x2="695" y2="362" stroke="#516779" stroke-width="1.5"/>
+<rect x="706" y="358" width="42" height="26" rx="4" fill="#ECEEEB"/>
+<text x="727" y="377" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="711" y1="380" x2="743" y2="362" stroke="#516779" stroke-width="1.5"/>
+<rect x="754" y="358" width="42" height="26" rx="4" fill="#ECEEEB"/>
+<text x="775" y="377" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="759" y1="380" x2="791" y2="362" stroke="#516779" stroke-width="1.5"/>
+<rect x="802" y="358" width="42" height="26" rx="4" fill="#ECEEEB"/>
+<text x="823" y="377" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="807" y1="380" x2="839" y2="362" stroke="#516779" stroke-width="1.5"/>
+<rect x="850" y="358" width="42" height="26" rx="4" fill="#FCE5D5"/>
+<text x="871" y="377" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="855" y1="380" x2="887" y2="362" stroke="#A74024" stroke-width="1.5"/>
+<text x="540" y="407" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="562" y="389" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="583" y="408" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="610" y="389" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="631" y="408" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="658" y="389" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="679" y="408" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="706" y="389" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="727" y="408" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="754" y="389" width="42" height="26" rx="4" fill="#FCE5D5"/>
+<text x="775" y="408" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="759" y1="411" x2="791" y2="393" stroke="#A74024" stroke-width="1.5"/>
+<rect x="802" y="389" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="823" y="408" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="850" y="389" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="871" y="408" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="540" y="438" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="562" y="420" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="583" y="439" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="610" y="420" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="631" y="439" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="658" y="420" width="42" height="26" rx="4" fill="#FCE5D5"/>
+<text x="679" y="439" font-size="16" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="663" y1="442" x2="695" y2="424" stroke="#A74024" stroke-width="1.5"/>
+<rect x="706" y="420" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="727" y="439" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="754" y="420" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="775" y="439" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="802" y="420" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="823" y="439" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="850" y="420" width="42" height="26" rx="4" fill="#E1ECFB"/>
+<text x="871" y="439" font-size="16" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="727" y="476" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">One hit must survive</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Rows give the first digit. A slash marks a deleted leaf. In base seven, rows 2 and 4 each start with two hits.</text>
+</g>
+</svg>

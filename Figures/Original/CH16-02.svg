@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt16-2-title pt16-2-desc">
+<title id="pt16-2-title">One step opens a hole</title>
+<desc id="pt16-2-desc">Each half shows the four teal observations of the first interval and four blue observations of the second, by residue modulo five. The second choice leaves four empty.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 16      ·      FIG. 16.2</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One step opens a hole</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Hold the first interval at 0 through 3. Move the second interval from 9 through 12 to 10 through 13.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="500" y1="156" x2="500" y2="473" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="176" font-size="20" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Second start   9</text>
+<text x="85" y="407" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="51" y="311" width="68" height="61" rx="5" fill="#006E66"/>
+<text x="85" y="349" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="51" y="244" width="68" height="61" rx="5" fill="#215EA6"/>
+<text x="85" y="282" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<text x="169" y="407" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="135" y="311" width="68" height="61" rx="5" fill="#006E66"/>
+<text x="169" y="349" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="135" y="244" width="68" height="61" rx="5" fill="#215EA6"/>
+<text x="169" y="282" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">11</text>
+<text x="253" y="407" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="219" y="311" width="68" height="61" rx="5" fill="#006E66"/>
+<text x="253" y="349" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="219" y="244" width="68" height="61" rx="5" fill="#215EA6"/>
+<text x="253" y="282" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">12</text>
+<text x="337" y="407" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="303" y="311" width="68" height="61" rx="5" fill="#006E66"/>
+<text x="337" y="349" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="421" y="407" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="387" y="311" width="68" height="61" rx="5" fill="#215EA6"/>
+<text x="421" y="349" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">9</text>
+<line x1="40" y1="380" x2="464" y2="380" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="457" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Counts   2   2   2   1   1       TV = 3/20</text>
+<text x="530" y="176" font-size="20" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Second start   10</text>
+<text x="575" y="407" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="541" y="311" width="68" height="61" rx="5" fill="#006E66"/>
+<text x="575" y="349" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="541" y="244" width="68" height="61" rx="5" fill="#215EA6"/>
+<text x="575" y="282" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<text x="659" y="407" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="625" y="311" width="68" height="61" rx="5" fill="#006E66"/>
+<text x="659" y="349" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="625" y="244" width="68" height="61" rx="5" fill="#215EA6"/>
+<text x="659" y="282" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">11</text>
+<text x="743" y="407" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="709" y="311" width="68" height="61" rx="5" fill="#006E66"/>
+<text x="743" y="349" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="709" y="244" width="68" height="61" rx="5" fill="#215EA6"/>
+<text x="743" y="282" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">12</text>
+<text x="827" y="407" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="793" y="311" width="68" height="61" rx="5" fill="#006E66"/>
+<text x="827" y="349" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="793" y="244" width="68" height="61" rx="5" fill="#215EA6"/>
+<text x="827" y="282" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">13</text>
+<text x="911" y="407" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="877" y="311" width="68" height="61" rx="5" fill="#FCE5D5"/>
+<text x="911" y="349" font-size="16" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">0 hits</text>
+<line x1="530" y1="380" x2="954" y2="380" stroke="#CCD9DB" stroke-width="1"/>
+<text x="530" y="457" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Counts   2   2   2   2   0       TV = 1/5</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Equal weights, eight integers each. Starting at 9 attains the best possible split among five cells.</text>
+</g>
+</svg>

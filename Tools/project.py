@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',30),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32),('CH15',32)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',30),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32),('CH15',32),('CH16',32)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -268,7 +268,15 @@ def main():
                        'Tools/ch15_safety.py','Tools/ch15_inverse.py',
                        'Tools/ch15_forward.py','Tools/ch15_spectrum.py',
                        'Tools/ch15_binary.py','Tools/ch15_packets.py',
-                       'Tools/ch15_renewal.py','Tools/ch15_shield.py'):
+                       'Tools/ch15_renewal.py','Tools/ch15_shield.py',
+                       'Certificates/ch16_counts.py','Certificates/ch16_energy.py',
+                       'Certificates/ch16_tiling.py','Certificates/ch16_gaps.py',
+                       'Certificates/ch16_slices.py','Certificates/ch16_divisors.py',
+                       'Certificates/ch16_baker.py','Certificates/ch16_recursive.py',
+                       'Tools/ch16_counts.py','Tools/ch16_energy.py',
+                       'Tools/ch16_tiling.py','Tools/ch16_gaps.py',
+                       'Tools/ch16_slices.py','Tools/ch16_divisors.py',
+                       'Tools/ch16_baker.py','Tools/ch16_recursive.py'):
             subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
 if __name__=='__main__':
     main()

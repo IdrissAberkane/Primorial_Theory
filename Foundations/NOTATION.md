@@ -48,6 +48,17 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 
 **Arithmodynamics** studies these entropies, constrained transformations and expenditure. A permutation, a coordinate average and a refinement of an observation are three different operations. Specify the measure before and after each operation. In particular, entropy and normalized Haarness have different denominators under refinement. See [GEN#P06][], [ARC#s03][], [ARC#s09][] and [ARC#s10][].
 
+### Arithmetic volumes in [Chapter 16](../Chapters/CH16.md)
+
+| Notation | Convention |
+|---|---|
+| $\Omega,f,m_x,M,S$ in §A | Labelled addresses, integer map, fibre counts, total number of addresses and number of distinct integers. $n_r$ retains labels and $d_r$ retains one vote per integer. |
+| $g,m,u_i,F,c$ in §§B–C | After deleting length-one digits use the gcd of the active steps and $Q$, the effective modulus $Q/g$, the divided steps and the unnormalized positive transform. The conductor $c$ is the order of the character. |
+| $q_j,r_j,p_*$ | Successive moduli, their ratios and the least period of the full multiplicity table. The order of the chosen reductions can vary. |
+| $M,m_s,x_i,G_{s,k}$ in §D | Period of the last direction, number of starts in coset $s$, ordered lifts with repetitions and largest distance to the $k$th subsequent start. |
+| $\Delta_Q(A),\mathcal U_R$ | In §E the gcd uses the full row minors after adjoining $QI$. In §F the script letter denotes the unit group. $U_Q$ elsewhere denotes the uniform probability. |
+| $M,D$ in §G and $P_i,R_i$ in §H | Numerator multiplier and denominator of a legal affine word. In a pruned tree count live prefixes and deletions at level $i$ separately. |
+
 ### Protection and physical mass in [Chapter 15](../Chapters/CH15.md)
 
 | Notation | Convention |

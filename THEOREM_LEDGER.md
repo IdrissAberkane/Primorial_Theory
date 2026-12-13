@@ -384,6 +384,38 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH15.COR008](Chapters/CH15.md) | Permanent protection below 0.86 percentage points | proved | CH15.COR001, CH15.PROP008, CH14.LEM007, CH03.THM002 | partial |
 | [CH04.PROP007](Chapters/CH04.md) | Recovering a nested Pascal tope from one phase | proved | CH01.LEM005, CH04.PROP001, CH04.PROP004 | partial |
 | [CH04.COR005](Chapters/CH04.md) | The unique matching pair of embedded phases | proved | CH04.PROP007, CH01.LEM005, CH04.PROP004 | partial |
+| [CH16.LEM001](Chapters/CH16.md) | The cost of forgetting addresses | proved | CH02.PROP001 | partial |
+| [CH16.THM001](Chapters/CH16.md) | The complete occupancy table from bounded differences | proved | CH16.LEM001, CH01.PROP002 | partial |
+| [CH16.PROP001](Chapters/CH16.md) | A finite family of progressions as complete turns and residual arcs | proved | CH16.LEM001, CH01.PROP001 | partial |
+| [CH16.COR001](Chapters/CH16.md) | Counting a union once at the integer level | proved | CH16.PROP001, CH01.LEM001 | partial |
+| [CH16.LEM002](Chapters/CH16.md) | The effective quotient and the surviving conductors | proved | CH01.PROP002, CH01.COR001, CH01.LEM003, CH16.THM001 | partial |
+| [CH16.THM002](Chapters/CH16.md) | An exact product and a lower bound for each surviving frequency class | proved | CH16.LEM002, CH01.LEM003 | partial |
+| [CH16.PROP002](Chapters/CH16.md) | How much energy can certify repeated coverage? | proved | CH16.THM001, CH16.THM002, CH01.THM002 | partial |
+| [CH16.COR002](Chapters/CH16.md) | A signed permutation gives one exceptional cell | proved | CH16.LEM002, CH16.THM002, CH16.PROP001 | partial |
+| [CH16.LEM003](Chapters/CH16.md) | Removing a complete direction | proved | CH16.LEM002, CH16.PROP001 | partial |
+| [CH16.THM003](Chapters/CH16.md) | The multidimensional arithmetic volume theorem | proved | CH16.LEM002, CH16.LEM003, CH16.THM001 | partial |
+| [CH16.PROP003](Chapters/CH16.md) | The least period is independent of every reduction choice | proved | CH16.THM003, CH16.LEM002, CH16.LEM003 | partial |
+| [CH16.COR003](Chapters/CH16.md) | Minimum cost for exact balance with prescribed directions | proved | CH16.THM003, CH16.LEM003 | partial |
+| [CH16.LEM004](Chapters/CH16.md) | The holes left between consecutive starts | proved | CH01.PROP001, CH01.PROP002 | partial |
+| [CH16.THM004](Chapters/CH16.md) | All multiplicities from the ordered gaps | proved | CH16.LEM004 | partial |
+| [CH16.PROP004](Chapters/CH16.md) | Which starts attain every optimal length? | proved | CH16.LEM004, CH16.THM004 | partial |
+| [CH16.COR004](Chapters/CH16.md) | The unique obstruction one phase short of guaranteed coverage | proved | CH16.LEM004 | partial |
+| [CH16.LEM005](Chapters/CH16.md) | A product before conditioning and a sum after it | proved | CH01.LEM003, CH01.PROP002 | partial |
+| [CH16.THM005](Chapters/CH16.md) | The step of a constrained projection | proved | CH16.LEM005, CH01.LEM001 | partial |
+| [CH16.PROP005](Chapters/CH16.md) | Energy charged only to accessible cells | proved | CH16.LEM005, CH16.THM005, CH01.LEM003 | partial |
+| [CH16.COR005](Chapters/CH16.md) | A sharp integer threshold for covering every slice | proved | CH16.PROP005, CH01.PROP001, CH16.PROP002 | partial |
+| [CH16.LEM006](Chapters/CH16.md) | An exact histogram on each gcd stratum | proved | CH01.LEM001, CH02.LEM001, CH06.LEM001 | partial |
+| [CH16.THM006](Chapters/CH16.md) | The least multiplicity is already visible on the units | proved | CH16.LEM006, CH01.LEM001 | partial |
+| [CH16.PROP006](Chapters/CH16.md) | A size bound for divisor covers and its equality test | proved | CH16.LEM006, CH16.THM006, CH06.LEM001 | partial |
+| [CH16.COR006](Chapters/CH16.md) | A sharp discrepancy floor that tends to one on primorials | proved | CH16.LEM006, CH16.THM006, CH06.LEM001, CH01.LEM001 | partial |
+| [CH16.LEM007](Chapters/CH16.md) | The least input precision for a legal output | proved | CH07.LEM001, CH04.THM003 | partial |
+| [CH16.THM007](Chapters/CH16.md) | Exact selection under lower and upper phase quotas | proved | CH16.LEM007 | partial |
+| [CH16.PROP007](Chapters/CH16.md) | One order optimal at every divisor and every prefix | proved | CH16.THM007 | partial |
+| [CH16.COR007](Chapters/CH16.md) | Two incomplete legal images at one expenditure | proved | CH07.LEM002, CH16.LEM007, CH16.PROP007 | partial |
+| [CH16.LEM008](Chapters/CH16.md) | Counting through a sequence of legal prefixes | proved | CH03.LEM001 | partial |
+| [CH16.THM008](Chapters/CH16.md) | Exact loss under local and global branch limits | proved | CH16.LEM008 | partial |
+| [CH16.PROP008](Chapters/CH16.md) | A sharp coverage test for pruned mixed radices | proved | CH16.THM008, CH03.PROP001, CH01.PROP001 | partial |
+| [CH16.COR008](Chapters/CH16.md) | Two generations suffice at the sharp radix | proved | CH16.PROP008 | partial |
 
 ## Approved objectives
 
@@ -406,7 +438,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH13](Chapters/CH13.md) | discrete arithmetic conservation theorem | CH01, CH02, CH04, CH07, CH10 | 32 |
 | [CH14](Chapters/CH14.md) | arithmetic Gauss–Green theorem | CH05, CH13 | 32 |
 | [CH15](Chapters/CH15.md) | protected arithmetic mixing theorem | CH07, CH09, CH10, CH13 | 32 |
-| [CH16](Chapters/CH16.md) | multidimensional arithmetic volume theorem | CH01, CH02, CH04, CH06, CH07 | 0 |
+| [CH16](Chapters/CH16.md) | multidimensional arithmetic volume theorem | CH01, CH02, CH04, CH06, CH07 | 32 |
 | [CH17](Chapters/CH17.md) | compounded boundary-energy theorem | CH01, CH04, CH13, CH14, CH16 | 0 |
 | [CH18](Chapters/CH18.md) | bidirectional arithmetic volume rigidity theorem | CH05, CH14, CH16, CH17 | 0 |
 | [CH19](Chapters/CH19.md) | grand cooperation theorem of Primorial Theory | CH06, CH07, CH08, CH09, CH12, CH13, CH14, CH15, CH16, CH17, CH18 | 0 |

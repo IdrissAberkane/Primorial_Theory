@@ -344,3 +344,26 @@ The [chapter](../Chapters/CH15.md) uses sixteen plates drawn with a [shared SVG 
 | [15.14](Original/CH15-14.svg) | [Renewal](../Tools/ch15_renewal.py) | Ten renewals bring the bound below one |
 | [15.15](Original/CH15-15.svg) | [Shield](../Tools/ch15_shield.py) | The strongest barrier occurs at step 22 |
 | [15.16](Original/CH15-16.svg) | [Shield](../Tools/ch15_shield.py) | All six colour bounds clear the threshold |
+
+## Chapter 16 · 13 December 2026
+
+The [sixteen figures](../Chapters/CH16.md) share a [layout and geometry check](../Tools/ch16_plate.py). Each listed generator compares two SVGs with their computed values. Use the optional flag `--write` to regenerate them.
+
+| Plate | Generator | Subject |
+|---|---|---|
+| [16.1](Original/CH16-01.svg) | [Part A](../Tools/ch16_counts.py) | Nine addresses, seven integers, five residues |
+| [16.2](Original/CH16-02.svg) | [Part A](../Tools/ch16_counts.py) | One step opens a hole |
+| [16.3](Original/CH16-03.svg) | [Part B](../Tools/ch16_energy.py) | Which frequencies survive? |
+| [16.4](Original/CH16-04.svg) | [Part B](../Tools/ch16_energy.py) | One vote decides the shape of the histogram |
+| [16.5](Original/CH16-05.svg) | [Part C](../Tools/ch16_tiling.py) | Two incomplete directions tile a clock of twelve |
+| [16.6](Original/CH16-06.svg) | [Part C](../Tools/ch16_tiling.py) | The shortest repeat and the cheapest cover |
+| [16.7](Original/CH16-07.svg) | [Part D](../Tools/ch16_gaps.py) | How many visits can a phase afford to lose? |
+| [16.8](Original/CH16-08.svg) | [Part D](../Tools/ch16_gaps.py) | One missing phase, full coverage, triple coverage |
+| [16.9](Original/CH16-09.svg) | [Part E](../Tools/ch16_slices.py) | Uniform margins, restricted slices |
+| [16.10](Original/CH16-10.svg) | [Part E](../Tools/ch16_slices.py) | The exact cost of a missing cell |
+| [16.11](Original/CH16-11.svg) | [Part F](../Tools/ch16_divisors.py) | Three binary choices cover all eight units |
+| [16.12](Original/CH16-12.svg) | [Part F](../Tools/ch16_divisors.py) | Every cell is hit, yet the best TV tends to one |
+| [16.13](Original/CH16-13.svg) | [Part G](../Tools/ch16_baker.py) | Six parents are forced by six exposed cells |
+| [16.14](Original/CH16-14.svg) | [Part G](../Tools/ch16_baker.py) | One ordering balances every ternary quotient |
+| [16.15](Original/CH16-15.svg) | [Part H](../Tools/ch16_recursive.py) | How many hits can a prefix deletion erase? |
+| [16.16](Original/CH16-16.svg) | [Part H](../Tools/ch16_recursive.py) | One more digit protects all five phases |
