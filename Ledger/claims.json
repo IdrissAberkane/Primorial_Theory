@@ -9999,5 +9999,58 @@
     ],
     "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR008",
     "supersedes": null
+  },
+  {
+    "id": "CH09.THM013",
+    "title": "Pascal and Muhammad as confocal parabolas",
+    "hypotheses": "Actual X and V counts in the reduced tree. Use nonnegative real counts for the conic surface, projected Euclidean metric, positive level.",
+    "status": "proved",
+    "sources": [
+      "PFM.L01",
+      "PFM.L02"
+    ],
+    "uses": [
+      "CH08.THM001",
+      "CH09.THM012"
+    ],
+    "figures": [
+      "Figures/Original/CH09-17.svg"
+    ],
+    "lean": [
+      "Lean/Checked/BudgetConics.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_conics.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015.1 · 13 December 2026 · CH09.THM013",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.COR004",
+    "title": "A fully occupied half of the budget grid",
+    "hypotheses": "Reduced root 1, exact V count at least X count, terminal Vs allowed. Count endpoints once.",
+    "status": "proved",
+    "sources": [
+      "PFM.L02",
+      "PFM.L03"
+    ],
+    "uses": [
+      "CH09.THM013",
+      "CH09.LEM001",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH09-18.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Mountain.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_conics.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 015.1 · 13 December 2026 · CH09.COR004",
+    "supersedes": null
   }
 ]

@@ -649,3 +649,12 @@ The proofs use finite arithmetic and character orthogonality, elementary trigono
 **Probability and legality.** The Gaussian criterion concerns fixed intervals translated through a full common period. Clipping a moving relative row changes that distribution. All affine packet arguments specify legality before transporting the boundary. The disjoint rails at 17 and 35 use the excluded V image class 5 modulo 8. The physical change of launch weights in (55) has a separate perturbation estimate. Equation (60) gives an equivalent sublinear-current condition for full reach. Its universal validity is open. The unconditional estimate (64) concerns recent parents of reached A endpoints at each fixed ternary resolution.
 
 **Verification.** Eight [Lean units](Lean/README.md) add 137 theorems with partial coverage. General arguments for real flows, duality and integrality, Fourier and probability estimates, limiting statements and transfers to all resolutions rely on the written proofs. [Session 015](Sessions/015.md) specifies the verification scope and current proof obligations.
+
+## 13 December 2026 · Session 015.1 · Conics of the two budgets
+
+**Review by Codex.** Follow-up to [Chapter 9](Chapters/CH09.md). The [Lean record](Lean/BudgetConics.md) uses Lean 4.36.0 and Std. The [certificate](Certificates/ch09_conics.py) compares independent enumerations through nine Vs. The two claims preserve the previous hull and census conventions.
+
+| ID | Hypotheses reviewed | Conclusion and limits |
+|---|---|---|
+| CH09.THM013 | Actual pair before contraction. Nonnegative real extension, positive levels and reflection for display only. | Recover both counts from the cone. Positive ceilings select the indicated sides by sign control. The common focus and right angle use planar distances. Lean checks the algebra. No assertion that the full tree or its hull is a quadric. |
+| CH09.COR004 | Reduced root 1. Exact counts including all terminal Vs. | The first X is A in the construction. At most two waits per prescribed letter and one per other letter fit. Distinct choices give distinct endpoints. The check of finite examples supplements the general proof. |

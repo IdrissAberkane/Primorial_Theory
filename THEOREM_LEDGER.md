@@ -348,6 +348,8 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH14.THM008](Chapters/CH14.md) | The missing population as an oriented boundary current | proved | CH03.THM002, CH13.PROP007 | partial |
 | [CH14.PROP008](Chapters/CH14.md) | A sharp inverse law for recent high excursions | proved | CH03.THM002, CH12.PROP004 | partial |
 | [CH14.COR008](Chapters/CH14.md) | A recent height ceiling preserving almost every reached A in each phase | proved | CH14.PROP008, CH11.PROP008, CH11.THM008 | partial |
+| [CH09.THM013](Chapters/CH09.md) | Pascal and Muhammad as confocal parabolas | proved | CH08.THM001, CH09.THM012 | partial |
+| [CH09.COR004](Chapters/CH09.md) | A fully occupied half of the budget grid | proved | CH09.THM013, CH09.LEM001, CH07.COR001 | partial |
 
 ## Approved objectives
 
@@ -363,7 +365,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 19 |
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 29 |
-| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 28 |
+| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 30 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 35 |
 | [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 32 |

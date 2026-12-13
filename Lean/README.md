@@ -213,6 +213,8 @@ The [session record](../Sessions/007.md) lists complementary calculations. The i
 
 [Session 014.1](../Sessions/014.1.md) adds [MuhammadGeometry](MuhammadGeometry.md), eleven theorems on the launches for the new coordinate and the integer sites of the first three positive budgets. The affine dimension and real hull proofs have partial formal coverage.
 
+[Session 015.1](../Sessions/015.1.md) adds [BudgetConics](BudgetConics.md). Eleven checks cover the cone, weighted planes and orthogonality. The companion count uses the earlier Mountain unit. Both results have partial formal coverage.
+
 ## Chapter 10 · 12 December 2026
 
 [Chapter 10](../Chapters/CH10.md) adds eight units and 121 checked theorems. All 31 verbatim excerpts have partial formal scope. Each report gives its file digest and compiler output.

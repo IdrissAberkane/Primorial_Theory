@@ -189,6 +189,8 @@ The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourie
 | [9.14](Original/CH09-14.svg) | [Vertical cuts](../Tools/ch09_cuts.py) | The least V budgets covering all targets when eight X actions are available. |
 | [9.15](Original/CH09-15.svg) | [Geometry](../Tools/ch09_geometry.py) | The two-V ceiling has nine endpoints in six horizontal run coordinates. |
 | [9.16](Original/CH09-16.svg) | [Geometry](../Tools/ch09_geometry.py) | The triangular prism contains eighteen legal sites and six forbidden ones. |
+| [9.17](Original/CH09-17.svg) | [Conics](../Tools/ch09_conics.py) | The two parabolas meet orthogonally at the cell of VAVC. |
+| [9.18](Original/CH09-18.svg) | [Conics](../Tools/ch09_conics.py) | Occupied and empty intersections through five of each action. |
 
 ## Chapter 10 · The first and second principles
 

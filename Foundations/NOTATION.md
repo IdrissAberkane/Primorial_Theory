@@ -249,6 +249,7 @@ Endpoint colours in **A, B, C** order are blue, red, green. Their $x$ residues a
 | Pascal–Muhammad | Iso-$X$ and iso-$V$ sections. Specify equality or ceiling for each budget. The PFM polynomial uses exactly $k$ letters $X$, at most $v$ letters $V$, ending in $X$ for $k>0$. | [PFM#L01][], [ISO#r17][] |
 | Fibonacci–Muhammad | A lower bound for constructed births by phase at fixed $V$ budget. | [PFM#L04][] |
 | Muhammad polytope in CH09 | $\mathcal M_v$ contains every reduced endpoint through $v$ Vs. A site $h\in S_v$ records the lengths of X runs after successive Vs, padded on the right with zeros. Keep the actual V count $t$ for each endpoint. $Q_v$ denotes the hull. | [Chapter 9](../Chapters/CH09.md), (54)–(61) |
+| Budget conics in CH09 | $T=k+v$ is total word length, $D=k-v$, $Y=2\sqrt{kv}$. Use actual counts including terminal Vs. The reflected half is visual only. $s$ in (64) is a signed plane parameter. | [Chapter 9](../Chapters/CH09.md), (62)–(66) |
 | Double Hypercube | An outer $A/C$ decision cube with an inner exchange cube at fixed vertical cost. State the actual selected packet. | [DIA#l44][]–[DIA#l45][] |
 | $\mathrm{VX}(m)$ | Count maximal pure runs $A^j$ or $C^j$. A switch or positive $V$ wait starts a new run. Include the initial ray and terminal tails of earlier layers only. | [VX#iteration][], [VX#discrepancy][] |
 

@@ -77,7 +77,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',28),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32)):
+    for ch,minimum in (('CH01',5),('CH02',6),('CH03',15),('CH04',22),('CH05',16),('CH06',20),('CH07',19),('CH08',29),('CH09',30),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -211,6 +211,7 @@ def main():
                        'Certificates/ch09_access.py','Certificates/ch09_costs.py',
                        'Certificates/ch09_cuts.py','Certificates/ch09_extremum.py',
                        'Certificates/ch09_geometry.py','Tools/ch09_geometry.py',
+                       'Certificates/ch09_conics.py','Tools/ch09_conics.py',
                        'Certificates/ch09_lift.py','Certificates/ch09_mountain.py',
                        'Certificates/ch09_potential.py','Certificates/ch09_radius.py',
                        'Certificates/ch09_rank.py','Tools/ch09_costs.py',

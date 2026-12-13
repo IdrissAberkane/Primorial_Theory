@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 015.1 · 13 December 2026 · Pascal and Muhammad conic sections**
+
+[Session 015.1](Sessions/015.1.md) adds CH09.THM013 and CH09.COR004 to [Chapter 9](Chapters/CH09.md) at local tag `session-015.1`. Equations (62)–(65) put the two exact budgets on orthogonal confocal parabolas, with the length of the word as radius. Equation (66) guarantees occupancy at every pair with at least as many Vs as Xs. The conics describe the joint counts, with legal paths retained at the intersections.
+
 **Checkpoint 015 · 13 December 2026 · Arithmetic Gauss–Green theorem**
 
 [Session 015](Sessions/015.md) adds [CH14](Chapters/CH14.md) at local tag `chapter-14` in Book V. The 32 results have 80 direct dependencies, sixteen coloured figures and eight Lean units. All previous chapters and follow-ups are preserved.
@@ -46,9 +50,9 @@
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
 | [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md) and [CH14](Chapters/CH14.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 340 manuscript results. Session 015 adds 32 results. |
-| [Proof audit](PROOF_AUDIT.md) | 340 written proofs with partial formal coverage, including two worked examples. The first 308 entries retain their prior scope. |
-| [Verification](Lean/README.md) | 2,260 checked theorems in 125 units, 103 certificates and 198 reproducible chapter figures. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 342 manuscript results. Session 015.1 adds two results. |
+| [Proof audit](PROOF_AUDIT.md) | 342 written proofs with partial formal coverage, including two worked examples. The first 340 entries retain their prior scope. |
+| [Verification](Lean/README.md) | 2,271 checked theorems in 126 units, 104 certificates and 200 reproducible chapter figures. |
 
 **Chapter 14 scope.** The weighted Gauss–Green identity (3) includes the inside boundary of every hole. The minimum mean squared edge energy on a full period is $B+r/12+o(r)$ in (8) for $r$ distinct odd primes. Equations (11)–(16) treat relative regions and the atom at angle zero. Equations (19) and (21) give optimal joint consequences of run bounds, with (24) showing an unbounded advantage over choosing one direction everywhere. The interval fluctuation law (27) gives a Gaussian limit precisely when the largest variance share vanishes, under uniform translation through the complete common period.
 
