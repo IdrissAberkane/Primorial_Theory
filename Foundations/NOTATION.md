@@ -452,6 +452,10 @@ Endpoint colours in **A, B, C** order are blue, red, green. Their $x$ residues a
 | $D,K,Q,\sigma_i$ in (100)–(102) | Radix for the signed expansion, two factors of the wheel and the orientation of letter $i$. A is negative and C positive. |
 | $d,E_i,T$ in (103)–(113) | Number of horizontal actions, cumulative binary exponent before horizontal position $i$ (numbered from zero) and common exact number of Vs. $E_d$ includes the last horizontal action. |
 | $n,L,\lambda_r,s_r$ in (103)–(113) | The constructed wheel has $nL$ trits. Group $r$ sets the digits from $\lambda_r$ through $\lambda_{r+1}-1$ by a single integer $s_r$. |
+| $R_v,M_v(q)$ in (114)–(119) | Endpoints at most $v$ Vs, and the least final odd ceiling permitting one representative of every phase modulo $q$. Earlier peaks are unrestricted. |
+| $\tau(x),n$ in (119) | Least V expenditure from 1, with infinity allowed, and the index of the representative, starting at zero. |
+| $c_{k,j}, H(v)$ in (120)–(124) | Birth count at exact X and V charges clipped at two, and greatest total X depth guaranteed from every odd start above 1 with a V ceiling. |
+| $K,r,\ell$ in (125)–(126) | Total X depth, final trit count and length of a prescribed uninterrupted terminal horizontal string. |
 
 ### Relative dimensions and cost conventions in Chapter 3
 

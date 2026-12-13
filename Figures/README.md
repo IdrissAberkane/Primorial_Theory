@@ -203,6 +203,11 @@ The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourie
 | [9.28](Original/CH09-28.svg) | [Iterated folds](../Tools/ch09_roll.py) | Phase coverage under increasing X and V ceilings. |
 | [9.29](Original/CH09-29.svg) | [Iterated folds](../Tools/ch09_roll.py) | Repeated reversal in a signed base-four count. |
 | [9.30](Original/CH09-30.svg) | [Iterated folds](../Tools/ch09_roll.py) | Three groups fill fifteen trits at a fixed V count. |
+| [9.31](Original/CH09-31.svg) | [Horizontal flights](../Tools/ch09_flight.py) | Three early representatives force one branch through 121. |
+| [9.32](Original/CH09-32.svg) | [Horizontal flights](../Tools/ch09_flight.py) | How the layer index travels from a ternary class to a binary class. |
+| [9.33](Original/CH09-33.svg) | [Horizontal flights](../Tools/ch09_flight.py) | Multiplicity at a prescribed depth through 31 and 27. |
+| [9.34](Original/CH09-34.svg) | [Horizontal flights](../Tools/ch09_flight.py) | All output phases remain after a prescribed ending. |
+| [9.35](Original/CH09-35.svg) | [Horizontal flights](../Tools/ch09_flight.py) | The short tail, the long family and the worst starting point. |
 
 ## Chapter 10 · The first and second principles
 

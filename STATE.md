@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 025.3 · 13 December 2026 · [V headroom and time of flight](Sessions/025.3.md)**
+
+[Chapter 9](Chapters/CH09.md) adds five results in (114)–(129). A wheel of 81 phases below 647 forces 31. Eight Vs are optimal. At every exact V count $v\ge8$ exponentially many arrivals through 27 have X depth $3v+16$. At sufficiently large exact budgets, complete phase periods of any polynomial size coexist with prescribed long flights. The count of short flights is exponentially smaller at equal weights. The previous [de Finetti addition](Sessions/025.2.md), book sequence and two conjectures are preserved.
+
 **Checkpoint 025.2 · 13 December 2026 · [The de Finetti Angle](Sessions/025.2.md)**
 
 [Chapter 23, Part I](Chapters/CH23.md#de-finetti-angle) adds ten results, equations (65)–(84) and Figures 23.17–23.23. The CCT confines posterior arc prices after any feasible history. In the fixed Legendre window an anonymous binary history with replacement approaches fair signs for $k=o(K)$, uniformly in the near-balanced colouring of each odd prime. Equation (81) gives the limiting TV at order $K$ under (79). The usual unflipped cut satisfies the upper bound. The normal limit is proved for almost every fixed orientation for each chosen family of tick sets. Equation (83) identifies the total mean squared change in prediction over all time. Equation (84) bounds the price of ever leaving a fixed neighbourhood of Haar. The approved sequence and the two open entries are unchanged.
@@ -150,9 +154,9 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
 | [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md), [CH15](Chapters/CH15.md), [CH16](Chapters/CH16.md), [CH17](Chapters/CH17.md), [CH18](Chapters/CH18.md), [CH19](Chapters/CH19.md), [CH20](Chapters/CH20.md), [CH21](Chapters/CH21.md), [CH22](Chapters/CH22.md), [CH23](Chapters/CH23.md) and [CH24](Chapters/CH24.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results, 688 proved manuscript results and two open conjectures. |
-| [Proof audit](PROOF_AUDIT.md) | 690 entries with partial formal coverage. All 686 previous records retain their prior scope. |
-| [Verification](Lean/README.md) | 3,629 theorem declarations in 215 checked units, 193 Python certificates, one C census and 382 reproducible chapter figures. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results, 703 proved manuscript results and two open conjectures. |
+| [Proof audit](PROOF_AUDIT.md) | 705 entries with partial formal coverage. All 700 previous records retain their prior scope. |
+| [Verification](Lean/README.md) | 3,721 theorem declarations in 222 checked units, 199 Python certificates, one standalone C census and 394 reproducible chapter figures. |
 
 **Chapter 24 scope.** The inverse problem for observations of order $t$ has the sharp support threshold $2^{t+1}$ in (1)–(4) and the unrestricted span threshold (7). Prime incidences become a law of distinct integers after the cofactor sieve in (12). The boundary cap in C precedes any adaptive deletion. Equations (27)–(32) count actual addresses at fixed horizontal pattern, and (33)–(40) concern a family of mixed-radix systems. At the V ceiling in (43), the two-X alternative in (45) uses the [Chapter 9 fold](Sessions/024.2.md) to give complete mixed-phase packets for $3^{m+r}=o(H^{4/3})$ while numerical density tends to zero.
 

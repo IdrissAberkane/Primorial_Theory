@@ -708,6 +708,11 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH23.THM011](Chapters/CH23.md) | Fixing the clocks once for every Legendre window | proved | CH23.LEM010, CH05.PROP001, CH01.LEM001 | partial |
 | [CH23.COR010](Chapters/CH23.md) | The exact transition from fair prediction to detection | proved | CH23.LEM009, CH23.LEM010, CH23.THM011 | partial |
 | [CH23.COR011](Chapters/CH23.md) | A conservation law for changes of prediction | proved | CH23.LEM009, CH23.THM010, CH23.LEM010 | partial |
+| [CH09.THM021](Chapters/CH09.md) | A bounded phase forces the exact Mersenne target | proved | CH03.THM002, CH03.LEM003, CH03.PROP003, CH09.LEM005, CH09.PROP004 | partial |
+| [CH09.THM022](Chapters/CH09.md) | What a complete V period embeds | proved | CH03.LEM001, CH03.THM002, CH04.PROP001, CH07.THM001, CH08.LEM002, CH09.THM020, CH09.THM021 | partial |
+| [CH09.THM023](Chapters/CH09.md) | Exponentially many long flights at exact V expenditure | proved | CH03.THM002, CH03.PROP002, CH08.THM002, CH08.LEM002, CH08.THM003, CH08.PROP002, CH09.THM021 | partial |
+| [CH09.COR007](Chapters/CH09.md) | Complete phase periods inside long flights | proved | CH03.THM002, CH09.THM020, CH09.THM022, CH09.THM023 | partial |
+| [CH09.THM024](Chapters/CH09.md) | Short flights form an exponentially small share | proved | CH03.THM002, CH09.THM008, CH09.THM015, CH09.THM020 | partial |
 
 ## Approved objectives
 
@@ -723,7 +728,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 26 |
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 35 |
-| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 41 |
+| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 46 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 35 |
 | [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 32 |

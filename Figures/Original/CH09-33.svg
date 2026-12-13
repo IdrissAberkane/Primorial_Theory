@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt9-33-title pt9-33-desc">
+<title id="pt9-33-title">Every nine more Vs buy another doubling</title>
+<desc id="pt9-33-desc">At 8, 17, 26, 35 and 44 Vs there are at least 1, 2, 4, 8 and 16 distinct births.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 09      ·      FIG. 9.33</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Every nine more Vs buy another doubling</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">All selected paths pass through 31 and 27. Each column has exact depth 3v + 16.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="105" y="171" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">8 Vs</text>
+<text x="105" y="202" font-size="18" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">40 Xs</text>
+<text x="105" y="460" font-size="25" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">≥ 1</text>
+<text x="300" y="171" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">17 Vs</text>
+<text x="300" y="202" font-size="18" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">67 Xs</text>
+<line x1="105" y1="321.0" x2="300" y2="275.0" stroke="#86AEB7" stroke-width="2"/>
+<line x1="105" y1="321.0" x2="300" y2="367.0" stroke="#86AEB7" stroke-width="2"/>
+<text x="300" y="460" font-size="25" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">≥ 2</text>
+<text x="495" y="171" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">26 Vs</text>
+<text x="495" y="202" font-size="18" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">94 Xs</text>
+<line x1="300" y1="275.0" x2="495" y2="252.0" stroke="#86AEB7" stroke-width="2"/>
+<line x1="300" y1="275.0" x2="495" y2="298.0" stroke="#86AEB7" stroke-width="2"/>
+<line x1="300" y1="367.0" x2="495" y2="344.0" stroke="#86AEB7" stroke-width="2"/>
+<line x1="300" y1="367.0" x2="495" y2="390.0" stroke="#86AEB7" stroke-width="2"/>
+<text x="495" y="460" font-size="25" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">≥ 4</text>
+<text x="690" y="171" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">35 Vs</text>
+<text x="690" y="202" font-size="18" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">121 Xs</text>
+<line x1="495" y1="252.0" x2="690" y2="240.5" stroke="#86AEB7" stroke-width="2"/>
+<line x1="495" y1="252.0" x2="690" y2="263.5" stroke="#86AEB7" stroke-width="2"/>
+<line x1="495" y1="298.0" x2="690" y2="286.5" stroke="#86AEB7" stroke-width="2"/>
+<line x1="495" y1="298.0" x2="690" y2="309.5" stroke="#86AEB7" stroke-width="2"/>
+<line x1="495" y1="344.0" x2="690" y2="332.5" stroke="#86AEB7" stroke-width="2"/>
+<line x1="495" y1="344.0" x2="690" y2="355.5" stroke="#86AEB7" stroke-width="2"/>
+<line x1="495" y1="390.0" x2="690" y2="378.5" stroke="#86AEB7" stroke-width="2"/>
+<line x1="495" y1="390.0" x2="690" y2="401.5" stroke="#86AEB7" stroke-width="2"/>
+<text x="690" y="460" font-size="25" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">≥ 8</text>
+<text x="885" y="171" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">44 Vs</text>
+<text x="885" y="202" font-size="18" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">148 Xs</text>
+<line x1="690" y1="240.5" x2="885" y2="234.75" stroke="#86AEB7" stroke-width="2"/>
+<line x1="690" y1="240.5" x2="885" y2="246.25" stroke="#86AEB7" stroke-width="2"/>
+<line x1="690" y1="263.5" x2="885" y2="257.75" stroke="#86AEB7" stroke-width="2"/>
+<line x1="690" y1="263.5" x2="885" y2="269.25" stroke="#86AEB7" stroke-width="2"/>
+<line x1="690" y1="286.5" x2="885" y2="280.75" stroke="#86AEB7" stroke-width="2"/>
+<line x1="690" y1="286.5" x2="885" y2="292.25" stroke="#86AEB7" stroke-width="2"/>
+<line x1="690" y1="309.5" x2="885" y2="303.75" stroke="#86AEB7" stroke-width="2"/>
+<line x1="690" y1="309.5" x2="885" y2="315.25" stroke="#86AEB7" stroke-width="2"/>
+<line x1="690" y1="332.5" x2="885" y2="326.75" stroke="#86AEB7" stroke-width="2"/>
+<line x1="690" y1="332.5" x2="885" y2="338.25" stroke="#86AEB7" stroke-width="2"/>
+<line x1="690" y1="355.5" x2="885" y2="349.75" stroke="#86AEB7" stroke-width="2"/>
+<line x1="690" y1="355.5" x2="885" y2="361.25" stroke="#86AEB7" stroke-width="2"/>
+<line x1="690" y1="378.5" x2="885" y2="372.75" stroke="#86AEB7" stroke-width="2"/>
+<line x1="690" y1="378.5" x2="885" y2="384.25" stroke="#86AEB7" stroke-width="2"/>
+<line x1="690" y1="401.5" x2="885" y2="395.75" stroke="#86AEB7" stroke-width="2"/>
+<line x1="690" y1="401.5" x2="885" y2="407.25" stroke="#86AEB7" stroke-width="2"/>
+<text x="885" y="460" font-size="25" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">≥ 16</text>
+<circle cx="105" cy="321.0" r="11" fill="#006E66"/>
+<circle cx="300" cy="275.0" r="11" fill="#215EA6"/>
+<circle cx="300" cy="367.0" r="11" fill="#215EA6"/>
+<circle cx="495" cy="252.0" r="11" fill="#006E66"/>
+<circle cx="495" cy="298.0" r="11" fill="#006E66"/>
+<circle cx="495" cy="344.0" r="11" fill="#006E66"/>
+<circle cx="495" cy="390.0" r="11" fill="#006E66"/>
+<circle cx="690" cy="240.5" r="7.875" fill="#215EA6"/>
+<circle cx="690" cy="263.5" r="7.875" fill="#215EA6"/>
+<circle cx="690" cy="286.5" r="7.875" fill="#215EA6"/>
+<circle cx="690" cy="309.5" r="7.875" fill="#215EA6"/>
+<circle cx="690" cy="332.5" r="7.875" fill="#215EA6"/>
+<circle cx="690" cy="355.5" r="7.875" fill="#215EA6"/>
+<circle cx="690" cy="378.5" r="7.875" fill="#215EA6"/>
+<circle cx="690" cy="401.5" r="7.875" fill="#215EA6"/>
+<circle cx="885" cy="234.75" r="3.9375" fill="#006E66"/>
+<circle cx="885" cy="246.25" r="3.9375" fill="#006E66"/>
+<circle cx="885" cy="257.75" r="3.9375" fill="#006E66"/>
+<circle cx="885" cy="269.25" r="3.9375" fill="#006E66"/>
+<circle cx="885" cy="280.75" r="3.9375" fill="#006E66"/>
+<circle cx="885" cy="292.25" r="3.9375" fill="#006E66"/>
+<circle cx="885" cy="303.75" r="3.9375" fill="#006E66"/>
+<circle cx="885" cy="315.25" r="3.9375" fill="#006E66"/>
+<circle cx="885" cy="326.75" r="3.9375" fill="#006E66"/>
+<circle cx="885" cy="338.25" r="3.9375" fill="#006E66"/>
+<circle cx="885" cy="349.75" r="3.9375" fill="#006E66"/>
+<circle cx="885" cy="361.25" r="3.9375" fill="#006E66"/>
+<circle cx="885" cy="372.75" r="3.9375" fill="#006E66"/>
+<circle cx="885" cy="384.25" r="3.9375" fill="#006E66"/>
+<circle cx="885" cy="395.75" r="3.9375" fill="#006E66"/>
+<circle cx="885" cy="407.25" r="3.9375" fill="#006E66"/>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Counts are lower bounds at separate budgets. The tree illustrates multiplication within each proof.</text>
+</g>
+</svg>

@@ -20435,5 +20435,176 @@
     ],
     "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.COR011",
     "supersedes": null
+  },
+  {
+    "id": "CH09.THM021",
+    "title": "A bounded phase forces the exact Mersenne target",
+    "hypotheses": "Reduced odd tree at a V ceiling. Positive even r for the general fork. Numerical ceiling on endpoints only.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.02",
+      "DIA.L21",
+      "PFM.L05",
+      "PFM.L06",
+      "PFM.L13",
+      "PFM.L14",
+      "PFM.L15"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH03.LEM003",
+      "CH03.PROP003",
+      "CH09.LEM005",
+      "CH09.PROP004"
+    ],
+    "figures": [
+      "Figures/Original/CH09-31.svg"
+    ],
+    "lean": [
+      "Lean/Checked/WheelFlight.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_flight.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.THM021",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM022",
+    "title": "What a complete V period embeds",
+    "hypotheses": "One launch per ternary residue above 1 for the distinct count. For exact numerical transport delete stationary Cs at 1.",
+    "status": "proved",
+    "sources": [
+      "DIA.L03",
+      "PFM.L03",
+      "PFM.L05",
+      "PFM.L08",
+      "PFM.L20"
+    ],
+    "uses": [
+      "CH03.LEM001",
+      "CH03.THM002",
+      "CH04.PROP001",
+      "CH07.THM001",
+      "CH08.LEM002",
+      "CH09.THM020",
+      "CH09.THM021"
+    ],
+    "figures": [
+      "Figures/Original/CH09-32.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FlightDepth.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_flight.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.THM022",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM023",
+    "title": "Exponentially many long flights at exact V expenditure",
+    "hypotheses": "Every positive odd start above 1 at exact v at least two. The special root-1 path uses v at least eight. Computer-assisted finite branching tests.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.02",
+      "PFM.L02",
+      "PFM.L03",
+      "PFM.L04",
+      "PFM.L06",
+      "PFM.L08",
+      "PFM.L09"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH03.PROP002",
+      "CH08.THM002",
+      "CH08.LEM002",
+      "CH08.THM003",
+      "CH08.PROP002",
+      "CH09.THM021"
+    ],
+    "figures": [
+      "Figures/Original/CH09-33.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FlightDepth.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_flight.py",
+      "Certificates/ch09_runway.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.THM023",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.COR007",
+    "title": "Complete phase periods inside long flights",
+    "hypotheses": "Fixed positive B, prescribed depth in (125), combined phase and suffix modulus at most v to the power B. Sufficiently large exact v.",
+    "status": "proved",
+    "sources": [
+      "DIA.L03",
+      "PFM.L03",
+      "PFM.L04",
+      "PFM.L08",
+      "PFM.L20"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH09.THM020",
+      "CH09.THM022",
+      "CH09.THM023"
+    ],
+    "figures": [
+      "Figures/Original/CH09-34.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FlightDepth.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_moments.py",
+      "Certificates/ch09_runway.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH09.THM024",
+    "title": "Short flights form an exponentially small share",
+    "hypotheses": "Uniform counting of reduced endpoints from 1. For fractions use finite populations, polynomial phase modulus and sufficiently large v.",
+    "status": "proved",
+    "sources": [
+      "ARC.S11.02",
+      "PFM.L02",
+      "PFM.L03",
+      "PFM.L04",
+      "PFM.L08",
+      "PFM.L09"
+    ],
+    "uses": [
+      "CH03.THM002",
+      "CH09.THM008",
+      "CH09.THM015",
+      "CH09.THM020"
+    ],
+    "figures": [
+      "Figures/Original/CH09-35.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FlightDepth.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch09_flight.py",
+      "Certificates/ch09_potential.py",
+      "Certificates/ch09_moments.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.THM024",
+    "supersedes": null
   }
 ]
