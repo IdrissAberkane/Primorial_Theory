@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 021 · 13 December 2026 · [The Legendre window](Sessions/021.md)**
+
+[Chapter 20](Chapters/CH20.md) opens Book VII at local tag `chapter-20`. Its 32 results have 115 direct dependencies, sixteen coloured figures and eight Lean units. The independent [ACV Graft update](Sessions/020.1.md) is preserved. [Roadmap status](ROADMAP_STATUS.md) tracks the four subsequent briefs.
+
 **Checkpoint 020.1 · 13 December 2026 · [ACV Graft](Sessions/020.1.md)**
 
 The [Chapter 7](Chapters/CH07.md) companion illustrates CH07.LEM001 and CH07.COR001 by copying a verified tree from 0 to 3, then copying its inner fork to 35. The playable board holds 2,047 integers. The example leaves the mathematical ledger, proof statuses and approved chapter sequence unchanged.
@@ -105,10 +109,12 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 | Record | Current scope |
 |---|---|
 | [Recovery](RECOVERY.md) | Six original HTML files preserved. The two reconstructed opening replies are marked in ARC. |
-| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md), [CH15](Chapters/CH15.md), [CH16](Chapters/CH16.md), [CH17](Chapters/CH17.md), [CH18](Chapters/CH18.md) and [CH19](Chapters/CH19.md) have manuscript text. |
-| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 507 manuscript results. Session 020 adds 32 results. |
-| [Proof audit](PROOF_AUDIT.md) | 507 entries with partial formal coverage. All 475 previous entries retain their prior scope. |
-| [Verification](Lean/README.md) | 2,894 checked theorems in 168 units, 146 certificates and 284 reproducible chapter figures. |
+| [Approved sequence](ROADMAP.md) | Eight books, 24 approved briefs. [CH01](Chapters/CH01.md), [CH02](Chapters/CH02.md), [CH03](Chapters/CH03.md), [CH04](Chapters/CH04.md), [CH05](Chapters/CH05.md), [CH06](Chapters/CH06.md), [CH07](Chapters/CH07.md), [CH08](Chapters/CH08.md), [CH09](Chapters/CH09.md), [CH10](Chapters/CH10.md), [CH11](Chapters/CH11.md), [CH12](Chapters/CH12.md), [CH13](Chapters/CH13.md), [CH14](Chapters/CH14.md), [CH15](Chapters/CH15.md), [CH16](Chapters/CH16.md), [CH17](Chapters/CH17.md), [CH18](Chapters/CH18.md), [CH19](Chapters/CH19.md) and [CH20](Chapters/CH20.md) have manuscript text. |
+| [Theorem ledger](THEOREM_LEDGER.md) | 160 imported results and 539 manuscript results. Session 021 adds 32 results. |
+| [Proof audit](PROOF_AUDIT.md) | 539 entries with partial formal coverage. All 507 previous entries retain their prior scope. |
+| [Verification](Lean/README.md) | 3,002 checked theorems in 176 units, 154 certificates and 300 reproducible chapter figures. |
+
+**Chapter 20 scope.** In $(p,p^2]$, (1)–(8) describe the entropy and TV of subprimorials. Equation (11) gives the maximal exact-support Fourier mean square. Equations (17)–(24) concern midpoint mirrors and their joint conductor law. At fixed cutoff $p$ the full row mixes in sectors exactly when $n/p\to\infty$ in (31). The moving cutoff mixes throughout. The tuple estimates (35) and (39) distinguish typical and exceptional choices. The sieve in (41)–(48) includes two and uses uniform integers. Use odd-prime cells in (49)–(64). The two boundaries give different signed spin and mean constants. The sharp wedge grid loss in (59) uses the prime number theorem in fixed progressions. In (63) the TV of the two exact angle distributions tends to $1/(3\sqrt3)$, while the single-sector difference vanishes.
 
 **Chapter 19 scope.** Equations (1)–(8) account for every atom in a fractional packing. In (19)–(24) disjoint exchanges control clipped physical annuli for full horizontal patterns, including growing precision and depth. Parts D–F give weighted box estimates, repeated angular masks and the exact joint packet quotas in the stated family. Equations (49)–(60) give entropy bounds inside actual sibling fibres. Equation (63) applies to any inherited label, including the missing set, with the whole interval as denominator and growing depth for the rates. Equation (64) is relative to selected disjoint descendants. Neither implies full reach.
 
@@ -152,4 +158,4 @@ The offline companion to Chapter 9 displays budgets 0 through 9, exact word inte
 
 **Chapter 5 scope.** CH05.THM001 proves the proposed exponent $1/48$. CH05.THM002 improves it to $7/164$ with a logarithmic factor and hence $1/24$ without it. Use the complete prime count through $\sqrt n$ for angular errors and the complete odd-prime count for spin confinement. At a prime square the inclusive list adds one zero. For a band mean reinstate the factor in CH05.COR002. The horizontal estimates in ARC §§07–08 are available. Vertical sector counts require a finite-grid correction. The weighted assertion in GEN.P31 has its own audit entry. For a fixed layer distinguish a common cutoff on prime bases from a ceiling on moduli, as in CH05.COR003 and PROP003. Earlier orientation and dimension conventions are recorded in [Session 004](Sessions/004.md) and [Session 003](Sessions/003.md).
 
-Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. On “next”, continue with [CH20 · The Legendre window $(p,p^2]$](Chapters/CH20.md) in Book VII. Final offline HTML assembly remains deferred.
+Use the [working agreement](AGENTS.md). Handle a follow-up in its subject chapter. On “next”, continue with [CH21 · The general short-window theorem](Chapters/CH21.md) in Book VII. Final offline HTML assembly remains deferred.

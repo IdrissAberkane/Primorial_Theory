@@ -48,6 +48,20 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 
 **Arithmodynamics** studies these entropies, constrained transformations and expenditure. A permutation, a coordinate average and a refinement of an observation are three different operations. Specify the measure before and after each operation. In particular, entropy and normalized Haarness have different denominators under refinement. See [GEN#P06][], [ARC#s03][], [ARC#s09][] and [ARC#s10][].
 
+### The Legendre window in [Chapter 20](../Chapters/CH20.md)
+
+| Notation | Convention |
+|---|---|
+| $F(x),G(x)$ in A | Total variation and entropy deficit at the scale $x=Q/L$ for a uniform integer. Conditional slices use their own lengths. |
+| $A_D,\nu,\nu_+$ in B | Squared Fourier mass on exact conductor $D$, its normalized distribution including the constant and its distribution with the constant removed. Use $\nu_+$ only when $L<P$. |
+| $W_A,K$ in C | Joint midpoint parity projection, and number of common visits before and after a partial mirror. Here the prime two reverses parity. |
+| $T,d(n,x),D(n,x)$ in D | $T=n/p$. Band supremum and full-row angular discrepancy use the whole odd-prime list through $x$, with $x=p$ or $x=\sqrt n$. |
+| $T_f,T_m$ in E | Common lengths for one prime tuple at fixed or moving cutoff. The moving list requires the largest square to have entered. |
+| $F,R,R^-$ in F | Fixed, inclusive moving and strict moving lists including two. Every integer is one vote in each sieve experiment. |
+| $F,R,W$ in G–H | Fixed rectangle, relative region and removed wedge on **odd** primes. Each cell has one vote. The convention for $R$ also determines $W$. Write $K=\pi(p)-1$, $A=pK$, $s=0$ inclusive and $s=1$ strict. |
+| $M_X,Z_X,U_X,B_X$ | Cell count, number of zero angles, sum of reciprocal primes over cells and signed count after subtracting the individual grid means. |
+| $d_{\rm cell},d_{\rm prime},d_{\rm angle},d_{\rm arc}$ | TV on cells, prime labels or exact angles, followed by the supremum of probability differences on single arcs. These compare the two cutoffs with separate denominators. |
+
 ### Cooperation of symmetries in [Chapter 19](../Chapters/CH19.md)
 
 | Notation | Convention |

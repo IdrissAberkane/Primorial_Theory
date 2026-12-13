@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt20-8-title pt20-8-desc">
+<title id="pt20-8-title">Two cutoffs on the same integers</title>
+<desc id="pt20-8-desc">Each pair compares discrepancy at a fixed cutoff with discrepancy through the square root. At the final square the two values are equal. The first integer is p plus one.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 20      ·      FIG. 20.8</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Two cutoffs on the same integers</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">At p = 100,003 each bar gives the largest angular error over arcs on one complete list of odd primes.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="190" y="154" width="16" height="15" rx="2" fill="#006E66"/>
+<text x="218" y="167" font-size="17" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">Fixed through p</text>
+<rect x="505" y="154" width="16" height="15" rx="2" fill="#215EA6"/>
+<text x="533" y="167" font-size="17" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">Moving through √n</text>
+<line x1="83" y1="418.0" x2="956" y2="418.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="73" y="423.0" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">0%</text>
+<line x1="83" y1="363.6" x2="956" y2="363.6" stroke="#CCD9DB" stroke-width="1"/>
+<text x="73" y="368.6" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">4%</text>
+<line x1="83" y1="309.2" x2="956" y2="309.2" stroke="#CCD9DB" stroke-width="1"/>
+<text x="73" y="314.2" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">8%</text>
+<line x1="83" y1="254.8" x2="956" y2="254.8" stroke="#CCD9DB" stroke-width="1"/>
+<text x="73" y="259.8" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">12%</text>
+<line x1="83" y1="200.4" x2="956" y2="200.4" stroke="#CCD9DB" stroke-width="1"/>
+<text x="73" y="205.4" font-size="15" fill="#516779" font-weight="550" text-anchor="end" letter-spacing="0">16%</text>
+<rect x="102.0" y="272.94064788762495" width="17" height="145.05935211237505" rx="2" fill="#006E66"/>
+<rect x="121.0" y="206.31559946798401" width="17" height="211.68440053201599" rx="2" fill="#215EA6"/>
+<text x="120.0" y="444" font-size="14" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">1+</text>
+<rect x="169.3" y="341.3003438473003" width="17" height="76.69965615269969" rx="2" fill="#006E66"/>
+<rect x="188.3" y="202.35708034307717" width="17" height="215.64291965692283" rx="2" fill="#215EA6"/>
+<text x="187.3" y="444" font-size="14" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="236.6" y="381.03196999051556" width="17" height="36.96803000948443" rx="2" fill="#006E66"/>
+<rect x="255.6" y="308.08059741736565" width="17" height="109.91940258263433" rx="2" fill="#215EA6"/>
+<text x="254.6" y="444" font-size="14" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="303.9" y="398.9173706217013" width="17" height="19.082629378298673" rx="2" fill="#006E66"/>
+<rect x="322.9" y="336.90433363628085" width="17" height="81.09566636371915" rx="2" fill="#215EA6"/>
+<text x="321.9" y="444" font-size="14" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="371.2" y="400.70950069403136" width="17" height="17.29049930596862" rx="2" fill="#006E66"/>
+<rect x="390.2" y="314.9692915059462" width="17" height="103.03070849405378" rx="2" fill="#215EA6"/>
+<text x="389.2" y="444" font-size="14" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">16</text>
+<rect x="438.5" y="402.0658392229874" width="17" height="15.934160777012622" rx="2" fill="#006E66"/>
+<rect x="457.5" y="320.9424372018593" width="17" height="97.05756279814065" rx="2" fill="#215EA6"/>
+<text x="456.5" y="444" font-size="14" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">32</text>
+<rect x="505.79999999999995" y="402.52259545370094" width="17" height="15.477404546299066" rx="2" fill="#006E66"/>
+<rect x="524.8" y="349.6252993599788" width="17" height="68.37470064002123" rx="2" fill="#215EA6"/>
+<text x="523.8" y="444" font-size="14" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">64</text>
+<rect x="573.0999999999999" y="404.2073942974042" width="17" height="13.792605702595752" rx="2" fill="#006E66"/>
+<rect x="592.0999999999999" y="329.4190997879741" width="17" height="88.58090021202587" rx="2" fill="#215EA6"/>
+<text x="591.0999999999999" y="444" font-size="14" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">128</text>
+<rect x="640.4" y="402.66410605264457" width="17" height="15.335893947355448" rx="2" fill="#006E66"/>
+<rect x="659.4" y="359.6638402814232" width="17" height="58.336159718576795" rx="2" fill="#215EA6"/>
+<text x="658.4" y="444" font-size="14" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">512</text>
+<rect x="707.6999999999999" y="404.72607890887423" width="17" height="13.273921091125768" rx="2" fill="#006E66"/>
+<rect x="726.6999999999999" y="388.4403644516539" width="17" height="29.55963554834609" rx="2" fill="#215EA6"/>
+<text x="725.6999999999999" y="444" font-size="14" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">2,048</text>
+<rect x="775.0" y="401.92229675650196" width="17" height="16.077703243498018" rx="2" fill="#006E66"/>
+<rect x="794.0" y="391.3074801176674" width="17" height="26.692519882332594" rx="2" fill="#215EA6"/>
+<text x="793.0" y="444" font-size="14" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">8,192</text>
+<rect x="842.3" y="401.9159101309791" width="17" height="16.084089869020858" rx="2" fill="#006E66"/>
+<rect x="861.3" y="393.5927218284433" width="17" height="24.407278171556676" rx="2" fill="#215EA6"/>
+<text x="860.3" y="444" font-size="14" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">32,768</text>
+<rect x="909.5999999999999" y="400.96236616335193" width="17" height="17.037633836648073" rx="2" fill="#006E66"/>
+<rect x="928.5999999999999" y="400.96236616335193" width="17" height="17.037633836648073" rx="2" fill="#215EA6"/>
+<text x="927.5999999999999" y="444" font-size="14" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">p</text>
+<text x="518" y="476" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Ratio  n / p   at selected rows</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The first pair uses n = p + 1. At n = p² both cutoffs give the same list and the same error of 1.253%.</text>
+</g>
+</svg>

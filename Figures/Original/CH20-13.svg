@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt20-13-title pt20-13-desc">
+<title id="pt20-13-title">How the moving cutoff changes total spin</title>
+<desc id="pt20-13-desc">Columns are drawn horizontally. The 472 retained cells have spin five. The 308 removed cells have spin minus three.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 20      ·      FIG. 20.13</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How the moving cutoff changes total spin</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">At p = 13 each row contains 156 integers. The moving cutoff keeps a prime q from its square onward.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="87" y="153" width="16" height="16" rx="2" fill="#A74024"/>
+<text x="112" y="167" font-size="16" fill="#A74024" font-weight="650" text-anchor="start" letter-spacing="0">W   Removed before q²</text>
+<rect x="342" y="153" width="16" height="16" rx="2" fill="#006E66"/>
+<text x="367" y="167" font-size="16" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">R   Retained from q²</text>
+<text x="52" y="201" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">q</text>
+<line x1="86.0" y1="204" x2="86.0" y2="209" stroke="#516779" stroke-width="1"/>
+<text x="88.0" y="198" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">14</text>
+<line x1="127.8" y1="204" x2="127.8" y2="209" stroke="#516779" stroke-width="1"/>
+<text x="129.8" y="198" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">25</text>
+<line x1="219.0" y1="204" x2="219.0" y2="209" stroke="#516779" stroke-width="1"/>
+<text x="221.0" y="198" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">49</text>
+<line x1="340.6" y1="204" x2="340.6" y2="209" stroke="#516779" stroke-width="1"/>
+<text x="342.6" y="198" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">81</text>
+<line x1="492.6" y1="204" x2="492.6" y2="209" stroke="#516779" stroke-width="1"/>
+<text x="494.6" y="198" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">121</text>
+<line x1="675.0" y1="204" x2="675.0" y2="209" stroke="#516779" stroke-width="1"/>
+<text x="677.0" y="198" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">169</text>
+<line x1="707" y1="152" x2="707" y2="477" stroke="#CCD9DB" stroke-width="1"/>
+<text x="845" y="166" font-size="14" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">SPIN IN EACH ROW</text>
+<text x="774" y="201" font-size="17" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">F</text>
+<text x="848" y="201" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">R</text>
+<text x="922" y="201" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">W</text>
+<text x="52" y="236" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="86.0" y="215" width="592.8" height="34" rx="0" fill="#006E66"/>
+<text x="382.4" y="238" font-size="17" fill="#FCFCF8" font-weight="630" text-anchor="middle" letter-spacing="0">156</text>
+<text x="774" y="238" font-size="18" fill="#215EA6" font-weight="640" text-anchor="middle" letter-spacing="0">0</text>
+<text x="848" y="238" font-size="18" fill="#006E66" font-weight="640" text-anchor="middle" letter-spacing="0">0</text>
+<text x="922" y="238" font-size="18" fill="#A74024" font-weight="640" text-anchor="middle" letter-spacing="0">0</text>
+<text x="52" y="276" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="127.8" y="255" width="551.0" height="34" rx="0" fill="#006E66"/>
+<text x="403.3" y="278" font-size="17" fill="#FCFCF8" font-weight="630" text-anchor="middle" letter-spacing="0">145</text>
+<rect x="86.0" y="255" width="41.8" height="34" rx="0" fill="#A74024"/>
+<text x="106.9" y="278" font-size="17" fill="#FCFCF8" font-weight="630" text-anchor="middle" letter-spacing="0">11</text>
+<text x="774" y="278" font-size="18" fill="#215EA6" font-weight="640" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="848" y="278" font-size="18" fill="#006E66" font-weight="640" text-anchor="middle" letter-spacing="0">0</text>
+<text x="922" y="278" font-size="18" fill="#A74024" font-weight="640" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="52" y="316" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="219.0" y="295" width="459.8" height="34" rx="0" fill="#006E66"/>
+<text x="448.9" y="318" font-size="17" fill="#FCFCF8" font-weight="630" text-anchor="middle" letter-spacing="0">121</text>
+<rect x="86.0" y="295" width="133.0" height="34" rx="0" fill="#A74024"/>
+<text x="152.5" y="318" font-size="17" fill="#FCFCF8" font-weight="630" text-anchor="middle" letter-spacing="0">35</text>
+<text x="774" y="318" font-size="18" fill="#215EA6" font-weight="640" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="848" y="318" font-size="18" fill="#006E66" font-weight="640" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="922" y="318" font-size="18" fill="#A74024" font-weight="640" text-anchor="middle" letter-spacing="0">0</text>
+<text x="52" y="356" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="492.6" y="335" width="186.2" height="34" rx="0" fill="#006E66"/>
+<text x="585.7" y="358" font-size="17" fill="#FCFCF8" font-weight="630" text-anchor="middle" letter-spacing="0">49</text>
+<rect x="86.0" y="335" width="406.6" height="34" rx="0" fill="#A74024"/>
+<text x="289.3" y="358" font-size="17" fill="#FCFCF8" font-weight="630" text-anchor="middle" letter-spacing="0">107</text>
+<text x="774" y="358" font-size="18" fill="#215EA6" font-weight="640" text-anchor="middle" letter-spacing="0">+2</text>
+<text x="848" y="358" font-size="18" fill="#006E66" font-weight="640" text-anchor="middle" letter-spacing="0">+4</text>
+<text x="922" y="358" font-size="18" fill="#A74024" font-weight="640" text-anchor="middle" letter-spacing="0">−2</text>
+<text x="52" y="396" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="675.0" y="375" width="3.8" height="34" rx="0" fill="#006E66"/>
+<rect x="86.0" y="375" width="589.0" height="34" rx="0" fill="#A74024"/>
+<text x="380.5" y="398" font-size="17" fill="#FCFCF8" font-weight="630" text-anchor="middle" letter-spacing="0">155</text>
+<text x="774" y="398" font-size="18" fill="#215EA6" font-weight="640" text-anchor="middle" letter-spacing="0">0</text>
+<text x="848" y="398" font-size="18" fill="#006E66" font-weight="640" text-anchor="middle" letter-spacing="0">0</text>
+<text x="922" y="398" font-size="18" fill="#A74024" font-weight="640" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="41" y1="422" x2="959" y2="422" stroke="#CCD9DB" stroke-width="1"/>
+<text x="42" y="447" font-size="17" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Total spin</text>
+<text x="42" y="476" font-size="17" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Cell count</text>
+<text x="402" y="449" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">F is the entire rectangle. Each segment gives a cell count.</text>
+<text x="402" y="475" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">The thin strip at q = 13 is the single cell n = 169.</text>
+<text x="774" y="448" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">+2</text>
+<text x="774" y="477" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">780</text>
+<text x="848" y="448" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+5</text>
+<text x="848" y="477" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">472</text>
+<text x="922" y="448" font-size="20" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">−3</text>
+<text x="922" y="477" font-size="20" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">308</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The retained cells contribute +5. The removed wedge contributes −3. The full rectangle gives +2.</text>
+</g>
+</svg>

@@ -14714,5 +14714,951 @@
     ],
     "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR008",
     "supersedes": null
+  },
+  {
+    "id": "CH20.LEM001",
+    "title": "The two costs at any resolution",
+    "hypotheses": "Uniform integer in the Legendre window, any divisor of the primorial, any occupied conditional slice with coprime factors.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P05",
+      "ISO.R38",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH01.PROP001",
+      "CH10.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH20-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendrePairs.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_pairs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.THM001",
+    "title": "The limiting law and sharp extremes for a pair of primes",
+    "hypotheses": "Two different uniformly drawn primes through the integer cutoff. Pair limits use the prime number theorem.",
+    "status": "proved",
+    "sources": [
+      "GEN.P02",
+      "GEN.P05",
+      "ISO.R38",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH20.LEM001",
+      "CH10.PROP001",
+      "CH10.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH20-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendrePairs.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_pairs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.PROP001",
+    "title": "Counting every subprimorial below a given error",
+    "hypotheses": "One vote per square-free subprimorial. Fixed positive multiple of L or fixed TV tolerance strictly between zero and one.",
+    "status": "proved",
+    "sources": [
+      "ISO.R37",
+      "ISO.R38",
+      "GEN.P02",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH20.LEM001",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH20-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendrePairs.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_pairs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.COR001",
+    "title": "The information supplied by the third coordinate",
+    "hypotheses": "Random order of the primes independent of the sampled integer.",
+    "status": "proved",
+    "sources": [
+      "GEN.P02",
+      "GEN.P06",
+      "ISO.R37",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH20.LEM001",
+      "CH20.THM001",
+      "CH10.LEM001",
+      "CH10.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH20-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendrePairs.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_pairs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.LEM002",
+    "title": "An exact count at every interaction order",
+    "hypotheses": "Every conductor dividing the primorial. Energy sums include the constant only for conductor one.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.10",
+      "ARC.S03.11",
+      "ARC.S03.12",
+      "ARC.S09.03",
+      "GEN.P06",
+      "PFM.L17"
+    ],
+    "uses": [
+      "CH01.LEM003",
+      "CH01.PROP001",
+      "CH01.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH20-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ConductorLaw.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_conductors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.THM002",
+    "title": "The sharp worst mean square over exact supports",
+    "hypotheses": "Maximum over nonempty exact prime supports as p tends to infinity. Prime number theorem and Mertens product theorem.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.10",
+      "ARC.S03.11",
+      "ARC.S03.12",
+      "GEN.P06",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH20.LEM002",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH20-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ConductorLaw.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_conductors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.PROP002",
+    "title": "A quantitative law for the entire random support",
+    "hypotheses": "Energy sampling with length at most P. Removing the constant requires length strictly less than P.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.11",
+      "ARC.S03.12",
+      "ARC.S09.03",
+      "ISO.R37"
+    ],
+    "uses": [
+      "CH20.LEM002",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH20-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ConductorLaw.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_conductors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.COR002",
+    "title": "The number and the product of the missing primes",
+    "hypotheses": "Nonconstant energy law. Classical continuity theorem, prime number theorem and Mertens estimates as stated.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "GEN.P06",
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH20.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH20-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ConductorLaw.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_conductors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.LEM003",
+    "title": "The common mass is a rounded reciprocal",
+    "hypotheses": "Midpoint mirror, even observed modulus dividing P and at least the squared window length.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.05",
+      "GEN.P02",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH02.LEM003",
+      "CH02.THM002",
+      "CH02.THM003",
+      "CH02.COR002"
+    ],
+    "figures": [
+      "Figures/Original/CH20-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreMirrors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.THM003",
+    "title": "The law of the exceptional mirrors",
+    "hypotheses": "Uniform choice of reflected subset and P at least the squared length. Fixed positive tail index.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.05",
+      "ISO.R42",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH20.LEM003",
+      "CH02.COR002",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH20-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreMirrors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.PROP003",
+    "title": "The parity spectrum at one length",
+    "hypotheses": "Single Legendre length in the same large-modulus range. Raw counting norm, constant component included.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "ARC.S09.03",
+      "GEN.P06",
+      "ISO.R37"
+    ],
+    "uses": [
+      "CH20.LEM003",
+      "CH20.THM003",
+      "CH02.LEM004",
+      "CH02.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH20-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreMirrors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.COR003",
+    "title": "Which prime coordinates carry the odd signs?",
+    "hypotheses": "Joint parity and conductor law on the full tensor with the constant component included.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "ARC.S09.03",
+      "GEN.P06",
+      "GEN.P10",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH20.PROP003",
+      "CH02.LEM004",
+      "CH02.THM002",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH20-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreMirrors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR003",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.LEM004",
+    "title": "The limiting row at a finite distance in units of p",
+    "hypotheses": "Individual integer with ratio n over p approaching a finite real at least one. Prime number theorem.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.00",
+      "ARC.S07.03",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH05.LEM001",
+      "CH05.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH20-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FixedRows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_rows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.THM004",
+    "title": "The exact band maximum at the edge",
+    "hypotheses": "Fixed ratio at the edge, with the stronger quantitative prime number theorem for the uniform extension through logarithmic powers.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S08.01",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH20.LEM004",
+      "CH05.PROP001",
+      "CH05.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH20-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FixedRows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_rows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.PROP004",
+    "title": "A fixed-cutoff Chinese Central Theorem beyond the edge",
+    "hypotheses": "Fixed prime list through p, integer in the Legendre window, all consecutive prime bands.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S07.04",
+      "ARC.S08.01"
+    ],
+    "uses": [
+      "CH05.LEM002",
+      "CH05.LEM003",
+      "CH05.LEM004",
+      "CH05.LEM005",
+      "CH05.LEM006",
+      "CH05.THM002",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH20-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FixedRows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_rows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.COR004",
+    "title": "Exactly when the two horizons agree on angular balance",
+    "hypotheses": "Integer sequences in the window, fixed list versus the individual square-root list.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.00",
+      "ARC.S07.03",
+      "ARC.S08.01",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH20.LEM004",
+      "CH20.THM004",
+      "CH20.PROP004",
+      "CH05.THM002",
+      "CH05.COR002",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH20-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/FixedRows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_rows.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.LEM005",
+    "title": "A finite test for the joint angles",
+    "hypotheses": "Distinct prime clocks observed on a common uniformly sampled run, positive length. Circular boxes.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "ISO.R37",
+      "PFM.L17"
+    ],
+    "uses": [
+      "CH05.LEM002",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH20-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/JointAngles.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_angles.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.THM005",
+    "title": "Typical prime tuples at growing order",
+    "hypotheses": "Uniformly sampled ordered distinct prime tuples in the range of (35). Equal and length-biased moving samples are separate.",
+    "status": "proved",
+    "sources": [
+      "GEN.P02",
+      "GEN.P06",
+      "ISO.R43",
+      "ARC.S03.08"
+    ],
+    "uses": [
+      "CH20.LEM005",
+      "CH01.LEM003",
+      "CH01.PROP001",
+      "CH05.PROP001",
+      "CH05.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH20-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/JointAngles.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_angles.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.PROP005",
+    "title": "The exact pair test and a moving diagonal",
+    "hypotheses": "Two primes comparable to p and common length comparable to the squared cutoff in the criterion. Shorter lengths are treated in the examples.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P02",
+      "ISO.R38",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH20.LEM005",
+      "CH01.PROP001",
+      "CH05.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH20-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/JointAngles.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_angles.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.COR005",
+    "title": "A correlation invisible to every proper subtuple",
+    "hypotheses": "Fixed even dimension at least four. Any exponent below the threshold in (39). Both cutoffs.",
+    "status": "proved",
+    "sources": [
+      "GEN.P02",
+      "GEN.P04",
+      "GEN.P06",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH20.LEM005",
+      "CH05.PROP003",
+      "CH05.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH20-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/JointAngles.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_angles.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.LEM006",
+    "title": "Equal survival and unequal reference populations",
+    "hypotheses": "All primes including two, row survival above p through a real upper bound at most p squared.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P09",
+      "GEN.P10",
+      "ISO.R41",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH20-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreSieve.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_sieve.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.THM006",
+    "title": "The cost of the missing zeros",
+    "hypotheses": "Zero sets retain prime labels. Uniform integer and a separate independent comparison at the same row cutoff.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P10",
+      "ISO.R40",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH20.LEM006",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH20-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreSieve.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_sieve.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.PROP006",
+    "title": "The logarithmic region for several simultaneous zeros",
+    "hypotheses": "Fixed positive lower logarithmic cutoff below one. Factorial moments at fixed order.",
+    "status": "proved",
+    "sources": [
+      "ISO.R38",
+      "ISO.R40",
+      "GEN.P02",
+      "GEN.P07"
+    ],
+    "uses": [
+      "CH20.THM006",
+      "CH01.PROP001",
+      "CH05.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH20-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreSieve.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_sieve.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.COR006",
+    "title": "The TV limit when every zero keeps its prime label",
+    "hypotheses": "Same band. TV of labelled zero positions against the matching Haar experiment under each convention.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P10",
+      "ISO.R40",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH20.PROP006",
+      "CH20.THM006",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH20-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreSieve.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_sieve.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.LEM007",
+    "title": "The three regions and their weights",
+    "hypotheses": "Odd primes and one vote per cell, either square convention. Classical prime number and reciprocal prime estimates.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.04",
+      "ARC.S08.06",
+      "GEN.P31"
+    ],
+    "uses": [
+      "CH14.LEM001",
+      "CH14.THM001",
+      "CH18.LEM002",
+      "CH05.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH20-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_circulation.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.THM007",
+    "title": "The signed density of the two boundaries",
+    "hypotheses": "Real circular tests of bounded variation after subtracting their individual grid means.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S08.05",
+      "ARC.S08.06",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH20.LEM007",
+      "CH20.LEM004",
+      "CH18.LEM001",
+      "CH18.LEM002",
+      "CH05.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH20-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_circulation.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.PROP007",
+    "title": "How much prime spin the wedge cancels",
+    "hypotheses": "Same three regions with their respective masses and actual zero counts.",
+    "status": "proved",
+    "sources": [
+      "ARC.S08.01",
+      "ARC.S08.06",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH20.THM007",
+      "CH20.LEM007",
+      "CH14.LEM001",
+      "CH18.LEM003",
+      "CH20.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH20-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_circulation.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.COR007",
+    "title": "The strongest sector after the grid correction",
+    "hypotheses": "All half-open circular arcs, grid-centred counts scaled by p times the number of odd primes.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P31",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH20.THM007",
+      "CH20.LEM004",
+      "CH18.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH20-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreCurrent.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_circulation.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.LEM008",
+    "title": "A bound for simultaneous alignment on large denominators",
+    "hypotheses": "Reduced approximants with denominators tending to infinity in (57), fixed test arc.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P06",
+      "ISO.R38",
+      "ARC.S07.02"
+    ],
+    "uses": [
+      "CH05.PROP001",
+      "CH05.PROP003",
+      "CH01.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH20-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreSectors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_sectors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.THM008",
+    "title": "The sharp grid loss and its unique limiting length",
+    "hypotheses": "Lengths from one over p to one excluded. Classical prime number theorem for fixed arithmetic progressions.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R38",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH20.LEM008",
+      "CH20.LEM007",
+      "CH18.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH20-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreSectors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_sectors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.PROP008",
+    "title": "The exact angular discrepancy of all three regions",
+    "hypotheses": "Both square conventions, every sufficiently large cutoff. Arbitrary cell deletions at the indicated rates.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R38",
+      "ISO.R43",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH20.THM008",
+      "CH20.COR007",
+      "CH20.LEM007",
+      "CH18.LEM004",
+      "CH18.PROP004"
+    ],
+    "figures": [
+      "Figures/Original/CH20-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreSectors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_sectors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH20.COR008",
+    "title": "The Legendre window mixing theorem",
+    "hypotheses": "Odd-prime cells with the uniform law in each region. Integer, tuple, mirror and taboo statements use their separately specified populations.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.09",
+      "ARC.S03.12",
+      "ARC.S08.05",
+      "ARC.S09.06",
+      "GEN.P02",
+      "GEN.P10",
+      "ISO.R42",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH20.LEM007",
+      "CH20.THM007",
+      "CH20.PROP007",
+      "CH20.PROP008",
+      "CH20.THM001",
+      "CH20.COR001",
+      "CH20.THM002",
+      "CH20.COR003",
+      "CH20.COR004",
+      "CH20.THM005",
+      "CH20.COR005",
+      "CH20.LEM006",
+      "CH20.COR006"
+    ],
+    "figures": [
+      "Figures/Original/CH20-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LegendreSectors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch20_sectors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR008",
+    "supersedes": null
   }
 ]

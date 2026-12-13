@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt20-4-title pt20-4-desc">
+<title id="pt20-4-title">How many prime coordinates are absent?</title>
+<desc id="pt20-4-desc">The columns are grouped by how many prime factors are missing from the conductor. At cutoff thirteen the full support laws differ in TV by 7.66 percent. At twenty-three the distance is below 0.074 percent.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 20      ·      FIG. 20.4</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How many prime coordinates are absent?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The two bars compare the same supports under different sampling rules. Both include the constant character.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="40" y="149" width="23" height="11" rx="2" fill="#006E66"/>
+<text x="72" y="161" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Draw by squared Fourier modulus</text>
+<rect x="476" y="149" width="23" height="11" rx="2" fill="#215EA6"/>
+<text x="508" y="161" font-size="16" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Draw a character uniformly</text>
+<line x1="500" y1="186" x2="500" y2="469" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="205" font-size="19" fill="#102D47" font-weight="680" text-anchor="start" letter-spacing="0">p = 13     ·     6 primes</text>
+<text x="467" y="205" font-size="16" fill="#A74024" font-weight="620" text-anchor="end" letter-spacing="0">TV   0.07660</text>
+<line x1="83" y1="433" x2="466" y2="433" stroke="#CCD9DB" stroke-width="1"/>
+<text x="76" y="438" font-size="13" fill="#516779" font-weight="560" text-anchor="end" letter-spacing="0">0%</text>
+<line x1="83" y1="386" x2="466" y2="386" stroke="#CCD9DB" stroke-width="1"/>
+<text x="76" y="391" font-size="13" fill="#516779" font-weight="560" text-anchor="end" letter-spacing="0">10%</text>
+<line x1="83" y1="339" x2="466" y2="339" stroke="#CCD9DB" stroke-width="1"/>
+<text x="76" y="344" font-size="13" fill="#516779" font-weight="560" text-anchor="end" letter-spacing="0">20%</text>
+<line x1="83" y1="292" x2="466" y2="292" stroke="#CCD9DB" stroke-width="1"/>
+<text x="76" y="297" font-size="13" fill="#516779" font-weight="560" text-anchor="end" letter-spacing="0">30%</text>
+<line x1="83" y1="245" x2="466" y2="245" stroke="#CCD9DB" stroke-width="1"/>
+<text x="76" y="250" font-size="13" fill="#516779" font-weight="560" text-anchor="end" letter-spacing="0">40%</text>
+<rect x="95" y="338.241" width="20" height="94.759" rx="1" fill="#006E66"/>
+<rect x="158" y="263.761" width="20" height="169.239" rx="1" fill="#006E66"/>
+<rect x="221" y="269.554" width="20" height="163.446" rx="1" fill="#006E66"/>
+<rect x="284" y="393.446" width="20" height="39.554" rx="1" fill="#006E66"/>
+<rect x="347" y="432.441" width="20" height="0.559" rx="1" fill="#006E66"/>
+<rect x="410" y="430.555" width="20" height="2.445" rx="1" fill="#006E66"/>
+<rect x="117" y="342.85" width="20" height="90.15" rx="1" fill="#215EA6"/>
+<text x="116" y="459" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="180" y="243.685" width="20" height="189.315" rx="1" fill="#215EA6"/>
+<text x="179" y="459" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="243" y="295.396" width="20" height="137.604" rx="1" fill="#215EA6"/>
+<text x="242" y="459" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="306" y="387.862" width="20" height="45.138" rx="1" fill="#215EA6"/>
+<text x="305" y="459" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="369" y="425.769" width="20" height="7.231" rx="1" fill="#215EA6"/>
+<text x="368" y="459" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="432" y="432.437" width="20" height="0.563" rx="1" fill="#215EA6"/>
+<text x="431" y="459" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">5+</text>
+<text x="272" y="482" font-size="14" fill="#516779" font-weight="540" text-anchor="middle" letter-spacing="0">Number of missing primes</text>
+<text x="524" y="205" font-size="19" fill="#102D47" font-weight="680" text-anchor="start" letter-spacing="0">p = 23     ·     9 primes</text>
+<text x="951" y="205" font-size="16" fill="#A74024" font-weight="620" text-anchor="end" letter-spacing="0">TV   0.00073</text>
+<line x1="567" y1="433" x2="950" y2="433" stroke="#CCD9DB" stroke-width="1"/>
+<text x="560" y="438" font-size="13" fill="#516779" font-weight="560" text-anchor="end" letter-spacing="0">0%</text>
+<line x1="567" y1="386" x2="950" y2="386" stroke="#CCD9DB" stroke-width="1"/>
+<text x="560" y="391" font-size="13" fill="#516779" font-weight="560" text-anchor="end" letter-spacing="0">10%</text>
+<line x1="567" y1="339" x2="950" y2="339" stroke="#CCD9DB" stroke-width="1"/>
+<text x="560" y="344" font-size="13" fill="#516779" font-weight="560" text-anchor="end" letter-spacing="0">20%</text>
+<line x1="567" y1="292" x2="950" y2="292" stroke="#CCD9DB" stroke-width="1"/>
+<text x="560" y="297" font-size="13" fill="#516779" font-weight="560" text-anchor="end" letter-spacing="0">30%</text>
+<line x1="567" y1="245" x2="950" y2="245" stroke="#CCD9DB" stroke-width="1"/>
+<text x="560" y="250" font-size="13" fill="#516779" font-weight="560" text-anchor="end" letter-spacing="0">40%</text>
+<rect x="579" y="356.115" width="20" height="76.885" rx="1" fill="#006E66"/>
+<rect x="642" y="258.946" width="20" height="174.054" rx="1" fill="#006E66"/>
+<rect x="705" y="288.654" width="20" height="144.346" rx="1" fill="#006E66"/>
+<rect x="768" y="373.683" width="20" height="59.317" rx="1" fill="#006E66"/>
+<rect x="831" y="419.684" width="20" height="13.316" rx="1" fill="#006E66"/>
+<rect x="894" y="430.919" width="20" height="2.081" rx="1" fill="#006E66"/>
+<rect x="601" y="356.114" width="20" height="76.886" rx="1" fill="#215EA6"/>
+<text x="600" y="459" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="664" y="258.967" width="20" height="174.033" rx="1" fill="#215EA6"/>
+<text x="663" y="459" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="727" y="288.561" width="20" height="144.439" rx="1" fill="#215EA6"/>
+<text x="726" y="459" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="790" y="373.875" width="20" height="59.125" rx="1" fill="#215EA6"/>
+<text x="789" y="459" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="853" y="419.476" width="20" height="13.524" rx="1" fill="#215EA6"/>
+<text x="852" y="459" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="916" y="431.008" width="20" height="1.992" rx="1" fill="#215EA6"/>
+<text x="915" y="459" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">5+</text>
+<text x="756" y="482" font-size="14" fill="#516779" font-weight="540" text-anchor="middle" letter-spacing="0">Number of missing primes</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">TV uses all individual supports before grouping. In the right panel the two bars nearly coincide at every order.</text>
+</g>
+</svg>

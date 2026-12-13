@@ -54,6 +54,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 19 · The grand cooperation of symmetries](Chapters/CH19.md) closes Book VI. It partitions whole legal sections into balanced packets, bounds the uncovered mass after a numerical cut and combines residue cancellation with the variation of prime spin. [Session 020](Sessions/020.md) distinguishes the estimate for arbitrary ancestral labels on an interval from the relative estimate on selected descendants of 1.
 
+[Chapter 20 · The Legendre window](Chapters/CH20.md) opens Book VII. A single angular sector loses the ability to distinguish the fixed and moving cutoffs as $p$ grows. Exact angular readings retain a total variation distance tending to $1/(3\sqrt3)$. [Session 021](Sessions/021.md) also records the sharp Fourier estimate, the mirror and tuple laws, the zero-taboo comparison and the signed spin of the removed cells.
+
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. The chapters will grow in place with each research prompt.
 
 | Book | Subject | Chapter files |

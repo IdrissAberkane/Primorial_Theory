@@ -515,6 +515,38 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH19.THM008](Chapters/CH19.md) | Joint Haarness inside the actual ancestor fibres | proved | CH19.LEM002, CH19.THM002, CH19.LEM007, CH19.PROP007, CH19.COR007, CH19.LEM008 | partial |
 | [CH19.PROP008](Chapters/CH19.md) | Spin transported across a packet | proved | CH05.COR002, CH05.THM002, CH05.PROP001, CH13.LEM001, CH19.LEM001 | partial |
 | [CH19.COR008](Chapters/CH19.md) | The grand cooperation theorem for arithmetic volumes | proved | CH19.THM002, CH19.COR002, CH19.THM008, CH19.PROP008, CH19.COR006, CH19.THM006, CH03.THM002, CH05.PROP001 | partial |
+| [CH20.LEM001](Chapters/CH20.md) | The two costs at any resolution | proved | CH01.PROP001, CH10.LEM002 | partial |
+| [CH20.THM001](Chapters/CH20.md) | The limiting law and sharp extremes for a pair of primes | proved | CH20.LEM001, CH10.PROP001, CH10.LEM002 | partial |
+| [CH20.PROP001](Chapters/CH20.md) | Counting every subprimorial below a given error | proved | CH20.LEM001, CH01.LEM001 | partial |
+| [CH20.COR001](Chapters/CH20.md) | The information supplied by the third coordinate | proved | CH20.LEM001, CH20.THM001, CH10.LEM001, CH10.THM002 | partial |
+| [CH20.LEM002](Chapters/CH20.md) | An exact count at every interaction order | proved | CH01.LEM003, CH01.PROP001, CH01.THM002 | partial |
+| [CH20.THM002](Chapters/CH20.md) | The sharp worst mean square over exact supports | proved | CH20.LEM002, CH01.LEM003 | partial |
+| [CH20.PROP002](Chapters/CH20.md) | A quantitative law for the entire random support | proved | CH20.LEM002, CH01.LEM001 | partial |
+| [CH20.COR002](Chapters/CH20.md) | The number and the product of the missing primes | proved | CH20.PROP002 | partial |
+| [CH20.LEM003](Chapters/CH20.md) | The common mass is a rounded reciprocal | proved | CH02.LEM003, CH02.THM002, CH02.THM003, CH02.COR002 | partial |
+| [CH20.THM003](Chapters/CH20.md) | The law of the exceptional mirrors | proved | CH20.LEM003, CH02.COR002, CH05.PROP001 | partial |
+| [CH20.PROP003](Chapters/CH20.md) | The parity spectrum at one length | proved | CH20.LEM003, CH20.THM003, CH02.LEM004, CH02.THM005 | partial |
+| [CH20.COR003](Chapters/CH20.md) | Which prime coordinates carry the odd signs? | proved | CH20.PROP003, CH02.LEM004, CH02.THM002, CH01.LEM003 | partial |
+| [CH20.LEM004](Chapters/CH20.md) | The limiting row at a finite distance in units of p | proved | CH05.LEM001, CH05.PROP003 | partial |
+| [CH20.THM004](Chapters/CH20.md) | The exact band maximum at the edge | proved | CH20.LEM004, CH05.PROP001, CH05.LEM001 | partial |
+| [CH20.PROP004](Chapters/CH20.md) | A fixed-cutoff Chinese Central Theorem beyond the edge | proved | CH05.LEM002, CH05.LEM003, CH05.LEM004, CH05.LEM005, CH05.LEM006, CH05.THM002, CH05.PROP001 | partial |
+| [CH20.COR004](Chapters/CH20.md) | Exactly when the two horizons agree on angular balance | proved | CH20.LEM004, CH20.THM004, CH20.PROP004, CH05.THM002, CH05.COR002, CH05.PROP001 | partial |
+| [CH20.LEM005](Chapters/CH20.md) | A finite test for the joint angles | proved | CH05.LEM002, CH01.LEM003 | partial |
+| [CH20.THM005](Chapters/CH20.md) | Typical prime tuples at growing order | proved | CH20.LEM005, CH01.LEM003, CH01.PROP001, CH05.PROP001, CH05.PROP003 | partial |
+| [CH20.PROP005](Chapters/CH20.md) | The exact pair test and a moving diagonal | proved | CH20.LEM005, CH01.PROP001, CH05.PROP003 | partial |
+| [CH20.COR005](Chapters/CH20.md) | A correlation invisible to every proper subtuple | proved | CH20.LEM005, CH05.PROP003, CH05.LEM001 | partial |
+| [CH20.LEM006](Chapters/CH20.md) | Equal survival and unequal reference populations | proved | CH01.LEM001 | partial |
+| [CH20.THM006](Chapters/CH20.md) | The cost of the missing zeros | proved | CH20.LEM006, CH05.PROP001 | partial |
+| [CH20.PROP006](Chapters/CH20.md) | The logarithmic region for several simultaneous zeros | proved | CH20.THM006, CH01.PROP001, CH05.PROP001 | partial |
+| [CH20.COR006](Chapters/CH20.md) | The TV limit when every zero keeps its prime label | proved | CH20.PROP006, CH20.THM006, CH01.LEM001 | partial |
+| [CH20.LEM007](Chapters/CH20.md) | The three regions and their weights | proved | CH14.LEM001, CH14.THM001, CH18.LEM002, CH05.PROP003 | partial |
+| [CH20.THM007](Chapters/CH20.md) | The signed density of the two boundaries | proved | CH20.LEM007, CH20.LEM004, CH18.LEM001, CH18.LEM002, CH05.THM002 | partial |
+| [CH20.PROP007](Chapters/CH20.md) | How much prime spin the wedge cancels | proved | CH20.THM007, CH20.LEM007, CH14.LEM001, CH18.LEM003, CH20.LEM004 | partial |
+| [CH20.COR007](Chapters/CH20.md) | The strongest sector after the grid correction | proved | CH20.THM007, CH20.LEM004, CH18.LEM001 | partial |
+| [CH20.LEM008](Chapters/CH20.md) | A bound for simultaneous alignment on large denominators | proved | CH05.PROP001, CH05.PROP003, CH01.LEM003 | partial |
+| [CH20.THM008](Chapters/CH20.md) | The sharp grid loss and its unique limiting length | proved | CH20.LEM008, CH20.LEM007, CH18.LEM004 | partial |
+| [CH20.PROP008](Chapters/CH20.md) | The exact angular discrepancy of all three regions | proved | CH20.THM008, CH20.COR007, CH20.LEM007, CH18.LEM004, CH18.PROP004 | partial |
+| [CH20.COR008](Chapters/CH20.md) | The Legendre window mixing theorem | proved | CH20.LEM007, CH20.THM007, CH20.PROP007, CH20.PROP008, CH20.THM001, CH20.COR001, CH20.THM002, CH20.COR003, CH20.COR004, CH20.THM005, CH20.COR005, CH20.LEM006, CH20.COR006 | partial |
 
 ## Approved objectives
 
@@ -541,7 +573,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH17](Chapters/CH17.md) | compounded boundary-energy theorem | CH01, CH04, CH13, CH14, CH16 | 32 |
 | [CH18](Chapters/CH18.md) | bidirectional arithmetic volume rigidity theorem | CH05, CH14, CH16, CH17 | 32 |
 | [CH19](Chapters/CH19.md) | grand cooperation theorem of Primorial Theory | CH06, CH07, CH08, CH09, CH12, CH13, CH14, CH15, CH16, CH17, CH18 | 32 |
-| [CH20](Chapters/CH20.md) | Legendre window mixing theorem | CH16, CH17, CH18, CH19 | 0 |
+| [CH20](Chapters/CH20.md) | Legendre window mixing theorem | CH16, CH17, CH18, CH19 | 32 |
 | [CH21](Chapters/CH21.md) | uniform short-window Primorial theorem | CH16, CH17, CH18, CH19, CH20 | 0 |
 | [CH22](Chapters/CH22.md) | collective spectral rigidity theorem | CH16, CH17, CH20, CH21 | 0 |
 | [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 0 |

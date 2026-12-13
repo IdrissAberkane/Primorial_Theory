@@ -403,3 +403,18 @@ The written arguments establish the general results. The [finite checks](../Sess
 | [FertileBlocks](Checked/FertileBlocks.lean) | 15 | Legal budgets, leaf costs and physical quotas | [Report](FertileBlocks.md) |
 | [SiblingEntropy](Checked/SiblingEntropy.lean) | 19 | Offset identities, lifted digits and integer bounds | [Report](SiblingEntropy.md) |
 | [GrandCooperation](Checked/GrandCooperation.lean) | 12 | Pair switches, threshold counts and signed spin identities | [Report](GrandCooperation.md) |
+
+## Chapter 20 · The Legendre window
+
+[Chapter 20](../Chapters/CH20.md) adds eight units and 108 checked components. [Session 021](../Sessions/021.md) separates these components from the written arguments and the independent computations.
+
+| Unit | Theorems | Checked components | Record |
+|---|---:|---|---|
+| [LegendrePairs](Checked/LegendrePairs.lean) | 13 | Visit counts, slices and interpolation costs | [Report](LegendrePairs.md) |
+| [ConductorLaw](Checked/ConductorLaw.lean) | 13 | Conductor inversion, grouped energy and product counts | [Report](ConductorLaw.md) |
+| [LegendreMirrors](Checked/LegendreMirrors.lean) | 14 | Rounded overlap, parity and joint signs | [Report](LegendreMirrors.md) |
+| [FixedRows](Checked/FixedRows.lean) | 16 | Turn sums, extrema and prime row comparisons | [Report](FixedRows.md) |
+| [JointAngles](Checked/JointAngles.lean) | 13 | Spacing, rank identities and angular correlations | [Report](JointAngles.md) |
+| [LegendreSieve](Checked/LegendreSieve.lean) | 16 | Survival counts and inclusion-exclusion identities | [Report](LegendreSieve.md) |
+| [LegendreCurrent](Checked/LegendreCurrent.lean) | 12 | Run endpoints, spin signs and mean shifts | [Report](LegendreCurrent.md) |
+| [LegendreSectors](Checked/LegendreSectors.lean) | 11 | Sieve arithmetic, grid spacing, merges and deletion costs | [Report](LegendreSectors.md) |

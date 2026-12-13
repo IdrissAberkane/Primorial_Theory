@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt20-10-title pt20-10-desc">
+<title id="pt20-10-title">Four primes with two equal sums</title>
+<desc id="pt20-10-desc">The sums 1019 plus 1033 and 1021 plus 1031 agree. Their reciprocal sums leave a small positive difference.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 20      ·      FIG. 20.10</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Four primes with two equal sums</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The two added angles differ by less than a tenth of a turn throughout both observations at p = 1,450.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="40" y="149" width="440" height="48" rx="7" fill="#DBF0E9"/>
+<text x="260" y="181" font-size="23" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1,019 + 1,033  =  2,052</text>
+<rect x="520" y="149" width="440" height="48" rx="7" fill="#E1ECFB"/>
+<text x="740" y="181" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1,021 + 1,031  =  2,052</text>
+<text x="500" y="229" font-size="18" fill="#102D47" font-weight="550" text-anchor="middle" letter-spacing="0">Signed step per integer    1/1019 + 1/1033 − 1/1021 − 1/1031    ≈    0.00000004445 turns</text>
+<text x="40" y="276" font-size="16" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Run</text>
+<text x="217" y="276" font-size="16" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">First tenth of a turn, enlarged</text>
+<text x="950" y="276" font-size="16" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">Mean spin product</text>
+<text x="40" y="320" font-size="19" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">Fixed</text>
+<text x="40" y="341" font-size="14" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">2,101,050 readings</text>
+<line x1="216" y1="320" x2="756" y2="320" stroke="#D6E4E6" stroke-width="5"/>
+<rect x="216" y="313" width="505" height="14" rx="6" fill="#006E66"/>
+<text x="950" y="325" font-size="22" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">0.31266</text>
+<text x="40" y="394" font-size="19" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">Moving</text>
+<text x="40" y="415" font-size="14" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">1,035,412 readings</text>
+<line x1="216" y1="394" x2="756" y2="394" stroke="#D6E4E6" stroke-width="5"/>
+<rect x="472" y="387" width="249" height="14" rx="6" fill="#215EA6"/>
+<text x="950" y="399" font-size="22" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">0.29045</text>
+<line x1="216" y1="421" x2="216" y2="429" stroke="#102D47" stroke-width="1"/>
+<text x="216" y="450" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0.00</text>
+<line x1="324" y1="421" x2="324" y2="429" stroke="#102D47" stroke-width="1"/>
+<text x="324" y="450" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0.02</text>
+<line x1="432" y1="421" x2="432" y2="429" stroke="#102D47" stroke-width="1"/>
+<text x="432" y="450" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0.04</text>
+<line x1="540" y1="421" x2="540" y2="429" stroke="#102D47" stroke-width="1"/>
+<text x="540" y="450" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0.06</text>
+<line x1="648" y1="421" x2="648" y2="429" stroke="#102D47" stroke-width="1"/>
+<text x="648" y="450" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0.08</text>
+<line x1="756" y1="421" x2="756" y2="429" stroke="#102D47" stroke-width="1"/>
+<text x="756" y="450" font-size="15" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0.10</text>
+<line x1="216" y1="421" x2="756" y2="421" stroke="#516779" stroke-width="1"/>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Both observations end at the same angle. The moving run begins at 1,033² and omits the first half of the strip.</text>
+</g>
+</svg>

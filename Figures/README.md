@@ -436,3 +436,26 @@ Each [chapter figure](../Chapters/CH19.md) is a self-contained SVG. Run its gene
 | [19.14](Original/CH19-14.svg) | [Part G](../Tools/ch19_entropy.py) | One complete triple and one unused sibling |
 | [19.15](Original/CH19-15.svg) | [Part H](../Tools/ch19_cooperation.py) | Three swaps at the same expenditure |
 | [19.16](Original/CH19-16.svg) | [Part H](../Tools/ch19_cooperation.py) | How much spin cancels inside sibling triples? |
+
+## Chapter 20 · The Legendre window
+
+Each [chapter figure](../Chapters/CH20.md) is a self-contained SVG. Run its generator with Python 3 and the option `-B` to reproduce the saved bytes. Use `--write` only when deliberately revising the plate. The [shared layout](../Tools/ch20_plate.py) uses the same dimensions as Chapter 19.
+
+| Plate | Generator | Mathematical content |
+|---|---|---|
+| [20.1](Original/CH20-01.svg) | [Part A](../Tools/ch20_pairs.py) | Two prime coordinates, two costs |
+| [20.2](Original/CH20-02.svg) | [Part A](../Tools/ch20_pairs.py) | How many coordinates identify the integer? |
+| [20.3](Original/CH20-03.svg) | [Part B](../Tools/ch20_conductors.py) | One support wins per character, another in total |
+| [20.4](Original/CH20-04.svg) | [Part B](../Tools/ch20_conductors.py) | How many prime coordinates are absent? |
+| [20.5](Original/CH20-05.svg) | [Part C](../Tools/ch20_mirrors.py) | How many partners survive? |
+| [20.6](Original/CH20-06.svg) | [Part C](../Tools/ch20_mirrors.py) | Which reflections change the sign? |
+| [20.7](Original/CH20-07.svg) | [Part D](../Tools/ch20_rows.py) | How far down the prime list to go |
+| [20.8](Original/CH20-08.svg) | [Part D](../Tools/ch20_rows.py) | Two cutoffs on the same integers |
+| [20.9](Original/CH20-09.svg) | [Part E](../Tools/ch20_angles.py) | The same clocks in two different windows |
+| [20.10](Original/CH20-10.svg) | [Part E](../Tools/ch20_angles.py) | Four primes with two equal sums |
+| [20.11](Original/CH20-11.svg) | [Part F](../Tools/ch20_sieve.py) | Twenty-seven zeros disappear |
+| [20.12](Original/CH20-12.svg) | [Part F](../Tools/ch20_sieve.py) | Which prime labels occur together? |
+| [20.13](Original/CH20-13.svg) | [Part G](../Tools/ch20_circulation.py) | How the moving cutoff changes total spin |
+| [20.14](Original/CH20-14.svg) | [Part G](../Tools/ch20_circulation.py) | The two large spin terms almost cancel |
+| [20.15](Original/CH20-15.svg) | [Part H](../Tools/ch20_sectors.py) | Where the wedge loses the least |
+| [20.16](Original/CH20-16.svg) | [Part H](../Tools/ch20_sectors.py) | How much of the cutoff change is visible? |
