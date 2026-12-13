@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 017.3 · 13 December 2026 · [Orbit the Muhammad polytopes](Sessions/017.3.md)**
+
+The [Chapter 9](Chapters/CH09.md) companion adds drag rotation to both diagonal views and keeps the original front projections available on reset.
+
 **Checkpoint 017.2 · 13 December 2026 · [Muhammad diagonals and binary height](Sessions/017.2.md)**
 
 The [Chapter 9](Chapters/CH09.md) companion adds two linked readings of the same cumulative words. The first puts V to the right and X upward. The second aligns equal binary digit counts. Both trace each exact V diagonal.

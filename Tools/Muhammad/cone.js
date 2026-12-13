@@ -4,7 +4,6 @@ function makeCone(canvas) {
   const matrix=three ? new three.Matrix4() : null, vector=three ? new three.Vector3() : null;
   const tau=Math.PI*2, clamp=(x,a,b)=>Math.max(a,Math.min(x,b));
   const white='#e6f4ff', frame='#8aa8c3', blue='#64a9ff', green='#64dec0', gold='#edc17c';
-  const pointers=new Map(), listeners=[];
   let yaw=.75, pitch=.30, mag=1, config=null, dirty=0, dead=false;
   const originalTouch=canvas.style.touchAction, originalCursor=canvas.style.cursor;
   canvas.style.touchAction='none'; canvas.style.cursor='grab';
@@ -183,34 +182,17 @@ function makeCone(canvas) {
   }
   function zoom(factor){if(factor>0){mag=clamp(mag*factor,.48,5);queue();}}
   function reset(){yaw=.75;pitch=.30;mag=1;queue();}
-  function on(type,fn,opts){
-    canvas.addEventListener(type,fn,opts);listeners.push(()=>canvas.removeEventListener(type,fn,opts));
-  }
-  on('pointerdown',e=>{
-    if(e.button!==0)return;
-    pointers.set(e.pointerId,[e.clientX,e.clientY]);canvas.setPointerCapture(e.pointerId);
-    canvas.style.cursor='grabbing';
-  });
-  on('pointermove',e=>{
-    const from=pointers.get(e.pointerId);if(!from)return;
-    const next=[e.clientX,e.clientY];pointers.set(e.pointerId,next);
-    if(pointers.size===2){
-      const other=[...pointers].find(([id])=>id!==e.pointerId)[1];
-      const distance=p=>Math.hypot(p[0]-other[0],p[1]-other[1]);
-      zoom(distance(next)/Math.max(2,distance(from)));
-    }else if(pointers.size===1){
-      yaw-=(next[0]-from[0])*.009;
-      pitch=clamp(pitch+(next[1]-from[1])*.008,-1.48,1.48);
+  const controls=orbitControls(canvas,{
+    zoom,reset,glide:()=>true,
+    orbit(x,y){
+      yaw-=x*.009;
+      pitch=clamp(pitch+y*.008,-1.48,1.48);
       queue();
     }
   });
-  function up(e){pointers.delete(e.pointerId);if(!pointers.size)canvas.style.cursor='grab';}
-  for(const name of ['pointerup','pointercancel','lostpointercapture'])on(name,up);
-  on('wheel',e=>{e.preventDefault();zoom(Math.exp(-clamp(e.deltaY*(e.deltaMode===1?16:1),-180,180)*.0018));},{passive:false});
-  on('dblclick',reset);
   return {
     update(cfg){config={...cfg};paint();},
     reset,zoom,
-    destroy(){dead=true;cancelAnimationFrame(dirty);listeners.forEach(f=>f());pointers.clear();canvas.style.touchAction=originalTouch;canvas.style.cursor=originalCursor;}
+    destroy(){dead=true;cancelAnimationFrame(dirty);controls.destroy();canvas.style.touchAction=originalTouch;canvas.style.cursor=originalCursor;}
   };
 }

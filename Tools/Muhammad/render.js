@@ -130,6 +130,36 @@ function makePoly(pick,tip,navigate){
    }
    az=angle;alt=elev;
  }
+ function stopSpin(){
+   if(!spin)return;
+   spin=false;state.spin=false;last=0;el('spin').setAttribute('aria-pressed','false');
+ }
+ function restore(){
+   stopSpin();clear();reset();
+ }
+ // Keep a long row visible on narrow screens as it tilts into the vertical.
+ // This uniform fit leaves the user's pan and zoom independent of orientation.
+ function orbitFit(){
+   const f=diagFrame;
+   const lo=[f.cols[0].left-W/2,H/2-f.y0,-f.depth/2];
+   const hi=[f.cols[model.v].right-W/2,H/2-f.top,f.depth/2];
+   function extent(axis){
+     let a=0,b=0;
+     for(let i=0;i<3;i++){
+       const u=axis[i]*lo[i],v=axis[i]*hi[i];
+       a+=Math.min(u,v);b+=Math.max(u,v);
+     }
+     return Math.max(1,-a,b);
+   }
+   return Math.min(1,Math.max(1,W/2-13)/extent(sx),Math.max(1,H/2-16)/extent(sy));
+ }
+ function cameraBasis(){
+   basis();
+   const t=model.diagonal&&model.v?Math.min(1,8*Math.hypot(Math.sin(az/2),Math.sin(alt/2))):0;
+   if(model.diagonal)base=t?1-t*(1-orbitFit()):1;
+   unit=base*mag;
+   return t;
+ }
  function reset(){
    const flat=model.diagonal||model.tree||model.v<3;
    az=flat?0:-.705;alt=flat?0:.445;mag=1;dx=0;dy=0;
@@ -151,7 +181,7 @@ function makePoly(pick,tip,navigate){
  function draw(now){
    frame=0;if(!active||!model||!size())return;
    if(spin&&last)az+=Math.min(50,now-last)*.00032;last=now;
-   basis();unit=base*mag;
+   const tilt=cameraBasis();
    const tree=model.tree,hull=model.hull,labels=state.labels;
    const cum=!!model.cumulative,layer=cum?state.layer:null;
    const diag=!!model.diagonal;
@@ -170,7 +200,7 @@ function makePoly(pick,tip,navigate){
    const firstSpacing=cum&&model.v>0?Math.hypot(pts2[0].x-pts2[1].x,pts2[0].y-pts2[1].y):Infinity;
    const sel=selected, chain=new Set();
    let u=sel;while(u){chain.add(u);u=(tree||cum)?u.parent:u.treeParent}
-   if(diag)diagonalLayout.diagram(bg,model,pts2,state,diagFrame,selected,W,H,mag,dx,dy,ln);
+   if(diag)diagonalLayout.diagram(bg,model,pts2,state,diagFrame,selected,W,H,unit,dx,dy,ln,project,tilt);
    if(!diag&&cum&&state.hull)drawNestedShells(bg,pts2,model,layer,ln);
    if(!cum&&!tree&&state.hull){
     for(const face of hull.faces){
@@ -215,7 +245,7 @@ function makePoly(pick,tip,navigate){
    }
    visible.sort((a,b)=>a.z-b.z);
    if(cum){
-     for(const o of visible)o.order=emphasized(o.node)?4:o.node.v<=1?3:muted(o.node)?0:o.node.v<=2?2:1;
+     for(const o of visible)o.order=emphasized(o.node)?4:tilt?(muted(o.node)?0:1):o.node.v<=1?3:muted(o.node)?0:o.node.v<=2?2:1;
      visible.sort((a,b)=>a.order-b.order);
    }
    pickables=missing.concat(visible);
@@ -236,14 +266,24 @@ function makePoly(pick,tip,navigate){
      const n=o.node, activeNode=n===sel, hover=over?.node===n;
      o.r=activeNode?Math.max(5,r*1.09):r;
      if(diag){
-       const g=diagFrame.cols[n.v],step=g.step*mag;
+       const g=diagFrame.cols[n.v],step=g.step*unit;
        const next=pts2[o.i+1],prev=pts2[o.i-1];
        let nearest=step;
        for(const q of [prev,next])if(q&&q.node.v===n.v)nearest=Math.min(nearest,Math.hypot(q.x-o.x,q.y-o.y));
-       if(model.binary)nearest=Math.min(nearest,diagFrame.dy*mag);
+       if(model.binary)nearest=Math.min(nearest,diagFrame.dy*unit);
        o.r=model.v===0?Math.min(39,W/10):clamp(nearest*(model.binary?.41:.359),1.15,n.v<=1?21:18);
        if(n.v<2&&model.v>0)o.r=Math.max(Math.min(8,step*.42),o.r);
        if(muted(n)&&!activeNode&&!hover)o.r=Math.max(1,o.r*.76);
+       if(tilt&&visible.length<=240){
+         // A node on another diagonal may pass through the same sight line.
+         // Ease the radii down as the projected centres approach one another.
+         let r=o.r;
+         for(const v of visible)if(v!==o){
+           const u=v.x-o.x,w=v.y-o.y;
+           if(Math.abs(u)<r*2.7&&Math.abs(w)<r*2.7)r=Math.min(r,.405*Math.sqrt(u*u+w*w));
+         }
+         o.r+=tilt*(Math.max(1.7,r)-o.r);
+       }
        if(activeNode||hover)o.r=Math.max(o.r,4);
        o.step=step;
      }else if(cum){
@@ -264,7 +304,9 @@ function makePoly(pick,tip,navigate){
        circ(bg,o,o.r*(activeNode?2.45:1.8),glow);
      }
      if(useGL){
-       view.makeScale(o.r,o.r,o.r);view.setPosition(o.x-W/2,H/2-o.y,o.z*unit+(cum?o.order*1200:0));mesh.setMatrixAt(order,view);
+       // Keep very deep zooms inside the camera's near/far planes.
+       const z=diag?o.z*(2100/Math.max(W,H))+o.order*3000:o.z*unit+(cum?o.order*1200:0);
+       view.makeScale(o.r,o.r,o.r);view.setPosition(o.x-W/2,H/2-o.y,z);mesh.setMatrixAt(order,view);
        mesh.setColorAt(order++,new T.Color().setRGB(...[1,3,5].map(i=>parseInt(color.slice(i,i+2),16)/255)));
      }else fallback(o,o.r,color);
    }
@@ -306,55 +348,53 @@ function makePoly(pick,tip,navigate){
      if(dist<=Math.max(7,o.r+3)&&dist<dd){best=o;dd=dist}
    }return best;
  }
- const pointers=new Map();
+
  function zoom(q,x=W/2,y=H/2){
-   const prev=mag;mag=clamp(mag*q,.22,model?.diagonal?Math.max(40,42/Math.min(diagFrame.dy,diagFrame.cols[model.v].step)):model?.tree?Math.max(10,38/base):model.cumulative?Math.max(10,135/base):8);
+   const prev=mag;mag=clamp(mag*q,.22,model?.diagonal?Math.max(40,42/(base*Math.min(diagFrame.dy,diagFrame.cols[model.v].step))):model?.tree?Math.max(10,38/base):model.cumulative?Math.max(10,135/base):8);
    dx=(dx+W/2-x)*mag/prev+x-W/2;dy=(dy+H/2-y)*mag/prev+y-H/2;request();
  }
  function clear(){over=null;tip();request()}
- function pixel(e){const b=front.getBoundingClientRect();return [e.clientX-b.left,e.clientY-b.top]}
- front.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-clamp(e.deltaY*(e.deltaMode===1?16:1),-180,180)*.0024),...pixel(e));clear()},{passive:false});
- front.onpointerdown=e=>{
-   front.setPointerCapture(e.pointerId);const [x,y]=pixel(e);
-   pointers.set(e.pointerId,{x,y,x0:x,y0:y,drag:false,pan:e.shiftKey||e.button===1||model.diagonal||model.tree||model.v<3});
-   if(pointers.size>1)for(const p of pointers.values())p.drag=true;
-   clear();
- };
- front.onpointermove=e=>{
-   const [x,y]=pixel(e),p=pointers.get(e.pointerId);
-   if(!p){
-    if(e.pointerType==='touch')return;
-    over=hit(x,y);front.style.cursor=over?'pointer':'grab';tip(over,x,y);request();return;
+ function pan(a,b){dx+=a;dy+=b;request()}
+ function orbit(a,b){
+   if(model.tree||!model.v)return pan(a,b);
+   stopSpin();cameraBasis();
+   // Rotate about the point underneath the centre when zoomed and panned.
+   // Preserve the selected point as pivot if it was explicitly centred.
+   const track=(dx||dy)&&mag>1.01;
+   let pivot;
+   if(track){
+     const selectedPoint=pts[model.nodes.indexOf(selected)];
+     const z=selectedPoint?coord(selectedPoint)[2]:0;
+     pivot=focus.map((w,j)=>w-sx[j]*dx/unit+sy[j]*dy/unit+sz[j]*z);
    }
-   const a=x-p.x,b=y-p.y;
-   if(pointers.size===2){
-    let q=[...pointers.values()].find(z=>z!==p);
-    zoom(Math.hypot(x-q.x,y-q.y)/Math.max(2,Math.hypot(p.x-q.x,p.y-q.y)),(x+q.x)/2,(y+q.y)/2);
-    dx+=a/2;dy+=b/2;
-   }else{
-    if(Math.hypot(x-p.x0,y-p.y0)>3)p.drag=true;
-    if(p.drag){if(p.pan){dx+=a;dy+=b}else{az-=a*.009;alt=clamp(alt+b*.009,-1.52,1.52)}}
+   az-=a*.008;alt=clamp(alt+b*.007,-1.52,1.52);
+   if(pivot){
+     cameraBasis();
+     const [u,v]=coord(pivot);dx=-u*unit;dy=v*unit;
    }
-   p.x=x;p.y=y;request();
- };
- front.onpointerup=e=>{
-   const p=pointers.get(e.pointerId);pointers.delete(e.pointerId);if(!p||p.drag)return;
-   const o=hit(...pixel(e));if(o)pick(o);
- };
- front.onpointercancel=front.onlostpointercapture=e=>pointers.delete(e.pointerId);
- front.onpointerleave=clear;front.ondblclick=reset;
+   request();
+ }
+ const controls=orbitControls(front,{
+   zoom,pan,orbit,clear,reset:restore,glide:()=>!model.tree&&model.v>0,
+   click(x,y){const o=hit(x,y);if(o)pick(o)},
+   hover(x,y){over=hit(x,y);front.style.cursor=over?'pointer':'grab';tip(over,x,y);request()}
+ });
  front.onkeydown=e=>{
   if(['ArrowRight','ArrowLeft','ArrowUp','ArrowDown','+','=','-','0','Home'].includes(e.key))e.preventDefault();else return;
-  if(e.key.startsWith('Arrow'))navigate(['ArrowRight','ArrowDown'].includes(e.key)?1:-1);
-  else if(e.key==='Home'||e.key==='0')reset();else zoom(e.key==='-'?.8:1.25);
+  if(e.key.startsWith('Arrow')&&e.shiftKey){
+    orbit(e.key==='ArrowRight'?17:e.key==='ArrowLeft'?-17:0,e.key==='ArrowUp'?-15:e.key==='ArrowDown'?15:0);
+  }else if(e.key.startsWith('Arrow'))navigate(['ArrowRight','ArrowDown'].includes(e.key)?1:-1);
+  else if(e.key==='Home'||e.key==='0')restore();else zoom(e.key==='-'?.8:1.25);
  };
  return {show(m,s,sel,refit=false){
-   active=true;selected=sel;state=s;spin=!!(s.spin&&!m.diagonal&&!m.tree&&m.v>=3);
+   active=true;selected=sel;state=s;spin=!!(s.spin&&!m.tree&&m.v>0);
    if(m!==model||refit){layout(m);over=null;reset()}request()
- },pause(){active=false;spin=false;over=null;tip()},zoom,reset,resize:request,
- focus(){const i=model.nodes.indexOf(selected);if(i<0)return;basis();mag=model.diagonal?Math.max(1.2,38/Math.min(diagFrame.dy,diagFrame.cols[selected.v].step)):Math.max(1,Math.min((model.cumulative?94:38)/base,model.tree?50000:model.cumulative?16:7));const [x,y]=coord(pts[i]);dx=-x*base*mag;dy=y*base*mag;request()},
+ },pause(){active=false;spin=false;over=null;controls.cancel();tip()},zoom,reset:restore,resize:request,
+ focus(){const i=model.nodes.indexOf(selected);if(i<0)return;basis();mag=model.diagonal?Math.max(1.2,38/(base*Math.min(diagFrame.dy,diagFrame.cols[selected.v].step))):Math.max(1,Math.min((model.cumulative?94:38)/base,model.tree?50000:model.cumulative?16:7));const [x,y]=coord(pts[i]);dx=-x*base*mag;dy=y*base*mag;request()},
  frameLayer(t){
-   if(!model.cumulative||model.diagonal||t===null)return;
+   // Switching diagonal restores the whole drawing at the current angle.
+   if(model.diagonal){mag=1;dx=0;dy=0;clear();return}
+   if(!model.cumulative||t===null)return;
    basis();
    let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;
    for(let i=0;i<model.layers[t];i++){

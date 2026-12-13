@@ -132,8 +132,8 @@ function highlight(d){
    if(model.diagonal&&S.selected.v!==S.layer)S.selected=siteOf(S.selected,S.layer);
  }
  S.section=sectionFor(S.selected);
- render(true);
- if(S.blocks&&S.layer!==null&&S.v>3)poly.frameLayer(S.layer);
+ render(!model.diagonal);
+ if(model.diagonal||S.blocks&&S.layer!==null&&S.v>3)poly.frameLayer(S.layer);
 }
 function txtSelection(){
  const list=ACV.rows[S.v],holes=model.hull.holes.length;
@@ -141,7 +141,7 @@ function txtSelection(){
  $('stageTitle').textContent=S.tree?'Reduced ACV tree':names[S.v]||'Three-dimensional section';
  $('caption').innerHTML=S.tree?`<b>${nf(model.nodes.length)}</b> endpoints from 1 · dashed V edges · solid X edges`:
    `<b>${model.nodes.length}</b> ${S.v>3?'sites in section':model.nodes.length===1?'occupied site':'occupied sites'}${S.v>3?' '+(S.section+1)+' of '+sections.length:''} · <b>${holes}</b> forbidden${S.v===3?' · sloping roof':''}`;
- $('hint').textContent=(S.tree||S.v<3?'Drag to pan':'Drag to orbit · Shift to pan')+' · Scroll to zoom';
+ $('hint').textContent=(S.tree||!S.v?'Drag to pan · Scroll to zoom':'Drag to orbit · Shift-drag to pan · Pinch to zoom');
  $('legend').innerHTML=(S.mod===3?`<span>${dot('A')}A · −1</span><span>${dot('B')}B · 0</span><span>${dot('C')}C · +1</span>`:
     `<span>−${(S.mod-1)/2} <i class="scale"></i> +${(S.mod-1)/2}</span><span>mod ${S.mod}</span>`)+
     (S.gaps&&!S.tree&&holes?'<span><i class="hole">⊗</i> Blocked</span>':'');
@@ -161,9 +161,9 @@ function diagonalText(){
  $('overline').textContent='Cumulative  /  V ≤ '+S.v;
  $('stageTitle').textContent='Muhammad polytope '+M(S.v);
  $('caption').innerHTML=`<b style="color:${diagonalLayout.tint(j,model)}">${t}</b> · exactly ${j} V · <b>${nf(nb)}</b> endpoint${nb===1?'':'s'} · <b>${nf(model.nodes.length)}</b> total`;
- $('hint').textContent='Drag to pan · Scroll to zoom';
+ $('hint').textContent=S.v?'Two-finger drag to orbit · Pinch to zoom':'Pinch to zoom';
  $('legend').innerHTML+=(S.v?`<span class="keyEdge solid">V</span><span class="keyEdge realX">X</span>${S.bridges&&S.v>1?'<span class="keyEdge join">Diagonal guide</span>':''}`:'');
- $('axisNote').textContent=S.binary?'Equal bit lengths share a row':'Mint rings · '+S.selected.bits+(S.selected.bits===1?' bit':' bits');
+ $('axisNote').textContent=S.v?'Drag to orbit · Shift-drag to pan':'Root · 1 bit';
 }
 function massPanel(){
  const scope=S.scope, a=ACV.stats(scope==='exact'?ACV.rows[S.v]:ACV.capped(S.v)), other=scope==='rest';
@@ -243,8 +243,8 @@ function panelPoly(){
  'Six columns have lengths 2, 3, 0, 0, 3 and 4. The launches at 69 and 45 are blocked. Select a crossed ring to see why.'
  ];
  const note=model.diagonal?(S.binary?
-   'Each row contains numbers of one binary length. V raises the length by two bits. X can change it by one or leave it unchanged. The brighter band follows the selected endpoint.':
-   'Every V moves right. Every X moves up. The gold trace joins all words using the full V budget. A dashed section connects two runs on the same diagonal. Select a diagonal below the drawing to follow it with the arrows.'):
+   'From the front, each row contains numbers of one binary length. Drag to see the selected bit plane from the side. V raises the length by two bits. X can change it by one or leave it unchanged. The brighter band follows the selected endpoint.':
+   'From the front, V moves right and X moves up. Drag to see binary length in depth. The mint plane passes through all numbers of the selected length. The gold trace joins all words using the full V budget. A dashed section connects two runs on the same diagonal. Select a diagonal below the drawing to follow it with the arrows.'):
    S.cumulative?
    (S.v===0?blocks[0]:'The gold segment joins 1, 5 and 3. Each V opens the next coordinate at 1. Each X adds one to it. Earlier words keep zero in every unused coordinate.'+(S.v>3?' Higher axes are projected into 3D. Emphasize a smaller polytope to inspect it in place.':'')):
    S.tree?'Every node is a distinct odd integer. Solid edges are X steps. Dashed edges spend one V. Zoom in to separate dense rows.':blocks[S.v]||'The prefix fixes the first '+(S.v-3)+' run lengths. This hull is computed from the occupied sites of the displayed section. Counts below the plot cover the whole budget.';
@@ -256,10 +256,10 @@ function renderPoly(reset){
  seg('tree',S.tree);seg('sites',!S.tree&&!S.cumulative);seg('cumulative',!!model.diagonal);seg('blocks',S.blocks);layerPanel();
  $('axisRow').hidden=!model.diagonal;seg('axis',!S.binary);seg('binary',S.binary);
  $('bridges').hidden=!model.diagonal||S.v<2;seg('bridges',S.bridges);
- $('front').setAttribute('aria-label',model.diagonal?'Muhammad diagonals. Drag to pan, use the arrows to follow a diagonal and plus or minus to zoom.':'Polytope. Drag to orbit, use arrow keys to select nodes and plus or minus to zoom.');
+ $('front').setAttribute('aria-label',model.diagonal?'Muhammad diagonals. Drag or use Shift and arrow keys to rotate. Shift-drag to pan. Arrows select a word. Plus or minus zooms. Home restores the front view.':'Polytope. Drag to orbit, use arrow keys to select nodes and plus or minus to zoom.');
  $('mod').value=S.mod;
  for(const prop of ['labels','spin','hull','gaps'])seg(prop,S[prop]);
- $('spin').hidden=model.diagonal||S.tree||S.v<3;$('hull').hidden=model.diagonal||S.tree||S.v<2;$('gaps').hidden=S.tree||!model.hull.holes.length;
+ $('spin').hidden=S.tree||!S.v;$('hull').hidden=model.diagonal||S.tree||S.v<2;$('gaps').hidden=S.tree||!model.hull.holes.length;
  $('sliceBox').hidden=S.tree||S.cumulative||S.v<=3;$('slice').value=S.section;
  $('zoomers').hidden=false;txtSelection();if(model.diagonal)diagonalText();panelPoly();poly.show(model,S,viewNode,reset);
 }
@@ -329,7 +329,7 @@ function renderConic(){
  $('overline').textContent=(space?'3D cone':'D, Y plane')+'  /  '+(grid?'Exact budgets':'Mixed budget');
  $('stageTitle').textContent=grid?'Pascal ∩ Muhammad':classify(eps);
  $('caption').innerHTML=grid?`<b>${k} X</b> and <b>${v} V</b> · ${k&&v?'common focus at O · 90° in the plane':'zero budget ray'}`:`<span class="mathline">T − εD = B</span> &nbsp;·&nbsp; eccentricity <b>${round(Math.abs(eps))}</b>`;
- $('hint').textContent=space?'Drag to orbit · Scroll to zoom':'Select any crossing';
+ $('hint').textContent=space?'Two-finger drag to orbit · Pinch to zoom':'Select any crossing';
  $('legend').innerHTML=(grid?swatch('#64a9ff','Pascal · X')+swatch('#64dec0','Muhammad · V'):swatch('#edc17c','Mixed cut'))+(space?swatch('#93aabf','Dashed reflection'):(grid&&C.region?swatch('#edc17c','Both ceilings'):'')+'<span><i class="emptyRing"></i> Empty</span>');
  if(grid){
    $('lower').innerHTML=metric('D · excess',round(k-v))+metric('Y · ordinate',round(2*Math.sqrt(k*v)))+metric('T · length',k+v)+metric('Words',nf(C.counts(k,v)))+`<button class="action" data-act="tilt">Tilt the plane ${ico('arrow')}</button>`;
@@ -478,6 +478,9 @@ const guidePages=[
  <p>The small chart in the inspector groups the endpoints by digit length, with the smallest values first. Dense rows show counts. Select the chart or <strong>Binary height</strong> to expand it and see the connections. Each band is one bit high. The selected band is shaded. For example, 17, 21 and 25 are all in the five-bit band. In the action view, mint rings mark other visible numbers of the same length. At small scales, zoom in for the individual labels and rings. A label of 5b means five binary digits.</p>
  ${equation('ℓ(x) = ⌊log₂ x⌋ + 1<br>2<sup>ℓ − 1</sup> ≤ x &lt; 2<sup>ℓ</sup>')}
  <p>V writes 01 on the right of the binary number and always adds two bits. That is why a V edge rises by two rows in this view. The same words, diagonals and selection pass between the two layouts. In the height view, horizontal spacing separates labels within each diagonal.</p>
+ <h3>Rotate the diagonals</h3>
+ <p>In the action view, depth measures binary length. In the binary view, depth measures the position in the highest diagonal after adding the unused Vs. Horizontal spacing is adjusted in each drawing to separate the labels.</p>
+ <p>With 25 selected, rotate the drawing. The mint plane passes through 17, 19, 21, 23, 25 and 29 at a budget of three Vs. All six have five bits. Double-click to return to the front.</p>
  <h3>3D blocks · keep every endpoint</h3>
  <p>Each V begins a block. Count that V and the consecutive X letters that follow it. The length of an active block is 1 + <i>h</i>, where <i>h</i> counts only X. A zero marks an unused block. The numbers in the inspector are in chronological order.</p>
  ${equation('M₀ ⊂ M₁ ⊂ M₂ ⊂ M₃ ⊂ ···')}
@@ -495,7 +498,10 @@ const guidePages=[
  <p>At budgets 4 through 9 the prefix selector fixes the early coordinates. The display takes the convex hull of legal sites in the last three coordinates of that section. Axis lengths are adjusted to separate columns. The arithmetic uses the integer coordinates in the inspector.</p>
  <table><thead><tr><th>V</th><th>Sites</th><th>Endpoints ≤ V</th><th>Max X</th></tr></thead><tbody>${ACV.rows.map((r,v)=>`<tr><td>${v}</td><td>${nf(r.length)}</td><td>${nf(ACV.capped(v).length)}</td><td>${limits[v]}</td></tr>`).join('')}</tbody></table>
  <p>All runs shown here were followed to their first B. These are computed maxima for the displayed budgets. No horizontal cutoff is imposed.</p>
- <h3>Move through the drawing</h3><p>Drag to orbit in three dimensions. Hold Shift to pan. Flat views pan on drag. Scroll or pinch to zoom, double-click to fit. Select a sphere or use the arrow keys on the drawing. The target button centers the current label. In dense trees, use it to inspect a branch.</p>
+ <h3>Move through the drawing</h3>
+ <p>Drag to rotate. On a trackpad, use two fingers, or double-click and hold the second click while dragging. On a mouse, either button works. Hold Shift while dragging to pan the polytope. The tree stays flat and pans on drag.</p>
+ <p>Pinch or turn the mouse wheel to zoom. You can also hold Option while scrolling. Double-click without dragging to fit the drawing. The curved arrow restores the starting view. The orbit button rotates continuously until you stop it or drag.</p>
+ <p>Click a sphere to inspect its word. The arrow keys step between words. Hold Shift with an arrow key to rotate, or press Home to reset. The target button centers the selected endpoint.</p>
  <p class="note">Primorial Theory · Chapter 9 · Theorem 12 and Proposition 6</p>`,
  `<h3>One word, two budgets</h3>
  <p>Keep both counts before merging sites. Write <i>k</i> for the number of X letters and <i>v</i> for the number of V letters. Each pair can carry several words. Let the length of a word be the distance from the origin, and its excess of X over V be the first coordinate.</p>

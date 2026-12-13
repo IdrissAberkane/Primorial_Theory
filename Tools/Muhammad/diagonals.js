@@ -27,7 +27,10 @@ const diagonalLayout=(()=>{
        if(binary?column<0||used.has(n.bits)||Math.abs(n.bits-row[n.idx-1].bits)>1:newRun){column++;used.clear()}
        if(binary)used.add(n.bits);
        maxBits=Math.max(n.bits,maxBits);
-       points.push([column,binary?n.bits-1:ranks.get(n),0]);
+       // The complementary ordinate supplies genuine depth while preserving
+       // the original x and y coordinates of both front projections.
+       const rank=ranks.get(n);
+       points.push([column,binary?n.bits-1:rank,binary?rank:n.bits-1]);
      }
      groups.push({j,start,count:row.length,columns:column+1});
    }
@@ -46,6 +49,8 @@ const diagonalLayout=(()=>{
    const sum=weights.reduce((a,b)=>a+b,0);
    const minWidth=Math.min(narrow?32:53,width*(m.binary?.49:.74)/weights.length);
    const dy=height/Math.max(1,m.height-1);
+   const depthSteps=Math.max(1,(m.binary?ACV.rows[m.v].length:m.maxBits)-1);
+   const depth=.78*Math.min(height,width),dz=depth/depthSteps;
    const out=[],cols=[];let left=x0;
    for(const g of m.groups){
      const w=minWidth+(width-minWidth*weights.length)*weights[g.j]/sum;
@@ -53,14 +58,50 @@ const diagonalLayout=(()=>{
      const mid=left+w/2;
      cols.push({left,mid,right:left+w,step});
      for(let i=g.start;i<g.start+g.count;i++){
-       const [x,y]=m.points[i];
-       out.push([m.v===0?0:left+step*(x+.5)-W/2,H/2-y0+dy*y,0]);
+       const [x,y,z]=m.points[i];
+       out.push([m.v===0?0:left+step*(x+.5)-W/2,H/2-y0+dy*y,m.v===0?0:dz*z-depth/2]);
      }
      left+=w;
    }
-   return {out,cols,dy,x0,y0,top};
+   return {out,cols,dy,x0,y0,top,depth,dz};
  }
- function diagram(ctx,m,screen,s,frame,selected,W,H,mag,dx,dy,ln){
+ // In orbit the equal-length sheet is anchored in world coordinates.
+ // A fixed screen grid would give incorrect bit readings after a drag.
+ function bitPlane(ctx,m,frame,selected,W,H,project,ln,text){
+   const x0=frame.cols[0].left-W/2,x1=frame.cols[m.v].right-W/2;
+   const y0=H/2-frame.y0,y1=y0+(m.height-1)*frame.dy;
+   const z0=-frame.depth/2,z1=-z0;
+   const corner=(x,b,t)=>project(m.binary?[x,y0+frame.dy*b,t]:[x,t,z0+frame.dz*b]);
+   const low=m.binary?z0:y0,high=m.binary?z1:y1;
+   const band=b=>[corner(x0,b,low),corner(x1,b,low),corner(x1,b,high),corner(x0,b,high)];
+   const a=band(0),b=band(m.maxBits-1),sheet=band(selected.bits-1);
+   const gray='#94b6d02e';
+   for(let j=0;j<4;j++){
+     ln(ctx,a[j],b[j],gray,1);
+     ln(ctx,a[j],a[(j+1)%4],gray,1);
+     ln(ctx,b[j],b[(j+1)%4],gray,1);
+   }
+   for(let j=1;j<m.maxBits-1;j++){
+     if(j===selected.bits-1)continue;
+     const c=band(j);
+     ln(ctx,c[0],c[1],'#95aec825',1,[3,5]);
+   }
+   for(const g of m.groups.slice(1)){
+     const x=frame.cols[g.j].left-W/2;
+     ln(ctx,project([x,y0,z0]),project([x,y0,z1]),'#95aec82a',1,[3,5]);
+   }
+   ctx.beginPath();sheet.forEach((v,i)=>i?ctx.lineTo(v.x,v.y):ctx.moveTo(v.x,v.y));ctx.closePath();
+   ctx.fillStyle='#73deca10';ctx.fill();
+   for(let j=0;j<4;j++)ln(ctx,sheet[j],sheet[(j+1)%4],'#77d6c78c',1.25);
+   const label=selected.bits+(selected.bits===1?' bit':' bits');
+   const start=sheet.reduce((p,q)=>p.x+.12*p.y<q.x+.12*q.y?p:q);
+   const x=Math.max(29,Math.min(W-29,start.x)),y=Math.max(12,Math.min(H-12,start.y-10));
+   if(start.x>=-26&&start.x<=W+26&&start.y>-10&&start.y<H+10){
+     ctx.fillStyle='#112a31';ctx.beginPath();ctx.roundRect(x-25,y-9,50,18,6);ctx.fill();
+     text(x,y+.4,label,'#8de6da',11,600);
+   }
+ }
+ function diagram(ctx,m,screen,s,frame,selected,W,H,mag,dx,dy,ln,project,tilt){
    const X=a=>W/2+dx+(a-W/2)*mag;
    const Y=a=>H/2+dy+(a-H/2)*mag;
    const dim=n=>s.layer!==null&&s.layer!==n.v;
@@ -71,7 +112,12 @@ const diagonalLayout=(()=>{
      ctx.font=weight+' '+s+'px -apple-system, BlinkMacSystemFont, Arial, sans-serif';ctx.fillText(t,x,y)
    };
    ctx.save();ctx.globalAlpha=1;
-   if(m.binary&&m.v>0){
+   if(tilt&&m.v>0){
+     ctx.globalAlpha=tilt;
+     bitPlane(ctx,m,frame,selected,W,H,project,ln,text);
+   }
+   ctx.globalAlpha=1-tilt;
+   if(tilt<1&&m.binary&&m.v>0){
      const h=frame.dy*mag;
      for(let b=1;b<=m.maxBits;b++){
        const y=Y(frame.y0-(b-1)*frame.dy);
@@ -82,7 +128,7 @@ const diagonalLayout=(()=>{
        if(picked||h>=12||b%2===1)text(small?26:42,y,b+(small?'b':b===1?' bit':' bits'),picked?'#8aead9':'#99b1c6',small?10:11,picked?700:500,'right');
      }
    }
-   if(m.v>0)for(const g of m.groups){
+   if(tilt<1&&m.v>0)for(const g of m.groups){
      const j=g.j,{left,mid,right}=frame.cols[j],a=X(left),b=X(right);
      if(b<0||a>W)continue;
      const active=j===hot, tone=tint(j,m),wide=b-a;
@@ -118,8 +164,10 @@ const diagonalLayout=(()=>{
        const color=active?'#ddf5ff':'#8ca8c6';
        ln(ctx,p,q,color,active?2.1:span>40?1.3:1);
        if(span>52&&(active||g.count<=80)&&!m.binary){
-         const x=q.x-Math.min(33,span*.36),y=q.y;
-         ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x-6,y-3.4);ctx.lineTo(x-6,y+3.4);ctx.fill()
+         const ux=(q.x-p.x)/span,uy=(q.y-p.y)/span,t=Math.min(33,span*.36);
+         const x=q.x-t*ux,y=q.y-t*uy;
+         ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(x,y);
+         ctx.lineTo(x-6*ux+3.4*uy,y-6*uy-3.4*ux);ctx.lineTo(x-6*ux-3.4*uy,y-6*uy+3.4*ux);ctx.fill()
        }
      }
    }

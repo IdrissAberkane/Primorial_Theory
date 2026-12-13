@@ -2,12 +2,12 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark"><meta name="theme-color" content="#0d131c">
-<title>Muhammad Polytopes V3 · ACV Laboratory</title>
+<title>Muhammad Polytopes V4 · ACV Laboratory</title>
 <style>/*STYLE*/
 </style></head>
 <body>
 <header>
- <div class="brand"><svg viewBox="0 0 42 42" width="40" height="40" fill="none" aria-hidden="true"><g stroke="#74d9ce" stroke-width="1.55" stroke-linejoin="round"><path d="M5 30 18 37 36 28 5 30V13L18 5 36 10V28M5 13 36 10M18 5V37"/><path d="M5 30 18 5 36 28" stroke-opacity=".43"/></g><g fill="#88e7da"><circle cx="5" cy="30" r="2.7"/><circle cx="36" cy="28" r="2.7"/><circle cx="18" cy="37" r="2.6"/><circle cx="5" cy="13" r="2.5"/><circle cx="36" cy="10" r="2.6"/><circle cx="18" cy="5" r="3"/></g></svg><div><h1>Muhammad Polytopes</h1><div class="micro">ACV · Arithmetic geometry · V3</div></div></div>
+ <div class="brand"><svg viewBox="0 0 42 42" width="40" height="40" fill="none" aria-hidden="true"><g stroke="#74d9ce" stroke-width="1.55" stroke-linejoin="round"><path d="M5 30 18 37 36 28 5 30V13L18 5 36 10V28M5 13 36 10M18 5V37"/><path d="M5 30 18 5 36 28" stroke-opacity=".43"/></g><g fill="#88e7da"><circle cx="5" cy="30" r="2.7"/><circle cx="36" cy="28" r="2.7"/><circle cx="18" cy="37" r="2.6"/><circle cx="5" cy="13" r="2.5"/><circle cx="36" cy="10" r="2.6"/><circle cx="18" cy="5" r="3"/></g></svg><div><h1>Muhammad Polytopes</h1><div class="micro">ACV · Arithmetic geometry · V4</div></div></div>
  <nav class="tabs" aria-label="Laboratory views"><button id="polyTab" data-go="poly" aria-pressed="true"><i data-icon="cube"></i>Polytopes</button><button id="conicTab" data-go="conic"><i data-icon="conic"></i>Conic sections</button></nav>
  <div class="tools"><button id="info" class="ghost"><i data-icon="book"></i><span>Field guide</span></button><button id="expand" class="icon" title="Expand laboratory" aria-label="Expand laboratory"><i data-icon="expand"></i></button></div>
 </header>
@@ -35,7 +35,7 @@
     <svg id="plot" xmlns="http://www.w3.org/2000/svg" hidden></svg><canvas id="cone" hidden></canvas>
     <div id="tooltip" hidden></div>
    </div>
-   <div id="zoomers"><button class="icon" id="plus" data-icon="plus" title="Zoom in" aria-label="Zoom in"></button><button class="icon" id="minus" data-icon="minus" title="Zoom out" aria-label="Zoom out"></button><button class="icon" id="reset" data-icon="reset" title="Fit and reset camera" aria-label="Fit and reset camera"></button></div>
+   <div id="zoomers"><button class="icon" id="plus" data-icon="plus" title="Zoom in" aria-label="Zoom in"></button><button class="icon" id="minus" data-icon="minus" title="Zoom out" aria-label="Zoom out"></button><button class="icon" id="reset" data-icon="reset" title="Restore the starting view (double-click or Home)" aria-label="Fit and reset camera"></button></div>
    <div id="layerBox" hidden><label class="micro" id="layerLabel" for="layerSelect">Emphasize</label><div id="layerButtons" class="seg"></div><select id="layerSelect" aria-label="Emphasize an embedded polytope"></select><span id="layerTotal"></span></div>
    <div id="sliceBox" hidden><label class="micro" for="slice">Fixed prefix</label><select id="slice"></select><button id="slicePrev" class="icon" data-icon="left" aria-label="Previous section"></button><button id="sliceNext" class="icon" data-icon="right" aria-label="Next section"></button></div>
    <div class="stagefoot"><div id="legend"></div><span id="hint"></span></div>
@@ -55,6 +55,7 @@
 /*ENGINE*/
 /*HULL*/
 /*CHART*/
+/*GESTURES*/
 /*CONE*/
 /*CUMULATIVE*/
 /*DIAGONALS*/

@@ -188,6 +188,7 @@ function qa(){
  function checkCumulative(){
    assert(S.cumulative&&model.cumulative&&!S.tree&&!S.blocks&&model.diagonal&&!S.binary,'Diagonals should be the initial view');
    assert.equal($('cumulative').getAttribute('aria-pressed'),'true');
+   checkDiagonalCamera();
    checkProjection(false);
    checkBinary();
    $('blocks').click();drain();
@@ -195,6 +196,73 @@ function qa(){
    assert.equal($('blocks').getAttribute('aria-pressed'),'true');
    checkProjection(true);
    $('sites').click();drain();assert(!S.cumulative&&!S.tree);polyChecks();
+ }
+ function checkDiagonalCamera(){
+   const f=$('front'),selection=S.selected;
+   const capture=()=>new Map(poly.getScreen().map(o=>[o.value,o]));
+   const distance=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
+   const mouse={clientX:32,clientY:100,pointerId:1,pointerType:'mouse',button:0,buttons:1};
+   function drag(extra={}){
+     const start={...mouse,...extra},end={...start,clientX:start.clientX+57,clientY:start.clientY+33};
+     f.fire('pointerdown',start);
+     if(start.button===2)assert(f.fire('contextmenu',start).defaultPrevented,'Secondary drag opened a menu');
+     f.fire('pointermove',{...end,button:-1});drain();
+     f.fire('pointerup',{...end,buttons:0});drain();
+     assert(S.selected===selection,'Dragging selected a different word');
+     return capture();
+   }
+   for(const view of ['axis','binary']){
+     $(view).click();drain();
+     const front=capture();
+     assert.equal(front.size,27);
+     if(view==='axis'){
+       assert.equal(front.get('1').y,front.get('5').y);
+       assert.equal(front.get('5').x,front.get('3').x);
+     }else assert.equal(front.get('17').y,front.get('25').y);
+     function restore(home=false){
+       if(home)f.fire('keydown',{key:'Home'});else $('reset').click();
+       drain();assert.deepEqual(capture(),front,'Reset lost the '+view+' front projection');
+     }
+     // These triples line up from the front. Their third coordinates differ,
+     // so they span area after an oblique turn. Tilting a flat page cannot do this.
+     function orbit(screen){
+       const [p,q,r]=(view==='axis'?['17','7','9']:['17','21','25']).map(v=>screen.get(v));
+       const area=(q.x-p.x)*(r.y-p.y)-(r.x-p.x)*(q.y-p.y);
+       assert(Math.abs(area)>1,'Expected a 3D orbit in '+view);
+     }
+     orbit(drag());
+     highlight('3');drain();assert.equal(capture().size,27);orbit(capture());
+     highlight('all');drain();orbit(capture());restore(true);
+     $('spin').click();tick();tick();tick();assert(S.spin);
+     orbit(drag());assert(!S.spin,'A manual drag must stop automatic rotation');restore();
+     orbit(drag({button:2,buttons:2}));restore();
+     f.fire('pointerdown',mouse);f.fire('pointerup',{...mouse,buttons:0});
+     const turned=drag({detail:2});orbit(turned);
+     f.fire('dblclick',{...mouse,buttons:0,detail:2,clientX:89,clientY:133});drain();
+     assert.deepEqual(capture(),turned,'Double-click drag snapped back');
+     const target=[...turned.values()].find(o=>o.value!==String(selection.x)&&o.x>0&&o.y>0&&
+       o.x<f.clientWidth&&o.y<f.clientHeight&&distance(o,front.get(o.value))>8);
+     assert(target);pointer(target);assert.equal(S.selected.x.toString(),target.value,'Missed a rotated endpoint');
+     selectNode(selection);drain();
+     f.fire('dblclick',{...mouse,buttons:0,detail:2});drain();assert.deepEqual(capture(),front,'Stationary double-click should fit');
+     const pan=drag({shiftKey:true}),dx=pan.get('1').x-front.get('1').x,dy=pan.get('1').y-front.get('1').y;
+     assert(dx>10&&dy>10);
+     for(const [v,o] of pan)assert(Math.hypot(o.x-front.get(v).x-dx,o.y-front.get(v).y-dy)<1e-6);
+     restore();
+     const zoomed=()=>{const z=capture();assert(distance(z.get('5'),z.get('17'))>distance(front.get('5'),front.get('17')))};
+     const wheel={clientX:450,clientY:240,deltaMode:0,deltaX:0,deltaY:-25};
+     assert(f.fire('wheel',{...wheel,deltaX:-40}).defaultPrevented);drain();orbit(capture());restore();
+     f.fire('wheel',{...wheel,deltaMode:1,deltaY:-3});drain();zoomed();restore();
+     f.fire('wheel',{...wheel,ctrlKey:true});drain();zoomed();restore();
+     f.fire('gesturestart',{scale:1});f.fire('gesturechange',{scale:1.15});f.fire('gestureend');drain();zoomed();restore();
+     const touch=(type,pointerId,clientX)=>f.fire(type,{pointerId,clientX,clientY:240,pointerType:'touch',button:0});
+     touch('pointerdown',2,350);touch('pointerdown',3,550);
+     touch('pointermove',2,335);touch('pointermove',3,565);drain();
+     touch('pointerup',2,335);touch('pointerup',3,565);drain();zoomed();restore();
+     assert(S.selected===selection);
+   }
+   $('axis').click();drain();
+   console.log('Both diagonal cameras passed drag, secondary drag, double-click drag, picking, pan, fit and zoom');
  }
  function checkBinary(){
    // Derive bit lengths from the endpoints, independently of any displayed
