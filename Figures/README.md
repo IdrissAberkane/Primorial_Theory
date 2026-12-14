@@ -567,6 +567,10 @@ Each [chapter figure](../Chapters/CH23.md) is a self-contained SVG. Run its gene
 | [23.32](Original/CH23-32.svg) | [Concentration](../Tools/ch23_parking.py) | Factorial and vertical bounds on interval bias |
 | [23.33](Original/CH23-33.svg) | [Concentration](../Tools/ch23_parking.py) | Information cost of avoiding half a window |
 | [23.34](Original/CH23-34.svg) | [Concentration](../Tools/ch23_parking.py) | Thirty-six distinct births and their ternary phases |
+| [23.35](Original/CH23-35.svg) | [Diagonal](../Tools/ch23_diagonal.py) | Twenty-four empty sites force forty-eight low binary places |
+| [23.36](Original/CH23-36.svg) | [Diagonal](../Tools/ch23_diagonal.py) | A marked word executed twice on its own integer |
+| [23.37](Original/CH23-37.svg) | [Diagonal](../Tools/ch23_diagonal.py) | Joint costs under the two assignment conventions |
+| [23.38](Original/CH23-38.svg) | [Diagonal](../Tools/ch23_diagonal.py) | The same six sites on all 73,218,622 primes of the marked integer |
 
 [The de Finetti Angle](../Chapters/CH23.md#de-finetti-angle) uses the seven additions in [Session 025.2](../Sessions/025.2.md). Figure 23.21 is an exact count for the unflipped cut. Figure 23.22 uses the analytic limit in (81) and its numerical values.
 

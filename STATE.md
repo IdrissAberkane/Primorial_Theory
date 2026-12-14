@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 025.7 · 14 December 2026 · [The Gödel diagonal](Sessions/025.7.md)**
+
+[Chapter 23, Part M](Chapters/CH23.md#goedel-diagonal) adds six results in (123)–(134). A two-sided affine defect tests a word on its own marked integer. Joint parking and execution prices depend on the assignment of letters. The CCT gives exponentially small error in the specified rank and angle comparison for a literal table, including the diagonal test using that same table. Repeated contraction applies to the stated transfers without extra memory. Short individual recipes remain possible. The two open Chapter 24 entries are unchanged.
+
 **Checkpoint 025.6 · 14 December 2026 · [Maxwell's demon and the concentration of spectra](Sessions/025.6.md)**
 
 [Chapter 23, Part L](Chapters/CH23.md#maxwells-demon) adds six results in (111)–(122). Concentration forces many broken translation symmetries. Each Fourier conductor is counted with its exact divisor multiplicity. Distinct missing axes give a factorial bound and repeated missing digits give a geometric bound. Conditional gains on one chain telescope. The public-word result is uniform over families at the stated masses. The Pascal–Muhammad result uses whole blocks of legal waits and concerns output phases. The two open Chapter 24 entries are unchanged.

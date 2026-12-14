@@ -21177,5 +21177,187 @@
     ],
     "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.THM020",
     "supersedes": null
+  },
+  {
+    "id": "CH23.LEM014",
+    "title": "The cost of a table and the length of a recipe",
+    "hypotheses": "Complete wheel in its given order, one vote per table, V for selected sites and C for empty sites.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.03",
+      "ARC.S05.05",
+      "ARC.S10.02",
+      "PFM.L02"
+    ],
+    "uses": [
+      "CH01.PROP003",
+      "CH03.PROP001",
+      "CH23.LEM013"
+    ],
+    "figures": [
+      "Figures/Original/CH23-35.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DiagonalRead.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_diagonal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.LEM014",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM021",
+    "title": "The same integer as output address and future input",
+    "hypotheses": "Formal ACV words on their full integer domains. The overshoot assertion uses the literal V and C convention.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.02",
+      "ARC.S05.05",
+      "ARC.S05.07",
+      "GEN.P18",
+      "PFM.L23"
+    ],
+    "uses": [
+      "CH01.THM004",
+      "CH01.PROP003",
+      "CH03.LEM001",
+      "CH03.COR001",
+      "CH23.LEM014"
+    ],
+    "figures": [
+      "Figures/Original/CH23-36.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DiagonalRead.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_diagonal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.THM021",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM022",
+    "title": "When the parking and diagonal restrictions reinforce one another",
+    "hypotheses": "Complete lifts at fixed table length, conditional on a recognized binary address.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.01",
+      "ARC.S05.05",
+      "ARC.S09.04",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH23.LEM014",
+      "CH23.THM021",
+      "CH23.THM019",
+      "CH23.THM020"
+    ],
+    "figures": [
+      "Figures/Original/CH23-37.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DiagonalRead.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_diagonal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.THM022",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP014",
+    "title": "What a larger code must inherit",
+    "hypotheses": "Specified finite list of inherited addresses and forward tests on one integer.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.01",
+      "ARC.S05.05",
+      "ARC.S05.07",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH23.THM021",
+      "CH23.THM019",
+      "CH03.THM001",
+      "CH01.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH23-36.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DiagonalRead.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_diagonal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.PROP014",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM023",
+    "title": "The encoded family tested on its own prime spectrum",
+    "hypotheses": "All primes up to the square root of the code, at least twice as many primes as sites, consecutive rank groups and equal angular bins.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.02",
+      "ARC.S07.03",
+      "ARC.S07.04",
+      "ARC.S08.01",
+      "ARC.S09.06"
+    ],
+    "uses": [
+      "CH05.PROP001",
+      "CH05.THM002",
+      "CH05.COR002",
+      "CH23.LEM014",
+      "CH10.LEM001",
+      "CH23.COR014"
+    ],
+    "figures": [
+      "Figures/Original/CH23-38.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DiagonalRead.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_diagonal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.THM023",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR016",
+    "title": "When the loss of location compounds across scales",
+    "hypotheses": "The two input laws undergo exactly the same successive stochastic readings with no additional information about the original row.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.08",
+      "ARC.S07.04",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH23.THM023",
+      "CH23.THM019",
+      "CH23.PROP014"
+    ],
+    "figures": [
+      "Figures/Original/CH23-38.svg"
+    ],
+    "lean": [
+      "Lean/Checked/DiagonalRead.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_diagonal.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.COR016",
+    "supersedes": null
   }
 ]

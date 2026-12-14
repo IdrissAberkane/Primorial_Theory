@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-36-title pt23-36-desc">
+<title id="pt23-36-title">Which numbers can execute their own word?</title>
+<desc id="pt23-36-desc">Among nine lifts, three can execute VVCV once and one can execute it twice. The marked integer fails a third execution.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.36</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Which numbers can execute their own word?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The word VVCV has marked integer 483. Every number shown has the same final eight binary digits.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="44" y="202" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Carries VVCV</text>
+<text x="44" y="290" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">One execution</text>
+<text x="44" y="378" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Two executions</text>
+<text x="234" y="161" font-size="12" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">+0</text>
+<line x1="234" y1="195" x2="234" y2="283" stroke="#006E66" stroke-width="2"/>
+<rect x="197" y="173" width="74" height="45" rx="6" fill="#E1ECFB"/>
+<text x="234" y="201" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">483</text>
+<line x1="234" y1="283" x2="234" y2="371" stroke="#006E66" stroke-width="2"/>
+<rect x="197" y="261" width="74" height="45" rx="6" fill="#DBF0E9"/>
+<text x="234" y="289" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">483</text>
+<rect x="197" y="349" width="74" height="45" rx="6" fill="#DBF0E9"/>
+<text x="234" y="377" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">483</text>
+<text x="319" y="161" font-size="12" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">+256</text>
+<rect x="282" y="173" width="74" height="45" rx="6" fill="#E1ECFB"/>
+<text x="319" y="201" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">739</text>
+<rect x="282" y="261" width="74" height="45" rx="6" fill="#F0F0EE"/>
+<text x="319" y="289" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<rect x="282" y="349" width="74" height="45" rx="6" fill="#F0F0EE"/>
+<text x="319" y="377" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<text x="404" y="161" font-size="12" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">+512</text>
+<rect x="367" y="173" width="74" height="45" rx="6" fill="#E1ECFB"/>
+<text x="404" y="201" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">995</text>
+<rect x="367" y="261" width="74" height="45" rx="6" fill="#F0F0EE"/>
+<text x="404" y="289" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<rect x="367" y="349" width="74" height="45" rx="6" fill="#F0F0EE"/>
+<text x="404" y="377" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<text x="489" y="161" font-size="12" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">+768</text>
+<line x1="489" y1="195" x2="489" y2="283" stroke="#006E66" stroke-width="2"/>
+<rect x="452" y="173" width="74" height="45" rx="6" fill="#E1ECFB"/>
+<text x="489" y="201" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1251</text>
+<rect x="452" y="261" width="74" height="45" rx="6" fill="#DBF0E9"/>
+<text x="489" y="289" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1251</text>
+<rect x="452" y="349" width="74" height="45" rx="6" fill="#F0F0EE"/>
+<text x="489" y="377" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<text x="574" y="161" font-size="12" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">+1024</text>
+<rect x="537" y="173" width="74" height="45" rx="6" fill="#E1ECFB"/>
+<text x="574" y="201" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1507</text>
+<rect x="537" y="261" width="74" height="45" rx="6" fill="#F0F0EE"/>
+<text x="574" y="289" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<rect x="537" y="349" width="74" height="45" rx="6" fill="#F0F0EE"/>
+<text x="574" y="377" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<text x="659" y="161" font-size="12" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">+1280</text>
+<rect x="622" y="173" width="74" height="45" rx="6" fill="#E1ECFB"/>
+<text x="659" y="201" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1763</text>
+<rect x="622" y="261" width="74" height="45" rx="6" fill="#F0F0EE"/>
+<text x="659" y="289" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<rect x="622" y="349" width="74" height="45" rx="6" fill="#F0F0EE"/>
+<text x="659" y="377" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<text x="744" y="161" font-size="12" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">+1536</text>
+<line x1="744" y1="195" x2="744" y2="283" stroke="#006E66" stroke-width="2"/>
+<rect x="707" y="173" width="74" height="45" rx="6" fill="#E1ECFB"/>
+<text x="744" y="201" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2019</text>
+<rect x="707" y="261" width="74" height="45" rx="6" fill="#DBF0E9"/>
+<text x="744" y="289" font-size="16" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2019</text>
+<rect x="707" y="349" width="74" height="45" rx="6" fill="#F0F0EE"/>
+<text x="744" y="377" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<text x="829" y="161" font-size="12" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">+1792</text>
+<rect x="792" y="173" width="74" height="45" rx="6" fill="#E1ECFB"/>
+<text x="829" y="201" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2275</text>
+<rect x="792" y="261" width="74" height="45" rx="6" fill="#F0F0EE"/>
+<text x="829" y="289" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<rect x="792" y="349" width="74" height="45" rx="6" fill="#F0F0EE"/>
+<text x="829" y="377" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<text x="914" y="161" font-size="12" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">+2048</text>
+<rect x="877" y="173" width="74" height="45" rx="6" fill="#E1ECFB"/>
+<text x="914" y="201" font-size="16" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2531</text>
+<rect x="877" y="261" width="74" height="45" rx="6" fill="#F0F0EE"/>
+<text x="914" y="289" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<rect x="877" y="349" width="74" height="45" rx="6" fill="#F0F0EE"/>
+<text x="914" y="377" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">×</text>
+<rect x="44" y="421" width="911" height="51" rx="6" fill="#FCE5D5"/>
+<text x="500" y="453" font-size="18" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">483 − 6 = 477 = 9 × 53.   The code pays for two ternary divisions, then stops.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">All nine decode to the same word. Forward reading selects one residue at each new ternary level.</text>
+</g>
+</svg>

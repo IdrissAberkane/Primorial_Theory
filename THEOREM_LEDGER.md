@@ -732,6 +732,12 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH23.THM019](Chapters/CH23.md) | What de Finetti charges once and what he charges repeatedly | proved | CH23.LEM013, CH01.THM001, CH10.LEM001, CH10.THM002, CH23.COR014 | partial |
 | [CH23.COR015](Chapters/CH23.md) | No parking for families of public answers in the short window | proved | CH23.THM016, CH23.THM017, CH23.PROP010, CH10.LEM001 | partial |
 | [CH23.THM020](Chapters/CH23.md) | A vertical price on the Pascal–Muhammad family of births | proved | CH01.PROP003, CH07.COR001, CH09.LEM001, CH09.THM015, CH23.LEM013, CH23.THM019 | partial |
+| [CH23.LEM014](Chapters/CH23.md) | The cost of a table and the length of a recipe | proved | CH01.PROP003, CH03.PROP001, CH23.LEM013 | partial |
+| [CH23.THM021](Chapters/CH23.md) | The same integer as output address and future input | proved | CH01.THM004, CH01.PROP003, CH03.LEM001, CH03.COR001, CH23.LEM014 | partial |
+| [CH23.THM022](Chapters/CH23.md) | When the parking and diagonal restrictions reinforce one another | proved | CH23.LEM014, CH23.THM021, CH23.THM019, CH23.THM020 | partial |
+| [CH23.PROP014](Chapters/CH23.md) | What a larger code must inherit | proved | CH23.THM021, CH23.THM019, CH03.THM001, CH01.PROP003 | partial |
+| [CH23.THM023](Chapters/CH23.md) | The encoded family tested on its own prime spectrum | proved | CH05.PROP001, CH05.THM002, CH05.COR002, CH23.LEM014, CH10.LEM001, CH23.COR014 | partial |
+| [CH23.COR016](Chapters/CH23.md) | When the loss of location compounds across scales | proved | CH23.THM023, CH23.THM019, CH23.PROP014 | partial |
 
 ## Approved objectives
 
@@ -761,7 +767,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH20](Chapters/CH20.md) | Legendre window mixing theorem | CH16, CH17, CH18, CH19 | 32 |
 | [CH21](Chapters/CH21.md) | uniform short-window Primorial theorem | CH16, CH17, CH18, CH19, CH20 | 32 |
 | [CH22](Chapters/CH22.md) | collective spectral rigidity theorem | CH16, CH17, CH20, CH21 | 32 |
-| [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 61 |
+| [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 67 |
 | [CH24](Chapters/CH24.md) | applications, exact limits and classified inventory | CH03, CH07, CH09, CH15, CH19, CH20, CH21, CH22, CH23 | 34 |
 
 ## Conditional uses of the CCT rate

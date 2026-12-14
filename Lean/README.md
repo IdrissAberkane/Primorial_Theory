@@ -484,6 +484,7 @@ The written arguments establish the general results. The [finite checks](../Sess
 | [EntropyStirring](Checked/EntropyStirring.lean) | 17 | Rounding, prime products, kernel bounds, second moments and tilted prices in [Part J](../Chapters/CH23.md#entropy-and-stirring) | [Report](EntropyStirring.md) |
 | [PublicClocks](Checked/PublicClocks.lean) | 19 | Finite calculations for selection, changes of scale, boundary tiles and staking in [Part K](../Chapters/CH23.md#public-prime-clocks) | [Report](PublicClocks.md) |
 | [Parking](Checked/Parking.lean) | 19 | Fibre counts, digit factors, information overlaps and phase deletions in [Part L](../Chapters/CH23.md#maxwells-demon) | [Report](Parking.md) |
+| [DiagonalRead](Checked/DiagonalRead.lean) | 19 | Marker digits, forward and reverse defects, lift counts and matrix estimates in [Part M](../Chapters/CH23.md#goedel-diagonal) | [Report](DiagonalRead.md) |
 
 ## Session 024.1
 

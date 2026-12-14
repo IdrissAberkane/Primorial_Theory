@@ -104,6 +104,12 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | $D_d,K_d,R_d$ in (117)–(118) | Revealed and residual gains in bits and the residue modulo $d$ under the family law. |
 | $\Delta_F,\beta,h$ in (119)–(120) | Largest absolute interval price change for a union of public words, its share of the window and maximum tile length. |
 | $\mathcal W,a,U$ in (121)–(122) | Selected prefixes in one row, their count and the final half-coordinate modulo the ternary resolution. |
+| $M,m,H,w_F,G$ in (123)–(124) | Table size, selected count, target length, literal word in increasing site order and marked binary address. V means selected and C means empty unless explicitly interchanged. |
+| $A,B,d,D_w,z$ in (125)–(126) | Word multiplier, denominator, offset, affine difference numerator and predecessor of the marked integer. |
+| $P_J,R,b$ in (127)–(128) | Parking inside a specified interval, execution of the decoded word on the input for $r$ copies and $b=3^r$. |
+| $L_i,c_i,T_i$ in (129)–(130) | Required modulus and residue for a test and cumulative least common multiple. |
+| $i(j),h(j),P_G,\varepsilon_G$ in (131)–(132) | Rank group and angle bin of prime $j$ starting at zero, conditional matrix and greatest row variation from uniform. |
+| $\lambda(P),R_j$ in (133)–(134) | Greatest variation between two rows and the common stochastic map applied after reading $j$. |
 
 ### Taboo spectra in [Chapter 22](../Chapters/CH22.md)
 

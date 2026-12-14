@@ -1235,3 +1235,18 @@ Codex, arithmetic and finite-computation review. The address uniqueness conventi
 | CH23.THM020 | Finite prefix selection in one Muhammad row, every legal last letter in a full block of waits. | The prefix code and last letter leave the phase uniform. Full word disclosure need not do so. The conclusion concerns phases and distinct births without a height cutoff. |
 
 **Evidence.** [Session 025.6](Sessions/025.6.md) records the six written proofs with 25 links, the finite table tests, four coloured figures and 19 checked Lean components. The numerical calculations test finite cases only. The analytic proofs use no open claims.
+
+## Session 025.7 · 14 December 2026 · Arithmetic diagonal readings
+
+**Reviewer.** Codex. [Part M of Chapter 23](Chapters/CH23.md#goedel-diagonal) distinguishes literal memory, execution on the marked input, frequency on a complete lift period and the moving prime spectrum.
+
+| ID | Hypotheses and scope | Review |
+|---|---|---|
+| CH23.LEM014 | Complete wheel in its given order, one vote per table, V for selected sites and C for empty sites. | Decode the marker and the suffix. Counting bounds the number of short descriptions, with a counterexample to uniform incompressibility. |
+| CH23.THM021 | Formal ACV words on their full integer domains. The overshoot assertion uses the literal V and C convention. | Induct on the two-sided defect, retain the fixed point and division-free exceptions and distinguish the marked integer from other lifts. |
+| CH23.THM022 | Complete lifts at fixed table length, conditional on a recognized binary address. | Condition first on table size. Summing over sizes gives the extra log price. Swapping the symbols reverses the interaction. |
+| CH23.PROP014 | Specified finite list of inherited addresses and forward tests on one integer. | Check every common prime power. Only new precision is charged in a compatible extension. The count on a finite interval includes both rounding possibilities. |
+| CH23.THM023 | All primes up to the square root of the code, at least twice as many primes as sites, consecutive rank groups and equal angular bins. | Use the uniform band estimate (19) in Chapter 5. The diagonal comparison uses the same table twice. The arbitrary-code counting bound admits short individual descriptions. |
+| CH23.COR016 | The two input laws undergo exactly the same successive stochastic readings with no additional information about the original row. | Total variation contracts by the largest row distance at each reading. An observer retaining the entire code need not experience this contraction. |
+
+**Evidence.** [Session 025.7](Sessions/025.7.md) records the six written proofs with 25 links, the finite table tests, four coloured figures and 19 checked Lean components. The numerical calculations test finite cases only. The analytic proofs use no open claims.
