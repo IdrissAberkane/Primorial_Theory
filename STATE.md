@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 037 · 14 December 2026 · [Chapter 26 IV–V](Chapters/CH26.md#harmonic-window) · [Verification](Sessions/037.md) · Prompt 08 of 40 complete**
+
+Equations (52)–(122) give the exact harmonic half-window for every superabundant record above 5040, a coupling to the Dickman law and the sharp largest discrepancy $e^{-\gamma}\gamma^2/(2\log^2 p)$ to leading order. The discrepancy at one half is smaller than every fixed inverse power of $\log p$. Its strict sign over all records is equivalent to RH and remains open. Chapter 26 has 34 proofs and 24 figures. The project has 876 records.
+
+**Next means prompt 09 of the [grand roadmap](GRAND_ROADMAP.md), Chapter 26 VI–VII.** Continue [the chapter](Chapters/CH26.md) after (122), using [027](Sessions/027.md). Fix the largest prime $p\ge13$. Use (12)–(16) to optimize truncation and the extra log size, derive the finite list and the tangent condition, and distinguish candidate enumeration from a certified comparison of close values. Prove both bounds for $C_p$, excluding a bounded second layer and then a cutoff $o(\sqrt p)$ before using a uniform remainder. Keep the optimum distinct from an arbitrary record. Reserve the signed prime-product comparison and Nicolas estimates for prompt 10. Next IDs by kind are LEM011, PROP008, THM011 and COR008. Start at Figure 26.25. Use session 038.
+
 **Session 036 · 14 December 2026 · [Chapter 26 I–III](Chapters/CH26.md#robin-threshold) · [Verification](Sessions/036.md) · Prompt 07 of 40 complete**
 
 Equations (1)–(51) reduce Robin’s criterion to strict records from 10080, give the unique nested primorial form and identify the chart share $n/\sigma(n)$ in a product of projective spaces. The score approaches $\gamma$ exactly when every fixed prime’s exponent tends to infinity and the missing primes through $\log n$ have vanishing total reciprocal weight. Convergence leaves the strict sign open. The project has 859 records. Chapter 26 has 17 proofs and 11 figures.

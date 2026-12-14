@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-14-title pt26-14-desc">
+<title id="pt26-14-title">How much of the second cell fits?</title>
+<desc id="pt26-14-desc">The cut includes the entire first cell and 22.12 percent of the second. Dividing the included width by the ratio 39/10 gives probability 0.284768 to six decimals.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.14</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How much of the second cell fits?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For n = 10,080 the normalized cut at one half falls at (log log n)/2 on the harmonic axis.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="354.0" y="178" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">Cell 1</text>
+<text x="792.0" y="178" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">Cell 2</text>
+<rect x="62" y="204" width="584" height="66" rx="0" fill="#006E66"/>
+<rect x="646" y="204" width="64.588" height="66" rx="0" fill="#215EA6"/>
+<rect x="710.588" y="204" width="227.412" height="66" rx="0" fill="#E1ECFB"/>
+<text x="354.0" y="244" font-size="20" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">100% included</text>
+<text x="824.294" y="244" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">77.88% outside</text>
+<line x1="710.588" y1="187" x2="710.588" y2="340" stroke="#A74024" stroke-width="2.4"/>
+<line x1="62" y1="271" x2="62" y2="282" stroke="#102D47" stroke-width="1.4"/>
+<text x="62" y="307" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="646" y1="271" x2="646" y2="282" stroke="#102D47" stroke-width="1.4"/>
+<text x="646" y="307" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="938" y1="271" x2="938" y2="282" stroke="#102D47" stroke-width="1.4"/>
+<text x="938" y="307" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">3/2</text>
+<circle cx="710.588" cy="340" r="5.5" fill="#A74024"/>
+<text x="710.588" y="373" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">Cut at 1.110596</text>
+<text x="62" y="364" font-size="18" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Included width</text>
+<text x="250" y="365" font-size="22" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">1 + 0.110596</text>
+<line x1="40" y1="397" x2="960" y2="397" stroke="#CCD9DB" stroke-width="1"/>
+<text x="62" y="430" font-size="17" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Fraction of cell 2</text>
+<text x="62" y="470" font-size="25" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">22.12%</text>
+<text x="395" y="430" font-size="17" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Ratio R</text>
+<text x="395" y="470" font-size="25" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">39/10</text>
+<text x="708" y="430" font-size="17" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Total probability</text>
+<text x="708" y="470" font-size="25" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">0.284768</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The included fraction of cell 2 is twice the width past 1, since that cell has width 1/2.</text>
+</g>
+</svg>

@@ -11,6 +11,6 @@
     "title": "Riemann, Robin and the layers of a primorial",
     "sessions": ["027"],
     "brief": "Start with Robin’s criterion for $n>5040$. Express each Euler factor of $\\sigma(n)/n$ as a finite train of ones in its prime base. Organize superabundant records into nested primorial layers and compare the gain from each extra digit with its cost in $\\log n$.\n\nSpecify the arithmetic volume and its Haar measure. Recover the exact divisor sum, then compare the error in the prime product with the loss from truncating the digit trains and the change in the size threshold. The prime number theorem gives $\\log(p\\#)\\sim p$. The Riemann hypothesis requires the strict sign of the full comparison at every required input.",
-    "planned_inputs": ["CH01", "CH20", "CH22", "CH23", "CH25"]
+    "planned_inputs": ["CH01", "CH20", "CH21", "CH22", "CH23", "CH25"]
   }
 ]

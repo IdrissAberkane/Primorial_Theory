@@ -867,6 +867,23 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH26.THM005](Chapters/CH26.md) | Robin as the negentropy of an arithmetic volume | proved | CH26.LEM001, CH26.THM001, CH26.THM003, CH26.THM004, CH25.LEM001 | partial |
 | [CH26.THM006](Chapters/CH26.md) | An exact test for approaching the upper limit | proved | CH26.LEM001, CH26.LEM003, CH26.PROP003, CH26.THM005 | partial |
 | [CH26.COR003](Chapters/CH26.md) | Two families with arbitrarily long trains | proved | CH26.LEM003, CH26.THM005, CH26.THM006 | partial |
+| [CH26.LEM005](Chapters/CH26.md) | A constant density on the occupied cells | proved | CH26.THM003, CH26.LEM001 | partial |
+| [CH26.PROP005](Chapters/CH26.md) | The exact cost of a missing cell | proved | CH26.LEM005 | partial |
+| [CH26.LEM006](Chapters/CH26.md) | Trading the largest prime for a smaller one | proved | CH26.LEM003, CH26.PROP001, CH26.THM002 | partial |
+| [CH26.LEM007](Chapters/CH26.md) | Trading a stack of digits for the next prime | proved | CH26.LEM003, CH26.PROP001, CH26.LEM006 | partial |
+| [CH26.THM007](Chapters/CH26.md) | Robin’s test on a fixed half-window | proved | CH26.THM001, CH26.LEM005, CH26.PROP005, CH26.LEM006, CH26.LEM007 | partial |
+| [CH26.COR004](Chapters/CH26.md) | How far does the straight line extend? | proved | CH26.PROP005, CH26.LEM006, CH26.LEM007 | partial |
+| [CH26.PROP006](Chapters/CH26.md) | Coupling the two prime products | proved | CH26.LEM004, CH26.THM003, CH22.LEM003 | partial |
+| [CH26.LEM008](Chapters/CH26.md) | From logarithms to harmonic length | proved | CH26.LEM005, CH26.COR004, CH26.PROP006, CH20.COR002, CH22.LEM003, CH22.THM003 | partial |
+| [CH26.THM008](Chapters/CH26.md) | A uniform comparison by switching one prime at a time | proved | CH26.PROP006, CH26.LEM008, CH26.COR004, CH22.THM003 | partial |
+| [CH26.COR005](Chapters/CH26.md) | A complementary observation in the primorial block | proved | CH26.THM008, CH26.THM007, CH22.LEM003, CH22.THM003 | partial |
+| [CH26.THM009](Chapters/CH26.md) | A positive limiting distance at the scale of cells | proved | CH26.LEM005, CH26.LEM008, CH26.THM008, CH22.THM003 | partial |
+| [CH26.LEM009](Chapters/CH26.md) | Removing the upper limits on the exponents | proved | CH26.LEM003, CH26.LEM006, CH26.LEM007, CH26.THM007, CH26.LEM008 | partial |
+| [CH26.LEM010](Chapters/CH26.md) | The centered cut and the primes above the support | proved | CH26.LEM005, CH26.LEM009, CH22.THM003 | partial |
+| [CH26.THM010](Chapters/CH26.md) | The largest discrepancy and its location | proved | CH26.LEM008, CH26.THM009, CH26.LEM009, CH26.LEM010 | partial |
+| [CH26.COR006](Chapters/CH26.md) | Three different signs from the same distribution | proved | CH26.PROP005, CH26.THM007, CH26.THM009, CH26.LEM009, CH26.LEM010, CH26.THM010 | partial |
+| [CH26.PROP007](Chapters/CH26.md) | Limits on either side of the half-window | proved | CH26.LEM008, CH26.THM010, CH26.COR006 | partial |
+| [CH26.COR007](Chapters/CH26.md) | The sign that would decide Robin’s criterion | proved | CH26.THM001, CH26.THM007, CH26.COR004, CH26.COR006, CH26.PROP007 | partial |
 
 ## Approved objectives
 
@@ -906,7 +923,7 @@ The [edition index](Ledger/edition.json) records the source of each brief. Sessi
 | Chapter | Preparation | Planned inputs | Registered claims |
 |---|---|---|---:|
 | [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 82 |
-| [CH26](Chapters/CH26.md) | [027](Sessions/027.md) | CH01, CH20, CH22, CH23, CH25 | 17 |
+| [CH26](Chapters/CH26.md) | [027](Sessions/027.md) | CH01, CH20, CH21, CH22, CH23, CH25 | 34 |
 
 ## Conditional uses of the CCT rate
 

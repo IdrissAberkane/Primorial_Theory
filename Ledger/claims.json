@@ -25128,5 +25128,490 @@
     ],
     "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.COR003",
     "supersedes": null
+  },
+  {
+    "id": "CH26.LEM005",
+    "title": "A constant density on the occupied cells",
+    "hypotheses": "Integer n greater than e, projective label law, independent uniform coordinate and half-open harmonic cells.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH26.THM003",
+      "CH26.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH26-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.PROP005",
+    "title": "The exact cost of a missing cell",
+    "hypotheses": "Nonnegative real cuts, including endpoints of missing cells.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH26.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH26-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM006",
+    "title": "Trading the largest prime for a smaller one",
+    "hypotheses": "Strict abundancy records greater than one, exchange at a prime below the largest prime.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S03.02"
+    ],
+    "uses": [
+      "CH26.LEM003",
+      "CH26.PROP001",
+      "CH26.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH26-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM007",
+    "title": "Trading a stack of digits for the next prime",
+    "hypotheses": "All strict records greater than one for the power cap. Records above 5040 for the harmonic bound. Bertrand’s postulate.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH26.LEM003",
+      "CH26.PROP001",
+      "CH26.LEM006"
+    ],
+    "figures": [
+      "Figures/Original/CH26-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM007",
+    "title": "Robin’s test on a fixed half-window",
+    "hypotheses": "Superabundant integers above 5040, with Robin’s equivalence from Section I.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P06",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH26.THM001",
+      "CH26.LEM005",
+      "CH26.PROP005",
+      "CH26.LEM006",
+      "CH26.LEM007"
+    ],
+    "figures": [
+      "Figures/Original/CH26-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.COR004",
+    "title": "How far does the straight line extend?",
+    "hypotheses": "First gap for arbitrary n greater than e. PNT and the record hypotheses for the large-prime scale.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S03.02"
+    ],
+    "uses": [
+      "CH26.PROP005",
+      "CH26.LEM006",
+      "CH26.LEM007"
+    ],
+    "figures": [
+      "Figures/Original/CH26-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.PROP006",
+    "title": "Coupling the two prime products",
+    "hypotheses": "All primes through p present, arbitrary positive exponents, no larger primes.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH26.LEM004",
+      "CH26.THM003",
+      "CH22.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH26-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM008",
+    "title": "From logarithms to harmonic length",
+    "hypotheses": "Superabundant records tending to infinity. The Bernoulli and continuous limits from Chapters 20 and 22.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH26.LEM005",
+      "CH26.COR004",
+      "CH26.PROP006",
+      "CH20.COR002",
+      "CH22.LEM003",
+      "CH22.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH26-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM008",
+    "title": "A uniform comparison by switching one prime at a time",
+    "hypotheses": "Uniform comparison of two unsmoothed products with full initial support. For the harmonic statistic use records.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P06",
+      "GEN.P10",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH26.PROP006",
+      "CH26.LEM008",
+      "CH26.COR004",
+      "CH22.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH26-17.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.COR005",
+    "title": "A complementary observation in the primorial block",
+    "hypotheses": "Uniform start on the primorial, unit step, singleton zero taboo, integer length at least one, all nonnegative cuts.",
+    "status": "proved",
+    "sources": [
+      "GEN.P08",
+      "ISO.R40",
+      "ISO.R41"
+    ],
+    "uses": [
+      "CH26.THM008",
+      "CH26.THM007",
+      "CH22.LEM003",
+      "CH22.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH26-18.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM009",
+    "title": "A positive limiting distance at the scale of cells",
+    "hypotheses": "Total variation of the continuous harmonic law against the normalized Dickman law along records.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P06",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH26.LEM005",
+      "CH26.LEM008",
+      "CH26.THM008",
+      "CH22.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH26-19.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.THM009",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM009",
+    "title": "Removing the upper limits on the exponents",
+    "hypotheses": "Superabundant records tending to infinity. Modulus one case of Chapter 21 (54) and Mertens.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH26.LEM003",
+      "CH26.LEM006",
+      "CH26.LEM007",
+      "CH26.THM007",
+      "CH26.LEM008"
+    ],
+    "figures": [
+      "Figures/Original/CH26-20.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.LEM009",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM010",
+    "title": "The centered cut and the primes above the support",
+    "hypotheses": "Smooth reciprocal label, cuts from one to the cube of log p. Prime estimate (94).",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH26.LEM005",
+      "CH26.LEM009",
+      "CH22.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH26-20.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.LEM010",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM010",
+    "title": "The largest discrepancy and its location",
+    "hypotheses": "All cuts along superabundant records with the same prime estimates as (94).",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH26.LEM008",
+      "CH26.THM009",
+      "CH26.LEM009",
+      "CH26.LEM010"
+    ],
+    "figures": [
+      "Figures/Original/CH26-21.svg",
+      "Figures/Original/CH26-22.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.THM010",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.COR006",
+    "title": "Three different signs from the same distribution",
+    "hypotheses": "Fixed cuts above one, bounded offsets at the transition, total variation and the global maximum along records.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH26.PROP005",
+      "CH26.THM007",
+      "CH26.THM009",
+      "CH26.LEM009",
+      "CH26.LEM010",
+      "CH26.THM010"
+    ],
+    "figures": [
+      "Figures/Original/CH26-22.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.PROP007",
+    "title": "Limits on either side of the half-window",
+    "hypotheses": "Constructed laws preserving conditional probabilities on each side, with positive replacement masses.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH26.LEM008",
+      "CH26.THM010",
+      "CH26.COR006"
+    ],
+    "figures": [
+      "Figures/Original/CH26-23.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.COR007",
+    "title": "The sign that would decide Robin’s criterion",
+    "hypotheses": "All superabundant integers above 5040 and any fixed cut strictly positive and at most one half. Robin’s criterion as an input.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH26.THM001",
+      "CH26.THM007",
+      "CH26.COR004",
+      "CH26.COR006",
+      "CH26.PROP007"
+    ],
+    "figures": [
+      "Figures/Original/CH26-24.svg"
+    ],
+    "lean": [
+      "Lean/Checked/HarmonicWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.COR007",
+    "supersedes": null
   }
 ]

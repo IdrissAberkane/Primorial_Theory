@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-17-title pt26-17-desc">
+<title id="pt26-17-title">Change one prime and keep the larger ones</title>
+<desc id="pt26-17-desc">Switching in increasing order leaves the larger primes independent. Their product T has possible labels 1, 7, 11 and 77 with respective weights 77, 11, 7 and 1 over 96.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.17</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Change one prime and keep the larger ones</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For 55,440, switch the exponent at 5. The exponents at 7 and 11 still follow the divisor law.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="132" y="172" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">q = 2</text>
+<rect x="54" y="186" width="156" height="50" rx="5" fill="#E1ECFB"/>
+<text x="132" y="219" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<text x="316" y="172" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">q = 3</text>
+<rect x="238" y="186" width="156" height="50" rx="5" fill="#E1ECFB"/>
+<text x="316" y="219" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<text x="500" y="172" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">q = 5</text>
+<rect x="422" y="186" width="156" height="50" rx="5" fill="#FCE5D5"/>
+<text x="500" y="219" font-size="22" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">J   →   B</text>
+<text x="684" y="172" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">q = 7</text>
+<rect x="606" y="186" width="156" height="50" rx="5" fill="#DBF0E9"/>
+<text x="684" y="219" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">J</text>
+<text x="868" y="172" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">q = 11</text>
+<rect x="790" y="186" width="156" height="50" rx="5" fill="#DBF0E9"/>
+<text x="868" y="219" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">J</text>
+<text x="224" y="268" font-size="17" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">Already switched</text>
+<text x="500" y="268" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">Current switch</text>
+<text x="776" y="268" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">Residual product T</text>
+<line x1="40" y1="293" x2="960" y2="293" stroke="#CCD9DB" stroke-width="1"/>
+<text x="52" y="331" font-size="19" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">T</text>
+<text x="52" y="381" font-size="18" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Weight</text>
+<text x="253" y="331" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="253" y="382" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">77/96</text>
+<rect x="176" y="408" width="154" height="15" rx="0" fill="#E8EEEE"/>
+<rect x="176" y="408" width="154" height="15" rx="0" fill="#006E66"/>
+<text x="447" y="331" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<text x="447" y="382" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">11/96</text>
+<rect x="370" y="408" width="154" height="15" rx="0" fill="#E8EEEE"/>
+<rect x="370" y="408" width="22" height="15" rx="0" fill="#006E66"/>
+<text x="641" y="331" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<text x="641" y="382" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">7/96</text>
+<rect x="564" y="408" width="154" height="15" rx="0" fill="#E8EEEE"/>
+<rect x="564" y="408" width="14" height="15" rx="0" fill="#006E66"/>
+<text x="835" y="331" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">77</text>
+<text x="835" y="382" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1/96</text>
+<rect x="758" y="408" width="154" height="15" rx="0" fill="#E8EEEE"/>
+<rect x="758" y="408" width="2" height="15" rx="0" fill="#006E66"/>
+<text x="500" y="469" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Residual normalization     1 + 1/7 + 1/11 + 1/77 = 96/77</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">After fixing the smaller primes and the switch at 5, the four residual weights still sum to one.</text>
+</g>
+</svg>
