@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-28-title pt25-28-desc">
+<title id="pt25-28-title">Three offsets through six primes</title>
+<desc id="pt25-28-desc">There is one forbidden residue at two, two at three and three at each larger prime. Across the growing periods the counts of survivors are 1, 1, 2, 8, 64 and 640.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.28</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Three offsets through six primes</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For n, n + 2 and n + 6 each local row marks the forbidden residues of n. A repeated residue counts once.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="64" y="162" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">q</text>
+<text x="126" y="162" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="165" y="162" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="204" y="162" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="243" y="162" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="282" y="162" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="321" y="162" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<text x="360" y="162" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="399" y="162" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<text x="438" y="162" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">8</text>
+<text x="477" y="162" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">9</text>
+<text x="516" y="162" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<text x="555" y="162" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">11</text>
+<text x="594" y="162" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">12</text>
+<text x="694" y="162" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">BANNED</text>
+<text x="838" y="162" font-size="14" fill="#516779" font-weight="700" text-anchor="end" letter-spacing="0">PERIOD</text>
+<text x="956" y="162" font-size="14" fill="#516779" font-weight="700" text-anchor="end" letter-spacing="0">KEPT</text>
+<text x="64" y="203" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="107" y="180" width="78" height="34" rx="5" fill="#E8EEEE"/>
+<circle cx="126" cy="197" r="8.5" fill="#A74024"/>
+<circle cx="165" cy="197" r="3.5" fill="#516779"/>
+<text x="694" y="203" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="838" y="203" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">2</text>
+<text x="956" y="203" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">1</text>
+<text x="64" y="252" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="107" y="229" width="117" height="34" rx="5" fill="#E8EEEE"/>
+<circle cx="126" cy="246" r="8.5" fill="#A74024"/>
+<circle cx="165" cy="246" r="8.5" fill="#A74024"/>
+<circle cx="204" cy="246" r="3.5" fill="#516779"/>
+<text x="694" y="252" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="838" y="252" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">6</text>
+<text x="956" y="252" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">1</text>
+<text x="64" y="301" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="107" y="278" width="195" height="34" rx="5" fill="#E8EEEE"/>
+<circle cx="126" cy="295" r="8.5" fill="#A74024"/>
+<circle cx="165" cy="295" r="3.5" fill="#516779"/>
+<circle cx="204" cy="295" r="3.5" fill="#516779"/>
+<circle cx="243" cy="295" r="8.5" fill="#A74024"/>
+<circle cx="282" cy="295" r="8.5" fill="#A74024"/>
+<text x="694" y="301" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="838" y="301" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">30</text>
+<text x="956" y="301" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">2</text>
+<text x="64" y="350" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="107" y="327" width="273" height="34" rx="5" fill="#E8EEEE"/>
+<circle cx="126" cy="344" r="8.5" fill="#A74024"/>
+<circle cx="165" cy="344" r="8.5" fill="#A74024"/>
+<circle cx="204" cy="344" r="3.5" fill="#516779"/>
+<circle cx="243" cy="344" r="3.5" fill="#516779"/>
+<circle cx="282" cy="344" r="3.5" fill="#516779"/>
+<circle cx="321" cy="344" r="8.5" fill="#A74024"/>
+<circle cx="360" cy="344" r="3.5" fill="#516779"/>
+<text x="694" y="350" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="838" y="350" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">210</text>
+<text x="956" y="350" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">8</text>
+<text x="64" y="399" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="107" y="376" width="429" height="34" rx="5" fill="#E8EEEE"/>
+<circle cx="126" cy="393" r="8.5" fill="#A74024"/>
+<circle cx="165" cy="393" r="3.5" fill="#516779"/>
+<circle cx="204" cy="393" r="3.5" fill="#516779"/>
+<circle cx="243" cy="393" r="3.5" fill="#516779"/>
+<circle cx="282" cy="393" r="3.5" fill="#516779"/>
+<circle cx="321" cy="393" r="8.5" fill="#A74024"/>
+<circle cx="360" cy="393" r="3.5" fill="#516779"/>
+<circle cx="399" cy="393" r="3.5" fill="#516779"/>
+<circle cx="438" cy="393" r="3.5" fill="#516779"/>
+<circle cx="477" cy="393" r="8.5" fill="#A74024"/>
+<circle cx="516" cy="393" r="3.5" fill="#516779"/>
+<text x="694" y="399" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="838" y="399" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">2,310</text>
+<text x="956" y="399" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">64</text>
+<text x="64" y="448" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="107" y="425" width="507" height="34" rx="5" fill="#E8EEEE"/>
+<circle cx="126" cy="442" r="8.5" fill="#A74024"/>
+<circle cx="165" cy="442" r="3.5" fill="#516779"/>
+<circle cx="204" cy="442" r="3.5" fill="#516779"/>
+<circle cx="243" cy="442" r="3.5" fill="#516779"/>
+<circle cx="282" cy="442" r="3.5" fill="#516779"/>
+<circle cx="321" cy="442" r="3.5" fill="#516779"/>
+<circle cx="360" cy="442" r="3.5" fill="#516779"/>
+<circle cx="399" cy="442" r="8.5" fill="#A74024"/>
+<circle cx="438" cy="442" r="3.5" fill="#516779"/>
+<circle cx="477" cy="442" r="3.5" fill="#516779"/>
+<circle cx="516" cy="442" r="3.5" fill="#516779"/>
+<circle cx="555" cy="442" r="8.5" fill="#A74024"/>
+<circle cx="594" cy="442" r="3.5" fill="#516779"/>
+<text x="694" y="448" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="838" y="448" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">30,030</text>
+<text x="956" y="448" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">640</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Of 30,030 starts in a full period, 640 pass all six tests. The resulting share is 64/3,003.</text>
+</g>
+</svg>

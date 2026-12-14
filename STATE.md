@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 033 · 14 December 2026 · [Chapter 25 IV](Chapters/CH25.md#exponential-windows) · [Verification](Sessions/033.md) · Prompt 04 of 40 complete**
+
+Equations (91)–(135) cover the prime Sierpiński progression, full Proth rows, the Pierpont exponent lattice and the author’s order-$k$ generalization. For a common additive shift the Pierpont shell ratio has a nonconstant limit almost surely. Its value at the physical origin is open. The Legendre ratio $(e^\gamma/2)^k$ holds for the full-dimensional aggregate. For a fixed admissible pattern its attainment is equivalent to the corresponding Hardy–Littlewood asymptotic, even with consecutiveness imposed. The project has 807 records.
+
+**Next means prompt 05 of the [grand roadmap](GRAND_ROADMAP.md), Chapter 25 V.** Continue [the chapter](Chapters/CH25.md) after (135). Begin with the divisor-mirror tests for Erdős–Straus and the Sierpiński numerator-five generalization in [026.1](Sessions/026.1.md). Give the exact one-bit criterion, its quantifiers and examples. Then take the three signed cubes in [026](Sessions/026.md), with the exclusions modulo nine, the fixed resolution per height and the two-site intersection proof. The next IDs by kind are LEM018, PROP015, THM013 and COR005. Use session 034.
+
 **Session 032 · 14 December 2026 · [Chapter 25 III](Chapters/CH25.md#landau-windows) · [Verification](Sessions/032.md) · Prompt 03 of 40 complete**
 
 Equations (53)–(90) connect the open square gaps and their first column, $m^2+1$. The clipped divisor weight gives a void price $\gg_\delta H^\delta$ bits for each $0<\delta<1/(1+2e^{-1/6})$ in the stated experiments. A separate proof treats square starts. At cutoff 43 the minimum is zero for unrestricted starts and two for squares. The general irreducible polynomial case uses the stated number field input. Individual prime conjectures are open. The project has 792 records.

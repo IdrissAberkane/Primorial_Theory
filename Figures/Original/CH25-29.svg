@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-29-title pt25-29-desc">
+<title id="pt25-29-title">Four triples of consecutive primes</title>
+<desc id="pt25-29-desc">The four starts are 17, 41, 101 and 107. Each row has primes at offsets zero, two and six. Offsets one, three and five are even. The entry at offset four is divisible by three.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.29</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Four triples of consecutive primes</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Test all 150 starts with 13 &lt; n ≤ 163. Keep n when n, n + 2 and n + 6 all pass the sieve through 13.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="104" y="166" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">n</text>
+<text x="236" y="166" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">n + 1</text>
+<text x="368" y="166" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">n + 2</text>
+<text x="500" y="166" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">n + 3</text>
+<text x="632" y="166" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">n + 4</text>
+<text x="764" y="166" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">n + 5</text>
+<text x="896" y="166" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">n + 6</text>
+<rect x="44" y="183" width="120" height="48" rx="5" fill="#DBF0E9"/>
+<text x="104" y="214" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">17</text>
+<rect x="176" y="183" width="120" height="48" rx="5" fill="#E8EEEE"/>
+<text x="236" y="214" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">18</text>
+<rect x="308" y="183" width="120" height="48" rx="5" fill="#DBF0E9"/>
+<text x="368" y="214" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">19</text>
+<rect x="440" y="183" width="120" height="48" rx="5" fill="#E8EEEE"/>
+<text x="500" y="214" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">20</text>
+<rect x="572" y="183" width="120" height="48" rx="5" fill="#FCE5D5"/>
+<text x="632" y="214" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">21</text>
+<rect x="704" y="183" width="120" height="48" rx="5" fill="#E8EEEE"/>
+<text x="764" y="214" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">22</text>
+<rect x="836" y="183" width="120" height="48" rx="5" fill="#DBF0E9"/>
+<text x="896" y="214" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">23</text>
+<rect x="44" y="240" width="120" height="48" rx="5" fill="#DBF0E9"/>
+<text x="104" y="271" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">41</text>
+<rect x="176" y="240" width="120" height="48" rx="5" fill="#E8EEEE"/>
+<text x="236" y="271" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">42</text>
+<rect x="308" y="240" width="120" height="48" rx="5" fill="#DBF0E9"/>
+<text x="368" y="271" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">43</text>
+<rect x="440" y="240" width="120" height="48" rx="5" fill="#E8EEEE"/>
+<text x="500" y="271" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">44</text>
+<rect x="572" y="240" width="120" height="48" rx="5" fill="#FCE5D5"/>
+<text x="632" y="271" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">45</text>
+<rect x="704" y="240" width="120" height="48" rx="5" fill="#E8EEEE"/>
+<text x="764" y="271" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">46</text>
+<rect x="836" y="240" width="120" height="48" rx="5" fill="#DBF0E9"/>
+<text x="896" y="271" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">47</text>
+<rect x="44" y="297" width="120" height="48" rx="5" fill="#DBF0E9"/>
+<text x="104" y="328" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">101</text>
+<rect x="176" y="297" width="120" height="48" rx="5" fill="#E8EEEE"/>
+<text x="236" y="328" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">102</text>
+<rect x="308" y="297" width="120" height="48" rx="5" fill="#DBF0E9"/>
+<text x="368" y="328" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">103</text>
+<rect x="440" y="297" width="120" height="48" rx="5" fill="#E8EEEE"/>
+<text x="500" y="328" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">104</text>
+<rect x="572" y="297" width="120" height="48" rx="5" fill="#FCE5D5"/>
+<text x="632" y="328" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">105</text>
+<rect x="704" y="297" width="120" height="48" rx="5" fill="#E8EEEE"/>
+<text x="764" y="328" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">106</text>
+<rect x="836" y="297" width="120" height="48" rx="5" fill="#DBF0E9"/>
+<text x="896" y="328" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">107</text>
+<rect x="44" y="354" width="120" height="48" rx="5" fill="#DBF0E9"/>
+<text x="104" y="385" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">107</text>
+<rect x="176" y="354" width="120" height="48" rx="5" fill="#E8EEEE"/>
+<text x="236" y="385" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">108</text>
+<rect x="308" y="354" width="120" height="48" rx="5" fill="#DBF0E9"/>
+<text x="368" y="385" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">109</text>
+<rect x="440" y="354" width="120" height="48" rx="5" fill="#E8EEEE"/>
+<text x="500" y="385" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">110</text>
+<rect x="572" y="354" width="120" height="48" rx="5" fill="#FCE5D5"/>
+<text x="632" y="385" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">111</text>
+<rect x="704" y="354" width="120" height="48" rx="5" fill="#E8EEEE"/>
+<text x="764" y="385" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">112</text>
+<rect x="836" y="354" width="120" height="48" rx="5" fill="#DBF0E9"/>
+<text x="896" y="385" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">113</text>
+<text x="104" y="433" font-size="16" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">prime</text>
+<text x="236" y="433" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">even</text>
+<text x="368" y="433" font-size="16" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">prime</text>
+<text x="500" y="433" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">even</text>
+<text x="632" y="433" font-size="16" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">multiple of 3</text>
+<text x="764" y="433" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">even</text>
+<text x="896" y="433" font-size="16" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">prime</text>
+<text x="500" y="475" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Observed count   4             Reference count   150 × 640 / 30,030 = 3,200 / 1,001</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Every surviving start is 2 modulo 3. That forces a factor of three at offset four and closes the last interior site.</text>
+</g>
+</svg>

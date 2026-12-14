@@ -800,6 +800,21 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH25.LEM012](Chapters/CH25.md) | Averaging the unequal chances at the late primes | proved | CH25.THM001, CH25.LEM007, CH25.PROP010 | partial |
 | [CH25.THM007](Chapters/CH25.md) | The price at a square start | proved | CH25.LEM002, CH25.THM005, CH25.THM006, CH25.LEM012 | partial |
 | [CH25.COR003](Chapters/CH25.md) | Two directions through the same arithmetic volume | proved | CH25.THM005, CH25.PROP006, CH25.LEM008, CH25.LEM010, CH25.THM006, CH25.THM007 | partial |
+| [CH25.LEM013](Chapters/CH25.md) | Six primes cover a complete exponent period | proved | CH25.LEM001, CH25.PROP001 | partial |
+| [CH25.PROP011](Chapters/CH25.md) | A progression of prime Sierpiński coefficients | proved | CH25.LEM013 | partial |
+| [CH25.THM008](Chapters/CH25.md) | The full Proth row | proved | CH25.LEM001, CH25.PROP001, CH25.THM005, CH25.THM006, CH25.LEM013 | partial |
+| [CH25.LEM014](Chapters/CH25.md) | The area between two logarithmic lines | proved | CH25.LEM007, CH25.THM008 | partial |
+| [CH25.PROP012](Chapters/CH25.md) | Two translations of one Pierpont shell | proved | CH25.LEM001, CH25.LEM013, CH25.LEM014 | partial |
+| [CH25.LEM015](Chapters/CH25.md) | The cost of two sites sharing a strike | proved | CH25.THM001, CH25.PROP012 | partial |
+| [CH25.LEM016](Chapters/CH25.md) | The sum over multiplicative orders | proved | CH25.LEM013, CH25.LEM015 | partial |
+| [CH25.PROP013](Chapters/CH25.md) | The surviving proportion on the exponent periods | proved | CH25.LEM001, CH25.PROP012, CH25.LEM015, CH25.LEM016 | partial |
+| [CH25.THM009](Chapters/CH25.md) | A limit for the actual Pierpont shells | proved | CH25.LEM014, CH25.LEM015, CH25.LEM016, CH25.PROP013 | partial |
+| [CH25.THM010](Chapters/CH25.md) | How much the late primes must pay | proved | CH25.LEM001, CH25.LEM014, CH25.LEM015, CH25.THM009 | partial |
+| [CH25.THM011](Chapters/CH25.md) | The power law for moving constellations | proved | CH22.COR003, CH25.THM001, CH25.THM003, CH25.THM005 | partial |
+| [CH25.LEM017](Chapters/CH25.md) | The order of a fixed taboo menu | proved | CH25.LEM001, CH25.PROP002, CH25.THM011 | partial |
+| [CH25.PROP014](Chapters/CH25.md) | Why consecutiveness adds no power | proved | CH25.LEM002, CH25.PROP005, CH25.LEM017 | partial |
+| [CH25.COR004](Chapters/CH25.md) | The precise fixed-constellation conjecture | proved | CH25.PROP001, CH25.THM002, CH25.THM004, CH25.THM011, CH25.LEM017, CH25.PROP014 | partial |
+| [CH25.THM012](Chapters/CH25.md) | What order alone can determine | proved | CH25.LEM001, CH25.THM002, CH25.THM005, CH25.THM011, CH25.LEM017, CH25.COR004 | partial |
 
 ## Approved objectives
 
@@ -838,7 +853,7 @@ The [edition index](Ledger/edition.json) records the source of each brief. Sessi
 
 | Chapter | Preparation | Planned inputs | Registered claims |
 |---|---|---|---:|
-| [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 32 |
+| [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 47 |
 
 ## Conditional uses of the CCT rate
 

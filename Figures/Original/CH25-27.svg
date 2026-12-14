@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-27-title pt25-27-desc">
+<title id="pt25-27-title">Independent coordinates multiply the ratio</title>
+<desc id="pt25-27-desc">At z equal to thirteen one coordinate has ratio 847/768. Its sixth power is about 1.7994. The limiting single ratio is about 0.8905 and its sixth power is about 0.4988.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.27</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Independent coordinates multiply the ratio</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Divide the count of ordered prime tuples by the reference count. Each coordinate ranges over z &lt; n ≤ z².</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="71" y="168" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">k</text>
+<text x="223" y="168" font-size="17" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">Limit</text>
+<text x="365" y="168" font-size="17" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">At z = 13</text>
+<text x="436" y="168" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="436" y1="183" x2="436" y2="471" stroke="#CCD9DB" stroke-width="1.4"/>
+<text x="564.5" y="168" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0.5</text>
+<line x1="564.5" y1="183" x2="564.5" y2="471" stroke="#CCD9DB" stroke-width="1.4"/>
+<text x="693" y="168" font-size="16" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="693" y1="183" x2="693" y2="471" stroke="#102D47" stroke-width="1.4"/>
+<text x="821.5" y="168" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">1.5</text>
+<line x1="821.5" y1="183" x2="821.5" y2="471" stroke="#CCD9DB" stroke-width="1.4"/>
+<text x="950" y="168" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="950" y1="183" x2="950" y2="471" stroke="#CCD9DB" stroke-width="1.4"/>
+<text x="71" y="213" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="223" y="213" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.8905</text>
+<text x="365" y="213" font-size="19" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">1.1029</text>
+<line x1="664.8678057117404" y1="206" x2="719.4361979166666" y2="206" stroke="#CCD9DB" stroke-width="3"/>
+<circle cx="664.8678057117404" cy="206" r="7" fill="#006E66"/>
+<rect x="713.4361979166666" y="200" width="12" height="12" rx="1" fill="#215EA6"/>
+<text x="71" y="262" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="223" y="262" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.7931</text>
+<text x="365" y="262" font-size="19" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">1.2163</text>
+<line x1="639.8150680595602" y1="255" x2="748.5917443169487" y2="255" stroke="#CCD9DB" stroke-width="3"/>
+<circle cx="639.8150680595602" cy="255" r="7" fill="#006E66"/>
+<rect x="742.5917443169487" y="249" width="12" height="12" rx="1" fill="#215EA6"/>
+<text x="71" y="311" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="223" y="311" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.7062</text>
+<text x="365" y="311" font-size="19" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">1.3414</text>
+<line x1="617.5046980458388" y1="304" x2="780.7463638495516" y2="304" stroke="#CCD9DB" stroke-width="3"/>
+<circle cx="617.5046980458388" cy="304" r="7" fill="#006E66"/>
+<rect x="774.7463638495516" y="298" width="12" height="12" rx="1" fill="#215EA6"/>
+<text x="71" y="360" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="223" y="360" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.6289</text>
+<text x="365" y="360" font-size="19" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">1.4794</text>
+<line x1="597.6365057125415" y1="353" x2="816.2085549226174" y2="353" stroke="#CCD9DB" stroke-width="3"/>
+<circle cx="597.6365057125415" cy="353" r="7" fill="#006E66"/>
+<rect x="810.2085549226174" y="347" width="12" height="12" rx="1" fill="#215EA6"/>
+<text x="71" y="409" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="223" y="409" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.5601</text>
+<text x="365" y="409" font-size="19" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">1.6316</text>
+<line x1="579.9431610324614" y1="402" x2="855.3185495045013" y2="402" stroke="#CCD9DB" stroke-width="3"/>
+<circle cx="579.9431610324614" cy="402" r="7" fill="#006E66"/>
+<rect x="849.3185495045013" y="396" width="12" height="12" rx="1" fill="#215EA6"/>
+<text x="71" y="458" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<text x="223" y="458" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.4988</text>
+<text x="365" y="458" font-size="19" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">1.7994</text>
+<line x1="564.1865969366193" y1="451" x2="898.4515773832195" y2="451" stroke="#CCD9DB" stroke-width="3"/>
+<circle cx="564.1865969366193" cy="451" r="7" fill="#006E66"/>
+<rect x="892.4515773832195" y="445" width="12" height="12" rx="1" fill="#215EA6"/>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At z = 13 the single ratio is 847/768. For fixed k the limiting ratio is the kth power of exp(γ) / 2.</text>
+</g>
+</svg>
