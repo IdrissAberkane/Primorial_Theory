@@ -1322,3 +1322,20 @@ Codex, arithmetic and finite-computation review. The address uniqueness conventi
 | CH25.THM002 | Fixed cap and polynomial z≤H^A. Conditions (9) and 0≤η<ρ_t. Uniform over prescribed phases through H^δ for large H. | Backwards conditional Laplace bound with a common cap and a small chord parameter. Only prime coordinates are independent. Treat no later primes and finite lengths separately. |
 | CH25.PROP002 | Integers z≥3, all primes through z, both endpoints in (z,z²]. Full translations and fixed origin distinguished. | Factor test in the physical row. The collision at two yields the factor two in the product. Mertens applies to the translated density. |
 | CH25.COR001 | Twins in the rows (18), eventually empty versus unbounded visits. Fixed 0<α<2/7. Joint bits only under the separation in (22). | Use z=n−1 for the converse. Compute the signed deficits and conditional bound at t=10/3. Earlier rows measurable at the new small cutoff. PNT gives the ceiling for a possible origin. No exclusion of that origin. |
+
+## Session 031 · 14 December 2026 · Goldbach, Sophie Germain and Polignac
+
+**Reviewer.** Codex checked [Chapter 25 II](Chapters/CH25.md#paired-windows), equations (23)–(52), against [the preparation](Sessions/026.md), the conditional estimate in Part I and the prime number theorem and Mertens estimates as named inputs. The [Lean record](Lean/PairedWindows.md) gives ten partial checks under 4.36.0. The [finite census](Certificates/ch25_pairs.py) and [seven plates](Tools/ch25_pairs.py) are independent of the written asymptotic arguments. No individual prime conjecture is asserted. No earlier claim changes.
+
+| Record | Scope | Proof review |
+|---|---|---|
+| CH25.LEM004 | Integer b≥2, unordered Goldbach with repeats. Distance translated only within the core. | Partition by the smaller prime. Test the core by least divisor and include the cutoff in the edge. Core may be empty. |
+| CH25.PROP003 | Fixed cutoff for the complete residue average, moving ceiling of √(2b) for growth. | Distance translation identifies the full endpoint scan. The determinant is a unit at odd primes. Split the maximal product at log b and use PNT on primorials. |
+| CH25.COR002 | One exact failure, an unbounded subsequence of failures or bounded representation counts. | Nonnegative core and edges. For fixed bound use (14) with any exponent below 1/7. Infinitely many prime midpoints rule out a last success. |
+| CH25.THM003 | Unweighted totals over 2≤b≤X. The limit concerns ratios of sums. | Sum the divisor expansion by domination and partial summation. PNT on fixed rectangles gives the triangle, then control parity, diagonal and total edges. |
+| CH25.PROP004 | Integer cutoff z≥4. Sophie Germain tests and last-pair quantifiers. | Exact endpoints and root counts. The density agrees with the twin density. The floor changes the volume. Apply (14). |
+| CH25.LEM005 | Matched scan length and cutoff, periods P(z) with z≥2. Histograms at z=7. | Use a slope equal to 4 at odd primes and 1 at 2. At lengths 13 through 17 count pairs by lags 6 and 12, excluding triples modulo 5. |
+| CH25.LEM006 | Fixed even h≥2, fixed stride and released pair of primes. | Proper interior factors and admissible endpoints. The physical restriction is sufficient to produce a consecutive pair. One empty lane gives no converse. |
+| CH25.PROP005 | All starts, fixed even h, complete product through z. | Inclusion and exclusion on the interior, union bound conditional on the endpoints and explicit reflection at gap six. Check the floor count for each residue. |
+| CH25.THM004 | Full consecutive count, fixed h and t, δ and η in (45). | Choose the early period independently of z. Keep every class already striking all interiors. Apply the conditional lower tail with a common smaller cutoff. No independence of lanes. |
+| CH25.THM005 | One common Haar address. Fixed integer shifts, Goldbach core and any λ<η<1. | Tighten both small-prime tolerances and prove the other exponential moment by a chord. Tail summation gives convergence. Endpoint cancellation preserves every integer aggregate. A dense null set of deficits need not consist of voids. |

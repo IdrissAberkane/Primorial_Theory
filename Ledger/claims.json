@@ -22557,5 +22557,295 @@
     ],
     "review": "PROOF_AUDIT.md · Session 030 · 14 December 2026 · CH25.COR001",
     "supersedes": null
+  },
+  {
+    "id": "CH25.LEM004",
+    "title": "The Goldbach core and its edges",
+    "hypotheses": "Integer b≥2, unordered Goldbach with repeats. Distance translated only within the core.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH25-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PairedWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_pairs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 031 · 14 December 2026 · CH25.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP003",
+    "title": "Which barycentres receive more Haar mass?",
+    "hypotheses": "Fixed cutoff for the complete residue average, moving ceiling of √(2b) for growth.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH22.LEM001",
+      "CH25.LEM001",
+      "CH25.LEM004",
+      "CH25.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH25-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PairedWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_pairs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 031 · 14 December 2026 · CH25.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.COR002",
+    "title": "One failed barycentre or infinitely many?",
+    "hypotheses": "One exact failure, an unbounded subsequence of failures or bounded representation counts.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.PROP001",
+      "CH25.THM002",
+      "CH25.LEM004",
+      "CH25.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH25-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PairedWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_pairs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 031 · 14 December 2026 · CH25.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM003",
+    "title": "The square of the Legendre ratio",
+    "hypotheses": "Unweighted totals over 2≤b≤X. The limit concerns ratios of sums.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH22.COR003",
+      "CH25.LEM004",
+      "CH25.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH25-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PairedWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_pairs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 031 · 14 December 2026 · CH25.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP004",
+    "title": "A prime and twice that prime plus one",
+    "hypotheses": "Integer cutoff z≥4. Sophie Germain tests and last-pair quantifiers.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.PROP001",
+      "CH25.THM002",
+      "CH25.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH25-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PairedWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_pairs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 031 · 14 December 2026 · CH25.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM005",
+    "title": "Equal density, different prices",
+    "hypotheses": "Matched scan length and cutoff, periods P(z) with z≥2. Histograms at z=7.",
+    "status": "proved",
+    "sources": [
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH22.LEM001",
+      "CH22.THM001",
+      "CH25.LEM001",
+      "CH25.PROP002",
+      "CH25.PROP004"
+    ],
+    "figures": [
+      "Figures/Original/CH25-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PairedWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_pairs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 031 · 14 December 2026 · CH25.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM006",
+    "title": "A progression reserved for consecutive gaps",
+    "hypotheses": "Fixed even h≥2, fixed stride and released pair of primes.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R38",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.PROP001",
+      "CH25.LEM001",
+      "CH25.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH25-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PairedWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_pairs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 031 · 14 December 2026 · CH25.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP005",
+    "title": "How much does consecutiveness cost?",
+    "hypotheses": "All starts, fixed even h, complete product through z.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH22.LEM001",
+      "CH25.LEM001",
+      "CH25.PROP002",
+      "CH25.LEM006"
+    ],
+    "figures": [
+      "Figures/Original/CH25-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PairedWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_pairs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 031 · 14 December 2026 · CH25.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM004",
+    "title": "A price for the full Polignac window",
+    "hypotheses": "Full consecutive count, fixed h and t, δ and η in (45).",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.PROP001",
+      "CH25.THM002",
+      "CH25.LEM006",
+      "CH25.PROP005"
+    ],
+    "figures": [
+      "Figures/Original/CH25-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PairedWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_pairs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 031 · 14 December 2026 · CH25.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM005",
+    "title": "A dense exceptional set of Haar measure zero",
+    "hypotheses": "One common Haar address. Fixed integer shifts, Goldbach core and any λ<η<1.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH25.LEM002",
+      "CH25.THM002",
+      "CH25.LEM004",
+      "CH25.PROP003",
+      "CH25.COR002",
+      "CH25.THM003",
+      "CH25.PROP004",
+      "CH25.THM004"
+    ],
+    "figures": [
+      "Figures/Original/CH25-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PairedWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_pairs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 031 · 14 December 2026 · CH25.THM005",
+    "supersedes": null
   }
 ]

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-9-title pt25-9-desc">
+<title id="pt25-9-title">One density, two different window laws</title>
+<desc id="pt25-9-desc">At length 13 the twin and Sophie tests have 44 and 42 empty starts. At length 17 the counts are 28 and 18. Their means agree at each length.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.9</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One density, two different window laws</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Read 210 cyclic starts at the primes through 7. Both tests retain 15 of the 210 individual sites.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="181" y="155" width="16" height="16" rx="2" fill="#A74024"/>
+<text x="205" y="169" font-size="16" fill="#A74024" font-weight="650" text-anchor="start" letter-spacing="0">Empty</text>
+<rect x="373" y="155" width="16" height="16" rx="2" fill="#215EA6"/>
+<text x="397" y="169" font-size="16" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">One survivor</text>
+<rect x="565" y="155" width="16" height="16" rx="2" fill="#006E66"/>
+<text x="589" y="169" font-size="16" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">Two survivors</text>
+<text x="892" y="169" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Mean</text>
+<text x="70" y="243" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">H = 13</text>
+<text x="165" y="219" font-size="16" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">Twins</text>
+<rect x="181" y="196" width="131" height="34" rx="0" fill="#A74024"/>
+<text x="247.0" y="219" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">44</text>
+<rect x="313" y="196" width="410" height="34" rx="0" fill="#215EA6"/>
+<text x="518.5" y="219" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">137</text>
+<rect x="724" y="196" width="86" height="34" rx="0" fill="#006E66"/>
+<text x="767.5" y="219" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">29</text>
+<text x="892" y="220" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">13/14</text>
+<text x="165" y="267" font-size="16" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">Sophie</text>
+<rect x="181" y="244" width="125" height="34" rx="0" fill="#A74024"/>
+<text x="244.0" y="267" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">42</text>
+<rect x="307" y="244" width="422" height="34" rx="0" fill="#215EA6"/>
+<text x="518.5" y="267" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">141</text>
+<rect x="730" y="244" width="80" height="34" rx="0" fill="#006E66"/>
+<text x="770.5" y="267" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">27</text>
+<text x="892" y="268" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">13/14</text>
+<text x="70" y="364" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">H = 17</text>
+<text x="165" y="340" font-size="16" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">Twins</text>
+<rect x="181" y="317" width="83" height="34" rx="0" fill="#A74024"/>
+<text x="223.0" y="340" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">28</text>
+<rect x="265" y="317" width="326" height="34" rx="0" fill="#215EA6"/>
+<text x="428.5" y="340" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">109</text>
+<rect x="592" y="317" width="218" height="34" rx="0" fill="#006E66"/>
+<text x="701.5" y="340" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">73</text>
+<text x="892" y="341" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">17/14</text>
+<text x="165" y="388" font-size="16" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">Sophie</text>
+<rect x="181" y="365" width="53" height="34" rx="0" fill="#A74024"/>
+<text x="208.0" y="388" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">18</text>
+<rect x="235" y="365" width="386" height="34" rx="0" fill="#215EA6"/>
+<text x="428.5" y="388" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">129</text>
+<rect x="622" y="365" width="188" height="34" rx="0" fill="#006E66"/>
+<text x="716.5" y="388" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">63</text>
+<text x="892" y="389" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">17/14</text>
+<line x1="40" y1="296" x2="960" y2="296" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="40" y="430" width="920" height="48" rx="5" fill="#DBF0E9"/>
+<text x="500" y="461" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">Each bar contains all 210 starts. Its first segment counts the empty windows.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Multiplying the Sophie input by 109 modulo 210 gives the twin test with stride 109.</text>
+</g>
+</svg>

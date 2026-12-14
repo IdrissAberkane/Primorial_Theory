@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-6-title pt25-6-desc">
+<title id="pt25-6-title">The centre and the edges of a Goldbach window</title>
+<desc id="pt25-6-desc">For b = 15 all three pairs are in the core. For b = 4 the core is empty but 3 + 5 works. For b = 2 the edge pair 2 + 2 is the midpoint.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.6</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The centre and the edges of a Goldbach window</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Count each prime pair once. Its distance d from b gives the endpoints b − d and b + d.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="16" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">CORE    /    b = 15,   z = 6</text>
+<text x="960" y="166" font-size="16" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">Both endpoints exceed 6. The midpoint is composite.</text>
+<line x1="73" y1="309" x2="927" y2="309" stroke="#CCD9DB" stroke-width="2"/>
+<circle cx="100" cy="309" r="4" fill="#516779"/>
+<text x="100" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<circle cx="150" cy="309" r="4" fill="#516779"/>
+<text x="150" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">8</text>
+<circle cx="200" cy="309" r="4" fill="#516779"/>
+<text x="200" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">9</text>
+<circle cx="250" cy="309" r="4" fill="#516779"/>
+<text x="250" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<circle cx="300" cy="309" r="4" fill="#516779"/>
+<text x="300" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">11</text>
+<circle cx="350" cy="309" r="4" fill="#516779"/>
+<text x="350" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">12</text>
+<circle cx="400" cy="309" r="4" fill="#516779"/>
+<text x="400" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">13</text>
+<circle cx="450" cy="309" r="4" fill="#516779"/>
+<text x="450" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">14</text>
+<circle cx="500" cy="309" r="4" fill="#516779"/>
+<text x="500" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">15</text>
+<circle cx="550" cy="309" r="4" fill="#516779"/>
+<text x="550" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">16</text>
+<circle cx="600" cy="309" r="4" fill="#516779"/>
+<text x="600" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">17</text>
+<circle cx="650" cy="309" r="4" fill="#516779"/>
+<text x="650" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">18</text>
+<circle cx="700" cy="309" r="4" fill="#516779"/>
+<text x="700" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">19</text>
+<circle cx="750" cy="309" r="4" fill="#516779"/>
+<text x="750" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">20</text>
+<circle cx="800" cy="309" r="4" fill="#516779"/>
+<text x="800" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">21</text>
+<circle cx="850" cy="309" r="4" fill="#516779"/>
+<text x="850" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">22</text>
+<circle cx="900" cy="309" r="4" fill="#516779"/>
+<text x="900" y="347" font-size="17" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">23</text>
+<line x1="400" y1="272" x2="400" y2="309" stroke="#006E66" stroke-width="2.4"/>
+<circle cx="400" cy="309" r="9.5" fill="#006E66"/>
+<line x1="600" y1="272" x2="600" y2="309" stroke="#006E66" stroke-width="2.4"/>
+<circle cx="600" cy="309" r="9.5" fill="#006E66"/>
+<line x1="400" y1="272" x2="600" y2="272" stroke="#006E66" stroke-width="2.4"/>
+<rect x="456" y="258" width="88" height="28" rx="5" fill="#DBF0E9"/>
+<text x="500" y="278" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">d = 2</text>
+<line x1="300" y1="234" x2="300" y2="309" stroke="#006E66" stroke-width="2.4"/>
+<circle cx="300" cy="309" r="9.5" fill="#006E66"/>
+<line x1="700" y1="234" x2="700" y2="309" stroke="#006E66" stroke-width="2.4"/>
+<circle cx="700" cy="309" r="9.5" fill="#006E66"/>
+<line x1="300" y1="234" x2="700" y2="234" stroke="#006E66" stroke-width="2.4"/>
+<rect x="456" y="220" width="88" height="28" rx="5" fill="#DBF0E9"/>
+<text x="500" y="240" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">d = 4</text>
+<line x1="100" y1="196" x2="100" y2="309" stroke="#006E66" stroke-width="2.4"/>
+<circle cx="100" cy="309" r="9.5" fill="#006E66"/>
+<line x1="900" y1="196" x2="900" y2="309" stroke="#006E66" stroke-width="2.4"/>
+<circle cx="900" cy="309" r="9.5" fill="#006E66"/>
+<line x1="100" y1="196" x2="900" y2="196" stroke="#006E66" stroke-width="2.4"/>
+<rect x="456" y="182" width="88" height="28" rx="5" fill="#DBF0E9"/>
+<text x="500" y="202" font-size="17" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">d = 8</text>
+<circle cx="500" cy="309" r="9.5" fill="#A74024"/>
+<rect x="40" y="373" width="451" height="103" rx="6" fill="#FCE5D5"/>
+<text x="57" y="403" font-size="16" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">EDGE    /    b = 2,   z = 2</text>
+<text x="57" y="451" font-size="26" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">2 + 2 = 4</text>
+<text x="472" y="449" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">d = 0     ·     core count 0</text>
+<rect x="509" y="373" width="451" height="103" rx="6" fill="#FCE5D5"/>
+<text x="526" y="403" font-size="16" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">EDGE    /    b = 4,   z = 3</text>
+<text x="526" y="451" font-size="26" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">3 + 5 = 8</text>
+<text x="941" y="449" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">d = 1     ·     core count 0</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The smaller prime belongs to the edge whenever it is at most z. This includes the repeated pair at 4.</text>
+</g>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-7-title pt25-7-desc">
+<title id="pt25-7-title">When two forbidden offsets coincide</title>
+<desc id="pt25-7-desc">The four classes of centres modulo 30 have sizes 16, 8, 4 and 2. Their passing fractions are 1/10, 1/5, 2/15 and 4/15. The weighted mean is 32/225.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.7</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">When two forbidden offsets coincide</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Freeze the cutoff at 6. Let b vary modulo 30 and test d against b and −b at each prime through 6.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="170" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">DIVISORS OF b</text>
+<text x="245" y="170" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Centres</text>
+<text x="325" y="170" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">PASSING OFFSETS OUT OF 30</text>
+<text x="895" y="170" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Fraction</text>
+<text x="40" y="217" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Neither 3 nor 5</text>
+<text x="245" y="218" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">16</text>
+<rect x="325" y="197" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="379" y="197" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="433" y="197" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="487" y="197" width="50" height="28" rx="3" fill="#E2E9E9"/>
+<rect x="541" y="197" width="50" height="28" rx="3" fill="#E2E9E9"/>
+<rect x="595" y="197" width="50" height="28" rx="3" fill="#E2E9E9"/>
+<rect x="649" y="197" width="50" height="28" rx="3" fill="#E2E9E9"/>
+<rect x="703" y="197" width="50" height="28" rx="3" fill="#E2E9E9"/>
+<text x="790" y="218" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="895" y="218" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">1/10</text>
+<text x="40" y="275" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">3 only</text>
+<text x="245" y="276" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="325" y="255" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="379" y="255" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="433" y="255" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="487" y="255" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="541" y="255" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="595" y="255" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="649" y="255" width="50" height="28" rx="3" fill="#E2E9E9"/>
+<rect x="703" y="255" width="50" height="28" rx="3" fill="#E2E9E9"/>
+<text x="790" y="276" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<text x="895" y="276" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">1/5</text>
+<text x="40" y="333" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">5 only</text>
+<text x="245" y="334" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="325" y="313" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="379" y="313" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="433" y="313" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="487" y="313" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="541" y="313" width="50" height="28" rx="3" fill="#E2E9E9"/>
+<rect x="595" y="313" width="50" height="28" rx="3" fill="#E2E9E9"/>
+<rect x="649" y="313" width="50" height="28" rx="3" fill="#E2E9E9"/>
+<rect x="703" y="313" width="50" height="28" rx="3" fill="#E2E9E9"/>
+<text x="790" y="334" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="895" y="334" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">2/15</text>
+<text x="40" y="391" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Both 3 and 5</text>
+<text x="245" y="392" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="325" y="371" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="379" y="371" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="433" y="371" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="487" y="371" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="541" y="371" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="595" y="371" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="649" y="371" width="50" height="28" rx="3" fill="#006E66"/>
+<rect x="703" y="371" width="50" height="28" rx="3" fill="#006E66"/>
+<text x="790" y="392" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<text x="895" y="392" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">4/15</text>
+<rect x="40" y="430" width="920" height="48" rx="6" fill="#E1ECFB"/>
+<text x="500" y="461" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">Mean over all centres      (16 × 3 + 8 × 6 + 4 × 4 + 2 × 8) / 900 = 32/225</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At 2 the offsets always coincide. At an odd prime q they coincide exactly when q divides b.</text>
+</g>
+</svg>

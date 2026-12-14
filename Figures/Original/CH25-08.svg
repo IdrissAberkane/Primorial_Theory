@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-8-title pt25-8-desc">
+<title id="pt25-8-title">Goldbach counts relative to the summed core mean</title>
+<desc id="pt25-8-desc">All five observed ratios exceed one for both series. At X = 1000 the 23942 core pairs and 2609 edge pairs give ratios 1.110 and 1.231 for the core and all pairs respectively. The common asymptotic limit is approximately 0.793.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.8</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Goldbach counts relative to the summed core mean</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Sum over centres b from 2 through X. Divide both counts by the same sum of translated core means.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="170" font-size="17" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">X</text>
+<text x="159" y="170" font-size="17" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">Core</text>
+<text x="257" y="170" font-size="17" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">All pairs</text>
+<text x="337.388" y="170" font-size="15" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">Limit 0.793</text>
+<text x="445.0" y="170" font-size="15" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">1.000</text>
+<circle cx="642" cy="164" r="6" fill="#006E66"/>
+<text x="655" y="170" font-size="16" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">Core ratio</text>
+<rect x="775" y="158" width="12" height="12" rx="1" fill="#215EA6"/>
+<text x="798" y="170" font-size="16" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">All pairs ratio</text>
+<line x1="40" y1="185" x2="960" y2="185" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="221" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">50</text>
+<text x="159" y="221" font-size="18" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">130</text>
+<text x="257" y="221" font-size="18" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">188</text>
+<line x1="289.0" y1="215" x2="939.0" y2="215" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="601.999" y1="215" x2="904.045" y2="215" stroke="#516779" stroke-width="2"/>
+<circle cx="601.999" cy="215" r="7" fill="#006E66"/>
+<rect x="897.045" y="208" width="14" height="14" rx="1" fill="#215EA6"/>
+<rect x="548.999" y="204" width="42" height="22" rx="0" fill="#FCFCF8"/>
+<rect x="915.045" y="204" width="45" height="22" rx="0" fill="#FCFCF8"/>
+<text x="590.999" y="221" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">1.302</text>
+<text x="915.045" y="221" font-size="16" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">1.883</text>
+<text x="40" y="269" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">100</text>
+<text x="159" y="269" font-size="18" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">434</text>
+<text x="257" y="269" font-size="18" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">580</text>
+<line x1="289.0" y1="263" x2="939.0" y2="263" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="578.109" y1="263" x2="797.818" y2="263" stroke="#516779" stroke-width="2"/>
+<circle cx="578.109" cy="263" r="7" fill="#006E66"/>
+<rect x="790.818" y="256" width="14" height="14" rx="1" fill="#215EA6"/>
+<rect x="525.109" y="252" width="42" height="22" rx="0" fill="#FCFCF8"/>
+<rect x="808.818" y="252" width="45" height="22" rx="0" fill="#FCFCF8"/>
+<text x="567.109" y="269" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">1.256</text>
+<text x="808.818" y="269" font-size="16" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">1.678</text>
+<text x="40" y="317" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">200</text>
+<text x="159" y="317" font-size="18" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">1,442</text>
+<text x="257" y="317" font-size="18" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">1,793</text>
+<line x1="289.0" y1="311" x2="939.0" y2="311" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="554.199" y1="311" x2="707.354" y2="311" stroke="#516779" stroke-width="2"/>
+<circle cx="554.199" cy="311" r="7" fill="#006E66"/>
+<rect x="700.354" y="304" width="14" height="14" rx="1" fill="#215EA6"/>
+<rect x="501.19899999999996" y="300" width="42" height="22" rx="0" fill="#FCFCF8"/>
+<rect x="718.354" y="300" width="45" height="22" rx="0" fill="#FCFCF8"/>
+<text x="543.199" y="317" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">1.210</text>
+<text x="718.354" y="317" font-size="16" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">1.505</text>
+<text x="40" y="365" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">500</text>
+<text x="159" y="365" font-size="18" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">7,122</text>
+<text x="257" y="365" font-size="18" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">8,222</text>
+<line x1="289.0" y1="359" x2="939.0" y2="359" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="522.631" y1="359" x2="614.935" y2="359" stroke="#516779" stroke-width="2"/>
+<circle cx="522.631" cy="359" r="7" fill="#006E66"/>
+<rect x="607.935" y="352" width="14" height="14" rx="1" fill="#215EA6"/>
+<rect x="469.631" y="348" width="42" height="22" rx="0" fill="#FCFCF8"/>
+<rect x="625.935" y="348" width="45" height="22" rx="0" fill="#FCFCF8"/>
+<text x="511.631" y="365" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">1.149</text>
+<text x="625.935" y="365" font-size="16" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">1.327</text>
+<text x="40" y="413" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">1000</text>
+<text x="159" y="413" font-size="18" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">23,942</text>
+<text x="257" y="413" font-size="18" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">26,551</text>
+<line x1="289.0" y1="407" x2="939.0" y2="407" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="502.439" y1="407" x2="565.363" y2="407" stroke="#516779" stroke-width="2"/>
+<circle cx="502.439" cy="407" r="7" fill="#006E66"/>
+<rect x="558.363" y="400" width="14" height="14" rx="1" fill="#215EA6"/>
+<rect x="449.439" y="396" width="42" height="22" rx="0" fill="#FCFCF8"/>
+<rect x="576.363" y="396" width="45" height="22" rx="0" fill="#FCFCF8"/>
+<text x="491.439" y="413" font-size="16" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">1.110</text>
+<text x="576.363" y="413" font-size="16" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">1.231</text>
+<line x1="337.388" y1="186" x2="337.388" y2="429" stroke="#A74024" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="445.0" y1="186" x2="445.0" y2="429" stroke="#102D47" stroke-width="1.5"/>
+<rect x="40" y="438" width="920" height="40" rx="6" fill="#E1ECFB"/>
+<text x="500" y="464" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">At X = 1000 the summed core mean is 21,560.46. The edge adds 2,609 pairs.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Both ratios exceed one at these five cutoffs. The asymptotic limit lies below one.</text>
+</g>
+</svg>

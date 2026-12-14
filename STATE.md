@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 031 · 14 December 2026 · [Chapter 25 II](Chapters/CH25.md#paired-windows) · [Verification](Sessions/031.md) · Prompt 02 of 40 complete**
+
+Equations (23)–(52) cover the Goldbach core and edges, Sophie Germain primes and consecutive Polignac gaps. The Goldbach ratio of summed counts to summed CRT means tends to $e^{2\gamma}/4$ at every integer shift. Almost every common profinite shift gives row ratios tending to one. The exceptional fractional deficits leave the individual prime questions open. The project has 778 records.
+
+**Next means prompt 03 of the [grand roadmap](GRAND_ROADMAP.md), Chapter 25 III.** Continue [the chapter](Chapters/CH25.md) after (52), using [026](Sessions/026.md) with the [later addendum](Sessions/026.1.md) reserved for IV and V. Cross-index Landau’s four problems. Work the square gap, the quadratic and admissible polynomial primes. The next IDs by kind are LEM007, PROP006, THM006 and COR003. Use session 032.
+
 **Session 030 · 14 December 2026 · [Chapter 25 I](Chapters/CH25.md#translated-windows) · [Verification](Sessions/030.md) · Prompt 01 of 40 complete**
 
 Book IX has begun. CH25.LEM001 through CH25.COR001, equations (1)–(22), measure the deficit and information cost of an empty translated twin-prime window. At cutoff $z$ the cost is at least $c_\alpha z^\alpha$ bits for each fixed $0<\alpha<2/7$. Excluding the actual origin is open. The [live edition](Ledger/edition.json) has 25 chapters and 768 records. The 24 archived briefs remain intact.

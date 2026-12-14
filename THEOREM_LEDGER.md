@@ -776,6 +776,16 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH25.THM002](Chapters/CH25.md) | Exponential scarcity of nearly empty translates | proved | CH25.LEM001, CH25.LEM002, CH25.LEM003, CH25.THM001 | partial |
 | [CH25.PROP002](Chapters/CH25.md) | The arithmetic volume of a twin pair | proved | CH22.LEM001, CH25.LEM001, CH25.PROP001 | partial |
 | [CH25.COR001](Chapters/CH25.md) | The deficit forced by a last twin prime pair | proved | CH25.LEM001, CH25.PROP001, CH25.THM001, CH25.THM002, CH25.PROP002, CH23.THM019 | partial |
+| [CH25.LEM004](Chapters/CH25.md) | The Goldbach core and its edges | proved | CH25.LEM001, CH25.PROP002 | partial |
+| [CH25.PROP003](Chapters/CH25.md) | Which barycentres receive more Haar mass? | proved | CH22.LEM001, CH25.LEM001, CH25.LEM004, CH25.PROP002 | partial |
+| [CH25.COR002](Chapters/CH25.md) | One failed barycentre or infinitely many? | proved | CH25.LEM001, CH25.PROP001, CH25.THM002, CH25.LEM004, CH25.PROP003 | partial |
+| [CH25.THM003](Chapters/CH25.md) | The square of the Legendre ratio | proved | CH22.COR003, CH25.LEM004, CH25.PROP003 | partial |
+| [CH25.PROP004](Chapters/CH25.md) | A prime and twice that prime plus one | proved | CH25.LEM001, CH25.PROP001, CH25.THM002, CH25.PROP002 | partial |
+| [CH25.LEM005](Chapters/CH25.md) | Equal density, different prices | proved | CH01.LEM001, CH22.LEM001, CH22.THM001, CH25.LEM001, CH25.PROP002, CH25.PROP004 | partial |
+| [CH25.LEM006](Chapters/CH25.md) | A progression reserved for consecutive gaps | proved | CH01.LEM001, CH01.PROP001, CH25.LEM001, CH25.THM002 | partial |
+| [CH25.PROP005](Chapters/CH25.md) | How much does consecutiveness cost? | proved | CH22.LEM001, CH25.LEM001, CH25.PROP002, CH25.LEM006 | partial |
+| [CH25.THM004](Chapters/CH25.md) | A price for the full Polignac window | proved | CH25.LEM001, CH25.PROP001, CH25.THM002, CH25.LEM006, CH25.PROP005 | partial |
+| [CH25.THM005](Chapters/CH25.md) | A dense exceptional set of Haar measure zero | proved | CH01.LEM001, CH25.LEM002, CH25.THM002, CH25.LEM004, CH25.PROP003, CH25.COR002, CH25.THM003, CH25.PROP004, CH25.THM004 | partial |
 
 ## Approved objectives
 
@@ -814,7 +824,7 @@ The [edition index](Ledger/edition.json) records the source of each brief. Sessi
 
 | Chapter | Preparation | Planned inputs | Registered claims |
 |---|---|---|---:|
-| [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 8 |
+| [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 18 |
 
 ## Conditional uses of the CCT rate
 
