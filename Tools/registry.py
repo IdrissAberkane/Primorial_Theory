@@ -22,6 +22,32 @@ def expand(groups):
             ids += [key+'.'+RANGES[key][0]+f'{i:02}' for i in range(int(ends[0]),int(ends[-1])+1)]
     return ids
 
+# Keep later plans outside the transcription and the frozen 24-brief registry.
+PLANNED_CONTINUATION = r"""<a id="planned-continuation"></a>
+
+## Planned continuation · Chapters 25 and 26
+
+The original eight books end with Chapter 24. Both chapters below are in preparation. The [status page](ROADMAP_STATUS.md) distinguishes the writing plan from the results already in the manuscript.
+
+### CH25 · Arithmetic volumes and the cost of a counterexample
+
+For each conjecture, identify the candidate volume, the Haar reference, the deviation a failure would force and the information cost of that event. State when the costs can accumulate. Follow the [six-part plan](Sessions/026.md) with the [Sierpiński and Egyptian-fraction addendum](Sessions/026.1.md).
+
+| Instalment | Question |
+|---|---|
+| I | What would a last twin prime pair force on the entire translated window? |
+| II | How do Goldbach barycentres, Sophie Germain pairs and consecutive gaps in Polignac’s conjecture change the sieve? |
+| III | How do the four Landau problems fit together, from gaps between squares to prime values of polynomials? |
+| IV | How does the period-24 cover for the prime Sierpiński coefficient $k=271129$ compare with Proth rows and the Pierpont exponent plane? |
+| V | How do opposite divisor residues test the Erdős–Straus and Sierpiński unit fractions? How does the signed three-cube test depend on height? |
+| VI | What does a compulsory factor hit cost for Mersenne and Fibonacci numbers? Which bounds extend to other strong divisibility sequences? |
+
+### CH26 · Riemann, Robin and the layers of a primorial
+
+The [chapter plan](Sessions/027.md) starts with Robin’s criterion for $n>5040$. Express each Euler factor of $\sigma(n)/n$ as a finite train of ones in its prime base. Organize superabundant records into nested primorial layers and compare the gain from each extra digit with its cost in $\log n$.
+
+Specify the arithmetic volume and its Haar measure. Recover the exact divisor sum, then compare the error in the prime product with the loss from truncating the digit trains and the change in the size threshold. The prime number theorem gives $\log(p\#)\sim p$. The Riemann hypothesis requires the strict sign of the full comparison at every required input."""
+
 def plans(turns,items,out):
     content=turns['12']
     expected=['I']*3+['II']*3+['III']*3+['IV']*3+['V']*3+['VI']*4+['VII']*3+['VIII']*2
@@ -65,7 +91,7 @@ def plans(turns,items,out):
     for b,title in books.items():
         chapters=[x['id'] for x in result if x['book']==b]
         lines.append('| '+b+' | '+' · '.join(f'[{c}](Chapters/{c}.md)' for c in chapters)+' | '+title+' |')
-    lines+=['','## Complete approved text','',
+    lines+=['',PLANNED_CONTINUATION,'','## Complete approved text','',
         'The following transcription includes the question, all eight book introductions and chapter briefs, the sequence table, the five prospective results and the detailed first assignment. It preserves the wording of the archive.','',
         '**User**\n\n'+out['Archive/S12.md'].split('**User**\n\n',1)[1].replace('../Figures/','Figures/')]
     out['ROADMAP.md']='\n'.join(lines)

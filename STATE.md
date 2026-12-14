@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Preparation 027 · 14 December 2026 · [Riemann, Robin and the layers of a primorial](Sessions/027.md)**
+
+The [planned continuation](ROADMAP.md#planned-continuation) now contains Chapter 25 in six instalments and Chapter 26 in preparation. The next “next” begins [Chapter 25, instalment I](Sessions/026.md), the Haar experiment, the cost of an empty window and twins. Incorporate the [addendum](Sessions/026.1.md) in IV and V.
+
+For Chapter 26 use the exact Robin score, the projective chart of size $n$ in a space of size $\sigma(n)$, the half-window from Chapter 22’s Dickman law and the comparison of the primorial unit density with the optimized digit cost. The sign of this comparison is equivalent to RH and is unresolved. The 24 earlier chapters, 760 records and two open entries are unchanged.
+
 **Preparation 026.1 · 14 December 2026 · [Sierpiński primes and Egyptian fractions](Sessions/026.1.md)**
 
 Use prime coefficients in IV, with the verified prime 271129 and its period-24 cover. Insert the exact divisor-mirror tests for Erdős–Straus and Sierpiński in V before signed cubes. The next instalment remains I in [the staged plan](Sessions/026.md). No chapter prose or theorem records have been added.

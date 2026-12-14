@@ -1,10 +1,17 @@
 # Primorial Theory · Where the manuscript stands
 
-**13 December 2026 · [Session 025](Sessions/025.md) · [Closing inventory](Chapters/CH24.md#inventory)**
+**14 December 2026 · [Planned continuation](ROADMAP.md#planned-continuation) · [Closing inventory of Book VIII](Chapters/CH24.md#inventory)**
 
-**All 24 approved chapters have manuscript text.** [The master theorem of arithmetic Haarness](Chapters/CH23.md) and [Applications, exact limits and research frontier](Chapters/CH24.md) complete Book VIII. The sequence is complete. The open mathematical questions are identified separately.
+**The original 24 chapters have manuscript text.** [The master theorem of arithmetic Haarness](Chapters/CH23.md) and [Applications, exact limits and research frontier](Chapters/CH24.md) complete Book VIII. [Session 025](Sessions/025.md) records the close of the original sequence on 13 December 2026.
 
-[Approved roadmap](ROADMAP.md) · [Current state](STATE.md) · [Theorem ledger](THEOREM_LEDGER.md) · [Proof audit](PROOF_AUDIT.md)
+[Master roadmap](ROADMAP.md) · [Current state](STATE.md) · [Theorem ledger](THEOREM_LEDGER.md) · [Proof audit](PROOF_AUDIT.md)
+
+## Chapters in preparation
+
+| Chapter | Scope and stage |
+|---|---|
+| CH25 · Arithmetic volumes and the cost of a counterexample | [Six instalments](Sessions/026.md), starting with a translated sieve window and twin primes. The [addendum](Sessions/026.1.md) specifies prime Sierpiński coefficients in IV and the two Egyptian-fraction tests in V. |
+| CH26 · Riemann, Robin and the layers of a primorial | [Preparation](Sessions/027.md) connects Robin’s criterion to superabundant records, finite base-prime digit trains and a Haar comparison. The strict inequality across the full range is open. |
 
 ## Book VIII conclusions
 
@@ -16,7 +23,7 @@
 
 **Between Chapters 23 and 24.** The [author’s reminder](Sessions/016.1.md) was delivered once with [Session 024](Sessions/024.md). The three additions are separate from the approved chapter briefs.
 
-[The de Finetti Angle](Chapters/CH23.md#de-finetti-angle) is now Part I of Chapter 23. [Session 025.2](Sessions/025.2.md) gives the predictive CCT and the Legendre-window thresholds. The Mersenne Transform and the complete theory of Chinese overshoots are separate additions.
+Chapter 23 now includes [the de Finetti Angle](Chapters/CH23.md#de-finetti-angle) in Part I, [the Mersenne transform](Chapters/CH23.md#mersenne-transform) in Part N and [Chinese overshoot under transport](Chapters/CH23.md#chinese-overshoot) in Part P. Their scope and checks appear in [Session 025.2](Sessions/025.2.md), [Session 025.8](Sessions/025.8.md) and [Session 025.10](Sessions/025.10.md).
 
 ## The five principal objectives
 
@@ -38,4 +45,4 @@ The [approved sequence](Archive/S12.md) names five principal objectives. The two
 
 ## Verification and delivery
 
-The [ledger](THEOREM_LEDGER.md) separates 160 imported results from 684 proved manuscript results and two open conjectures. The [formal reports](Lean/README.md) identify precisely which components Lean checks. The proofs also use written arguments and reproducible computations. The [assembly specification](Foundations/ASSEMBLY.md) is reserved for the requested single self-contained offline HTML. Assembly awaits explicit instruction.
+The [ledger](THEOREM_LEDGER.md) lists 160 imported results separately from 760 manuscript records, of which 758 are marked proved and two are open conjectures. Chapters 25 and 26 have no registered claims yet. The [formal reports](Lean/README.md) identify precisely which components Lean checks. The proofs also use written arguments and reproducible computations. The [assembly specification](Foundations/ASSEMBLY.md) is reserved for the requested single self-contained offline HTML. Assembly awaits explicit instruction.
