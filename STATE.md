@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Preparation 026 · 14 December 2026 · [Arithmetic volumes and the cost of a counterexample](Sessions/026.md)**
+
+The author requested preparation only, followed by staged writing. The next “next” begins instalment I of a separate closing chapter, with the Haar experiment, the cost of an empty window and twins. Follow the six-part register one instalment at a time. The 24 chapters, approved briefs, two open entries and 760 registered records are unchanged. The planning estimates have no theorem status.
+
 **Checkpoint 025.10 · 14 December 2026 · [Chinese overshoot under transport](Sessions/025.10.md)**
 
 [Chapter 23, Part P](Chapters/CH23.md#chinese-overshoot) adds eleven results in (173)–(194). The raw Mersenne mean tends to zero. Logarithmic decoding on the original list recovers the CCT exactly, as does a centred Peano primitive with its endpoint restored. A target-size cutoff changes the limiting law. The assembled physical position has a separate interval theorem. Face balance, covariance, vertical resonance and the sharp two-observation entropy inequality specify when concentration can force compensation. The terminal binary word problem, multiscale conditional prices and selected arithmetic populations are future work. The two open Chapter 24 entries are unchanged. The ledger contains 760 records.
