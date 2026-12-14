@@ -27,7 +27,7 @@ PLANNED_CONTINUATION = r"""<a id="planned-continuation"></a>
 
 ## Planned continuation · Chapters 25–27
 
-The [grand roadmap](GRAND_ROADMAP.md) gives the audit and numbered plan for the single-file edition. The original eight books end with Chapter 24. All three chapters below are in preparation. The [status page](ROADMAP_STATUS.md) distinguishes the writing plan from the results already in the manuscript.
+The [grand roadmap](GRAND_ROADMAP.md) gives the audit and numbered plan for the single-file edition. The original eight books end with Chapter 24. The [edition index](Ledger/edition.json) includes a continuation chapter when its manuscript begins. The [status page](ROADMAP_STATUS.md) records progress within each chapter.
 
 ### CH25 · Arithmetic volumes and the cost of a counterexample
 
@@ -55,6 +55,32 @@ The [preparation](Sessions/028.md) asks whether every logical question admits an
 Use two readings of the same prime coordinates to compare continuous range with exact recovery of the witness set. Recover first-order quantifiers by ordered limits and test which costs survive changes of presentation. Separate the countable construction from the conjecture that a question can determine its own arithmetic experiment.
 
 Close with [Primorial Logic](Sessions/028.1.md). Read successive arithmetic refinements as a filtration, track how the symmetry of the unresolved addresses shrinks and distinguish a conditional measure of truth from an answer stable under every continuation. Compare this proposal with Woodin’s work on invariance under forcing."""
+
+def continuation(approved):
+    """Only live chapters belong here. The archived jobs keep their original provenance."""
+    extra=json.loads((ROOT/'Tools/continuation.json').read_text(encoding='utf-8'))
+    require(isinstance(extra,list) and extra,'Missing continuation chapters')
+    earlier={row['id'] for row in approved}
+    for n,row in enumerate(extra,len(approved)+1):
+        ch=row['id']
+        require(ch==f'CH{n:02}' and f'### {ch} · {row["title"]}\n' in PLANNED_CONTINUATION,
+                'Continuation order or title '+ch)
+        require(row['brief'].strip() and set(row['planned_inputs'])<=earlier,'Continuation scope or inputs '+ch)
+        sessions=row['sessions']
+        require(sessions and len(set(sessions))==len(sessions) and all(
+            re.fullmatch(r'\d{3}(?:\.\d+)?',s) and (ROOT/f'Sessions/{s}.md').is_file()
+            for s in sessions),ch+' preparation sessions')
+        row.update(book='IX',book_name='Arithmetic volumes, counterexamples and truth')
+        earlier.add(ch)
+    return extra
+
+def continuation_brief(row):
+    refs=[f'[{"Chapter plan" if n==0 else "Addendum"}](../Sessions/{s}.md)' for n,s in enumerate(row['sessions'])]
+    refs+=['[Roadmap](../GRAND_ROADMAP.md)','[Notation](../Foundations/NOTATION.md)',
+           '[Ledger](../THEOREM_LEDGER.md)','[Audit](../PROOF_AUDIT.md)']
+    return '\n'.join([f'# {row["id"]} · {row["title"]}','',f'Book {row["book"]} · {row["book_name"]}','',
+                      ' · '.join(refs),'','## Scope','',row['brief'].strip(),'',
+                      '<!-- END OF BRIEF -->','','## Manuscript','',''])
 
 def plans(turns,items,out):
     content=turns['12']
@@ -91,24 +117,36 @@ def plans(turns,items,out):
     TopologicalSorter({x['id']:x['planned_inputs'] for x in result}).prepare()
     require(all(t in [y['id'] for y in result[:n]] for n,x in enumerate(result) for t in x['planned_inputs']), 'Planning order')
     out['Ledger/roadmap.json']=serial(result)
+    # Editions extend the approved list without modifying the source transcription.
+    extra=continuation(result)
+    edition=result+extra
+    index=[]
+    for row in edition:
+        origins=([f'Sessions/{s}.md' for s in row['sessions']] if 'sessions' in row
+                 else [SOURCES['ARC']+'#'+row['source_anchor']])
+        index.append(dict(id=row['id'],book=row['book'],book_name=row['book_name'],title=row['title'],
+                          path=f'Chapters/{row["id"]}.md',origins=origins,planned_inputs=row['planned_inputs']))
+    out['Ledger/edition.json']=serial(index)
     lines=['# Primorial Theory · Master roadmap','',
         'The approved programme asks how closely a finite arithmetic population can approach Haar equilibrium at a specified resolution. Its main tests are arithmetic volumes, the Legendre window $(p,p^2]$, progressions and cancellation by cooperating symmetries.','',
         '[Section 12 in full](Archive/S12.md) · [Approval in §13](Archive/S13.md) · [Original with MathML]('+SOURCES['ARC']+'#s12) · [Audit](PROOF_AUDIT.md)','',
-        'Each chapter opens with its approved brief. CH01 also carries the expanded first assignment. The names below identify research objectives. The [ledger](THEOREM_LEDGER.md) records evidence separately. The earlier outlines in §§03 and 06 are preserved in the archive.','',
+        'The first 24 chapters open with their approved briefs. CH01 also carries the expanded first assignment. Book IX follows the later session plans. The [ledger](THEOREM_LEDGER.md) records evidence separately. The earlier outlines in §§03 and 06 are preserved in the archive.','',
         '| Book | Chapters | Subject |','|---|---|---|']
-    for b,title in books.items():
-        chapters=[x['id'] for x in result if x['book']==b]
+    for b,title in {x['book']:x['book_name'] for x in edition}.items():
+        chapters=[x['id'] for x in edition if x['book']==b]
         lines.append('| '+b+' | '+' · '.join(f'[{c}](Chapters/{c}.md)' for c in chapters)+' | '+title+' |')
     lines+=['',PLANNED_CONTINUATION,'','## Complete approved text','',
         'The following transcription includes the question, all eight book introductions and chapter briefs, the sequence table, the five prospective results and the detailed first assignment. It preserves the wording of the archive.','',
         '**User**\n\n'+out['Archive/S12.md'].split('**User**\n\n',1)[1].replace('../Figures/','Figures/')]
     out['ROADMAP.md']='\n'.join(lines)
-    return result
+    return edition
 
 def link(item,base=''):
     return f'[{item["id"]}]({base}{SOURCES[item["source"]]}#{item["anchor"]})'
 
 def chapter_plan(row,items):
+    if 'sessions' in row:
+        return continuation_brief(row)
     ch=row['id']
     ls=[f'# {ch} · {row["title"]}','',f'Book {row["book"]} · {row["book_name"]}','',
         f'[Approved brief](../{SOURCES["ARC"]}#{row["source_anchor"]}) · [Roadmap](../ROADMAP.md) · [Notation](../Foundations/NOTATION.md) · [Ledger](../THEOREM_LEDGER.md) · [Audit](../PROOF_AUDIT.md)','',
@@ -161,12 +199,14 @@ def build_ledger(items,jobs,discussions,assets,out):
     out['Ledger/source-edges.tsv']=table([['result','uses','basis','note']]+edges)
     path_for={x[0]:x[4] for x in assets}
     grouped={j['id']:[] for j in jobs}
+    live={j['id'] for j in jobs if 'sessions' in j}
     body={}
     for j in jobs:
         key=j['id']
         p=ROOT/f'Chapters/{key}.md'
         brief=chapter_plan(j,items)
-        require(p.is_file() and p.read_text(encoding='utf-8').startswith(brief),f'{key} missing or approved brief changed')
+        scope='continuation' if key in live else 'approved'
+        require(p.is_file() and p.read_text(encoding='utf-8').startswith(brief),f'{key} missing or {scope} brief changed')
         body[key]=p.read_text(encoding='utf-8')[len(brief):]
     ids=[c['id'] for c in claims]
     require(len(set(ids))==len(ids),'Duplicate claim')
@@ -178,9 +218,9 @@ def build_ledger(items,jobs,discussions,assets,out):
         require(ch in grouped and re.fullmatch(r'CH\d\d\.(DEF|LEM|THM|COR|PROP|CONJ|EX|OBS)\d{3}',i),i+' ID')
         segment=body[ch].split('### '+i+' ',1)
         require(len(segment)==2 and segment[1].split('\n### ',1)[0].strip(),i+' missing text')
+        part=segment[1].split('\n### ',1)[0]
         if c['status'] in ('proved','conditional'):
-            part=segment[1].split('\n### ',1)[0].lower()
-            require(all(x in part for x in ('statement','proof','plain english','example')),i+' missing proof or explanation')
+            require(all(x in part.lower() for x in ('statement','proof','plain english','example')),i+' missing proof or explanation')
         require(c['status'] in {'draft','proved','conditional','open','finite','corrected','withdrawn','definition'},i+' status')
         require(i in body[ch] and i in audit and all(c[x] for x in ('title','hypotheses','review','lean_status')),i+' missing record')
         require(c['lean_status'] in {'proposed','partial','checked','none'},i+' Lean status')
@@ -193,6 +233,13 @@ def build_ledger(items,jobs,discussions,assets,out):
         for a in c['figures']+c['lean']+c['certificates']:
             p=(ROOT/a).resolve()
             require(ROOT in p.parents and p.is_file(),i+' missing or invalid '+a)
+        if ch in live:
+            excerpts=re.findall(r'^```lean\n(.*?)\n```$',part,re.S|re.M)
+            if c['status'] in ('proved','conditional'):
+                require(excerpts,i+' missing inline Lean excerpt')
+            units=[(ROOT/a).read_text(encoding='utf-8') for a in c['lean'] if a.startswith('Lean/Checked/') and a.endswith('.lean')]
+            require(all(code.strip() and any(code in u for u in units) for code in excerpts),
+                    i+' excerpt differs from assigned Lean source')
         if c['lean_status']=='checked':
             require(c['lean'] and all(x.startswith('Lean/Checked/') for x in c['lean']),i+' compiler scope')
         if c.get('supersedes'):
@@ -201,6 +248,7 @@ def build_ledger(items,jobs,discussions,assets,out):
     list(TopologicalSorter({c['id']:c['uses'] for c in claims}).static_order())
     for ch,s in body.items():
         used=re.findall(r'^### (CH\d\d\.[A-Z]+\d{3})\b',s,re.M)
+        require(ch not in live or used,ch+' has no manuscript records')
         require(Counter(used)==Counter(c['id'] for c in grouped[ch]),ch+' registered headings')
     counts=Counter(b for _,_,b,_ in edges)
     led=['# Primorial Theory · Theorem dependency ledger','',
@@ -218,8 +266,17 @@ def build_ledger(items,jobs,discussions,assets,out):
           'The proposed reading order below is editorial. A chapter link carries no proof status. CH24 is a synthesis. CH01–CH23 each have a named prospective result.','',
           '| Chapter | Objective | Planned inputs | Registered claims |','|---|---|---|---:|']
     for row in jobs:
+        if row['id'] in live:continue
         ch=row['id']
         led.append(f'| [{ch}](Chapters/{ch}.md) | {row["objective"]} | {", ".join(row["planned_inputs"]) or "—"} | {len(grouped[ch])} |')
+    led+=['','## Book IX · Continuation','',
+          'The [edition index](Ledger/edition.json) records the source of each brief. Session plans establish scope. The claim register gives proof status.','',
+          '| Chapter | Preparation | Planned inputs | Registered claims |','|---|---|---|---:|']
+    for row in jobs:
+        ch=row['id']
+        if ch in live:
+            refs=' · '.join(f'[{s}](Sessions/{s}.md)' for s in row['sessions'])
+            led.append(f'| [{ch}](Chapters/{ch}.md) | {refs} | {", ".join(row["planned_inputs"]) or "—"} | {len(grouped[ch])} |')
     led+=['','## Source results','',
           f'The [source inventory](Ledger/source-results.json) preserves all {len(items)} indexed entries and byte locations. The [dependency table](Ledger/source-edges.tsv) records {counts["declared"]} edges declared by DIA and ISO, {counts["explicit"]} explicit links in other proofs and {counts["inferred"]} inferred reading links. An empty cell indicates no link recorded. The source graph is acyclic. Its edges still need mathematical review.','',
           'All entries below have intake status **imported**. Original labels describe the source’s own scope. PFM and DIA both use L-numbers. ISO’s references to the previous harvest refer to PFM. VX is counted once, including its eleven lemmas, one corollary and two theorems. VX code and figures link at section level.','']

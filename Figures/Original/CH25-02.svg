@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-2-title pt25-2-desc">
+<title id="pt25-2-title">Six consecutive sites under two tests</title>
+<desc id="pt25-2-desc">The numbers of starts with zero, one or two survivors are 12, 108, 90 for one taboo and 120, 90, 0 for twin taboos. The second count is Bernoulli and attains the variance bound.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.2</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Six consecutive sites under two tests</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each test uses every starting residue modulo 210 exactly once. S counts the surviving sites.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="175" y="154" width="19" height="17" rx="3" fill="#215EA6"/>
+<text x="205" y="169" font-size="17" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">Test n alone</text>
+<rect x="415" y="154" width="19" height="17" rx="3" fill="#006E66"/>
+<text x="445" y="169" font-size="17" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">Test n and n + 2</text>
+<text x="954" y="168" font-size="14" fill="#516779" font-weight="700" text-anchor="end" letter-spacing="0">NUMBER OF STARTS</text>
+<text x="91" y="225" font-size="21" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">S = 0</text>
+<rect x="175" y="196" width="72" height="19" rx="3" fill="#215EA6"/>
+<text x="257" y="212" font-size="18" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">12</text>
+<rect x="175" y="220" width="720" height="19" rx="3" fill="#006E66"/>
+<text x="905" y="236" font-size="18" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">120</text>
+<text x="91" y="299" font-size="21" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">S = 1</text>
+<rect x="175" y="270" width="648" height="19" rx="3" fill="#215EA6"/>
+<text x="833" y="286" font-size="18" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">108</text>
+<rect x="175" y="294" width="540" height="19" rx="3" fill="#006E66"/>
+<text x="725" y="310" font-size="18" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">90</text>
+<text x="91" y="373" font-size="21" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">S = 2</text>
+<rect x="175" y="344" width="540" height="19" rx="3" fill="#215EA6"/>
+<text x="725" y="360" font-size="18" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">90</text>
+<text x="185" y="384" font-size="18" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">0</text>
+<rect x="40" y="419" width="920" height="57" rx="6" fill="#DBF0E9"/>
+<text x="500" y="454" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">Twin test      μ = 3/7      ·      Var(S) = 12/49      ·      Pr(S = 0) = 120/210 = 4/7</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Equality in the Cauchy bound holds here because every nonempty twin window has exactly one survivor.</text>
+</g>
+</svg>

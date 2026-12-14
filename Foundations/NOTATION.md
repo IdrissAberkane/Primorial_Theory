@@ -575,3 +575,7 @@ For colour masses $W_{m,r}$ and their sum $W_m>0$, $\Delta_m=\max_r\lvert W_{m,r
 ## Joint transcripts in Chapter 8
 
 CH08.THM014–THM017 use odd inputs $x$, $H(x)=\lfloor\log_2 x\rfloor$, observed resolutions $q_i$ and an exact number $v$ of V moves per block. The table for the $29/10$ bound uses the half-coordinate $u=(x+1)/2$.
+
+## Arithmetic counterexamples in Chapter 25
+
+Use $H$ for the number of sites, $z$ for the sieve cutoff, $u$ for the single common translation, $V$ for the passing mass at one site and $\mu=HV$ for the reference count. Frozen prime coordinates are tested before reading independent active phases. The physical experiment is $u=0$. In [Chapter 25 I](../Chapters/CH25.md#translated-windows), $\Delta=S-\mu$, $D=S/H-V$ and $R_*=(S-\mu)/\mu$ are signed deviations. $R=\operatorname{Var}_U(S)/\mu^2$ is the normalized variance. $I_U(E)=-\log_2 U(E)$ is measured in bits. Condition before charging further restrictions. The local auxiliary divisor $D$ in the proofs of THM001 and LEM003 is unrelated to the frequency error.

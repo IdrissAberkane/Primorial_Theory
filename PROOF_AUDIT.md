@@ -1307,3 +1307,18 @@ Codex, arithmetic and finite-computation review. The address uniqueness conventi
 | CH23.THM045 | Two finite observations of one reference experiment. Reweighting is supported on it. Physical bins have positive reference masses. | Factor the density through joint cells and compare to the product reference. A maximizing cell attains the correction. Repeated invertible labels can duplicate the cost. |
 
 **Evidence.** [Session 025.10](Sessions/025.10.md) records the eleven written proofs with 59 links, the finite table tests, five coloured figures and 22 checked Lean components. The numerical calculations test finite cases only. The analytic proofs use no open claims.
+
+## Session 030 · 14 December 2026 · A translated twin-prime window
+
+**Reviewer.** Codex checked the [eight arguments](Chapters/CH25.md) against the cited passages and the two preparation records. All are proved within their stated domains. The [Lean report](Lean/TranslatedWindow.md) gives eight partial algebraic or finite checks in Lean 4.36.0. The [finite census](Certificates/ch25_window.py) and [five plates](Tools/ch25_window.py) test and illustrate specific cases. The concentration bounds are written proofs. No status changes in earlier chapters.
+
+| Record | Scope | Proof review |
+|---|---|---|
+| CH25.LEM001 | Finite window H≥1 with one uniform translation, passing frozen tests and nonfull active prime menus. Finite event laws in bits. | CRT on the union of forbidden translates. Relative entropy splits at the conditioned law. Nested tests telescope up to the first zero. |
+| CH25.PROP001 | Positive reference mean, H≥1. Total variation concerns only the binary survival law. | Check count, frequency and relative endpoints separately. The one-taboo Legendre benchmark uses CH22.COR003. |
+| CH25.THM001 | Arbitrary H≥1, uniform phase, fixed cap κ, positive reference. Unit step after reduction. | Use normalized Fourier coefficients, interval remainder and the Cauchy bound. The singleton improvement uses the independent auxiliary divisor. Mertens supplies the product estimate. |
+| CH25.LEM002 | Fixed κ and 0<δ<1/2. Uniform admissible menus and primes above w=H^δ. | Return to (26) with quarter tolerances. Apply the resulting upper bound to the shorter progression at a smaller cutoff. Use the raw cap above the square root. |
+| CH25.LEM003 | Fixed κ, t>κ+√(κ/2), 0<δ<1/(2t+1). All phases, H tending to infinity. | Conditioning one hit turns the weighted square into differences. Check orthogonality and the sum of absolute local coefficients. PNT by partial summation and Mertens. The rational illustration changes the log weights. |
+| CH25.THM002 | Fixed cap and polynomial z≤H^A. Conditions (9) and 0≤η<ρ_t. Uniform over prescribed phases through H^δ for large H. | Backwards conditional Laplace bound with a common cap and a small chord parameter. Only prime coordinates are independent. Treat no later primes and finite lengths separately. |
+| CH25.PROP002 | Integers z≥3, all primes through z, both endpoints in (z,z²]. Full translations and fixed origin distinguished. | Factor test in the physical row. The collision at two yields the factor two in the product. Mertens applies to the translated density. |
+| CH25.COR001 | Twins in the rows (18), eventually empty versus unbounded visits. Fixed 0<α<2/7. Joint bits only under the separation in (22). | Use z=n−1 for the converse. Compute the signed deficits and conditional bound at t=10/3. Earlier rows measurable at the new small cutoff. PNT gives the ceiling for a possible origin. No exclusion of that origin. |

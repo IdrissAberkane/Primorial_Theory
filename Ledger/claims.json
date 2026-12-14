@@ -22332,5 +22332,230 @@
     ],
     "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM045",
     "supersedes": null
+  },
+  {
+    "id": "CH25.LEM001",
+    "title": "The price of a whole window",
+    "hypotheses": "Finite window H≥1 with one uniform translation, passing frozen tests and nonfull active prime menus. Finite event laws in bits.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P08",
+      "ISO.R40",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH22.LEM001",
+      "CH22.THM001",
+      "CH23.THM019",
+      "CH23.THM036"
+    ],
+    "figures": [
+      "Figures/Original/CH25-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TranslatedWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 030 · 14 December 2026 · CH25.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP001",
+    "title": "Three sizes of the same deficit",
+    "hypotheses": "Positive reference mean, H≥1. Total variation concerns only the binary survival law.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH22.COR003"
+    ],
+    "figures": [
+      "Figures/Original/CH25-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TranslatedWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 030 · 14 December 2026 · CH25.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM001",
+    "title": "A second-moment bound at every length",
+    "hypotheses": "Arbitrary H≥1, uniform phase, fixed cap κ, positive reference. Unit step after reduction.",
+    "status": "proved",
+    "sources": [
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH01.LEM003",
+      "CH22.LEM003",
+      "CH25.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH25-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TranslatedWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 030 · 14 December 2026 · CH25.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM002",
+    "title": "One prime can strike only a few of the early survivors",
+    "hypotheses": "Fixed κ and 0<δ<1/2. Uniform admissible menus and primes above w=H^δ.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R38",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH22.LEM004",
+      "CH25.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH25-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TranslatedWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 030 · 14 December 2026 · CH25.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM003",
+    "title": "A weighted square gives a longer initial sieve",
+    "hypotheses": "Fixed κ, t>κ+√(κ/2), 0<δ<1/(2t+1). All phases, H tending to infinity.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH21.LEM005",
+      "CH25.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH25-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TranslatedWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 030 · 14 December 2026 · CH25.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM002",
+    "title": "Exponential scarcity of nearly empty translates",
+    "hypotheses": "Fixed cap and polynomial z≤H^A. Conditions (9) and 0≤η<ρ_t. Uniform over prescribed phases through H^δ for large H.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R40",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.LEM002",
+      "CH25.LEM003",
+      "CH25.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH25-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TranslatedWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 030 · 14 December 2026 · CH25.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP002",
+    "title": "The arithmetic volume of a twin pair",
+    "hypotheses": "Integers z≥3, all primes through z, both endpoints in (z,z²]. Full translations and fixed origin distinguished.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P10",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH22.LEM001",
+      "CH25.LEM001",
+      "CH25.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH25-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TranslatedWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 030 · 14 December 2026 · CH25.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.COR001",
+    "title": "The deficit forced by a last twin prime pair",
+    "hypotheses": "Twins in the rows (18), eventually empty versus unbounded visits. Fixed 0<α<2/7. Joint bits only under the separation in (22).",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.PROP001",
+      "CH25.THM001",
+      "CH25.THM002",
+      "CH25.PROP002",
+      "CH23.THM019"
+    ],
+    "figures": [
+      "Figures/Original/CH25-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TranslatedWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_window.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 030 · 14 December 2026 · CH25.COR001",
+    "supersedes": null
   }
 ]

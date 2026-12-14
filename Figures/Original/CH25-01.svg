@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-1-title pt25-1-desc">
+<title id="pt25-1-title">Which starts still give an empty window?</title>
+<desc id="pt25-1-desc">The counts of empty starts for lengths 1, 6, 12, 18 and 40 are 195, 120, 48, 24 and 0. Among starts empty through six sites, two fifths remain empty through twelve.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.1</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Which starts still give an empty window?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Test n and n + 2 at 2, 3, 5 and 7. Extend each of the 210 windows from its original start.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="169" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">LENGTH</text>
+<text x="146" y="169" font-size="14" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="1">STILL EMPTY</text>
+<text x="671" y="169" font-size="14" fill="#516779" font-weight="700" text-anchor="end" letter-spacing="0">ALL 210 STARTS</text>
+<text x="748" y="169" font-size="16" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Count</text>
+<text x="880" y="169" font-size="16" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Share of prior</text>
+<text x="71" y="211" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="146" y="191" width="525" height="26" rx="3" fill="#E2E9E9"/>
+<rect x="146" y="191" width="487.5" height="26" rx="3" fill="#A74024"/>
+<text x="748" y="211" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">195</text>
+<text x="880" y="211" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">13/14</text>
+<text x="71" y="260" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="146" y="240" width="525" height="26" rx="3" fill="#E2E9E9"/>
+<rect x="146" y="240" width="300.0" height="26" rx="3" fill="#A74024"/>
+<text x="748" y="260" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">120</text>
+<text x="880" y="260" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">8/13</text>
+<text x="71" y="309" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="146" y="289" width="525" height="26" rx="3" fill="#E2E9E9"/>
+<rect x="146" y="289" width="120.0" height="26" rx="3" fill="#A74024"/>
+<text x="748" y="309" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">48</text>
+<text x="880" y="309" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">2/5</text>
+<text x="71" y="358" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">18</text>
+<rect x="146" y="338" width="525" height="26" rx="3" fill="#E2E9E9"/>
+<rect x="146" y="338" width="60.0" height="26" rx="3" fill="#A74024"/>
+<text x="748" y="358" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">24</text>
+<text x="880" y="358" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1/2</text>
+<text x="71" y="407" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">40</text>
+<rect x="146" y="387" width="525" height="26" rx="3" fill="#E2E9E9"/>
+<text x="748" y="407" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="880" y="407" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="40" y="438" width="920" height="41" rx="5" fill="#DBF0E9"/>
+<text x="500" y="465" font-size="19" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">At length 18 the fraction still empty is (13/14) × (8/13) × (2/5) × (1/2) = 4/35.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Each factor measures the additional restriction on starts that passed every earlier emptiness test.</text>
+</g>
+</svg>

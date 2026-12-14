@@ -21,6 +21,8 @@ def test(where):
     audit=root/'PROOF_AUDIT.md'
     db=root/'Ledger/claims.json'
     claims=json.loads(db.read_text(encoding='utf-8'))
+    archived=(root/'Ledger/roadmap.json').read_bytes()
+    extra=json.loads((root/'Tools/continuation.json').read_text(encoding='utf-8'))
     audit_before=audit.read_bytes()
     text_before=chapter.read_bytes()
     for ident in ('CH01.OBS998','CH01.OBS999'):
@@ -36,6 +38,11 @@ def test(where):
         text_before=chapter.read_bytes()
         audit_before=audit.read_bytes()
     check()
+    edition=json.loads((root/'Ledger/edition.json').read_text(encoding='utf-8'))
+    require(len(json.loads(archived))==24 and (root/'Ledger/roadmap.json').read_bytes()==archived,
+            'Archived roadmap changed')
+    require([r['id'] for r in edition]==[r['id'] for r in json.loads(archived)+extra],
+            'Edition list lost or reordered a chapter')
     claims[-2]['uses']=['CH01.OBS999']
     db.write_text(json.dumps(claims),encoding='utf-8')
     check('refresh','CycleError')
@@ -48,11 +55,18 @@ def test(where):
     chapter.write_bytes(text_before.replace(b'Approved scope',b'Altered scope',1))
     check('check','approved brief changed')
     chapter.write_bytes(text_before)
+    live=root/edition[24]['path']
+    original=live.read_bytes()
+    live.write_bytes(original.replace(b'## Scope',b'## Altered scope',1))
+    check('check','continuation brief changed')
+    live.write_bytes(original.replace(b'```lean\n',b'```lean\n-- Unregistered test excerpt\n',1))
+    check('check','excerpt differs from assigned Lean source')
+    live.write_bytes(original)
     p=root/'Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html'
     p.chmod(0o644)
     p.write_bytes(p.read_bytes()+b' ')
     check('check','VX integrity')
-    print('PASS  Two updates retained. Cycle, unsupported promotion, changed brief and source corruption rejected.')
+    print('PASS  Two updates retained. Preserved archive and edition order. Rejected cycles, unsupported promotion, changed briefs, altered Lean excerpt and source corruption.')
 
 if __name__=='__main__':
     with tempfile.TemporaryDirectory() as where:

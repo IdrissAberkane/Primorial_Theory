@@ -1,0 +1,401 @@
+[
+  {
+    "id": "CH01",
+    "book": "I",
+    "book_name": "The universal geometry of Primorial Theory",
+    "title": "The Primorial matrix, tensor and fractal",
+    "path": "Chapters/CH01.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-01"
+    ],
+    "planned_inputs": []
+  },
+  {
+    "id": "CH02",
+    "book": "I",
+    "book_name": "The universal geometry of Primorial Theory",
+    "title": "The divisor hypercube and its embedded symmetries",
+    "path": "Chapters/CH02.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-02"
+    ],
+    "planned_inputs": [
+      "CH01"
+    ]
+  },
+  {
+    "id": "CH03",
+    "book": "I",
+    "book_name": "The universal geometry of Primorial Theory",
+    "title": "μ-arithmetic and Diophantine potential",
+    "path": "Chapters/CH03.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-03"
+    ],
+    "planned_inputs": [
+      "CH01",
+      "CH02"
+    ]
+  },
+  {
+    "id": "CH04",
+    "book": "II",
+    "book_name": "The elementary forces of Haarness",
+    "title": "Recursive spirality and orientation conservation",
+    "path": "Chapters/CH04.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-04"
+    ],
+    "planned_inputs": [
+      "CH01",
+      "CH02"
+    ]
+  },
+  {
+    "id": "CH05",
+    "book": "II",
+    "book_name": "The elementary forces of Haarness",
+    "title": "The Chinese Central Theorem",
+    "path": "Chapters/CH05.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-05"
+    ],
+    "planned_inputs": [
+      "CH01",
+      "CH04"
+    ]
+  },
+  {
+    "id": "CH06",
+    "book": "II",
+    "book_name": "The elementary forces of Haarness",
+    "title": "The recursive Double Hypercube",
+    "path": "Chapters/CH06.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-06"
+    ],
+    "planned_inputs": [
+      "CH01",
+      "CH02",
+      "CH04",
+      "CH05"
+    ]
+  },
+  {
+    "id": "CH07",
+    "book": "III",
+    "book_name": "The dynamics of coprime arithmetic exploration",
+    "title": "The universal hereditary Baker correspondence",
+    "path": "Chapters/CH07.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-07"
+    ],
+    "planned_inputs": [
+      "CH01",
+      "CH03",
+      "CH04"
+    ]
+  },
+  {
+    "id": "CH08",
+    "book": "III",
+    "book_name": "The dynamics of coprime arithmetic exploration",
+    "title": "The multidimensional Pascal–Muhammad vector field",
+    "path": "Chapters/CH08.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-08"
+    ],
+    "planned_inputs": [
+      "CH03",
+      "CH06",
+      "CH07"
+    ]
+  },
+  {
+    "id": "CH09",
+    "book": "III",
+    "book_name": "The dynamics of coprime arithmetic exploration",
+    "title": "Generalized Fibonacci–Muhammad",
+    "path": "Chapters/CH09.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-09"
+    ],
+    "planned_inputs": [
+      "CH07",
+      "CH08"
+    ]
+  },
+  {
+    "id": "CH10",
+    "book": "IV",
+    "book_name": "Arithmodynamics",
+    "title": "The first and second principles",
+    "path": "Chapters/CH10.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-10"
+    ],
+    "planned_inputs": [
+      "CH01",
+      "CH04"
+    ]
+  },
+  {
+    "id": "CH11",
+    "book": "IV",
+    "book_name": "Arithmodynamics",
+    "title": "Pascal and Muhammad as thermodynamic transformations",
+    "path": "Chapters/CH11.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-11"
+    ],
+    "planned_inputs": [
+      "CH08",
+      "CH10"
+    ]
+  },
+  {
+    "id": "CH12",
+    "book": "IV",
+    "book_name": "Arithmodynamics",
+    "title": "Arithmetic path integrals and the principle of least action",
+    "path": "Chapters/CH12.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-12"
+    ],
+    "planned_inputs": [
+      "CH05",
+      "CH08",
+      "CH10",
+      "CH11"
+    ]
+  },
+  {
+    "id": "CH13",
+    "book": "V",
+    "book_name": "Conservation, vorticity and irreversibility",
+    "title": "The Noetherian calculus of Primorial Theory",
+    "path": "Chapters/CH13.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-13"
+    ],
+    "planned_inputs": [
+      "CH01",
+      "CH02",
+      "CH04",
+      "CH07",
+      "CH10"
+    ]
+  },
+  {
+    "id": "CH14",
+    "book": "V",
+    "book_name": "Conservation, vorticity and irreversibility",
+    "title": "Gauss–Green and arithmetic fluid mechanics",
+    "path": "Chapters/CH14.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-14"
+    ],
+    "planned_inputs": [
+      "CH05",
+      "CH13"
+    ]
+  },
+  {
+    "id": "CH15",
+    "book": "V",
+    "book_name": "Conservation, vorticity and irreversibility",
+    "title": "Irreversibility and hereditary mixingness",
+    "path": "Chapters/CH15.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-15"
+    ],
+    "planned_inputs": [
+      "CH07",
+      "CH09",
+      "CH10",
+      "CH13"
+    ]
+  },
+  {
+    "id": "CH16",
+    "book": "VI",
+    "book_name": "Quantitative Haarness of arithmetic volumes",
+    "title": "The geometry of arithmetic volumes",
+    "path": "Chapters/CH16.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-16"
+    ],
+    "planned_inputs": [
+      "CH01",
+      "CH02",
+      "CH04",
+      "CH06",
+      "CH07"
+    ]
+  },
+  {
+    "id": "CH17",
+    "book": "VI",
+    "book_name": "Quantitative Haarness of arithmetic volumes",
+    "title": "The multiscale boundary tensor",
+    "path": "Chapters/CH17.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-17"
+    ],
+    "planned_inputs": [
+      "CH01",
+      "CH04",
+      "CH13",
+      "CH14",
+      "CH16"
+    ]
+  },
+  {
+    "id": "CH18",
+    "book": "VI",
+    "book_name": "Quantitative Haarness of arithmetic volumes",
+    "title": "The integrated CCT and arithmetic volume rigidity",
+    "path": "Chapters/CH18.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-18"
+    ],
+    "planned_inputs": [
+      "CH05",
+      "CH14",
+      "CH16",
+      "CH17"
+    ]
+  },
+  {
+    "id": "CH19",
+    "book": "VI",
+    "book_name": "Quantitative Haarness of arithmetic volumes",
+    "title": "The grand cooperation of symmetries",
+    "path": "Chapters/CH19.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-19"
+    ],
+    "planned_inputs": [
+      "CH06",
+      "CH07",
+      "CH08",
+      "CH09",
+      "CH12",
+      "CH13",
+      "CH14",
+      "CH15",
+      "CH16",
+      "CH17",
+      "CH18"
+    ]
+  },
+  {
+    "id": "CH20",
+    "book": "VII",
+    "book_name": "The Legendre window and general short-window arithmetic",
+    "title": "The Legendre window $(p,p^2]$",
+    "path": "Chapters/CH20.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-20"
+    ],
+    "planned_inputs": [
+      "CH16",
+      "CH17",
+      "CH18",
+      "CH19"
+    ]
+  },
+  {
+    "id": "CH21",
+    "book": "VII",
+    "book_name": "The Legendre window and general short-window arithmetic",
+    "title": "The general short-window theorem",
+    "path": "Chapters/CH21.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-21"
+    ],
+    "planned_inputs": [
+      "CH16",
+      "CH17",
+      "CH18",
+      "CH19",
+      "CH20"
+    ]
+  },
+  {
+    "id": "CH22",
+    "book": "VII",
+    "book_name": "The Legendre window and general short-window arithmetic",
+    "title": "Taboo spectra and collective arithmetic observables",
+    "path": "Chapters/CH22.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-22"
+    ],
+    "planned_inputs": [
+      "CH16",
+      "CH17",
+      "CH20",
+      "CH21"
+    ]
+  },
+  {
+    "id": "CH23",
+    "book": "VIII",
+    "book_name": "Synthesis and the master theorem",
+    "title": "The master theorem of arithmetic Haarness",
+    "path": "Chapters/CH23.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-23"
+    ],
+    "planned_inputs": [
+      "CH13",
+      "CH15",
+      "CH17",
+      "CH18",
+      "CH19",
+      "CH20",
+      "CH21",
+      "CH22"
+    ]
+  },
+  {
+    "id": "CH24",
+    "book": "VIII",
+    "book_name": "Synthesis and the master theorem",
+    "title": "Applications, exact limits and research frontier",
+    "path": "Chapters/CH24.md",
+    "origins": [
+      "Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#prompt-24"
+    ],
+    "planned_inputs": [
+      "CH03",
+      "CH07",
+      "CH09",
+      "CH15",
+      "CH19",
+      "CH20",
+      "CH21",
+      "CH22",
+      "CH23"
+    ]
+  },
+  {
+    "id": "CH25",
+    "book": "IX",
+    "book_name": "Arithmetic volumes, counterexamples and truth",
+    "title": "Arithmetic volumes and the cost of a counterexample",
+    "path": "Chapters/CH25.md",
+    "origins": [
+      "Sessions/026.md",
+      "Sessions/026.1.md"
+    ],
+    "planned_inputs": [
+      "CH02",
+      "CH10",
+      "CH20",
+      "CH22",
+      "CH23",
+      "CH24"
+    ]
+  }
+]

@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 030 · 14 December 2026 · [Chapter 25 I](Chapters/CH25.md#translated-windows) · [Verification](Sessions/030.md) · Prompt 01 of 40 complete**
+
+Book IX has begun. CH25.LEM001 through CH25.COR001, equations (1)–(22), measure the deficit and information cost of an empty translated twin-prime window. At cutoff $z$ the cost is at least $c_\alpha z^\alpha$ bits for each fixed $0<\alpha<2/7$. Excluding the actual origin is open. The [live edition](Ledger/edition.json) has 25 chapters and 768 records. The 24 archived briefs remain intact.
+
+**Next means prompt 02 of the [grand roadmap](GRAND_ROADMAP.md), Chapter 25 II.** Continue [the chapter](Chapters/CH25.md) after (22), using [026](Sessions/026.md) and the [later addendum](Sessions/026.1.md). Start with Goldbach’s core and edges, then Sophie Germain and consecutive Polignac gaps. The next IDs by kind are LEM004, PROP003, THM003 and COR002. Use session 031.
+
 **Session 029 · 14 December 2026 · [Grand roadmap](GRAND_ROADMAP.md) · [Audit and checks](Sessions/029.md)**
 
 The audit is complete. The [edition plan](GRAND_ROADMAP.md) proposes 40 further prompts and up to eight repair prompts. The original eight books and their 760 records are unchanged. Chapter 23 already contains A–P. Chapters 25–27 are preparations for a proposed ninth book. The six source arguments in section 03 need explicit review. No edition has been assembled.

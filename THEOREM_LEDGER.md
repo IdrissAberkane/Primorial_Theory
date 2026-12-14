@@ -768,6 +768,14 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH23.THM043](Chapters/CH23.md) | Covariance of two physical cuts and a recurrence criterion | proved | CH01.LEM003, CH01.PROP001, CH05.PROP003, CH23.PROP015, CH23.THM042 | partial |
 | [CH23.THM044](Chapters/CH23.md) | Vertical lifts and the exact resonance of two clocks | proved | CH01.LEM005, CH07.LEM002, CH23.THM025, CH23.THM034, CH23.THM043 | partial |
 | [CH23.THM045](Chapters/CH23.md) | How much negentropy can cross a change of order? | proved | CH01.THM003, CH23.THM019, CH23.THM036, CH23.PROP019, CH23.THM043, CH23.THM044 | partial |
+| [CH25.LEM001](Chapters/CH25.md) | The price of a whole window | proved | CH22.LEM001, CH22.THM001, CH23.THM019, CH23.THM036 | partial |
+| [CH25.PROP001](Chapters/CH25.md) | Three sizes of the same deficit | proved | CH25.LEM001, CH22.COR003 | partial |
+| [CH25.THM001](Chapters/CH25.md) | A second-moment bound at every length | proved | CH01.LEM003, CH22.LEM003, CH25.LEM001 | partial |
+| [CH25.LEM002](Chapters/CH25.md) | One prime can strike only a few of the early survivors | proved | CH22.LEM004, CH25.LEM001 | partial |
+| [CH25.LEM003](Chapters/CH25.md) | A weighted square gives a longer initial sieve | proved | CH01.LEM001, CH21.LEM005, CH25.LEM001 | partial |
+| [CH25.THM002](Chapters/CH25.md) | Exponential scarcity of nearly empty translates | proved | CH25.LEM001, CH25.LEM002, CH25.LEM003, CH25.THM001 | partial |
+| [CH25.PROP002](Chapters/CH25.md) | The arithmetic volume of a twin pair | proved | CH22.LEM001, CH25.LEM001, CH25.PROP001 | partial |
+| [CH25.COR001](Chapters/CH25.md) | The deficit forced by a last twin prime pair | proved | CH25.LEM001, CH25.PROP001, CH25.THM001, CH25.THM002, CH25.PROP002, CH23.THM019 | partial |
 
 ## Approved objectives
 
@@ -799,6 +807,14 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH22](Chapters/CH22.md) | collective spectral rigidity theorem | CH16, CH17, CH20, CH21 | 32 |
 | [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 97 |
 | [CH24](Chapters/CH24.md) | applications, exact limits and classified inventory | CH03, CH07, CH09, CH15, CH19, CH20, CH21, CH22, CH23 | 34 |
+
+## Book IX · Continuation
+
+The [edition index](Ledger/edition.json) records the source of each brief. Session plans establish scope. The claim register gives proof status.
+
+| Chapter | Preparation | Planned inputs | Registered claims |
+|---|---|---|---:|
+| [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 8 |
 
 ## Conditional uses of the CCT rate
 

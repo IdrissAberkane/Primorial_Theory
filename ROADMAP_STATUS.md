@@ -8,11 +8,13 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
-## Chapters in preparation
+## Book IX · Arithmetic volumes, counterexamples and truth
+
+[Session 030](Sessions/030.md) completes prompt 01. The [ordered edition](Ledger/edition.json) now includes the first instalment of Chapter 25. The next prompt writes instalment II.
 
 | Chapter | Scope and stage |
 |---|---|
-| CH25 · Arithmetic volumes and the cost of a counterexample | [Six instalments](Sessions/026.md), starting with a translated sieve window and twin primes. The [addendum](Sessions/026.1.md) specifies prime Sierpiński coefficients in IV and the two Egyptian-fraction tests in V. |
+| CH25 · Arithmetic volumes and the cost of a counterexample | [I · A translated sieve window and twin primes](Chapters/CH25.md#translated-windows) is written. [II–VI](Sessions/026.md) begin with Goldbach, Sophie Germain and consecutive gaps. The [addendum](Sessions/026.1.md) specifies prime Sierpiński coefficients in IV and the two Egyptian-fraction tests in V. |
 | CH26 · Riemann, Robin and the layers of a primorial | [Preparation](Sessions/027.md) connects Robin’s criterion to superabundant records, finite base-prime digit trains and a Haar comparison. The strict inequality across the full range is open. |
 | CH27 · The Primorial Conjecture | [Preparation](Sessions/028.md) develops complementary entropy costs, two CRT readings of a predicate and quantified truth. The [conclusion on Primorial Logic](Sessions/028.1.md) develops filtration and stability under refinement. The intrinsic assignment of arithmetic volumes remains conjectural. |
 
@@ -48,4 +50,4 @@ The [approved sequence](Archive/S12.md) names five principal objectives. The two
 
 ## Verification and delivery
 
-The [ledger](THEOREM_LEDGER.md) lists 160 imported results separately from 760 manuscript records, of which 758 are marked proved and two are open conjectures. Chapters 25–27 have no registered claims yet. The [formal reports](Lean/README.md) identify precisely which components Lean checks. The proofs also use written arguments and reproducible computations. The [assembly specification](Foundations/ASSEMBLY.md) is reserved for the requested single self-contained offline HTML. The present stage covers the audit and plan. Assembly follows the writing and proof reviews.
+The [ledger](THEOREM_LEDGER.md) lists 160 imported results separately from 768 manuscript records, of which 766 are marked proved and two are open conjectures. Eight records belong to Chapter 25 I. The [formal reports](Lean/README.md) identify precisely which components Lean checks. The proofs also use written arguments and reproducible computations. The [assembly specification](Foundations/ASSEMBLY.md) is reserved for the requested single self-contained offline HTML. Assembly follows the writing and proof reviews.

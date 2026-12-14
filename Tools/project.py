@@ -4,6 +4,7 @@ import argparse
 import ast
 import shutil
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
 import re
 import subprocess
@@ -20,9 +21,10 @@ def derived():
     assets=import_assets(src,out)
     turns=archive(src,out)
     items=source_results(src,assets)
-    plan=plans(turns,items,out)
+    edition=plans(turns,items,out)
+    plan=json.loads(out['Ledger/roadmap.json'])
     discussions=backlog(turns,out)
-    edges,claims=build_ledger(items,plan,discussions,assets,out)
+    edges,claims=build_ledger(items,edition,discussions,assets,out)
     out['Figures/Original/CRT-progression.svg']=render()
     # Independent byte checks including the canonical VX copy, SVGs and code fragments.
     raw={k:v.encode() for k,v in src.items()}
@@ -60,7 +62,9 @@ def write_views(out):
 def check_views(out):
     bad=[k for k,v in out.items() if not (ROOT/k).is_file() or (ROOT/k).read_bytes()!=v.encode()]
     require(not bad,'Missing or changed view(s) '+', '.join(bad[:10])+'. Inspect changes before refresh.')
-    require({p.name for p in (ROOT/'Chapters').glob('CH*.md')}=={f'CH{j:02}.md' for j in range(1,25)},'24 chapters expected')
+    expected={row['path'] for row in json.loads(out['Ledger/edition.json'])}
+    actual={p.relative_to(ROOT).as_posix() for p in (ROOT/'Chapters').glob('CH*.md')}
+    require(actual==expected,'Chapter inventory differs from edition '+str(sorted(actual^expected)))
     for path in ('README.md','AGENTS.md','STATE.md','RECOVERY.md','PROOF_AUDIT.md','THEOREM_LEDGER.md',
                  'Templates/README.md','Foundations/NOTATION.md','Sessions/000.md','Lean/README.md'):
         require((ROOT/path).is_file(),path+' missing')
@@ -131,6 +135,7 @@ def trace(key):
         closure.update(k for k,deps in graph.items() if any(d in closure for d in deps))
         if prev==len(closure):break
     print('Review downstream',sorted(closure-{key}))
+    print('Manuscript chapters',sorted({x[:4] for x in closure if x.startswith('CH')}))
     print('Reading assignments', [j['id'] for j in json.loads((ROOT/'Ledger/roadmap.json').read_text(encoding='utf-8'))
           if set(j['sources']) & closure or any(k.startswith('ARC.') and k[5:7] in j['sections'] for k in closure)])
 
@@ -149,19 +154,44 @@ def history_check():
     for p in git('ls-tree','-r','--name-only','HEAD','--','Sessions').decode().splitlines():
         require((ROOT/p).is_file() and git('show','HEAD:'+p)==(ROOT/p).read_bytes(),'Log corrections in a new session. Check '+p)
 
+def run_checks(runners,jobs):
+    """Keep the original serial behavior or group combined output by completed runner."""
+    if jobs==1:
+        for runner in runners:
+            subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
+        return
+    with ThreadPoolExecutor(max_workers=jobs) as pool:
+        pending={pool.submit(subprocess.run,[sys.executable,'-B',runner],cwd=ROOT,
+                             stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True):runner
+                 for runner in runners}
+        try:
+            for done in as_completed(pending):
+                result=done.result()
+                print('Checking',pending[done])
+                print(result.stdout,end='',flush=True)
+                result.check_returncode()
+        finally:
+            for job in pending:
+                job.cancel()
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action',choices=['check','refresh','trace'],nargs='?',default='check')
     parser.add_argument('claim',nargs='?')
     parser.add_argument('--full',action='store_true',help='Also run local Lean, numerical checks and figure reproduction')
+    parser.add_argument('--jobs',type=int,default=1,help='Number of independent --full checks to run concurrently (default 1)')
     args=parser.parse_args()
+    if args.jobs<1 or (not args.full and args.jobs!=1):
+        parser.error('--jobs requires --full and a positive integer')
     history_check()
     out,items,edges,claims=derived()
     if args.action=='refresh':write_views(out)
     check_views(out)
     number=local_links()
     print('PASS  Six source files. Five companion SHA-256 values match ARC §A.')
-    print('PASS  14 sections, 567 TeX annotations, eight books, 24 briefs, expanded CH01 and approval.')
+    print('PASS  Archive with 14 sections, 567 TeX annotations, eight books, 24 briefs, expanded CH01 and approval.')
+    edition=json.loads(out['Ledger/edition.json'])
+    print(f'PASS  Edition with {len({x["book"] for x in edition})} books and {len(edition)} chapter files.')
     print(f'PASS  {len(items)} source entries, 84 discussion headings, {sum(edges.values())} acyclic links and {claims} manuscript records.')
     print(f'PASS  207 imported SVGs, one HTML bar, 150 Lean text blocks and {number} local links. No manuscript built.')
     if args.action=='trace':
@@ -169,7 +199,7 @@ def main():
         trace(args.claim)
     if args.full:
         sys.stdout.flush()
-        for runner in ('Lean/check.py','Certificates/boundary.py','Certificates/ch01.py',
+        runners=('Lean/check.py','Certificates/boundary.py','Certificates/ch01.py',
                        'Certificates/ch01_interaction.py','Certificates/ch01_words.py','Tools/ch01_figures.py',
                        'Certificates/ch02_mirrors.py','Certificates/ch02_algebra.py',
                        'Certificates/ch02_structure.py','Tools/ch02_figures.py',
@@ -358,7 +388,8 @@ def main():
                        'Tools/ch24_recovery.py','Tools/ch24_primes.py',
                        'Tools/ch24_sieve.py','Tools/ch24_rigidity.py',
                        'Tools/ch24_dynamics.py','Tools/ch24_phases.py',
-                       'Tools/ch24_hurwitz.py','Tools/ch24_detection.py'):
-            subprocess.run([sys.executable,'-B',runner],cwd=ROOT,check=True)
+                       'Tools/ch24_hurwitz.py','Tools/ch24_detection.py',
+                       'Certificates/ch25_window.py','Tools/ch25_window.py')
+        run_checks(runners,args.jobs)
 if __name__=='__main__':
     main()

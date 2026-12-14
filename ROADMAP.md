@@ -4,7 +4,7 @@ The approved programme asks how closely a finite arithmetic population can appro
 
 [Section 12 in full](Archive/S12.md) · [Approval in §13](Archive/S13.md) · [Original with MathML](Sources/Primorial_Theory_Conversation_and_Approved_Roadmap.html#s12) · [Audit](PROOF_AUDIT.md)
 
-Each chapter opens with its approved brief. CH01 also carries the expanded first assignment. The names below identify research objectives. The [ledger](THEOREM_LEDGER.md) records evidence separately. The earlier outlines in §§03 and 06 are preserved in the archive.
+The first 24 chapters open with their approved briefs. CH01 also carries the expanded first assignment. Book IX follows the later session plans. The [ledger](THEOREM_LEDGER.md) records evidence separately. The earlier outlines in §§03 and 06 are preserved in the archive.
 
 | Book | Chapters | Subject |
 |---|---|---|
@@ -16,12 +16,13 @@ Each chapter opens with its approved brief. CH01 also carries the expanded first
 | VI | [CH16](Chapters/CH16.md) · [CH17](Chapters/CH17.md) · [CH18](Chapters/CH18.md) · [CH19](Chapters/CH19.md) | Quantitative Haarness of arithmetic volumes |
 | VII | [CH20](Chapters/CH20.md) · [CH21](Chapters/CH21.md) · [CH22](Chapters/CH22.md) | The Legendre window and general short-window arithmetic |
 | VIII | [CH23](Chapters/CH23.md) · [CH24](Chapters/CH24.md) | Synthesis and the master theorem |
+| IX | [CH25](Chapters/CH25.md) | Arithmetic volumes, counterexamples and truth |
 
 <a id="planned-continuation"></a>
 
 ## Planned continuation · Chapters 25–27
 
-The [grand roadmap](GRAND_ROADMAP.md) gives the audit and numbered plan for the single-file edition. The original eight books end with Chapter 24. All three chapters below are in preparation. The [status page](ROADMAP_STATUS.md) distinguishes the writing plan from the results already in the manuscript.
+The [grand roadmap](GRAND_ROADMAP.md) gives the audit and numbered plan for the single-file edition. The original eight books end with Chapter 24. The [edition index](Ledger/edition.json) includes a continuation chapter when its manuscript begins. The [status page](ROADMAP_STATUS.md) records progress within each chapter.
 
 ### CH25 · Arithmetic volumes and the cost of a counterexample
 

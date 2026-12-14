@@ -80,9 +80,9 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 24 · Applications, exact limits and research frontier](Chapters/CH24.md) closes Book VIII. It opens with two disjoint lists having identical pairwise CRT histograms and ends with a one-colour criterion for numerical reach. The [closing inventory](Chapters/CH24.md#inventory) separates proved estimates, computations, conditional applications and two open conjectures. [Session 025](Sessions/025.md) records the checks.
 
-Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. All 24 chapters have manuscript text.
+Each of the original 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. All 24 chapters have manuscript text.
 
-The [planned continuation](ROADMAP.md#planned-continuation) covers arithmetic volumes and the cost of a counterexample in Chapter 25, Riemann, Robin and the layers of a primorial in Chapter 26, and the [Primorial Conjecture](Sessions/028.md) in Chapter 27.
+[Chapter 25 · Arithmetic volumes and the cost of a counterexample](Chapters/CH25.md) opens Book IX. Part I measures the deficit from a last twin prime pair. It bounds the share of empty translates and gives a condition for adding the information costs at different scales. The prescribed arithmetic phase remains an open case. The [continuation](ROADMAP.md#planned-continuation) then takes up Robin and Riemann in Chapter 26 and the [Primorial Conjecture](Sessions/028.md) in Chapter 27.
 
 | Book | Subject | Chapter files |
 |---|---|---|
@@ -94,6 +94,7 @@ The [planned continuation](ROADMAP.md#planned-continuation) covers arithmetic vo
 | VI | Quantitative Haarness of arithmetic volumes | [16](Chapters/CH16.md) · [17](Chapters/CH17.md) · [18](Chapters/CH18.md) · [19](Chapters/CH19.md) |
 | VII | Legendre and general short windows | [20](Chapters/CH20.md) · [21](Chapters/CH21.md) · [22](Chapters/CH22.md) |
 | VIII | Synthesis and limits | [23](Chapters/CH23.md) · [24](Chapters/CH24.md) |
+| IX | Arithmetic volumes, counterexamples and truth | [25](Chapters/CH25.md) · Part I |
 
 ## Research record
 
@@ -104,6 +105,8 @@ The [planned continuation](ROADMAP.md#planned-continuation) covers arithmetic vo
 - [Continuation rules](AGENTS.md) describe how to extend the project. [Session 000](Sessions/000.md) records the initialization and [Session 001](Sessions/001.md) records Chapter 1.
 
 ## Local checks
+
+The [live chapter index](Ledger/edition.json) combines the 24 frozen [archived briefs](Ledger/roadmap.json) with [continuation chapters](Tools/continuation.json). Register new continuation chapters in this last file when writing begins. The full check accepts an optional choice of parallelism, for example four workers with --jobs 4. The default runs one check at a time.
 
 Run these commands from this directory. The standard checks need Python 3.10 or later and its standard library. The full check also uses the installed Lean 4.36.0 toolchain. The Chapter 11 pressure certificate uses about 1.3 GB of memory. It runs faster with NumPy and falls back to standard Python integer arrays when NumPy is absent.
 

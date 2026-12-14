@@ -1,0 +1,9 @@
+[
+  {
+    "id": "CH25",
+    "title": "Arithmetic volumes and the cost of a counterexample",
+    "sessions": ["026", "026.1"],
+    "brief": "For each conjecture, identify the candidate volume, the Haar reference, the deviation a failure would force and the information cost of that event. State when the costs can accumulate.",
+    "planned_inputs": ["CH02", "CH10", "CH20", "CH22", "CH23", "CH24"]
+  }
+]
