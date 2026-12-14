@@ -563,6 +563,10 @@ Each [chapter figure](../Chapters/CH23.md) is a self-contained SVG. Run its gene
 | [23.28](Original/CH23-28.svg) | [Public clocks](../Tools/ch23_public.py) | Multiplicities of the 4,096 words read on twelve clocks at 257 |
 | [23.29](Original/CH23-29.svg) | [Public clocks](../Tools/ch23_public.py) | One list of primes on 32 different Legendre windows |
 | [23.30](Original/CH23-30.svg) | [Public clocks](../Tools/ch23_public.py) | The exact remaining rows and the largest change of interval price after five answers |
+| [23.31](Original/CH23-31.svg) | [Concentration](../Tools/ch23_parking.py) | Visible variance and escape on all divisors of 30 |
+| [23.32](Original/CH23-32.svg) | [Concentration](../Tools/ch23_parking.py) | Factorial and vertical bounds on interval bias |
+| [23.33](Original/CH23-33.svg) | [Concentration](../Tools/ch23_parking.py) | Information cost of avoiding half a window |
+| [23.34](Original/CH23-34.svg) | [Concentration](../Tools/ch23_parking.py) | Thirty-six distinct births and their ternary phases |
 
 [The de Finetti Angle](../Chapters/CH23.md#de-finetti-angle) uses the seven additions in [Session 025.2](../Sessions/025.2.md). Figure 23.21 is an exact count for the unflipped cut. Figure 23.22 uses the analytic limit in (81) and its numerical values.
 

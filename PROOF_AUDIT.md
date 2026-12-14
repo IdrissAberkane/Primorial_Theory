@@ -1220,3 +1220,18 @@ Codex, arithmetic and finite-computation review. The address uniqueness conventi
 | CH23.THM017 | The list of (105) on an interval of fixed positive relative length. Condition only on occupied words. | The information in the word about the design tile is bounded by the conditional deficit. Bracket every interval simultaneously before averaging. Exact variation is large for every word, while location is controlled in the mean. |
 
 **Evidence.** [Session 025.5](Sessions/025.5.md) records the seven written proofs with 24 links, the finite table tests, four coloured figures and 19 checked Lean components. The numerical calculations test finite cases only. The analytic proofs use no open claims.
+
+## Session 025.6 · 14 December 2026 · The concentration of spectra
+
+**Reviewer.** Codex. [Part L of Chapter 23](Chapters/CH23.md#maxwells-demon) separates full-wheel translations, selected public observations of a short window and the ternary phases of actual legal births.
+
+| ID | Hypotheses and scope | Review |
+|---|---|---|
+| CH23.LEM013 | Complete wheel, nonempty family, all cyclic intervals and all divisors. | Translation variation equals the fraction that escapes. Average over lifts first and then over divisors. The sum measures repeated symmetry tests. |
+| CH23.PROP013 | Uniform set on a complete wheel, arbitrary prime powers. | Count pairs in each fibre, smooth the integer counts and count each exact Fourier conductor only on its multiples. An interval minimizes the marginal variances. |
+| CH23.THM018 | Every cyclic interval, with the energy of orders near full precision kept explicit. | Cover the missing factors by divisors. Parseval bounds the union without orthogonality between faces. Distinguish the factorial and repeated-factor estimates. |
+| CH23.THM019 | Uniform law restricted to the family, uniform reference lifts and conditional betting in bits. | Use compatible pairs, retain the gcd, and count only new digits along a chain. The powerset sum compares distinct experiments. |
+| CH23.COR015 | All unions of the selected public words in the intervals of (105)–(106). | Use both the family and its complement in binary data processing. The interval may depend on the family. Arbitrary row selections do not follow. |
+| CH23.THM020 | Finite prefix selection in one Muhammad row, every legal last letter in a full block of waits. | The prefix code and last letter leave the phase uniform. Full word disclosure need not do so. The conclusion concerns phases and distinct births without a height cutoff. |
+
+**Evidence.** [Session 025.6](Sessions/025.6.md) records the six written proofs with 25 links, the finite table tests, four coloured figures and 19 checked Lean components. The numerical calculations test finite cases only. The analytic proofs use no open claims.

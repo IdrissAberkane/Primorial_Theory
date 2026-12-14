@@ -98,6 +98,12 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | $N_*,b,Z,\overline D$ in (105)–(106) | Full interval size, number of tiles, auxiliary tile label and mean conditional deficit. Here $T$ uses the full interval size. |
 | $m_t,\tau,U_k$ in (107)–(108) | Price of yes immediately before question $t$, number asked before stopping and uniform law on all binary words of length $k$. |
 | $E_y,\mu_y,\Delta(y),D_Z,I_2$ in (109)–(110) | Surviving rows, their uniform law, greatest absolute interval price change, deficit given tile number and mutual information in bits. |
+| $M,F,\beta,\alpha,s$ in (111)–(118) | Complete modulus, nonempty set of rows, its density, interval share on the wheel and interval share within the family. |
+| $B_d,V_d,e_c$ in (111)–(114) | Mean escape under shifts by multiples of $d$, variance visible modulo $d$ and Fourier energy of the family indicator at exact order $c$. |
+| $\omega(M/c),\Omega(M/c),E_{<\ell}$ in (115)–(116) | Missing distinct prime directions, missing factors with multiplicity and nonconstant energy missing fewer than the stated number of factors. |
+| $D_d,K_d,R_d$ in (117)–(118) | Revealed and residual gains in bits and the residue modulo $d$ under the family law. |
+| $\Delta_F,\beta,h$ in (119)–(120) | Largest absolute interval price change for a union of public words, its share of the window and maximum tile length. |
+| $\mathcal W,a,U$ in (121)–(122) | Selected prefixes in one row, their count and the final half-coordinate modulo the ternary resolution. |
 
 ### Taboo spectra in [Chapter 22](../Chapters/CH22.md)
 

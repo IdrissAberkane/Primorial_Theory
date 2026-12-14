@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-33-title pt23-33-desc">
+<title id="pt23-33-title">How much location information does exclusion need?</title>
+<desc id="pt23-33-desc">The necessary information between the public answers and tile number increases with the selected share.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.33</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How much location information does exclusion need?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The selected words avoid a whole half of the interval. Two boundary tiles together cover at most 10% of the rows.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="45" y="180" font-size="13" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="0.7">SHARE SELECTED</text>
+<text x="206" y="180" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0.7">MINIMUM INFORMATION REQUIRED BY THE BOUND</text>
+<text x="142" y="216" font-size="16" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">5%</text>
+<rect x="206" y="200" width="33.045" height="21" rx="3" fill="#215EA6"/>
+<text x="953" y="216" font-size="16" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">0.0243 bits</text>
+<text x="142" y="256" font-size="16" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">10%</text>
+<rect x="206" y="240" width="69.762" height="21" rx="3" fill="#215EA6"/>
+<text x="953" y="256" font-size="16" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">0.0513 bits</text>
+<text x="142" y="296" font-size="16" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">20%</text>
+<rect x="206" y="280" width="156.965" height="21" rx="3" fill="#215EA6"/>
+<text x="953" y="296" font-size="16" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">0.1154 bits</text>
+<text x="142" y="336" font-size="16" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">25%</text>
+<rect x="206" y="320" width="209.287" height="21" rx="3" fill="#006E66"/>
+<text x="953" y="336" font-size="16" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.1539 bits</text>
+<text x="142" y="376" font-size="16" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">30%</text>
+<rect x="206" y="360" width="269.083" height="21" rx="3" fill="#215EA6"/>
+<text x="953" y="376" font-size="16" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">0.1979 bits</text>
+<text x="142" y="416" font-size="16" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">40%</text>
+<rect x="206" y="400" width="418.574" height="21" rx="3" fill="#215EA6"/>
+<text x="953" y="416" font-size="16" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">0.3078 bits</text>
+<text x="142" y="456" font-size="16" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">50%</text>
+<rect x="206" y="440" width="627.861" height="21" rx="3" fill="#215EA6"/>
+<text x="953" y="456" font-size="16" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">0.4617 bits</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">If the tile information falls below 0.1538 bits, a family occupying one quarter of the rows cannot avoid either half.</text>
+</g>
+</svg>

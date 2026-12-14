@@ -483,6 +483,7 @@ The written arguments establish the general results. The [finite checks](../Sess
 | [PredictionBudget](Checked/PredictionBudget.lean) | 8 | Conditional means, variance conservation and finite sums | [Report](PredictionBudget.md) |
 | [EntropyStirring](Checked/EntropyStirring.lean) | 17 | Rounding, prime products, kernel bounds, second moments and tilted prices in [Part J](../Chapters/CH23.md#entropy-and-stirring) | [Report](EntropyStirring.md) |
 | [PublicClocks](Checked/PublicClocks.lean) | 19 | Finite calculations for selection, changes of scale, boundary tiles and staking in [Part K](../Chapters/CH23.md#public-prime-clocks) | [Report](PublicClocks.md) |
+| [Parking](Checked/Parking.lean) | 19 | Fibre counts, digit factors, information overlaps and phase deletions in [Part L](../Chapters/CH23.md#maxwells-demon) | [Report](Parking.md) |
 
 ## Session 024.1
 

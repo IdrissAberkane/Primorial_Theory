@@ -20995,5 +20995,187 @@
     ],
     "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.THM017",
     "supersedes": null
+  },
+  {
+    "id": "CH23.LEM013",
+    "title": "The price of moving within a divisor class",
+    "hypotheses": "Complete wheel, nonempty family, all cyclic intervals and all divisors.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S09.01",
+      "ARC.S09.02"
+    ],
+    "uses": [
+      "CH01.PROP001",
+      "CH13.LEM001",
+      "CH13.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-31.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Parking.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_parking.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.LEM013",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP013",
+    "title": "The divisor shadows and the broken symmetries balance exactly",
+    "hypotheses": "Uniform set on a complete wheel, arbitrary prime powers.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S05.01",
+      "ARC.S09.03",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH23.LEM013",
+      "CH01.THM001",
+      "CH13.LEM002",
+      "CH13.COR002"
+    ],
+    "figures": [
+      "Figures/Original/CH23-31.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Parking.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_parking.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.PROP013",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM018",
+    "title": "A factorial obstruction to concentration on low-order spectra",
+    "hypotheses": "Every cyclic interval, with the energy of orders near full precision kept explicit.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.06",
+      "ARC.S05.01",
+      "ARC.S09.03",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH23.PROP013",
+      "CH02.LEM004",
+      "CH13.COR002"
+    ],
+    "figures": [
+      "Figures/Original/CH23-32.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Parking.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_parking.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.THM018",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM019",
+    "title": "What de Finetti charges once and what he charges repeatedly",
+    "hypotheses": "Uniform law restricted to the family, uniform reference lifts and conditional betting in bits.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.07",
+      "ARC.S09.03",
+      "ARC.S10.00",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH23.LEM013",
+      "CH01.THM001",
+      "CH10.LEM001",
+      "CH10.THM002",
+      "CH23.COR014"
+    ],
+    "figures": [
+      "Figures/Original/CH23-31.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Parking.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_parking.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.THM019",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR015",
+    "title": "No parking for families of public answers in the short window",
+    "hypotheses": "All unions of the selected public words in the intervals of (105)–(106).",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.08",
+      "ARC.S03.09",
+      "ARC.S10.02",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH23.THM016",
+      "CH23.THM017",
+      "CH23.PROP010",
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-33.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Parking.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_parking.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.COR015",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM020",
+    "title": "A vertical price on the Pascal–Muhammad family of births",
+    "hypotheses": "Finite prefix selection in one Muhammad row, every legal last letter in a full block of waits.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.04",
+      "ARC.S05.05",
+      "ARC.S09.04",
+      "PFM.L02",
+      "PFM.L03",
+      "PFM.L04"
+    ],
+    "uses": [
+      "CH01.PROP003",
+      "CH07.COR001",
+      "CH09.LEM001",
+      "CH09.THM015",
+      "CH23.LEM013",
+      "CH23.THM019"
+    ],
+    "figures": [
+      "Figures/Original/CH23-34.svg"
+    ],
+    "lean": [
+      "Lean/Checked/Parking.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_parking.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.THM020",
+    "supersedes": null
   }
 ]

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-32-title pt23-32-desc">
+<title id="pt23-32-title">How much concentration can missing digits allow?</title>
+<desc id="pt23-32-desc">The blue curve is the factorial bound for distinct missing primes. The orange curve allows repeated prime factors.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.32</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How much concentration can missing digits allow?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Bounds on the change in interval share for a family occupying half the wheel. The vertical scale is logarithmic.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="111" y1="186.0" x2="642" y2="186.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="98" y="190.0" font-size="13" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1</text>
+<line x1="111" y1="237.0" x2="642" y2="237.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="98" y="241.0" font-size="13" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.1</text>
+<line x1="111" y1="288.0" x2="642" y2="288.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="98" y="292.0" font-size="13" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.01</text>
+<line x1="111" y1="339.0" x2="642" y2="339.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="98" y="343.0" font-size="13" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.001</text>
+<line x1="111" y1="390.0" x2="642" y2="390.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="98" y="394.0" font-size="13" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.0001</text>
+<line x1="111" y1="441.0" x2="642" y2="441.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="98" y="445.0" font-size="13" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.00001</text>
+<text x="111" y="464" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="170" y="464" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="229" y="464" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="288" y="464" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="347" y="464" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<text x="406" y="464" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<text x="465" y="464" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">7</text>
+<text x="524" y="464" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">8</text>
+<text x="583" y="464" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">9</text>
+<text x="642" y="464" font-size="14" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<text x="376" y="487" font-size="15" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Missing prime factors in every active frequency</text>
+<circle cx="111" cy="209.03" r="4" fill="#215EA6"/>
+<line x1="111" y1="209.03" x2="170" y2="224.38" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="170" cy="224.38" r="4" fill="#215EA6"/>
+<line x1="170" y1="224.38" x2="229" y2="244.22" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="229" cy="244.22" r="4" fill="#215EA6"/>
+<line x1="229" y1="244.22" x2="288" y2="267.25" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="288" cy="267.25" r="4" fill="#215EA6"/>
+<line x1="288" y1="267.25" x2="347" y2="292.75" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="347" cy="292.75" r="4" fill="#215EA6"/>
+<line x1="347" y1="292.75" x2="406" y2="320.27" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="406" cy="320.27" r="4" fill="#215EA6"/>
+<line x1="406" y1="320.27" x2="465" y2="349.5" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="465" cy="349.5" r="4" fill="#215EA6"/>
+<line x1="465" y1="349.5" x2="524" y2="380.2" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="524" cy="380.2" r="4" fill="#215EA6"/>
+<line x1="524" y1="380.2" x2="583" y2="412.21" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="583" cy="412.21" r="4" fill="#215EA6"/>
+<line x1="583" y1="412.21" x2="642" y2="445.39" stroke="#215EA6" stroke-width="2.4"/>
+<circle cx="642" cy="445.39" r="4" fill="#215EA6"/>
+<circle cx="111" cy="204.54" r="4" fill="#A74024"/>
+<line x1="111" y1="204.54" x2="170" y2="219.89" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="170" cy="219.89" r="4" fill="#A74024"/>
+<line x1="170" y1="219.89" x2="229" y2="235.24" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="229" cy="235.24" r="4" fill="#A74024"/>
+<line x1="229" y1="235.24" x2="288" y2="250.6" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="288" cy="250.6" r="4" fill="#A74024"/>
+<line x1="288" y1="250.6" x2="347" y2="265.95" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="347" cy="265.95" r="4" fill="#A74024"/>
+<line x1="347" y1="265.95" x2="406" y2="281.3" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="406" cy="281.3" r="4" fill="#A74024"/>
+<line x1="406" y1="281.3" x2="465" y2="296.65" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="465" cy="296.65" r="4" fill="#A74024"/>
+<line x1="465" y1="296.65" x2="524" y2="312.01" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="524" cy="312.01" r="4" fill="#A74024"/>
+<line x1="524" y1="312.01" x2="583" y2="327.36" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="583" cy="327.36" r="4" fill="#A74024"/>
+<line x1="583" y1="327.36" x2="642" y2="342.71" stroke="#A74024" stroke-width="2.4"/>
+<circle cx="642" cy="342.71" r="4" fill="#A74024"/>
+<text x="45" y="161" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0.7">UPPER BOUND ON THE ABSOLUTE CHANGE</text>
+<rect x="677" y="190" width="282" height="119" rx="8" fill="#E1ECFB"/>
+<text x="694" y="216" font-size="17" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">Distinct primes</text>
+<text x="694" y="243" font-size="15" fill="#102D47" font-weight="400" text-anchor="start" letter-spacing="0">All six gaps on separate axes</text>
+<text x="694" y="284" font-size="24" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">0.233 points</text>
+<rect x="677" y="325" width="282" height="119" rx="8" fill="#FCE5D5"/>
+<text x="694" y="351" font-size="17" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">Repeated factors allowed</text>
+<text x="694" y="378" font-size="15" fill="#102D47" font-weight="400" text-anchor="start" letter-spacing="0">Six gaps across any axes</text>
+<text x="694" y="419" font-size="24" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">1.353 points</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Each frequency may omit different factors. Both bounds control all intervals and all their translates.</text>
+</g>
+</svg>
