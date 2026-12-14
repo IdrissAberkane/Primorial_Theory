@@ -786,6 +786,20 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH25.PROP005](Chapters/CH25.md) | How much does consecutiveness cost? | proved | CH22.LEM001, CH25.LEM001, CH25.PROP002, CH25.LEM006 | partial |
 | [CH25.THM004](Chapters/CH25.md) | A price for the full Polignac window | proved | CH25.LEM001, CH25.PROP001, CH25.THM002, CH25.LEM006, CH25.PROP005 | partial |
 | [CH25.THM005](Chapters/CH25.md) | A dense exceptional set of Haar measure zero | proved | CH01.LEM001, CH25.LEM002, CH25.THM002, CH25.LEM004, CH25.PROP003, CH25.COR002, CH25.THM003, CH25.PROP004, CH25.THM004 | partial |
+| [CH25.LEM007](Chapters/CH25.md) | The two Legendre windows | proved | CH22.COR003, CH25.LEM001, CH25.PROP001 | partial |
+| [CH25.PROP006](Chapters/CH25.md) | The accumulated rows remember the origin | proved | CH22.COR003, CH25.THM005, CH25.LEM007 | partial |
+| [CH25.LEM008](Chapters/CH25.md) | A block down the first column | proved | CH25.LEM001, CH25.PROP001, CH25.LEM007 | partial |
+| [CH25.PROP007](Chapters/CH25.md) | Where the missing roots go | proved | CH25.LEM008 | partial |
+| [CH25.LEM009](Chapters/CH25.md) | Testing for a fixed divisor | proved | CH25.LEM008, CH25.PROP007 | partial |
+| [CH25.PROP008](Chapters/CH25.md) | The polynomial window and a first price | proved | CH25.LEM001, CH25.PROP001, CH25.THM002, CH25.LEM009 | partial |
+| [CH25.PROP009](Chapters/CH25.md) | The number field input for higher degrees | proved | CH25.PROP007, CH25.PROP008 | partial |
+| [CH25.LEM010](Chapters/CH25.md) | From a smoothed count to the actual cutoff | proved | CH25.PROP007, CH25.PROP008, CH25.PROP009 | partial |
+| [CH25.LEM011](Chapters/CH25.md) | Small divisors under the sieve weights | proved | CH25.LEM003, CH25.LEM010 | partial |
+| [CH25.THM006](Chapters/CH25.md) | The clipped loss and a stronger price | proved | CH25.LEM002, CH25.LEM003, CH25.THM002, CH25.LEM010, CH25.LEM011 | partial |
+| [CH25.PROP010](Chapters/CH25.md) | A void that squares cannot reach | proved | CH25.LEM001, CH25.LEM007, CH25.PROP007 | partial |
+| [CH25.LEM012](Chapters/CH25.md) | Averaging the unequal chances at the late primes | proved | CH25.THM001, CH25.LEM007, CH25.PROP010 | partial |
+| [CH25.THM007](Chapters/CH25.md) | The price at a square start | proved | CH25.LEM002, CH25.THM005, CH25.THM006, CH25.LEM012 | partial |
+| [CH25.COR003](Chapters/CH25.md) | Two directions through the same arithmetic volume | proved | CH25.THM005, CH25.PROP006, CH25.LEM008, CH25.LEM010, CH25.THM006, CH25.THM007 | partial |
 
 ## Approved objectives
 
@@ -824,7 +838,7 @@ The [edition index](Ledger/edition.json) records the source of each brief. Sessi
 
 | Chapter | Preparation | Planned inputs | Registered claims |
 |---|---|---|---:|
-| [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 18 |
+| [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 32 |
 
 ## Conditional uses of the CCT rate
 

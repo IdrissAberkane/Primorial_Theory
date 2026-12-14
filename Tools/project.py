@@ -390,7 +390,8 @@ def main():
                        'Tools/ch24_dynamics.py','Tools/ch24_phases.py',
                        'Tools/ch24_hurwitz.py','Tools/ch24_detection.py',
                        'Certificates/ch25_window.py','Tools/ch25_window.py',
-                       'Certificates/ch25_pairs.py','Tools/ch25_pairs.py')
+                       'Certificates/ch25_pairs.py','Tools/ch25_pairs.py',
+                       'Certificates/ch25_landau.py','Tools/ch25_landau.py')
         run_checks(runners,args.jobs)
 if __name__=='__main__':
     main()

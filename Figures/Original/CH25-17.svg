@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-17-title pt25-17-desc">
+<title id="pt25-17-title">A fixed divisor and a single composite value</title>
+<desc id="pt25-17-desc">The first quadratic gives 2, 4 and 8, all even. The second gives 41, 43 and 47 with gcd 1. At input 40 the second polynomial gives 1681, the square of 41.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.17</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">A fixed divisor and a single composite value</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For a quadratic with integer coefficients, the gcd of three consecutive values gives the fixed divisor.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="55" y="174" font-size="15" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="0">POLYNOMIAL</text>
+<text x="395" y="174" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">n = 0</text>
+<text x="550" y="174" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">n = 1</text>
+<text x="705" y="174" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">n = 2</text>
+<text x="860" y="174" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">gcd</text>
+<rect x="40" y="190" width="920" height="58" rx="5" fill="#FCE5D5"/>
+<text x="55" y="226" font-size="21" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">n² + n + 2</text>
+<text x="395" y="226" font-size="21" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<text x="550" y="226" font-size="21" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<text x="705" y="226" font-size="21" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">8</text>
+<text x="860" y="226" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="40" y="261" width="920" height="58" rx="5" fill="#DBF0E9"/>
+<text x="55" y="297" font-size="21" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">n² + n + 41</text>
+<text x="395" y="297" font-size="21" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">41</text>
+<text x="550" y="297" font-size="21" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">43</text>
+<text x="705" y="297" font-size="21" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">47</text>
+<text x="860" y="297" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="40" y="364" font-size="15" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="1">EVERY INPUT</text>
+<text x="40" y="397" font-size="21" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">n(n + 1) + 2 is always even.</text>
+<text x="40" y="432" font-size="17" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The value 2 at n = 0 is itself prime.</text>
+<line x1="490" y1="347" x2="490" y2="462" stroke="#CCD9DB" stroke-width="1.5"/>
+<text x="524" y="364" font-size="15" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">ONE INPUT</text>
+<text x="524" y="397" font-size="21" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">40² + 40 + 41 = 41² = 1,681</text>
+<text x="524" y="432" font-size="17" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The factor 41 misses the value 43 at n = 1.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">A fixed divisor of one rules out a common prime factor. Individual values can still be composite.</text>
+</g>
+</svg>

@@ -10,11 +10,11 @@
 
 ## Book IX · Arithmetic volumes, counterexamples and truth
 
-[Session 031](Sessions/031.md) completes prompt 02. The [ordered edition](Ledger/edition.json) includes the first two instalments of Chapter 25. The next prompt writes instalment III.
+[Session 032](Sessions/032.md) completes prompt 03. The [ordered edition](Ledger/edition.json) includes the first three instalments of Chapter 25. The next prompt writes instalment IV.
 
 | Chapter | Scope and stage |
 |---|---|
-| CH25 · Arithmetic volumes and the cost of a counterexample | [I · Twins](Chapters/CH25.md#translated-windows) and [II · Goldbach, Sophie Germain and consecutive gaps](Chapters/CH25.md#paired-windows) are written. [III–VI](Sessions/026.md) begin with the Landau cross-index and polynomial primes. The [addendum](Sessions/026.1.md) specifies prime Sierpiński coefficients in IV and the two Egyptian-fraction tests in V. |
+| CH25 · Arithmetic volumes and the cost of a counterexample | [I · Twins](Chapters/CH25.md#translated-windows), [II · Goldbach, Sophie Germain and consecutive gaps](Chapters/CH25.md#paired-windows) and [III · Landau and polynomial primes](Chapters/CH25.md#landau-windows) are written. [IV–VI](Sessions/026.md) begin with Sierpiński, Proth and Pierpont. The [addendum](Sessions/026.1.md) specifies prime Sierpiński coefficients in IV and the two Egyptian-fraction tests in V. |
 | CH26 · Riemann, Robin and the layers of a primorial | [Preparation](Sessions/027.md) connects Robin’s criterion to superabundant records, finite base-prime digit trains and a Haar comparison. The strict inequality across the full range is open. |
 | CH27 · The Primorial Conjecture | [Preparation](Sessions/028.md) develops complementary entropy costs, two CRT readings of a predicate and quantified truth. The [conclusion on Primorial Logic](Sessions/028.1.md) develops filtration and stability under refinement. The intrinsic assignment of arithmetic volumes remains conjectural. |
 

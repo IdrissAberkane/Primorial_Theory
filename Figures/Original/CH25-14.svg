@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-14-title pt25-14-desc">
+<title id="pt25-14-title">Primes between squares, counted from the first gap</title>
+<desc id="pt25-14-desc">Cumulative counts at depths 10, 30, 100 and 300 are 30, 162, 1252 and 8769. Their ratios to cumulative reference mass are 0.99747, 0.94590, 0.91991 and 0.90418.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.14</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Primes between squares, counted from the first gap</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each gap contributes its prime count and a reference mass of 2m times the surviving share at depth m.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="77" y="168" font-size="16" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">M</text>
+<text x="230" y="168" font-size="15" fill="#516779" font-weight="700" text-anchor="end" letter-spacing="0">PRIMES</text>
+<text x="402" y="168" font-size="15" fill="#516779" font-weight="700" text-anchor="end" letter-spacing="0">SUMMED MASS</text>
+<text x="536" y="168" font-size="15" fill="#516779" font-weight="700" text-anchor="end" letter-spacing="0">RATIO</text>
+<text x="604.0" y="168" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0.88</text>
+<line x1="604.0" y1="183" x2="604.0" y2="412" stroke="#CCD9DB" stroke-width="1.2"/>
+<text x="716.0000000000001" y="168" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0.92</text>
+<line x1="716.0000000000001" y1="183" x2="716.0000000000001" y2="412" stroke="#CCD9DB" stroke-width="1.2"/>
+<text x="827.9999999999999" y="168" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0.96</text>
+<line x1="827.9999999999999" y1="183" x2="827.9999999999999" y2="412" stroke="#CCD9DB" stroke-width="1.2"/>
+<text x="940.0" y="168" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1.00</text>
+<line x1="940.0" y1="183" x2="940.0" y2="412" stroke="#CCD9DB" stroke-width="1.2"/>
+<line x1="633.5013851862772" y1="183" x2="633.5013851862772" y2="412" stroke="#A74024" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="77" y="218" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">10</text>
+<text x="230" y="218" font-size="21" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">30</text>
+<text x="402" y="218" font-size="20" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">30.076</text>
+<text x="536" y="218" font-size="20" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.99747</text>
+<line x1="604.0" y1="211" x2="940.0" y2="211" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="633.5013851862772" y1="211" x2="932.90690310323" y2="211" stroke="#006E66" stroke-width="3"/>
+<circle cx="932.90690310323" cy="211" r="7" fill="#006E66"/>
+<text x="77" y="276" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">30</text>
+<text x="230" y="276" font-size="21" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">162</text>
+<text x="402" y="276" font-size="20" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">171.265</text>
+<text x="536" y="276" font-size="20" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.94590</text>
+<line x1="604.0" y1="269" x2="940.0" y2="269" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="633.5013851862772" y1="269" x2="788.529346878031" y2="269" stroke="#006E66" stroke-width="3"/>
+<circle cx="788.529346878031" cy="269" r="7" fill="#006E66"/>
+<text x="77" y="334" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">100</text>
+<text x="230" y="334" font-size="21" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">1,252</text>
+<text x="402" y="334" font-size="20" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">1,361.001</text>
+<text x="536" y="334" font-size="20" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.91991</text>
+<line x1="604.0" y1="327" x2="940.0" y2="327" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="633.5013851862772" y1="327" x2="715.7510253743307" y2="327" stroke="#006E66" stroke-width="3"/>
+<circle cx="715.7510253743307" cy="327" r="7" fill="#006E66"/>
+<text x="77" y="392" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">300</text>
+<text x="230" y="392" font-size="21" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">8,769</text>
+<text x="402" y="392" font-size="20" fill="#215EA6" font-weight="600" text-anchor="end" letter-spacing="0">9,698.274</text>
+<text x="536" y="392" font-size="20" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.90418</text>
+<line x1="604.0" y1="385" x2="940.0" y2="385" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="633.5013851862772" y1="385" x2="671.7082423344165" y2="385" stroke="#006E66" stroke-width="3"/>
+<circle cx="671.7082423344165" cy="385" r="7" fill="#006E66"/>
+<rect x="40" y="434" width="920" height="43" rx="5" fill="#FCE5D5"/>
+<text x="500" y="462" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">The dashed line marks the limiting ratio exp(γ) / 2 ≈ 0.890536.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The ratio divides the two running totals. A cumulative estimate allows individual gaps to be empty.</text>
+</g>
+</svg>

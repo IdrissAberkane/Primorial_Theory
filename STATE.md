@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 032 · 14 December 2026 · [Chapter 25 III](Chapters/CH25.md#landau-windows) · [Verification](Sessions/032.md) · Prompt 03 of 40 complete**
+
+Equations (53)–(90) connect the open square gaps and their first column, $m^2+1$. The clipped divisor weight gives a void price $\gg_\delta H^\delta$ bits for each $0<\delta<1/(1+2e^{-1/6})$ in the stated experiments. A separate proof treats square starts. At cutoff 43 the minimum is zero for unrestricted starts and two for squares. The general irreducible polynomial case uses the stated number field input. Individual prime conjectures are open. The project has 792 records.
+
+**Next means prompt 04 of the [grand roadmap](GRAND_ROADMAP.md), Chapter 25 IV.** Continue [the chapter](Chapters/CH25.md) after (90), using [026](Sessions/026.md) with the [later addendum](Sessions/026.1.md) taking precedence. Start with the prime Sierpiński coefficient 271129 and the period-24 cover, then Proth and Pierpont. Check proper divisors and the Pierpont correlation estimate. Reserve Egyptian fractions for V. Next IDs by kind are LEM013, PROP011, THM008 and COR004. Use session 033.
+
 **Session 031 · 14 December 2026 · [Chapter 25 II](Chapters/CH25.md#paired-windows) · [Verification](Sessions/031.md) · Prompt 02 of 40 complete**
 
 Equations (23)–(52) cover the Goldbach core and edges, Sophie Germain primes and consecutive Polignac gaps. The Goldbach ratio of summed counts to summed CRT means tends to $e^{2\gamma}/4$ at every integer shift. Almost every common profinite shift gives row ratios tending to one. The exceptional fractional deficits leave the individual prime questions open. The project has 778 records.

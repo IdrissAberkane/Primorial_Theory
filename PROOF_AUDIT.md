@@ -1339,3 +1339,24 @@ Codex, arithmetic and finite-computation review. The address uniqueness conventi
 | CH25.PROP005 | All starts, fixed even h, complete product through z. | Inclusion and exclusion on the interior, union bound conditional on the endpoints and explicit reflection at gap six. Check the floor count for each residue. |
 | CH25.THM004 | Full consecutive count, fixed h and t, δ and η in (45). | Choose the early period independently of z. Keep every class already striking all interiors. Apply the conditional lower tail with a common smaller cutoff. No independence of lanes. |
 | CH25.THM005 | One common Haar address. Fixed integer shifts, Goldbach core and any λ<η<1. | Tighten both small-prime tolerances and prove the other exponential moment by a chord. Tail summation gives convergence. Endpoint cancellation preserves every integer aggregate. A dense null set of deficits need not consist of voids. |
+
+## Session 032 · 14 December 2026 · Landau’s four problems and polynomial primes
+
+**Reviewer.** Codex checked [Chapter 25 III](Chapters/CH25.md#landau-windows), equations (53)–(90), against [the preparation](Sessions/026.md), the interval and probability estimates in Parts I–II and the named inputs. The general number field reduction states its assumptions. The quadratic uses the direct series proof. The [Lean record](Lean/LandauWindows.md) gives twenty partial checks under 4.36.0. The [finite certificate](Certificates/ch25_landau.py) includes the exhaustive tree at 43. The [nine plates](Tools/ch25_landau.py) illustrate the experiments. The price bound concerns translations, leaving the individual prime conjectures open. No earlier claim changes.
+
+| Record | Scope | Proof review |
+|---|---|---|
+| CH25.LEM007 | Integer m≥1. Compare ordinary phases with the physical open square interval. | The least-factor cutoff is m. The unit modulus includes the two sites after one. |
+| CH25.PROP006 | Fixed integer shift k on the root. Ratio of sums through M rows. | Telescope at zero. For k fixed change the length and the cutoff by bounded amounts before reindexing. Use PNT and Mertens. |
+| CH25.LEM008 | H≥2, cutoff 2H, translated inputs to the quadratic. | The extremes allow exact testing. Dyadic blocks exhaust the tail and the active period is 2210 at H=10. |
+| CH25.PROP007 | Quadratic n²+1. Prime-ordered factors and a series at 1+s with s positive. | Pair inverses and opposite residues. The alternating series supplies the limiting L value. Separate powers two and above. |
+| CH25.LEM009 | Positive leading coefficient, degree d≥1, integral coefficients. | Difference of order d+1 propagates gcd in both directions. Remove fixed primes and reducibility separately. |
+| CH25.PROP008 | Fixed admissible polynomial, eventual dyadic windows, capped root menus. | The smallest value exceeds the common cutoff eventually. Apply the degree bound and (15) without a root law. |
+| CH25.PROP009 | Irreducible case of (62), assuming the stated ring of integers and Dedekind zeta input. | Make the generator integral. Outside the leading coefficient and index, prime-field maps count roots. All higher norm terms have a finite limit. |
+| CH25.LEM010 | Bounded root counts below q satisfying (64). Prime order. | Two nearby smoothed sums give bounded measures. Test at the single discontinuity, subtract the unit law and use a monotone mesh for (67). |
+| CH25.LEM011 | Same menu and root law. Continuous tests supported up to one and vanishing there. | Compare the odds product with zeta. Moments give Lebesgue measure and the restriction n≤w is exact. |
+| CH25.THM006 | Fixed bounded sizes with (64), complete prescribed menus through w≤z≤H^A. | Keep the clipped jump and second moment. Use the interval error with δ(2t+1)<1 and repeat the late-prime iteration, replacing only the initial lower bound. |
+| CH25.PROP010 | All phases and all squares of phases at cutoff 43. | CRT permits every combination of negatives of squares. A union bound prunes the covering tree to 210 visited nodes. The two witnesses attain the minima. |
+| CH25.LEM012 | H=2m, w=H^δ, 0<δ<1/2, R at least a fixed positive fraction of HV₁(w). | A triangular weight bounds the cross terms by (7). The mean-square estimate and Cauchy are uniform in the early subset. |
+| CH25.THM007 | Shift the root, compare with the ordinary mean. t and δ as stated in (84). | Bound a realized strike by the progression cap and its conditional mean by two roots per site. Use centered exponential moments for the future-weighted sum. |
+| CH25.COR003 | One Haar address, all integer shifts, arbitrary fixed fractional threshold above the accumulated ratio and below one. | Sum both tails and sandwich the first column by fixed cutoffs. A missed prime at a shifted integer would divide a bounded positive number. Dense null deficits need not be voids. |

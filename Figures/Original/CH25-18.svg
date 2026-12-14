@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-18-title pt25-18-desc">
+<title id="pt25-18-title">How far must the sieve reach for 2n³ + 3?</title>
+<desc id="pt25-18-desc">Four prime values occur at inputs 10, 13, 17 and 19. The largest value lies between the squares of 117 and 118. All ten values exceed 118.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.18</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How far must the sieve reach for 2n³ + 3?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">On 10 ≤ n &lt; 20 the values increase from 2,003 to 13,721. A single depth of 118 covers the whole run.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="174" font-size="17" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Input n</text>
+<text x="40" y="217" font-size="17" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Value</text>
+<text x="40" y="260" font-size="17" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">First hit</text>
+<rect x="132" y="149" width="78" height="128" rx="6" fill="#DBF0E9"/>
+<text x="171" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<text x="171" y="217" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2003</text>
+<text x="171" y="260" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">prime</text>
+<rect x="215" y="149" width="78" height="128" rx="6" fill="#E8EEEE"/>
+<text x="254" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">11</text>
+<text x="254" y="217" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2665</text>
+<text x="254" y="260" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="298" y="149" width="78" height="128" rx="6" fill="#E8EEEE"/>
+<text x="337" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">12</text>
+<text x="337" y="217" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3459</text>
+<text x="337" y="260" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="381" y="149" width="78" height="128" rx="6" fill="#DBF0E9"/>
+<text x="420" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">13</text>
+<text x="420" y="217" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4397</text>
+<text x="420" y="260" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">prime</text>
+<rect x="464" y="149" width="78" height="128" rx="6" fill="#E8EEEE"/>
+<text x="503" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">14</text>
+<text x="503" y="217" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5491</text>
+<text x="503" y="260" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">17</text>
+<rect x="547" y="149" width="78" height="128" rx="6" fill="#E8EEEE"/>
+<text x="586" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">15</text>
+<text x="586" y="217" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6753</text>
+<text x="586" y="260" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="630" y="149" width="78" height="128" rx="6" fill="#E8EEEE"/>
+<text x="669" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">16</text>
+<text x="669" y="217" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">8195</text>
+<text x="669" y="260" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="713" y="149" width="78" height="128" rx="6" fill="#DBF0E9"/>
+<text x="752" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">17</text>
+<text x="752" y="217" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">9829</text>
+<text x="752" y="260" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">prime</text>
+<rect x="796" y="149" width="78" height="128" rx="6" fill="#E8EEEE"/>
+<text x="835" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">18</text>
+<text x="835" y="217" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">11667</text>
+<text x="835" y="260" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="879" y="149" width="78" height="128" rx="6" fill="#DBF0E9"/>
+<text x="918" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">19</text>
+<text x="918" y="217" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">13721</text>
+<text x="918" y="260" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">prime</text>
+<text x="40" y="318" font-size="15" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">THE LARGEST VALUE</text>
+<text x="960" y="318" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">The first square strictly above it is 118².</text>
+<line x1="127" y1="393" x2="873" y2="393" stroke="#102D47" stroke-width="2"/>
+<line x1="127.0" y1="382" x2="127.0" y2="405" stroke="#102D47" stroke-width="2"/>
+<text x="127.0" y="437" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">117² = 13,689</text>
+<line x1="873.0" y1="382" x2="873.0" y2="405" stroke="#102D47" stroke-width="2"/>
+<text x="873.0" y="437" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">118² = 13,924</text>
+<line x1="228.58297872340427" y1="367" x2="228.58297872340427" y2="393" stroke="#006E66" stroke-width="2"/>
+<circle cx="228.58297872340427" cy="393" r="7" fill="#006E66"/>
+<text x="228.58297872340427" y="358" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">f(19) = 13,721</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Every composite value has a prime divisor below 118. Every prime value in this run exceeds 118.</text>
+</g>
+</svg>

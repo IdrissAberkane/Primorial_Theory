@@ -22847,5 +22847,392 @@
     ],
     "review": "PROOF_AUDIT.md · Session 031 · 14 December 2026 · CH25.THM005",
     "supersedes": null
+  },
+  {
+    "id": "CH25.LEM007",
+    "title": "The two Legendre windows",
+    "hypotheses": "Integer m≥1. Compare ordinary phases with the physical open square interval.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R40",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH22.COR003",
+      "CH25.LEM001",
+      "CH25.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH25-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LandauWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_landau.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 032 · 14 December 2026 · CH25.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP006",
+    "title": "The accumulated rows remember the origin",
+    "hypotheses": "Fixed integer shift k on the root. Ratio of sums through M rows.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH22.COR003",
+      "CH25.THM005",
+      "CH25.LEM007"
+    ],
+    "figures": [
+      "Figures/Original/CH25-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LandauWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_landau.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 032 · 14 December 2026 · CH25.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM008",
+    "title": "A block down the first column",
+    "hypotheses": "H≥2, cutoff 2H, translated inputs to the quadratic.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.PROP001",
+      "CH25.LEM007"
+    ],
+    "figures": [
+      "Figures/Original/CH25-15.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LandauWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_landau.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 032 · 14 December 2026 · CH25.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP007",
+    "title": "Where the missing roots go",
+    "hypotheses": "Quadratic n²+1. Prime-ordered factors and a series at 1+s with s positive.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH25.LEM008"
+    ],
+    "figures": [
+      "Figures/Original/CH25-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LandauWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_landau.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 032 · 14 December 2026 · CH25.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM009",
+    "title": "Testing for a fixed divisor",
+    "hypotheses": "Positive leading coefficient, degree d≥1, integral coefficients.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH25.LEM008",
+      "CH25.PROP007"
+    ],
+    "figures": [
+      "Figures/Original/CH25-17.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LandauWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_landau.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 032 · 14 December 2026 · CH25.LEM009",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP008",
+    "title": "The polynomial window and a first price",
+    "hypotheses": "Fixed admissible polynomial, eventual dyadic windows, capped root menus.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R40",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.PROP001",
+      "CH25.THM002",
+      "CH25.LEM009"
+    ],
+    "figures": [
+      "Figures/Original/CH25-18.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LandauWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_landau.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 032 · 14 December 2026 · CH25.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP009",
+    "title": "The number field input for higher degrees",
+    "hypotheses": "Irreducible case of (62), assuming the stated ring of integers and Dedekind zeta input.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH25.PROP007",
+      "CH25.PROP008"
+    ],
+    "figures": [
+      "Figures/Original/CH25-18.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LandauWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_landau.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 032 · 14 December 2026 · CH25.PROP009",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM010",
+    "title": "From a smoothed count to the actual cutoff",
+    "hypotheses": "Bounded root counts below q satisfying (64). Prime order.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH25.PROP007",
+      "CH25.PROP008",
+      "CH25.PROP009"
+    ],
+    "figures": [
+      "Figures/Original/CH25-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LandauWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_landau.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 032 · 14 December 2026 · CH25.LEM010",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM011",
+    "title": "Small divisors under the sieve weights",
+    "hypotheses": "Same menu and root law. Continuous tests supported up to one and vanishing there.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH25.LEM003",
+      "CH25.LEM010"
+    ],
+    "figures": [
+      "Figures/Original/CH25-19.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LandauWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_landau.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 032 · 14 December 2026 · CH25.LEM011",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM006",
+    "title": "The clipped loss and a stronger price",
+    "hypotheses": "Fixed bounded sizes with (64), complete prescribed menus through w≤z≤H^A.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R38",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH25.LEM002",
+      "CH25.LEM003",
+      "CH25.THM002",
+      "CH25.LEM010",
+      "CH25.LEM011"
+    ],
+    "figures": [
+      "Figures/Original/CH25-19.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LandauWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_landau.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 032 · 14 December 2026 · CH25.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP010",
+    "title": "A void that squares cannot reach",
+    "hypotheses": "All phases and all squares of phases at cutoff 43.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R40",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.LEM007",
+      "CH25.PROP007"
+    ],
+    "figures": [
+      "Figures/Original/CH25-20.svg",
+      "Figures/Original/CH25-21.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LandauWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_landau.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 032 · 14 December 2026 · CH25.PROP010",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM012",
+    "title": "Averaging the unequal chances at the late primes",
+    "hypotheses": "H=2m, w=H^δ, 0<δ<1/2, R at least a fixed positive fraction of HV₁(w).",
+    "status": "proved",
+    "sources": [
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH25.THM001",
+      "CH25.LEM007",
+      "CH25.PROP010"
+    ],
+    "figures": [
+      "Figures/Original/CH25-20.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LandauWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_landau.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 032 · 14 December 2026 · CH25.LEM012",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM007",
+    "title": "The price at a square start",
+    "hypotheses": "Shift the root, compare with the ordinary mean. t and δ as stated in (84).",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P08",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH25.LEM002",
+      "CH25.THM005",
+      "CH25.THM006",
+      "CH25.LEM012"
+    ],
+    "figures": [
+      "Figures/Original/CH25-21.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LandauWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_landau.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 032 · 14 December 2026 · CH25.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.COR003",
+    "title": "Two directions through the same arithmetic volume",
+    "hypotheses": "One Haar address, all integer shifts, arbitrary fixed fractional threshold above the accumulated ratio and below one.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH25.THM005",
+      "CH25.PROP006",
+      "CH25.LEM008",
+      "CH25.LEM010",
+      "CH25.THM006",
+      "CH25.THM007"
+    ],
+    "figures": [
+      "Figures/Original/CH25-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LandauWindows.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_landau.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 032 · 14 December 2026 · CH25.COR003",
+    "supersedes": null
   }
 ]

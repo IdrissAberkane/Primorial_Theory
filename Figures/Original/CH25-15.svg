@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-15-title pt25-15-desc">
+<title id="pt25-15-title">A run of ten inputs for n² + 1</title>
+<desc id="pt25-15-desc">Inputs 10, 14 and 16 give primes 101, 197 and 257. Among 2210 translated runs of length ten, the counts with zero, one, two or three survivors are 4, 246, 1176 and 784.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.15</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">A run of ten inputs for n² + 1</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For 10 ≤ n &lt; 20 the sieve through 20 leaves three primes. Each composite shows its least prime factor.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="174" font-size="17" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Input n</text>
+<text x="40" y="217" font-size="17" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Value</text>
+<text x="40" y="260" font-size="17" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">First hit</text>
+<rect x="132" y="149" width="78" height="128" rx="6" fill="#DBF0E9"/>
+<text x="171" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<text x="171" y="217" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">101</text>
+<text x="171" y="260" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">prime</text>
+<rect x="215" y="149" width="78" height="128" rx="6" fill="#E8EEEE"/>
+<text x="254" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">11</text>
+<text x="254" y="217" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">122</text>
+<text x="254" y="260" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="298" y="149" width="78" height="128" rx="6" fill="#E8EEEE"/>
+<text x="337" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">12</text>
+<text x="337" y="217" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">145</text>
+<text x="337" y="260" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="381" y="149" width="78" height="128" rx="6" fill="#E8EEEE"/>
+<text x="420" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">13</text>
+<text x="420" y="217" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">170</text>
+<text x="420" y="260" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="464" y="149" width="78" height="128" rx="6" fill="#DBF0E9"/>
+<text x="503" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">14</text>
+<text x="503" y="217" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">197</text>
+<text x="503" y="260" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">prime</text>
+<rect x="547" y="149" width="78" height="128" rx="6" fill="#E8EEEE"/>
+<text x="586" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">15</text>
+<text x="586" y="217" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">226</text>
+<text x="586" y="260" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="630" y="149" width="78" height="128" rx="6" fill="#DBF0E9"/>
+<text x="669" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">16</text>
+<text x="669" y="217" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">257</text>
+<text x="669" y="260" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">prime</text>
+<rect x="713" y="149" width="78" height="128" rx="6" fill="#E8EEEE"/>
+<text x="752" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">17</text>
+<text x="752" y="217" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">290</text>
+<text x="752" y="260" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="796" y="149" width="78" height="128" rx="6" fill="#E8EEEE"/>
+<text x="835" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">18</text>
+<text x="835" y="217" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">325</text>
+<text x="835" y="260" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="879" y="149" width="78" height="128" rx="6" fill="#E8EEEE"/>
+<text x="918" y="174" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">19</text>
+<text x="918" y="217" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">362</text>
+<text x="918" y="260" font-size="17" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="40" y="320" font-size="17" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">ALL TRANSLATIONS    /    active period 2 × 5 × 13 × 17 = 2,210</text>
+<text x="960" y="320" font-size="17" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">Mean count = 495/221</text>
+<text x="149" y="361" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0 survivors</text>
+<rect x="40" y="378" width="218" height="16" rx="3" fill="#E8EEEE"/>
+<rect x="40" y="378" width="0.7414965986394558" height="16" rx="0" fill="#215EA6"/>
+<text x="149" y="431" font-size="25" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="149" y="458" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">starts</text>
+<text x="383" y="361" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">1 survivor</text>
+<rect x="274" y="378" width="218" height="16" rx="3" fill="#E8EEEE"/>
+<rect x="274" y="378" width="45.60204081632653" height="16" rx="0" fill="#215EA6"/>
+<text x="383" y="431" font-size="25" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">246</text>
+<text x="383" y="458" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">starts</text>
+<text x="617" y="361" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">2 survivors</text>
+<rect x="508" y="378" width="218" height="16" rx="3" fill="#E8EEEE"/>
+<rect x="508" y="378" width="218.0" height="16" rx="0" fill="#215EA6"/>
+<text x="617" y="431" font-size="25" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1,176</text>
+<text x="617" y="458" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">starts</text>
+<text x="851" y="361" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">3 survivors</text>
+<rect x="742" y="378" width="218" height="16" rx="3" fill="#E8EEEE"/>
+<rect x="742" y="378" width="145.33333333333334" height="16" rx="0" fill="#006E66"/>
+<text x="851" y="431" font-size="25" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">784</text>
+<text x="851" y="458" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">starts</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Translation shifts the ten inputs together. The polynomial and the sieve depth stay fixed.</text>
+</g>
+</svg>
