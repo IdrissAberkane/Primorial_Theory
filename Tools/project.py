@@ -392,7 +392,8 @@ def main():
                        'Certificates/ch25_window.py','Tools/ch25_window.py',
                        'Certificates/ch25_pairs.py','Tools/ch25_pairs.py',
                        'Certificates/ch25_landau.py','Tools/ch25_landau.py',
-                       'Certificates/ch25_exponential.py','Tools/ch25_exponential.py')
+                       'Certificates/ch25_exponential.py','Tools/ch25_exponential.py',
+                       'Certificates/ch25_mirrors.py','Tools/ch25_mirrors.py')
         run_checks(runners,args.jobs)
 if __name__=='__main__':
     main()

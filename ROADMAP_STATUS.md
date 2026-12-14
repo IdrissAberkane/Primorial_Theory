@@ -10,11 +10,11 @@
 
 ## Book IX · Arithmetic volumes, counterexamples and truth
 
-[Session 033](Sessions/033.md) completes prompt 04. The [ordered edition](Ledger/edition.json) includes the first four instalments of Chapter 25. The next prompt writes instalment V.
+[Session 034](Sessions/034.md) completes prompt 05. The [ordered edition](Ledger/edition.json) includes the first five instalments of Chapter 25. The next prompt closes the chapter with instalment VI.
 
 | Chapter | Scope and stage |
 |---|---|
-| CH25 · Arithmetic volumes and the cost of a counterexample | [I · Twins](Chapters/CH25.md#translated-windows), [II · Goldbach, Sophie Germain and consecutive gaps](Chapters/CH25.md#paired-windows), [III · Landau and polynomial primes](Chapters/CH25.md#landau-windows) and [IV · Sierpiński, Proth, Pierpont and taboo order](Chapters/CH25.md#exponential-windows) are written. [V](Sessions/026.1.md) begins with Egyptian fractions, followed by [three cubes and the plan for VI](Sessions/026.md). |
+| CH25 · Arithmetic volumes and the cost of a counterexample | [I · Twins](Chapters/CH25.md#translated-windows), [II · Goldbach, Sophie Germain and consecutive gaps](Chapters/CH25.md#paired-windows), [III · Landau and polynomial primes](Chapters/CH25.md#landau-windows), [IV · Sierpiński, Proth, Pierpont and taboo order](Chapters/CH25.md#exponential-windows) and [V · Egyptian fractions and three signed cubes](Chapters/CH25.md#mirrors-cubes) are written. [VI](Sessions/026.md) covers Mersenne, Fibonacci, general strong divisibility and the closing price table. |
 | CH26 · Riemann, Robin and the layers of a primorial | [Preparation](Sessions/027.md) connects Robin’s criterion to superabundant records, finite base-prime digit trains and a Haar comparison. The strict inequality across the full range is open. |
 | CH27 · The Primorial Conjecture | [Preparation](Sessions/028.md) develops complementary entropy costs, two CRT readings of a predicate and quantified truth. The [conclusion on Primorial Logic](Sessions/028.1.md) develops filtration and stability under refinement. The intrinsic assignment of arithmetic volumes remains conjectural. |
 

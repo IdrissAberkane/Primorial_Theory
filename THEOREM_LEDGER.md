@@ -815,6 +815,24 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH25.PROP014](Chapters/CH25.md) | Why consecutiveness adds no power | proved | CH25.LEM002, CH25.PROP005, CH25.LEM017 | partial |
 | [CH25.COR004](Chapters/CH25.md) | The precise fixed-constellation conjecture | proved | CH25.PROP001, CH25.THM002, CH25.THM004, CH25.THM011, CH25.LEM017, CH25.PROP014 | partial |
 | [CH25.THM012](Chapters/CH25.md) | What order alone can determine | proved | CH25.LEM001, CH25.THM002, CH25.THM005, CH25.THM011, CH25.LEM017, CH25.COR004 | partial |
+| [CH25.LEM018](Chapters/CH25.md) | Reading the last two denominators in a mirror | proved | CH02.LEM003, CH25.LEM001 | partial |
+| [CH25.PROP015](Chapters/CH25.md) | Counting witnesses and counting solutions | proved | CH25.LEM018, CH10.LEM001 | partial |
+| [CH25.THM013](Chapters/CH25.md) | One bit is the exact threshold | proved | CH02.LEM003, CH10.LEM001, CH23.THM036, CH25.LEM018, CH25.PROP015 | partial |
+| [CH25.COR005](Chapters/CH25.md) | A finite decision for each input | proved | CH25.LEM018, CH25.THM013, CH10.LEM001 | partial |
+| [CH25.THM014](Chapters/CH25.md) | Which mirror bits can be added? | proved | CH02.LEM003, CH10.LEM001, CH23.COR019, CH23.THM045, CH25.THM013 | partial |
+| [CH25.LEM019](Chapters/CH25.md) | The first row restricts the prime input | proved | CH25.LEM018, CH25.COR005 | partial |
+| [CH25.PROP016](Chapters/CH25.md) | An explicit family of independent rows | proved | CH25.THM014, CH25.LEM019 | partial |
+| [CH25.LEM020](Chapters/CH25.md) | A weighted prime estimate with an explicit modulus error | proved | CH25.PROP007, CH25.LEM010 | partial |
+| [CH25.THM015](Chapters/CH25.md) | The sharp order of the number of independent signs | proved | CH25.THM014, CH25.LEM019, CH25.PROP016, CH25.LEM020 | partial |
+| [CH25.THM016](Chapters/CH25.md) | Taboos on the input prime | proved | CH22.LEM001, CH23.THM045, CH25.LEM018, CH25.LEM019, CH25.LEM020 | partial |
+| [CH25.LEM021](Chapters/CH25.md) | The obstruction modulo nine | proved | CH25.LEM001, CH25.LEM018 | partial |
+| [CH25.PROP017](Chapters/CH25.md) | One new prime for each height | proved | CH25.LEM001, CH25.PROP001, CH25.LEM021 | partial |
+| [CH25.LEM022](Chapters/CH25.md) | The size of a cubic surface | proved | CH25.THM001, CH25.PROP017 | partial |
+| [CH25.COR006](Chapters/CH25.md) | Exactly which targets pass every congruence test? | proved | CH25.LEM021, CH25.LEM022 | partial |
+| [CH25.LEM023](Chapters/CH25.md) | Two distinct translates meet in at most six times the prime | proved | CH25.LEM015, CH25.LEM022 | partial |
+| [CH25.THM017](Chapters/CH25.md) | The price of missing a shell of cubes | proved | CH25.LEM001, CH25.PROP001, CH25.THM001, CH25.PROP017, CH25.LEM022, CH25.LEM023 | partial |
+| [CH25.THM018](Chapters/CH25.md) | What changes with the resolution? | proved | CH25.LEM001, CH25.THM005, CH25.PROP017, CH25.THM017 | partial |
+| [CH25.THM019](Chapters/CH25.md) | An ordinary address can be rarer than a void | proved | CH25.THM005, CH25.PROP017, CH25.LEM022, CH25.THM017, CH25.THM018 | partial |
 
 ## Approved objectives
 
@@ -853,7 +871,7 @@ The [edition index](Ledger/edition.json) records the source of each brief. Sessi
 
 | Chapter | Preparation | Planned inputs | Registered claims |
 |---|---|---|---:|
-| [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 47 |
+| [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 65 |
 
 ## Conditional uses of the CCT rate
 

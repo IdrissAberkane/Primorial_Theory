@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-40-title pt25-40-desc">
+<title id="pt25-40-title">Three times the height</title>
+<desc id="pt25-40-desc">At B equal to 4, 8, 16 and 32 these six permutations give 12, 24, 48 and 96 solutions. At B equal to 16 there are twelve additional solutions. The four additive Haar means are below one.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.40</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Three times the height</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For N = 1 use all legal classes modulo 9. At B ≥ 4 each integer t in (B/2, B] gives six orders of (1, t, −t).</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="67" y="169" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<text x="189" y="169" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Sites</text>
+<text x="345" y="169" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Haar mean</text>
+<text x="499" y="169" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">3B</text>
+<text x="620" y="169" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Actual</text>
+<text x="67" y="223" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="221" y="223" font-size="19" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">132</text>
+<text x="398" y="223" font-size="19" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">0.513619</text>
+<text x="499" y="223" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">12</text>
+<text x="620" y="223" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="692" y="204" width="268" height="24" rx="3" fill="#E8EEEE"/>
+<rect x="692" y="204" width="33.5" height="24" rx="3" fill="#006E66"/>
+<text x="67" y="292" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<text x="221" y="292" font-size="19" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">936</text>
+<text x="398" y="292" font-size="19" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">0.457260</text>
+<text x="499" y="292" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">24</text>
+<text x="620" y="292" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">24</text>
+<rect x="692" y="273" width="268" height="24" rx="3" fill="#E8EEEE"/>
+<rect x="692" y="273" width="67.0" height="24" rx="3" fill="#006E66"/>
+<text x="67" y="361" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">16</text>
+<text x="221" y="361" font-size="19" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">6,888</text>
+<text x="398" y="361" font-size="19" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">0.419872</text>
+<text x="499" y="361" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">48</text>
+<text x="620" y="361" font-size="20" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">60</text>
+<rect x="692" y="342" width="268" height="24" rx="3" fill="#E8EEEE"/>
+<rect x="692" y="342" width="134.0" height="24" rx="3" fill="#006E66"/>
+<rect x="826.0" y="342" width="33.5" height="24" rx="3" fill="#A74024"/>
+<text x="67" y="430" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">32</text>
+<text x="221" y="430" font-size="19" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">53,064</text>
+<text x="398" y="430" font-size="19" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">0.404775</text>
+<text x="499" y="430" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">96</text>
+<text x="620" y="430" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">96</text>
+<rect x="692" y="411" width="268" height="24" rx="3" fill="#E8EEEE"/>
+<rect x="692" y="411" width="268.0" height="24" rx="3" fill="#006E66"/>
+<rect x="693" y="155" width="16" height="16" rx="3" fill="#006E66"/>
+<text x="718" y="169" font-size="16" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Six orders</text>
+<rect x="831" y="155" width="16" height="16" rx="3" fill="#A74024"/>
+<text x="856" y="169" font-size="16" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Extra hits</text>
+<text x="500" y="476" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">At B = 16 the 48 guaranteed solutions are joined by 12 others.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The mean uses one additive shift modulo the selected prime, with the residues modulo 9 held fixed.</text>
+</g>
+</svg>

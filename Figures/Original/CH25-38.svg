@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-38-title pt25-38-desc">
+<title id="pt25-38-title">How many points can two translates share?</title>
+<desc id="pt25-38-desc">There are 135 surface points. The numbers of displacements with 3, 6, 7, 9, 12, 15 or 27 shared points are 54, 432, 810, 486, 378, 18 and 18. The maximum is 27.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.38</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How many points can two translates share?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For q = 13 and N = 3 compare the surface with each of its 2,196 nonzero translations.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="111" y="170" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Points shared</text>
+<text x="410" y="170" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Number of translations</text>
+<text x="111" y="213" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="205" y="196" width="325" height="22" rx="4" fill="#E8EEEE"/>
+<rect x="205" y="196" width="21.666666666666668" height="22" rx="3" fill="#215EA6"/>
+<text x="590" y="213" font-size="18" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">54</text>
+<text x="111" y="254" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="205" y="237" width="325" height="22" rx="4" fill="#E8EEEE"/>
+<rect x="205" y="237" width="173.33333333333334" height="22" rx="3" fill="#215EA6"/>
+<text x="590" y="254" font-size="18" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">432</text>
+<text x="111" y="295" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="205" y="278" width="325" height="22" rx="4" fill="#E8EEEE"/>
+<rect x="205" y="278" width="325.0" height="22" rx="3" fill="#006E66"/>
+<text x="590" y="295" font-size="18" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">810</text>
+<text x="111" y="336" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="205" y="319" width="325" height="22" rx="4" fill="#E8EEEE"/>
+<rect x="205" y="319" width="195.0" height="22" rx="3" fill="#215EA6"/>
+<text x="590" y="336" font-size="18" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">486</text>
+<text x="111" y="377" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="205" y="360" width="325" height="22" rx="4" fill="#E8EEEE"/>
+<rect x="205" y="360" width="151.66666666666666" height="22" rx="3" fill="#215EA6"/>
+<text x="590" y="377" font-size="18" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">378</text>
+<text x="111" y="418" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="205" y="401" width="325" height="22" rx="4" fill="#E8EEEE"/>
+<rect x="205" y="401" width="7.222222222222222" height="22" rx="3" fill="#215EA6"/>
+<text x="590" y="418" font-size="18" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">18</text>
+<text x="111" y="459" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">27</text>
+<rect x="205" y="442" width="325" height="22" rx="4" fill="#E8EEEE"/>
+<rect x="205" y="442" width="7.222222222222222" height="22" rx="3" fill="#215EA6"/>
+<text x="590" y="459" font-size="18" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">18</text>
+<line x1="623" y1="157" x2="623" y2="472" stroke="#CCD9DB" stroke-width="1"/>
+<text x="797" y="187" font-size="15" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">LARGEST OVERLAP</text>
+<text x="797" y="235" font-size="26" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">27 points</text>
+<text x="797" y="271" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">One shift is (0, 0, 2).</text>
+<line x1="658" y1="308" x2="940" y2="308" stroke="#CCD9DB" stroke-width="1"/>
+<text x="797" y="350" font-size="15" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">TOTAL OVERLAP</text>
+<text x="797" y="400" font-size="24" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">135 × 134</text>
+<text x="797" y="442" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">18,090 ordered pairs</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The unshifted surface has 135 points. Every ordered pair of distinct points gives one nonzero translation.</text>
+</g>
+</svg>

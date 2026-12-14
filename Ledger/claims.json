@@ -23659,5 +23659,508 @@
     ],
     "review": "PROOF_AUDIT.md · Session 033 · 14 December 2026 · CH25.THM012",
     "supersedes": null
+  },
+  {
+    "id": "CH25.LEM018",
+    "title": "Reading the last two denominators in a mirror",
+    "hypotheses": "a=4 or 5, n≥2, positive denominators with repetitions. Reduced row A/B.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.05",
+      "GEN.P05",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH02.LEM003",
+      "CH25.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH25-31.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.LEM018",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP015",
+    "title": "Counting witnesses and counting solutions",
+    "hypotheses": "Fixed reduced row and ordered completions, without a smallest-denominator constraint on the returned pair.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH25.LEM018",
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH25-31.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.PROP015",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM013",
+    "title": "One bit is the exact threshold",
+    "hypotheses": "Uniform counting of divisors, sign orbit average, divergence in bits.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.05",
+      "ARC.S10.02",
+      "GEN.P05"
+    ],
+    "uses": [
+      "CH02.LEM003",
+      "CH10.LEM001",
+      "CH23.THM036",
+      "CH25.LEM018",
+      "CH25.PROP015"
+    ],
+    "figures": [
+      "Figures/Original/CH25-32.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.THM013",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.COR005",
+    "title": "A finite decision for each input",
+    "hypotheses": "Each input is tested over all possible first rows. Distinguish the sign average from uniform units.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH25.LEM018",
+      "CH25.THM013",
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH25-32.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM014",
+    "title": "Which mirror bits can be added?",
+    "hypotheses": "Selected row moduli above two, one common multiplier and any joint law on divisor residues.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.05",
+      "ARC.S10.02",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH02.LEM003",
+      "CH10.LEM001",
+      "CH23.COR019",
+      "CH23.THM045",
+      "CH25.THM013"
+    ],
+    "figures": [
+      "Figures/Original/CH25-33.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.THM014",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM019",
+    "title": "The first row restricts the prime input",
+    "hypotheses": "Hypothetical least failing denominator for a=4 or 5.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH25.LEM018",
+      "CH25.COR005"
+    ],
+    "figures": [
+      "Figures/Original/CH25-31.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.LEM019",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP016",
+    "title": "An explicit family of independent rows",
+    "hypotheses": "Prime p>a, p≡1 modulo a, m≥5 with m times the initial lcm less than p.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "ARC.S03.05"
+    ],
+    "uses": [
+      "CH25.THM014",
+      "CH25.LEM019"
+    ],
+    "figures": [
+      "Figures/Original/CH25-33.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.PROP016",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM020",
+    "title": "A weighted prime estimate with an explicit modulus error",
+    "hypotheses": "Unit class r modulo b≥3, x≥2. Ordinary Chebyshev bound for prime powers.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH25.PROP007",
+      "CH25.LEM010"
+    ],
+    "figures": [
+      "Figures/Original/CH25-34.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.LEM020",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM015",
+    "title": "The sharp order of the number of independent signs",
+    "hypotheses": "Prime p>a in class one modulo a. Maximum over subfamilies with one common sign multiplier.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH25.THM014",
+      "CH25.LEM019",
+      "CH25.PROP016",
+      "CH25.LEM020"
+    ],
+    "figures": [
+      "Figures/Original/CH25-33.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.THM015",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM016",
+    "title": "Taboos on the input prime",
+    "hypotheses": "Input prime p>a in class one modulo a. Tested primes below p on unit coordinates.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R40",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH22.LEM001",
+      "CH23.THM045",
+      "CH25.LEM018",
+      "CH25.LEM019",
+      "CH25.LEM020"
+    ],
+    "figures": [
+      "Figures/Original/CH25-34.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.THM016",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM021",
+    "title": "The obstruction modulo nine",
+    "hypotheses": "Signed integer triples, zero permitted.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.LEM018"
+    ],
+    "figures": [
+      "Figures/Original/CH25-35.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.LEM021",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP017",
+    "title": "One new prime for each height",
+    "hypotheses": "Fixed N and nonempty selection of legal classes. One fresh prime per dyadic height.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "GEN.P07",
+      "ISO.R39"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.PROP001",
+      "CH25.LEM021"
+    ],
+    "figures": [
+      "Figures/Original/CH25-36.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.PROP017",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM022",
+    "title": "The size of a cubic surface",
+    "hypotheses": "Prime other than three and any target, including zero modulo the prime.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH25.THM001",
+      "CH25.PROP017"
+    ],
+    "figures": [
+      "Figures/Original/CH25-37.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.LEM022",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.COR006",
+    "title": "Exactly which targets pass every congruence test?",
+    "hypotheses": "Solubility for every positive modulus.",
+    "status": "proved",
+    "sources": [
+      "GEN.P02",
+      "GEN.P05",
+      "ISO.R37"
+    ],
+    "uses": [
+      "CH25.LEM021",
+      "CH25.LEM022"
+    ],
+    "figures": [
+      "Figures/Original/CH25-35.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM023",
+    "title": "Two distinct translates meet in at most six times the prime",
+    "hypotheses": "Prime q>3, nonzero displacement and arbitrary target.",
+    "status": "proved",
+    "sources": [
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH25.LEM015",
+      "CH25.LEM022"
+    ],
+    "figures": [
+      "Figures/Original/CH25-38.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.LEM023",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM017",
+    "title": "The price of missing a shell of cubes",
+    "hypotheses": "Nonempty fixed selection of classes. Least prime above four times the cubed height. Late shells only.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P08",
+      "ISO.R40",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.PROP001",
+      "CH25.THM001",
+      "CH25.PROP017",
+      "CH25.LEM022",
+      "CH25.LEM023"
+    ],
+    "figures": [
+      "Figures/Original/CH25-39.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.THM017",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM018",
+    "title": "What changes with the resolution?",
+    "hypotheses": "Deterministic nondecreasing resolution factors at least one, independent CRT coordinates.",
+    "status": "proved",
+    "sources": [
+      "GEN.P02",
+      "GEN.P06",
+      "ISO.R37",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.THM005",
+      "CH25.PROP017",
+      "CH25.THM017"
+    ],
+    "figures": [
+      "Figures/Original/CH25-39.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.THM018",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM019",
+    "title": "An ordinary address can be rarer than a void",
+    "hypotheses": "All compatible classes, fixed integer translations divisible by nine. The excess example uses N=c³.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P10",
+      "ISO.R42",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH25.THM005",
+      "CH25.PROP017",
+      "CH25.LEM022",
+      "CH25.THM017",
+      "CH25.THM018"
+    ],
+    "figures": [
+      "Figures/Original/CH25-40.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MirrorsCubes.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.THM019",
+    "supersedes": null
   }
 ]

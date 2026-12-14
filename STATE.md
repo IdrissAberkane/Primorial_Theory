@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 034 · 14 December 2026 · [Chapter 25 V](Chapters/CH25.md#mirrors-cubes) · [Verification](Sessions/034.md) · Prompt 05 of 40 complete**
+
+Equations (136)–(186) give the one-bit mirror criterion for both three-unit-fraction problems, the independent sign count, and a separate bound for input taboos. For three signed cubes, the admissible targets pass every congruence test. With the prescribed prime per dyadic height, missing every late shell through $T$ costs order $\log T$ bits. A different resolution can change that cost. For cube targets the actual integer origin realizes a larger order $(\log T)^2$ cost by preserving whole lines of solutions. The universal representation problems are open. The project has 825 records.
+
+**Next means prompt 06 of the [grand roadmap](GRAND_ROADMAP.md), Chapter 25 VI.** Continue [the chapter](Chapters/CH25.md) after (186), using [026](Sessions/026.md) and [Chapter 23 N](Chapters/CH23.md#mersenne-transform). Separate the Mersenne and Fibonacci index, trial, cofactor and target volumes. Check the exact trial floors, two Fibonacci signs, distinct witnesses and joint price under one shift. Test general strong divisibility claims against $U_n=n,n^2$. Close Chapter 25 with the table of costs that can genuinely accumulate, including V’s observer dependence. Next IDs by kind are LEM024, PROP018, THM020 and COR007. Use session 035.
+
 **Session 033 · 14 December 2026 · [Chapter 25 IV](Chapters/CH25.md#exponential-windows) · [Verification](Sessions/033.md) · Prompt 04 of 40 complete**
 
 Equations (91)–(135) cover the prime Sierpiński progression, full Proth rows, the Pierpont exponent lattice and the author’s order-$k$ generalization. For a common additive shift the Pierpont shell ratio has a nonconstant limit almost surely. Its value at the physical origin is open. The Legendre ratio $(e^\gamma/2)^k$ holds for the full-dimensional aggregate. For a fixed admissible pattern its attainment is equivalent to the corresponding Hardy–Littlewood asymptotic, even with consecutiveness imposed. The project has 807 records.

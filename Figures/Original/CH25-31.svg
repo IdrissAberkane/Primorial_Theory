@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-31-title pt25-31-desc">
+<title id="pt25-31-title">One step changes the divisor pairs for 4/73</title>
+<desc id="pt25-31-desc">At x equal to 19 all four divisors fall in class 1 modulo 3 and class 2 is empty. At 20 every unit class modulo 7 contains two divisors. Divisors 2 and 5 give 292 and 730.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.31</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One step changes the divisor pairs for 4/73</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Subtract 1/x. Group the divisors of the reduced denominator by residue modulo the new numerator.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="381" y1="158" x2="381" y2="472" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="175" font-size="22" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">x = 19</text>
+<text x="351" y="175" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">Remainder   3/1387</text>
+<text x="412" y="175" font-size="22" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">x = 20</text>
+<text x="960" y="175" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">Remainder   7/1460</text>
+<text x="195" y="220" font-size="15" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">PAIR MODULO 3</text>
+<text x="686" y="220" font-size="15" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">THREE PAIRS MODULO 7</text>
+<rect x="40" y="239" width="311" height="54" rx="5" fill="#FCE5D5"/>
+<circle cx="71" cy="266" r="17" fill="#A74024"/>
+<text x="71" y="272" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="214" y="272" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1, 19, 73, 1387</text>
+<rect x="40" y="311" width="311" height="54" rx="5" fill="#E8EEEE"/>
+<circle cx="71" cy="338" r="17" fill="#516779"/>
+<text x="71" y="344" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="214" y="344" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">No divisor</text>
+<rect x="412" y="237" width="548" height="44" rx="6" fill="#E8EEEE"/>
+<text x="520" y="265" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1, 365</text>
+<text x="852" y="265" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">20, 146</text>
+<line x1="646" y1="259" x2="726" y2="259" stroke="#516779" stroke-width="2"/>
+<circle cx="646" cy="259" r="16" fill="#516779"/>
+<text x="646" y="265" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<circle cx="726" cy="259" r="16" fill="#516779"/>
+<text x="726" y="265" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="412" y="290" width="548" height="44" rx="6" fill="#DBF0E9"/>
+<text x="520" y="318" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2, 730</text>
+<text x="852" y="318" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5, 292</text>
+<line x1="646" y1="312" x2="726" y2="312" stroke="#006E66" stroke-width="2"/>
+<circle cx="646" cy="312" r="16" fill="#006E66"/>
+<text x="646" y="318" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<circle cx="726" cy="312" r="16" fill="#006E66"/>
+<text x="726" y="318" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="412" y="343" width="548" height="44" rx="6" fill="#E8EEEE"/>
+<text x="520" y="371" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">10, 73</text>
+<text x="852" y="371" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">4, 1460</text>
+<line x1="646" y1="365" x2="726" y2="365" stroke="#516779" stroke-width="2"/>
+<circle cx="646" cy="365" r="16" fill="#516779"/>
+<text x="646" y="371" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<circle cx="726" cy="365" r="16" fill="#516779"/>
+<text x="726" y="371" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="195" y="432" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">No opposite divisors</text>
+<text x="195" y="465" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Orientation cost    1 bit</text>
+<text x="686" y="432" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2 + 5 = 7</text>
+<text x="686" y="465" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">4/73 = 1/20 + 1/292 + 1/730</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Each circle names a residue. At x = 20 the divisors 2 and 5 occupy opposite classes.</text>
+</g>
+</svg>

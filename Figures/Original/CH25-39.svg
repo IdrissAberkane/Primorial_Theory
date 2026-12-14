@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-39-title pt25-39-desc">
+<title id="pt25-39-title">One prime at each height</title>
+<desc id="pt25-39-desc">On a base-two logarithmic scale the allowed bands have width one and their left endpoints are three units apart. The selected primes run from 5 through 8388617.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.39</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One prime at each height</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For B = 1, 2, 4, … choose the first prime above 4B³. Each dot lies inside its own band from 4B³ to 8B³.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="66" y="166" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<text x="223" y="166" font-size="16" fill="#516779" font-weight="700" text-anchor="end" letter-spacing="0">Prime</text>
+<text x="561" y="166" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Selected prime on a base-two log scale</text>
+<text x="956" y="166" font-size="16" fill="#516779" font-weight="700" text-anchor="end" letter-spacing="0">Sites</text>
+<text x="66" y="207" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="223" y="207" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">5</text>
+<text x="956" y="207" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">1</text>
+<line x1="258.0" y1="201" x2="822.0" y2="201" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="305.0" y="191" width="23.5" height="20" rx="3" fill="#DBF0E9"/>
+<line x1="305.0" y1="191" x2="305.0" y2="211" stroke="#006E66" stroke-width="1.4"/>
+<line x1="328.5" y1="191" x2="328.5" y2="211" stroke="#006E66" stroke-width="1.4"/>
+<circle cx="312.565310229853" cy="201" r="5.3" fill="#215EA6"/>
+<text x="66" y="241" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="223" y="241" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">37</text>
+<text x="956" y="241" font-size="17" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">0</text>
+<line x1="258.0" y1="235" x2="822.0" y2="235" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="375.5" y="225" width="23.5" height="20" rx="3" fill="#DBF0E9"/>
+<line x1="375.5" y1="225" x2="375.5" y2="245" stroke="#006E66" stroke-width="1.4"/>
+<line x1="399.0" y1="225" x2="399.0" y2="245" stroke="#006E66" stroke-width="1.4"/>
+<circle cx="380.4221540922803" cy="235" r="5.3" fill="#215EA6"/>
+<text x="66" y="275" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<text x="223" y="275" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">257</text>
+<text x="956" y="275" font-size="17" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">0</text>
+<line x1="258.0" y1="269" x2="822.0" y2="269" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="446.0" y="259" width="23.5" height="20" rx="3" fill="#DBF0E9"/>
+<line x1="446.0" y1="259" x2="446.0" y2="279" stroke="#006E66" stroke-width="1.4"/>
+<line x1="469.5" y1="259" x2="469.5" y2="279" stroke="#006E66" stroke-width="1.4"/>
+<circle cx="446.13217690605615" cy="269" r="5.3" fill="#215EA6"/>
+<text x="66" y="309" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">8</text>
+<text x="223" y="309" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">2,053</text>
+<text x="956" y="309" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">7</text>
+<line x1="258.0" y1="303" x2="822.0" y2="303" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="516.5" y="293" width="23.5" height="20" rx="3" fill="#DBF0E9"/>
+<line x1="516.5" y1="293" x2="516.5" y2="313" stroke="#006E66" stroke-width="1.4"/>
+<line x1="540.0" y1="293" x2="540.0" y2="313" stroke="#006E66" stroke-width="1.4"/>
+<circle cx="516.5826709345522" cy="303" r="5.3" fill="#215EA6"/>
+<text x="66" y="343" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">16</text>
+<text x="223" y="343" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">16,411</text>
+<text x="956" y="343" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">19</text>
+<line x1="258.0" y1="337" x2="822.0" y2="337" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="587.0" y="327" width="23.5" height="20" rx="3" fill="#DBF0E9"/>
+<line x1="587.0" y1="327" x2="587.0" y2="347" stroke="#006E66" stroke-width="1.4"/>
+<line x1="610.5" y1="327" x2="610.5" y2="347" stroke="#006E66" stroke-width="1.4"/>
+<circle cx="587.0558249861422" cy="337" r="5.3" fill="#215EA6"/>
+<text x="66" y="377" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">32</text>
+<text x="223" y="377" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">131,101</text>
+<text x="956" y="377" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">316</text>
+<line x1="258.0" y1="371" x2="822.0" y2="371" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="657.5" y="361" width="23.5" height="20" rx="3" fill="#DBF0E9"/>
+<line x1="657.5" y1="361" x2="657.5" y2="381" stroke="#006E66" stroke-width="1.4"/>
+<line x1="681.0" y1="361" x2="681.0" y2="381" stroke="#006E66" stroke-width="1.4"/>
+<circle cx="657.5075003655935" cy="371" r="5.3" fill="#215EA6"/>
+<text x="66" y="411" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">64</text>
+<text x="223" y="411" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">1,048,583</text>
+<text x="956" y="411" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">3,032</text>
+<line x1="258.0" y1="405" x2="822.0" y2="405" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="728.0" y="395" width="23.5" height="20" rx="3" fill="#DBF0E9"/>
+<line x1="728.0" y1="395" x2="728.0" y2="415" stroke="#006E66" stroke-width="1.4"/>
+<line x1="751.5" y1="395" x2="751.5" y2="415" stroke="#006E66" stroke-width="1.4"/>
+<circle cx="728.0002263284132" cy="405" r="5.3" fill="#215EA6"/>
+<text x="66" y="445" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">128</text>
+<text x="223" y="445" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">8,388,617</text>
+<text x="956" y="445" font-size="17" fill="#006E66" font-weight="600" text-anchor="end" letter-spacing="0">21,014</text>
+<line x1="258.0" y1="439" x2="822.0" y2="439" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="798.5" y="429" width="23.5" height="20" rx="3" fill="#DBF0E9"/>
+<line x1="798.5" y1="429" x2="798.5" y2="449" stroke="#006E66" stroke-width="1.4"/>
+<line x1="822.0" y1="429" x2="822.0" y2="449" stroke="#006E66" stroke-width="1.4"/>
+<circle cx="798.5000363743111" cy="439" r="5.3" fill="#215EA6"/>
+<text x="258.0" y="477" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="328.5" y="477" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="399.0" y="477" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="469.5" y="477" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">9</text>
+<text x="540.0" y="477" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">12</text>
+<text x="610.5" y="477" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">15</text>
+<text x="681.0" y="477" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">18</text>
+<text x="751.5" y="477" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">21</text>
+<text x="822.0" y="477" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">24</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Sites count triples in the shell with coordinates 1 modulo 9. Distinct primes give independent Haar coordinates.</text>
+</g>
+</svg>

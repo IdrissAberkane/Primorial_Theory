@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-36-title pt25-36-desc">
+<title id="pt25-36-title">Seven sites in one residue class at height eight</title>
+<desc id="pt25-36-desc">The two slices show all eight possible triples with each coordinate minus eight or one. Only the triple with all three entries equal to one has cube sum 3. It lies below this shell.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.36</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Seven sites in one residue class at height eight</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Take N = 3 and 4 &lt; max(|x|, |y|, |z|) ≤ 8. Each coordinate is 1 modulo 9, so it is −8 or 1.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="40" y="151" width="445" height="38" rx="4" fill="#DBF0E9"/>
+<text x="262" y="177" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">z = −8</text>
+<text x="189" y="219" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">x = −8</text>
+<text x="88" y="280" font-size="15" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">y = −8</text>
+<rect x="98" y="235" width="182" height="80" rx="6" fill="#E8EEEE"/>
+<text x="189" y="274" font-size="24" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">−1536</text>
+<text x="189" y="299" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">in shell</text>
+<text x="88" y="375" font-size="15" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">y = 1</text>
+<rect x="98" y="330" width="182" height="80" rx="6" fill="#E8EEEE"/>
+<text x="189" y="369" font-size="24" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">−1023</text>
+<text x="189" y="394" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">in shell</text>
+<text x="382" y="219" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">x = 1</text>
+<rect x="291" y="235" width="182" height="80" rx="6" fill="#E8EEEE"/>
+<text x="382" y="274" font-size="24" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">−1023</text>
+<text x="382" y="299" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">in shell</text>
+<rect x="291" y="330" width="182" height="80" rx="6" fill="#E8EEEE"/>
+<text x="382" y="369" font-size="24" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">−510</text>
+<text x="382" y="394" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">in shell</text>
+<rect x="515" y="151" width="445" height="38" rx="4" fill="#E1ECFB"/>
+<text x="737" y="177" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">z = 1</text>
+<text x="664" y="219" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">x = −8</text>
+<text x="563" y="280" font-size="15" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">y = −8</text>
+<rect x="573" y="235" width="182" height="80" rx="6" fill="#E8EEEE"/>
+<text x="664" y="274" font-size="24" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">−1023</text>
+<text x="664" y="299" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">in shell</text>
+<text x="563" y="375" font-size="15" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">y = 1</text>
+<rect x="573" y="330" width="182" height="80" rx="6" fill="#E8EEEE"/>
+<text x="664" y="369" font-size="24" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">−510</text>
+<text x="664" y="394" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">in shell</text>
+<text x="857" y="219" font-size="16" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">x = 1</text>
+<rect x="766" y="235" width="182" height="80" rx="6" fill="#E8EEEE"/>
+<text x="857" y="274" font-size="24" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">−510</text>
+<text x="857" y="299" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">in shell</text>
+<rect x="766" y="330" width="182" height="80" rx="6" fill="#FCE5D5"/>
+<text x="857" y="369" font-size="24" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="857" y="394" font-size="16" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">height 1</text>
+<text x="500" y="459" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Each cell gives x³ + y³ + z³. All eight sums are 3 modulo 9.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Across all 27 admissible residue triples for N = 3 the shell contains 189 sites.</text>
+</g>
+</svg>
