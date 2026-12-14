@@ -595,3 +595,13 @@ In the signed-cube experiment $B=2^j$ is the outer shell radius, $N$ the fixed t
 In [Chapter 25 VI](../Chapters/CH25.md#prime-witnesses), $N_p$ is the selected family at prime index $p$, $R_p$ its integer square root, and $H_p$ the number of original trial positions. The list $\mathcal Q_p$ retains prime trials with or without the additional filters (195). Its coefficient $d$ in (196) is the class count divided by $\varphi(b)$ for modulus $bp$. With a common shift $t$, $Z_p$ counts hits, $\lambda_p$ is their mean and $a_p$ the probability of at least one hit. The physical address is $t=0$.
 
 For a finite set of rows $\mathcal B$, $E_{\mathcal B}$ requires one distinct hit prime per row. Write $C_X,L_X$ for the number of hit rows and maximum matching size in $X<p\le2X$, and $C(T),L(T)$ for the corresponding totals through $T$ from index 7. The determinant $D_{p,r}=rN_p-pN_r$ constrains equal requests. In (229)–(233), $V_n$ denotes a constructed sequence with prime-power labels $b_j$ indexed by divisors of $n$.
+
+## Chapter 26 · Riemann, Robin and the layers of a primorial
+
+In [Section I](../Chapters/CH26.md#robin-threshold) all logarithms are natural. Write $\gamma$ for Euler’s constant, $R(n)=\sigma(n)/n$ for the abundancy ratio and $F(n)=\log R(n)-\log\log\log n$ for the score at $n>e$. With $P=p\#$ and $n=Pm$, write $\theta(p)=\log P$ and $L=\log m$.
+
+In [Section II](../Chapters/CH26.md#primorial-layers), $q^a\parallel n$ means $a_q=v_q(n)=a$. The local sum $R_q(a)=\sum_{j=0}^{a}q^{-j}$ is the base-$q$ train with $a$ ones after the radix point. The $j$th digit gains $g(q,j)=\log(R_q(j)/R_q(j-1))$. For a nonincreasing exponent profile, $p_j$ is the largest prime of exponent at least $j$. Repeated layer endpoints are allowed.
+
+In [Section III](../Chapters/CH26.md#projective-haar), $X_n$ is the product of the projective spaces $\mathbb P^{a_q}(\mathbb F_q)$ over $q\mid n$. Its invariant probability is $\mathsf H_n$. The first nonzero coordinate has index $J_q$ starting at zero. The divisor label is $D=\prod_{q\mid n}q^{J_q}$, the chart is $C_n=\{D=1\}$ and its conditional law is $\mu_n$. For $m\mid n$ the domain of the projection to $X_m$ is $E_{m,n}=\{D\mid m\}$, where the bar denotes divisibility.
+
+The separate CRT experiment at $x=\log n$ has success probability $W(n)=\prod_{q\le x}(1-q^{-a_q-1})$. Absent primes contribute with $a_q=0$. In (48)–(51), $L_y=\operatorname{lcm}(1,\ldots,y)$ and $K_y=L_y\,2^{\lfloor y^c\rfloor}$ for fixed $c>1$.

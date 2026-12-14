@@ -24661,5 +24661,472 @@
     ],
     "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.COR008",
     "supersedes": null
+  },
+  {
+    "id": "CH26.LEM001",
+    "title": "Three logarithms and two size variables",
+    "hypotheses": "Positive integer input, score for n greater than e, Robin domain n greater than 5040. PNT for the scale estimate.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ARC.S03.02"
+    ],
+    "uses": [
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH26-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM002",
+    "title": "The two largest ratios below 10080",
+    "hypotheses": "Positive integers strictly below 10080, with a separate value at 10080.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.01",
+      "GEN.P03"
+    ],
+    "uses": [
+      "CH26.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH26-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM001",
+    "title": "The first failure would set a record",
+    "hypotheses": "Robin equivalence accepted as a classical theorem, strict superabundance and strictly increasing threshold.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ARC.S03.02"
+    ],
+    "uses": [
+      "CH26.LEM001",
+      "CH26.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH26-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM003",
+    "title": "The gain from the next digit",
+    "hypotheses": "Prime q, finite exponent a, next digit j positive.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S05.01",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH26.LEM001",
+      "CH26.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH26-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.PROP001",
+    "title": "What one exchange forces",
+    "hypotheses": "Square-free candidates of given support size or bounded size. Records unrestricted.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH26.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH26-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM002",
+    "title": "The unique primorial layers and a finite search",
+    "hypotheses": "Positive integers with nonincreasing exponents, including the empty product at one.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.01",
+      "ARC.S03.03",
+      "GEN.P03"
+    ],
+    "uses": [
+      "CH26.PROP001",
+      "CH26.LEM003",
+      "CH26.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH26-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.PROP002",
+    "title": "Breaking seven at the budget 210",
+    "hypotheses": "Integer budget 210. Greedy rule considers all affordable next digits, ranked by gain per log cost.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH26.LEM003",
+      "CH26.PROP001",
+      "CH26.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH26-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.COR001",
+    "title": "When can the layers be collected into factorials?",
+    "hypotheses": "Remainders supported on 2, 3 and 5. First failure among records with the initial primorial removed.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.01",
+      "GEN.P03"
+    ],
+    "uses": [
+      "CH26.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH26-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM004",
+    "title": "The first nonzero coordinate",
+    "hypotheses": "Finite projective space over a prime field, including dimension zero.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S09.01",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH26.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH26-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM003",
+    "title": "An exact divisor law on a product of projective spaces",
+    "hypotheses": "Positive integer n, product invariant probability and first nonzero coordinate labels.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "GEN.P06",
+      "ARC.S03.02",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH26.LEM003",
+      "CH26.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH26-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.PROP003",
+    "title": "One integer period produces the entire invariant law",
+    "hypotheses": "Uniform address modulo n times its radical conditioned to avoid all local zero vectors.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "GEN.P05",
+      "GEN.P06",
+      "ARC.S05.06"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH26.LEM004",
+      "CH26.THM003"
+    ],
+    "figures": [
+      "Figures/Original/CH26-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.PROP004",
+    "title": "The same volume counts planar lattices",
+    "hypotheses": "Index n sublattices in the integer plane with fixed coordinate axes.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S03.02",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH26.THM003",
+      "CH01.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH26-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM004",
+    "title": "What survives when we erase digits?",
+    "hypotheses": "Positive m dividing n. Projection requires the retained vector to be nonzero even on dropped primes.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "GEN.P05",
+      "ARC.S05.06",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.THM001",
+      "CH26.LEM003",
+      "CH26.THM003",
+      "CH26.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH26-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.COR002",
+    "title": "Charging a shared layer only once",
+    "hypotheses": "Two divisors of one ambient integer with the same projective reference.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.07",
+      "ARC.S09.03",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH26.THM004",
+      "CH26.LEM003",
+      "CH23.THM019",
+      "CH25.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH26-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM005",
+    "title": "Robin as the negentropy of an arithmetic volume",
+    "hypotheses": "Relative entropy in nats, uniform open chart and product invariant measure. Robin as a stated external equivalence.",
+    "status": "proved",
+    "sources": [
+      "GEN.P05",
+      "ARC.S10.02",
+      "ARC.S10.03",
+      "ARC.S05.07"
+    ],
+    "uses": [
+      "CH26.LEM001",
+      "CH26.THM001",
+      "CH26.THM003",
+      "CH26.THM004",
+      "CH25.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH26-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM006",
+    "title": "An exact test for approaching the upper limit",
+    "hypotheses": "All integer sequences tending to infinity. Prime cutoff equal to the logarithm of the integer. Mertens product theorem.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P07",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH26.LEM001",
+      "CH26.LEM003",
+      "CH26.PROP003",
+      "CH26.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH26-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.COR003",
+    "title": "Two families with arbitrarily long trains",
+    "hypotheses": "Integer cutoffs y tending to infinity, fixed c greater than one. PNT and Mertens product theorem.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH26.LEM003",
+      "CH26.THM005",
+      "CH26.THM006"
+    ],
+    "figures": [
+      "Figures/Original/CH26-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinLayers.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_layers.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 036 · 14 December 2026 · CH26.COR003",
+    "supersedes": null
   }
 ]

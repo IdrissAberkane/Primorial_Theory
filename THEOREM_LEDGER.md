@@ -850,6 +850,23 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH25.THM024](Chapters/CH25.md) | A single address across all heights | proved | CH25.THM020, CH25.LEM027, CH25.LEM028, CH25.THM023 | partial |
 | [CH25.THM025](Chapters/CH25.md) | Arbitrary prime patterns at Mersenne growth | proved | CH21.PROP007, CH23.PROP015, CH25.PROP021, CH25.THM020, CH25.COR007, CH25.THM024 | partial |
 | [CH25.COR008](Chapters/CH25.md) | One failure, many failures and the price of a tail | proved | CH25.LEM001, CH25.THM002, CH25.COR001, CH25.COR002, CH25.PROP004, CH25.THM004, CH25.THM006, CH25.THM007, CH25.THM008, CH25.PROP014, CH25.COR004, CH25.THM021, CH25.COR007 | partial |
+| [CH26.LEM001](Chapters/CH26.md) | Three logarithms and two size variables | proved | CH01.LEM001 | partial |
+| [CH26.LEM002](Chapters/CH26.md) | The two largest ratios below 10080 | proved | CH26.LEM001 | partial |
+| [CH26.THM001](Chapters/CH26.md) | The first failure would set a record | proved | CH26.LEM001, CH26.LEM002 | partial |
+| [CH26.LEM003](Chapters/CH26.md) | The gain from the next digit | proved | CH26.LEM001, CH26.LEM002 | partial |
+| [CH26.PROP001](Chapters/CH26.md) | What one exchange forces | proved | CH26.LEM003 | partial |
+| [CH26.THM002](Chapters/CH26.md) | The unique primorial layers and a finite search | proved | CH26.PROP001, CH26.LEM003, CH26.LEM001 | partial |
+| [CH26.PROP002](Chapters/CH26.md) | Breaking seven at the budget 210 | proved | CH26.LEM003, CH26.PROP001, CH26.THM002 | partial |
+| [CH26.COR001](Chapters/CH26.md) | When can the layers be collected into factorials? | proved | CH26.THM002 | partial |
+| [CH26.LEM004](Chapters/CH26.md) | The first nonzero coordinate | proved | CH26.LEM003 | partial |
+| [CH26.THM003](Chapters/CH26.md) | An exact divisor law on a product of projective spaces | proved | CH01.LEM001, CH26.LEM003, CH26.LEM004 | partial |
+| [CH26.PROP003](Chapters/CH26.md) | One integer period produces the entire invariant law | proved | CH01.LEM001, CH26.LEM004, CH26.THM003 | partial |
+| [CH26.PROP004](Chapters/CH26.md) | The same volume counts planar lattices | proved | CH26.THM003, CH01.LEM001 | partial |
+| [CH26.THM004](Chapters/CH26.md) | What survives when we erase digits? | proved | CH01.LEM001, CH01.THM001, CH26.LEM003, CH26.THM003, CH26.PROP003 | partial |
+| [CH26.COR002](Chapters/CH26.md) | Charging a shared layer only once | proved | CH26.THM004, CH26.LEM003, CH23.THM019, CH25.LEM001 | partial |
+| [CH26.THM005](Chapters/CH26.md) | Robin as the negentropy of an arithmetic volume | proved | CH26.LEM001, CH26.THM001, CH26.THM003, CH26.THM004, CH25.LEM001 | partial |
+| [CH26.THM006](Chapters/CH26.md) | An exact test for approaching the upper limit | proved | CH26.LEM001, CH26.LEM003, CH26.PROP003, CH26.THM005 | partial |
+| [CH26.COR003](Chapters/CH26.md) | Two families with arbitrarily long trains | proved | CH26.LEM003, CH26.THM005, CH26.THM006 | partial |
 
 ## Approved objectives
 
@@ -889,6 +906,7 @@ The [edition index](Ledger/edition.json) records the source of each brief. Sessi
 | Chapter | Preparation | Planned inputs | Registered claims |
 |---|---|---|---:|
 | [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 82 |
+| [CH26](Chapters/CH26.md) | [027](Sessions/027.md) | CH01, CH20, CH22, CH23, CH25 | 17 |
 
 ## Conditional uses of the CCT rate
 

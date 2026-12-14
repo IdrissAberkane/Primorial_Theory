@@ -5,5 +5,12 @@
     "sessions": ["026", "026.1"],
     "brief": "For each conjecture, identify the candidate volume, the Haar reference, the deviation a failure would force and the information cost of that event. State when the costs can accumulate.",
     "planned_inputs": ["CH02", "CH10", "CH20", "CH22", "CH23", "CH24"]
+  },
+  {
+    "id": "CH26",
+    "title": "Riemann, Robin and the layers of a primorial",
+    "sessions": ["027"],
+    "brief": "Start with Robin’s criterion for $n>5040$. Express each Euler factor of $\\sigma(n)/n$ as a finite train of ones in its prime base. Organize superabundant records into nested primorial layers and compare the gain from each extra digit with its cost in $\\log n$.\n\nSpecify the arithmetic volume and its Haar measure. Recover the exact divisor sum, then compare the error in the prime product with the loss from truncating the digit trains and the change in the size threshold. The prime number theorem gives $\\log(p\\#)\\sim p$. The Riemann hypothesis requires the strict sign of the full comparison at every required input.",
+    "planned_inputs": ["CH01", "CH20", "CH22", "CH23", "CH25"]
   }
 ]

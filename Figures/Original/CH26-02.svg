@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-2-title pt26-2-desc">
+<title id="pt26-2-title">The first 5,039 integers after 5,040</title>
+<desc id="pt26-2-desc">The largest ratio from 5041 through 10079 is 80/21 at 7560. This is less than the lowest threshold, approximately 3.816919. The next record is 39/10 at 10080.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.2</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The first 5,039 integers after 5,040</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each dot gives the largest divisor ratio in its interval. The dashed line is Robin’s threshold at 5,041.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="165" font-size="17" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="0">Interval</text>
+<text x="207" y="165" font-size="17" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="0">Maximizer</text>
+<text x="948" y="165" font-size="17" fill="#516779" font-weight="700" text-anchor="end" letter-spacing="0">Max. R</text>
+<line x1="374.0" y1="178" x2="374.0" y2="431" stroke="#CCD9DB" stroke-width="1"/>
+<text x="374.0" y="165" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3.4</text>
+<line x1="470.0" y1="178" x2="470.0" y2="431" stroke="#CCD9DB" stroke-width="1"/>
+<text x="470.0" y="165" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3.5</text>
+<line x1="566.0" y1="178" x2="566.0" y2="431" stroke="#CCD9DB" stroke-width="1"/>
+<text x="566.0" y="165" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3.6</text>
+<line x1="662.0" y1="178" x2="662.0" y2="431" stroke="#CCD9DB" stroke-width="1"/>
+<text x="662.0" y="165" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3.7</text>
+<line x1="774.242" y1="178" x2="774.242" y2="431" stroke="#A74024" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="774.242" y="165" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">3.816919</text>
+<text x="40" y="200" font-size="17" fill="#102D47" font-weight="550" text-anchor="start" letter-spacing="0">5,041 – 5,759</text>
+<text x="248" y="200" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">5,460</text>
+<line x1="374.0" y1="194" x2="418.308" y2="194" stroke="#215EA6" stroke-width="3"/>
+<circle cx="418.308" cy="194" r="7" fill="#215EA6"/>
+<text x="948" y="200" font-size="18" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">3.446154</text>
+<text x="40" y="237" font-size="17" fill="#102D47" font-weight="550" text-anchor="start" letter-spacing="0">5,760 – 6,479</text>
+<text x="248" y="237" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">6,300</text>
+<line x1="374.0" y1="231" x2="548.933" y2="231" stroke="#215EA6" stroke-width="3"/>
+<circle cx="548.933" cy="231" r="7" fill="#215EA6"/>
+<text x="948" y="237" font-size="18" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">3.582222</text>
+<text x="40" y="274" font-size="17" fill="#102D47" font-weight="550" text-anchor="start" letter-spacing="0">6,480 – 7,199</text>
+<text x="248" y="274" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">6,720</text>
+<line x1="374.0" y1="268" x2="593.429" y2="268" stroke="#215EA6" stroke-width="3"/>
+<circle cx="593.429" cy="268" r="7" fill="#215EA6"/>
+<text x="948" y="274" font-size="18" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">3.628571</text>
+<text x="40" y="311" font-size="17" fill="#102D47" font-weight="550" text-anchor="start" letter-spacing="0">7,200 – 7,919</text>
+<text x="248" y="311" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">7,560</text>
+<line x1="374.0" y1="305" x2="767.143" y2="305" stroke="#006E66" stroke-width="3"/>
+<circle cx="767.143" cy="305" r="7" fill="#006E66"/>
+<text x="948" y="311" font-size="18" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">3.809524</text>
+<text x="40" y="348" font-size="17" fill="#102D47" font-weight="550" text-anchor="start" letter-spacing="0">7,920 – 8,639</text>
+<text x="248" y="348" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">7,920</text>
+<line x1="374.0" y1="342" x2="627.091" y2="342" stroke="#215EA6" stroke-width="3"/>
+<circle cx="627.091" cy="342" r="7" fill="#215EA6"/>
+<text x="948" y="348" font-size="18" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">3.663636</text>
+<text x="40" y="385" font-size="17" fill="#102D47" font-weight="550" text-anchor="start" letter-spacing="0">8,640 – 9,359</text>
+<text x="248" y="385" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">9,240</text>
+<line x1="374.0" y1="379" x2="700.649" y2="379" stroke="#215EA6" stroke-width="3"/>
+<circle cx="700.649" cy="379" r="7" fill="#215EA6"/>
+<text x="948" y="385" font-size="18" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">3.740260</text>
+<text x="40" y="422" font-size="17" fill="#102D47" font-weight="550" text-anchor="start" letter-spacing="0">9,360 – 10,079</text>
+<text x="248" y="422" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">9,360</text>
+<line x1="374.0" y1="416" x2="582.0" y2="416" stroke="#215EA6" stroke-width="3"/>
+<circle cx="582.0" cy="416" r="7" fill="#215EA6"/>
+<text x="948" y="422" font-size="18" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">3.616667</text>
+<text x="500" y="472" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">R(5,040) = 403/105           R(7,560) = 80/21           R(10,080) = 39/10</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Every intervening ratio is below the first threshold. The threshold increases throughout this range.</text>
+</g>
+</svg>

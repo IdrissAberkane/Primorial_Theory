@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-3-title pt26-3-desc">
+<title id="pt26-3-title">One more digit buys a smaller gain</title>
+<desc id="pt26-3-desc">Each bar shows the increase of log R when a digit one is added in its base. The gains decrease to the right in every row, and downwards in every column. Grey bars are unbought digits.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.3</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One more digit buys a smaller gain</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For n = 180, the three trains end after two, two and one fractional digits. All logarithms are natural.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="66" y="166" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Base</text>
+<text x="177" y="166" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Train</text>
+<text x="282" y="166" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Factor</text>
+<text x="459" y="166" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Gain at digit 1</text>
+<text x="657" y="166" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Gain at digit 2</text>
+<text x="855" y="166" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Gain at digit 3</text>
+<text x="66" y="227" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="120" y="197" width="114" height="48" rx="6" fill="#DBF0E9"/>
+<text x="177" y="228" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1.11</text>
+<text x="282" y="228" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">7/4</text>
+<text x="459" y="217" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0.4055</text>
+<rect x="375" y="231" width="168" height="13" rx="2" fill="#E8EEEE"/>
+<rect x="375" y="231" width="162.186" height="13" rx="2" fill="#006E66"/>
+<text x="657" y="217" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0.1542</text>
+<rect x="573" y="231" width="168" height="13" rx="2" fill="#E8EEEE"/>
+<rect x="573" y="231" width="61.66" height="13" rx="2" fill="#006E66"/>
+<text x="855" y="217" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0.0690</text>
+<rect x="771" y="231" width="168" height="13" rx="2" fill="#E8EEEE"/>
+<rect x="771" y="231" width="27.597" height="13" rx="2" fill="#516779"/>
+<text x="66" y="309" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="120" y="279" width="114" height="48" rx="6" fill="#E1ECFB"/>
+<text x="177" y="310" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1.11</text>
+<text x="282" y="310" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">13/9</text>
+<text x="459" y="299" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0.2877</text>
+<rect x="375" y="313" width="168" height="13" rx="2" fill="#E8EEEE"/>
+<rect x="375" y="313" width="115.073" height="13" rx="2" fill="#215EA6"/>
+<text x="657" y="299" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0.0800</text>
+<rect x="573" y="313" width="168" height="13" rx="2" fill="#E8EEEE"/>
+<rect x="573" y="313" width="32.017" height="13" rx="2" fill="#215EA6"/>
+<text x="855" y="299" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0.0253</text>
+<rect x="771" y="313" width="168" height="13" rx="2" fill="#E8EEEE"/>
+<rect x="771" y="313" width="10.127" height="13" rx="2" fill="#516779"/>
+<text x="66" y="391" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="120" y="361" width="114" height="48" rx="6" fill="#EEE8F9"/>
+<text x="177" y="392" font-size="22" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">1.1</text>
+<text x="282" y="392" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">6/5</text>
+<text x="459" y="381" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">0.1823</text>
+<rect x="375" y="395" width="168" height="13" rx="2" fill="#E8EEEE"/>
+<rect x="375" y="395" width="72.929" height="13" rx="2" fill="#6B4E9B"/>
+<text x="657" y="381" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0.0328</text>
+<rect x="573" y="395" width="168" height="13" rx="2" fill="#E8EEEE"/>
+<rect x="573" y="395" width="13.116" height="13" rx="2" fill="#516779"/>
+<text x="855" y="381" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0.0064</text>
+<rect x="771" y="395" width="168" height="13" rx="2" fill="#E8EEEE"/>
+<rect x="771" y="395" width="2.572" height="13" rx="2" fill="#516779"/>
+<line x1="40" y1="438" x2="960" y2="438" stroke="#CCD9DB" stroke-width="1"/>
+<text x="42" y="475" font-size="20" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">R(180) = (7/4) × (13/9) × (6/5) = 91/30</text>
+<rect x="541" y="460" width="28" height="12" rx="2" fill="#516779"/>
+<text x="582" y="473" font-size="18" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Grey bars show possible later digits.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Bars share a single scale. Each new digit in base q adds log q to the logarithm of the integer.</text>
+</g>
+</svg>

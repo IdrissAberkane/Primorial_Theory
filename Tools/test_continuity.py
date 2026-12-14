@@ -55,13 +55,14 @@ def test(where):
     chapter.write_bytes(text_before.replace(b'Approved scope',b'Altered scope',1))
     check('check','approved brief changed')
     chapter.write_bytes(text_before)
-    live=root/edition[24]['path']
-    original=live.read_bytes()
-    live.write_bytes(original.replace(b'## Scope',b'## Altered scope',1))
-    check('check','continuation brief changed')
-    live.write_bytes(original.replace(b'```lean\n',b'```lean\n-- Unregistered test excerpt\n',1))
-    check('check','excerpt differs from assigned Lean source')
-    live.write_bytes(original)
+    for row in edition[24:]:
+        live=root/row['path']
+        original=live.read_bytes()
+        live.write_bytes(original.replace(b'## Scope',b'## Altered scope',1))
+        check('check','continuation brief changed')
+        live.write_bytes(original.replace(b'```lean\n',b'```lean\n-- Unregistered test excerpt\n',1))
+        check('check','excerpt differs from assigned Lean source')
+        live.write_bytes(original)
     p=root/'Sources/ACV_VX_Hurwitz_Histogram_Exact_Form.html'
     p.chmod(0o644)
     p.write_bytes(p.read_bytes()+b' ')

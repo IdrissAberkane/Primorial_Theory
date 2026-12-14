@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-10-title pt26-10-desc">
+<title id="pt26-10-title">How much room does the open chart have?</title>
+<desc id="pt26-10-desc">At 5040 the gap is negative. At 10080, 15120 and 55440 the gaps in probability units are approximately +0.003636, +0.006064 and +0.004000.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.10</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How much room does the open chart have?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">A positive gap means the chart fraction exceeds the required lower bound. The endpoint 5,040 is excluded.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="17" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Integer</text>
+<circle cx="254" cy="161" r="7" fill="#006E66"/>
+<text x="272" y="167" font-size="17" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Chart mass</text>
+<rect x="460" y="154" width="14" height="14" rx="1" fill="#102D47"/>
+<text x="485" y="167" font-size="17" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Robin threshold</text>
+<text x="957" y="166" font-size="17" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">Signed gap</text>
+<line x1="219.4" y1="184" x2="219.4" y2="443" stroke="#CCD9DB" stroke-width="1"/>
+<text x="219.4" y="472" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0.235</text>
+<line x1="318.4" y1="184" x2="318.4" y2="443" stroke="#CCD9DB" stroke-width="1"/>
+<text x="318.4" y="472" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0.240</text>
+<line x1="417.4" y1="184" x2="417.4" y2="443" stroke="#CCD9DB" stroke-width="1"/>
+<text x="417.4" y="472" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0.245</text>
+<line x1="516.4" y1="184" x2="516.4" y2="443" stroke="#CCD9DB" stroke-width="1"/>
+<text x="516.4" y="472" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0.250</text>
+<line x1="615.4" y1="184" x2="615.4" y2="443" stroke="#CCD9DB" stroke-width="1"/>
+<text x="615.4" y="472" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0.255</text>
+<line x1="714.4" y1="184" x2="714.4" y2="443" stroke="#CCD9DB" stroke-width="1"/>
+<text x="714.4" y="472" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0.260</text>
+<line x1="813.4" y1="184" x2="813.4" y2="443" stroke="#CCD9DB" stroke-width="1"/>
+<text x="813.4" y="472" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0.265</text>
+<text x="40" y="221" font-size="20" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">5,040</text>
+<text x="40" y="242" font-size="15" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">Excluded</text>
+<line x1="725.209" y1="214" x2="753.887" y2="214" stroke="#A74024" stroke-width="4"/>
+<circle cx="725.209" cy="214" r="8" fill="#A74024"/>
+<rect x="746.887" y="207" width="14" height="14" rx="1" fill="#102D47"/>
+<text x="957" y="221" font-size="20" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">−0.001448</text>
+<text x="40" y="288" font-size="20" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">10,080</text>
+<line x1="643.323" y1="281" x2="571.325" y2="281" stroke="#006E66" stroke-width="4"/>
+<circle cx="643.323" cy="281" r="8" fill="#006E66"/>
+<rect x="564.325" y="274" width="14" height="14" rx="1" fill="#102D47"/>
+<text x="957" y="288" font-size="20" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">+0.003636</text>
+<text x="40" y="355" font-size="20" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">15,120</text>
+<line x1="596.239" y1="348" x2="476.178" y2="348" stroke="#006E66" stroke-width="4"/>
+<circle cx="596.239" cy="348" r="8" fill="#006E66"/>
+<rect x="469.178" y="341" width="14" height="14" rx="1" fill="#102D47"/>
+<text x="957" y="355" font-size="20" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">+0.006064</text>
+<text x="40" y="422" font-size="20" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">55,440</text>
+<line x1="295.308" y1="415" x2="216.118" y2="415" stroke="#006E66" stroke-width="4"/>
+<circle cx="295.308" cy="415" r="8" fill="#006E66"/>
+<rect x="209.118" y="408" width="14" height="14" rx="1" fill="#102D47"/>
+<text x="957" y="422" font-size="20" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">+0.004000</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The chart fraction is n/σ(n). Compare it with the reciprocal of the threshold for σ(n)/n.</text>
+</g>
+</svg>

@@ -397,5 +397,22 @@
       "CH23",
       "CH24"
     ]
+  },
+  {
+    "id": "CH26",
+    "book": "IX",
+    "book_name": "Arithmetic volumes, counterexamples and truth",
+    "title": "Riemann, Robin and the layers of a primorial",
+    "path": "Chapters/CH26.md",
+    "origins": [
+      "Sessions/027.md"
+    ],
+    "planned_inputs": [
+      "CH01",
+      "CH20",
+      "CH22",
+      "CH23",
+      "CH25"
+    ]
   }
 ]

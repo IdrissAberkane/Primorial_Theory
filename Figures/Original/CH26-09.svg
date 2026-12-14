@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-9-title pt26-9-desc">
+<title id="pt26-9-title">What survives when the last digit is erased?</title>
+<desc id="pt26-9-desc">Of 60 points above 24, the 56 with a nonzero binary prefix project two to one onto the 28 points above 12. All 24 chart points project. The four remaining points have no parent.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.9</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">What survives when the last digit is erased?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Passing from 12 to 24 adds one binary coordinate. Each old point has two lifts.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="178.0" y="177" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">Above 12</text>
+<rect x="54" y="211" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="54" y="247" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="54" y="283" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="54" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="90" y="211" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="90" y="247" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="90" y="283" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="90" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="126" y="211" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="126" y="247" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="126" y="283" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="126" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="162" y="211" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="162" y="247" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="162" y="283" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="162" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="198" y="211" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="198" y="247" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="198" y="283" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="198" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="234" y="211" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="234" y="247" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="234" y="283" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="234" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="270" y="211" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="270" y="247" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="270" y="283" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="270" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<text x="178.0" y="392" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">12/28 = 3/7</text>
+<text x="679.0" y="177" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">Above 24</text>
+<rect x="411" y="211" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="411" y="247" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="411" y="283" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="411" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="447" y="211" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="447" y="247" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="447" y="283" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="447" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="483" y="211" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="483" y="247" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="483" y="283" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="483" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="519" y="211" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="519" y="247" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="519" y="283" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="519" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="555" y="211" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="555" y="247" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="555" y="283" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="555" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="591" y="211" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="591" y="247" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="591" y="283" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="591" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="627" y="211" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="627" y="247" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="627" y="283" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="627" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="663" y="211" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="663" y="247" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="663" y="283" width="32" height="32" rx="3" fill="#006E66"/>
+<rect x="663" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="699" y="211" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="699" y="247" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="699" y="283" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="699" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="735" y="211" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="735" y="247" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="735" y="283" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="735" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="771" y="211" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="771" y="247" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="771" y="283" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="771" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="807" y="211" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="807" y="247" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="807" y="283" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="807" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="843" y="211" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="843" y="247" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="843" y="283" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="843" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="879" y="211" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="879" y="247" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="879" y="283" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="879" y="319" width="32" height="32" rx="3" fill="#E1ECFB"/>
+<rect x="915" y="211" width="32" height="32" rx="3" fill="#A74024"/>
+<rect x="915" y="247" width="32" height="32" rx="3" fill="#A74024"/>
+<rect x="915" y="283" width="32" height="32" rx="3" fill="#A74024"/>
+<rect x="915" y="319" width="32" height="32" rx="3" fill="#A74024"/>
+<text x="679.0" y="392" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">24/60 = 2/5</text>
+<line x1="326" y1="281" x2="388" y2="281" stroke="#102D47" stroke-width="2"/>
+<line x1="380" y1="276" x2="389" y2="281" stroke="#102D47" stroke-width="2"/>
+<line x1="380" y1="286" x2="389" y2="281" stroke="#102D47" stroke-width="2"/>
+<text x="357" y="263" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">× 2</text>
+<line x1="481" y1="205" x2="481" y2="357" stroke="#CCD9DB" stroke-width="1.5"/>
+<line x1="553" y1="205" x2="553" y2="357" stroke="#CCD9DB" stroke-width="1.5"/>
+<line x1="625" y1="205" x2="625" y2="357" stroke="#CCD9DB" stroke-width="1.5"/>
+<line x1="697" y1="205" x2="697" y2="357" stroke="#CCD9DB" stroke-width="1.5"/>
+<line x1="769" y1="205" x2="769" y2="357" stroke="#CCD9DB" stroke-width="1.5"/>
+<line x1="841" y1="205" x2="841" y2="357" stroke="#CCD9DB" stroke-width="1.5"/>
+<line x1="913" y1="205" x2="913" y2="357" stroke="#CCD9DB" stroke-width="1.5"/>
+<line x1="40" y1="418" x2="960" y2="418" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="77" y="442" width="25" height="25" rx="3" fill="#006E66"/>
+<text x="113" y="461" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Open chart</text>
+<rect x="347" y="442" width="25" height="25" rx="3" fill="#E1ECFB"/>
+<text x="383" y="461" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Other retained points</text>
+<rect x="709" y="442" width="25" height="25" rx="3" fill="#A74024"/>
+<text x="745" y="461" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">No parent</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The chart fraction changes by the factor (2/5) / (3/7) = 14/15. Exactly 56 of 60 points have a parent.</text>
+</g>
+</svg>

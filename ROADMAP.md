@@ -16,7 +16,7 @@ The first 24 chapters open with their approved briefs. CH01 also carries the exp
 | VI | [CH16](Chapters/CH16.md) · [CH17](Chapters/CH17.md) · [CH18](Chapters/CH18.md) · [CH19](Chapters/CH19.md) | Quantitative Haarness of arithmetic volumes |
 | VII | [CH20](Chapters/CH20.md) · [CH21](Chapters/CH21.md) · [CH22](Chapters/CH22.md) | The Legendre window and general short-window arithmetic |
 | VIII | [CH23](Chapters/CH23.md) · [CH24](Chapters/CH24.md) | Synthesis and the master theorem |
-| IX | [CH25](Chapters/CH25.md) | Arithmetic volumes, counterexamples and truth |
+| IX | [CH25](Chapters/CH25.md) · [CH26](Chapters/CH26.md) | Arithmetic volumes, counterexamples and truth |
 
 <a id="planned-continuation"></a>
 

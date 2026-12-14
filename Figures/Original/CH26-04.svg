@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-4-title pt26-4-desc">
+<title id="pt26-4-title">Three choices under a budget of 210</title>
+<desc id="pt26-4-desc">The square-free winner is 210. Replacing 7 by 2 times 3 gives the unrestricted winner 180. Greedy spending takes the path 1, 2, 6, 12, 60, 120 and leaves the smaller ratio 3.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.4</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Three choices under a budget of 210</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The greedy rule buys the affordable digit with greatest gain in log R per unit of log size.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="165" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">STRATEGY</text>
+<text x="481" y="165" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Choice of factors</text>
+<text x="811" y="165" font-size="17" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">Integer</text>
+<text x="955" y="165" font-size="17" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">Ratio R</text>
+<text x="40" y="223" font-size="20" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">Square-free</text>
+<rect x="232" y="189" width="247" height="54" rx="5" fill="#E8EEEE"/>
+<text x="355" y="224" font-size="22" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2 × 3 × 5</text>
+<text x="501" y="224" font-size="22" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">×</text>
+<rect x="524" y="189" width="168" height="54" rx="5" fill="#E1ECFB"/>
+<text x="608" y="224" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<text x="811" y="224" font-size="22" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">210</text>
+<text x="955" y="224" font-size="22" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">96/35</text>
+<line x1="40" y1="261" x2="960" y2="261" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="316" font-size="20" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">Exchange</text>
+<rect x="232" y="282" width="247" height="54" rx="5" fill="#E8EEEE"/>
+<text x="355" y="317" font-size="22" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2 × 3 × 5</text>
+<text x="501" y="317" font-size="22" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">×</text>
+<rect x="524" y="282" width="168" height="54" rx="5" fill="#DBF0E9"/>
+<text x="608" y="317" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">(2 × 3)</text>
+<text x="811" y="317" font-size="22" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">180</text>
+<text x="955" y="317" font-size="22" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">91/30</text>
+<line x1="40" y1="354" x2="960" y2="354" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="409" font-size="20" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">Greedy</text>
+<text x="237" y="409" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="262" y1="402" x2="294" y2="402" stroke="#A74024" stroke-width="2"/>
+<line x1="286" y1="397" x2="295" y2="402" stroke="#A74024" stroke-width="2"/>
+<line x1="286" y1="407" x2="295" y2="402" stroke="#A74024" stroke-width="2"/>
+<text x="322" y="409" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="347" y1="402" x2="379" y2="402" stroke="#A74024" stroke-width="2"/>
+<line x1="371" y1="397" x2="380" y2="402" stroke="#A74024" stroke-width="2"/>
+<line x1="371" y1="407" x2="380" y2="402" stroke="#A74024" stroke-width="2"/>
+<text x="407" y="409" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">6</text>
+<line x1="432" y1="402" x2="464" y2="402" stroke="#A74024" stroke-width="2"/>
+<line x1="456" y1="397" x2="465" y2="402" stroke="#A74024" stroke-width="2"/>
+<line x1="456" y1="407" x2="465" y2="402" stroke="#A74024" stroke-width="2"/>
+<text x="492" y="409" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">12</text>
+<line x1="517" y1="402" x2="549" y2="402" stroke="#A74024" stroke-width="2"/>
+<line x1="541" y1="397" x2="550" y2="402" stroke="#A74024" stroke-width="2"/>
+<line x1="541" y1="407" x2="550" y2="402" stroke="#A74024" stroke-width="2"/>
+<text x="577" y="409" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">60</text>
+<line x1="602" y1="402" x2="634" y2="402" stroke="#A74024" stroke-width="2"/>
+<line x1="626" y1="397" x2="635" y2="402" stroke="#A74024" stroke-width="2"/>
+<line x1="626" y1="407" x2="635" y2="402" stroke="#A74024" stroke-width="2"/>
+<text x="662" y="409" font-size="19" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">120</text>
+<text x="811" y="410" font-size="22" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">120</text>
+<text x="955" y="410" font-size="22" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">3</text>
+<line x1="40" y1="447" x2="960" y2="447" stroke="#CCD9DB" stroke-width="1"/>
+<text x="500" y="479" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">From 60 the greedy step buys 2. Buying 3 instead gives 180 and a larger final ratio.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Replacing 7 by 6 multiplies the integer by 6/7 and the ratio by 637/576.</text>
+</g>
+</svg>

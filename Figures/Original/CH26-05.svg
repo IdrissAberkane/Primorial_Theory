@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-5-title pt26-5-desc">
+<title id="pt26-5-title">Two records, each with four primorial layers</title>
+<desc id="pt26-5-desc">The layers of 55440 are the primorials ending at 11, 3, 2 and 2. For 10810800 the endpoints are 13, 5, 3 and 2. The residual products 24 and 360 behave differently as products of factorials.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.5</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Two records, each with four primorial layers</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Read each horizontal row as a product of the primes it contains. The bottom row is the first layer.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="500" y1="153" x2="500" y2="480" stroke="#CCD9DB" stroke-width="1"/>
+<text x="259" y="176" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">n = 55,440</text>
+<rect x="48" y="361" width="49" height="44" rx="4" fill="#DBF0E9"/>
+<text x="72.5" y="390" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="102" y="361" width="49" height="44" rx="4" fill="#DBF0E9"/>
+<text x="126.5" y="390" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="156" y="361" width="49" height="44" rx="4" fill="#DBF0E9"/>
+<text x="180.5" y="390" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="210" y="361" width="49" height="44" rx="4" fill="#DBF0E9"/>
+<text x="234.5" y="390" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="264" y="361" width="49" height="44" rx="4" fill="#DBF0E9"/>
+<text x="288.5" y="390" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<line x1="322" y1="383" x2="401" y2="383" stroke="#CCD9DB" stroke-width="1"/>
+<text x="464" y="389" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">11#</text>
+<rect x="48" y="309" width="49" height="44" rx="4" fill="#E1ECFB"/>
+<text x="72.5" y="338" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="102" y="309" width="49" height="44" rx="4" fill="#E1ECFB"/>
+<text x="126.5" y="338" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="160" y1="331" x2="401" y2="331" stroke="#CCD9DB" stroke-width="1"/>
+<text x="464" y="337" font-size="19" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">3#</text>
+<rect x="48" y="257" width="49" height="44" rx="4" fill="#EEE8F9"/>
+<text x="72.5" y="286" font-size="21" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="106" y1="279" x2="401" y2="279" stroke="#CCD9DB" stroke-width="1"/>
+<text x="464" y="285" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">2#</text>
+<rect x="48" y="205" width="49" height="44" rx="4" fill="#FCE5D5"/>
+<text x="72.5" y="234" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="106" y1="227" x2="401" y2="227" stroke="#CCD9DB" stroke-width="1"/>
+<text x="464" y="233" font-size="19" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">2#</text>
+<line x1="48" y1="422" x2="466" y2="422" stroke="#CCD9DB" stroke-width="1"/>
+<text x="257" y="458" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">55,440 / 11# = 24 = 4!</text>
+<text x="734" y="176" font-size="23" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">n = 10,810,800</text>
+<rect x="523" y="361" width="49" height="44" rx="4" fill="#DBF0E9"/>
+<text x="547.5" y="390" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="577" y="361" width="49" height="44" rx="4" fill="#DBF0E9"/>
+<text x="601.5" y="390" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="631" y="361" width="49" height="44" rx="4" fill="#DBF0E9"/>
+<text x="655.5" y="390" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="685" y="361" width="49" height="44" rx="4" fill="#DBF0E9"/>
+<text x="709.5" y="390" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="739" y="361" width="49" height="44" rx="4" fill="#DBF0E9"/>
+<text x="763.5" y="390" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="793" y="361" width="49" height="44" rx="4" fill="#DBF0E9"/>
+<text x="817.5" y="390" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<line x1="851" y1="383" x2="876" y2="383" stroke="#CCD9DB" stroke-width="1"/>
+<text x="939" y="389" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">13#</text>
+<rect x="523" y="309" width="49" height="44" rx="4" fill="#E1ECFB"/>
+<text x="547.5" y="338" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="577" y="309" width="49" height="44" rx="4" fill="#E1ECFB"/>
+<text x="601.5" y="338" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="631" y="309" width="49" height="44" rx="4" fill="#E1ECFB"/>
+<text x="655.5" y="338" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="689" y1="331" x2="876" y2="331" stroke="#CCD9DB" stroke-width="1"/>
+<text x="939" y="337" font-size="19" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">5#</text>
+<rect x="523" y="257" width="49" height="44" rx="4" fill="#EEE8F9"/>
+<text x="547.5" y="286" font-size="21" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="577" y="257" width="49" height="44" rx="4" fill="#EEE8F9"/>
+<text x="601.5" y="286" font-size="21" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="635" y1="279" x2="876" y2="279" stroke="#CCD9DB" stroke-width="1"/>
+<text x="939" y="285" font-size="19" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">3#</text>
+<rect x="523" y="205" width="49" height="44" rx="4" fill="#FCE5D5"/>
+<text x="547.5" y="234" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="581" y1="227" x2="876" y2="227" stroke="#CCD9DB" stroke-width="1"/>
+<text x="939" y="233" font-size="19" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">2#</text>
+<line x1="523" y1="422" x2="941" y2="422" stroke="#CCD9DB" stroke-width="1"/>
+<text x="732" y="458" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">10,810,800 / 13# = 360 = 3 × 5!</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">A factorial supplying 5 must reach 5! and 6! already exceeds 360. The remaining 3 cannot be supplied.</text>
+</g>
+</svg>

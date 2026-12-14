@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 036 · 14 December 2026 · [Chapter 26 I–III](Chapters/CH26.md#robin-threshold) · [Verification](Sessions/036.md) · Prompt 07 of 40 complete**
+
+Equations (1)–(51) reduce Robin’s criterion to strict records from 10080, give the unique nested primorial form and identify the chart share $n/\sigma(n)$ in a product of projective spaces. The score approaches $\gamma$ exactly when every fixed prime’s exponent tends to infinity and the missing primes through $\log n$ have vanishing total reciprocal weight. Convergence leaves the strict sign open. The project has 859 records. Chapter 26 has 17 proofs and 11 figures.
+
+**Next means prompt 08 of the [grand roadmap](GRAND_ROADMAP.md), Chapter 26 IV–V.** Continue [the chapter](Chapters/CH26.md) after (51), using [027](Sessions/027.md). Use (28) for $D$, (8) for the reduction to superabundant records, [CH22.LEM003 and THM003](Chapters/CH22.md) and [CH20.COR002](Chapters/CH20.md). Prove the fixed harmonic half-window identity, including endpoints, coverage and hypotheses. Give the coupling to the Dickman limit and distinguish convergence to $e^{-\gamma}/2$ from the strict sign required by Robin. Reserve finite optimization for prompt 09. Next IDs by kind are LEM005, PROP005, THM007 and COR004. Start at Figure 26.12. Use session 037.
+
 **Session 035 · 14 December 2026 · [Chapter 25 VI](Chapters/CH25.md#prime-witnesses) · [Verification](Sessions/035.md) · Prompt 06 of 40 complete**
 
 Chapter 25 closes with equations (187)–(235). Under one translation the distinct-witness price through $T$ from a fixed sufficiently late start is asymptotic to $T/\log 2$ bits. Both filtered lists have the same coefficient $d=1/2$. Almost every translation has $d\log T$ hit rows asymptotically. Strong divisibility permits any prime-index pattern even at Mersenne growth. The two infinitude questions stay open. The project has 842 records. Chapter 25 has 82 proofs and 50 figures.
