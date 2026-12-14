@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="376" viewBox="0 0 1000 376" role="img" aria-labelledby="title desc">
+<title id="title">Two readings on the 105 addresses modulo 3 times 5 times 7</title>
+<desc id="desc">The first zero residue occurs at 3, 5, 7 or later on 35, 14, 8 and 48 addresses. The first nonzero occurs there on 70, 28, 6 and 1 address respectively.</desc>
+<rect width="1000" height="376" rx="14" fill="#eff5f4"/>
+<g font-family="Helvetica, Arial, sans-serif" fill="#102d43" font-size="18">
+<text x="34" y="46" font-size="26" font-weight="bold">Two readings of the same 105 addresses</text>
+<g transform="translate(36,78)">
+<rect width="18" height="18" fill="#102d43"/><text x="30" y="16">Stop at 3</text>
+<rect x="202" width="18" height="18" fill="#00786e"/><text x="232" y="16">Stop at 5</text>
+<rect x="406" width="18" height="18" fill="#a23e1e"/><text x="436" y="16">Stop at 7</text>
+<rect x="610" width="18" height="18" fill="#c2d5d1"/><text x="640" y="16">Still reading</text>
+</g>
+<text x="35" y="171">First zero</text><text x="35" y="251">First nonzero</text>
+<g transform="translate(200,135)" text-anchor="middle" fill="#fff">
+<rect width="245" height="56" fill="#102d43"/><text x="122.5" y="35">35</text>
+<rect x="245" width="98" height="56" fill="#00786e"/><text x="294" y="35">14</text>
+<rect x="343" width="56" height="56" fill="#a23e1e"/><text x="371" y="35">8</text>
+<rect x="399" width="336" height="56" fill="#c2d5d1"/><text x="567" y="35" fill="#102d43">48</text>
+<rect y="80" width="490" height="56" fill="#102d43"/><text x="245" y="115">70</text>
+<rect x="490" y="80" width="196" height="56" fill="#00786e"/><text x="588" y="115">28</text>
+<rect x="686" y="80" width="42" height="56" fill="#a23e1e"/><text x="707" y="115">6</text>
+<rect x="728" y="80" width="7" height="56" fill="#c2d5d1"/><path d="M732 108 H753" fill="none" stroke="#102d43"/><text x="763" y="115" fill="#102d43">1</text>
+</g>
+<text x="35" y="332">The first reading leaves all 48 units unresolved. The second leaves only the residue zero.</text>
+</g></svg>

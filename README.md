@@ -82,7 +82,7 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. All 24 chapters have manuscript text.
 
-The [planned continuation](ROADMAP.md#planned-continuation) covers arithmetic volumes and the cost of a counterexample in Chapter 25, followed by Riemann, Robin and the layers of a primorial in Chapter 26.
+The [planned continuation](ROADMAP.md#planned-continuation) covers arithmetic volumes and the cost of a counterexample in Chapter 25, Riemann, Robin and the layers of a primorial in Chapter 26, and the [Primorial Conjecture](Sessions/028.md) in Chapter 27.
 
 | Book | Subject | Chapter files |
 |---|---|---|

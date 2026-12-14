@@ -19,9 +19,9 @@ Each chapter opens with its approved brief. CH01 also carries the expanded first
 
 <a id="planned-continuation"></a>
 
-## Planned continuation · Chapters 25 and 26
+## Planned continuation · Chapters 25–27
 
-The original eight books end with Chapter 24. Both chapters below are in preparation. The [status page](ROADMAP_STATUS.md) distinguishes the writing plan from the results already in the manuscript.
+The original eight books end with Chapter 24. All three chapters below are in preparation. The [status page](ROADMAP_STATUS.md) distinguishes the writing plan from the results already in the manuscript.
 
 ### CH25 · Arithmetic volumes and the cost of a counterexample
 
@@ -41,6 +41,12 @@ For each conjecture, identify the candidate volume, the Haar reference, the devi
 The [chapter plan](Sessions/027.md) starts with Robin’s criterion for $n>5040$. Express each Euler factor of $\sigma(n)/n$ as a finite train of ones in its prime base. Organize superabundant records into nested primorial layers and compare the gain from each extra digit with its cost in $\log n$.
 
 Specify the arithmetic volume and its Haar measure. Recover the exact divisor sum, then compare the error in the prime product with the loss from truncating the digit trains and the change in the size threshold. The prime number theorem gives $\log(p\#)\sim p$. The Riemann hypothesis requires the strict sign of the full comparison at every required input.
+
+### CH27 · The Primorial Conjecture
+
+The [preparation](Sessions/028.md) asks whether every logical question admits an arithmetic volume whose Haar measure gives the negentropy required by each answer. Begin with a pair of complementary costs. Derive a continuous degree of truth from counting and preserve the joint events needed by the logical connectives.
+
+Use two readings of the same prime coordinates to compare continuous range with exact recovery of the witness set. Recover first-order quantifiers by ordered limits and test which costs survive changes of presentation. Separate the countable construction from the conjecture that a question can determine its own arithmetic experiment.
 
 ## Complete approved text
 

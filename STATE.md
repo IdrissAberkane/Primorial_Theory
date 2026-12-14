@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Preparation 028 · 14 December 2026 · [The Primorial Conjecture](Sessions/028.md)**
+
+The [planned continuation](ROADMAP.md#planned-continuation) now ends with Chapter 27. It asks whether each logical question determines a natural arithmetic volume and a pair of negentropy costs. The two prime readings give distinct continuous and decoding properties. The test for ordinary truth uses the order of the quantifiers. This preparation gives no general decision procedure.
+
+The next “next” begins [Chapter 25, instalment I](Sessions/026.md), then its subsequent instalments with [the addendum](Sessions/026.1.md) in IV and V. [Chapter 26](Sessions/027.md) precedes Chapter 27. All 24 original briefs and 760 manuscript records are unchanged.
+
 **Preparation 027 · 14 December 2026 · [Riemann, Robin and the layers of a primorial](Sessions/027.md)**
 
 The [planned continuation](ROADMAP.md#planned-continuation) now contains Chapter 25 in six instalments and Chapter 26 in preparation. The next “next” begins [Chapter 25, instalment I](Sessions/026.md), the Haar experiment, the cost of an empty window and twins. Incorporate the [addendum](Sessions/026.1.md) in IV and V.
