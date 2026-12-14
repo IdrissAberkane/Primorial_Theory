@@ -719,6 +719,13 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH23.PROP011](Chapters/CH23.md) | The entropy of stirring and the information in the integer | proved | CH10.LEM001, CH23.LEM009, CH23.COR010, CH23.COR011 | partial |
 | [CH23.THM013](Chapters/CH23.md) | The optimal entropy range for the ordinary Legendre cut | proved | CH23.LEM011, CH23.PROP011, CH05.THM003, CH23.LEM010 | partial |
 | [CH23.THM014](Chapters/CH23.md) | Exactly when the hidden row conceals the most entropy loss | proved | CH23.LEM011, CH23.PROP011, CH23.THM013, CH23.THM011, CH23.COR010, CH23.PROP010 | partial |
+| [CH23.LEM012](Chapters/CH23.md) | A simultaneous bound on imbalances inside any history | proved | CH21.LEM004, CH23.LEM010 | partial |
+| [CH23.PROP012](Chapters/CH23.md) | Choosing a common next prime from all histories at once | proved | CH23.LEM012, CH23.PROP011, CH10.LEM001 | partial |
+| [CH23.THM015](Chapters/CH23.md) | Public prime clocks recover the leading entropy of an interval | proved | CH05.PROP001, CH10.LEM001, CH23.PROP012 | partial |
+| [CH23.COR013](Chapters/CH23.md) | Why the clocks must change scale | proved | CH23.THM015, CH23.PROP012, CH05.PROP003, CH10.LEM001 | partial |
+| [CH23.THM016](Chapters/CH23.md) | One announcement before the Legendre cutoff is known | proved | CH23.PROP012, CH23.THM015, CH10.LEM001 | partial |
+| [CH23.COR014](Chapters/CH23.md) | The price of knowing which question to ask next | proved | CH23.PROP010, CH23.PROP011, CH23.COR011, CH23.THM015, CH23.THM016 | partial |
+| [CH23.THM017](Chapters/CH23.md) | Learning almost all the bits while learning almost nothing about location | proved | CH23.THM016, CH23.COR014, CH23.PROP010, CH10.LEM001 | partial |
 
 ## Approved objectives
 
@@ -748,7 +755,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH20](Chapters/CH20.md) | Legendre window mixing theorem | CH16, CH17, CH18, CH19 | 32 |
 | [CH21](Chapters/CH21.md) | uniform short-window Primorial theorem | CH16, CH17, CH18, CH19, CH20 | 32 |
 | [CH22](Chapters/CH22.md) | collective spectral rigidity theorem | CH16, CH17, CH20, CH21 | 32 |
-| [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 48 |
+| [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 55 |
 | [CH24](Chapters/CH24.md) | applications, exact limits and classified inventory | CH03, CH07, CH09, CH15, CH19, CH20, CH21, CH22, CH23 | 34 |
 
 ## Conditional uses of the CCT rate

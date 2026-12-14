@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-29-title pt23-29-desc">
+<title id="pt23-29-title">The same five primes across 32 windows</title>
+<desc id="pt23-29-desc">For every integer from 31 through 62 the five-bit deficit is below 0.020 bits. This is a finite example.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.29</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The same five primes across 32 windows</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Choose once on 1 through 3,844 using eight equal or nearly equal tiles. Keep the list as p varies.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="43" y="154" width="85" height="43" rx="6" fill="#E1ECFB"/>
+<text x="85" y="182" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">29</text>
+<rect x="139" y="154" width="85" height="43" rx="6" fill="#E1ECFB"/>
+<text x="181" y="182" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">31</text>
+<rect x="235" y="154" width="85" height="43" rx="6" fill="#E1ECFB"/>
+<text x="277" y="182" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">19</text>
+<rect x="331" y="154" width="85" height="43" rx="6" fill="#E1ECFB"/>
+<text x="373" y="182" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">17</text>
+<rect x="427" y="154" width="85" height="43" rx="6" fill="#E1ECFB"/>
+<text x="469" y="182" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">23</text>
+<text x="953" y="181" font-size="19" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">One public order throughout</text>
+<text x="44" y="232" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0.65">DEFICIT IN BITS</text>
+<line x1="102" y1="443" x2="940" y2="443" stroke="#CCD9DB" stroke-width="1"/>
+<text x="89" y="448" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.000</text>
+<line x1="102" y1="398.0" x2="940" y2="398.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="89" y="403.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.005</text>
+<line x1="102" y1="353.0" x2="940" y2="353.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="89" y="358.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.010</text>
+<line x1="102" y1="308.0" x2="940" y2="308.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="89" y="313.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.015</text>
+<line x1="102" y1="263.0" x2="940" y2="263.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="89" y="268.0" font-size="14" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.020</text>
+<circle cx="106.0" cy="269.43635946581196" r="4.2" fill="#A74024"/>
+<text x="106.0" y="467" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">31</text>
+<line x1="106.0" y1="269.43635946581196" x2="132.8" y2="313.24560390154005" stroke="#006E66" stroke-width="2"/>
+<circle cx="132.8" cy="313.24560390154005" r="4.2" fill="#006E66"/>
+<line x1="132.8" y1="313.24560390154005" x2="159.6" y2="313.71776775796917" stroke="#006E66" stroke-width="2"/>
+<circle cx="159.6" cy="313.71776775796917" r="4.2" fill="#006E66"/>
+<line x1="159.6" y1="313.71776775796917" x2="186.4" y2="304.5757448012591" stroke="#006E66" stroke-width="2"/>
+<circle cx="186.4" cy="304.5757448012591" r="4.2" fill="#006E66"/>
+<line x1="186.4" y1="304.5757448012591" x2="213.2" y2="285.5103246373684" stroke="#006E66" stroke-width="2"/>
+<circle cx="213.2" cy="285.5103246373684" r="4.2" fill="#006E66"/>
+<text x="213.2" y="467" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">35</text>
+<line x1="213.2" y1="285.5103246373684" x2="240.0" y2="300.54608008360657" stroke="#006E66" stroke-width="2"/>
+<circle cx="240.0" cy="300.54608008360657" r="4.2" fill="#006E66"/>
+<line x1="240.0" y1="300.54608008360657" x2="266.8" y2="339.55514777116707" stroke="#006E66" stroke-width="2"/>
+<circle cx="266.8" cy="339.55514777116707" r="4.2" fill="#006E66"/>
+<line x1="266.8" y1="339.55514777116707" x2="293.6" y2="349.67895431845477" stroke="#006E66" stroke-width="2"/>
+<circle cx="293.6" cy="349.67895431845477" r="4.2" fill="#006E66"/>
+<line x1="293.6" y1="349.67895431845477" x2="320.4" y2="357.36408224160726" stroke="#006E66" stroke-width="2"/>
+<circle cx="320.4" cy="357.36408224160726" r="4.2" fill="#006E66"/>
+<line x1="320.4" y1="357.36408224160726" x2="347.20000000000005" y2="353.44370297702585" stroke="#006E66" stroke-width="2"/>
+<circle cx="347.20000000000005" cy="353.44370297702585" r="4.2" fill="#006E66"/>
+<text x="347.20000000000005" y="467" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">40</text>
+<line x1="347.20000000000005" y1="353.44370297702585" x2="374.0" y2="346.1863264429667" stroke="#006E66" stroke-width="2"/>
+<circle cx="374.0" cy="346.1863264429667" r="4.2" fill="#006E66"/>
+<line x1="374.0" y1="346.1863264429667" x2="400.8" y2="355.274899529379" stroke="#006E66" stroke-width="2"/>
+<circle cx="400.8" cy="355.274899529379" r="4.2" fill="#006E66"/>
+<line x1="400.8" y1="355.274899529379" x2="427.6" y2="360.2766383294837" stroke="#006E66" stroke-width="2"/>
+<circle cx="427.6" cy="360.2766383294837" r="4.2" fill="#006E66"/>
+<line x1="427.6" y1="360.2766383294837" x2="454.40000000000003" y2="359.68804089039924" stroke="#006E66" stroke-width="2"/>
+<circle cx="454.40000000000003" cy="359.68804089039924" r="4.2" fill="#006E66"/>
+<line x1="454.40000000000003" y1="359.68804089039924" x2="481.2" y2="354.9745550806355" stroke="#006E66" stroke-width="2"/>
+<circle cx="481.2" cy="354.9745550806355" r="4.2" fill="#006E66"/>
+<text x="481.2" y="467" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">45</text>
+<line x1="481.2" y1="354.9745550806355" x2="508.0" y2="340.649695442106" stroke="#006E66" stroke-width="2"/>
+<circle cx="508.0" cy="340.649695442106" r="4.2" fill="#006E66"/>
+<line x1="508.0" y1="340.649695442106" x2="534.8" y2="353.7499344528831" stroke="#006E66" stroke-width="2"/>
+<circle cx="534.8" cy="353.7499344528831" r="4.2" fill="#006E66"/>
+<line x1="534.8" y1="353.7499344528831" x2="561.6" y2="361.65730700415236" stroke="#006E66" stroke-width="2"/>
+<circle cx="561.6" cy="361.65730700415236" r="4.2" fill="#006E66"/>
+<line x1="561.6" y1="361.65730700415236" x2="588.4000000000001" y2="359.5510600802964" stroke="#006E66" stroke-width="2"/>
+<circle cx="588.4000000000001" cy="359.5510600802964" r="4.2" fill="#006E66"/>
+<line x1="588.4000000000001" y1="359.5510600802964" x2="615.2" y2="361.0534106496214" stroke="#006E66" stroke-width="2"/>
+<circle cx="615.2" cy="361.0534106496214" r="4.2" fill="#006E66"/>
+<text x="615.2" y="467" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">50</text>
+<line x1="615.2" y1="361.0534106496214" x2="642.0" y2="363.34745309490694" stroke="#006E66" stroke-width="2"/>
+<circle cx="642.0" cy="363.34745309490694" r="4.2" fill="#006E66"/>
+<line x1="642.0" y1="363.34745309490694" x2="668.8000000000001" y2="360.44536156518654" stroke="#006E66" stroke-width="2"/>
+<circle cx="668.8000000000001" cy="360.44536156518654" r="4.2" fill="#006E66"/>
+<line x1="668.8000000000001" y1="360.44536156518654" x2="695.6" y2="365.7572441603531" stroke="#006E66" stroke-width="2"/>
+<circle cx="695.6" cy="365.7572441603531" r="4.2" fill="#006E66"/>
+<line x1="695.6" y1="365.7572441603531" x2="722.4" y2="362.3924681670502" stroke="#006E66" stroke-width="2"/>
+<circle cx="722.4" cy="362.3924681670502" r="4.2" fill="#006E66"/>
+<line x1="722.4" y1="362.3924681670502" x2="749.2" y2="356.91293450834786" stroke="#006E66" stroke-width="2"/>
+<circle cx="749.2" cy="356.91293450834786" r="4.2" fill="#006E66"/>
+<text x="749.2" y="467" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">55</text>
+<line x1="749.2" y1="356.91293450834786" x2="776.0" y2="364.07497323346354" stroke="#006E66" stroke-width="2"/>
+<circle cx="776.0" cy="364.07497323346354" r="4.2" fill="#006E66"/>
+<line x1="776.0" y1="364.07497323346354" x2="802.8000000000001" y2="371.56818386916194" stroke="#006E66" stroke-width="2"/>
+<circle cx="802.8000000000001" cy="371.56818386916194" r="4.2" fill="#A74024"/>
+<line x1="802.8000000000001" y1="371.56818386916194" x2="829.6" y2="370.5085422903197" stroke="#006E66" stroke-width="2"/>
+<circle cx="829.6" cy="370.5085422903197" r="4.2" fill="#006E66"/>
+<line x1="829.6" y1="370.5085422903197" x2="856.4" y2="362.57867900150615" stroke="#006E66" stroke-width="2"/>
+<circle cx="856.4" cy="362.57867900150615" r="4.2" fill="#006E66"/>
+<line x1="856.4" y1="362.57867900150615" x2="883.2" y2="365.02190209903904" stroke="#006E66" stroke-width="2"/>
+<circle cx="883.2" cy="365.02190209903904" r="4.2" fill="#006E66"/>
+<text x="883.2" y="467" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">60</text>
+<line x1="883.2" y1="365.02190209903904" x2="910.0" y2="366.75902525896424" stroke="#006E66" stroke-width="2"/>
+<circle cx="910.0" cy="366.75902525896424" r="4.2" fill="#006E66"/>
+<line x1="910.0" y1="366.75902525896424" x2="936.8000000000001" y2="365.3664770447675" stroke="#006E66" stroke-width="2"/>
+<circle cx="936.8000000000001" cy="365.3664770447675" r="4.2" fill="#006E66"/>
+<text x="936.8000000000001" y="467" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">62</text>
+<text x="957" y="467" font-size="16" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">p</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Only the interval changes. In every case the input is one of the integers in (p, p²], with equal weight.</text>
+</g>
+</svg>

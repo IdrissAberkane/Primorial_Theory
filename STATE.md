@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 025.5 · 14 December 2026 · [Public prime clocks](Sessions/025.5.md)**
+
+[Chapter 23, Part K](Chapters/CH23.md#public-prime-clocks) adds seven results in (97)–(110). On every sufficiently long interval, deterministic selection of distinct odd primes through $\lceil\sqrt L\rceil$ gives $\log_2 L-O_A((\log_2\log_2 L)^2)$ public half-turn readings with total entropy deficit $O_A((\log L)^{-A})$ bits. One list can serve all Legendre cutoffs from $u$ through $2u$. The mean log advantage over fair prices vanishes even under adaptive ordering. Retaining a fixed odd prime indefinitely prevents vanishing total loss. For a typical word the surviving integers are sparse and have vanishing absolute interval discrepancy. The two open Chapter 24 entries are unchanged.
+
 **Checkpoint 025.4 · 13 December 2026 · [Entropy and arithmetic stirring](Sessions/025.4.md)**
 
 [Chapter 23, Part J](Chapters/CH23.md#entropy-and-stirring) adds six results in (85)–(96). Even adaptive named readings obey the product threshold. The ordinary Legendre half-turn sum has mean square asymptotic to the number $K$ of odd prime clocks. For anonymous binary readings with replacement the full entropy deficit vanishes exactly for $k=o(K)$, while the per-answer deficit vanishes at every length. A normal row limit characterizes minimum loss at $k/K\to c>0$. This limit for the unflipped cut is separate from the proved entropy threshold. Session 025.3 and the two open Chapter 24 entries are unchanged.

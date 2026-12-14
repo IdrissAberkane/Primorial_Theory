@@ -91,6 +91,13 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | $S_p,Z_p,s_n$ in (89)–(96) | Sum of the oriented half-turn signs of the $K$ odd primes on row $n$, sum divided by $\sqrt K$, and sum divided by $K$. |
 | $J_k,D_k,I_k$ in (91)–(96) | Mean loss from fair prices given the row, observable record deficit and information about the row. All three are in nats. The prime names are concealed and may repeat. |
 | $g(a)$ in (92) | Half the difference between $a$ and $\log(1+a)$, where $1+a$ is the second moment of the signed count divided by $\sqrt k$. |
+| $B_q,b_q,S_q(E)$ in (97)–(98) | Public half-turn bit, its sign and the sum of these signs over the rows of $E$. Residue zero gives one. |
+| $H_2,h_2,Y,D$ in Part K | Shannon entropy in bits, binary entropy in bits, public word and its deficit $k-H_2(Y)$. Only the integer is concealed. |
+| $\mathcal P_i,C(q;\mathcal P_i),R$ in (99)–(100) | Old labels refined by the first $i$ new answers, mean squared sign bias on that partition and number of old runs. |
+| $Q_j,M_j,h_j,T$ in (101)–(102) | Upper limit on the next prime, size of the upper half by rank, number of answers at this stage and ceiling of the binary logarithm of the window length. |
+| $N_*,b,Z,\overline D$ in (105)–(106) | Full interval size, number of tiles, auxiliary tile label and mean conditional deficit. Here $T$ uses the full interval size. |
+| $m_t,\tau,U_k$ in (107)–(108) | Price of yes immediately before question $t$, number asked before stopping and uniform law on all binary words of length $k$. |
+| $E_y,\mu_y,\Delta(y),D_Z,I_2$ in (109)–(110) | Surviving rows, their uniform law, greatest absolute interval price change, deficit given tile number and mutual information in bits. |
 
 ### Taboo spectra in [Chapter 22](../Chapters/CH22.md)
 

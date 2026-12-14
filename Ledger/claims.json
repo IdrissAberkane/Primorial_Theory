@@ -20789,5 +20789,211 @@
     ],
     "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.THM014",
     "supersedes": null
+  },
+  {
+    "id": "CH23.LEM012",
+    "title": "A simultaneous bound on imbalances inside any history",
+    "hypotheses": "Any subset of an interval, ordinary half cuts at odd primes through Q.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.08",
+      "GEN.P06",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH21.LEM004",
+      "CH23.LEM010"
+    ],
+    "figures": [
+      "Figures/Original/CH23-27.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PublicClocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_public.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.LEM012",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP012",
+    "title": "Choosing a common next prime from all histories at once",
+    "hypotheses": "R runs of an old label, a disjoint pool of M odd primes and at most M new answers.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.08",
+      "ARC.S03.09",
+      "GEN.P01",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH23.LEM012",
+      "CH23.PROP011",
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-27.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PublicClocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_public.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.PROP012",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM015",
+    "title": "Public prime clocks recover the leading entropy of an interval",
+    "hypotheses": "Consecutive equal-weight rows, fixed positive integer A, sufficiently large length L.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.08",
+      "ARC.S03.09",
+      "ARC.S07.05",
+      "GEN.P06",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH05.PROP001",
+      "CH10.LEM001",
+      "CH23.PROP012"
+    ],
+    "figures": [
+      "Figures/Original/CH23-28.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PublicClocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_public.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.THM015",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR013",
+    "title": "Why the clocks must change scale",
+    "hypotheses": "At most C log₂ p public clocks in a fixed upper band, or retention of a fixed odd prime.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.08",
+      "ARC.S03.09",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH23.THM015",
+      "CH23.PROP012",
+      "CH05.PROP003",
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-28.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PublicClocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_public.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.COR013",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM016",
+    "title": "One announcement before the Legendre cutoff is known",
+    "hypotheses": "One list for all subintervals of fixed positive relative length in the interval from 1 to 4u².",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.08",
+      "ARC.S03.09",
+      "GEN.P06",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.PROP012",
+      "CH23.THM015",
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-29.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PublicClocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_public.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.THM016",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR014",
+    "title": "The price of knowing which question to ask next",
+    "hypotheses": "An observer chooses unused indices from past replies on an equal-weight table and may stop.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.09",
+      "ARC.S07.05",
+      "ARC.S10.00",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH23.PROP010",
+      "CH23.PROP011",
+      "CH23.COR011",
+      "CH23.THM015",
+      "CH23.THM016"
+    ],
+    "figures": [
+      "Figures/Original/CH23-29.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PublicClocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_public.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.COR014",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM017",
+    "title": "Learning almost all the bits while learning almost nothing about location",
+    "hypotheses": "The list of (105) on an interval of fixed positive relative length. Condition only on occupied words.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.08",
+      "ARC.S03.09",
+      "ARC.S10.02",
+      "GEN.P01",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH23.THM016",
+      "CH23.COR014",
+      "CH23.PROP010",
+      "CH10.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-30.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PublicClocks.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_public.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.THM017",
+    "supersedes": null
   }
 ]

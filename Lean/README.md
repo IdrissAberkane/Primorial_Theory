@@ -482,6 +482,7 @@ The written arguments establish the general results. The [finite checks](../Sess
 | [LegendrePrices](Checked/LegendrePrices.lean) | 16 | Energy bounds, sign overlap, interpolation and convexity of word prices | [Report](LegendrePrices.md) |
 | [PredictionBudget](Checked/PredictionBudget.lean) | 8 | Conditional means, variance conservation and finite sums | [Report](PredictionBudget.md) |
 | [EntropyStirring](Checked/EntropyStirring.lean) | 17 | Rounding, prime products, kernel bounds, second moments and tilted prices in [Part J](../Chapters/CH23.md#entropy-and-stirring) | [Report](EntropyStirring.md) |
+| [PublicClocks](Checked/PublicClocks.lean) | 19 | Finite calculations for selection, changes of scale, boundary tiles and staking in [Part K](../Chapters/CH23.md#public-prime-clocks) | [Report](PublicClocks.md) |
 
 ## Session 024.1
 

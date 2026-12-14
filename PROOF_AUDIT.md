@@ -1204,3 +1204,19 @@ Codex, arithmetic and finite-computation review. The address uniqueness conventi
 | CH23.THM014 | Same cyclic intervals with k/K tending to a finite positive c. Empirical normality is a criterion. Existence for almost every fixed orientation uses fixed tick sets. | Near equality forces the tilted fair law and hence the row limit by deconvolution. Conversely use convergence of second moments to control entropy tails. The ordinary cut has the threshold without assuming a normal limit. |
 
 **Evidence.** [Session 025.4](Sessions/025.4.md) records the six written proofs with 26 links, the finite table tests, three coloured figures and 17 checked Lean components. The numerical calculations test finite cases only. The analytic proofs use no open claims.
+
+## Session 025.5 · 14 December 2026 · Public prime clocks
+
+**Reviewer.** Codex. [Part K of Chapter 23](Chapters/CH23.md#public-prime-clocks) uses ARC §§03, 07 and 10. All column names are public. The only concealed input is the integer with equal weight on the window.
+
+| ID | Hypotheses and scope | Review |
+|---|---|---|
+| CH23.LEM012 | Any subset of an interval, ordinary half cuts at odd primes through Q. | Merge the zero frequency before using the separated kernel. Its energy costs at most one quarter of the input energy. The dual test also allows the empty class. |
+| CH23.PROP012 | R runs of an old label, a disjoint pool of M odd primes and at most M new answers. | Refining by run only increases the squared score. Sum the dual bound separately for each occupied class. The same candidate is chosen on every branch. |
+| CH23.THM015 | Consecutive equal-weight rows, fixed positive integer A, sufficiently large length L. | The elementary prime count supplies disjoint pools. Count boundaries of earlier columns, control scale rounding through the first unused stage and sum conditional losses. The capacity claim is to leading order. |
+| CH23.COR013 | At most C log₂ p public clocks in a fixed upper band, or retention of a fixed odd prime. | The support bound counts changes. Attainment in every prescribed upper band uses the classical prime number theorem. The retained-column obstruction is unconditional. |
+| CH23.THM016 | One list for all subintervals of fixed positive relative length in the interval from 1 to 4u². | The auxiliary label enters the design only. Bound the total cost of complete tiles, discard at most two partial tiles and use the minimum Legendre length. |
+| CH23.COR014 | An observer chooses unused indices from past replies on an equal-weight table and may stop. | Complete every stopped order to a permutation of the cube. Conditional log gains add exactly. The exceptional set is bounded for each rule and may depend on it. |
+| CH23.THM017 | The list of (105) on an interval of fixed positive relative length. Condition only on occupied words. | The information in the word about the design tile is bounded by the conditional deficit. Bracket every interval simultaneously before averaging. Exact variation is large for every word, while location is controlled in the mean. |
+
+**Evidence.** [Session 025.5](Sessions/025.5.md) records the seven written proofs with 24 links, the finite table tests, four coloured figures and 19 checked Lean components. The numerical calculations test finite cases only. The analytic proofs use no open claims.

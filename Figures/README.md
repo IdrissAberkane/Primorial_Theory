@@ -559,6 +559,10 @@ Each [chapter figure](../Chapters/CH23.md) is a self-contained SVG. Run its gene
 | [23.24](Original/CH23-24.svg) | [Stirring](../Tools/ch23_stirring.py) | Optimal two-clock entropy loss with and without adaptation |
 | [23.25](Original/CH23-25.svg) | [Stirring](../Tools/ch23_stirring.py) | Ordinary clock energies and log gains on six Legendre windows |
 | [23.26](Original/CH23-26.svg) | [Stirring](../Tools/ch23_stirring.py) | The minimum visible loss and its complementary row information |
+| [23.27](Original/CH23-27.svg) | [Public clocks](../Tools/ch23_public.py) | Choosing a common prime for the two classes at 13 |
+| [23.28](Original/CH23-28.svg) | [Public clocks](../Tools/ch23_public.py) | Multiplicities of the 4,096 words read on twelve clocks at 257 |
+| [23.29](Original/CH23-29.svg) | [Public clocks](../Tools/ch23_public.py) | One list of primes on 32 different Legendre windows |
+| [23.30](Original/CH23-30.svg) | [Public clocks](../Tools/ch23_public.py) | The exact remaining rows and the largest change of interval price after five answers |
 
 [The de Finetti Angle](../Chapters/CH23.md#de-finetti-angle) uses the seven additions in [Session 025.2](../Sessions/025.2.md). Figure 23.21 is an exact count for the unflipped cut. Figure 23.22 uses the analytic limit in (81) and its numerical values.
 

@@ -66,6 +66,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Entropy and arithmetic stirring](Chapters/CH23.md#entropy-and-stirring) compares exact prime readings with anonymous answers. The ordinary half-turn cut gives the sharp entropy range in (93). Equation (95) characterizes the least possible limiting deficit. [Session 025.4](Sessions/025.4.md) records the proofs and finite checks.
 
+[Public prime clocks](Chapters/CH23.md#public-prime-clocks) recover a fraction tending to one of the entropy of an interval from ordinary half-turn answers. The list is fixed before the integer is concealed. One list serves every Legendre cutoff between $u$ and $2u$. Although each answer word rules out almost all rows, the expected largest change in the price of an interval vanishes. [Session 025.5](Sessions/025.5.md) records the construction, prediction bounds and finite examples.
+
 [Chapter 24 · Applications, exact limits and research frontier](Chapters/CH24.md) closes Book VIII. It opens with two disjoint lists having identical pairwise CRT histograms and ends with a one-colour criterion for numerical reach. The [closing inventory](Chapters/CH24.md#inventory) separates proved estimates, computations, conditional applications and two open conjectures. [Session 025](Sessions/025.md) records the checks.
 
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. All 24 chapters have manuscript text. Further questions extend the relevant chapter in place.
