@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 038 · 14 December 2026 · [Chapter 26 VI–VII](Chapters/CH26.md#fixed-support) · [Verification](Sessions/038.md) · Prompt 09 of 40 complete**
+
+Equations (123)–(196) reduce optimization on the primes through $p\ge13$ to a finite comparison. All optimizing integers form a divisibility chain. For each fixed $j\ge2$ the final prime with a $j$th copy satisfies $x_j\sim(jp)^{1/j}$. Each charge accounts for half of the leading cost $C_p\sim 2\sqrt2/(\sqrt p\log p)$. Its comparison with $E_p$ over all these primes is open. Chapter 26 has 53 proofs, 38 figures and 118 Lean excerpts. The project has 895 records.
+
+**Next means prompt 10 of the [grand roadmap](GRAND_ROADMAP.md), Chapter 26 VIII–IX.** Close [the chapter](Chapters/CH26.md) after (196), following [027](Sessions/027.md). Reassemble the signed gap $C_p-E_p$ from (124)–(127) and (160). Check the initial range with largest prime at most 11 above 5040, including the cutoff at 3,000,000. Give the exact weighted integral over moving prime survivors. Verify the Nicolas inputs in [027, reference 4](Sessions/027.md) and separate the consequences of RH from unconditional results. Keep the universal sign open unless proved. Distinguish the new integrand and weights from $h(s)$ and $w(q,j)$ in VI. Next IDs by kind are LEM017, PROP012, THM016 and COR012. Start at Figure 26.39. Use session 039.
+
 **Session 037 · 14 December 2026 · [Chapter 26 IV–V](Chapters/CH26.md#harmonic-window) · [Verification](Sessions/037.md) · Prompt 08 of 40 complete**
 
 Equations (52)–(122) give the exact harmonic half-window for every superabundant record above 5040, a coupling to the Dickman law and the sharp largest discrepancy $e^{-\gamma}\gamma^2/(2\log^2 p)$ to leading order. The discrepancy at one half is smaller than every fixed inverse power of $\log p$. Its strict sign over all records is equivalent to RH and remains open. Chapter 26 has 34 proofs and 24 figures. The project has 876 records.

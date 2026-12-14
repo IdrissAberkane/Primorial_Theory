@@ -25613,5 +25613,533 @@
     ],
     "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.COR007",
     "supersedes": null
+  },
+  {
+    "id": "CH26.LEM011",
+    "title": "Two charges against the same primorial",
+    "hypotheses": "Prime p at least 13, integer exponents at least one exactly on the initial prime support. Natural log costs.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "GEN.P07",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH26.LEM001",
+      "CH26.LEM003",
+      "CH26.THM003",
+      "CH26.LEM009"
+    ],
+    "figures": [
+      "Figures/Original/CH26-25.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.LEM011",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.PROP008",
+    "title": "A finite upper bound on the search",
+    "hypotheses": "Same support, including unsorted exponents and the primorial itself.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH26.LEM011",
+      "CH26.PROP001",
+      "CH26.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH26-25.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM011",
+    "title": "The strict tangent test",
+    "hypotheses": "Any minimizing profile, with all first digits compulsory.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S05.01",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH26.LEM003",
+      "CH26.LEM011",
+      "CH26.PROP008"
+    ],
+    "figures": [
+      "Figures/Original/CH26-26.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.THM011",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM012",
+    "title": "From exponent vectors to prefixes",
+    "hypotheses": "Exact comparison of rates in the finite support problem.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH26.PROP008",
+      "CH26.THM011",
+      "CH26.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH26-27.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.LEM012",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM013",
+    "title": "Certifying a minimum without assuming that all scores differ",
+    "hypotheses": "Fixed prime and any positive rational tolerance.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH26.PROP008",
+      "CH26.LEM012"
+    ],
+    "figures": [
+      "Figures/Original/CH26-27.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.LEM013",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.PROP009",
+    "title": "Two tangent prices can survive",
+    "hypotheses": "Finite support examples at 13, 29 and 97 with certified rate and score comparisons.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH26.PROP008",
+      "CH26.THM011",
+      "CH26.LEM012",
+      "CH26.LEM013"
+    ],
+    "figures": [
+      "Figures/Original/CH26-28.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.PROP009",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM012",
+    "title": "All optimizing integers form a divisibility chain",
+    "hypotheses": "Any two optimizers on initial prime supports with endpoints at least 13, including a possible tie.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.03",
+      "ARC.S05.01",
+      "GEN.P03"
+    ],
+    "uses": [
+      "CH26.COR002",
+      "CH26.PROP008",
+      "CH26.THM011"
+    ],
+    "figures": [
+      "Figures/Original/CH26-29.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.THM012",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.COR008",
+    "title": "Which record does an optimum set?",
+    "hypotheses": "Every optimizer within its own support. The global sufficient test also uses the neighboring first-digit rates.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.01",
+      "GEN.P03"
+    ],
+    "uses": [
+      "CH26.LEM003",
+      "CH26.THM001",
+      "CH26.THM011",
+      "CH26.PROP009"
+    ],
+    "figures": [
+      "Figures/Original/CH26-29.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.COR008",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM014",
+    "title": "The price of the omitted prime tail",
+    "hypotheses": "Primes beyond a real lower cutoff tending to infinity. Fixed exponent greater than one. Prime number theorem.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ARC.S03.02"
+    ],
+    "uses": [
+      "CH26.LEM011"
+    ],
+    "figures": [
+      "Figures/Original/CH26-30.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.LEM014",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM015",
+    "title": "The size charge and its inverse",
+    "hypotheses": "Nonnegative extra log size, with a fixed constant in the range or in the bound for scaled cost.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ARC.S03.02"
+    ],
+    "uses": [
+      "CH26.LEM001",
+      "CH26.LEM011",
+      "CH26.THM011"
+    ],
+    "figures": [
+      "Figures/Original/CH26-30.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.LEM015",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.PROP010",
+    "title": "A profile with two equal leading costs",
+    "hypotheses": "Explicit nonincreasing trial profiles as p tends to infinity through primes.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "GEN.P10",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH26.THM002",
+      "CH26.LEM011",
+      "CH26.PROP008",
+      "CH26.LEM014",
+      "CH26.LEM015"
+    ],
+    "figures": [
+      "Figures/Original/CH26-31.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.PROP010",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM016",
+    "title": "Why the second layer cannot disappear",
+    "hypotheses": "Nonincreasing profiles with bounded scaled total cost, including minimizers.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ARC.S03.02"
+    ],
+    "uses": [
+      "CH26.LEM011",
+      "CH26.LEM014",
+      "CH26.LEM015",
+      "CH26.PROP010"
+    ],
+    "figures": [
+      "Figures/Original/CH26-32.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.LEM016",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM013",
+    "title": "The optimal cost of breaking the primorial",
+    "hypotheses": "Every minimizing sequence and the broader bounded-cost family for the excess identity.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH26.PROP008",
+      "CH26.LEM014",
+      "CH26.LEM015",
+      "CH26.PROP010",
+      "CH26.LEM016"
+    ],
+    "figures": [
+      "Figures/Original/CH26-32.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.THM013",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.COR009",
+    "title": "How much can a nearly optimal profile move?",
+    "hypotheses": "Nonincreasing profiles, with fixed nonnegative normalized tolerance in the quantitative statement.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH26.LEM016",
+      "CH26.THM013"
+    ],
+    "figures": [
+      "Figures/Original/CH26-33.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.COR009",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM014",
+    "title": "A cutoff for every fixed height",
+    "hypotheses": "Fixed digit height at least two, at the exact optimum or initial linear price. Ordinary prime number theorem.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S05.01",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH26.LEM003",
+      "CH26.THM011",
+      "CH26.THM013",
+      "CH26.LEM014"
+    ],
+    "figures": [
+      "Figures/Original/CH26-34.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.THM014",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.PROP011",
+    "title": "The continuous radius and the two smooth costs",
+    "hypotheses": "Fixed layer and fixed requested inverse logarithmic precision. Use the modulus one estimate of Chapter 21 (54) as in (94).",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH26.LEM009",
+      "CH26.LEM014",
+      "CH26.LEM015",
+      "CH26.THM013",
+      "CH26.THM014"
+    ],
+    "figures": [
+      "Figures/Original/CH26-35.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.PROP011",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.COR010",
+    "title": "The first two corrections to the price",
+    "hypotheses": "Expansion of the scaled optimum with every truncation order fixed.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ISO.R42"
+    ],
+    "uses": [
+      "CH26.PROP011"
+    ],
+    "figures": [
+      "Figures/Original/CH26-36.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.COR010",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM015",
+    "title": "The sum of the digit prices and the correction for curvature",
+    "hypotheses": "Linear price at the first primorial, fixed layer index in the residual formula. Ordinary prime number theorem.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S05.01",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH26.LEM003",
+      "CH26.LEM011",
+      "CH26.THM011",
+      "CH26.LEM014",
+      "CH26.THM013",
+      "CH26.THM014"
+    ],
+    "figures": [
+      "Figures/Original/CH26-37.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.THM015",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.COR011",
+    "title": "At most one undecided prime in each layer",
+    "hypotheses": "All exact winners for sufficiently large prime supports, compared with the linear profile omitting ties.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH26.LEM012",
+      "CH26.THM013",
+      "CH26.THM014",
+      "CH26.THM015"
+    ],
+    "figures": [
+      "Figures/Original/CH26-38.svg"
+    ],
+    "lean": [
+      "Lean/Checked/LayerOptimum.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_optimum.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.COR011",
+    "supersedes": null
   }
 ]

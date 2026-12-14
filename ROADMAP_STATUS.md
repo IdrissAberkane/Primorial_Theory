@@ -10,12 +10,12 @@
 
 ## Book IX · Arithmetic volumes, counterexamples and truth
 
-[Session 037](Sessions/037.md) completes prompt 08. The [ordered edition](Ledger/edition.json) contains all six instalments of Chapter 25 and the first five sections of Chapter 26. Chapter 26 now has 34 proofs, 24 figures and 122 numbered equations. Prompt 09 takes up the optimization of the exponent profile at fixed largest prime.
+[Session 038](Sessions/038.md) completes prompt 09. The [ordered edition](Ledger/edition.json) contains all six instalments of Chapter 25 and the first seven sections of Chapter 26. Chapter 26 now has 53 proofs, 38 figures and 196 numbered equations. Prompt 10 compares the optimum with the signed prime-product error and checks the initial range.
 
 | Chapter | Scope and stage |
 |---|---|
 | CH25 · Arithmetic volumes and the cost of a counterexample | [I · Twins](Chapters/CH25.md#translated-windows), [II · Goldbach, Sophie Germain and consecutive gaps](Chapters/CH25.md#paired-windows), [III · Landau and polynomial primes](Chapters/CH25.md#landau-windows), [IV · Sierpiński, Proth, Pierpont and taboo order](Chapters/CH25.md#exponential-windows), [V · Egyptian fractions and three signed cubes](Chapters/CH25.md#mirrors-cubes) and [VI · Mersenne, Fibonacci, strong divisibility and the closing price tables](Chapters/CH25.md#prime-witnesses) are written. |
-| CH26 · Riemann, Robin and the layers of a primorial | [I · Robin’s threshold](Chapters/CH26.md#robin-threshold), [II · Primorial layers](Chapters/CH26.md#primorial-layers), [III · Projective Haar measure](Chapters/CH26.md#projective-haar), [IV · The harmonic half-window](Chapters/CH26.md#harmonic-window) and [V · The side of approach](Chapters/CH26.md#dickman-window) are written. [VI–IX](Sessions/027.md) are prepared. The strict inequality across the full range is open. |
+| CH26 · Riemann, Robin and the layers of a primorial | [I · Robin’s threshold](Chapters/CH26.md#robin-threshold), [II · Primorial layers](Chapters/CH26.md#primorial-layers), [III · Projective Haar measure](Chapters/CH26.md#projective-haar), [IV · The harmonic half-window](Chapters/CH26.md#harmonic-window), [V · The side of approach](Chapters/CH26.md#dickman-window), [VI · The finite search](Chapters/CH26.md#fixed-support) and [VII · Optimal layers](Chapters/CH26.md#optimal-layers) are written. [VIII–IX](Sessions/027.md) are prepared. The strict inequality across the full range is open. |
 | CH27 · The Primorial Conjecture | [Preparation](Sessions/028.md) develops complementary entropy costs, two CRT readings of a predicate and quantified truth. The [conclusion on Primorial Logic](Sessions/028.1.md) develops filtration and stability under refinement. The intrinsic assignment of arithmetic volumes remains conjectural. |
 
 ## Book VIII conclusions

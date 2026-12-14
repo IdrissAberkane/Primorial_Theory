@@ -884,6 +884,25 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH26.COR006](Chapters/CH26.md) | Three different signs from the same distribution | proved | CH26.PROP005, CH26.THM007, CH26.THM009, CH26.LEM009, CH26.LEM010, CH26.THM010 | partial |
 | [CH26.PROP007](Chapters/CH26.md) | Limits on either side of the half-window | proved | CH26.LEM008, CH26.THM010, CH26.COR006 | partial |
 | [CH26.COR007](Chapters/CH26.md) | The sign that would decide Robin’s criterion | proved | CH26.THM001, CH26.THM007, CH26.COR004, CH26.COR006, CH26.PROP007 | partial |
+| [CH26.LEM011](Chapters/CH26.md) | Two charges against the same primorial | proved | CH26.LEM001, CH26.LEM003, CH26.THM003, CH26.LEM009 | partial |
+| [CH26.PROP008](Chapters/CH26.md) | A finite upper bound on the search | proved | CH26.LEM011, CH26.PROP001, CH26.THM002 | partial |
+| [CH26.THM011](Chapters/CH26.md) | The strict tangent test | proved | CH26.LEM003, CH26.LEM011, CH26.PROP008 | partial |
+| [CH26.LEM012](Chapters/CH26.md) | From exponent vectors to prefixes | proved | CH26.PROP008, CH26.THM011, CH26.LEM003 | partial |
+| [CH26.LEM013](Chapters/CH26.md) | Certifying a minimum without assuming that all scores differ | proved | CH26.PROP008, CH26.LEM012 | partial |
+| [CH26.PROP009](Chapters/CH26.md) | Two tangent prices can survive | proved | CH26.PROP008, CH26.THM011, CH26.LEM012, CH26.LEM013 | partial |
+| [CH26.THM012](Chapters/CH26.md) | All optimizing integers form a divisibility chain | proved | CH26.COR002, CH26.PROP008, CH26.THM011 | partial |
+| [CH26.COR008](Chapters/CH26.md) | Which record does an optimum set? | proved | CH26.LEM003, CH26.THM001, CH26.THM011, CH26.PROP009 | partial |
+| [CH26.LEM014](Chapters/CH26.md) | The price of the omitted prime tail | proved | CH26.LEM011 | partial |
+| [CH26.LEM015](Chapters/CH26.md) | The size charge and its inverse | proved | CH26.LEM001, CH26.LEM011, CH26.THM011 | partial |
+| [CH26.PROP010](Chapters/CH26.md) | A profile with two equal leading costs | proved | CH26.THM002, CH26.LEM011, CH26.PROP008, CH26.LEM014, CH26.LEM015 | partial |
+| [CH26.LEM016](Chapters/CH26.md) | Why the second layer cannot disappear | proved | CH26.LEM011, CH26.LEM014, CH26.LEM015, CH26.PROP010 | partial |
+| [CH26.THM013](Chapters/CH26.md) | The optimal cost of breaking the primorial | proved | CH26.PROP008, CH26.LEM014, CH26.LEM015, CH26.PROP010, CH26.LEM016 | partial |
+| [CH26.COR009](Chapters/CH26.md) | How much can a nearly optimal profile move? | proved | CH26.LEM016, CH26.THM013 | partial |
+| [CH26.THM014](Chapters/CH26.md) | A cutoff for every fixed height | proved | CH26.LEM003, CH26.THM011, CH26.THM013, CH26.LEM014 | partial |
+| [CH26.PROP011](Chapters/CH26.md) | The continuous radius and the two smooth costs | proved | CH26.LEM009, CH26.LEM014, CH26.LEM015, CH26.THM013, CH26.THM014 | partial |
+| [CH26.COR010](Chapters/CH26.md) | The first two corrections to the price | proved | CH26.PROP011 | partial |
+| [CH26.THM015](Chapters/CH26.md) | The sum of the digit prices and the correction for curvature | proved | CH26.LEM003, CH26.LEM011, CH26.THM011, CH26.LEM014, CH26.THM013, CH26.THM014 | partial |
+| [CH26.COR011](Chapters/CH26.md) | At most one undecided prime in each layer | proved | CH26.LEM012, CH26.THM013, CH26.THM014, CH26.THM015 | partial |
 
 ## Approved objectives
 
@@ -923,7 +942,7 @@ The [edition index](Ledger/edition.json) records the source of each brief. Sessi
 | Chapter | Preparation | Planned inputs | Registered claims |
 |---|---|---|---:|
 | [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 82 |
-| [CH26](Chapters/CH26.md) | [027](Sessions/027.md) | CH01, CH20, CH21, CH22, CH23, CH25 | 34 |
+| [CH26](Chapters/CH26.md) | [027](Sessions/027.md) | CH01, CH20, CH21, CH22, CH23, CH25 | 53 |
 
 ## Conditional uses of the CCT rate
 

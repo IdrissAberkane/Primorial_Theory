@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-28-title pt26-28-desc">
+<title id="pt26-28-title">Two profiles pass their own tangent test</title>
+<desc id="pt26-28-desc">The smaller candidate has a price above the marginal rate and declines the second digit at seven. The larger one pays a lower price and accepts it. The smaller total cost wins.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.28</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Two profiles pass their own tangent test</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">At p = 29 the second digit at 7 separates the candidates. Its gain per unit of log size is 0.00909578.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="53" y="169" font-size="18" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Candidate</text>
+<text x="462" y="169" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">Keep one 7</text>
+<text x="798" y="169" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">Buy a second 7</text>
+<line x1="42" y1="184" x2="958" y2="184" stroke="#CCD9DB" stroke-width="1"/>
+<text x="53" y="213" font-size="18" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Integer</text>
+<text x="462" y="213" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">9,316,358,251,200</text>
+<text x="798" y="213" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">65,214,507,758,400</text>
+<line x1="42" y1="231" x2="958" y2="231" stroke="#CCD9DB" stroke-width="1"/>
+<text x="53" y="260" font-size="18" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Tangent price</text>
+<text x="462" y="260" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0.00985879</text>
+<text x="798" y="260" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0.00908679</text>
+<line x1="42" y1="278" x2="958" y2="278" stroke="#CCD9DB" stroke-width="1"/>
+<text x="53" y="307" font-size="18" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Rate comparison</text>
+<text x="462" y="307" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">Rate &lt; price</text>
+<text x="798" y="307" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">Rate &gt; price</text>
+<line x1="42" y1="325" x2="958" y2="325" stroke="#CCD9DB" stroke-width="1"/>
+<text x="53" y="354" font-size="18" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Truncation  T</text>
+<text x="462" y="354" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0.07247275</text>
+<text x="798" y="354" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0.05477317</text>
+<line x1="42" y1="372" x2="958" y2="372" stroke="#CCD9DB" stroke-width="1"/>
+<text x="53" y="401" font-size="18" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">Size  B</text>
+<text x="462" y="401" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0.08573950</text>
+<text x="798" y="401" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0.10415407</text>
+<rect x="42" y="419" width="916" height="44" rx="0" fill="#DBF0E9"/>
+<text x="53" y="448" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Total cost</text>
+<text x="462" y="448" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0.15821225</text>
+<text x="798" y="448" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0.15892724</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The smaller profile wins by 0.00071499. Passing the tangent test alone cannot decide the winner.</text>
+</g>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-34-title pt26-34-desc">
+<title id="pt26-34-title">Each layer has its own radius</title>
+<desc id="pt26-34-desc">Table of the ratios of the smooth radius to its leading approximation. The ratios for layers 2, 3, 4 and 8 all approach one as log p increases.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.34</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Each layer has its own radius</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Solve r to the power j times log r = p log p. Compare r with the jth root of jp.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="88" y="178" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">j</text>
+<text x="214" y="178" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">λ = 3</text>
+<text x="348" y="178" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">λ = 6</text>
+<text x="482" y="178" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">λ = 12</text>
+<text x="616" y="178" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">λ = 24</text>
+<text x="750" y="178" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">λ = 48</text>
+<text x="884" y="178" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">λ = 96</text>
+<text x="88" y="235" font-size="22" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="151" y="201" width="126" height="54" rx="3" fill="#E8EEEE"/>
+<text x="214" y="235" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0.92183</text>
+<rect x="285" y="201" width="126" height="54" rx="3" fill="#E8EEEE"/>
+<text x="348" y="235" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0.95360</text>
+<rect x="419" y="201" width="126" height="54" rx="3" fill="#E8EEEE"/>
+<text x="482" y="235" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0.97431</text>
+<rect x="553" y="201" width="126" height="54" rx="3" fill="#DBF0E9"/>
+<text x="616" y="235" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0.98641</text>
+<rect x="687" y="201" width="126" height="54" rx="3" fill="#DBF0E9"/>
+<text x="750" y="235" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0.99300</text>
+<rect x="821" y="201" width="126" height="54" rx="3" fill="#DBF0E9"/>
+<text x="884" y="235" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0.99645</text>
+<text x="88" y="303" font-size="22" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="151" y="269" width="126" height="54" rx="3" fill="#E8EEEE"/>
+<text x="214" y="303" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0.92026</text>
+<rect x="285" y="269" width="126" height="54" rx="3" fill="#E8EEEE"/>
+<text x="348" y="303" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0.95212</text>
+<rect x="419" y="269" width="126" height="54" rx="3" fill="#E8EEEE"/>
+<text x="482" y="303" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0.97324</text>
+<rect x="553" y="269" width="126" height="54" rx="3" fill="#DBF0E9"/>
+<text x="616" y="303" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0.98575</text>
+<rect x="687" y="269" width="126" height="54" rx="3" fill="#DBF0E9"/>
+<text x="750" y="303" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0.99263</text>
+<rect x="821" y="269" width="126" height="54" rx="3" fill="#DBF0E9"/>
+<text x="884" y="303" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0.99625</text>
+<text x="88" y="371" font-size="22" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="151" y="337" width="126" height="54" rx="3" fill="#E8EEEE"/>
+<text x="214" y="371" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0.92606</text>
+<rect x="285" y="337" width="126" height="54" rx="3" fill="#E8EEEE"/>
+<text x="348" y="371" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0.95533</text>
+<rect x="419" y="337" width="126" height="54" rx="3" fill="#E8EEEE"/>
+<text x="482" y="371" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0.97490</text>
+<rect x="553" y="337" width="126" height="54" rx="3" fill="#DBF0E9"/>
+<text x="616" y="371" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0.98658</text>
+<rect x="687" y="337" width="126" height="54" rx="3" fill="#DBF0E9"/>
+<text x="750" y="371" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0.99305</text>
+<rect x="821" y="337" width="126" height="54" rx="3" fill="#DBF0E9"/>
+<text x="884" y="371" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0.99646</text>
+<text x="88" y="439" font-size="22" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="151" y="405" width="126" height="54" rx="3" fill="#E8EEEE"/>
+<text x="214" y="439" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0.94688</text>
+<rect x="285" y="405" width="126" height="54" rx="3" fill="#E8EEEE"/>
+<text x="348" y="439" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0.96750</text>
+<rect x="419" y="405" width="126" height="54" rx="3" fill="#DBF0E9"/>
+<text x="482" y="439" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0.98153</text>
+<rect x="553" y="405" width="126" height="54" rx="3" fill="#DBF0E9"/>
+<text x="616" y="439" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0.99005</text>
+<rect x="687" y="405" width="126" height="54" rx="3" fill="#DBF0E9"/>
+<text x="750" y="439" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0.99482</text>
+<rect x="821" y="405" width="126" height="54" rx="3" fill="#DBF0E9"/>
+<text x="884" y="439" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">0.99735</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Here λ = log p is a continuous parameter. Green cells lie within 2.5% of the leading approximation.</text>
+</g>
+</svg>

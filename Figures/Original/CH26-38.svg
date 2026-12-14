@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-38-title pt26-38-desc">
+<title id="pt26-38-title">Which primes change sides at p = 101?</title>
+<desc id="pt26-38-desc">The second-layer cutoff rises from 12.09269 to 13.42295, adding 13. The fifth-layer cutoff rises from 2.99520 to 3.13167, adding 3. No other prime enters.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.38</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Which primes change sides at p = 101?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The endpoints give the real cutoffs at the original and the optimal price. All lengths use the same scale.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="67" y="164" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Layer</text>
+<text x="190" y="164" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Initial</text>
+<text x="327" y="164" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Optimal</text>
+<text x="640" y="164" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Length of interval</text>
+<text x="904" y="164" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Prime</text>
+<rect x="38" y="177" width="920" height="38" rx="4" fill="#DBF0E9"/>
+<text x="67" y="202" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="236" y="202" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">12.09269</text>
+<text x="372" y="202" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">13.42295</text>
+<rect x="432" y="187" width="331.235" height="18" rx="0" fill="#006E66"/>
+<text x="775.235" y="202" font-size="17" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">1.3303</text>
+<text x="904" y="202" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<text x="67" y="245" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="236" y="245" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">5.72687</text>
+<text x="372" y="245" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">6.15277</text>
+<rect x="432" y="230" width="106.049" height="18" rx="0" fill="#516779"/>
+<text x="550.049" y="245" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">0.4259</text>
+<text x="904" y="245" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">–</text>
+<text x="67" y="288" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="236" y="288" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">3.84326</text>
+<text x="372" y="288" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">4.06017</text>
+<rect x="432" y="273" width="54.012" height="18" rx="0" fill="#516779"/>
+<text x="498.012" y="288" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">0.2169</text>
+<text x="904" y="288" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">–</text>
+<rect x="38" y="306" width="920" height="38" rx="4" fill="#DBF0E9"/>
+<text x="67" y="331" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="236" y="331" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">2.99520</text>
+<text x="372" y="331" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">3.13167</text>
+<rect x="432" y="316" width="33.983" height="18" rx="0" fill="#006E66"/>
+<text x="477.983" y="331" font-size="17" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">0.1365</text>
+<text x="904" y="331" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="67" y="374" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<text x="236" y="374" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">2.52451</text>
+<text x="372" y="374" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">2.62105</text>
+<rect x="432" y="359" width="24.037" height="18" rx="0" fill="#516779"/>
+<text x="468.037" y="374" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">0.0965</text>
+<text x="904" y="374" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">–</text>
+<text x="67" y="417" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<text x="236" y="417" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">2.22863</text>
+<text x="372" y="417" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">2.30208</text>
+<rect x="432" y="402" width="18.289" height="18" rx="0" fill="#516779"/>
+<text x="462.289" y="417" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">0.0735</text>
+<text x="904" y="417" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">–</text>
+<text x="67" y="460" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<text x="236" y="460" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">2.02670</text>
+<text x="372" y="460" font-size="18" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">2.08540</text>
+<rect x="432" y="445" width="14.618" height="18" rx="0" fill="#516779"/>
+<text x="458.618" y="460" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">0.0587</text>
+<text x="904" y="460" font-size="19" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">–</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Only the second digit at 13 and the fifth at 3 enter. These two additions multiply the integer by 39.</text>
+</g>
+</svg>
