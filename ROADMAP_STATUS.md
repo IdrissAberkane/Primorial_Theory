@@ -10,11 +10,11 @@
 
 ## Book IX · Arithmetic volumes, counterexamples and truth
 
-[Session 034](Sessions/034.md) completes prompt 05. The [ordered edition](Ledger/edition.json) includes the first five instalments of Chapter 25. The next prompt closes the chapter with instalment VI.
+[Session 035](Sessions/035.md) completes prompt 06. All six instalments of Chapter 25 are written in the [ordered edition](Ledger/edition.json), with 82 proofs, 50 figures and 235 numbered equations. Prompt 07 opens Chapter 26 with Robin’s criterion and the primorial layers of superabundant integers.
 
 | Chapter | Scope and stage |
 |---|---|
-| CH25 · Arithmetic volumes and the cost of a counterexample | [I · Twins](Chapters/CH25.md#translated-windows), [II · Goldbach, Sophie Germain and consecutive gaps](Chapters/CH25.md#paired-windows), [III · Landau and polynomial primes](Chapters/CH25.md#landau-windows), [IV · Sierpiński, Proth, Pierpont and taboo order](Chapters/CH25.md#exponential-windows) and [V · Egyptian fractions and three signed cubes](Chapters/CH25.md#mirrors-cubes) are written. [VI](Sessions/026.md) covers Mersenne, Fibonacci, general strong divisibility and the closing price table. |
+| CH25 · Arithmetic volumes and the cost of a counterexample | [I · Twins](Chapters/CH25.md#translated-windows), [II · Goldbach, Sophie Germain and consecutive gaps](Chapters/CH25.md#paired-windows), [III · Landau and polynomial primes](Chapters/CH25.md#landau-windows), [IV · Sierpiński, Proth, Pierpont and taboo order](Chapters/CH25.md#exponential-windows), [V · Egyptian fractions and three signed cubes](Chapters/CH25.md#mirrors-cubes) and [VI · Mersenne, Fibonacci, strong divisibility and the closing price tables](Chapters/CH25.md#prime-witnesses) are written. |
 | CH26 · Riemann, Robin and the layers of a primorial | [Preparation](Sessions/027.md) connects Robin’s criterion to superabundant records, finite base-prime digit trains and a Haar comparison. The strict inequality across the full range is open. |
 | CH27 · The Primorial Conjecture | [Preparation](Sessions/028.md) develops complementary entropy costs, two CRT readings of a predicate and quantified truth. The [conclusion on Primorial Logic](Sessions/028.1.md) develops filtration and stability under refinement. The intrinsic assignment of arithmetic volumes remains conjectural. |
 

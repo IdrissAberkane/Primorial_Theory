@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-46-title pt25-46-desc">
+<title id="pt25-46-title">A shared divisor can hide a missing witness</title>
+<desc id="pt25-46-desc">Of the 35 phases per residue modulo 3, 24 avoid both 5 and 7, six hit only 5, four hit only 7 and one hits both. The shared prime 3 supplies both rows at residue 2. Only 13 phases allow a distinct pair.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.46</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">A shared divisor can hide a missing witness</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Test 25 + t for divisibility by 3 or 5 and 49 + t by 3 or 7. Count each phase modulo 105 once.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<circle cx="132" cy="165" r="7" fill="#516779"/>
+<text x="149" y="171" font-size="17" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">A row misses</text>
+<circle cx="418" cy="165" r="7" fill="#A74024"/>
+<text x="435" y="171" font-size="17" fill="#A74024" font-weight="650" text-anchor="start" letter-spacing="0">Only 3 hits both</text>
+<circle cx="704" cy="165" r="7" fill="#006E66"/>
+<text x="721" y="171" font-size="17" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">Distinct pair</text>
+<text x="114" y="222" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">t mod 3</text>
+<text x="301" y="222" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Neither 5 nor 7</text>
+<text x="114" y="272" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="212" y="239" width="178" height="52" rx="6" fill="#E8EEEE"/>
+<text x="301" y="273" font-size="23" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">24</text>
+<text x="114" y="332" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="212" y="299" width="178" height="52" rx="6" fill="#E8EEEE"/>
+<text x="301" y="333" font-size="23" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">24</text>
+<text x="114" y="392" font-size="21" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="212" y="359" width="178" height="52" rx="6" fill="#FCE5D5"/>
+<text x="301" y="393" font-size="23" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">24</text>
+<text x="486" y="222" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">5 only</text>
+<rect x="397" y="239" width="178" height="52" rx="6" fill="#E8EEEE"/>
+<text x="486" y="273" font-size="23" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="397" y="299" width="178" height="52" rx="6" fill="#E8EEEE"/>
+<text x="486" y="333" font-size="23" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="397" y="359" width="178" height="52" rx="6" fill="#DBF0E9"/>
+<text x="486" y="393" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<text x="671" y="222" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">7 only</text>
+<rect x="582" y="239" width="178" height="52" rx="6" fill="#E8EEEE"/>
+<text x="671" y="273" font-size="23" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="582" y="299" width="178" height="52" rx="6" fill="#E8EEEE"/>
+<text x="671" y="333" font-size="23" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="582" y="359" width="178" height="52" rx="6" fill="#DBF0E9"/>
+<text x="671" y="393" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="856" y="222" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Both 5 and 7</text>
+<rect x="767" y="239" width="178" height="52" rx="6" fill="#DBF0E9"/>
+<text x="856" y="273" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="767" y="299" width="178" height="52" rx="6" fill="#DBF0E9"/>
+<text x="856" y="333" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="767" y="359" width="178" height="52" rx="6" fill="#DBF0E9"/>
+<text x="856" y="393" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="277" y="466" font-size="21" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">Both rows hit     37 / 105</text>
+<text x="736" y="466" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">Distinct witnesses     13 / 105</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At t = 2 both translated numbers are multiples of 3. Neither row has a second witness on its list.</text>
+</g>
+</svg>

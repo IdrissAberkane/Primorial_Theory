@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-41-title pt25-41-desc">
+<title id="pt25-41-title">Which cofactor reaches the window?</title>
+<desc id="pt25-41-desc">The cofactor 89 fits the interval from 23 to 89. The cofactors 443 and 235 exceed the respective ceilings 154 and 103. Two other trials, 45 and 27, are multiples of 3.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.41</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Which cofactor reaches the window?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For trial a, find the least b ≥ a with b = 1 modulo 2p and ab = N modulo 21. Here N is the Mersenne number.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="62" y="169" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">p</text>
+<text x="143" y="169" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Trial a</text>
+<rect x="288" y="155" width="25" height="16" rx="3" fill="#E1ECFB"/>
+<text x="327" y="169" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Allowed size of b</text>
+<circle cx="556" cy="164" r="7" fill="#006E66"/>
+<text x="572" y="169" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Fits</text>
+<circle cx="715" cy="164" r="7" fill="#A74024"/>
+<text x="731" y="169" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Overshoots</text>
+<text x="62" y="240" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">11</text>
+<text x="143" y="240" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">23</text>
+<line x1="245.0" y1="233" x2="938.0" y2="233" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="280.42" y="221" width="101.63999999999999" height="24" rx="2" fill="#E1ECFB"/>
+<line x1="280.42" y1="221" x2="280.42" y2="245" stroke="#215EA6" stroke-width="1.5"/>
+<text x="280.42" y="266" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">23</text>
+<line x1="382.06" y1="221" x2="382.06" y2="245" stroke="#215EA6" stroke-width="1.5"/>
+<text x="382.06" y="266" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">89</text>
+<circle cx="382.06" cy="233" r="8" fill="#006E66"/>
+<text x="382.06" y="212" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">89</text>
+<text x="62" y="325" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">13</text>
+<text x="143" y="325" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">53</text>
+<line x1="245.0" y1="318" x2="938.0" y2="318" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="326.62" y="306" width="155.53999999999996" height="24" rx="2" fill="#E1ECFB"/>
+<line x1="326.62" y1="306" x2="326.62" y2="330" stroke="#215EA6" stroke-width="1.5"/>
+<text x="326.62" y="351" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">53</text>
+<line x1="482.15999999999997" y1="306" x2="482.15999999999997" y2="330" stroke="#215EA6" stroke-width="1.5"/>
+<text x="482.15999999999997" y="351" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">154</text>
+<line x1="485.15999999999997" y1="318" x2="927.22" y2="318" stroke="#A74024" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="927.22" cy="318" r="8" fill="#A74024"/>
+<text x="927.22" y="297" font-size="20" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">443</text>
+<text x="62" y="410" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">13</text>
+<text x="143" y="410" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">79</text>
+<line x1="245.0" y1="403" x2="938.0" y2="403" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="366.65999999999997" y="391" width="36.960000000000036" height="24" rx="2" fill="#E1ECFB"/>
+<line x1="366.65999999999997" y1="391" x2="366.65999999999997" y2="415" stroke="#215EA6" stroke-width="1.5"/>
+<text x="366.65999999999997" y="436" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">79</text>
+<line x1="403.62" y1="391" x2="403.62" y2="415" stroke="#215EA6" stroke-width="1.5"/>
+<text x="403.62" y="436" font-size="16" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">103</text>
+<line x1="406.62" y1="403" x2="606.9000000000001" y2="403" stroke="#A74024" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="606.9000000000001" cy="403" r="8" fill="#A74024"/>
+<text x="606.9000000000001" y="382" font-size="20" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">235</text>
+<text x="500" y="477" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">The interval runs from a to the integer part of N/a. The first pair gives 23 × 89 = 2047.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The other trials, 45 and 27, already fail modulo 3. No cofactor can work for either one.</text>
+</g>
+</svg>

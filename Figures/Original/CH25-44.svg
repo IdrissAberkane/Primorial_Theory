@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-44-title pt25-44-desc">
+<title id="pt25-44-title">Haar means and actual prime divisors</title>
+<desc id="pt25-44-desc">At indices from 7 to 41 the displayed means are all below 0.05. At 29 the Mersenne number has three prime divisors within the search, as does the Fibonacci number at 37.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.44</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Haar means and actual prime divisors</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Bar height gives the sum of reciprocal trial primes. The numbers below count actual prime divisors at t = 0.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="542" y="150" width="17" height="17" rx="3" fill="#006E66"/>
+<text x="570" y="165" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Mersenne</text>
+<rect x="756" y="150" width="17" height="17" rx="3" fill="#215EA6"/>
+<text x="784" y="165" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Fibonacci</text>
+<text x="40" y="165" font-size="15" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">HAAR MEAN</text>
+<line x1="155" y1="358" x2="960" y2="358" stroke="#CCD9DB" stroke-width="1"/>
+<text x="128" y="363" font-size="16" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">0.00</text>
+<line x1="155" y1="325" x2="960" y2="325" stroke="#CCD9DB" stroke-width="1"/>
+<text x="128" y="330" font-size="16" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">0.01</text>
+<line x1="155" y1="292" x2="960" y2="292" stroke="#CCD9DB" stroke-width="1"/>
+<text x="128" y="297" font-size="16" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">0.02</text>
+<line x1="155" y1="259" x2="960" y2="259" stroke="#CCD9DB" stroke-width="1"/>
+<text x="128" y="264" font-size="16" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">0.03</text>
+<line x1="155" y1="226" x2="960" y2="226" stroke="#CCD9DB" stroke-width="1"/>
+<text x="128" y="231" font-size="16" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">0.04</text>
+<line x1="155" y1="193" x2="960" y2="193" stroke="#CCD9DB" stroke-width="1"/>
+<text x="128" y="198" font-size="16" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">0.05</text>
+<text x="40" y="389" font-size="16" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Index p</text>
+<text x="40" y="433" font-size="17" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">Mersenne</text>
+<text x="195" y="389" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<line x1="170" y1="358" x2="193" y2="358" stroke="#006E66" stroke-width="3"/>
+<text x="195" y="433" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="275" y="389" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="250" y="214.522" width="23" height="143.478" rx="2" fill="#006E66"/>
+<rect x="247" y="411" width="56" height="32" rx="4" fill="#DBF0E9"/>
+<text x="275" y="433" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="355" y="389" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="330" y="253.964" width="23" height="104.036" rx="2" fill="#006E66"/>
+<text x="355" y="433" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="435" y="389" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">17</text>
+<rect x="410" y="277.317" width="23" height="80.683" rx="2" fill="#006E66"/>
+<text x="435" y="433" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="515" y="389" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">19</text>
+<rect x="490" y="300.335" width="23" height="57.665" rx="2" fill="#006E66"/>
+<text x="515" y="433" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="595" y="389" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">23</text>
+<rect x="570" y="204.454" width="23" height="153.546" rx="2" fill="#006E66"/>
+<rect x="567" y="411" width="56" height="32" rx="4" fill="#DBF0E9"/>
+<text x="595" y="433" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="675" y="389" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">29</text>
+<rect x="650" y="223.008" width="23" height="134.992" rx="2" fill="#006E66"/>
+<rect x="647" y="411" width="56" height="32" rx="4" fill="#DBF0E9"/>
+<text x="675" y="433" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="755" y="389" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">31</text>
+<rect x="730" y="283.76" width="23" height="74.24" rx="2" fill="#006E66"/>
+<text x="755" y="433" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="835" y="389" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">37</text>
+<rect x="810" y="259.028" width="23" height="98.972" rx="2" fill="#006E66"/>
+<rect x="807" y="411" width="56" height="32" rx="4" fill="#DBF0E9"/>
+<text x="835" y="433" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="915" y="389" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">41</text>
+<rect x="890" y="250.507" width="23" height="107.493" rx="2" fill="#006E66"/>
+<rect x="887" y="411" width="56" height="32" rx="4" fill="#DBF0E9"/>
+<text x="915" y="433" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="40" y="469" font-size="17" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">Fibonacci</text>
+<line x1="197" y1="358" x2="220" y2="358" stroke="#215EA6" stroke-width="3"/>
+<text x="195" y="469" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="277" y1="358" x2="300" y2="358" stroke="#215EA6" stroke-width="3"/>
+<text x="275" y="469" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="357" y1="358" x2="380" y2="358" stroke="#215EA6" stroke-width="3"/>
+<text x="355" y="469" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="437" y1="358" x2="460" y2="358" stroke="#215EA6" stroke-width="3"/>
+<text x="435" y="469" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="517" y="268.81100000000004" width="23" height="89.189" rx="2" fill="#215EA6"/>
+<rect x="487" y="447" width="56" height="32" rx="4" fill="#E1ECFB"/>
+<text x="515" y="469" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="597" y="239.959" width="23" height="118.041" rx="2" fill="#215EA6"/>
+<text x="595" y="469" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="677" y="230.09300000000002" width="23" height="127.907" rx="2" fill="#215EA6"/>
+<text x="675" y="469" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="757" y="246.457" width="23" height="111.543" rx="2" fill="#215EA6"/>
+<rect x="727" y="447" width="56" height="32" rx="4" fill="#E1ECFB"/>
+<text x="755" y="469" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="837" y="218.146" width="23" height="139.854" rx="2" fill="#215EA6"/>
+<rect x="807" y="447" width="56" height="32" rx="4" fill="#E1ECFB"/>
+<text x="835" y="469" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="917" y="222.48" width="23" height="135.52" rx="2" fill="#215EA6"/>
+<rect x="887" y="447" width="56" height="32" rx="4" fill="#E1ECFB"/>
+<text x="915" y="469" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">These are the full progressions up to the square root, before imposing any extra residue filters.</text>
+</g>
+</svg>

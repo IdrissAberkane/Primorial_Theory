@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-49-title pt25-49-desc">
+<title id="pt25-49-title">How often does an entire block miss?</title>
+<desc id="pt25-49-desc">The limiting probabilities that no row has a hit are one half for the basic Mersenne trials, one quarter for basic Fibonacci trials and one over the square root of two for both filtered lists.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.49</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How often does an entire block miss?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">A miss means no trial prime divides a shifted term. Take one common shift over all prime indices X &lt; p ≤ 2X.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="105" y="169" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Sequence</text>
+<text x="247" y="169" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Trials</text>
+<text x="352" y="169" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">d</text>
+<text x="639" y="169" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Limiting probability of zero hits</text>
+<text x="45" y="218" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">Mersenne</text>
+<text x="247" y="218" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Basic</text>
+<text x="352" y="218" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="421" y="196" width="428" height="30" rx="4" fill="#E8EEEE"/>
+<rect x="421" y="196" width="214.0" height="30" rx="3" fill="#006E66"/>
+<text x="905" y="218" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1/2</text>
+<text x="45" y="279" font-size="19" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">Fibonacci</text>
+<text x="247" y="279" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Basic</text>
+<text x="352" y="279" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="421" y="257" width="428" height="30" rx="4" fill="#E8EEEE"/>
+<rect x="421" y="257" width="107.0" height="30" rx="3" fill="#215EA6"/>
+<text x="905" y="279" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1/4</text>
+<text x="45" y="340" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">Mersenne</text>
+<text x="247" y="340" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Filtered</text>
+<text x="352" y="340" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1/2</text>
+<rect x="421" y="318" width="428" height="30" rx="4" fill="#E8EEEE"/>
+<rect x="421" y="318" width="302.642" height="30" rx="3" fill="#006E66"/>
+<text x="905" y="340" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1/√2</text>
+<text x="45" y="401" font-size="19" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">Fibonacci</text>
+<text x="247" y="401" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Filtered</text>
+<text x="352" y="401" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1/2</text>
+<rect x="421" y="379" width="428" height="30" rx="4" fill="#E8EEEE"/>
+<rect x="421" y="379" width="302.642" height="30" rx="3" fill="#215EA6"/>
+<text x="905" y="401" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1/√2</text>
+<text x="421" y="441" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0%</text>
+<text x="528" y="441" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">25%</text>
+<text x="635" y="441" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">50%</text>
+<text x="742" y="441" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">75%</text>
+<text x="849" y="441" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">100%</text>
+<line x1="40" y1="302" x2="960" y2="302" stroke="#CCD9DB" stroke-width="1"/>
+<text x="500" y="478" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">The limiting Poisson mean is d times the natural logarithm of 2.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The filters preserve the divisibility test at t = 0. They change how often other translations pass it.</text>
+</g>
+</svg>

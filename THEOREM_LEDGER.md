@@ -833,6 +833,23 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH25.THM017](Chapters/CH25.md) | The price of missing a shell of cubes | proved | CH25.LEM001, CH25.PROP001, CH25.THM001, CH25.PROP017, CH25.LEM022, CH25.LEM023 | partial |
 | [CH25.THM018](Chapters/CH25.md) | What changes with the resolution? | proved | CH25.LEM001, CH25.THM005, CH25.PROP017, CH25.THM017 | partial |
 | [CH25.THM019](Chapters/CH25.md) | An ordinary address can be rarer than a void | proved | CH25.THM005, CH25.PROP017, CH25.LEM022, CH25.THM017, CH25.THM018 | partial |
+| [CH25.LEM024](Chapters/CH25.md) | Which indices have to be tested? | proved | CH23.THM024, CH23.PROP015 | partial |
+| [CH25.PROP018](Chapters/CH25.md) | Four volumes in the Mersenne calculation | proved | CH23.THM024, CH23.THM026, CH23.COR017, CH23.THM028, CH23.PROP016, CH25.LEM024 | partial |
+| [CH25.LEM025](Chapters/CH25.md) | Both Fibonacci progressions | proved | CH23.PROP015, CH25.LEM024, CH25.PROP018 | partial |
+| [CH25.LEM026](Chapters/CH25.md) | Extra congruences that preserve every physical hit | proved | CH25.PROP018, CH25.LEM025, CH23.PROP015 | partial |
+| [CH25.PROP019](Chapters/CH25.md) | The count, the frequency and the price of one hit | proved | CH25.LEM001, CH25.PROP001, CH25.PROP018, CH25.LEM025, CH25.LEM026, CH23.PROP016 | partial |
+| [CH25.LEM027](Chapters/CH25.md) | How little weight the early primes carry | proved | CH25.LEM002, CH25.LEM025, CH25.PROP019 | partial |
+| [CH25.THM020](Chapters/CH25.md) | The leading weight of each list | proved | CH21.PROP007, CH25.LEM026, CH25.LEM027, CH25.PROP019 | partial |
+| [CH25.THM021](Chapters/CH25.md) | The price of a matching | proved | CH25.LEM001, CH25.LEM024, CH25.PROP019, CH25.LEM027 | partial |
+| [CH25.PROP020](Chapters/CH25.md) | When one prime can pretend to be many | proved | CH25.THM021, CH23.PROP015 | partial |
+| [CH25.LEM028](Chapters/CH25.md) | Almost all the weight can be assigned to separate rows | proved | CH25.THM020, CH25.THM021, CH25.LEM026 | partial |
+| [CH25.THM022](Chapters/CH25.md) | The sharp price of a compulsory hit on every row | proved | CH25.LEM001, CH25.THM020, CH25.THM021, CH25.LEM028 | partial |
+| [CH25.COR007](Chapters/CH25.md) | Accumulation over every late index | proved | CH25.THM020, CH25.THM021, CH25.LEM028, CH25.THM022 | partial |
+| [CH25.PROP021](Chapters/CH25.md) | A general sequence and two opposite outcomes | proved | CH23.PROP015, CH25.LEM024, CH25.THM021, CH25.PROP020 | partial |
+| [CH25.THM023](Chapters/CH25.md) | A Poisson law and the price of an empty block | proved | CH25.THM020, CH25.LEM028, CH25.THM022 | partial |
+| [CH25.THM024](Chapters/CH25.md) | A single address across all heights | proved | CH25.THM020, CH25.LEM027, CH25.LEM028, CH25.THM023 | partial |
+| [CH25.THM025](Chapters/CH25.md) | Arbitrary prime patterns at Mersenne growth | proved | CH21.PROP007, CH23.PROP015, CH25.PROP021, CH25.THM020, CH25.COR007, CH25.THM024 | partial |
+| [CH25.COR008](Chapters/CH25.md) | One failure, many failures and the price of a tail | proved | CH25.LEM001, CH25.THM002, CH25.COR001, CH25.COR002, CH25.PROP004, CH25.THM004, CH25.THM006, CH25.THM007, CH25.THM008, CH25.PROP014, CH25.COR004, CH25.THM021, CH25.COR007 | partial |
 
 ## Approved objectives
 
@@ -871,7 +888,7 @@ The [edition index](Ledger/edition.json) records the source of each brief. Sessi
 
 | Chapter | Preparation | Planned inputs | Registered claims |
 |---|---|---|---:|
-| [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 65 |
+| [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 82 |
 
 ## Conditional uses of the CCT rate
 

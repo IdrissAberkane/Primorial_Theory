@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt25-48-title pt25-48-desc">
+<title id="pt25-48-title">A compulsory hit at every prime index</title>
+<desc id="pt25-48-desc">For indices 2, 3, 5, 7, 11 and 13, all square terms are composite. Each additional hit requires the corresponding prime to divide t. The joint probability through 13 equals one in 30030.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 25      ·      FIG. 25.48</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">A compulsory hit at every prime index</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Compare the two strong divisibility sequences n and n². At p² use the single trial p and the shift p² + t.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="66" y="169" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">p</text>
+<text x="157" y="169" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">n</text>
+<text x="241" y="169" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">n²</text>
+<text x="389" y="169" font-size="17" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">Joint mass</text>
+<rect x="557" y="154" width="23" height="17" rx="3" fill="#E1ECFB"/>
+<text x="590" y="169" font-size="17" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">Prior bits</text>
+<rect x="728" y="154" width="23" height="17" rx="3" fill="#006E66"/>
+<text x="761" y="169" font-size="17" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">Added bits</text>
+<text x="66" y="215" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="157" y="215" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="241" y="215" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<text x="441" y="215" font-size="19" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">1/2</text>
+<rect x="497.0" y="197" width="26.0" height="22" rx="3" fill="#006E66"/>
+<text x="960" y="214" font-size="17" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">1.00</text>
+<text x="66" y="259" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="157" y="259" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="241" y="259" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">9</text>
+<text x="441" y="259" font-size="19" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">1/6</text>
+<rect x="497" y="241" width="26.0" height="22" rx="3" fill="#E1ECFB"/>
+<rect x="523.0" y="241" width="41.209" height="22" rx="3" fill="#006E66"/>
+<text x="960" y="258" font-size="17" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">2.58</text>
+<text x="66" y="303" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="157" y="303" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<text x="241" y="303" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">25</text>
+<text x="441" y="303" font-size="19" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">1/30</text>
+<rect x="497" y="285" width="67.209" height="22" rx="3" fill="#E1ECFB"/>
+<rect x="564.2090000000001" y="285" width="60.37" height="22" rx="3" fill="#006E66"/>
+<text x="960" y="302" font-size="17" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">4.91</text>
+<text x="66" y="347" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<text x="157" y="347" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">7</text>
+<text x="241" y="347" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">49</text>
+<text x="441" y="347" font-size="19" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">1/210</text>
+<rect x="497" y="329" width="127.579" height="22" rx="3" fill="#E1ECFB"/>
+<rect x="624.579" y="329" width="72.991" height="22" rx="3" fill="#006E66"/>
+<text x="960" y="346" font-size="17" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">7.71</text>
+<text x="66" y="391" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<text x="157" y="391" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">11</text>
+<text x="241" y="391" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">121</text>
+<text x="441" y="391" font-size="19" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">1/2,310</text>
+<rect x="497" y="373" width="200.57" height="22" rx="3" fill="#E1ECFB"/>
+<rect x="697.5699999999999" y="373" width="89.946" height="22" rx="3" fill="#006E66"/>
+<text x="960" y="390" font-size="17" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">11.17</text>
+<text x="66" y="435" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<text x="157" y="435" font-size="20" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">13</text>
+<text x="241" y="435" font-size="20" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">169</text>
+<text x="441" y="435" font-size="19" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">1/30,030</text>
+<rect x="497" y="417" width="290.516" height="22" rx="3" fill="#E1ECFB"/>
+<rect x="787.5160000000001" y="417" width="96.211" height="22" rx="3" fill="#006E66"/>
+<text x="960" y="434" font-size="17" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">14.87</text>
+<line x1="496" y1="459" x2="886" y2="459" stroke="#CCD9DB" stroke-width="1"/>
+<text x="496" y="480" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<text x="574" y="480" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<text x="652" y="480" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="730" y="480" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">9</text>
+<text x="808" y="480" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">12</text>
+<text x="886" y="480" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">15</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Through 13, exactly one of the 30,030 phases hits every square term. The ordinary origin is that phase.</text>
+</g>
+</svg>

@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 035 · 14 December 2026 · [Chapter 25 VI](Chapters/CH25.md#prime-witnesses) · [Verification](Sessions/035.md) · Prompt 06 of 40 complete**
+
+Chapter 25 closes with equations (187)–(235). Under one translation the distinct-witness price through $T$ from a fixed sufficiently late start is asymptotic to $T/\log 2$ bits. Both filtered lists have the same coefficient $d=1/2$. Almost every translation has $d\log T$ hit rows asymptotically. Strong divisibility permits any prime-index pattern even at Mersenne growth. The two infinitude questions stay open. The project has 842 records. Chapter 25 has 82 proofs and 50 figures.
+
+**Next means prompt 07 of the [grand roadmap](GRAND_ROADMAP.md), Chapter 26 I–III.** Use [027](Sessions/027.md) and open *Riemann, Robin and the layers of a primorial* in Book IX. Extend the ordered edition and its chapter checks as needed. Normalize Robin’s criterion above 5040 with the triple logarithm. Prove the prime exchanges, the nested primorial form and the projective Haar law of digit trains. Separate the exact factorial examples from the general structure. Reserve the half-window and Dickman limit for prompt 08. Start CH26 at equation (1) and use session 036.
+
 **Session 034 · 14 December 2026 · [Chapter 25 V](Chapters/CH25.md#mirrors-cubes) · [Verification](Sessions/034.md) · Prompt 05 of 40 complete**
 
 Equations (136)–(186) give the one-bit mirror criterion for both three-unit-fraction problems, the independent sign count, and a separate bound for input taboos. For three signed cubes, the admissible targets pass every congruence test. With the prescribed prime per dyadic height, missing every late shell through $T$ costs order $\log T$ bits. A different resolution can change that cost. For cube targets the actual integer origin realizes a larger order $(\log T)^2$ cost by preserving whole lines of solutions. The universal representation problems are open. The project has 825 records.

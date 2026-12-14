@@ -24162,5 +24162,504 @@
     ],
     "review": "PROOF_AUDIT.md · Session 034 · 14 December 2026 · CH25.THM019",
     "supersedes": null
+  },
+  {
+    "id": "CH25.LEM024",
+    "title": "Which indices have to be tested?",
+    "hypotheses": "Positive Mersenne or Fibonacci indices. F4 is exceptional.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH23.THM024",
+      "CH23.PROP015"
+    ],
+    "figures": [
+      "Figures/Original/CH25-41.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.LEM024",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP018",
+    "title": "Four volumes in the Mersenne calculation",
+    "hypotheses": "Odd prime exponent. Full target test under the stated size bound.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.02",
+      "GEN.P01",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH23.THM024",
+      "CH23.THM026",
+      "CH23.COR017",
+      "CH23.THM028",
+      "CH23.PROP016",
+      "CH25.LEM024"
+    ],
+    "figures": [
+      "Figures/Original/CH25-41.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.PROP018",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM025",
+    "title": "Both Fibonacci progressions",
+    "hypotheses": "Fibonacci at a prime index above five. Both signs and both floors.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ARC.S05.01",
+      "ARC.S07.02"
+    ],
+    "uses": [
+      "CH23.PROP015",
+      "CH25.LEM024",
+      "CH25.PROP018"
+    ],
+    "figures": [
+      "Figures/Original/CH25-42.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.LEM025",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM026",
+    "title": "Extra congruences that preserve every physical hit",
+    "hypotheses": "Prime indices above five. Basic and filtered lists.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R40",
+      "ARC.S07.02"
+    ],
+    "uses": [
+      "CH25.PROP018",
+      "CH25.LEM025",
+      "CH23.PROP015"
+    ],
+    "figures": [
+      "Figures/Original/CH25-42.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.LEM026",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP019",
+    "title": "The count, the frequency and the price of one hit",
+    "hypotheses": "Finite row, unconditioned common translation, frequencies over all original positions.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P07",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.PROP001",
+      "CH25.PROP018",
+      "CH25.LEM025",
+      "CH25.LEM026",
+      "CH23.PROP016"
+    ],
+    "figures": [
+      "Figures/Original/CH25-43.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.PROP019",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM027",
+    "title": "How little weight the early primes carry",
+    "hypotheses": "Dyadic progression indices, with primes dividing the step omitted from the sieve.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH25.LEM002",
+      "CH25.LEM025",
+      "CH25.PROP019"
+    ],
+    "figures": [
+      "Figures/Original/CH25-44.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.LEM027",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM020",
+    "title": "The leading weight of each list",
+    "hypotheses": "Fixed list among the four in (196). Siegel–Walfisz as in CH21 (54).",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ISO.R38",
+      "ARC.S08.05"
+    ],
+    "uses": [
+      "CH21.PROP007",
+      "CH25.LEM026",
+      "CH25.LEM027",
+      "CH25.PROP019"
+    ],
+    "figures": [
+      "Figures/Original/CH25-44.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.THM020",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM021",
+    "title": "The price of a matching",
+    "hypotheses": "Finite lists, invertible coefficients, pairwise coprime physical values and exact composite test.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P07",
+      "GEN.P08",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.LEM024",
+      "CH25.PROP019",
+      "CH25.LEM027"
+    ],
+    "figures": [
+      "Figures/Original/CH25-45.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.THM021",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP020",
+    "title": "When one prime can pretend to be many",
+    "hypotheses": "Square sequence at prime indices above three, lists containing 3 and the index.",
+    "status": "proved",
+    "sources": [
+      "GEN.P08",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH25.THM021",
+      "CH23.PROP015"
+    ],
+    "figures": [
+      "Figures/Original/CH25-46.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.PROP020",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.LEM028",
+    "title": "Almost all the weight can be assigned to separate rows",
+    "hypotheses": "One family and list, fixed ratio of block endpoints. Inputs of (206) and PNT.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P07",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH25.THM020",
+      "CH25.THM021",
+      "CH25.LEM026"
+    ],
+    "figures": [
+      "Figures/Original/CH25-47.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.LEM028",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM022",
+    "title": "The sharp price of a compulsory hit on every row",
+    "hypotheses": "One common phase on a dyadic block. Optional preselected exclusions within the block that preserve zero.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P07",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.THM020",
+      "CH25.THM021",
+      "CH25.LEM028"
+    ],
+    "figures": [
+      "Figures/Original/CH25-47.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.THM022",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.COR007",
+    "title": "Accumulation over every late index",
+    "hypotheses": "Fixed sufficiently late start and one unconditioned translation.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "ISO.R38",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH25.THM020",
+      "CH25.THM021",
+      "CH25.LEM028",
+      "CH25.THM022"
+    ],
+    "figures": [
+      "Figures/Original/CH25-47.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.COR007",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.PROP021",
+    "title": "A general sequence and two opposite outcomes",
+    "hypotheses": "General strong divisibility, coprime indices, complete prime lists and unit strides.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "ARC.S05.01",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH23.PROP015",
+      "CH25.LEM024",
+      "CH25.THM021",
+      "CH25.PROP020"
+    ],
+    "figures": [
+      "Figures/Original/CH25-48.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.PROP021",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM023",
+    "title": "A Poisson law and the price of an empty block",
+    "hypotheses": "One fixed list. Unconditioned or the block conditioning of (215).",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P08",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH25.THM020",
+      "CH25.LEM028",
+      "CH25.THM022"
+    ],
+    "figures": [
+      "Figures/Original/CH25-49.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.THM023",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM024",
+    "title": "A single address across all heights",
+    "hypotheses": "One unconditioned translation for all prime indices.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P08",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH25.THM020",
+      "CH25.LEM027",
+      "CH25.LEM028",
+      "CH25.THM023"
+    ],
+    "figures": [
+      "Figures/Original/CH25-49.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.THM024",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.THM025",
+    "title": "Arbitrary prime patterns at Mersenne growth",
+    "hypotheses": "Any subset of primes. Siegel–Walfisz, no assumed recurrence.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.01",
+      "GEN.P01",
+      "GEN.P06",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH21.PROP007",
+      "CH23.PROP015",
+      "CH25.PROP021",
+      "CH25.THM020",
+      "CH25.COR007",
+      "CH25.THM024"
+    ],
+    "figures": [
+      "Figures/Original/CH25-50.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeWitnesses.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.THM025",
+    "supersedes": null
+  },
+  {
+    "id": "CH25.COR008",
+    "title": "One failure, many failures and the price of a tail",
+    "hypotheses": "A fixed family under the stated earlier hypotheses. Separated cutoffs for intersections, positive exponents for a union.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P07",
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH25.LEM001",
+      "CH25.THM002",
+      "CH25.COR001",
+      "CH25.COR002",
+      "CH25.PROP004",
+      "CH25.THM004",
+      "CH25.THM006",
+      "CH25.THM007",
+      "CH25.THM008",
+      "CH25.PROP014",
+      "CH25.COR004",
+      "CH25.THM021",
+      "CH25.COR007"
+    ],
+    "figures": [
+      "Figures/Original/CH25-47.svg"
+    ],
+    "lean": [
+      "Lean/Checked/TranslatedWindow.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch25_witnesses.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.COR008",
+    "supersedes": null
   }
 ]
