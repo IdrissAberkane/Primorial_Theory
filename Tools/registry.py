@@ -27,7 +27,7 @@ PLANNED_CONTINUATION = r"""<a id="planned-continuation"></a>
 
 ## Planned continuation · Chapters 25–27
 
-The original eight books end with Chapter 24. All three chapters below are in preparation. The [status page](ROADMAP_STATUS.md) distinguishes the writing plan from the results already in the manuscript.
+The [grand roadmap](GRAND_ROADMAP.md) gives the audit and numbered plan for the single-file edition. The original eight books end with Chapter 24. All three chapters below are in preparation. The [status page](ROADMAP_STATUS.md) distinguishes the writing plan from the results already in the manuscript.
 
 ### CH25 · Arithmetic volumes and the cost of a counterexample
 

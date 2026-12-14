@@ -6,6 +6,8 @@
 
 [Master roadmap](ROADMAP.md) · [Current state](STATE.md) · [Theorem ledger](THEOREM_LEDGER.md) · [Proof audit](PROOF_AUDIT.md)
 
+**[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
+
 ## Chapters in preparation
 
 | Chapter | Scope and stage |
@@ -46,4 +48,4 @@ The [approved sequence](Archive/S12.md) names five principal objectives. The two
 
 ## Verification and delivery
 
-The [ledger](THEOREM_LEDGER.md) lists 160 imported results separately from 760 manuscript records, of which 758 are marked proved and two are open conjectures. Chapters 25–27 have no registered claims yet. The [formal reports](Lean/README.md) identify precisely which components Lean checks. The proofs also use written arguments and reproducible computations. The [assembly specification](Foundations/ASSEMBLY.md) is reserved for the requested single self-contained offline HTML. Assembly awaits explicit instruction.
+The [ledger](THEOREM_LEDGER.md) lists 160 imported results separately from 760 manuscript records, of which 758 are marked proved and two are open conjectures. Chapters 25–27 have no registered claims yet. The [formal reports](Lean/README.md) identify precisely which components Lean checks. The proofs also use written arguments and reproducible computations. The [assembly specification](Foundations/ASSEMBLY.md) is reserved for the requested single self-contained offline HTML. The present stage covers the audit and plan. Assembly follows the writing and proof reviews.

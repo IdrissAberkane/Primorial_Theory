@@ -148,4 +148,6 @@ The check compares each derived file against a fresh reconstruction in memory. I
 
 ## Delivery
 
+The [grand roadmap](GRAND_ROADMAP.md) records the source coverage audit, proposed ninth book, numbered work sequence and release checks. The [session record](Sessions/029.md) gives the reproducible inventory and verification scope.
+
 The eventual deliverable is **one self-contained offline HTML**. The [assembly specification](Foundations/ASSEMBLY.md) records its requirements. Only the six original source files are HTML at this stage.
