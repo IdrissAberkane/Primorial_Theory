@@ -110,6 +110,13 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | $L_i,c_i,T_i$ in (129)–(130) | Required modulus and residue for a test and cumulative least common multiple. |
 | $i(j),h(j),P_G,\varepsilon_G$ in (131)–(132) | Rank group and angle bin of prime $j$ starting at zero, conditional matrix and greatest row variation from uniform. |
 | $\lambda(P),R_j$ in (133)–(134) | Greatest variation between two rows and the common stochastic map applied after reading $j$. |
+| $M_x,N,P,W,h,L$ in Part N | $M_x=2^x-1$ with exponent indexing, $N=M_p$ for an odd prime exponent, ordinary and Mersenne primorials strictly below $p$, step $2p$ and $\operatorname{lcm}(W,2p)$. |
+| $\Gamma_m,\star,\Phi_a,g$ in (135)–(138) | Exponent image modulo $M_m$, its group operation, normalized lift and first overlap $\gcd(P,W)$. |
+| $U_n,F_n,Q$ in (139)–(140) | Strong divisibility sequence, Fibonacci sequence and Fibonacci matrix. |
+| $T,K,D,\ell_D,b_D,j$ in (141)–(144) | Target index, last trial index, face modulus, least cofactor index, cofactor and number of full turns in the product. |
+| $w,R,\theta_q,\nu_a$ in (147)–(150) | Sum of prime indices, accessible period, ordinary angle on the transformed axis and the equal-weight law across indices. |
+| $\mathcal D,X_z,\lambda,Q$ in (151)–(152) | Units equal to one modulo the step, count of pairs for a target, uniform mean and product law from the two intervals. |
+| $\Gamma_q^\times,S,D$ in (153)–(154) | Nonzero transported ticks, indices shared by both genuine factors and the product of their entire moduli. |
 
 ### Taboo spectra in [Chapter 22](../Chapters/CH22.md)
 

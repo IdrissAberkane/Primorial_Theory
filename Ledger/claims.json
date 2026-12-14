@@ -21359,5 +21359,317 @@
     ],
     "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.COR016",
     "supersedes": null
+  },
+  {
+    "id": "CH23.THM024",
+    "title": "Exact transport of the exponent clocks",
+    "hypotheses": "Exponents read on the same finite family of indices, with matching weights and observations.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S07.02",
+      "ARC.S07.03",
+      "GEN.P01",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH02.LEM001",
+      "CH03.LEM003",
+      "CH05.THM002",
+      "CH10.LEM001",
+      "CH23.THM023"
+    ],
+    "figures": [
+      "Figures/Original/CH23-39.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MersenneTransport.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_mersenne.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM024",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM025",
+    "title": "Vertical transport and the overlap of prime powers",
+    "hypotheses": "One Mersenne axis or the full product at fixed prime cutoff. Mixed bases require the stated local valuations and affine legality.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.01",
+      "ARC.S05.02",
+      "ARC.S05.04",
+      "ARC.S05.05",
+      "GEN.P18",
+      "PFM.L23"
+    ],
+    "uses": [
+      "CH23.THM024",
+      "CH01.THM004",
+      "CH03.COR001",
+      "CH23.PROP014"
+    ],
+    "figures": [
+      "Figures/Original/CH23-39.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MersenneTransport.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_mersenne.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM025",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP015",
+    "title": "What every strong divisibility sequence transports",
+    "hypotheses": "Normalized positive strong divisibility sequence with initial zero. Projective period for Fibonacci with odd modulus or a multiple of four.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.01",
+      "ARC.S05.02",
+      "ARC.S05.06",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH23.THM024",
+      "CH23.THM025",
+      "CH01.LEM001",
+      "CH03.THM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-39.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MersenneTransport.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_mersenne.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.PROP015",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM026",
+    "title": "Chinese overshoot for a factor and its cofactor",
+    "hypotheses": "Odd prime exponent, progression including both endpoints and a divisor of the master product.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.02",
+      "ARC.S03.02",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH05.PROP001",
+      "CH05.PROP003",
+      "CH23.THM024",
+      "CH23.PROP014"
+    ],
+    "figures": [
+      "Figures/Original/CH23-40.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MersenneTransport.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_mersenne.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM026",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR017",
+    "title": "The same two clocks separate 11 and 13",
+    "hypotheses": "Prime exponents 11 and 13, face of modulus 21 and ordered factors.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.02",
+      "ARC.S03.02",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH23.THM024",
+      "CH23.THM026"
+    ],
+    "figures": [
+      "Figures/Original/CH23-40.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MersenneTransport.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_mersenne.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.COR017",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM027",
+    "title": "Three mirror trees and the number of early representatives",
+    "hypotheses": "Each tree uses one mirror family on independently selectable coprime axes, subject to the stated size bounds.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S03.03",
+      "ARC.S07.02",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH02.LEM002",
+      "CH02.THM001",
+      "CH23.PROP013",
+      "CH23.THM024",
+      "CH23.THM026"
+    ],
+    "figures": [
+      "Figures/Original/CH23-41.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MersenneTransport.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_mersenne.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM027",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM028",
+    "title": "The resolution at which the two windows diverge",
+    "hypotheses": "Uniform trials before sieving, prime exponent tending to infinity and a fixed number of distinct axes for the averages.",
+    "status": "proved",
+    "sources": [
+      "GEN.P01",
+      "GEN.P06",
+      "ISO.R38",
+      "ARC.S07.02"
+    ],
+    "uses": [
+      "CH01.PROP001",
+      "CH20.LEM001",
+      "CH20.THM001",
+      "CH05.PROP003",
+      "CH23.THM024",
+      "CH23.THM026"
+    ],
+    "figures": [
+      "Figures/Original/CH23-42.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MersenneTransport.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_mersenne.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM028",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM029",
+    "title": "The angular spectrum of almost every trial after sieving",
+    "hypotheses": "Uniform trial index with or without the unit sieve. One angle per prime index. Prime number theorem and Mertens product as in Chapter 20.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.02",
+      "ARC.S07.03",
+      "ARC.S07.04",
+      "GEN.P06",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH05.LEM002",
+      "CH05.THM002",
+      "CH05.PROP003",
+      "CH20.THM002",
+      "CH23.THM024",
+      "CH23.THM028"
+    ],
+    "figures": [
+      "Figures/Original/CH23-42.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MersenneTransport.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_mersenne.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM029",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP016",
+    "title": "What de Finetti can price at the scale of one visit",
+    "hypotheses": "Combined modulus larger than the target to the power three halves. Uniform comparison over the specified group.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S07.02",
+      "ARC.S09.03",
+      "ARC.S10.02",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH23.THM019",
+      "CH23.THM026",
+      "CH23.THM027",
+      "CH23.THM029"
+    ],
+    "figures": [
+      "Figures/Original/CH23-41.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MersenneTransport.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_mersenne.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.PROP016",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM030",
+    "title": "A genuine factor pair can share very few transported axes",
+    "hypotheses": "Both ticks in the nonzero exponent image on a prime index, with actual factors required for the simultaneous bound.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S03.03",
+      "ARC.S07.02",
+      "GEN.P01",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH05.PROP001",
+      "CH05.PROP003",
+      "CH23.THM024",
+      "CH23.THM026",
+      "CH23.THM027",
+      "CH23.THM028",
+      "CH23.PROP016"
+    ],
+    "figures": [
+      "Figures/Original/CH23-43.svg"
+    ],
+    "lean": [
+      "Lean/Checked/MersenneTransport.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_mersenne.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM030",
+    "supersedes": null
   }
 ]

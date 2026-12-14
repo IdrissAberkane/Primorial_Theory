@@ -1250,3 +1250,22 @@ Codex, arithmetic and finite-computation review. The address uniqueness conventi
 | CH23.COR016 | The two input laws undergo exactly the same successive stochastic readings with no additional information about the original row. | Total variation contracts by the largest row distance at each reading. An observer retaining the entire code need not experience this contraction. |
 
 **Evidence.** [Session 025.7](Sessions/025.7.md) records the six written proofs with 25 links, the finite table tests, four coloured figures and 19 checked Lean components. The numerical calculations test finite cases only. The analytic proofs use no open claims.
+
+## Session 025.8 · 14 December 2026 · The Mersenne transform and Chinese overshoot
+
+**Reviewer.** Codex. [Part N of Chapter 23](Chapters/CH23.md#mersenne-transform) distinguishes transported exponents, trial factors and the specified target. The two window decisions and the infinitude questions are outside the proved implications.
+
+| ID | Hypotheses and scope | Review |
+|---|---|---|
+| CH23.THM024 | Exponents read on the same finite family of indices, with matching weights and observations. | Invert the ticks logarithmically and compare to uniform on the image. The full residue ring has a separate support loss. |
+| CH23.THM025 | One Mersenne axis or the full product at fixed prime cutoff. Mixed bases require the stated local valuations and affine legality. | Lift the binomial through each prime power, take the least common multiple of the periods and remove the first overlap. |
+| CH23.PROP015 | Normalized positive strong divisibility sequence with initial zero. Projective period for Fibonacci with odd modulus or a multiple of four. | Compare unit orbits. Check the missing scalar at index 7, prove the matrix valuation formula and separate the dyadic exception. |
+| CH23.THM026 | Odd prime exponent, progression including both endpoints and a divisor of the master product. | Reject nonunits, cancel the common step correctly and compare the least cofactor to its product ceiling. Use the prime number theorem for growth. |
+| CH23.COR017 | Prime exponents 11 and 13, face of modulus 21 and ordered factors. | Exhaust all five candidates. Check a factorization at 11 and the two incompatible cofactor bounds at 13. |
+| CH23.THM027 | Each tree uses one mirror family on independently selectable coprime axes, subject to the stated size bounds. | Count only active axes. Two divisibility polynomials force overshoot and give a bound within each orbit. |
+| CH23.THM028 | Uniform trials before sieving, prime exponent tending to infinity and a fixed number of distinct axes for the averages. | Count visits on the accessible coset, distinguish the ring and integrate over the limiting simplex using the prime number theorem. |
+| CH23.THM029 | Uniform trial index with or without the unit sieve. One angle per prime index. Prime number theorem and Mertens product as in Chapter 20. | Bound the lower frequencies by separation, sieve by two truncations and bound the upper angles deterministically. Weak convergence allows individual exceptions. |
+| CH23.PROP016 | Combined modulus larger than the target to the power three halves. Uniform comparison over the specified group. | The product cannot wrap. Count each pair once, distinguish the actual target and split the log price into the sparse mean and multiplicity. |
+| CH23.THM030 | Both ticks in the nonzero exponent image on a prime index, with actual factors required for the simultaneous bound. | Prove uniqueness for sums of two cyclic binary powers. The surviving orientations assign each whole axis to a predecessor. Remove the common step before multiplying. |
+
+**Evidence.** [Session 025.8](Sessions/025.8.md) records the ten written proofs with 48 links, the finite table tests, five coloured figures and 26 checked Lean components. The numerical calculations test finite cases only. The analytic proofs use no open claims.

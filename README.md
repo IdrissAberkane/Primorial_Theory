@@ -72,6 +72,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [The Gödel diagonal](Chapters/CH23.md#goedel-diagonal) tests what the integer encoding a spectrum family remembers, when it can execute its own word and how the family appears on its own moving prime spectrum. [Session 025.7](Sessions/025.7.md) includes the complete count on the code of six sites out of thirty.
 
+[The Mersenne transform and Chinese overshoot](Chapters/CH23.md#mersenne-transform) follows exponent readings through prime powers, tests two factor searches modulo 21 and compares the angular spectra of trials and targets. [Session 025.8](Sessions/025.8.md) records the scope and checks.
+
 [Chapter 24 · Applications, exact limits and research frontier](Chapters/CH24.md) closes Book VIII. It opens with two disjoint lists having identical pairwise CRT histograms and ends with a one-colour criterion for numerical reach. The [closing inventory](Chapters/CH24.md#inventory) separates proved estimates, computations, conditional applications and two open conjectures. [Session 025](Sessions/025.md) records the checks.
 
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. All 24 chapters have manuscript text. Further questions extend the relevant chapter in place.

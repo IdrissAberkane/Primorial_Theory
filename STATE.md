@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 025.8 · 14 December 2026 · [The Mersenne transform and Chinese overshoot](Sessions/025.8.md)**
+
+[Chapter 23, Part N](Chapters/CH23.md#mersenne-transform) adds ten results in (135)–(154). Exponent addresses preserve their exact law on the image. The first joint lift pays once for shared primes. Fibonacci carries a unit phase. A two-axis projection decides 2047 and 8191. Three mirror families give different overshoot bounds. The factor window has a half-scale transition with a uniform lower angular component for almost every trial even after sieving. The one-visit calculation distinguishes the actual product target from uniform prices. Every genuine pair has very few axes on which both ticks belong to the transported image. Neither infinitude nor an equivalence of the two prime decisions is inferred. The two open Chapter 24 entries are unchanged.
+
 **Checkpoint 025.7 · 14 December 2026 · [The Gödel diagonal](Sessions/025.7.md)**
 
 [Chapter 23, Part M](Chapters/CH23.md#goedel-diagonal) adds six results in (123)–(134). A two-sided affine defect tests a word on its own marked integer. Joint parking and execution prices depend on the assignment of letters. The CCT gives exponentially small error in the specified rank and angle comparison for a literal table, including the diagonal test using that same table. Repeated contraction applies to the stated transfers without extra memory. Short individual recipes remain possible. The two open Chapter 24 entries are unchanged.

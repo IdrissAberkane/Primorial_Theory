@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-40-title pt23-40-desc">
+<title id="pt23-40-title">A small modulus detects cofactor overshoot</title>
+<desc id="pt23-40-desc">Modulo 21 only candidate 23 admits a cofactor within its allowed range. Candidates 53 and 79 require too large an index.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.40</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">A small modulus detects cofactor overshoot</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Test a = 1 + 2pk and b = 1 + 2pℓ with a ≤ b. Both exponents use the same two clocks, 3 and 7.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="73" y="172" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">p</text>
+<text x="165" y="172" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">TRIAL  a</text>
+<text x="251" y="172" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">k</text>
+<text x="377" y="172" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">ALLOWED  ℓ</text>
+<text x="576" y="172" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">FIRST  ℓ  ≥  k</text>
+<text x="809" y="172" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">RESULT</text>
+<text x="73" y="208" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<text x="165" y="208" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">23</text>
+<text x="251" y="208" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="377" y="208" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1 to 4</text>
+<rect x="526" y="184" width="100" height="36" rx="5" fill="#DBF0E9"/>
+<text x="576" y="208" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="668" y="184" width="282" height="36" rx="5" fill="#DBF0E9"/>
+<text x="809" y="208" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">23 × 89 = 2,047</text>
+<text x="73" y="254" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<text x="165" y="254" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">45</text>
+<text x="251" y="254" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="377" y="254" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="526" y="230" width="100" height="36" rx="5" fill="#EAF0F2"/>
+<text x="576" y="254" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">None</text>
+<rect x="668" y="230" width="282" height="36" rx="5" fill="#EAF0F2"/>
+<text x="809" y="254" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">3 divides a</text>
+<line x1="43" y1="277" x2="955" y2="277" stroke="#CCD9DB" stroke-width="1"/>
+<text x="73" y="313" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<text x="165" y="313" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">27</text>
+<text x="251" y="313" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="377" y="313" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1 to 11</text>
+<rect x="526" y="289" width="100" height="36" rx="5" fill="#EAF0F2"/>
+<text x="576" y="313" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">None</text>
+<rect x="668" y="289" width="282" height="36" rx="5" fill="#EAF0F2"/>
+<text x="809" y="313" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">3 divides a</text>
+<text x="73" y="359" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<text x="165" y="359" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">53</text>
+<text x="251" y="359" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="377" y="359" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2 to 5</text>
+<rect x="526" y="335" width="100" height="36" rx="5" fill="#FCE5D5"/>
+<text x="576" y="359" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">17</text>
+<rect x="668" y="335" width="282" height="36" rx="5" fill="#FCE5D5"/>
+<text x="809" y="359" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">Overshoot by 12</text>
+<text x="73" y="405" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<text x="165" y="405" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">79</text>
+<text x="251" y="405" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="377" y="405" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="526" y="381" width="100" height="36" rx="5" fill="#FCE5D5"/>
+<text x="576" y="405" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="668" y="381" width="282" height="36" rx="5" fill="#FCE5D5"/>
+<text x="809" y="405" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">Overshoot by 6</text>
+<rect x="43" y="435" width="912" height="44" rx="7" fill="#E1ECFB"/>
+<text x="499" y="463" font-size="18" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">Solve   aℓ ≡ T − k   (mod 21)      with   T = (2ᵖ − 2) / (2p)   and   k ≤ ℓ ≤ (T − k) / a.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The search stops at the square root for a. The cofactor b can be larger, as 89 is for 2,047.</text>
+</g>
+</svg>

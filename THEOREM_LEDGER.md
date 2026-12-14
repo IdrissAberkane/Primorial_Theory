@@ -738,6 +738,16 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH23.PROP014](Chapters/CH23.md) | What a larger code must inherit | proved | CH23.THM021, CH23.THM019, CH03.THM001, CH01.PROP003 | partial |
 | [CH23.THM023](Chapters/CH23.md) | The encoded family tested on its own prime spectrum | proved | CH05.PROP001, CH05.THM002, CH05.COR002, CH23.LEM014, CH10.LEM001, CH23.COR014 | partial |
 | [CH23.COR016](Chapters/CH23.md) | When the loss of location compounds across scales | proved | CH23.THM023, CH23.THM019, CH23.PROP014 | partial |
+| [CH23.THM024](Chapters/CH23.md) | Exact transport of the exponent clocks | proved | CH01.LEM001, CH02.LEM001, CH03.LEM003, CH05.THM002, CH10.LEM001, CH23.THM023 | partial |
+| [CH23.THM025](Chapters/CH23.md) | Vertical transport and the overlap of prime powers | proved | CH23.THM024, CH01.THM004, CH03.COR001, CH23.PROP014 | partial |
+| [CH23.PROP015](Chapters/CH23.md) | What every strong divisibility sequence transports | proved | CH23.THM024, CH23.THM025, CH01.LEM001, CH03.THM001 | partial |
+| [CH23.THM026](Chapters/CH23.md) | Chinese overshoot for a factor and its cofactor | proved | CH05.PROP001, CH05.PROP003, CH23.THM024, CH23.PROP014 | partial |
+| [CH23.COR017](Chapters/CH23.md) | The same two clocks separate 11 and 13 | proved | CH23.THM024, CH23.THM026 | partial |
+| [CH23.THM027](Chapters/CH23.md) | Three mirror trees and the number of early representatives | proved | CH02.LEM002, CH02.THM001, CH23.PROP013, CH23.THM024, CH23.THM026 | partial |
+| [CH23.THM028](Chapters/CH23.md) | The resolution at which the two windows diverge | proved | CH01.PROP001, CH20.LEM001, CH20.THM001, CH05.PROP003, CH23.THM024, CH23.THM026 | partial |
+| [CH23.THM029](Chapters/CH23.md) | The angular spectrum of almost every trial after sieving | proved | CH05.LEM002, CH05.THM002, CH05.PROP003, CH20.THM002, CH23.THM024, CH23.THM028 | partial |
+| [CH23.PROP016](Chapters/CH23.md) | What de Finetti can price at the scale of one visit | proved | CH23.THM019, CH23.THM026, CH23.THM027, CH23.THM029 | partial |
+| [CH23.THM030](Chapters/CH23.md) | A genuine factor pair can share very few transported axes | proved | CH05.PROP001, CH05.PROP003, CH23.THM024, CH23.THM026, CH23.THM027, CH23.THM028, CH23.PROP016 | partial |
 
 ## Approved objectives
 
@@ -767,7 +777,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH20](Chapters/CH20.md) | Legendre window mixing theorem | CH16, CH17, CH18, CH19 | 32 |
 | [CH21](Chapters/CH21.md) | uniform short-window Primorial theorem | CH16, CH17, CH18, CH19, CH20 | 32 |
 | [CH22](Chapters/CH22.md) | collective spectral rigidity theorem | CH16, CH17, CH20, CH21 | 32 |
-| [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 67 |
+| [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 77 |
 | [CH24](Chapters/CH24.md) | applications, exact limits and classified inventory | CH03, CH07, CH09, CH15, CH19, CH20, CH21, CH22, CH23 | 34 |
 
 ## Conditional uses of the CCT rate
