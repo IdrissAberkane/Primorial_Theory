@@ -26141,5 +26141,487 @@
     ],
     "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.COR011",
     "supersedes": null
+  },
+  {
+    "id": "CH26.LEM017",
+    "title": "The five small supports",
+    "hypotheses": "Strict abundancy records above 5040 with largest prime at most 11. The analytic cap covers all integers on those primes at and above three million.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH26.THM001",
+      "CH26.PROP001",
+      "CH26.THM002",
+      "CH26.LEM013"
+    ],
+    "figures": [
+      "Figures/Original/CH26-39.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.LEM017",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM016",
+    "title": "The exact margin on a primorial",
+    "hypotheses": "Prime p at least 13, all and only primes through p present, integer exponents at least one. Uses Robin’s criterion.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH26.THM001",
+      "CH26.THM002",
+      "CH26.LEM011",
+      "CH26.PROP008",
+      "CH26.LEM017"
+    ],
+    "figures": [
+      "Figures/Original/CH26-40.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.THM016",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM017",
+    "title": "Every optimizer sees the harmonic half-window",
+    "hypotheses": "All exact optimizers on each such support, including ties. Use the prime number theorem for the eventual first missing label.",
+    "status": "proved",
+    "sources": [
+      "GEN.P03",
+      "GEN.P07",
+      "ARC.S05.01"
+    ],
+    "uses": [
+      "CH26.LEM005",
+      "CH26.PROP005",
+      "CH26.THM007",
+      "CH26.PROP008",
+      "CH26.THM011",
+      "CH26.THM013",
+      "CH26.THM014",
+      "CH26.THM016"
+    ],
+    "figures": [
+      "Figures/Original/CH26-41.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.THM017",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM018",
+    "title": "The correct length to subtract",
+    "hypotheses": "Moving intervals open at the square root and closed at the upper endpoint. Weights are natural logarithms.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P10",
+      "ARC.S03.02"
+    ],
+    "uses": [
+      "CH26.LEM001",
+      "CH26.LEM014"
+    ],
+    "figures": [
+      "Figures/Original/CH26-42.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.LEM018",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.PROP012",
+    "title": "The endpoint term and the prime tail",
+    "hypotheses": "Prime p at least 13 and real cuts at least four. Prime number theorem and Mertens product theorem.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH26.LEM011",
+      "CH26.LEM014",
+      "CH26.LEM018"
+    ],
+    "figures": [
+      "Figures/Original/CH26-43.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.PROP012",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM018",
+    "title": "Recovering the prime product by moving the lower endpoint",
+    "hypotheses": "Real cuts and prime supports from 13. Both neighboring branches occur at internal prime jumps.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH26.PROP012",
+      "CH26.LEM018"
+    ],
+    "figures": [
+      "Figures/Original/CH26-44.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.THM018",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.COR012",
+    "title": "No loss in the upper limit",
+    "hypotheses": "Upper limits in the extended real line, prime number theorem.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ARC.S03.02"
+    ],
+    "uses": [
+      "CH26.THM018",
+      "CH26.LEM018",
+      "CH26.PROP012"
+    ],
+    "figures": [
+      "Figures/Original/CH26-44.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.COR012",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.PROP013",
+    "title": "Consecutive squares suffice",
+    "hypotheses": "Real integration with cuts at consecutive integer squares from four.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P10",
+      "ARC.S03.02"
+    ],
+    "uses": [
+      "CH26.LEM018",
+      "CH26.COR012"
+    ],
+    "figures": [
+      "Figures/Original/CH26-45.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.PROP013",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.PROP014",
+    "title": "Removing the prime locations",
+    "hypotheses": "All primes, fixed fractional location in the square-root coordinate. Ordinary prime number theorem and the derivative methods of Chapter 5.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S07.04",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH05.LEM002",
+      "CH05.LEM003",
+      "CH05.LEM004",
+      "CH05.PROP002",
+      "CH26.LEM014",
+      "CH26.PROP013"
+    ],
+    "figures": [
+      "Figures/Original/CH26-46.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.PROP014",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM019",
+    "title": "What the Nicolas estimates give at the primes",
+    "hypotheses": "Two opposite hypotheses, with Nicolas (1.4) under RH and (1.10) under its negation.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH26.LEM001",
+      "CH26.LEM011",
+      "CH26.THM016"
+    ],
+    "figures": [
+      "Figures/Original/CH26-47.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.LEM019",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM019",
+    "title": "The sharp Robin margin",
+    "hypotheses": "Dichotomy for p tending to infinity through primes. Conditional finite limit inferior.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P10",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH26.THM013",
+      "CH26.THM016",
+      "CH26.THM017",
+      "CH26.LEM019"
+    ],
+    "figures": [
+      "Figures/Original/CH26-47.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.THM019",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.COR013",
+    "title": "A finite test at each scale",
+    "hypotheses": "Ordered series or finite differences at every sufficiently large integer scale. Uses Nicolas (1.7) under RH.",
+    "status": "proved",
+    "sources": [
+      "GEN.P10",
+      "ARC.S07.04"
+    ],
+    "uses": [
+      "CH26.COR012",
+      "CH26.PROP013",
+      "CH26.PROP014",
+      "CH26.LEM019",
+      "CH26.THM019"
+    ],
+    "figures": [
+      "Figures/Original/CH26-46.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.COR013",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM020",
+    "title": "A local test using only counts in one band",
+    "hypotheses": "Integer m at least two. Only the counts from k=m through 4m−1 enter.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P10",
+      "ARC.S03.02"
+    ],
+    "uses": [
+      "CH26.PROP013",
+      "CH26.PROP014",
+      "CH26.COR013"
+    ],
+    "figures": [
+      "Figures/Original/CH26-48.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.THM020",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.PROP015",
+    "title": "If RH fails, every finite margin recurs arbitrarily closely",
+    "hypotheses": "Consecutive primes. The assertion on all real limit points assumes failure of RH.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P10",
+      "ARC.S03.02"
+    ],
+    "uses": [
+      "CH26.THM013",
+      "CH26.LEM019",
+      "CH26.THM019"
+    ],
+    "figures": [
+      "Figures/Original/CH26-49.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.PROP015",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.LEM020",
+    "title": "The common oscillation under RH",
+    "hypotheses": "Assume RH. Nicolas (1.3), (1.18)–(1.19) and (2.16) give the absolutely summable coefficients and phase estimate.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH26.THM013",
+      "CH26.COR012",
+      "CH26.PROP014",
+      "CH26.LEM019",
+      "CH26.COR013",
+      "CH26.THM020"
+    ],
+    "figures": [
+      "Figures/Original/CH26-50.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.LEM020",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.THM021",
+    "title": "The spectrum from local counts alone",
+    "hypotheses": "Assume RH. Logarithmic averages on intervals of growing length, uniformly in their initial point.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "ARC.S07.04"
+    ],
+    "uses": [
+      "CH26.THM017",
+      "CH26.THM019",
+      "CH26.LEM020"
+    ],
+    "figures": [
+      "Figures/Original/CH26-51.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.THM021",
+    "supersedes": null
+  },
+  {
+    "id": "CH26.COR014",
+    "title": "Recurring low margins and the local threshold",
+    "hypotheses": "Recurrence and the numerical bounds assume RH. The equivalence of the eventual local test with RH is unconditional.",
+    "status": "proved",
+    "sources": [
+      "GEN.P06",
+      "GEN.P10",
+      "ARC.S07.04"
+    ],
+    "uses": [
+      "CH26.THM019",
+      "CH26.THM020",
+      "CH26.LEM020",
+      "CH26.THM021"
+    ],
+    "figures": [
+      "Figures/Original/CH26-50.svg"
+    ],
+    "lean": [
+      "Lean/Checked/RobinMargin.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch26_margin.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.COR014",
+    "supersedes": null
   }
 ]

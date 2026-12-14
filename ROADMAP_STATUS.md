@@ -1,6 +1,6 @@
 # Primorial Theory · Where the manuscript stands
 
-**14 December 2026 · [Planned continuation](ROADMAP.md#planned-continuation) · [Closing inventory of Book VIII](Chapters/CH24.md#inventory)**
+**15 December 2026 · [Planned continuation](ROADMAP.md#planned-continuation) · [Closing inventory of Book VIII](Chapters/CH24.md#inventory)**
 
 **The original 24 chapters have manuscript text.** [The master theorem of arithmetic Haarness](Chapters/CH23.md) and [Applications, exact limits and research frontier](Chapters/CH24.md) complete Book VIII. [Session 025](Sessions/025.md) records the close of the original sequence on 13 December 2026.
 
@@ -10,12 +10,12 @@
 
 ## Book IX · Arithmetic volumes, counterexamples and truth
 
-[Session 038](Sessions/038.md) completes prompt 09. The [ordered edition](Ledger/edition.json) contains all six instalments of Chapter 25 and the first seven sections of Chapter 26. Chapter 26 now has 53 proofs, 38 figures and 196 numbered equations. Prompt 10 compares the optimum with the signed prime-product error and checks the initial range.
+[Session 039](Sessions/039.md) completes prompt 10. The [ordered edition](Ledger/edition.json) contains all six instalments of Chapter 25 and all nine sections of Chapter 26. Chapter 26 has 70 proofs, 51 figures and 270 numbered equations. Prompt 11 opens Chapter 27 with the costs of a proposition and its negation.
 
 | Chapter | Scope and stage |
 |---|---|
 | CH25 · Arithmetic volumes and the cost of a counterexample | [I · Twins](Chapters/CH25.md#translated-windows), [II · Goldbach, Sophie Germain and consecutive gaps](Chapters/CH25.md#paired-windows), [III · Landau and polynomial primes](Chapters/CH25.md#landau-windows), [IV · Sierpiński, Proth, Pierpont and taboo order](Chapters/CH25.md#exponential-windows), [V · Egyptian fractions and three signed cubes](Chapters/CH25.md#mirrors-cubes) and [VI · Mersenne, Fibonacci, strong divisibility and the closing price tables](Chapters/CH25.md#prime-witnesses) are written. |
-| CH26 · Riemann, Robin and the layers of a primorial | [I · Robin’s threshold](Chapters/CH26.md#robin-threshold), [II · Primorial layers](Chapters/CH26.md#primorial-layers), [III · Projective Haar measure](Chapters/CH26.md#projective-haar), [IV · The harmonic half-window](Chapters/CH26.md#harmonic-window), [V · The side of approach](Chapters/CH26.md#dickman-window), [VI · The finite search](Chapters/CH26.md#fixed-support) and [VII · Optimal layers](Chapters/CH26.md#optimal-layers) are written. [VIII–IX](Sessions/027.md) are prepared. The strict inequality across the full range is open. |
+| CH26 · Riemann, Robin and the layers of a primorial | [I · Robin’s threshold](Chapters/CH26.md#robin-threshold), [II · Primorial layers](Chapters/CH26.md#primorial-layers), [III · Projective Haar measure](Chapters/CH26.md#projective-haar), [IV · The harmonic half-window](Chapters/CH26.md#harmonic-window), [V · The side of approach](Chapters/CH26.md#dickman-window), [VI · The finite search](Chapters/CH26.md#fixed-support), [VII · Optimal layers](Chapters/CH26.md#optimal-layers), [VIII · The signed margin](Chapters/CH26.md#signed-margin) and [IX · The spectrum from local counts](Chapters/CH26.md#margin-spectrum) are written. The equivalent tests (204) and (270) leave RH open. |
 | CH27 · The Primorial Conjecture | [Preparation](Sessions/028.md) develops complementary entropy costs, two CRT readings of a predicate and quantified truth. The [conclusion on Primorial Logic](Sessions/028.1.md) develops filtration and stability under refinement. The intrinsic assignment of arithmetic volumes remains conjectural. |
 
 ## Book VIII conclusions

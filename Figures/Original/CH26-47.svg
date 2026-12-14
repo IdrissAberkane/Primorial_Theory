@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-47-title pt26-47-desc">
+<title id="pt26-47-title">The sharp lower margin under RH</title>
+<desc id="pt26-47-desc">The limiting cost is twice the square root of two. The limsup of the scaled error under RH is two plus beta. Subtraction gives the liminf of the scaled margin, about 0.78224.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.47</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The sharp lower margin under RH</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Multiply both the cost and the error by √p log p. The cost converges. Under RH the error has a known limsup.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="110.0" y="470" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="110.0" y1="208" x2="110.0" y2="439" stroke="#CCD9DB" stroke-width="1"/>
+<text x="243.0" y="470" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0.5</text>
+<line x1="243.0" y1="208" x2="243.0" y2="439" stroke="#CCD9DB" stroke-width="1"/>
+<text x="376.0" y="470" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="376.0" y1="208" x2="376.0" y2="439" stroke="#CCD9DB" stroke-width="1"/>
+<text x="509.0" y="470" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">1.5</text>
+<line x1="509.0" y1="208" x2="509.0" y2="439" stroke="#CCD9DB" stroke-width="1"/>
+<text x="642.0" y="470" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="642.0" y1="208" x2="642.0" y2="439" stroke="#CCD9DB" stroke-width="1"/>
+<text x="775.0" y="470" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2.5</text>
+<line x1="775.0" y1="208" x2="775.0" y2="439" stroke="#CCD9DB" stroke-width="1"/>
+<text x="908.0" y="470" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="908.0" y1="208" x2="908.0" y2="439" stroke="#CCD9DB" stroke-width="1"/>
+<text x="110" y="178" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">Limiting cost</text>
+<text x="862.362" y="178" font-size="20" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">2√2 ≈ 2.828427</text>
+<rect x="110.0" y="194" width="752.362" height="42" rx="0" fill="#006E66"/>
+<text x="110" y="295" font-size="19" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">Limsup of the error under RH</text>
+<text x="654.287" y="295" font-size="20" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">2 + β ≈ 2.046191</text>
+<rect x="110.0" y="312" width="544.287" height="42" rx="0" fill="#215EA6"/>
+<line x1="862.362" y1="236" x2="862.362" y2="418" stroke="#006E66" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="654.287" y1="354" x2="654.287" y2="418" stroke="#215EA6" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="110" y="405" font-size="19" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Liminf of the margin under RH</text>
+<rect x="654.287" y="378" width="208.075" height="41" rx="0" fill="#DBF0E9"/>
+<text x="758.324" y="405" font-size="22" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0.782236</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The largest limiting error determines the smallest limiting margin. The error estimate assumes RH.</text>
+</g>
+</svg>

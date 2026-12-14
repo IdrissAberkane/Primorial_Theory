@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 039 · 15 December 2026 · [Chapter 26 VIII–IX](Chapters/CH26.md#signed-margin) · [Verification](Sessions/039.md) · Prompt 10 of 40 complete**
+
+Equations (197)–(270) close Chapter 26. Every optimizer satisfies the exact half-window identity (206). The scaled gap has limiting infimum $2\sqrt2-2-\beta$ under RH and $-\infty$ under its negation, using Nicolas. Formula (248) needs only counts between consecutive squares in one band. The eventual inequality $L_m<1$ in (270) is equivalent to RH and remains open. Chapter 26 has 70 proofs, 51 figures and 154 Lean excerpts. The project has 912 records.
+
+**Next means prompt 11 of the [grand roadmap](GRAND_ROADMAP.md), Chapter 27 I–II.** Open Chapter 27, *The Primorial Conjecture and Primorial Logic*, following [028](Sessions/028.md) and its [conclusion](Sessions/028.1.md). Specify the reference experiment before testing an answer. Define both costs in bits, handle impossibility and probability one, prove the relative entropy identity with its support conditions, and derive the logarithm from product additivity and the one-bit normalization. Include the twin-prime test modulo 210 and continuity on events with a common address. Keep the universal assignment conjectural. Reserve the two CRT readings and the Robin application for prompt 12. Register the new chapter in the edition following the Chapter 26 precedent. Begin at (1), Figure 27.1 and the first identifier of each kind. Use session 040.
+
 **Session 038 · 14 December 2026 · [Chapter 26 VI–VII](Chapters/CH26.md#fixed-support) · [Verification](Sessions/038.md) · Prompt 09 of 40 complete**
 
 Equations (123)–(196) reduce optimization on the primes through $p\ge13$ to a finite comparison. All optimizing integers form a divisibility chain. For each fixed $j\ge2$ the final prime with a $j$th copy satisfies $x_j\sim(jp)^{1/j}$. Each charge accounts for half of the leading cost $C_p\sim 2\sqrt2/(\sqrt p\log p)$. Its comparison with $E_p$ over all these primes is open. Chapter 26 has 53 proofs, 38 figures and 118 Lean excerpts. The project has 895 records.

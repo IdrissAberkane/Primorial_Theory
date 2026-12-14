@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-39-title pt26-39-desc">
+<title id="pt26-39-title">Five supports below the sixth prime</title>
+<desc id="pt26-39-desc">The five groups contain 8, 53, 92, 78 and 41 candidates. From three million onwards, the increasing Robin threshold exceeds the product of the five infinite Euler factors.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.39</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Five supports below the sixth prime</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Count the nonincreasing exponent profiles by largest prime p, for 10,080 ≤ n &lt; 3,000,000.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="54" y="170" font-size="19" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">p</text>
+<text x="116" y="170" font-size="19" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">272 profiles in all</text>
+<text x="60" y="220" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="116" y="199" width="32" height="28" rx="0" fill="#006E66"/>
+<text x="162" y="220" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">8</text>
+<text x="60" y="277" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="116" y="256" width="212" height="28" rx="0" fill="#006E66"/>
+<text x="342" y="277" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">53</text>
+<text x="60" y="334" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="116" y="313" width="368" height="28" rx="0" fill="#006E66"/>
+<text x="498" y="334" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">92</text>
+<text x="60" y="391" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="116" y="370" width="312" height="28" rx="0" fill="#006E66"/>
+<text x="442" y="391" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">78</text>
+<text x="60" y="448" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="116" y="427" width="164" height="28" rx="0" fill="#006E66"/>
+<text x="294" y="448" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">41</text>
+<line x1="565" y1="155" x2="565" y2="469" stroke="#CCD9DB" stroke-width="1"/>
+<text x="762" y="178" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">At n = 3,000,000</text>
+<rect x="598" y="199" width="332" height="99" rx="6" fill="#DBF0E9"/>
+<text x="764" y="231" font-size="18" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">Robin threshold</text>
+<text x="764" y="275" font-size="24" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4.8130073…</text>
+<rect x="598" y="313" width="332" height="99" rx="6" fill="#E1ECFB"/>
+<text x="764" y="345" font-size="18" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">Upper bound for σ(n)/n</text>
+<text x="764" y="389" font-size="24" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">77/16 = 4.8125000</text>
+<text x="764" y="458" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Difference  +0.0005073</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The threshold continues to increase. The upper bound applies to every n with prime factors at most 11.</text>
+</g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-41-title pt26-41-desc">
+<title id="pt26-41-title">The half-window fits inside the covered interval</title>
+<desc id="pt26-41-desc">The four rows show the last covered point, ranging from about 1.11 to 1.30. In each case the complete half-window lies within the first segment of constant density.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.41</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The half-window fits inside the covered interval</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">At the winning integer n, let m be the first nondivisor. Coverage reaches H(m − 1) / log log n.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="65" y="166" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">p</text>
+<text x="159" y="166" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">m</text>
+<line x1="240" y1="160" x2="268" y2="160" stroke="#006E66" stroke-width="4"/>
+<text x="278" y="166" font-size="18" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">Half-window</text>
+<line x1="480" y1="160" x2="508" y2="160" stroke="#215EA6" stroke-width="4"/>
+<text x="518" y="166" font-size="18" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">Additional coverage</text>
+<text x="941" y="166" font-size="18" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">Endpoint</text>
+<text x="65" y="224" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<text x="159" y="224" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">17</text>
+<rect x="240.0" y="203" width="231.0" height="28" rx="0" fill="#006E66"/>
+<rect x="471.0" y="203" width="369.314" height="28" rx="0" fill="#E1ECFB"/>
+<line x1="840.314" y1="203" x2="840.314" y2="231" stroke="#215EA6" stroke-width="4"/>
+<text x="941" y="224" font-size="19" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">1.29938</text>
+<text x="65" y="283" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">29</text>
+<text x="159" y="283" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">31</text>
+<rect x="240.0" y="262" width="231.0" height="28" rx="0" fill="#006E66"/>
+<rect x="471.0" y="262" width="312.39" height="28" rx="0" fill="#E1ECFB"/>
+<line x1="783.39" y1="262" x2="783.39" y2="290" stroke="#215EA6" stroke-width="4"/>
+<text x="941" y="283" font-size="19" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">1.17617</text>
+<text x="65" y="342" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">97</text>
+<text x="159" y="342" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">101</text>
+<rect x="240.0" y="321" width="231.0" height="28" rx="0" fill="#006E66"/>
+<rect x="471.0" y="321" width="285.978" height="28" rx="0" fill="#E1ECFB"/>
+<line x1="756.978" y1="321" x2="756.978" y2="349" stroke="#215EA6" stroke-width="4"/>
+<text x="941" y="342" font-size="19" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">1.11900</text>
+<text x="65" y="401" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">101</text>
+<text x="159" y="401" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">103</text>
+<rect x="240.0" y="380" width="231.0" height="28" rx="0" fill="#006E66"/>
+<rect x="471.0" y="380" width="283.086" height="28" rx="0" fill="#E1ECFB"/>
+<line x1="754.086" y1="380" x2="754.086" y2="408" stroke="#215EA6" stroke-width="4"/>
+<text x="941" y="401" font-size="19" fill="#215EA6" font-weight="650" text-anchor="end" letter-spacing="0">1.11274</text>
+<line x1="240.0" y1="432" x2="240.0" y2="441" stroke="#516779" stroke-width="1"/>
+<text x="240.0" y="469" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="355.5" y1="432" x2="355.5" y2="441" stroke="#516779" stroke-width="1"/>
+<text x="355.5" y="469" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0.25</text>
+<line x1="471.0" y1="432" x2="471.0" y2="441" stroke="#516779" stroke-width="1"/>
+<text x="471.0" y="469" font-size="17" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1/2</text>
+<line x1="586.5" y1="432" x2="586.5" y2="441" stroke="#516779" stroke-width="1"/>
+<text x="586.5" y="469" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0.75</text>
+<line x1="702.0" y1="432" x2="702.0" y2="441" stroke="#516779" stroke-width="1"/>
+<text x="702.0" y="469" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="817.5" y1="432" x2="817.5" y2="441" stroke="#516779" stroke-width="1"/>
+<text x="817.5" y="469" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">1.25</text>
+<line x1="471.0" y1="188" x2="471.0" y2="442" stroke="#006E66" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="240.0" y1="432" x2="840.6" y2="432" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">A covered cell means its label divides n. At p = 13, the first sixteen labels all divide 720,720.</text>
+</g>
+</svg>

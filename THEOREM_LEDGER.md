@@ -903,6 +903,23 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH26.COR010](Chapters/CH26.md) | The first two corrections to the price | proved | CH26.PROP011 | partial |
 | [CH26.THM015](Chapters/CH26.md) | The sum of the digit prices and the correction for curvature | proved | CH26.LEM003, CH26.LEM011, CH26.THM011, CH26.LEM014, CH26.THM013, CH26.THM014 | partial |
 | [CH26.COR011](Chapters/CH26.md) | At most one undecided prime in each layer | proved | CH26.LEM012, CH26.THM013, CH26.THM014, CH26.THM015 | partial |
+| [CH26.LEM017](Chapters/CH26.md) | The five small supports | proved | CH26.THM001, CH26.PROP001, CH26.THM002, CH26.LEM013 | partial |
+| [CH26.THM016](Chapters/CH26.md) | The exact margin on a primorial | proved | CH26.THM001, CH26.THM002, CH26.LEM011, CH26.PROP008, CH26.LEM017 | partial |
+| [CH26.THM017](Chapters/CH26.md) | Every optimizer sees the harmonic half-window | proved | CH26.LEM005, CH26.PROP005, CH26.THM007, CH26.PROP008, CH26.THM011, CH26.THM013, CH26.THM014, CH26.THM016 | partial |
+| [CH26.LEM018](Chapters/CH26.md) | The correct length to subtract | proved | CH26.LEM001, CH26.LEM014 | partial |
+| [CH26.PROP012](Chapters/CH26.md) | The endpoint term and the prime tail | proved | CH26.LEM011, CH26.LEM014, CH26.LEM018 | partial |
+| [CH26.THM018](Chapters/CH26.md) | Recovering the prime product by moving the lower endpoint | proved | CH26.PROP012, CH26.LEM018 | partial |
+| [CH26.COR012](Chapters/CH26.md) | No loss in the upper limit | proved | CH26.THM018, CH26.LEM018, CH26.PROP012 | partial |
+| [CH26.PROP013](Chapters/CH26.md) | Consecutive squares suffice | proved | CH26.LEM018, CH26.COR012 | partial |
+| [CH26.PROP014](Chapters/CH26.md) | Removing the prime locations | proved | CH05.LEM002, CH05.LEM003, CH05.LEM004, CH05.PROP002, CH26.LEM014, CH26.PROP013 | partial |
+| [CH26.LEM019](Chapters/CH26.md) | What the Nicolas estimates give at the primes | proved | CH26.LEM001, CH26.LEM011, CH26.THM016 | partial |
+| [CH26.THM019](Chapters/CH26.md) | The sharp Robin margin | proved | CH26.THM013, CH26.THM016, CH26.THM017, CH26.LEM019 | partial |
+| [CH26.COR013](Chapters/CH26.md) | A finite test at each scale | proved | CH26.COR012, CH26.PROP013, CH26.PROP014, CH26.LEM019, CH26.THM019 | partial |
+| [CH26.THM020](Chapters/CH26.md) | A local test using only counts in one band | proved | CH26.PROP013, CH26.PROP014, CH26.COR013 | partial |
+| [CH26.PROP015](Chapters/CH26.md) | If RH fails, every finite margin recurs arbitrarily closely | proved | CH26.THM013, CH26.LEM019, CH26.THM019 | partial |
+| [CH26.LEM020](Chapters/CH26.md) | The common oscillation under RH | proved | CH26.THM013, CH26.COR012, CH26.PROP014, CH26.LEM019, CH26.COR013, CH26.THM020 | partial |
+| [CH26.THM021](Chapters/CH26.md) | The spectrum from local counts alone | proved | CH26.THM017, CH26.THM019, CH26.LEM020 | partial |
+| [CH26.COR014](Chapters/CH26.md) | Recurring low margins and the local threshold | proved | CH26.THM019, CH26.THM020, CH26.LEM020, CH26.THM021 | partial |
 
 ## Approved objectives
 
@@ -942,7 +959,7 @@ The [edition index](Ledger/edition.json) records the source of each brief. Sessi
 | Chapter | Preparation | Planned inputs | Registered claims |
 |---|---|---|---:|
 | [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 82 |
-| [CH26](Chapters/CH26.md) | [027](Sessions/027.md) | CH01, CH20, CH21, CH22, CH23, CH25 | 53 |
+| [CH26](Chapters/CH26.md) | [027](Sessions/027.md) | CH01, CH20, CH21, CH22, CH23, CH25 | 70 |
 
 ## Conditional uses of the CCT rate
 

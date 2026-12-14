@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-40-title pt26-40-desc">
+<title id="pt26-40-title">The distance from the error to the cost</title>
+<desc id="pt26-40-desc">For every prime from 13 to 101 the scaled layer cost exceeds the scaled unit error. The positive distance between them rises unevenly from 0.25269 to 0.77604.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.40</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The distance from the error to the cost</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each vertical segment joins two values for the same prime. Both are multiplied by K = √p log p.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<circle cx="110" cy="162" r="7" fill="#006E66"/>
+<text x="127" y="169" font-size="18" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">K × layer cost</text>
+<circle cx="382" cy="162" r="7" fill="#215EA6"/>
+<text x="399" y="169" font-size="18" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">K × unit error</text>
+<line x1="662" y1="162" x2="690" y2="162" stroke="#516779" stroke-width="4"/>
+<text x="700" y="168" font-size="18" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">K × signed margin</text>
+<text x="76" y="442.0" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2.0</text>
+<line x1="87" y1="436.0" x2="959" y2="436.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="76" y="400.6" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2.2</text>
+<line x1="87" y1="394.6" x2="959" y2="394.6" stroke="#CCD9DB" stroke-width="1"/>
+<text x="76" y="359.2" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2.4</text>
+<line x1="87" y1="353.2" x2="959" y2="353.2" stroke="#CCD9DB" stroke-width="1"/>
+<text x="76" y="317.8" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2.6</text>
+<line x1="87" y1="311.8" x2="959" y2="311.8" stroke="#CCD9DB" stroke-width="1"/>
+<text x="76" y="276.4" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2.8</text>
+<line x1="87" y1="270.4" x2="959" y2="270.4" stroke="#CCD9DB" stroke-width="1"/>
+<text x="76" y="235.0" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">3.0</text>
+<line x1="87" y1="229.0" x2="959" y2="229.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="76" y="193.6" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">3.2</text>
+<line x1="87" y1="187.6" x2="959" y2="187.6" stroke="#CCD9DB" stroke-width="1"/>
+<text x="70" y="472" font-size="18" fill="#516779" font-weight="700" text-anchor="end" letter-spacing="0">p</text>
+<line x1="112" y1="363.439" x2="112" y2="415.746" stroke="#516779" stroke-width="3"/>
+<circle cx="112" cy="363.439" r="7" fill="#006E66"/>
+<circle cx="112" cy="415.746" r="7" fill="#215EA6"/>
+<text x="112" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">13</text>
+<line x1="153" y1="316.0" x2="153" y2="394.264" stroke="#516779" stroke-width="3"/>
+<circle cx="153" cy="316.0" r="7" fill="#006E66"/>
+<circle cx="153" cy="394.264" r="7" fill="#215EA6"/>
+<text x="153" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">17</text>
+<line x1="194" y1="335.469" x2="194" y2="406.359" stroke="#516779" stroke-width="3"/>
+<circle cx="194" cy="335.469" r="7" fill="#006E66"/>
+<circle cx="194" cy="406.359" r="7" fill="#215EA6"/>
+<text x="194" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">19</text>
+<line x1="235" y1="308.04" x2="235" y2="385.233" stroke="#516779" stroke-width="3"/>
+<circle cx="235" cy="308.04" r="7" fill="#006E66"/>
+<circle cx="235" cy="385.233" r="7" fill="#215EA6"/>
+<text x="235" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">23</text>
+<line x1="276" y1="256.131" x2="276" y2="357.377" stroke="#516779" stroke-width="3"/>
+<circle cx="276" cy="256.131" r="7" fill="#006E66"/>
+<circle cx="276" cy="357.377" r="7" fill="#215EA6"/>
+<text x="276" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">29</text>
+<line x1="317" y1="277.002" x2="317" y2="376.502" stroke="#516779" stroke-width="3"/>
+<circle cx="317" cy="277.002" r="7" fill="#006E66"/>
+<circle cx="317" cy="376.502" r="7" fill="#215EA6"/>
+<text x="317" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">31</text>
+<line x1="358" y1="246.572" x2="358" y2="359.226" stroke="#516779" stroke-width="3"/>
+<circle cx="358" cy="246.572" r="7" fill="#006E66"/>
+<circle cx="358" cy="359.226" r="7" fill="#215EA6"/>
+<text x="358" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">37</text>
+<line x1="399" y1="245.126" x2="399" y2="365.699" stroke="#516779" stroke-width="3"/>
+<circle cx="399" cy="245.126" r="7" fill="#006E66"/>
+<circle cx="399" cy="365.699" r="7" fill="#215EA6"/>
+<text x="399" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">41</text>
+<line x1="440" y1="263.495" x2="440" y2="380.78" stroke="#516779" stroke-width="3"/>
+<circle cx="440" cy="263.495" r="7" fill="#006E66"/>
+<circle cx="440" cy="380.78" r="7" fill="#215EA6"/>
+<text x="440" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">43</text>
+<line x1="481" y1="259.586" x2="481" y2="377.576" stroke="#516779" stroke-width="3"/>
+<circle cx="481" cy="259.586" r="7" fill="#006E66"/>
+<circle cx="481" cy="377.576" r="7" fill="#215EA6"/>
+<text x="481" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">47</text>
+<line x1="522" y1="238.14" x2="522" y2="365.973" stroke="#516779" stroke-width="3"/>
+<circle cx="522" cy="238.14" r="7" fill="#006E66"/>
+<circle cx="522" cy="365.973" r="7" fill="#215EA6"/>
+<text x="522" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">53</text>
+<line x1="563" y1="219.111" x2="563" y2="361.03" stroke="#516779" stroke-width="3"/>
+<circle cx="563" cy="219.111" r="7" fill="#006E66"/>
+<circle cx="563" cy="361.03" r="7" fill="#215EA6"/>
+<text x="563" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">59</text>
+<line x1="604" y1="234.215" x2="604" y2="375.035" stroke="#516779" stroke-width="3"/>
+<circle cx="604" cy="234.215" r="7" fill="#006E66"/>
+<circle cx="604" cy="375.035" r="7" fill="#215EA6"/>
+<text x="604" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">61</text>
+<line x1="645" y1="218.899" x2="645" y2="369.056" stroke="#516779" stroke-width="3"/>
+<circle cx="645" cy="218.899" r="7" fill="#006E66"/>
+<circle cx="645" cy="369.056" r="7" fill="#215EA6"/>
+<text x="645" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">67</text>
+<line x1="686" y1="219.039" x2="686" y2="373.181" stroke="#516779" stroke-width="3"/>
+<circle cx="686" cy="219.039" r="7" fill="#006E66"/>
+<circle cx="686" cy="373.181" r="7" fill="#215EA6"/>
+<text x="686" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">71</text>
+<line x1="727" y1="233.064" x2="727" y2="381.717" stroke="#516779" stroke-width="3"/>
+<circle cx="727" cy="233.064" r="7" fill="#006E66"/>
+<circle cx="727" cy="381.717" r="7" fill="#215EA6"/>
+<text x="727" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">73</text>
+<line x1="768" y1="222.731" x2="768" y2="373.82" stroke="#516779" stroke-width="3"/>
+<circle cx="768" cy="222.731" r="7" fill="#006E66"/>
+<circle cx="768" cy="373.82" r="7" fill="#215EA6"/>
+<text x="768" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">79</text>
+<line x1="809" y1="224.61" x2="809" y2="374.098" stroke="#516779" stroke-width="3"/>
+<circle cx="809" cy="224.61" r="7" fill="#006E66"/>
+<circle cx="809" cy="374.098" r="7" fill="#215EA6"/>
+<text x="809" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">83</text>
+<line x1="850" y1="216.425" x2="850" y2="368.217" stroke="#516779" stroke-width="3"/>
+<circle cx="850" cy="216.425" r="7" fill="#006E66"/>
+<circle cx="850" cy="368.217" r="7" fill="#215EA6"/>
+<text x="850" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">89</text>
+<line x1="891" y1="199.597" x2="891" y2="359.849" stroke="#516779" stroke-width="3"/>
+<circle cx="891" cy="199.597" r="7" fill="#006E66"/>
+<circle cx="891" cy="359.849" r="7" fill="#215EA6"/>
+<text x="891" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">97</text>
+<line x1="932" y1="204.901" x2="932" y2="365.542" stroke="#516779" stroke-width="3"/>
+<circle cx="932" cy="204.901" r="7" fill="#006E66"/>
+<circle cx="932" cy="365.542" r="7" fill="#215EA6"/>
+<text x="932" y="472" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">101</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The scaled margin ranges from 0.25269 at 13 to 0.77604 at 101. The primes are equally spaced by rank.</text>
+</g>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt26-45-title pt26-45-desc">
+<title id="pt26-45-title">Why the first prime counts for more</title>
+<desc id="pt26-45-desc">Three horizontal strips run from each of 53, 59 and 61 to 64. Their respective contributions to the integral over this block are 0.00395147, 0.00162977 and 0.00094881.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 26      ·      FIG. 26.45</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Why the first prime counts for more</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each prime q in (49, 64] contributes (log q) × [a(q) − a(64)], with a(t) = 1/(t log t).</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="55" y="169" font-size="18" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="0">q</text>
+<text x="360" y="169" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">From q to the end of the block</text>
+<text x="765" y="169" font-size="18" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">log q</text>
+<text x="945" y="169" font-size="18" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">Contribution</text>
+<text x="60" y="232" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">53</text>
+<line x1="100" y1="225" x2="640" y2="225" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="244" y="213" width="396" height="24" rx="0" fill="#DBF0E9"/>
+<line x1="244" y1="225" x2="640" y2="225" stroke="#006E66" stroke-width="3"/>
+<circle cx="244" cy="225" r="7" fill="#006E66"/>
+<line x1="640" y1="214" x2="640" y2="236" stroke="#006E66" stroke-width="3"/>
+<line x1="244" y1="236" x2="244" y2="413" stroke="#006E66" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="765" y="232" font-size="19" fill="#102D47" font-weight="500" text-anchor="end" letter-spacing="0">3.97029</text>
+<text x="945" y="232" font-size="20" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0.00395147</text>
+<text x="60" y="304" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">59</text>
+<line x1="100" y1="297" x2="640" y2="297" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="460" y="285" width="180" height="24" rx="0" fill="#E1ECFB"/>
+<line x1="460" y1="297" x2="640" y2="297" stroke="#215EA6" stroke-width="3"/>
+<circle cx="460" cy="297" r="7" fill="#215EA6"/>
+<line x1="640" y1="286" x2="640" y2="308" stroke="#215EA6" stroke-width="3"/>
+<line x1="460" y1="308" x2="460" y2="413" stroke="#215EA6" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="765" y="304" font-size="19" fill="#102D47" font-weight="500" text-anchor="end" letter-spacing="0">4.07754</text>
+<text x="945" y="304" font-size="20" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">0.00162977</text>
+<text x="60" y="376" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="middle" letter-spacing="0">61</text>
+<line x1="100" y1="369" x2="640" y2="369" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="532" y="357" width="108" height="24" rx="0" fill="#EEE8F9"/>
+<line x1="532" y1="369" x2="640" y2="369" stroke="#6B4E9B" stroke-width="3"/>
+<circle cx="532" cy="369" r="7" fill="#6B4E9B"/>
+<line x1="640" y1="358" x2="640" y2="380" stroke="#6B4E9B" stroke-width="3"/>
+<line x1="532" y1="380" x2="532" y2="413" stroke="#6B4E9B" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="765" y="376" font-size="19" fill="#102D47" font-weight="500" text-anchor="end" letter-spacing="0">4.11087</text>
+<text x="945" y="376" font-size="20" fill="#6B4E9B" font-weight="700" text-anchor="end" letter-spacing="0">0.00094881</text>
+<line x1="100" y1="413" x2="100" y2="424" stroke="#516779" stroke-width="1"/>
+<text x="100" y="450" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">49</text>
+<line x1="136" y1="413" x2="136" y2="424" stroke="#516779" stroke-width="1"/>
+<line x1="172" y1="413" x2="172" y2="424" stroke="#516779" stroke-width="1"/>
+<line x1="208" y1="413" x2="208" y2="424" stroke="#516779" stroke-width="1"/>
+<line x1="244" y1="413" x2="244" y2="424" stroke="#516779" stroke-width="1"/>
+<text x="244" y="450" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">53</text>
+<line x1="280" y1="413" x2="280" y2="424" stroke="#516779" stroke-width="1"/>
+<line x1="316" y1="413" x2="316" y2="424" stroke="#516779" stroke-width="1"/>
+<line x1="352" y1="413" x2="352" y2="424" stroke="#516779" stroke-width="1"/>
+<line x1="388" y1="413" x2="388" y2="424" stroke="#516779" stroke-width="1"/>
+<line x1="424" y1="413" x2="424" y2="424" stroke="#516779" stroke-width="1"/>
+<line x1="460" y1="413" x2="460" y2="424" stroke="#516779" stroke-width="1"/>
+<text x="460" y="450" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">59</text>
+<line x1="496" y1="413" x2="496" y2="424" stroke="#516779" stroke-width="1"/>
+<line x1="532" y1="413" x2="532" y2="424" stroke="#516779" stroke-width="1"/>
+<text x="532" y="450" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">61</text>
+<line x1="568" y1="413" x2="568" y2="424" stroke="#516779" stroke-width="1"/>
+<line x1="604" y1="413" x2="604" y2="424" stroke="#516779" stroke-width="1"/>
+<line x1="640" y1="413" x2="640" y2="424" stroke="#516779" stroke-width="1"/>
+<text x="640" y="450" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">64</text>
+<line x1="100" y1="413" x2="640" y2="413" stroke="#516779" stroke-width="1"/>
+<rect x="672" y="411" width="287" height="51" rx="5" fill="#E8EEEE"/>
+<text x="690" y="444" font-size="19" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Sum</text>
+<text x="945" y="444" font-size="21" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">0.00653005</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The prime 53 enters first. Its contribution exceeds the contributions from 59 and 61 combined.</text>
+</g>
+</svg>
