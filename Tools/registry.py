@@ -52,7 +52,9 @@ Specify the arithmetic volume and its Haar measure. Recover the exact divisor su
 
 The [preparation](Sessions/028.md) asks whether every logical question admits an arithmetic volume whose Haar measure gives the negentropy required by each answer. Begin with a pair of complementary costs. Derive a continuous degree of truth from counting and preserve the joint events needed by the logical connectives.
 
-Use two readings of the same prime coordinates to compare continuous range with exact recovery of the witness set. Recover first-order quantifiers by ordered limits and test which costs survive changes of presentation. Separate the countable construction from the conjecture that a question can determine its own arithmetic experiment."""
+Use two readings of the same prime coordinates to compare continuous range with exact recovery of the witness set. Recover first-order quantifiers by ordered limits and test which costs survive changes of presentation. Separate the countable construction from the conjecture that a question can determine its own arithmetic experiment.
+
+Close with [Primorial Logic](Sessions/028.1.md). Read successive arithmetic refinements as a filtration, track how the symmetry of the unresolved addresses shrinks and distinguish a conditional measure of truth from an answer stable under every continuation. Compare this proposal with Woodin’s work on invariance under forcing."""
 
 def plans(turns,items,out):
     content=turns['12']

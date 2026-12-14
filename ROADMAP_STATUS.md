@@ -12,7 +12,7 @@
 |---|---|
 | CH25 · Arithmetic volumes and the cost of a counterexample | [Six instalments](Sessions/026.md), starting with a translated sieve window and twin primes. The [addendum](Sessions/026.1.md) specifies prime Sierpiński coefficients in IV and the two Egyptian-fraction tests in V. |
 | CH26 · Riemann, Robin and the layers of a primorial | [Preparation](Sessions/027.md) connects Robin’s criterion to superabundant records, finite base-prime digit trains and a Haar comparison. The strict inequality across the full range is open. |
-| CH27 · The Primorial Conjecture | [Preparation](Sessions/028.md) develops complementary entropy costs, two CRT readings of a predicate and quantified truth. The conjecture concerns a natural assignment of arithmetic volumes beyond the explicit construction. |
+| CH27 · The Primorial Conjecture | [Preparation](Sessions/028.md) develops complementary entropy costs, two CRT readings of a predicate and quantified truth. The [conclusion on Primorial Logic](Sessions/028.1.md) develops filtration and stability under refinement. The intrinsic assignment of arithmetic volumes remains conjectural. |
 
 ## Book VIII conclusions
 

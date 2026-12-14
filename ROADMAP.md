@@ -48,6 +48,8 @@ The [preparation](Sessions/028.md) asks whether every logical question admits an
 
 Use two readings of the same prime coordinates to compare continuous range with exact recovery of the witness set. Recover first-order quantifiers by ordered limits and test which costs survive changes of presentation. Separate the countable construction from the conjecture that a question can determine its own arithmetic experiment.
 
+Close with [Primorial Logic](Sessions/028.1.md). Read successive arithmetic refinements as a filtration, track how the symmetry of the unresolved addresses shrinks and distinguish a conditional measure of truth from an answer stable under every continuation. Compare this proposal with Woodin’s work on invariance under forcing.
+
 ## Complete approved text
 
 The following transcription includes the question, all eight book introductions and chapter briefs, the sequence table, the five prospective results and the detailed first assignment. It preserves the wording of the archive.

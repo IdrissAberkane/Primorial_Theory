@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Preparation 028.1 · 14 December 2026 · [Primorial Logic](Sessions/028.1.md)**
+
+Use this as the conclusion of [Chapter 27](Sessions/028.md). Distinguish the continuous support of a predicate from its stability under all refinements. The comparison with Woodin concerns the ambition of identifying what survives extension. It makes no claim of greater proof strength.
+
+The next “next” begins [Chapter 25, instalment I](Sessions/026.md). The [planned order](ROADMAP.md#planned-continuation) and all 760 registered records are unchanged.
+
 **Preparation 028 · 14 December 2026 · [The Primorial Conjecture](Sessions/028.md)**
 
 The [planned continuation](ROADMAP.md#planned-continuation) now ends with Chapter 27. It asks whether each logical question determines a natural arithmetic volume and a pair of negentropy costs. The two prime readings give distinct continuous and decoding properties. The test for ordinary truth uses the order of the quantifiers. This preparation gives no general decision procedure.
