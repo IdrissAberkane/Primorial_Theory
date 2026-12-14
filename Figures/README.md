@@ -580,6 +580,11 @@ Each [chapter figure](../Chapters/CH23.md) is a self-contained SVG. Run its gene
 | [23.45](Original/CH23-45.svg) | [Synergies](../Tools/ch23_synergies.py) | A sloping edge carrying a joint residue error |
 | [23.46](Original/CH23-46.svg) | [Synergies](../Tools/ch23_synergies.py) | Complete and cut tiles in an exact ACV budget |
 | [23.47](Original/CH23-47.svg) | [Synergies](../Tools/ch23_synergies.py) | The price of a single early orientation and a common tilt |
+| [23.48](Original/CH23-48.svg) | [Overshoot](../Tools/ch23_overshoot.py) | Extreme pegs and the moving square-root horizon |
+| [23.49](Original/CH23-49.svg) | [Overshoot](../Tools/ch23_overshoot.py) | Thirty exponent ticks sorted on the transported master block |
+| [23.50](Original/CH23-50.svg) | [Overshoot](../Tools/ch23_overshoot.py) | Exact balance on four divisor faces at offset two |
+| [23.51](Original/CH23-51.svg) | [Overshoot](../Tools/ch23_overshoot.py) | Raw and decoded angles on the same list of 1,229 primes |
+| [23.52](Original/CH23-52.svg) | [Overshoot](../Tools/ch23_overshoot.py) | Joint physical cuts of the exponent and assembled image |
 
 [The de Finetti Angle](../Chapters/CH23.md#de-finetti-angle) uses the seven additions in [Session 025.2](../Sessions/025.2.md). Figure 23.21 is an exact count for the unflipped cut. Figure 23.22 uses the analytic limit in (81) and its numerical values.
 

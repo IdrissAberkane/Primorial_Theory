@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-51-title pt23-51-desc">
+<title id="pt23-51-title">One prime list, two local scales</title>
+<desc id="pt23-51-desc">Raw counts by decile are 1225, 1, 1, 1, 1, 0, 0, 0, 0, 0. Logarithmic counts are 123, 102, 122, 124, 115, 146, 110, 142, 122, 123.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.51</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One prime list, two local scales</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For n = 100,000,007 and r = n mod q, count the same 1,229 primes q ≤ 10,000 in ten equal bins.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="44" y="168" font-size="18" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">RAW    M(r) / M(q)</text>
+<text x="474" y="168" font-size="15" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">count axis to 1,250</text>
+<rect x="44" y="202" width="430" height="210" rx="4" fill="#FCE5D5"/>
+<line x1="44" y1="412" x2="474" y2="412" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="50.5" y="206.2" width="30" height="205.8" rx="0" fill="#A74024"/>
+<text x="65.5" y="195.2" font-size="15" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1225</text>
+<text x="65.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="93.5" y="411.832" width="30" height="0.168" rx="0" fill="#A74024"/>
+<text x="108.5" y="400.832" font-size="15" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="108.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.1</text>
+<rect x="136.5" y="411.832" width="30" height="0.168" rx="0" fill="#A74024"/>
+<text x="151.5" y="400.832" font-size="15" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="151.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.2</text>
+<rect x="179.5" y="411.832" width="30" height="0.168" rx="0" fill="#A74024"/>
+<text x="194.5" y="400.832" font-size="15" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="194.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.3</text>
+<rect x="222.5" y="411.832" width="30" height="0.168" rx="0" fill="#A74024"/>
+<text x="237.5" y="400.832" font-size="15" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="237.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.4</text>
+<rect x="265.5" y="412.0" width="30" height="0.0" rx="0" fill="#A74024"/>
+<text x="280.5" y="401.0" font-size="15" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="280.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.5</text>
+<rect x="308.5" y="412.0" width="30" height="0.0" rx="0" fill="#A74024"/>
+<text x="323.5" y="401.0" font-size="15" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="323.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.6</text>
+<rect x="351.5" y="412.0" width="30" height="0.0" rx="0" fill="#A74024"/>
+<text x="366.5" y="401.0" font-size="15" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="366.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.7</text>
+<rect x="394.5" y="412.0" width="30" height="0.0" rx="0" fill="#A74024"/>
+<text x="409.5" y="401.0" font-size="15" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="409.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.8</text>
+<rect x="437.5" y="412.0" width="30" height="0.0" rx="0" fill="#A74024"/>
+<text x="452.5" y="401.0" font-size="15" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="452.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.9</text>
+<text x="259" y="474" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">lower endpoint of decile</text>
+<text x="522" y="168" font-size="18" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">LOG    r / q</text>
+<text x="952" y="168" font-size="15" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">count axis to 150</text>
+<rect x="522" y="202" width="430" height="210" rx="4" fill="#DBF0E9"/>
+<line x1="522" y1="412" x2="952" y2="412" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="528.5" y="239.8" width="30" height="172.2" rx="0" fill="#006E66"/>
+<text x="543.5" y="228.8" font-size="15" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">123</text>
+<text x="543.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="571.5" y="269.2" width="30" height="142.8" rx="0" fill="#006E66"/>
+<text x="586.5" y="258.2" font-size="15" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">102</text>
+<text x="586.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.1</text>
+<rect x="614.5" y="241.2" width="30" height="170.8" rx="0" fill="#006E66"/>
+<text x="629.5" y="230.2" font-size="15" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">122</text>
+<text x="629.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.2</text>
+<rect x="657.5" y="238.4" width="30" height="173.6" rx="0" fill="#006E66"/>
+<text x="672.5" y="227.4" font-size="15" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">124</text>
+<text x="672.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.3</text>
+<rect x="700.5" y="251.0" width="30" height="161.0" rx="0" fill="#006E66"/>
+<text x="715.5" y="240.0" font-size="15" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">115</text>
+<text x="715.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.4</text>
+<rect x="743.5" y="207.6" width="30" height="204.4" rx="0" fill="#006E66"/>
+<text x="758.5" y="196.6" font-size="15" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">146</text>
+<text x="758.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.5</text>
+<rect x="786.5" y="258.0" width="30" height="154.0" rx="0" fill="#006E66"/>
+<text x="801.5" y="247.0" font-size="15" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">110</text>
+<text x="801.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.6</text>
+<rect x="829.5" y="213.2" width="30" height="198.8" rx="0" fill="#006E66"/>
+<text x="844.5" y="202.2" font-size="15" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">142</text>
+<text x="844.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.7</text>
+<rect x="872.5" y="241.2" width="30" height="170.8" rx="0" fill="#006E66"/>
+<text x="887.5" y="230.2" font-size="15" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">122</text>
+<text x="887.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.8</text>
+<rect x="915.5" y="239.8" width="30" height="172.2" rx="0" fill="#006E66"/>
+<text x="930.5" y="228.8" font-size="15" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">123</text>
+<text x="930.5" y="437" font-size="15" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">.9</text>
+<text x="737" y="474" font-size="16" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">lower endpoint of decile</text>
+<line x1="498" y1="154" x2="498" y2="482" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Count scales differ. For M(r) = 2ʳ − 1, the local coordinate log₂(1 + M(r)) / q equals r / q exactly.</text>
+</g>
+</svg>

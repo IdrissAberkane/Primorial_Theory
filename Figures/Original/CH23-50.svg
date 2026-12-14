@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-50-title pt23-50-desc">
+<title id="pt23-50-title">The same peg changes sides on different faces</title>
+<desc id="pt23-50-desc">The source on each divisor d is d minus 2, above the midpoint. The transformed fractions are 7/31, 69/93, 162/217 and 162/651. The first and fourth are early.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.50</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The same peg changes sides on different faces</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Start at x = 28. Keep the axis 5 and switch the axes 2 and 3 independently. Each strip runs from 0 to 1.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="96" y="176" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">AXES</text>
+<text x="222" y="176" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">SOURCE</text>
+<text x="395" y="176" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">POSITION</text>
+<text x="598" y="176" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">IMAGE</text>
+<text x="784" y="176" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">POSITION</text>
+<line x1="395" y1="194" x2="395" y2="439" stroke="#516779" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="395" y="460" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">½</text>
+<line x1="784" y1="194" x2="784" y2="439" stroke="#516779" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="784" y="460" font-size="16" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">½</text>
+<rect x="41.5" y="202.0" width="109" height="40" rx="6" fill="#E1ECFB"/>
+<text x="96" y="227.61" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="222" y="228" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">3/5</text>
+<line x1="291" y1="222" x2="499" y2="222" stroke="#CCD9DB" stroke-width="5"/>
+<line x1="395" y1="222" x2="415.8" y2="222" stroke="#A74024" stroke-width="5"/>
+<circle cx="415.8" cy="222" r="7" fill="#A74024"/>
+<text x="598" y="228" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">7/31</text>
+<line x1="680" y1="222" x2="888" y2="222" stroke="#CCD9DB" stroke-width="5"/>
+<line x1="784" y1="222" x2="726.97" y2="222" stroke="#006E66" stroke-width="5"/>
+<circle cx="726.97" cy="222" r="7" fill="#006E66"/>
+<text x="960" y="228" font-size="16" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">early</text>
+<rect x="41.5" y="267.0" width="109" height="40" rx="6" fill="#E1ECFB"/>
+<text x="96" y="292.61" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2 × 5</text>
+<text x="222" y="293" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">8/10</text>
+<line x1="291" y1="287" x2="499" y2="287" stroke="#CCD9DB" stroke-width="5"/>
+<line x1="395" y1="287" x2="457.4" y2="287" stroke="#A74024" stroke-width="5"/>
+<circle cx="457.4" cy="287" r="7" fill="#A74024"/>
+<text x="598" y="293" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">69/93</text>
+<line x1="680" y1="287" x2="888" y2="287" stroke="#CCD9DB" stroke-width="5"/>
+<line x1="784" y1="287" x2="834.32" y2="287" stroke="#A74024" stroke-width="5"/>
+<circle cx="834.32" cy="287" r="7" fill="#A74024"/>
+<text x="960" y="293" font-size="16" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">late</text>
+<rect x="41.5" y="332.0" width="109" height="40" rx="6" fill="#E1ECFB"/>
+<text x="96" y="357.61" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">3 × 5</text>
+<text x="222" y="358" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">13/15</text>
+<line x1="291" y1="352" x2="499" y2="352" stroke="#CCD9DB" stroke-width="5"/>
+<line x1="395" y1="352" x2="471.27" y2="352" stroke="#A74024" stroke-width="5"/>
+<circle cx="471.27" cy="352" r="7" fill="#A74024"/>
+<text x="598" y="358" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">162/217</text>
+<line x1="680" y1="352" x2="888" y2="352" stroke="#CCD9DB" stroke-width="5"/>
+<line x1="784" y1="352" x2="835.28" y2="352" stroke="#A74024" stroke-width="5"/>
+<circle cx="835.28" cy="352" r="7" fill="#A74024"/>
+<text x="960" y="358" font-size="16" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">late</text>
+<rect x="41.5" y="397.0" width="109" height="40" rx="6" fill="#E1ECFB"/>
+<text x="96" y="422.61" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">2 × 3 × 5</text>
+<text x="222" y="423" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">28/30</text>
+<line x1="291" y1="417" x2="499" y2="417" stroke="#CCD9DB" stroke-width="5"/>
+<line x1="395" y1="417" x2="485.13" y2="417" stroke="#A74024" stroke-width="5"/>
+<circle cx="485.13" cy="417" r="7" fill="#A74024"/>
+<text x="598" y="423" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">162/651</text>
+<line x1="680" y1="417" x2="888" y2="417" stroke="#CCD9DB" stroke-width="5"/>
+<line x1="784" y1="417" x2="731.76" y2="417" stroke="#006E66" stroke-width="5"/>
+<circle cx="731.76" cy="417" r="7" fill="#006E66"/>
+<text x="960" y="423" font-size="16" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">early</text>
+<text x="260" y="483" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Source modulus d</text>
+<text x="699" y="483" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Image modulus W(d)</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The residue 162 stays fixed when 3 × 5 grows to 2 × 3 × 5. Its denominator triples, taking it below half.</text>
+</g>
+</svg>

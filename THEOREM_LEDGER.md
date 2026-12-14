@@ -757,6 +757,17 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH23.COR018](Chapters/CH23.md) | A Gödel reading after a polytope cut | proved | CH01.THM004, CH03.COR001, CH05.THM002, CH18.THM002, CH23.THM010, CH23.THM023, CH23.THM024, CH23.THM031, CH23.THM034, CH23.THM035 | partial |
 | [CH23.THM036](Chapters/CH23.md) | The exact cost of concentrating on surviving lifts | proved | CH10.LEM001, CH10.THM002, CH23.THM019, CH23.PROP014, CH23.THM026, CH23.THM031, CH23.THM032, CH23.THM035, CH23.COR018 | partial |
 | [CH23.COR019](Chapters/CH23.md) | Almost every cofactor mirror is active on every early row | proved | CH05.PROP001, CH05.PROP003, CH23.THM026, CH23.THM027, CH23.THM028, CH23.THM030, CH23.THM036 | partial |
+| [CH23.THM037](Chapters/CH23.md) | The first lift past a cut | proved | CH01.LEM001, CH05.PROP001, CH05.COR001, CH23.PROP014, CH23.THM026 | partial |
+| [CH23.THM038](Chapters/CH23.md) | The relative spectrum as a Peano integral | proved | CH05.LEM001, CH05.THM002, CH05.PROP003, CH14.COR002, CH18.LEM003, CH18.THM003, CH23.THM037 | partial |
+| [CH23.PROP018](Chapters/CH23.md) | Transporting the modulus and sorting the image | proved | CH23.THM024, CH23.PROP015, CH23.THM027, CH23.THM037 | partial |
+| [CH23.THM039](Chapters/CH23.md) | A last tick becomes a midpoint and a face toggle reverses the side | proved | CH23.THM024, CH23.THM027, CH23.PROP018 | partial |
+| [CH23.THM040](Chapters/CH23.md) | Which Mersenne spectrum has centre one half? | proved | CH05.PROP001, CH05.THM002, CH05.PROP003, CH23.THM024, CH23.THM029, CH23.THM038 | partial |
+| [CH23.THM041](Chapters/CH23.md) | The half-law one Peano integral later | proved | CH05.THM002, CH18.THM003, CH23.THM038, CH23.THM040 | partial |
+| [CH23.PROP019](Chapters/CH23.md) | The concentration required to defeat a centre or a sector | proved | CH05.LEM001, CH05.LEM002, CH05.THM002, CH23.THM021, CH23.THM023, CH23.COR018, CH23.THM036, CH23.THM041 | partial |
+| [CH23.THM042](Chapters/CH23.md) | The assembled Mersenne angle fills the circle | proved | CH01.LEM001, CH01.LEM003, CH05.LEM002, CH23.THM024, CH23.PROP018, CH23.THM040 | partial |
+| [CH23.THM043](Chapters/CH23.md) | Covariance of two physical cuts and a recurrence criterion | proved | CH01.LEM003, CH01.PROP001, CH05.PROP003, CH23.PROP015, CH23.THM042 | partial |
+| [CH23.THM044](Chapters/CH23.md) | Vertical lifts and the exact resonance of two clocks | proved | CH01.LEM005, CH07.LEM002, CH23.THM025, CH23.THM034, CH23.THM043 | partial |
+| [CH23.THM045](Chapters/CH23.md) | How much negentropy can cross a change of order? | proved | CH01.THM003, CH23.THM019, CH23.THM036, CH23.PROP019, CH23.THM043, CH23.THM044 | partial |
 
 ## Approved objectives
 
@@ -786,7 +797,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH20](Chapters/CH20.md) | Legendre window mixing theorem | CH16, CH17, CH18, CH19 | 32 |
 | [CH21](Chapters/CH21.md) | uniform short-window Primorial theorem | CH16, CH17, CH18, CH19, CH20 | 32 |
 | [CH22](Chapters/CH22.md) | collective spectral rigidity theorem | CH16, CH17, CH20, CH21 | 32 |
-| [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 86 |
+| [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 97 |
 | [CH24](Chapters/CH24.md) | applications, exact limits and classified inventory | CH03, CH07, CH09, CH15, CH19, CH20, CH21, CH22, CH23 | 34 |
 
 ## Conditional uses of the CCT rate

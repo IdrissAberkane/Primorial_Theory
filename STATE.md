@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 025.10 · 14 December 2026 · [Chinese overshoot under transport](Sessions/025.10.md)**
+
+[Chapter 23, Part P](Chapters/CH23.md#chinese-overshoot) adds eleven results in (173)–(194). The raw Mersenne mean tends to zero. Logarithmic decoding on the original list recovers the CCT exactly, as does a centred Peano primitive with its endpoint restored. A target-size cutoff changes the limiting law. The assembled physical position has a separate interval theorem. Face balance, covariance, vertical resonance and the sharp two-observation entropy inequality specify when concentration can force compensation. The terminal binary word problem, multiscale conditional prices and selected arithmetic populations are future work. The two open Chapter 24 entries are unchanged. The ledger contains 760 records.
+
 **Checkpoint 025.9 · 14 December 2026 · [Mixing in arithmetic volumes](Sessions/025.9.md)**
 
 [Chapter 23, Part O](Chapters/CH23.md#mixing-audit) audits all 28 pairs of eight mechanisms and adds nine results in (155)–(172). The tree criterion tests any weighted observation. Affine boundary costs control reachable cosets, and a sloping cut can prevent product savings. Legal tiles give joint phase estimates. At fixed budget the conserved modulus $h$ costs exactly $\log_2 h$ bits before boundary losses. The CCT transports to reported angles of the code. Almost every cofactor mirror is active for each early unit. The two open Chapter 24 entries are unchanged.

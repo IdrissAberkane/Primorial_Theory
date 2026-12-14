@@ -1287,3 +1287,23 @@ Codex, arithmetic and finite-computation review. The address uniqueness conventi
 | CH23.COR019 | Odd prime exponent, units on the Mersenne product and the early interval. The orbit price requires the stated product size. | Fixed ticks divide the square gap. Matching unordered labels divide the orientation polynomial. Their products give per-row active counts and conditional costs. |
 
 **Evidence.** [Session 025.9](Sessions/025.9.md) records the nine written proofs with 65 links, the finite table tests, four coloured figures and 25 checked Lean components. The numerical calculations test finite cases only. The analytic proofs use no open claims.
+
+## Session 025.10 · 14 December 2026 · Chinese overshoot under transport
+
+**Reviewer.** Codex. [Part P of Chapter 23](Chapters/CH23.md#chinese-overshoot) separates the moving spectrum, a changed cutoff and the physical order of assembled image points. The normality of the carried digits, a general bound on accumulated conditional costs and transfers to selected factor or prime populations are future questions.
+
+| ID | Hypotheses and scope | Review |
+|---|---|---|
+| CH23.THM037 | A compatible CRT class, arbitrary nonempty integer cut and any new modulus. Peg example on primorials. | The first lift only increases. One free prime permits every limiting physical position even at extreme mean. |
+| CH23.THM038 | Inclusive moving prime list. The asymptotic uses the prime number theorem and the pointwise CCT. | The new clock enters at zero. Sum unfinished laps, then use weighted band discrepancy for the signed quadratic boundary. |
+| CH23.PROP018 | Distinct scalar labels for the permutation. Fibre multiplicities otherwise. Fibonacci requires its phase. | Compare the single exponential modulus and the product of the transported prime clocks. The two Fibonacci indices disprove scalar descent. |
+| CH23.THM039 | Nonempty divisor faces and a fixed negative offset. For balance retain a sufficiently large face and at least one free prime index at or above the offset. | Inversion modulo a power of two gives the location, the parity pairing and a compatible carried partition product. |
+| CH23.THM040 | Transported square-root index list, physical square-root list or ordinary primes of the output as stated. Critical law uses the prime number theorem. | Geometric future divisors bound the raw sum sharply. Logarithms recover the old ticks. Changing the horizon changes their limiting measure. |
+| CH23.THM041 | Moving clocks starting at prime squares. General increments start at zero and use nonzero positive denominators. A geometric bound controls the endpoint. | Complete laps cancel. Prefixes telescope. Two thresholds cancel the common endpoint without any scalar descent hypothesis. |
+| CH23.PROP019 | Complete prime row or explicit reweighting on its support. Gödel codes diverge and are tested on their own full rows. | Integrate reflected tails and compare sector, harmonic and deletion tests. Separate selection of the code from selection of primes. |
+| CH23.THM042 | Uniform exponent on the full primorial. Circular intervals in the assembled physical target. | Factor by CRT. A doubling orbit incurs a unit loss. A divisor expansion handles exceptional frequencies. Sparse support prevents total variation convergence. |
+| CH23.THM043 | Physical intervals with actual marginal masses. For other clocks impose the stated cyclic recurrence, prime exclusions and divergence condition. | Use two distinct coefficients and a squared phase, then sum the interval coefficients. The phase-separated Fibonacci application verifies the recurrence hypotheses. |
+| CH23.THM044 | Full vertical period with odd-supported output and specified legal clocks. The averaged estimate uses a uniform low address. | Difference over a permuted fibre, linearize only surviving terms and group by common gcd. Active local orders restrict the low address. |
+| CH23.THM045 | Two finite observations of one reference experiment. Reweighting is supported on it. Physical bins have positive reference masses. | Factor the density through joint cells and compare to the product reference. A maximizing cell attains the correction. Repeated invertible labels can duplicate the cost. |
+
+**Evidence.** [Session 025.10](Sessions/025.10.md) records the eleven written proofs with 59 links, the finite table tests, five coloured figures and 22 checked Lean components. The numerical calculations test finite cases only. The analytic proofs use no open claims.

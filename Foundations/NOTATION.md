@@ -125,6 +125,13 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | $\tau,Q_0,f_i,h,R_i$ in (165)–(166) | Inverse clock, terminal precision, stage correction, conserved modulus and enlarged intermediate precision. |
 | $G,A_0,a,b,m$ in (167)–(168) | Marked code, multiplier without waits, rank groups, angular bins and number of fresh draws. |
 | $K,u_i,t,s(x),C_q(x)$ in (169)–(172) | Conditional bit allowance, event price, common tilt parameter, active mirrors and unordered cofactor label. |
+| $P,W,\lambda,D$ in (173)–(178) | Source and target products through the last included prime, first possible lift and current CRT period. |
+| $K(n),S(n),H(n),C(n)$ in (175)–(176) | Number of active prime clocks, sum of angles, sum of full-lap means and actual mean. |
+| $z_x,\sigma(x),t_F,Z$ in (177)–(180) | Physical image, rank from zero, numerator of the inverse dyadic position and the compatible binary partition product. |
+| $u_q,m_q,R(n),w_q$ in (181)–(184) | Raw exponential angle, its full-lap mean, raw sum and normalized increments of a general sequence. |
+| $\rho_p,\epsilon_p,A_0(E)$ in (187)–(190) | Marginal product bound, joint covariance bound and recurrence on cyclic readings. |
+| $S,L,T,c,F_x(t)$ in (191)–(192) | Vertical step, digit modulus, full time period, first unit and lifted displacement in step units. |
+| $D,D_A,D_B,C_*$ in (193)–(194) | Total divergence in bits, two observed divergences and largest positive reference joint-to-product ratio. |
 
 ### Taboo spectra in [Chapter 22](../Chapters/CH22.md)
 

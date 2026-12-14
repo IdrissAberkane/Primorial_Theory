@@ -487,6 +487,7 @@ The written arguments establish the general results. The [finite checks](../Sess
 | [DiagonalRead](Checked/DiagonalRead.lean) | 19 | Marker digits, forward and reverse defects, lift counts and matrix estimates in [Part M](../Chapters/CH23.md#goedel-diagonal) | [Report](DiagonalRead.md) |
 | [MersenneTransport](Checked/MersenneTransport.lean) | 26 | Exponent transport, affine lifts, mirror identities, cofactor tests and variation in [Part N](../Chapters/CH23.md#mersenne-transform) | [Report](MersenneTransport.md) |
 | [VolumeSynergy](Checked/VolumeSynergy.lean) | 25 | Tree losses, mixed boundaries, diagonal phase constraints and orbit prices in [Part O](../Chapters/CH23.md#mixing-audit) | [Report](VolumeSynergy.md) |
+| [ChineseOvershoot](Checked/ChineseOvershoot.lean) | 22 | Peano boundary, exponential prefix, face parity, coefficient inequalities and resonance in [Part P](../Chapters/CH23.md#chinese-overshoot) | [Report](ChineseOvershoot.md) |
 
 ## Session 024.1
 

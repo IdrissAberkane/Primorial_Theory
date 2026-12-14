@@ -76,6 +76,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Mixing in arithmetic volumes](Chapters/CH23.md#mixing-audit) audits 28 pairs of mechanisms and gives the exact conservation law on fixed-budget mixed-radix paths. [Session 025.9](Sessions/025.9.md) records the scope and checks.
 
+[Chinese overshoot under transport](Chapters/CH23.md#chinese-overshoot) develops the Peano formulation of the CCT, the change of order on Mersenne and Fibonacci clocks and the information cost of two physical cuts. [Session 025.10](Sessions/025.10.md) records the scope and checks.
+
 [Chapter 24 · Applications, exact limits and research frontier](Chapters/CH24.md) closes Book VIII. It opens with two disjoint lists having identical pairwise CRT histograms and ends with a one-colour criterion for numerical reach. The [closing inventory](Chapters/CH24.md#inventory) separates proved estimates, computations, conditional applications and two open conjectures. [Session 025](Sessions/025.md) records the checks.
 
 Each of the 24 chapter files contains the assignment approved in the [conversation](Archive/S12.md), its source links and an editorial audit question. The editable manuscript begins under **Manuscript**. CH01 also contains the six paragraphs of the expanded first assignment. All 24 chapters have manuscript text. Further questions extend the relevant chapter in place.

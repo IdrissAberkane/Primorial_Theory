@@ -21986,5 +21986,351 @@
     ],
     "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.COR019",
     "supersedes": null
+  },
+  {
+    "id": "CH23.THM037",
+    "title": "The first lift past a cut",
+    "hypotheses": "A compatible CRT class, arbitrary nonempty integer cut and any new modulus. Peg example on primorials.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S07.02",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH05.PROP001",
+      "CH05.COR001",
+      "CH23.PROP014",
+      "CH23.THM026"
+    ],
+    "figures": [
+      "Figures/Original/CH23-48.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ChineseOvershoot.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_overshoot.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM037",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM038",
+    "title": "The relative spectrum as a Peano integral",
+    "hypotheses": "Inclusive moving prime list. The asymptotic uses the prime number theorem and the pointwise CCT.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.02",
+      "ARC.S07.03",
+      "ARC.S08.04",
+      "ARC.S08.06"
+    ],
+    "uses": [
+      "CH05.LEM001",
+      "CH05.THM002",
+      "CH05.PROP003",
+      "CH14.COR002",
+      "CH18.LEM003",
+      "CH18.THM003",
+      "CH23.THM037"
+    ],
+    "figures": [
+      "Figures/Original/CH23-48.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ChineseOvershoot.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_overshoot.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM038",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP018",
+    "title": "Transporting the modulus and sorting the image",
+    "hypotheses": "Distinct scalar labels for the permutation. Fibre multiplicities otherwise. Fibonacci requires its phase.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S05.01",
+      "ARC.S05.06",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH23.THM024",
+      "CH23.PROP015",
+      "CH23.THM027",
+      "CH23.THM037"
+    ],
+    "figures": [
+      "Figures/Original/CH23-49.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ChineseOvershoot.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_overshoot.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.PROP018",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM039",
+    "title": "A last tick becomes a midpoint and a face toggle reverses the side",
+    "hypotheses": "Nonempty divisor faces and a fixed negative offset. For balance retain a sufficiently large face and at least one free prime index at or above the offset.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S05.04",
+      "ARC.S07.02",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH23.THM024",
+      "CH23.THM027",
+      "CH23.PROP018"
+    ],
+    "figures": [
+      "Figures/Original/CH23-50.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ChineseOvershoot.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_overshoot.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM039",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM040",
+    "title": "Which Mersenne spectrum has centre one half?",
+    "hypotheses": "Transported square-root index list, physical square-root list or ordinary primes of the output as stated. Critical law uses the prime number theorem.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.02",
+      "ARC.S07.03",
+      "ARC.S07.04",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH05.PROP001",
+      "CH05.THM002",
+      "CH05.PROP003",
+      "CH23.THM024",
+      "CH23.THM029",
+      "CH23.THM038"
+    ],
+    "figures": [
+      "Figures/Original/CH23-51.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ChineseOvershoot.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_overshoot.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM040",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM041",
+    "title": "The half-law one Peano integral later",
+    "hypotheses": "Moving clocks starting at prime squares. General increments start at zero and use nonzero positive denominators. A geometric bound controls the endpoint.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.03",
+      "ARC.S08.04",
+      "ARC.S08.06",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH05.THM002",
+      "CH18.THM003",
+      "CH23.THM038",
+      "CH23.THM040"
+    ],
+    "figures": [
+      "Figures/Original/CH23-51.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ChineseOvershoot.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_overshoot.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM041",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP019",
+    "title": "The concentration required to defeat a centre or a sector",
+    "hypotheses": "Complete prime row or explicit reweighting on its support. Gödel codes diverge and are tested on their own full rows.",
+    "status": "proved",
+    "sources": [
+      "ARC.S07.02",
+      "ARC.S07.03",
+      "ARC.S08.01",
+      "GEN.P18",
+      "PFM.L23"
+    ],
+    "uses": [
+      "CH05.LEM001",
+      "CH05.LEM002",
+      "CH05.THM002",
+      "CH23.THM021",
+      "CH23.THM023",
+      "CH23.COR018",
+      "CH23.THM036",
+      "CH23.THM041"
+    ],
+    "figures": [
+      "Figures/Original/CH23-51.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ChineseOvershoot.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_overshoot.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.PROP019",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM042",
+    "title": "The assembled Mersenne angle fills the circle",
+    "hypotheses": "Uniform exponent on the full primorial. Circular intervals in the assembled physical target.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S07.03",
+      "ARC.S07.04",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.LEM003",
+      "CH05.LEM002",
+      "CH23.THM024",
+      "CH23.PROP018",
+      "CH23.THM040"
+    ],
+    "figures": [
+      "Figures/Original/CH23-52.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ChineseOvershoot.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_overshoot.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM042",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM043",
+    "title": "Covariance of two physical cuts and a recurrence criterion",
+    "hypotheses": "Physical intervals with actual marginal masses. For other clocks impose the stated cyclic recurrence, prime exclusions and divergence condition.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S05.06",
+      "ARC.S07.03",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH01.LEM003",
+      "CH01.PROP001",
+      "CH05.PROP003",
+      "CH23.PROP015",
+      "CH23.THM042"
+    ],
+    "figures": [
+      "Figures/Original/CH23-52.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ChineseOvershoot.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_overshoot.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM043",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM044",
+    "title": "Vertical lifts and the exact resonance of two clocks",
+    "hypotheses": "Full vertical period with odd-supported output and specified legal clocks. The averaged estimate uses a uniform low address.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.01",
+      "ARC.S05.04",
+      "ARC.S05.05",
+      "GEN.P12",
+      "GEN.P18"
+    ],
+    "uses": [
+      "CH01.LEM005",
+      "CH07.LEM002",
+      "CH23.THM025",
+      "CH23.THM034",
+      "CH23.THM043"
+    ],
+    "figures": [
+      "Figures/Original/CH23-52.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ChineseOvershoot.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_overshoot.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM044",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM045",
+    "title": "How much negentropy can cross a change of order?",
+    "hypotheses": "Two finite observations of one reference experiment. Reweighting is supported on it. Physical bins have positive reference masses.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.07",
+      "ARC.S09.03",
+      "ARC.S10.02",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH01.THM003",
+      "CH23.THM019",
+      "CH23.THM036",
+      "CH23.PROP019",
+      "CH23.THM043",
+      "CH23.THM044"
+    ],
+    "figures": [
+      "Figures/Original/CH23-50.svg"
+    ],
+    "lean": [
+      "Lean/Checked/ChineseOvershoot.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_overshoot.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM045",
+    "supersedes": null
   }
 ]
