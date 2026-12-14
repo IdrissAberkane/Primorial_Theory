@@ -21671,5 +21671,320 @@
     ],
     "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM030",
     "supersedes": null
+  },
+  {
+    "id": "CH23.THM031",
+    "title": "An exact mixing test on every arithmetic volume",
+    "hypotheses": "Any two leaf laws on the same finite tree. Require absolute continuity for the log and density formulas.",
+    "status": "proved",
+    "sources": [
+      "ARC.S09.01",
+      "ARC.S09.02",
+      "ARC.S10.02",
+      "ARC.S10.03",
+      "GEN.P05",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH10.LEM001",
+      "CH10.THM002",
+      "CH13.THM001",
+      "CH13.LEM002",
+      "CH23.COR008",
+      "CH23.LEM009",
+      "CH23.THM010",
+      "CH23.THM019"
+    ],
+    "figures": [
+      "Figures/Original/CH23-44.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VolumeSynergy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_synergies.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM031",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM032",
+    "title": "Sharp conversion of boundary loss into predictive error",
+    "hypotheses": "Transitive permutations with positive weights at each uniform reference split. The constants are sharp separately.",
+    "status": "proved",
+    "sources": [
+      "ARC.S09.02",
+      "ARC.S08.05",
+      "ARC.S10.03",
+      "GEN.P31",
+      "GEN.P32"
+    ],
+    "uses": [
+      "CH13.LEM001",
+      "CH13.COR001",
+      "CH14.LEM005",
+      "CH23.THM031",
+      "CH23.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH23-44.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VolumeSynergy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_synergies.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM032",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM033",
+    "title": "From physical boundary to mixing on a lattice or a diagonal",
+    "hypotheses": "Nonzero finite nonnegative lattice weights and an affine reading. The simplex formula counts all addresses on the exact diagonal.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.04",
+      "ARC.S08.05",
+      "ARC.S09.02",
+      "GEN.P01",
+      "GEN.P31",
+      "ISO.R38"
+    ],
+    "uses": [
+      "CH13.THM001",
+      "CH14.LEM005",
+      "CH14.THM005",
+      "CH16.LEM002",
+      "CH23.THM032",
+      "CH23.THM028"
+    ],
+    "figures": [
+      "Figures/Original/CH23-45.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VolumeSynergy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_synergies.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM033",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.PROP017",
+    "title": "When different directions really compound",
+    "hypotheses": "Surjective observation modulo a finite integer. The interval estimate uses prime-power blocks and fixed-axis lifts.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.06",
+      "ARC.S08.06",
+      "ARC.S09.03",
+      "GEN.P31",
+      "GEN.P32"
+    ],
+    "uses": [
+      "CH13.LEM002",
+      "CH13.THM002",
+      "CH13.COR002",
+      "CH14.LEM005",
+      "CH14.LEM006",
+      "CH23.THM018",
+      "CH23.THM033"
+    ],
+    "figures": [
+      "Figures/Original/CH23-45.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VolumeSynergy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_synergies.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.PROP017",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM034",
+    "title": "Joint phase mixing on mixed-radix polytopes",
+    "hypotheses": "Integral affine schedules, unit multipliers, supported input primes and legal clocks. Compensation requires the indicated exchange units.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.02",
+      "ARC.S05.04",
+      "ARC.S09.04",
+      "GEN.P12",
+      "GEN.P13",
+      "DIA.L16",
+      "PFM.L03"
+    ],
+    "uses": [
+      "CH01.LEM005",
+      "CH07.LEM002",
+      "CH07.THM002",
+      "CH08.LEM004",
+      "CH08.THM006",
+      "CH14.LEM005",
+      "CH23.THM020"
+    ],
+    "figures": [
+      "Figures/Original/CH23-46.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VolumeSynergy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_synergies.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM034",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM035",
+    "title": "The exact conservation law on a diagonal with unequal precisions",
+    "hypotheses": "Same legal clocks on a fixed budget with a terminal wait. Arbitrary supported raw and terminal precisions, with no unit condition on exchange coefficients.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.01",
+      "ARC.S05.04",
+      "ARC.S09.02",
+      "ARC.S09.04",
+      "GEN.P13",
+      "ISO.R28"
+    ],
+    "uses": [
+      "CH01.LEM005",
+      "CH07.LEM002",
+      "CH13.THM001",
+      "CH23.PROP014",
+      "CH23.THM031",
+      "CH23.THM034"
+    ],
+    "figures": [
+      "Figures/Original/CH23-46.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VolumeSynergy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_synergies.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM035",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR018",
+    "title": "A Gödel reading after a polytope cut",
+    "hypotheses": "A marked integer per address, CCT range and fresh uniform prime choices within rank groups. Only the prescribed bins and earlier phases are released.",
+    "status": "proved",
+    "sources": [
+      "ARC.S05.05",
+      "ARC.S07.03",
+      "ARC.S08.04",
+      "ARC.S09.06",
+      "GEN.P18",
+      "PFM.L23"
+    ],
+    "uses": [
+      "CH01.THM004",
+      "CH03.COR001",
+      "CH05.THM002",
+      "CH18.THM002",
+      "CH23.THM010",
+      "CH23.THM023",
+      "CH23.THM024",
+      "CH23.THM031",
+      "CH23.THM034",
+      "CH23.THM035"
+    ],
+    "figures": [
+      "Figures/Original/CH23-46.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VolumeSynergy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_synergies.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.COR018",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.THM036",
+    "title": "The exact cost of concentrating on surviving lifts",
+    "hypotheses": "Fixed weights of the disclosed fibres and arbitrary reweighting within reference support at finite residual relative entropy.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S07.02",
+      "ARC.S10.02",
+      "ARC.S10.03",
+      "GEN.P05"
+    ],
+    "uses": [
+      "CH10.LEM001",
+      "CH10.THM002",
+      "CH23.THM019",
+      "CH23.PROP014",
+      "CH23.THM026",
+      "CH23.THM031",
+      "CH23.THM032",
+      "CH23.THM035",
+      "CH23.COR018"
+    ],
+    "figures": [
+      "Figures/Original/CH23-47.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VolumeSynergy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_synergies.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM036",
+    "supersedes": null
+  },
+  {
+    "id": "CH23.COR019",
+    "title": "Almost every cofactor mirror is active on every early row",
+    "hypotheses": "Odd prime exponent, units on the Mersenne product and the early interval. The orbit price requires the stated product size.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S03.03",
+      "ARC.S07.02",
+      "ARC.S09.03",
+      "ARC.S10.03",
+      "GEN.P01"
+    ],
+    "uses": [
+      "CH05.PROP001",
+      "CH05.PROP003",
+      "CH23.THM026",
+      "CH23.THM027",
+      "CH23.THM028",
+      "CH23.THM030",
+      "CH23.THM036"
+    ],
+    "figures": [
+      "Figures/Original/CH23-47.svg"
+    ],
+    "lean": [
+      "Lean/Checked/VolumeSynergy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch23_synergies.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.COR019",
+    "supersedes": null
   }
 ]

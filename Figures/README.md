@@ -576,6 +576,10 @@ Each [chapter figure](../Chapters/CH23.md) is a self-contained SVG. Run its gene
 | [23.41](Original/CH23-41.svg) | [Mersenne](../Tools/ch23_mersenne.py) | All eight branches of the cofactor orbit of 23 |
 | [23.42](Original/CH23-42.svg) | [Mersenne](../Tools/ch23_mersenne.py) | The two windows at each prime index below 257 |
 | [23.43](Original/CH23-43.svg) | [Mersenne](../Tools/ch23_mersenne.py) | Rigidity of joint transported ticks at exponent 29 |
+| [23.44](Original/CH23-44.svg) | [Synergies](../Tools/ch23_synergies.py) | Fair marginal bits and a detectable conditional bias |
+| [23.45](Original/CH23-45.svg) | [Synergies](../Tools/ch23_synergies.py) | A sloping edge carrying a joint residue error |
+| [23.46](Original/CH23-46.svg) | [Synergies](../Tools/ch23_synergies.py) | Complete and cut tiles in an exact ACV budget |
+| [23.47](Original/CH23-47.svg) | [Synergies](../Tools/ch23_synergies.py) | The price of a single early orientation and a common tilt |
 
 [The de Finetti Angle](../Chapters/CH23.md#de-finetti-angle) uses the seven additions in [Session 025.2](../Sessions/025.2.md). Figure 23.21 is an exact count for the unflipped cut. Figure 23.22 uses the analytic limit in (81) and its numerical values.
 

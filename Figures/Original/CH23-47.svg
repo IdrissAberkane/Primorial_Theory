@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-47-title pt23-47-desc">
+<title id="pt23-47-title">An early leaf costs three bits, paid once</title>
+<desc id="pt23-47-desc">The event has price 1/8 and conditional price 1 on a second reading. In a separate two-fibre example, doubling the odds within each fibre changes prices 1/2 and 1/8 to 2/3 and 2/9.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.47</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">An early leaf costs three bits, paid once</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Give equal weight to the eight leaves of the factor orbit in Figure 23.41. Only 23 lies between 1 and 45.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="43" y="173" font-size="15" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0.4">FACTOR ORBIT MODULO 82,677</text>
+<rect x="43.5" y="194.0" width="103" height="42" rx="6" fill="#DBF0E9"/>
+<text x="95" y="220.94" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">23</text>
+<rect x="153.5" y="194.0" width="103" height="42" rx="6" fill="#E1ECFB"/>
+<text x="205" y="220.94" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">89</text>
+<rect x="263.5" y="194.0" width="103" height="42" rx="6" fill="#E1ECFB"/>
+<text x="315" y="220.94" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">10,691</text>
+<rect x="373.5" y="194.0" width="103" height="42" rx="6" fill="#E1ECFB"/>
+<text x="425" y="220.94" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">13,043</text>
+<rect x="43.5" y="243.0" width="103" height="42" rx="6" fill="#E1ECFB"/>
+<text x="95" y="269.94" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">23,711</text>
+<rect x="153.5" y="243.0" width="103" height="42" rx="6" fill="#E1ECFB"/>
+<text x="205" y="269.94" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">59,078</text>
+<rect x="263.5" y="243.0" width="103" height="42" rx="6" fill="#E1ECFB"/>
+<text x="315" y="269.94" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">69,746</text>
+<rect x="373.5" y="243.0" width="103" height="42" rx="6" fill="#E1ECFB"/>
+<text x="425" y="269.94" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">72,098</text>
+<line x1="44" y1="309" x2="477" y2="309" stroke="#CCD9DB" stroke-width="1"/>
+<text x="45" y="346" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Early leaf</text>
+<text x="298" y="346" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1/8</text>
+<text x="461" y="346" font-size="18" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">3 bits</text>
+<text x="45" y="389" font-size="17" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">Same fact again</text>
+<text x="298" y="389" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<text x="461" y="389" font-size="18" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">0 bits</text>
+<rect x="44.0" y="423.5" width="434" height="49" rx="6" fill="#DBF0E9"/>
+<text x="261" y="453.61" font-size="17" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">Information = −log₂(conditional price)</text>
+<line x1="506" y1="156" x2="506" y2="476" stroke="#CCD9DB" stroke-width="1"/>
+<text x="536" y="173" font-size="15" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0.4">TWO EQUALLY WEIGHTED FIBRES</text>
+<text x="536" y="206" font-size="17" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Double the odds within each fibre.</text>
+<text x="575" y="250" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">FIBRE</text>
+<text x="730" y="250" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">PRICE</text>
+<text x="890" y="250" font-size="14" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">NEW PRICE</text>
+<text x="575" y="291" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="676.5" y="264.5" width="107" height="41" rx="6" fill="#E1ECFB"/>
+<text x="730" y="291.27" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1/2</text>
+<line x1="792" y1="285" x2="826" y2="285" stroke="#516779" stroke-width="2"/>
+<line x1="826" y1="285" x2="819" y2="280" stroke="#516779" stroke-width="2"/>
+<line x1="826" y1="285" x2="819" y2="290" stroke="#516779" stroke-width="2"/>
+<rect x="836.5" y="264.5" width="107" height="41" rx="6" fill="#DBF0E9"/>
+<text x="890" y="291.27" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2/3</text>
+<text x="575" y="348" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="676.5" y="321.5" width="107" height="41" rx="6" fill="#E1ECFB"/>
+<text x="730" y="348.27" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1/8</text>
+<line x1="792" y1="342" x2="826" y2="342" stroke="#516779" stroke-width="2"/>
+<line x1="826" y1="342" x2="819" y2="337" stroke="#516779" stroke-width="2"/>
+<line x1="826" y1="342" x2="819" y2="347" stroke="#516779" stroke-width="2"/>
+<rect x="836.5" y="321.5" width="107" height="41" rx="6" fill="#DBF0E9"/>
+<text x="890" y="348.27" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2/9</text>
+<text x="745" y="399" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">New price = 2x / (1 + x)</text>
+<rect x="537.5" y="423.5" width="415" height="49" rx="6" fill="#FCE5D5"/>
+<text x="745" y="453.94" font-size="18" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">Mean price    (2/3 + 2/9) / 2 = 4/9</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">A repeated observation adds no information. In the two-fibre example each fibre keeps its original weight.</text>
+</g>
+</svg>

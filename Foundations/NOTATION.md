@@ -117,6 +117,14 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | $w,R,\theta_q,\nu_a$ in (147)–(150) | Sum of prime indices, accessible period, ordinary angle on the transformed axis and the equal-weight law across indices. |
 | $\mathcal D,X_z,\lambda,Q$ in (151)–(152) | Units equal to one modulo the step, count of pairs for a target, uniform mean and product law from the two intervals. |
 | $\Gamma_q^\times,S,D$ in (153)–(154) | Nonzero transported ticks, indices shared by both genuine factors and the product of their entire moduli. |
+| $P_v,R_v,A_v,\mathcal B$ in (155)–(156) | Actual and reference prefix probabilities, conditional affinity and squared Hellinger distance on the leaves. |
+| $\delta,C_L,b_v$ in (157)–(158) | Weighted permutation defect at one split, sharp loss multiplier and a conditional upper bound on the defect. |
+| $Z,H,r_i,\beta(u)$ in (159)–(160) | Total lattice weight, reachable subgroup, successive quotient sizes and fraction of weight lost in a shift. |
+| $A_i,P_i,B_k$ in (161) | Axis average, complementary projection and mixed boundary cost over sets of size $k$. |
+| $L_i,c_i,I,O,\Delta$ in (163)–(164) | Wait tile length, exchange coefficient, contained and intersected box counts and maximum within-tile change in budget. |
+| $\tau,Q_0,f_i,h,R_i$ in (165)–(166) | Inverse clock, terminal precision, stage correction, conserved modulus and enlarged intermediate precision. |
+| $G,A_0,a,b,m$ in (167)–(168) | Marked code, multiplier without waits, rank groups, angular bins and number of fresh draws. |
+| $K,u_i,t,s(x),C_q(x)$ in (169)–(172) | Conditional bit allowance, event price, common tilt parameter, active mirrors and unordered cofactor label. |
 
 ### Taboo spectra in [Chapter 22](../Chapters/CH22.md)
 

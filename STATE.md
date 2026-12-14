@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Checkpoint 025.9 · 14 December 2026 · [Mixing in arithmetic volumes](Sessions/025.9.md)**
+
+[Chapter 23, Part O](Chapters/CH23.md#mixing-audit) audits all 28 pairs of eight mechanisms and adds nine results in (155)–(172). The tree criterion tests any weighted observation. Affine boundary costs control reachable cosets, and a sloping cut can prevent product savings. Legal tiles give joint phase estimates. At fixed budget the conserved modulus $h$ costs exactly $\log_2 h$ bits before boundary losses. The CCT transports to reported angles of the code. Almost every cofactor mirror is active for each early unit. The two open Chapter 24 entries are unchanged.
+
 **Checkpoint 025.8 · 14 December 2026 · [The Mersenne transform and Chinese overshoot](Sessions/025.8.md)**
 
 [Chapter 23, Part N](Chapters/CH23.md#mersenne-transform) adds ten results in (135)–(154). Exponent addresses preserve their exact law on the image. The first joint lift pays once for shared primes. Fibonacci carries a unit phase. A two-axis projection decides 2047 and 8191. Three mirror families give different overshoot bounds. The factor window has a half-scale transition with a uniform lower angular component for almost every trial even after sieving. The one-visit calculation distinguishes the actual product target from uniform prices. Every genuine pair has very few axes on which both ticks belong to the transported image. Neither infinitude nor an equivalence of the two prime decisions is inferred. The two open Chapter 24 entries are unchanged.

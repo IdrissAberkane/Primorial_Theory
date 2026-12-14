@@ -1269,3 +1269,21 @@ Codex, arithmetic and finite-computation review. The address uniqueness conventi
 | CH23.THM030 | Both ticks in the nonzero exponent image on a prime index, with actual factors required for the simultaneous bound. | Prove uniqueness for sums of two cyclic binary powers. The surviving orientations assign each whole axis to a predecessor. Remove the common step before multiplying. |
 
 **Evidence.** [Session 025.8](Sessions/025.8.md) records the ten written proofs with 48 links, the finite table tests, five coloured figures and 26 checked Lean components. The numerical calculations test finite cases only. The analytic proofs use no open claims.
+
+## Session 025.9 · 14 December 2026 · Mixing in arbitrary arithmetic volumes
+
+**Reviewer.** Codex. [Part O of Chapter 23](Chapters/CH23.md#mixing-audit) audits all 28 pairings of eight mechanisms. The scope test separates conserved support, physical boundary error and the precision of the observer. The triangular counterexample and the exact fixed-budget lock preclude unconditional mixing claims.
+
+| ID | Hypotheses and scope | Review |
+|---|---|---|
+| CH23.THM031 | Any two leaf laws on the same finite tree. Require absolute continuity for the log and density formulas. | Geometric means telescope even at zero masses. Uniform shifts measure the conditional square-root variance, and log losses use actual prefix masses. |
+| CH23.THM032 | Transitive permutations with positive weights at each uniform reference split. The constants are sharp separately. | Layer sets decompose the law and the directional losses exactly. A maximizing uniform set attains each constant. The sum through a tree can have slack. |
+| CH23.THM033 | Nonzero finite nonnegative lattice weights and an affine reading. The simplex formula counts all addresses on the exact diagonal. | Average translated boundaries over the image, lift balanced digits of successive cyclic quotients, and count the overlap by subtracting coordinate lower bounds. |
+| CH23.PROP017 | Surjective observation modulo a finite integer. The interval estimate uses prime-power blocks and fixed-axis lifts. | Group by the first active axes, then use the missing-prime projection norm on the other terms. The tilted triangle disproves a general product rule. |
+| CH23.THM034 | Integral affine schedules, unit multipliers, supported input primes and legal clocks. Compensation requires the indicated exchange units. | Decode successively inside complete tiles. Cut tiles inject, giving count ratios and uniform relative convergence. The terminal wait contributes one address per free tuple. |
+| CH23.THM035 | Same legal clocks on a fixed budget with a terminal wait. Arbitrary supported raw and terminal precisions, with no unit condition on exchange coefficients. | The inverse clock telescopes. Truncated valuations identify the exact image coset on each fibre, including zero and nonunit coefficients. The entropy cost separates exactly. |
+| CH23.COR018 | A marked integer per address, CCT range and fresh uniform prime choices within rank groups. Only the prescribed bins and earlier phases are released. | Apply the CCT conditionally before averaging paths. The conditional angular estimate does not remove a prior support defect. |
+| CH23.THM036 | Fixed weights of the disclosed fibres and arbitrary reweighting within reference support at finite residual relative entropy. | A common exponential tilt optimizes event mass. Include empty, certain and boundary cases. Further arithmetic constraints can reduce the optimum. |
+| CH23.COR019 | Odd prime exponent, units on the Mersenne product and the early interval. The orbit price requires the stated product size. | Fixed ticks divide the square gap. Matching unordered labels divide the orientation polynomial. Their products give per-row active counts and conditional costs. |
+
+**Evidence.** [Session 025.9](Sessions/025.9.md) records the nine written proofs with 65 links, the finite table tests, four coloured figures and 25 checked Lean components. The numerical calculations test finite cases only. The analytic proofs use no open claims.

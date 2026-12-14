@@ -748,6 +748,15 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH23.THM029](Chapters/CH23.md) | The angular spectrum of almost every trial after sieving | proved | CH05.LEM002, CH05.THM002, CH05.PROP003, CH20.THM002, CH23.THM024, CH23.THM028 | partial |
 | [CH23.PROP016](Chapters/CH23.md) | What de Finetti can price at the scale of one visit | proved | CH23.THM019, CH23.THM026, CH23.THM027, CH23.THM029 | partial |
 | [CH23.THM030](Chapters/CH23.md) | A genuine factor pair can share very few transported axes | proved | CH05.PROP001, CH05.PROP003, CH23.THM024, CH23.THM026, CH23.THM027, CH23.THM028, CH23.PROP016 | partial |
+| [CH23.THM031](Chapters/CH23.md) | An exact mixing test on every arithmetic volume | proved | CH10.LEM001, CH10.THM002, CH13.THM001, CH13.LEM002, CH23.COR008, CH23.LEM009, CH23.THM010, CH23.THM019 | partial |
+| [CH23.THM032](Chapters/CH23.md) | Sharp conversion of boundary loss into predictive error | proved | CH13.LEM001, CH13.COR001, CH14.LEM005, CH23.THM031, CH23.LEM001 | partial |
+| [CH23.THM033](Chapters/CH23.md) | From physical boundary to mixing on a lattice or a diagonal | proved | CH13.THM001, CH14.LEM005, CH14.THM005, CH16.LEM002, CH23.THM032, CH23.THM028 | partial |
+| [CH23.PROP017](Chapters/CH23.md) | When different directions really compound | proved | CH13.LEM002, CH13.THM002, CH13.COR002, CH14.LEM005, CH14.LEM006, CH23.THM018, CH23.THM033 | partial |
+| [CH23.THM034](Chapters/CH23.md) | Joint phase mixing on mixed-radix polytopes | proved | CH01.LEM005, CH07.LEM002, CH07.THM002, CH08.LEM004, CH08.THM006, CH14.LEM005, CH23.THM020 | partial |
+| [CH23.THM035](Chapters/CH23.md) | The exact conservation law on a diagonal with unequal precisions | proved | CH01.LEM005, CH07.LEM002, CH13.THM001, CH23.PROP014, CH23.THM031, CH23.THM034 | partial |
+| [CH23.COR018](Chapters/CH23.md) | A Gödel reading after a polytope cut | proved | CH01.THM004, CH03.COR001, CH05.THM002, CH18.THM002, CH23.THM010, CH23.THM023, CH23.THM024, CH23.THM031, CH23.THM034, CH23.THM035 | partial |
+| [CH23.THM036](Chapters/CH23.md) | The exact cost of concentrating on surviving lifts | proved | CH10.LEM001, CH10.THM002, CH23.THM019, CH23.PROP014, CH23.THM026, CH23.THM031, CH23.THM032, CH23.THM035, CH23.COR018 | partial |
+| [CH23.COR019](Chapters/CH23.md) | Almost every cofactor mirror is active on every early row | proved | CH05.PROP001, CH05.PROP003, CH23.THM026, CH23.THM027, CH23.THM028, CH23.THM030, CH23.THM036 | partial |
 
 ## Approved objectives
 
@@ -777,7 +786,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH20](Chapters/CH20.md) | Legendre window mixing theorem | CH16, CH17, CH18, CH19 | 32 |
 | [CH21](Chapters/CH21.md) | uniform short-window Primorial theorem | CH16, CH17, CH18, CH19, CH20 | 32 |
 | [CH22](Chapters/CH22.md) | collective spectral rigidity theorem | CH16, CH17, CH20, CH21 | 32 |
-| [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 77 |
+| [CH23](Chapters/CH23.md) | general Primorial Haarness theorem | CH13, CH15, CH17, CH18, CH19, CH20, CH21, CH22 | 86 |
 | [CH24](Chapters/CH24.md) | applications, exact limits and classified inventory | CH03, CH07, CH09, CH15, CH19, CH20, CH21, CH22, CH23 | 34 |
 
 ## Conditional uses of the CCT rate
