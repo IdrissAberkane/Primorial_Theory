@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Preparation 026.1 · 14 December 2026 · [Sierpiński primes and Egyptian fractions](Sessions/026.1.md)**
+
+Use prime coefficients in IV, with the verified prime 271129 and its period-24 cover. Insert the exact divisor-mirror tests for Erdős–Straus and Sierpiński in V before signed cubes. The next instalment remains I in [the staged plan](Sessions/026.md). No chapter prose or theorem records have been added.
+
 **Preparation 026 · 14 December 2026 · [Arithmetic volumes and the cost of a counterexample](Sessions/026.md)**
 
 The author requested preparation only, followed by staged writing. The next “next” begins instalment I of a separate closing chapter, with the Haar experiment, the cost of an empty window and twins. Follow the six-part register one instalment at a time. The 24 chapters, approved briefs, two open entries and 760 registered records are unchanged. The planning estimates have no theorem status.
