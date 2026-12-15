@@ -944,6 +944,19 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH27.COR006](Chapters/CH27.md) | The rate of logical continuity | proved | CH27.LEM001, CH27.LEM003, CH27.THM007, CH20.THM002, CH20.COR002 | partial |
 | [CH27.THM008](Chapters/CH27.md) | The divisor sum from the modulus | proved | CH27.THM007, CH26.LEM003, CH26.LEM001 | partial |
 | [CH27.COR007](Chapters/CH27.md) | Independence of the endpoint and the case 10080 | proved | CH27.THM007, CH27.THM008, CH26.LEM002 | partial |
+| [CH27.LEM005](Chapters/CH27.md) | A witness and a counterexample | proved | CH27.LEM001, CH27.COR001, CH27.LEM003 | partial |
+| [CH27.PROP006](Chapters/CH27.md) | One integer supplies all the lists | proved | CH01.LEM001, CH01.THM001, CH27.PROP001, CH27.LEM003 | partial |
+| [CH27.LEM006](Chapters/CH27.md) | The exact probability error from truncating the lists | proved | CH27.LEM002, CH27.LEM003, CH27.PROP006 | partial |
+| [CH27.THM009](Chapters/CH27.md) | Countable truth from ordered limits | proved | CH27.LEM005, CH27.PROP006, CH27.LEM006 | partial |
+| [CH27.COR008](Chapters/CH27.md) | Several names for one object | proved | CH27.LEM003, CH27.PROP006, CH27.THM009 | partial |
+| [CH27.THM010](Chapters/CH27.md) | One table gives two opposite answers | proved | CH27.LEM003, CH27.LEM005, CH27.THM009 | partial |
+| [CH27.THM011](Chapters/CH27.md) | What the diagonal remembers about the primes | proved | CH27.LEM003, CH27.THM010, CH27.COR006 | partial |
+| [CH27.COR009](Chapters/CH27.md) | The cost of missing every later twin pair | proved | CH27.LEM003, CH27.LEM005, CH27.THM009 | partial |
+| [CH27.LEM007](Chapters/CH27.md) | The exact test for a change of presentation | proved | CH27.LEM001, CH27.PROP001, CH27.COR003 | partial |
+| [CH27.THM012](Chapters/CH27.md) | The sharp price of independent repetition | proved | CH27.LEM001, CH27.COR001, CH27.LEM007 | partial |
+| [CH27.PROP007](Chapters/CH27.md) | Which permutations can change the names cheaply? | proved | CH27.LEM003, CH27.COR008, CH27.LEM007 | partial |
+| [CH27.COR010](Chapters/CH27.md) | Joint observations and the two prime readings | proved | CH27.COR003, CH27.LEM003, CH27.COR006, CH27.LEM007, CH27.THM012 | partial |
+| [CH27.CONJ001](Chapters/CH27.md) | The strong Primorial Conjecture | open | CH27.PROP001, CH27.THM009, CH27.COR008, CH27.LEM007, CH27.THM012, CH27.COR010 | partial |
 
 ## Approved objectives
 
@@ -984,7 +997,7 @@ The [edition index](Ledger/edition.json) records the source of each brief. Sessi
 |---|---|---|---:|
 | [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 82 |
 | [CH26](Chapters/CH26.md) | [027](Sessions/027.md) | CH01, CH20, CH21, CH22, CH23, CH25 | 70 |
-| [CH27](Chapters/CH27.md) | [028](Sessions/028.md) · [028.1](Sessions/028.1.md) | CH01, CH10, CH20, CH22, CH23, CH24, CH25, CH26 | 24 |
+| [CH27](Chapters/CH27.md) | [028](Sessions/028.md) · [028.1](Sessions/028.1.md) | CH01, CH10, CH20, CH22, CH23, CH24, CH25, CH26 | 37 |
 
 ## Conditional uses of the CCT rate
 

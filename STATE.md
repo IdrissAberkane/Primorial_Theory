@@ -1,5 +1,13 @@
 # Primorial Theory · Current state
 
+**Session 042 · 15 December 2026 · [Chapter 27 VII–IX](Chapters/CH27.md#ordered-trials) · [Verification](Sessions/042.md) · Prompt 13 of 40 complete**
+
+Equations (89)–(133) recover countable quantifiers in order, identify the two different diagonal behaviours, and compute the cost of changing names and repeating a joint test. The conjecture uses a bound per independent trial, uniform across matched resolutions, and exact invariance for symmetries and uniform refinements. CH27.CONJ001 is open. The chapter contains 36 proved results, one open conjecture, 31 figures and 77 Lean excerpts. There are 949 project records, including three open entries.
+
+**Delivery.** The offline HTML reading copy now covers I–IX. Keep the [renderer](Tools/ch27_reading_copy.py) separate from the [single-file book](Foundations/ASSEMBLY.md). Extend the reading copy through XIII in scratch after the next sections. Final assembly of all nine books is deferred until requested.
+
+**Next means prompt 14 of the [grand roadmap](GRAND_ROADMAP.md), Chapter 27 X–XIII.** Continue [the chapter](Chapters/CH27.md#recoding) after (133) from [028.1](Sessions/028.1.md). Develop the filtration $7/15\to1/5\to1$, conditional averaging, disagreement, certification on every continuation, equal support with unequal waiting and certificate costs, and the proposed analogy with Woodin. Preserve the scope of the analogy. Use (66) including the first prime where applicable. Distinguish the new conditional scores and disagreement from the truncated name $D_k$ and grid probability $T_k(\mathbf r)$ of VII. Begin at Figure 27.32. Next IDs by kind are LEM008, PROP008, THM013 and COR011. Use session 043.
+
 **Session 041 · 15 December 2026 · [Chapter 27 III–VI](Chapters/CH27.md#two-readings) · [Verification](Sessions/041.md) · Prompt 12 of 40 complete**
 
 Equations (41)–(88) give the two readings, the range and the code, the exact modulus at every primorial scale including $1/3$, a formula for all radii, and the equivalent Robin inequality. Chapter 27 has 24 proofs, 18 figures and 51 Lean excerpts. The project has 936 records. The universal strict bound and the intrinsic assignment are open.

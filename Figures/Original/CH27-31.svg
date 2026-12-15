@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-31-title pt27-31-desc">
+<title id="pt27-31-title">When symmetry determines the experiment</title>
+<desc id="pt27-31-desc">The six uniform residues reduce in pairs to the three residues modulo three, each with mass one third. On the infinite integer line, translation invariance would give every point the same mass. Any positive value gives unbounded finite sums. Zero gives total mass zero by countable additivity.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.31</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">When symmetry determines the experiment</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Transitivity forces equal point masses. Can those masses add up to one?</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="262" y="174" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">Reduction from 6 to 3</text>
+<line x1="92" y1="243" x2="120" y2="318" stroke="#006E66" stroke-width="2"/>
+<circle cx="92" cy="235" r="22" fill="#DBF0E9"/>
+<text x="92" y="242" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="148" y1="243" x2="120" y2="318" stroke="#006E66" stroke-width="2"/>
+<circle cx="148" cy="235" r="22" fill="#DBF0E9"/>
+<text x="148" y="242" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<circle cx="120" cy="324" r="25" fill="#006E66"/>
+<text x="120" y="331" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="120" y="383" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">2/6 = 1/3</text>
+<line x1="235" y1="243" x2="263" y2="318" stroke="#006E66" stroke-width="2"/>
+<circle cx="235" cy="235" r="22" fill="#DBF0E9"/>
+<text x="235" y="242" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="291" y1="243" x2="263" y2="318" stroke="#006E66" stroke-width="2"/>
+<circle cx="291" cy="235" r="22" fill="#DBF0E9"/>
+<text x="291" y="242" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<circle cx="263" cy="324" r="25" fill="#006E66"/>
+<text x="263" y="331" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="263" y="383" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">2/6 = 1/3</text>
+<line x1="378" y1="243" x2="406" y2="318" stroke="#006E66" stroke-width="2"/>
+<circle cx="378" cy="235" r="22" fill="#DBF0E9"/>
+<text x="378" y="242" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="434" y1="243" x2="406" y2="318" stroke="#006E66" stroke-width="2"/>
+<circle cx="434" cy="235" r="22" fill="#DBF0E9"/>
+<text x="434" y="242" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<circle cx="406" cy="324" r="25" fill="#006E66"/>
+<text x="406" y="331" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="406" y="383" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">2/6 = 1/3</text>
+<text x="263" y="450" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Each pair has the same total mass.</text>
+<line x1="491" y1="155" x2="491" y2="475" stroke="#CCD9DB" stroke-width="1"/>
+<text x="730" y="174" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">Translations on the integers</text>
+<line x1="566" y1="235" x2="894" y2="235" stroke="#215EA6" stroke-width="2"/>
+<text x="537" y="238" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">…</text>
+<text x="924" y="238" font-size="22" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">…</text>
+<circle cx="578" cy="235" r="22" fill="#E1ECFB"/>
+<text x="578" y="242" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">−2</text>
+<text x="578" y="289" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">p</text>
+<circle cx="654" cy="235" r="22" fill="#E1ECFB"/>
+<text x="654" y="242" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="654" y="289" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">p</text>
+<circle cx="730" cy="235" r="22" fill="#E1ECFB"/>
+<text x="730" y="242" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="730" y="289" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">p</text>
+<circle cx="806" cy="235" r="22" fill="#E1ECFB"/>
+<text x="806" y="242" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="806" y="289" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">p</text>
+<circle cx="882" cy="235" r="22" fill="#E1ECFB"/>
+<text x="882" y="242" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="882" y="289" font-size="19" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">p</text>
+<text x="730" y="346" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Any n points have mass n × p.</text>
+<text x="534" y="404" font-size="18" fill="#102D47" font-weight="400" text-anchor="start" letter-spacing="0">If p &gt; 0, some finite sum exceeds 1.</text>
+<text x="534" y="450" font-size="18" fill="#102D47" font-weight="400" text-anchor="start" letter-spacing="0">If p = 0, the entire line has mass 0.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">No countably additive probability on the integers is invariant under every shift.</text>
+</g>
+</svg>

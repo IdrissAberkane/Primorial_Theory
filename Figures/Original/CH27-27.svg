@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-27-title pt27-27-desc">
+<title id="pt27-27-title">A change of one bit for each answer</title>
+<desc id="pt27-27-desc">The yes share falls from two thirds to one third, raising the price by one bit. The no share doubles, lowering the price by one bit. Checking both outcomes gives the multiplicative comparison on every event of this binary test.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.27</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">A change of one bit for each answer</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Two presentations of the same yes-or-no test give opposite weights to the two answers.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="47" y="188" font-size="19" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Original</text>
+<rect x="194" y="154" width="245" height="54" rx="3" fill="#006E66"/>
+<text x="316" y="188" font-size="19" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">Yes</text>
+<rect x="442" y="154" width="245" height="54" rx="3" fill="#006E66"/>
+<text x="564" y="188" font-size="19" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">Yes</text>
+<rect x="690" y="154" width="245" height="54" rx="3" fill="#215EA6"/>
+<text x="812" y="188" font-size="19" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">No</text>
+<text x="47" y="270" font-size="19" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Recoded</text>
+<rect x="194" y="236" width="245" height="54" rx="3" fill="#006E66"/>
+<text x="316" y="270" font-size="19" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">Yes</text>
+<rect x="442" y="236" width="245" height="54" rx="3" fill="#215EA6"/>
+<text x="564" y="270" font-size="19" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">No</text>
+<rect x="690" y="236" width="245" height="54" rx="3" fill="#215EA6"/>
+<text x="812" y="270" font-size="19" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">No</text>
+<line x1="48" y1="320" x2="934" y2="320" stroke="#CCD9DB" stroke-width="1"/>
+<text x="98" y="355" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Answer</text>
+<text x="303" y="355" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Mass ratio</text>
+<text x="567" y="355" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Cost in bits</text>
+<text x="849" y="355" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Change</text>
+<text x="98" y="405" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">Yes</text>
+<text x="303" y="405" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">(1/3) / (2/3) = 1/2</text>
+<text x="567" y="405" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0.585   →   1.585</text>
+<text x="849" y="405" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">+1 bit</text>
+<text x="98" y="458" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">No</text>
+<text x="303" y="458" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">(2/3) / (1/3) = 2</text>
+<text x="567" y="458" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1.585   →   0.585</text>
+<text x="849" y="458" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">−1 bit</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Halving the mass adds a bit. Doubling it saves a bit. The two displayed prices are rounded to three places.</text>
+</g>
+</svg>

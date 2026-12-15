@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-22-title pt27-22-desc">
+<title id="pt27-22-title">One witness list for two outer choices</title>
+<desc id="pt27-22-desc">Rows and columns distinguish 1, 2 and later values. The shared list covers both choices only on the two off-diagonal cells of weight 40/225 each. Giving each choice a fresh two-entry list changes the success probability from 16/45 to 832/2025.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.22</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One witness list for two outer choices</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For x = 1 and x = 2, the test asks for y = x. Both choices consult the same two independent draws of y.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="316" y="167" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Second draw</text>
+<text x="45" y="205" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">First draw</text>
+<text x="196" y="205" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="83" y="257" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="316" y="205" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="83" y="333" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="436" y="205" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">&gt; 2</text>
+<text x="83" y="409" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">&gt; 2</text>
+<rect x="139" y="216" width="114" height="68" rx="4" fill="#E8EEEE"/>
+<text x="196" y="258" font-size="22" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">100</text>
+<rect x="259" y="216" width="114" height="68" rx="4" fill="#006E66"/>
+<text x="316" y="258" font-size="22" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">40</text>
+<rect x="379" y="216" width="114" height="68" rx="4" fill="#E8EEEE"/>
+<text x="436" y="258" font-size="22" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="139" y="292" width="114" height="68" rx="4" fill="#006E66"/>
+<text x="196" y="334" font-size="22" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">40</text>
+<rect x="259" y="292" width="114" height="68" rx="4" fill="#E8EEEE"/>
+<text x="316" y="334" font-size="22" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">16</text>
+<rect x="379" y="292" width="114" height="68" rx="4" fill="#E8EEEE"/>
+<text x="436" y="334" font-size="22" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="139" y="368" width="114" height="68" rx="4" fill="#E8EEEE"/>
+<text x="196" y="410" font-size="22" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="259" y="368" width="114" height="68" rx="4" fill="#E8EEEE"/>
+<text x="316" y="410" font-size="22" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="379" y="368" width="114" height="68" rx="4" fill="#E8EEEE"/>
+<text x="436" y="410" font-size="22" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="277" y="470" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Weights in units of 1/225</text>
+<line x1="528" y1="155" x2="528" y2="475" stroke="#CCD9DB" stroke-width="1"/>
+<text x="560" y="183" font-size="22" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">Shared list</text>
+<text x="560" y="219" font-size="18" fill="#102D47" font-weight="400" text-anchor="start" letter-spacing="0">Only (1, 2) and (2, 1) work.</text>
+<text x="560" y="261" font-size="22" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">(40 + 40)/225 = 16/45</text>
+<line x1="560" y1="295" x2="949" y2="295" stroke="#CCD9DB" stroke-width="1"/>
+<text x="560" y="339" font-size="22" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">A fresh list for each x</text>
+<text x="560" y="375" font-size="18" fill="#102D47" font-weight="400" text-anchor="start" letter-spacing="0">The two tests are then independent.</text>
+<text x="560" y="417" font-size="21" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">(8/9) × (104/225)</text>
+<text x="560" y="454" font-size="22" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">= 832/2025</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Sharing the list keeps both tests on one grid. A second list changes the finite experiment.</text>
+</g>
+</svg>

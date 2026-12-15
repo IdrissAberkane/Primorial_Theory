@@ -27271,5 +27271,369 @@
     ],
     "review": "PROOF_AUDIT.md · Session 041 · 15 December 2026 · CH27.COR007",
     "supersedes": null
+  },
+  {
+    "id": "CH27.LEM005",
+    "title": "A witness and a counterexample",
+    "hypotheses": "Positive mass on each element of a nonempty countable domain. Independent identically distributed trials.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH27.LEM001",
+      "CH27.COR001",
+      "CH27.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH27-19.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrderedTrials.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_trials.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 042 · 15 December 2026 · CH27.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.PROP006",
+    "title": "One integer supplies all the lists",
+    "hypotheses": "Decidable matrix with finitely many quantifiers, positive list lengths and depth, one shared list per variable.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "GEN.P03"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.THM001",
+      "CH27.PROP001",
+      "CH27.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH27-20.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrderedTrials.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_trials.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 042 · 15 December 2026 · CH27.PROP006",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.LEM006",
+    "title": "The exact probability error from truncating the lists",
+    "hypotheses": "First nonzero names returned as one when unresolved. All events of the L indices before further observation.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S03.12"
+    ],
+    "uses": [
+      "CH27.LEM002",
+      "CH27.LEM003",
+      "CH27.PROP006"
+    ],
+    "figures": [
+      "Figures/Original/CH27-21.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrderedTrials.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_trials.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 042 · 15 December 2026 · CH27.LEM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM009",
+    "title": "Countable truth from ordered limits",
+    "hypotheses": "Positive integers, decidable predicate and finite quantifier prefix as in (92). Limits in the order (99).",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH27.LEM005",
+      "CH27.PROP006",
+      "CH27.LEM006"
+    ],
+    "figures": [
+      "Figures/Original/CH27-22.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrderedTrials.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_trials.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 042 · 15 December 2026 · CH27.THM009",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.COR008",
+    "title": "Several names for one object",
+    "hypotheses": "Nonempty effectively listed domains, total surjections and decidable pullback of a predicate on the objects.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH27.LEM003",
+      "CH27.PROP006",
+      "CH27.THM009"
+    ],
+    "figures": [
+      "Figures/Original/CH27-23.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrderedTrials.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_trials.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 042 · 15 December 2026 · CH27.COR008",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM010",
+    "title": "One table gives two opposite answers",
+    "hypotheses": "Two independent nonempty lists of independent draws with one common full-support law on the positive integers.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S03.12"
+    ],
+    "uses": [
+      "CH27.LEM003",
+      "CH27.LEM005",
+      "CH27.THM009"
+    ],
+    "figures": [
+      "Figures/Original/CH27-24.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrderedTrials.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_trials.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 042 · 15 December 2026 · CH27.THM010",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM011",
+    "title": "What the diagonal remembers about the primes",
+    "hypotheses": "Equal list lengths under the two full laws in (43). Only (111) uses the odd-prime Mertens estimate.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "GEN.P06",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH27.LEM003",
+      "CH27.THM010",
+      "CH27.COR006"
+    ],
+    "figures": [
+      "Figures/Original/CH27-25.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrderedTrials.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_trials.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 042 · 15 December 2026 · CH27.THM011",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.COR009",
+    "title": "The cost of missing every later twin pair",
+    "hypotheses": "Fixed full-support law and actual twin starts above a positive integer. Independent draws.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P08",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH27.LEM003",
+      "CH27.LEM005",
+      "CH27.THM009"
+    ],
+    "figures": [
+      "Figures/Original/CH27-26.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrderedTrials.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_trials.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 042 · 15 December 2026 · CH27.COR009",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.LEM007",
+    "title": "The exact test for a change of presentation",
+    "hypotheses": "Matched observations and a complement-closed family of tests. For (127) all unions of a finite or countable partition.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.02",
+      "ARC.S03.12",
+      "GEN.P05"
+    ],
+    "uses": [
+      "CH27.LEM001",
+      "CH27.PROP001",
+      "CH27.COR003"
+    ],
+    "figures": [
+      "Figures/Original/CH27-27.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrderedTrials.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_trials.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 042 · 15 December 2026 · CH27.LEM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM012",
+    "title": "The sharp price of independent repetition",
+    "hypotheses": "Independent copies of a common cell law and all product events of a countable observation. Restricted families require the repeated event for the necessity assertion.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.02",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH27.LEM001",
+      "CH27.COR001",
+      "CH27.LEM007"
+    ],
+    "figures": [
+      "Figures/Original/CH27-28.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrderedTrials.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_trials.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 042 · 15 December 2026 · CH27.THM012",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.PROP007",
+    "title": "Which permutations can change the names cheaply?",
+    "hypotheses": "Full index laws transported by a permutation before any common observation. All subsets are allowed.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.03",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH27.LEM003",
+      "CH27.COR008",
+      "CH27.LEM007"
+    ],
+    "figures": [
+      "Figures/Original/CH27-29.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrderedTrials.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_trials.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 042 · 15 December 2026 · CH27.PROP007",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.COR010",
+    "title": "Joint observations and the two prime readings",
+    "hypotheses": "Boolean combinations of jointly observed tests and arbitrary independent powers. Full index tails or continuation flags for (132).",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "ARC.S10.02",
+      "GEN.P05"
+    ],
+    "uses": [
+      "CH27.COR003",
+      "CH27.LEM003",
+      "CH27.COR006",
+      "CH27.LEM007",
+      "CH27.THM012"
+    ],
+    "figures": [
+      "Figures/Original/CH27-30.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrderedTrials.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_trials.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 042 · 15 December 2026 · CH27.COR010",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.CONJ001",
+    "title": "The strong Primorial Conjecture",
+    "hypotheses": "Problem data, equivalences, joint tests and permitted limits fixed before the answer. Uniform bound per independent trial across matched resolutions.",
+    "status": "open",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S03.12",
+      "ARC.S10.02",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH27.PROP001",
+      "CH27.THM009",
+      "CH27.COR008",
+      "CH27.LEM007",
+      "CH27.THM012",
+      "CH27.COR010"
+    ],
+    "figures": [
+      "Figures/Original/CH27-31.svg"
+    ],
+    "lean": [
+      "Lean/Checked/OrderedTrials.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_trials.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 042 · 15 December 2026 · CH27.CONJ001",
+    "supersedes": null
   }
 ]
