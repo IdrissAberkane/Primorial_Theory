@@ -6,6 +6,8 @@ The counts below preserve the provisional comparisons of session 045. [Session 0
 
 [Session 047](../Sessions/047.md) added the [Book II findings](Review/Book_II.tsv) and [64 proof reviews](../PROOF_AUDIT.md#session-047--15-december-2026--book-ii-proof-pass). The ten original assignment differences in Chapters 4 and 6 now have arguments in the assigned chapters. Direct coverage stands at 567 of 622 assignments and 69 of 84 headings. The earlier destination of each comparison is retained.
 
+[Session 048](../Sessions/048.md) adds the [Book III findings for Chapters 7–8](Review/Book_III_7_8.tsv) and [62 proof reviews](../PROOF_AUDIT.md#session-048--15-december-2026--book-iii-proof-pass-for-chapters-7-and-8). Prompt 19 has 57 numbered sources, two headings and three supplements. The comparison table gives 41 checked, 11 translated and ten qualified entries. Supplemental IDs remain outside the numbered ledger.
+
 ## What the entries mean
 
 Each source argument has a location and a specific test. For a chapter pass, start with the rows for its prompt in the proof checks. Read the corresponding source range and the chapter proof together. Apply the test under the stated domain. Record the result in the proof audit, including any correction, its downstream uses and any work still required before the book can be signed off. A reference records where a source was used. The destination column identifies where to examine the argument, even when no citation exists there.

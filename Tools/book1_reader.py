@@ -220,7 +220,7 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
             require(re.fullmatch('<a id="[a-z-]+"></a>',b),'Unexpected anchor')
             parts.append(b)
         elif b.startswith('!['):
-            alt,path=re.fullmatch(r'!\[(.*?)\]\(\.\./(Figures/Original/CH\d\d-\d+[a-z]?\.svg)\)',b).groups()
+            alt,path=re.fullmatch(r'!\[(.*?)\]\(\.\./(Figures/Original/CH\d\d-\d+[a-z]?\.svg|Tools/Graft/fork\.svg)\)',b).groups()
             caption=blocks[j].strip()
             j+=1
             require(caption.startswith('*Figure '),path+' caption')
@@ -242,6 +242,12 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
                 parts.append(piece)
         elif b.startswith('ZZEQ'):
             parts.append(maths[int(b[4:-2])-1])
+        elif b.startswith('- '):
+            entries = re.split(r'\n- ',b[2:])
+            while j<len(blocks) and blocks[j].startswith('- '):
+                entries.extend(re.split(r'\n- ',blocks[j][2:]))
+                j+=1
+            parts.append('<ul>'+''.join('<li>'+inline(t)+'</li>' for t in entries)+'</ul>')
         elif b.startswith('* '):
             items=[]
             while True:
@@ -276,7 +282,7 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
     return '\n'.join(parts)
 
 
-def render_book(book, chapters, counts, front, addon=None):
+def render_book(book, chapters, counts, front, addon=None, *, forward=()):
     """Render a reading copy of one book. Verify chapter objects before writing."""
     results, plates, snippets = counts
 
@@ -286,16 +292,18 @@ def render_book(book, chapters, counts, front, addon=None):
     order=[k for s in texts.values() for k in re.findall(r'^### (CH\d\d\.\w+) · ',s,re.M)]
     require(len(order)==len(data)==results and set(order)==data.keys(),book+' result inventory')
     published={}
+    art_paths={}
     for s in texts.values():
-        for path,label in re.findall(r'^!\[.*?\]\(\.\./(Figures/Original/[^)]+\.svg)\)\s+\*Figure (\d+\.\d+[a-z]?)\.',s,re.M):
+        for path,label in re.findall(r'^!\[.*?\]\(\.\./(Figures/Original/[^)]+\.svg|Tools/Graft/fork\.svg)\)\s+\*Figure (\d+\.\d+[a-z]?)\.',s,re.M):
             published[label]=art_id(path)
+            art_paths[label]=path
     require(len(published)==plates,book+' plates')
     files={p:(ROOT/p).read_text() for c in data.values() for p in c['lean']+c['certificates']}
     back=defaultdict(list)
     for k in order:
         for dep in data[k]['uses']:
             if addon and dep not in order:
-                require(dep[:4]<k[:4],'External input out of order '+dep)
+                require(dep[:4]<k[:4] or (k,dep) in forward,'External input out of order '+dep)
             else:
                 require(dep in order and order.index(dep)<order.index(k),'Input out of order '+dep)
             back[dep].append(k)
@@ -328,8 +336,7 @@ def render_book(book, chapters, counts, front, addon=None):
 <a href="#references">Source locations</a><a href="#top">Return to top ↑</a></div></nav><main>''',*sections,
           f'<section id="plates"><div class="label">{book} · Index</div><h2>Figures</h2><ul class="refs">']
     for name,key in published.items():
-        fn=key[4:]+'.svg'
-        root=ET.parse(ROOT/'Figures/Original'/fn).getroot()
+        root=ET.parse(ROOT/art_paths[name]).getroot()
         out.append('<li><span>Figure '+name+'</span>'+jump(key,root.find(SVG_NS+'title').text)+'</li>')
     out+=['</ul></section>'+aside+f'''<section id="evidence"><div class="label">{book} · Verification</div>
 <h2>Lean and numerical checks</h2>

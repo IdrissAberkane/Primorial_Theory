@@ -591,6 +591,8 @@ Each [chapter figure](../Chapters/CH23.md) is a self-contained SVG. Run its gene
 
 ## Session 024.1
 
+[8.12a](Original/CH08-12a.svg) shows the minimum X count for each low four-bit class and ten successive gaps of two at exact depth seven. The [calculation](../Tools/ch08_digits.py) reconstructs the plate and checks the first selected launches through depth thirteen. Use the same script with the option --write to reproduce the SVG.
+
 [8.17](Original/CH08-17.svg) lists the second waits for all nine phase pairs. [8.18](Original/CH08-18.svg) shows the multiplicities and common heights of successive observation blocks.
 
 ## Chapter 24 · Applications, exact limits and research frontier

@@ -3172,9 +3172,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch07_exchange.py"
+      "Certificates/ch07_exchange.py",
+      "Certificates/book3_baker.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.LEM001",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.LEM001 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3202,15 +3203,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch07_seams.py"
+      "Certificates/ch07_seams.py",
+      "Certificates/book3_baker.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM001",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM001 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH07.PROP001",
     "title": "Joining two μ-arithmetics across a shared prime",
-    "hypotheses": "Two nonempty progression bijections. Inputs and outputs are unbounded integer progressions before any positivity restriction.",
+    "hypotheses": "Two nonempty progression bijections with positive strides and unrestricted integer parameters. Individual coprimality for the hidden factor and existence implication.",
     "status": "proved",
     "sources": [
       "ARC.S05.02",
@@ -3231,9 +3233,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch07_seams.py"
+      "Certificates/ch07_seams.py",
+      "Certificates/book3_baker.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.PROP001",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.PROP001 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3269,9 +3272,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch07_exchange.py"
+      "Certificates/ch07_exchange.py",
+      "Certificates/book3_baker.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.COR001",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.COR001 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3298,7 +3302,7 @@
     "certificates": [
       "Certificates/physical_mirrors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH07.PROP006",
+    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH07.PROP006 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3338,9 +3342,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch07_exchange.py"
+      "Certificates/ch07_exchange.py",
+      "Certificates/book3_baker.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.LEM002",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.LEM002 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3371,7 +3376,7 @@
     "certificates": [
       "Certificates/ch07_grid.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM002",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM002 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3400,9 +3405,10 @@
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch07_steering.py",
-      "Certificates/ch07_backwards.py"
+      "Certificates/ch07_backwards.py",
+      "Certificates/book3_baker.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.LEM003",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.LEM003 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3432,7 +3438,7 @@
     "certificates": [
       "Certificates/ch07_steering.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM003",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM003 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3460,7 +3466,7 @@
     "certificates": [
       "Certificates/ch07_steering.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.COR002",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.COR002 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3489,7 +3495,7 @@
     "certificates": [
       "Certificates/ch07_steering.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.PROP002",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.PROP002 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3516,7 +3522,7 @@
     "certificates": [
       "Certificates/ch07_descent.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM004",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM004 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3546,7 +3552,7 @@
     "certificates": [
       "Certificates/ch07_descent.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.COR003",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.COR003 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3579,9 +3585,10 @@
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch07_regeneration.py",
-      "Certificates/ch07_steering.py"
+      "Certificates/ch07_steering.py",
+      "Certificates/book3_baker.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM005",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM005 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3611,7 +3618,7 @@
     "certificates": [
       "Certificates/ch07_regeneration.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.LEM004",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.LEM004 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3641,7 +3648,7 @@
       "Certificates/ch07_regeneration.py",
       "Certificates/ch07_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM006",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM006 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3670,7 +3677,7 @@
       "Certificates/ch07_regeneration.py",
       "Certificates/ch07_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.PROP003",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.PROP003 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3697,7 +3704,7 @@
     "certificates": [
       "Certificates/ch07_backwards.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.LEM005",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.LEM005 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3724,9 +3731,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch07_backwards.py"
+      "Certificates/ch07_backwards.py",
+      "Certificates/book3_baker.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM007",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM007 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3753,9 +3761,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch07_backwards.py"
+      "Certificates/ch07_backwards.py",
+      "Certificates/book3_baker.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.COR004",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.COR004 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3808,7 +3817,7 @@
     "certificates": [
       "Certificates/ch08_directions.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM001",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM001 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3838,7 +3847,7 @@
     "certificates": [
       "Certificates/ch08_directions.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM001",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM001 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3872,7 +3881,7 @@
     "certificates": [
       "Certificates/ch08_directions.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.PROP001",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.PROP001 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3906,7 +3915,7 @@
     "certificates": [
       "Certificates/ch08_phasecensus.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM002",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM002 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3934,7 +3943,7 @@
     "certificates": [
       "Certificates/ch08_phasecensus.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR001",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR001 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3957,7 +3966,8 @@
       "CH08.PROP001",
       "CH01.PROP003",
       "CH07.LEM001",
-      "CH07.LEM002"
+      "CH07.LEM002",
+      "CH07.COR001"
     ],
     "figures": [
       "Figures/Original/CH08-05.svg"
@@ -3970,7 +3980,7 @@
       "Certificates/ch08_dual.py",
       "Certificates/ch08_atlas.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM002",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM002 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -3988,7 +3998,8 @@
     "uses": [
       "CH08.THM002",
       "CH08.LEM002",
-      "CH08.COR001"
+      "CH08.COR001",
+      "CH07.COR001"
     ],
     "figures": [
       "Figures/Original/CH08-05.svg"
@@ -4000,7 +4011,7 @@
     "certificates": [
       "Certificates/ch08_dual.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM003",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM003 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4026,7 +4037,7 @@
     "certificates": [
       "Certificates/ch08_dual.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.PROP002",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.PROP002 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4059,7 +4070,7 @@
       "Certificates/ch08_dual.py",
       "Certificates/ch08_renewal.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM004",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM004 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4088,7 +4099,7 @@
     "certificates": [
       "Certificates/ch08_heights.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM003",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM003 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4119,7 +4130,7 @@
     "certificates": [
       "Certificates/ch08_heights.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.PROP003",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.PROP003 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4138,7 +4149,8 @@
     "uses": [
       "CH08.THM001",
       "CH08.THM002",
-      "CH07.THM002"
+      "CH07.THM002",
+      "CH07.LEM002"
     ],
     "figures": [
       "Figures/Original/CH08-09.svg",
@@ -4151,9 +4163,10 @@
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch08_mixed.py",
-      "Certificates/ch08_phasecensus.py"
+      "Certificates/ch08_phasecensus.py",
+      "Certificates/book3_budgets.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM004",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM004 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4188,7 +4201,7 @@
       "Certificates/ch08_mixed.py",
       "Certificates/ch08_renewal.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM005",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM005 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4219,7 +4232,7 @@
     "certificates": [
       "Certificates/ch08_mixed.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR002",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR002 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4254,7 +4267,7 @@
       "Certificates/ch08_renewal.py",
       "Certificates/ch08_mixed.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM006",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM006 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4291,7 +4304,7 @@
       "Certificates/ch08_directions.py",
       "Certificates/ch08_heights.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR003",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR003 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4304,12 +4317,14 @@
       "PFM.L17",
       "ISO.R11",
       "VX.L08",
-      "ARC.S05.02"
+      "ARC.S05.02",
+      "ISO.R09"
     ],
     "uses": [
       "CH08.LEM001",
       "CH08.LEM004",
-      "CH07.LEM001"
+      "CH07.LEM001",
+      "CH07.LEM002"
     ],
     "figures": [
       "Figures/Original/CH08-11.svg"
@@ -4321,7 +4336,7 @@
     "certificates": [
       "Certificates/ch08_atlas.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM005",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM005 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4350,7 +4365,7 @@
     "certificates": [
       "Certificates/ch08_atlas.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM007",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM007 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4377,7 +4392,9 @@
       "CH03.THM002",
       "CH03.PROP002",
       "CH07.COR001",
-      "CH07.LEM003"
+      "CH07.LEM003",
+      "CH07.LEM002",
+      "CH06.PROP001"
     ],
     "figures": [
       "Figures/Original/CH08-12.svg"
@@ -4389,7 +4406,7 @@
     "certificates": [
       "Certificates/ch08_atlas.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR004",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR004 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4423,13 +4440,13 @@
       "Certificates/ch08_atlas.py",
       "Certificates/ch08_renewal.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.PROP004",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.PROP004 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH08.THM008",
     "title": "Exact periodic differences in physical binary bands",
-    "hypotheses": "Root 1, reduced addresses, exact or capped positive fixed X depth. Terminal waits permitted. Numerical band on the odd endpoint.",
+    "hypotheses": "Root 1, reduced addresses, exact or capped positive fixed X depth. Terminal waits permitted. Numerical band on the odd endpoint. The local residue count also allows zero depth. The repeated eleven-point row is constructed for every exact X depth at least seven.",
     "status": "proved",
     "sources": [
       "PFM.L07",
@@ -4439,30 +4456,40 @@
       "ISO.R24",
       "GEN.P25",
       "GEN.P26",
-      "DIA.L15"
+      "DIA.L15",
+      "PFM.L18"
     ],
     "uses": [
       "CH08.THM005",
       "CH08.THM006",
       "CH08.LEM003",
       "CH08.PROP003",
-      "CH07.COR001"
+      "CH07.COR001",
+      "CH08.LEM004",
+      "CH06.PROP001",
+      "CH07.LEM001",
+      "CH07.LEM002",
+      "CH07.LEM003"
     ],
     "figures": [
       "Figures/Original/CH08-13.svg",
-      "Figures/Original/CH08-08.svg"
+      "Figures/Original/CH08-08.svg",
+      "Figures/Original/CH08-12a.svg"
     ],
     "lean": [
       "Lean/Checked/BlockBalance.lean",
-      "Lean/Checked/BandError.lean"
+      "Lean/Checked/BandError.lean",
+      "Lean/Checked/LowDigits.lean"
     ],
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch08_banderror.py",
       "Certificates/ch08_heights.py",
-      "Certificates/ch08_mixed.py"
+      "Certificates/ch08_mixed.py",
+      "Tools/ch08_digits.py",
+      "Certificates/ch08_atlas.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM008",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM008 · Session 048 · 15 December 2026 · Book III proof review. Local order uses the stopping suffix, the launch cycle and the eleven shortened words of CH06.PROP001. The minimum X enumerator gives the binomial row. LowDigits checks its recurrence and the span comparison. The launch waits are 510 modulo 2187 at depth seven. An initial run of A moves extends this construction to every exact depth at least seven.",
     "supersedes": null
   },
   {
@@ -4494,7 +4521,7 @@
       "Certificates/ch08_banderror.py",
       "Certificates/ch08_heights.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM009",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM009 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4507,7 +4534,9 @@
       "VX.L09",
       "VX.T01",
       "DIA.L28",
-      "PFM.L07"
+      "PFM.L07",
+      "VX.L07",
+      "VX.L05"
     ],
     "uses": [
       "CH08.LEM004",
@@ -4523,15 +4552,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch08_renewal.py"
+      "Certificates/ch08_renewal.py",
+      "Certificates/book3_budgets.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM006",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.LEM006 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH08.THM010",
     "title": "What a colour bound buys at the working exponent",
-    "hypotheses": "All positive odd integers outside the depth-k closure, including any infinite-depth points. Physical exponent above one. The inequality assumes bounds on both active shares and a lower launch height.",
+    "hypotheses": "Reduced pure-run orders include terminal tails only at smaller run counts. Absolute limits and omitted-family estimates use s above one. The distinct individual-letter renewal includes infinite-depth points and requires both active shares and a lower launch height for the contraction estimate.",
     "status": "proved",
     "sources": [
       "DIA.L33",
@@ -4539,13 +4569,17 @@
       "VX.L10",
       "PFM.L19",
       "PFM.L23",
-      "ISO.R24"
+      "ISO.R24",
+      "VX.T02",
+      "VX.L11",
+      "VX.L02"
     ],
     "uses": [
       "CH08.LEM003",
       "CH08.PROP003",
       "CH03.THM002",
-      "CH07.COR001"
+      "CH07.COR001",
+      "CH08.LEM006"
     ],
     "figures": [
       "Figures/Original/CH08-14.svg"
@@ -4555,9 +4589,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch08_renewal.py"
+      "Certificates/ch08_renewal.py",
+      "Certificates/book3_budgets.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM010",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM010 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -6282,7 +6317,7 @@
     "certificates": [
       "Certificates/ch08_launches.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.THM011",
+    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.THM011 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -6313,7 +6348,7 @@
     "certificates": [
       "Certificates/ch08_launches.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.PROP005",
+    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.PROP005 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -6342,7 +6377,7 @@
     "certificates": [
       "Certificates/ch08_launches.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.THM012",
+    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.THM012 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -6357,7 +6392,8 @@
     ],
     "uses": [
       "CH07.COR001",
-      "CH08.THM012"
+      "CH08.THM012",
+      "CH08.THM011"
     ],
     "figures": [
       "Figures/Original/CH08-15.svg"
@@ -6369,7 +6405,7 @@
     "certificates": [
       "Certificates/ch08_launches.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.COR005",
+    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.COR005 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -6398,7 +6434,7 @@
     "certificates": [
       "Certificates/ch08_launches.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.THM013",
+    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.THM013 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -15972,13 +16008,13 @@
     "certificates": [
       "Certificates/ch07_graft.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.PROP004",
+    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.PROP004 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH07.THM008",
     "title": "A single residue certifies an entire tree",
-    "hypotheses": "One finite certified tree of X-depth K. Arithmetic transfer precedes the fold, ceiling and gain tests. Exact ray periods and language separation use starts above 1.",
+    "hypotheses": "One nonempty finite certified tree of X-depth K. Hosts are 0 or positive odd integers. Arithmetic transfer precedes the fold, ceiling and gain tests. Exact ray periods and language separation use starts above 1.",
     "status": "proved",
     "sources": [
       "GEN.P11",
@@ -16001,13 +16037,13 @@
     "certificates": [
       "Certificates/ch07_graft.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.THM008",
+    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.THM008 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH07.THM009",
     "title": "How long can the same exit repeat?",
-    "hypotheses": "Fixed compatible start and nonempty exit on the unbounded carrier. The no-cycle conclusion uses reduced reached paths.",
+    "hypotheses": "Fixed compatible start and nonempty exit on the unbounded carrier. The no-cycle conclusion uses reduced reached paths. Productive moves require an available card, fresh descendants and no folded edge.",
     "status": "proved",
     "sources": [
       "GEN.P18",
@@ -16027,7 +16063,7 @@
     "certificates": [
       "Certificates/ch07_graft.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.THM009",
+    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.THM009 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -16054,7 +16090,7 @@
     "certificates": [
       "Certificates/ch07_graft.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.COR005",
+    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.COR005 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -16081,7 +16117,7 @@
     "certificates": [
       "Certificates/ch07_graft.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.PROP005",
+    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.PROP005 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -16106,7 +16142,7 @@
     "certificates": [
       "Certificates/ch07_graft.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.THM010",
+    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.THM010 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -16136,7 +16172,7 @@
     "certificates": [
       "Certificates/ch07_graft.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.COR006",
+    "review": "PROOF_AUDIT.md · Session 021.1 · 13 December 2026 · CH07.COR006 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -19063,7 +19099,7 @@
     "certificates": [
       "Certificates/ch08_joint.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.THM014",
+    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.THM014 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -19090,7 +19126,7 @@
     "certificates": [
       "Certificates/ch08_joint.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.COR006",
+    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.COR006 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -19116,7 +19152,7 @@
     "certificates": [
       "Certificates/ch08_joint.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.LEM007",
+    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.LEM007 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -19145,7 +19181,7 @@
     "certificates": [
       "Certificates/ch08_joint.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.THM015",
+    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.THM015 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -19178,7 +19214,7 @@
       "Certificates/ch08_joint.py",
       "Certificates/ch09_potential.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.THM016",
+    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.THM016 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -19207,7 +19243,7 @@
     "certificates": [
       "Certificates/ch08_joint.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.THM017",
+    "review": "PROOF_AUDIT.md · Session 024.1 · 13 December 2026 · CH08.THM017 · Session 048 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {

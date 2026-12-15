@@ -262,7 +262,7 @@ def derive(src,items,discussion,plan,assets,out):
         here=' '.join(t for t in cited[key] if t.startswith(ch+'.'))
         task(PASSES[int(ch[2:])],'assignment',ch+' '+key,a['destination'],a['review'],a['reason'],here or 'NONE')
     tasks.sort(key=lambda t:int(t['prompt']))
-    for numeral,prompt in [('I','17'),('II','18')]:
+    for numeral,prompt in [('I','17'),('II','18'),('III_7_8','19')]:
         with (ROOT/f'Foundations/Review/Book_{numeral}.tsv').open(encoding='utf-8',newline='') as fp:
             review=index(list(csv.DictReader(fp,delimiter='\t',quoting=csv.QUOTE_NONE)))
         checks={t['id']:t for t in tasks if t['prompt']==prompt and t['kind']!='pass'}
@@ -271,7 +271,7 @@ def derive(src,items,discussion,plan,assets,out):
             dest=row['destination'].split()
             require(bool(dest) and set(dest)<=claims.keys() and row['finding'].strip() and
                     row['disposition'] in {'checked','qualified','translated','historical'},key+' review')
-            if prompt=='18':
+            if prompt in {'18','19'}:
                 require(set(checks[key]['destination'].split())<=set(dest),key+' missing original destination')
                 if checks[key]['kind']=='assignment':
                     current=checks[key]['cited_here'].split()

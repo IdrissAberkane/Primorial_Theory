@@ -86,3 +86,5 @@ theorem contraction :
 #print axioms exponents
 #print axioms contraction
 end Primorial.RenewalWeights
+
+#print axioms Primorial.RenewalWeights.shifted_pair

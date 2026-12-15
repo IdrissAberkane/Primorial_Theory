@@ -12,3 +12,9 @@ For each phase let a list contain its good rows in the common period cube. Use o
 Run `lean -DwarningAsError=true Checked/BlockBalance.lean` in this directory. The printed dependencies of `affine_products`, `aligned`, `periodic_gap`, `empty_lift` and `phase_index` are `propext` and `Quot.sound`. The independent [mixed tests](../Certificates/ch08_mixed.py) compare moments across phases, including a failed exchange condition.
 
 SHA-256 `9b831fd9decf262a1866f6d6cf931dd05385a041769792dcb2929e8126a4027b`
+
+## Session 048 · 15 December 2026
+
+Lean 4.36.0 compiled [the unit](Checked/BlockBalance.lean) with warnings treated as errors. The direct dependency report for ‘last_cell’ lists propext, Classical.choice, Quot.sound. The earlier proof terms are unchanged.
+
+SHA-256 `435ccd8a587c896eb8844577b144fddef73c702c84e964f706018dc5e987ecd5`

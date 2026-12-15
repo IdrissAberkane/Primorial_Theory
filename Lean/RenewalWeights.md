@@ -16,3 +16,9 @@ The nonnegative sums, the limiting argument and the decomposition of the missing
 Run `lean -DwarningAsError=true Checked/RenewalWeights.lean` in this directory. The printed reports for `refinement`, `two_runs`, `tail_product` and `rotate` use `propext`, `Classical.choice` and `Quot.sound`. The two numerical comparisons depend on no axioms. The [certificate](../Certificates/ch08_renewal.py) independently verifies the threshold with rational intervals, and checks 112 truncated kernel identities.
 
 SHA-256 `41ba40c90936f829f4e609b4363b7b6da24dcb551c8574af0c19237fecb38b46`
+
+## Session 048 · 15 December 2026
+
+Lean 4.36.0 compiled [the unit](Checked/RenewalWeights.lean) with warnings treated as errors. The direct dependency report for ‘shifted_pair’ lists propext, Quot.sound. The earlier proof terms are unchanged.
+
+SHA-256 `cac59f35483ead8d34ddf1630ef15fe6a4078140869531be43fb1f5333042e4b`

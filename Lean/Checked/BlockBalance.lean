@@ -148,3 +148,5 @@ theorem ratio_gap (u v L H : Nat) (hl : L ≤ u) (hh : v ≤ H) (hv : u < v) :
 #print axioms empty_lift
 #print axioms phase_index
 end Primorial.BlockBalance
+
+#print axioms Primorial.BlockBalance.last_cell

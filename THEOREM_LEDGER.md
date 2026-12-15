@@ -138,25 +138,25 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH08.PROP001](Chapters/CH08.md) | Mixed sections, simplex multiplicity and signed expenditure | proved | CH08.LEM001, CH08.THM001 | partial |
 | [CH08.THM002](Chapters/CH08.md) | The phase and cost polynomial | proved | CH08.THM001, CH08.PROP001, CH07.LEM001, CH07.COR001 | partial |
 | [CH08.COR001](Chapters/CH08.md) | Sharp continuation costs after a reserve of A actions | proved | CH08.THM002, CH07.LEM002 | partial |
-| [CH08.LEM002](Chapters/CH08.md) | The two budget sums and the diagonal refinement | proved | CH08.PROP001, CH01.PROP003, CH07.LEM001, CH07.LEM002 | partial |
-| [CH08.THM003](Chapters/CH08.md) | An exact one-V overlap law and a budget padding theorem | proved | CH08.THM002, CH08.LEM002, CH08.COR001 | partial |
+| [CH08.LEM002](Chapters/CH08.md) | The two budget sums and the diagonal refinement | proved | CH08.PROP001, CH01.PROP003, CH07.LEM001, CH07.LEM002, CH07.COR001 | partial |
+| [CH08.THM003](Chapters/CH08.md) | An exact one-V overlap law and a budget padding theorem | proved | CH08.THM002, CH08.LEM002, CH08.COR001, CH07.COR001 | partial |
 | [CH08.PROP002](Chapters/CH08.md) | Where the average first exceeds one | proved | CH08.LEM002 | partial |
 | [CH08.THM004](Chapters/CH08.md) | Reference weights, complete refinements and the two balances | proved | CH08.LEM002, CH08.PROP001, CH07.LEM001 | partial |
 | [CH08.LEM003](Chapters/CH08.md) | A logarithmic bound for the affine height loss | proved | CH08.PROP001, CH07.COR001 | partial |
 | [CH08.PROP003](Chapters/CH08.md) | Cutting a numerical band without cutting the trajectory | proved | CH08.THM002, CH08.LEM003, CH07.LEM002 | partial |
-| [CH08.LEM004](Chapters/CH08.md) | The rational series of a mixed arithmetic schedule | proved | CH08.THM001, CH08.THM002, CH07.THM002 | partial |
+| [CH08.LEM004](Chapters/CH08.md) | The rational series of a mixed arithmetic schedule | proved | CH08.THM001, CH08.THM002, CH07.THM002, CH07.LEM002 | partial |
 | [CH08.THM005](Chapters/CH08.md) | Exact balance on complete budget blocks and periodic phase differences | proved | CH08.LEM004, CH07.LEM002, CH07.LEM001 | partial |
 | [CH08.COR002](Chapters/CH08.md) | Two arithmetic directions and the cost of counting the same integer twice | proved | CH08.THM005, CH08.LEM004, CH08.LEM001 | partial |
 | [CH08.THM006](Chapters/CH08.md) | A finite comparison for every fixed direction pattern | proved | CH08.PROP001, CH08.THM005, CH08.LEM004, CH07.LEM002 | partial |
 | [CH08.COR003](Chapters/CH08.md) | Constructing a balanced subfamily inside a section | proved | CH08.THM006, CH08.COR001, CH07.LEM002, CH07.COR001, CH06.COR001 | partial |
-| [CH08.LEM005](Chapters/CH08.md) | A remainder polynomial for every endpoint fibre | proved | CH08.LEM001, CH08.LEM004, CH07.LEM001 | partial |
+| [CH08.LEM005](Chapters/CH08.md) | A remainder polynomial for every endpoint fibre | proved | CH08.LEM001, CH08.LEM004, CH07.LEM001, CH07.LEM002 | partial |
 | [CH08.THM007](Chapters/CH08.md) | Exact multiplicities in a three-direction atlas | proved | CH08.LEM005, CH08.PROP001 | partial |
-| [CH08.COR004](Chapters/CH08.md) | Recovering the charts of 27 and 31 | proved | CH08.LEM001, CH08.LEM005, CH03.THM001, CH03.THM002, CH03.PROP002, CH07.COR001, CH07.LEM003 | partial |
+| [CH08.COR004](Chapters/CH08.md) | Recovering the charts of 27 and 31 | proved | CH08.LEM001, CH08.LEM005, CH03.THM001, CH03.THM002, CH03.PROP002, CH07.COR001, CH07.LEM003, CH07.LEM002, CH06.PROP001 | partial |
 | [CH08.PROP004](Chapters/CH08.md) | The single uninterrupted diagonal | proved | CH08.LEM002, CH08.LEM003, CH07.LEM002, CH07.COR001 | partial |
-| [CH08.THM008](Chapters/CH08.md) | Exact periodic differences in physical binary bands | proved | CH08.THM005, CH08.THM006, CH08.LEM003, CH08.PROP003, CH07.COR001 | partial |
+| [CH08.THM008](Chapters/CH08.md) | Exact periodic differences in physical binary bands | proved | CH08.THM005, CH08.THM006, CH08.LEM003, CH08.PROP003, CH07.COR001, CH08.LEM004, CH06.PROP001, CH07.LEM001, CH07.LEM002, CH07.LEM003 | partial |
 | [CH08.THM009](Chapters/CH08.md) | Physical Hurwitz balance at every fixed depth | proved | CH08.THM008, CH08.THM005, CH08.LEM003 | partial |
 | [CH08.LEM006](Chapters/CH08.md) | From letter counts to an exact run kernel | proved | CH08.LEM004, CH08.LEM003, CH07.THM002 | partial |
-| [CH08.THM010](Chapters/CH08.md) | What a colour bound buys at the working exponent | proved | CH08.LEM003, CH08.PROP003, CH03.THM002, CH07.COR001 | partial |
+| [CH08.THM010](Chapters/CH08.md) | What a colour bound buys at the working exponent | proved | CH08.LEM003, CH08.PROP003, CH03.THM002, CH07.COR001, CH08.LEM006 | partial |
 | [CH04.THM009](Chapters/CH04.md) | Horizontal launches, vertical transfer and the two roots | proved | CH01.LEM005, CH04.EX002, CH04.PROP006, CH03.THM002 | partial |
 | [CH04.COR004](Chapters/CH04.md) | A permanent loss in dyadic address mass | proved | CH04.THM009 | partial |
 | [CH09.LEM001](Chapters/CH09.md) | Muhammad–Mountain at fixed horizontal depth | proved | CH07.COR001, CH07.LEM002 | partial |
@@ -219,7 +219,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH08.THM011](Chapters/CH08.md) | A Haar marginal with persistent information in the launch height | proved | CH04.THM009, CH08.PROP004, CH01.LEM005 | partial |
 | [CH08.PROP005](Chapters/CH08.md) | Exact balance across consecutive heights of fixed-depth launches | proved | CH08.THM005, CH08.THM006, CH08.THM008, CH08.THM009, CH07.COR001 | partial |
 | [CH08.THM012](Chapters/CH08.md) | No eventual exact balance at fixed expenditure | proved | CH08.THM002, CH07.COR001, CH01.LEM005 | partial |
-| [CH08.COR005](Chapters/CH08.md) | What full coverage would predict for launch heights | proved | CH07.COR001, CH08.THM012 | partial |
+| [CH08.COR005](Chapters/CH08.md) | What full coverage would predict for launch heights | proved | CH07.COR001, CH08.THM012, CH08.THM011 | partial |
 | [CH08.THM013](Chapters/CH08.md) | All-depth transfer between endpoints and fresh launches | proved | CH08.PROP005, CH08.COR005, CH07.COR001 | partial |
 | [CH11.LEM001](Chapters/CH11.md) | The legal address ensemble | proved | CH07.COR001, CH08.LEM001, CH08.THM001, CH08.THM002, CH10.LEM001 | partial |
 | [CH11.THM001](Chapters/CH11.md) | The arithmodynamic equations of state | proved | CH11.LEM001, CH10.LEM001 | partial |

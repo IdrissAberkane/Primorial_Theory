@@ -8,6 +8,10 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Book III · Chapters 7 and 8
+
+[Session 048](Sessions/048.md) completes prompt 19 with [62 individual reviews](PROOF_AUDIT.md#session-048--15-december-2026--book-iii-proof-pass-for-chapters-7-and-8) and [62 source findings](Foundations/Review/Book_III_7_8.tsv). The [offline reader](Tools/book3_reader.py) connects Baker decoding to the physical order of endpoints. Equation (25) shows the required residue condition. The four uses of Chapter 9 have explicit return links for prompt 20.
+
 ## Book II · Proof review
 
 [Session 047](Sessions/047.md) completes prompt 18. The [64 proof reviews](PROOF_AUDIT.md#session-047--15-december-2026--book-ii-proof-pass) and [51 source findings](Foundations/Review/Book_II.tsv) cover Chapters 4–6. CH06.PROP003 has a self-contained derivation of the mixed difference bound. Prompt 19 covers Chapters 7–8. Prompt 20 reconciles the four uses of Chapter 9.

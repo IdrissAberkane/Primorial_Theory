@@ -477,6 +477,8 @@ Endpoint colours in **A, B, C** order are blue, red, green. Their $x$ residues a
 | $D_i,\ Q,\ P_i,\ P$ | Denominator of horizontal letter $i$, observed modulus, period $P_i=Q\prod_{\ell=i}^k D_\ell$ of wait $i$, and $P=P_1$. With a terminal wait $P_{k+1}=Q$. |
 | $C_b(v),\ w$ | Count of schedules reaching phase $b$ at exact V budget $v$, and the carry in (25) from the sum of the reduced waits. Count schedules before identifying equal endpoints. |
 | $n,\ q,\ N_b(n),\ W_b(n)$ | In (39)–(43) the observed coordinate is odd $x$ with $2^{n-1}\le x<2^n$. Count endpoints in phase $b\bmod q$, $q=3^r$, or sum their physical masses $(3x+1)^{-s}$. |
+| $d_m(r),\ F_m(Y),\ S_m(k)$ | In CH08.THM008, the least X cost of a stopping suffix prescribing $u\equiv r\bmod 2^m$, its enumerator over the classes, and the number of classes with cost at most $k$. A gap of one in $u$ is a gap of two in odd $x$. |
+| $\mathcal P_k,\ \mathcal R_d$ | In CH08.THM010 a maximal run is an uninterrupted string of one horizontal letter. The run order counts one extra unit for positive terminal waits after a birth. The individual-letter ceiling counts only X actions. The initial ray belongs to both families at zero. |
 | $a_s,\ c_s,\ \rho_s,\ q_s$ | Inverse multiplier weights $(3/2)^s,(3/4)^s,4^{-s}$ and mean horizontal factor $(a_s+c_s)/3$. |
 | $\kappa(x),\ \mathscr D_k,\ U_k$ | Reduced X depth from 1, set of positive odd $x$ at depth greater than $k$ including infinite depth, and its total physical mass for $s>1$. |
 
