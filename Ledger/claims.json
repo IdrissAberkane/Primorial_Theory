@@ -8593,7 +8593,7 @@
     "certificates": [
       "Certificates/ch13_flow.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM001",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM001 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -8622,7 +8622,7 @@
     "certificates": [
       "Certificates/ch13_flow.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM001",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM001 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -8648,13 +8648,13 @@
     "certificates": [
       "Certificates/ch13_flow.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP001",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP001 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH13.COR001",
     "title": "The sharp cost of approximate invariance",
-    "hypotheses": "Fixed finite permutation action, positive generator weights and fixed orbit masses under averaging.",
+    "hypotheses": "Nonempty finite set, finite permutation family with positive generator weights. The comparison is over all probability laws and the orbit average preserves each orbit mass.",
     "status": "proved",
     "sources": [
       "ARC.S03.06",
@@ -8676,7 +8676,7 @@
     "certificates": [
       "Certificates/ch13_flow.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR001",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR001 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -8704,7 +8704,7 @@
     "certificates": [
       "Certificates/ch13_cube.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM002",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM002 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -8731,7 +8731,7 @@
     "certificates": [
       "Certificates/ch13_cube.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM002",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM002 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -8757,7 +8757,7 @@
     "certificates": [
       "Certificates/ch13_cube.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP002",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP002 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -8784,7 +8784,7 @@
     "certificates": [
       "Certificates/ch13_cube.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR002",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR002 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -8813,7 +8813,7 @@
     "certificates": [
       "Certificates/ch13_change.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM003",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM003 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -8844,13 +8844,13 @@
     "certificates": [
       "Certificates/ch13_change.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM003",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM003 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH13.PROP003",
     "title": "Repairing a permutation from failed pair tests",
-    "hypotheses": "Permutation with uniform conditional pair sampling at each prime-power depth.",
+    "hypotheses": "A permutation modulo Q greater than one. At each prime-power depth use a uniform input and an independent uniform draw in its class, allowing repeats. The repaired permutation must preserve all depths simultaneously.",
     "status": "proved",
     "sources": [
       "ARC.S05.01",
@@ -8863,16 +8863,20 @@
       "CH01.LEM001"
     ],
     "figures": [
-      "Figures/Original/CH13-06.svg"
+      "Figures/Original/CH13-06.svg",
+      "Figures/Original/CH13-5a.svg"
     ],
     "lean": [
-      "Lean/Checked/PhaseChange.lean"
+      "Lean/Checked/PhaseChange.lean",
+      "Lean/Checked/BoundaryTurns.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch13_change.py"
+      "Certificates/ch13_change.py",
+      "Certificates/ch13_repairs.py",
+      "Tools/book5_turns.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP003",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP003 · Session 052 · 15 December 2026 · Book V proof review · The digit exchange attains both bounds. All 41,064 permutations modulo 4, 6 and 8 were checked. BoundaryTurns verifies the square completion.",
     "supersedes": null
   },
   {
@@ -8904,7 +8908,7 @@
     "certificates": [
       "Certificates/ch13_change.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR003",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR003 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -8933,13 +8937,13 @@
     "certificates": [
       "Certificates/ch13_mirror.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM004",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM004 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH13.THM004",
     "title": "The exact ambiguity of all squared mirror losses",
-    "hypotheses": "Rational densities for the conductor sign classification. Arbitrary real densities of mass one for the two signed observations.",
+    "hypotheses": "Rational densities for the conductor sign classification. Arbitrary real densities of mass one for the ambiguity under two signed observations, including noncoprime displacements.",
     "status": "proved",
     "sources": [
       "ARC.S03.03",
@@ -8962,7 +8966,7 @@
     "certificates": [
       "Certificates/ch13_mirror.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM004",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM004 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -8989,7 +8993,7 @@
     "certificates": [
       "Certificates/ch13_mirror.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP004",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP004 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9017,7 +9021,7 @@
     "certificates": [
       "Certificates/ch13_mirror.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR004",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR004 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9046,7 +9050,7 @@
     "certificates": [
       "Certificates/ch13_strip.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM005",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM005 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9074,13 +9078,13 @@
     "certificates": [
       "Certificates/ch13_strip.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM005",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM005 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH13.PROP005",
     "title": "When do legal suffixes preserve the extremes?",
-    "hypotheses": "Prepared fine mass, full legal domains, fixed positive word weights and labelled outputs.",
+    "hypotheses": "Full legal cylinders with unit multipliers, labelled outputs and nonnegative constant suffix weights with positive total. The contrast bound assumes a positive input floor. The variant bounds address weights within each suffix.",
     "status": "proved",
     "sources": [
       "GEN.P23",
@@ -9101,7 +9105,7 @@
     "certificates": [
       "Certificates/ch13_strip.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP005",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP005 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9129,7 +9133,7 @@
     "certificates": [
       "Certificates/ch13_strip.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR005",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR005 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9159,7 +9163,7 @@
     "certificates": [
       "Certificates/ch13_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM006",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM006 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9189,7 +9193,7 @@
     "certificates": [
       "Certificates/ch13_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM006",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM006 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9219,7 +9223,7 @@
     "certificates": [
       "Certificates/ch13_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP006",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP006 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9248,7 +9252,7 @@
     "certificates": [
       "Certificates/ch13_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR006",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR006 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9274,7 +9278,7 @@
     "certificates": [
       "Certificates/ch13_charge.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM007",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM007 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9304,7 +9308,7 @@
     "certificates": [
       "Certificates/ch13_charge.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM007",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM007 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9334,13 +9338,13 @@
     "certificates": [
       "Certificates/ch13_charge.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP007",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP007 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH13.COR007",
     "title": "A signed criterion for full reach at the working exponent",
-    "hypotheses": "All positive odds with physical weights at exponent 9/8. The limit is over increasing ceilings on X depth.",
+    "hypotheses": "All positive odds, exponent 9/8 and increasing reduced X budgets. The two-sided estimate and monotonicity apply to the adjusted flux for k at least 42.",
     "status": "proved",
     "sources": [
       "DIA.L38",
@@ -9364,7 +9368,7 @@
     "certificates": [
       "Certificates/ch13_charge.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR007",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR007 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9378,6 +9382,7 @@
       "ARC.S09.02"
     ],
     "uses": [
+      "CH13.LEM006",
       "CH13.THM006",
       "CH01.LEM001"
     ],
@@ -9391,7 +9396,7 @@
     "certificates": [
       "Certificates/ch13_rigid.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM008",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM008 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9419,7 +9424,7 @@
     "certificates": [
       "Certificates/ch13_rigid.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM008",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.THM008 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9446,7 +9451,7 @@
     "certificates": [
       "Certificates/ch13_rigid.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP008",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.PROP008 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9474,7 +9479,7 @@
     "certificates": [
       "Certificates/ch13_rigid.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR008",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.COR008 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9556,13 +9561,13 @@
     "certificates": [
       "Certificates/ch14_curl.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM001",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM001 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH14.THM001",
     "title": "Arithmetic Gauss–Green theorem",
-    "hypotheses": "Arbitrary real edge field and finitely supported signed cells, including holes and variable choices of the two primitives.",
+    "hypotheses": "Arbitrary real edge field and finitely supported signed cells, including holes and variable choices of the two primitives. For (4a) take a finite oriented closed walk and a separate parameter on each edge traversal. The exact maximum allows every parameter in the unit interval independently.",
     "status": "proved",
     "sources": [
       "ARC.S08.05",
@@ -9574,16 +9579,20 @@
       "CH13.THM001"
     ],
     "figures": [
-      "Figures/Original/CH14-01.svg"
+      "Figures/Original/CH14-01.svg",
+      "Figures/Original/CH14-1a.svg"
     ],
     "lean": [
-      "Lean/Checked/SpinCurl.lean"
+      "Lean/Checked/SpinCurl.lean",
+      "Lean/Checked/BoundaryTurns.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch14_curl.py"
+      "Certificates/ch14_curl.py",
+      "Certificates/ch14_turns.py",
+      "Tools/book5_turns.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM001",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM001 · Session 052 · 15 December 2026 · Book V proof review · Equation (4a) prices edge switches exactly. BoundaryTurns verifies the closed sum and clockwise example. Independent choices on both boundaries give the interval from −6 to 8.",
     "supersedes": null
   },
   {
@@ -9610,7 +9619,7 @@
     "certificates": [
       "Certificates/ch14_curl.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP001",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP001 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9626,7 +9635,8 @@
     "uses": [
       "CH14.LEM001",
       "CH14.PROP001",
-      "CH01.LEM003"
+      "CH01.LEM003",
+      "CH01.LEM001"
     ],
     "figures": [
       "Figures/Original/CH14-02.svg"
@@ -9638,7 +9648,7 @@
     "certificates": [
       "Certificates/ch14_curl.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR001",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR001 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9665,7 +9675,7 @@
     "certificates": [
       "Certificates/ch14_bands.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM002",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM002 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9696,13 +9706,13 @@
     "certificates": [
       "Certificates/ch14_bands.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM002",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM002 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH14.PROP002",
     "title": "Weighted boundaries and simultaneous equality",
-    "hypotheses": "Nonnegative weights admit a row variation estimate and a folded vertical estimate. For two or more active primes the vertical sector bound is exact precisely when each centred clock has a maximising singleton at zero.",
+    "hypotheses": "Nonnegative weights admit a row variation estimate and a folded vertical estimate. For two or more active primes the vertical sector bound is exact precisely when each centred clock has a maximising singleton at zero. Under this equality the vertical spin price can be halved, sharply.",
     "status": "proved",
     "sources": [
       "ARC.S08.04",
@@ -9723,13 +9733,13 @@
     "certificates": [
       "Certificates/ch14_bands.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP002",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP002 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH14.COR002",
     "title": "A moving square-root horizon",
-    "hypotheses": "Complete relative rows over a moving window of length at most its starting point obey two uniform scales. For lengths growing faster than N divided by log N log log N the common grid term gives the leading discrepancy and twice the centre deficit.",
+    "hypotheses": "Complete relative rows over a moving window of length at most its starting point obey two uniform scales. For lengths growing faster than N divided by log N log log N the common grid term gives the leading discrepancy and twice the centre deficit. The centre error uses the exact per-run extremum for a free start.",
     "status": "proved",
     "sources": [
       "ARC.S08.01",
@@ -9750,7 +9760,7 @@
     "certificates": [
       "Certificates/ch14_bands.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR002",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR002 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9777,7 +9787,7 @@
     "certificates": [
       "Certificates/ch14_hybrid.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM003",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM003 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9803,13 +9813,13 @@
     "certificates": [
       "Certificates/ch14_hybrid.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM003",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM003 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH14.PROP003",
     "title": "Signed weights and integral optimal decompositions",
-    "hypotheses": "Arbitrary real masks on a finite ambient domain with the same constraints. An integer mask admits an integral minimizing decomposition.",
+    "hypotheses": "Arbitrary real masks on a finite ambient domain with the same constraints. An integer mask admits an integral minimizing decomposition. Integral capacities admit an integral maximizing transfer for every real mask.",
     "status": "proved",
     "sources": [
       "ARC.S08.05",
@@ -9830,7 +9840,7 @@
     "certificates": [
       "Certificates/ch14_hybrid.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP003",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP003 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9859,7 +9869,7 @@
     "certificates": [
       "Certificates/ch14_hybrid.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR003",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR003 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9888,7 +9898,7 @@
     "certificates": [
       "Certificates/ch14_tide.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM004",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM004 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9916,7 +9926,7 @@
     "certificates": [
       "Certificates/ch14_tide.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM004",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM004 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9943,13 +9953,13 @@
     "certificates": [
       "Certificates/ch14_tide.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP004",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP004 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH14.COR004",
     "title": "Exactly when the normalized current becomes Gaussian",
-    "hypotheses": "A sequence of standardized complete-period interval currents with positive variance tends to the standard normal law exactly when its largest variance share vanishes.",
+    "hypotheses": "A sequence of standardized complete-period interval currents with positive variance tends to the standard normal law exactly when its largest variance share vanishes. The uniform distribution function error is at most six times the largest normalized slice standard deviation.",
     "status": "proved",
     "sources": [
       "ARC.S08.04",
@@ -9970,7 +9980,7 @@
     "certificates": [
       "Certificates/ch14_tide.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR004",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR004 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -9996,7 +10006,7 @@
     "certificates": [
       "Certificates/ch14_volume.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM005",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM005 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10028,7 +10038,7 @@
     "certificates": [
       "Certificates/ch14_volume.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM005",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM005 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10055,7 +10065,7 @@
     "certificates": [
       "Certificates/ch14_volume.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP005",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP005 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10086,7 +10096,7 @@
     "certificates": [
       "Certificates/ch14_volume.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR005",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR005 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10114,13 +10124,13 @@
     "certificates": [
       "Certificates/ch14_mixed.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM006",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM006 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH14.THM006",
     "title": "Sharp variation constants for an additive packet",
-    "hypotheses": "For additive output with every stride invertible, oscillation and translated kernel distance give the exact test and TV constants per unit mixed variation over nonnegative weights.",
+    "hypotheses": "For additive output with every stride invertible, oscillation and translated kernel distance give the exact test and TV constants per unit mixed variation over nonnegative weights. On the complete ternary packet with positive affine coefficients and positive exponent the variation is an exact alternating sum over corners.",
     "status": "proved",
     "sources": [
       "ISO.R30",
@@ -10143,7 +10153,7 @@
     "certificates": [
       "Certificates/ch14_mixed.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM006",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM006 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10170,7 +10180,7 @@
     "certificates": [
       "Certificates/ch14_mixed.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP006",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP006 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10185,7 +10195,8 @@
     ],
     "uses": [
       "CH14.PROP006",
-      "CH01.LEM003"
+      "CH01.LEM003",
+      "CH14.THM006"
     ],
     "figures": [
       "Figures/Original/CH14-12.svg"
@@ -10197,7 +10208,7 @@
     "certificates": [
       "Certificates/ch14_mixed.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR006",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR006 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10214,7 +10225,8 @@
     "uses": [
       "CH01.LEM005",
       "CH03.THM002",
-      "CH07.LEM002"
+      "CH07.LEM002",
+      "CH01.LEM003"
     ],
     "figures": [
       "Figures/Original/CH14-13.svg"
@@ -10226,7 +10238,7 @@
     "certificates": [
       "Certificates/ch14_rails.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM007",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM007 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10252,7 +10264,7 @@
     "certificates": [
       "Certificates/ch14_rails.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM007",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM007 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10281,7 +10293,7 @@
     "certificates": [
       "Certificates/ch14_rails.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP007",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP007 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10309,7 +10321,7 @@
     "certificates": [
       "Certificates/ch14_rails.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR007",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR007 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10334,7 +10346,7 @@
     "certificates": [
       "Certificates/ch14_window.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM008",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.LEM008 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10361,13 +10373,13 @@
     "certificates": [
       "Certificates/ch14_window.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM008",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.THM008 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH14.PROP008",
     "title": "A sharp inverse law for recent high excursions",
-    "hypotheses": "Complete band with m at most half the available j bits. The lower estimate requires log base two of H below the tilted mean times m.",
+    "hypotheses": "Complete band with m at most half the available j bits. The lower estimate requires log base two of H below the tilted mean times m. The upper bound 2/H holds for every H greater than one. The finer mesh comparison applies from H equal to two, with the same tilted mean restriction only on its lower bound.",
     "status": "proved",
     "sources": [
       "DIA.L37",
@@ -10375,7 +10387,8 @@
     ],
     "uses": [
       "CH03.THM002",
-      "CH12.PROP004"
+      "CH12.PROP004",
+      "CH07.COR001"
     ],
     "figures": [
       "Figures/Original/CH14-16.svg"
@@ -10387,13 +10400,13 @@
     "certificates": [
       "Certificates/ch14_window.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP008",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP008 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH14.COR008",
     "title": "A recent height ceiling preserving almost every reached A in each phase",
-    "hypotheses": "Actual reached A endpoints in each fixed ternary phase. Only the most recent floor of j over two parent steps are restricted.",
+    "hypotheses": "Actual reached A endpoints in each fixed ternary phase. Only the most recent floor of j over two parent steps are restricted. For a recent ceiling L raised to 1+θ with 1−σ₊<θ<1, (64a) allows q≤ηj when 18ησ₊<θ+σ₊−1.",
     "status": "proved",
     "sources": [
       "GEN.P26",
@@ -10414,7 +10427,7 @@
     "certificates": [
       "Certificates/ch14_window.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR008",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR008 · Session 052 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {

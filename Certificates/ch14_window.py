@@ -133,6 +133,58 @@ def excursions(j):
             check(sorted(2*u-1 for u in crossed & phase)==[159,183,207,231,255])
 
 
+def mesh(j,m):
+    """Check all rescaled ancestors and the finite error in (62a)."""
+    L = 2**j
+    groups = {}
+    for u in range(L+1, 2*L+1):
+        v = u
+        word = []
+        N = D = 1
+        Y = F(0)
+        peak = 0
+        for step in range(m):
+            code = (6,3,6,1)[v % 4]
+            word.append(code)
+            v = parent(v)
+            peak = max(peak,v)
+            N *= 1 if code==1 else 3
+            D *= 2 if code==6 else 4
+            # Same right-closed cell for u and D*v/N at every prefix.
+            check((u-1)//D == (v-1)//N)
+            Y = max(Y,F(N,D))
+        key = tuple(word)
+        if key not in groups:
+            groups[key] = (D,Y,[],[])
+        d,y,slots,peaks = groups[key]
+        check((d,y)==(D,Y))
+        slots.append((u-1)//D)
+        peaks.append(peak)
+    check(len(groups)==3**m)
+    for d,y,slots,peaks in groups.values():
+        check(slots == list(range(L//d,2*L//d)))
+    for h in map(F,('3/2','2','9/4','5/2','3','4','6','100')):
+        actual = active = 0
+        approx = F(0)
+        for d,y,slots,peaks in groups.values():
+            number = sum(v > L*h for v in peaks)
+            expected = len(peaks)*max(0,min(1,2-h/y))
+            check(abs(number-expected) <= int(2*y>h))
+            active += int(2*y>h)
+            actual += number
+            approx += expected
+        check(h*actual <= 2*L and h*active <= 2*3**m)
+        check(abs(actual-approx)<=active)
+        if h>=2:
+            check(h*approx<=3*L//2 and h*actual<=3*L//2+2*3**m)
+        if (j,m,h)==(6,3,3):
+            check((actual,approx,active)==(15,F(136,9),5))
+
+
+for j in range(2,15):
+    for m in range(1,j//2+1):
+        mesh(j,m)
+print('CH14 mesh OK | 49 bands with truncations, 392 threshold comparisons')
 for j in range(1,17):
     entrance(2**j)
 for j in range(2,15):

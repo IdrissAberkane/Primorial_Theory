@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Book V, Chapters 13–14](Sessions/052.md) has 64 reviewed results in an [offline HTML reading copy](Tools/book5_reader.py). [Chapter 13](Chapters/CH13.md) proves sharp repair bounds for a permutation and tracks the missing population through signed flux. [Chapter 14](Chapters/CH14.md) computes the circulation around a hole and the exact cost of switching primitives. The [review](Foundations/Review/Book_V_13_14.tsv) compares 14 original passages.
+
 [Book IV, Chapters 10–12](Sessions/051.md) has all 98 reviews in one [offline HTML reading copy](Tools/book4_reader.py). [Chapter 12](Chapters/CH12.md) derives the Pascal–CCT path integral, compares [finite multiplicity and action](Figures/Original/CH12-03a.svg) and bounds the loss along every simple positive ACV path.
 
 [Book IV, Chapters 10–11](Sessions/050.md) has 66 reviewed results in an [offline HTML reading copy](Tools/book4_reader.py). [Chapter 10](Chapters/CH10.md) distinguishes a refinement from a change of weights. [Chapter 11](Chapters/CH11.md) derives the physical growth bound and, under its fixed-precision Haar hypothesis, the [two-bit limit for an X and its V wait](Figures/Original/CH11-20.svg).

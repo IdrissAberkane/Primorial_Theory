@@ -308,6 +308,7 @@ The [sixteen plates](../Chapters/CH13.md) use [common settings](../Tools/ch13_pl
 | [13.3](Original/CH13-03.svg) | [Cube](../Tools/ch13_cube.py) | An interaction invisible in every proper marginal. |
 | [13.4](Original/CH13-04.svg) | [Cube](../Tools/ch13_cube.py) | A mixed sector resolved by prime-power level. |
 | [13.5](Original/CH13-05.svg) | [Change](../Tools/ch13_change.py) | The pair code and the cost of repairing swapped cells. |
+| [13.5a](Original/CH13-5a.svg) | [Digit exchange](../Tools/book5_turns.py) | The identity keeps one entry in each ternary class. Both repair estimates are attained. |
 | [13.6](Original/CH13-06.svg) | [Change](../Tools/ch13_change.py) | The two SG frequency orbits and their exchange under A. |
 | [13.7](Original/CH13-07.svg) | [Mirror](../Tools/ch13_mirror.py) | Two distinct densities with identical mirror losses. |
 | [13.8](Original/CH13-08.svg) | [Mirror](../Tools/ch13_mirror.py) | Correlations between shifted ACV columns. |
@@ -327,6 +328,7 @@ The sixteen plates in [Chapter 14](../Chapters/CH14.md) share the [layout](../To
 | Plate | Generator | Subject |
 |---|---|---|
 | [14.1](Original/CH14-01.svg) | [Curl](../Tools/ch14_curl.py) | Circulation around a missing cell |
+| [14.1a](Original/CH14-1a.svg) | [Boundary turns](../Tools/book5_turns.py) | A change of primitive at the upper right corner of the hole changes its circulation by one unit. |
 | [14.2](Original/CH14-02.svg) | [Curl](../Tools/ch14_curl.py) | The energy saved by a second direction |
 | [14.3](Original/CH14-03.svg) | [Bands](../Tools/ch14_bands.py) | Two sums through a prime square |
 | [14.4](Original/CH14-04.svg) | [Bands](../Tools/ch14_bands.py) | Where can both clocks attain their bounds? |

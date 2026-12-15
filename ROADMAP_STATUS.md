@@ -8,6 +8,10 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Book V · Chapters 13 and 14
+
+[Session 052](Sessions/052.md) completes prompt 23. The [64 proof reviews](PROOF_AUDIT.md#session-052--15-december-2026--book-v-proof-pass-for-chapters-13-and-14) and [14 source comparisons](Foundations/Review/Book_V_13_14.tsv) cover signed defects, matching by digits, suffix multiplicities, circulation and recent excursions. The [HTML reading copy](Tools/book5_reader.py) includes the proofs, figures and checks. Prompt 24 reviews Chapter 15.
+
 ## Book IV · Chapter 12 and combined reading copy
 
 [Session 051](Sessions/051.md) completes prompt 22. The [32 proof reviews](PROOF_AUDIT.md#session-051--15-december-2026--book-iv-proof-pass-for-chapter-12) and [five source findings](Foundations/Review/Book_IV_12.tsv) close the Book IV pass. The [reader](Tools/book4_reader.py) combines Chapters 10–12 in one offline HTML file. Prompt 23 begins Book V with symmetries and flux in Chapters 13 and 14.

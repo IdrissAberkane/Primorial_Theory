@@ -14,6 +14,8 @@ The counts below preserve the provisional comparisons of session 045. [Session 0
 
 [Session 051](../Sessions/051.md) completes Book IV with the [Chapter 12 comparisons](Review/Book_IV_12.tsv) and [32 individual reviews](../PROOF_AUDIT.md#session-051--15-december-2026--book-iv-proof-pass-for-chapter-12). The finite spin counts, action bounds and changes of potential are separated from the relative prime-row estimates in the original conservation discussion.
 
+[Session 052](../Sessions/052.md) checks [seven numbered entries and seven discussion headings](Review/Book_V_13_14.tsv) for Chapters 13 and 14. Nine entries are checked directly and three require a translation between formulations. ISO.R22 requires labelled positive transport with the correct lift count. ARC.S09.08 records naming history. The [proof audit](../PROOF_AUDIT.md#session-052--15-december-2026--book-v-proof-pass-for-chapters-13-and-14) gives the mathematical changes.
+
 ## What the entries mean
 
 Each source argument has a location and a specific test. For a chapter pass, start with the rows for its prompt in the proof checks. Read the corresponding source range and the chapter proof together. Apply the test under the stated domain. Record the result in the proof audit, including any correction, its downstream uses and any work still required before the book can be signed off. A reference records where a source was used. The destination column identifies where to examine the argument, even when no citation exists there.

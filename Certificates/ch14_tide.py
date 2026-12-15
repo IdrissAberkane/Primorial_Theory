@@ -121,5 +121,30 @@ def check():
           f'{period} ordered paths, 55 progressions, 64 convolution laws')
 
 
+def thresholds():
+    """Symmetric laws with an atom. Test the jump price in (32a) at every break."""
+    tests = 0
+    for q in range(3,34,2):
+        for d in range(1,q//2+1):
+            law = Counter(rolls(q,d))
+            sq = sum(x*x*v for x,v in law.items())
+            assert d*d*q <= 3*sq
+            for t in (0,1,2,3,4):
+                # Multiply both shifts by four to use t/4 as interpolation parameter.
+                a = Counter({4*x:v for x,v in law.items()})
+                b = Counter()
+                for x,v in law.items():
+                    b[t*x] += x*x*v
+                    assert sum(count*abs(4*z-t*x) for z,count in law.items()) <= 4*q*d
+                for cut in sorted(set(a)|set(b)|{-4*d-1,4*d+1}):
+                    delta = sq*sum(v for x,v in a.items() if x<=cut) - q*sum(v for x,v in b.items() if x<=cut)
+                    assert 2*abs(delta) <= q*sq
+                    if abs(cut)>4*d:
+                        assert delta==0
+                    tests += 1
+    print('CH14 tide ·',tests,'threshold comparisons under square weighting')
+
+
 if __name__ == '__main__':
     check()
+    thresholds()

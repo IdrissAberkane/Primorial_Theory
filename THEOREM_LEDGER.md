@@ -316,7 +316,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH13.THM007](Chapters/CH13.md) | Exact growth of the contribution of each root trit | proved | CH13.LEM007, CH07.LEM002, CH03.LEM001, CH01.LEM003 | partial |
 | [CH13.PROP007](Chapters/CH13.md) | Signed numerical windows and the cost of physical weighting | proved | CH03.THM002, CH08.THM010, CH06.PROP003, CH06.THM003 | partial |
 | [CH13.COR007](Chapters/CH13.md) | A signed criterion for full reach at the working exponent | proved | CH13.PROP007, CH08.THM004, CH08.THM010, CH03.THM002 | partial |
-| [CH13.LEM008](Chapters/CH13.md) | A unit translation from seven legal edges | proved | CH13.THM006, CH01.LEM001 | partial |
+| [CH13.LEM008](Chapters/CH13.md) | A unit translation from seven legal edges | proved | CH13.LEM006, CH13.THM006, CH01.LEM001 | partial |
 | [CH13.THM008](Chapters/CH13.md) | Rigidity of continuous ACV invariants | proved | CH13.LEM008, CH01.LEM001 | partial |
 | [CH13.PROP008](Chapters/CH13.md) | Mean-square rigidity at every odd modulus | proved | CH13.LEM008, CH13.THM008 | partial |
 | [CH13.COR008](Chapters/CH13.md) | The logarithmic loss is necessary | proved | CH13.THM008, CH13.PROP008, CH01.LEM003 | partial |
@@ -325,7 +325,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH14.LEM001](Chapters/CH14.md) | Two primitives and an exact interval maximum | proved | CH05.LEM001, CH01.LEM004 | partial |
 | [CH14.THM001](Chapters/CH14.md) | Arithmetic Gauss–Green theorem | proved | CH14.LEM001, CH13.THM001 | partial |
 | [CH14.PROP001](Chapters/CH14.md) | Which vector potential uses the least energy? | proved | CH14.THM001, CH01.LEM003 | partial |
-| [CH14.COR001](Chapters/CH14.md) | The two leading energy terms on a primorial period | proved | CH14.LEM001, CH14.PROP001, CH01.LEM003 | partial |
+| [CH14.COR001](Chapters/CH14.md) | The two leading energy terms on a primorial period | proved | CH14.LEM001, CH14.PROP001, CH01.LEM003, CH01.LEM001 | partial |
 | [CH14.LEM002](Chapters/CH14.md) | The exact sector error of one run | proved | CH01.PROP001, CH05.LEM001 | partial |
 | [CH14.THM002](Chapters/CH14.md) | The CCT double-boundary theorem | proved | CH05.LEM001, CH05.THM002, CH05.COR002, CH14.LEM001, CH14.LEM002 | partial |
 | [CH14.PROP002](Chapters/CH14.md) | Weighted boundaries and simultaneous equality | proved | CH14.THM002, CH14.LEM002 | partial |
@@ -345,14 +345,14 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH14.LEM006](Chapters/CH14.md) | Line balance and signed corners | proved | CH06.PROP003, CH13.LEM002, CH14.LEM001 | partial |
 | [CH14.THM006](Chapters/CH14.md) | Sharp variation constants for an additive packet | proved | CH14.LEM006, CH07.COR001, CH13.PROP007 | partial |
 | [CH14.PROP006](Chapters/CH14.md) | Spin detects the extremal error in every even order | proved | CH14.THM006, CH14.LEM001 | partial |
-| [CH14.COR006](Chapters/CH14.md) | The parity correction and the large-cycle limit | proved | CH14.PROP006, CH01.LEM003 | partial |
-| [CH14.LEM007](Chapters/CH14.md) | Start and exit currents on the ternary clock | proved | CH01.LEM005, CH03.THM002, CH07.LEM002 | partial |
+| [CH14.COR006](Chapters/CH14.md) | The parity correction and the large-cycle limit | proved | CH14.PROP006, CH01.LEM003, CH14.THM006 | partial |
+| [CH14.LEM007](Chapters/CH14.md) | Start and exit currents on the ternary clock | proved | CH01.LEM005, CH03.THM002, CH07.LEM002, CH01.LEM003 | partial |
 | [CH14.THM007](Chapters/CH14.md) | Sharp conversion of boundary imbalance into total variation | proved | CH14.LEM007 | partial |
 | [CH14.PROP007](Chapters/CH14.md) | Resolving the six piano keys at every conductor | proved | CH13.LEM006, CH13.LEM007, CH14.LEM007 | partial |
 | [CH14.COR007](Chapters/CH14.md) | Exact damping after lifting and completing the terminal tail | proved | CH13.THM003, CH14.LEM007, CH14.PROP007 | partial |
 | [CH14.LEM008](Chapters/CH14.md) | A one-sided order hidden in the equal entrance counts | proved | CH03.THM002 | partial |
 | [CH14.THM008](Chapters/CH14.md) | The missing population as an oriented boundary current | proved | CH03.THM002, CH13.PROP007 | partial |
-| [CH14.PROP008](Chapters/CH14.md) | A sharp inverse law for recent high excursions | proved | CH03.THM002, CH12.PROP004 | partial |
+| [CH14.PROP008](Chapters/CH14.md) | A sharp inverse law for recent high excursions | proved | CH03.THM002, CH12.PROP004, CH07.COR001 | partial |
 | [CH14.COR008](Chapters/CH14.md) | A recent height ceiling preserving almost every reached A in each phase | proved | CH14.PROP008, CH11.PROP008, CH11.THM008 | partial |
 | [CH09.THM013](Chapters/CH09.md) | Pascal and Muhammad as confocal parabolas | proved | CH08.THM001, CH09.THM012 | partial |
 | [CH09.COR004](Chapters/CH09.md) | A fully occupied half of the budget grid | proved | CH09.THM013, CH09.LEM001, CH07.COR001 | partial |

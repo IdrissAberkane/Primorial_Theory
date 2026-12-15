@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt13-5a-title pt13-5a-desc">
+<title id="pt13-5a-title">How many entries survive a digit exchange?</title>
+<desc id="pt13-5a-desc">Each row contains one point for each output class. The identity map keeps the three diagonal entries. Any repair preserving congruence modulo three changes at least six entries.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 13      ·      FIG. 13.5a</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How many entries survive a digit exchange?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Modulo nine, exchanging the two ternary digits sends each input class to all three output classes.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="47" y="174" font-size="14" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="1">INPUT</text>
+<text x="294" y="174" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Output class modulo 3</text>
+<text x="176" y="208" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="70" y="254" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="294" y="208" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="70" y="332" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="412" y="208" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="70" y="410" font-size="18" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="121" y="214" width="110" height="66" rx="5" fill="#006E66"/>
+<text x="176" y="254" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">0 → 0</text>
+<rect x="121" y="292" width="110" height="66" rx="5" fill="#E1ECFB"/>
+<text x="176" y="332" font-size="22" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">1 → 3</text>
+<rect x="121" y="370" width="110" height="66" rx="5" fill="#E1ECFB"/>
+<text x="176" y="410" font-size="22" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">2 → 6</text>
+<rect x="239" y="214" width="110" height="66" rx="5" fill="#E1ECFB"/>
+<text x="294" y="254" font-size="22" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">3 → 1</text>
+<rect x="239" y="292" width="110" height="66" rx="5" fill="#006E66"/>
+<text x="294" y="332" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">4 → 4</text>
+<rect x="239" y="370" width="110" height="66" rx="5" fill="#E1ECFB"/>
+<text x="294" y="410" font-size="22" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">5 → 7</text>
+<rect x="357" y="214" width="110" height="66" rx="5" fill="#E1ECFB"/>
+<text x="412" y="254" font-size="22" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">6 → 2</text>
+<rect x="357" y="292" width="110" height="66" rx="5" fill="#E1ECFB"/>
+<text x="412" y="332" font-size="22" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">7 → 5</text>
+<rect x="357" y="370" width="110" height="66" rx="5" fill="#006E66"/>
+<text x="412" y="410" font-size="22" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">8 → 8</text>
+<line x1="506" y1="164" x2="506" y2="466" stroke="#CCD9DB" stroke-width="1"/>
+<text x="559" y="185" font-size="14" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="1">ONE ROW  ·  NINE ORDERED PAIRS</text>
+<rect x="560" y="212" width="34" height="41" rx="4" fill="#006E66"/>
+<text x="577" y="239" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">=</text>
+<rect x="602" y="212" width="34" height="41" rx="4" fill="#FCE5D5"/>
+<text x="619" y="239" font-size="20" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">≠</text>
+<rect x="644" y="212" width="34" height="41" rx="4" fill="#FCE5D5"/>
+<text x="661" y="239" font-size="20" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">≠</text>
+<rect x="686" y="212" width="34" height="41" rx="4" fill="#FCE5D5"/>
+<text x="703" y="239" font-size="20" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">≠</text>
+<rect x="728" y="212" width="34" height="41" rx="4" fill="#006E66"/>
+<text x="745" y="239" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">=</text>
+<rect x="770" y="212" width="34" height="41" rx="4" fill="#FCE5D5"/>
+<text x="787" y="239" font-size="20" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">≠</text>
+<rect x="812" y="212" width="34" height="41" rx="4" fill="#FCE5D5"/>
+<text x="829" y="239" font-size="20" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">≠</text>
+<rect x="854" y="212" width="34" height="41" rx="4" fill="#FCE5D5"/>
+<text x="871" y="239" font-size="20" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">≠</text>
+<rect x="896" y="212" width="34" height="41" rx="4" fill="#006E66"/>
+<text x="913" y="239" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">=</text>
+<text x="559" y="291" font-size="20" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">3 agree</text>
+<text x="749" y="291" font-size="20" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">6 disagree</text>
+<text x="559" y="352" font-size="14" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="1">ALL ROWS  ·  NINE ENTRIES</text>
+<rect x="560" y="374" width="34" height="34" rx="3" fill="#006E66"/>
+<text x="577" y="398" font-size="18" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="602" y="374" width="34" height="34" rx="3" fill="#FCE5D5"/>
+<text x="619" y="398" font-size="18" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="644" y="374" width="34" height="34" rx="3" fill="#FCE5D5"/>
+<text x="661" y="398" font-size="18" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="686" y="374" width="34" height="34" rx="3" fill="#FCE5D5"/>
+<text x="703" y="398" font-size="18" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="728" y="374" width="34" height="34" rx="3" fill="#006E66"/>
+<text x="745" y="398" font-size="18" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="770" y="374" width="34" height="34" rx="3" fill="#FCE5D5"/>
+<text x="787" y="398" font-size="18" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="812" y="374" width="34" height="34" rx="3" fill="#FCE5D5"/>
+<text x="829" y="398" font-size="18" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="854" y="374" width="34" height="34" rx="3" fill="#FCE5D5"/>
+<text x="871" y="398" font-size="18" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="896" y="374" width="34" height="34" rx="3" fill="#006E66"/>
+<text x="913" y="398" font-size="18" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">8</text>
+<text x="559" y="447" font-size="20" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">3 retained</text>
+<text x="749" y="447" font-size="20" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">6 repaired</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">A repair can keep at most one entry per row. The identity keeps 0, 4 and 8, attaining both bounds.</text>
+</g>
+</svg>
