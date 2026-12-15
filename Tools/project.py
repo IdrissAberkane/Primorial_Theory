@@ -14,6 +14,7 @@ from urllib.parse import unquote
 from corpus import ROOT, META, NS, SOURCES, archive, load, import_assets, source_results, require, sha, D, make_svg
 from registry import plans, backlog, build_ledger, read_table
 from plate import render
+import source_register
 
 def derived():
     out={}
@@ -25,6 +26,7 @@ def derived():
     plan=json.loads(out['Ledger/roadmap.json'])
     discussions=backlog(turns,out)
     edges,claims=build_ledger(items,edition,discussions,assets,out)
+    source_register.derive(src,items,discussions,plan,assets,out)
     out['Figures/Original/CRT-progression.svg']=render()
     # Independent byte checks including the canonical VX copy, SVGs and code fragments.
     raw={k:v.encode() for k,v in src.items()}

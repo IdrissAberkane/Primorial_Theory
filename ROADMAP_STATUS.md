@@ -10,6 +10,8 @@
 
 ## Source review
 
+[Session 045](Sessions/045.md) completes prompt 16. The [source register](Foundations/SOURCE_REGISTER.md) compares the 160 numbered entries, 84 discussion headings and 32 additional passages. [Proof checks](Ledger/proof-queue.tsv) start with Book I in prompt 17. The final edition is deferred until requested.
+
 [Session 044](Sessions/044.md) completes prompt 15 with seven proved [physical mirror results](Foundations/PHYSICAL_MIRRORS.md). All 160 numbered source entries now have at least one direct citation. The register contains 969 manuscript records. Prompt 16 compares exact statements and proofs across the source corpus.
 
 ## Book IX · Arithmetic volumes, counterexamples and truth

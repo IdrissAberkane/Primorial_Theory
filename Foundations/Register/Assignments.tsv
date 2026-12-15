@@ -1,0 +1,74 @@
+chapter	id	destination	review	reason
+CH01	GEN.P05	CH16.THM005	slice	A fixed congruence selects a smaller progression. Recover its step before applying Chapter 1 to the conditional law.
+CH01	ISO.R39	CH16.LEM005	slice	A projected cell may be empty. Use the conditional product calculation only on cells with positive mass.
+CH01	ISO.R43	CH21.COR008	scope	Chapter 1 fixes the observed quotient. Check the uniform window limit separately from the joint law on the whole primorial.
+CH02	DIA.L09	CH02.LEM005	restored	The S and G identities now precede the proof of simultaneous survival, including nonmaximal cuts.
+CH03	GEN.P14	CH07.THM004	scope	Universal coverage in the constructed alphabet needs its own parent descent. The ACV first-hit criterion does not supply it.
+CH03	GEN.P16	CH07.COR001	relocated	A unique finite address suffices in Chapter 3. The topology and the condition for embedding an entire tree belong with the boundary.
+CH03	ISO.R14	CH07.COR001	relocated	Keep the pruned pointed tree distinct from the full profinite correspondence when reading the inverse address.
+CH03	ISO.R35	CH07.THM004	scope	Check the code widths and strict decrease for the alternative coprime alphabet independently of the ACV construction.
+CH03	PFM.L21	CH08.PROP004	inspect	Check the S-pair dovetail across consecutive launch levels explicitly. Forced binary tails alone do not count every adjacent lift.
+CH03	DIA.L05	CH08.LEM002	relocated	Count surviving labels on a complete unpruned diagonal. The address count in Chapter 3 removes the root loop.
+CH03	DIA.L09	CH03.PROP005	restored	The lower pincer condition now appears immediately before the address of 31, with the exact launch ceiling.
+CH03	DIA.L23	CH03.THM006	restored	The last-letter test now yields the global family partition with the root exception at budget zero.
+CH03	DIA.L24	CH07.PROP006	relocated	The mirror parent is defined in Chapter 3. The two compositions and the exact binary cylinder follow the strip law in Chapter 7.
+CH03	DIA.L37	CH14.LEM008	relocated	A single forced tail does not count ambient entrances. Check the two finite interval endpoints in the current calculation.
+CH03	DIA.L38	CH14.THM008	relocated	Use the signed recurrence on an entire numerical window, keeping the contribution at the deleted root.
+CH04	DIA.L09	CH02.LEM005	relocated	Read physical S pairs in the odd coordinate before changing to the signed turn coordinates of Chapter 4.
+CH04	DIA.L10	CH02.THM006	relocated	The alternating six digits use neighbours before filtering. The orientation of a launch column alone cannot select them.
+CH04	DIA.L12	CH02.PROP003	relocated	The complement map translates a word’s starting tick. Keep that move separate from a turn on a fixed wheel.
+CH04	DIA.L13	CH07.LEM002	relocated	Check both the growing launch and the redistribution of a fixed total V budget. The latter requires a nonzero exchange offset.
+CH04	VX.C01	CH07.COR002	inspect	Verify the exact least wait for the prescribed extremal word. A worst cell for a combined target is a different optimization.
+CH06	DIA.L09	CH02.LEM005	relocated	An additive switch need not be a physical S pair. Use the explicit three identities only on their legal classes.
+CH06	DIA.L10	CH02.THM006	scope	The paired fraction applies to consecutive original ticks. Keep the much larger inventory of opposite cube orientations separate.
+CH06	DIA.L12	CH02.PROP003	scope	Complementing all letters changes the launch class and may change numerator cost. Equal-cost exchanges need their own proof.
+CH06	DIA.L27	CH08.THM004	inspect	Check summation over all allowed V gaps before normalizing the reference measure. A fixed exchange box alone has no such integration.
+CH06	PFM.L12	CH09.PROP004	relocated	Resolve pincer depth at its actual launch. The descent factors depend on the chosen rail and the starting coordinate.
+CH17	ISO.R12	CH06.THM003	relocated	The independent alphabet proof supplies mixed cancellation. Check that signed averaging survives the boundary restriction used in Chapter 17.
+CH17	DIA.L30	CH15.COR001	scope	A bound on deleted packet mass is an event inequality. The energy of a boundary tensor alone does not give the colour cap.
+CH17	DIA.L41	CH06.THM004	relocated	Compare the common submass against the exact cube profile before charging the uncovered part to the boundary.
+CH18	GEN.P04	CH16.LEM002	relocated	Remove frozen coordinates and determine the effective image of the projection before integrating the discrepancy.
+CH19	GEN.P30	CH08.THM001	relocated	Use the chronological transfer and terminal condition to count legal placements before combining symmetries.
+CH19	ISO.R34	CH07.LEM002	relocated	Each prime must see a unit step after the denominator is removed. Check this before multiplying independent periods.
+CH19	ISO.R43	CH21.COR008	scope	The cooperation bound applies to the reported observation. Uniformity over a moving family needs its own length estimates.
+CH19	PFM.L18	CH13.THM006	inspect	Verify the local VAVA tiling including the unmatched edge. Preserving all gaps under exchange does not alone give a complete tiling.
+CH19	DIA.L39	CH06.THM005	relocated	Balance is over free choices in an orientation face. Keep the actual weighted endpoint law separate.
+CH20	GEN.P03	CH01.LEM001	relocated	Retain the complete address modulus of the projected prime set before comparing the Legendre window with a full period.
+CH20	GEN.P08	CH22.THM001	scope	Count taboo overlaps under translation before specializing to a window. A translated variance cannot decide the fixed start.
+CH21	GEN.P03	CH02.THM001	relocated	Use the product of active prime axes and its successor cycle to interpret supports varying with window length.
+CH21	GEN.P13	CH07.LEM002	relocated	Check that each short-window stride actually runs through the claimed clock. A shared factor shortens its orbit.
+CH21	GEN.P28	CH04.THM003	relocated	The slice period depends on the order of the carrier modulo the numerical constraint, including the corrected order at 109.
+CH21	ISO.R19	CH07.THM005	scope	An optimal boundary error for a complete cycle applies to prepared packets. Check the input weights before treating a short integer sample that way.
+CH21	ISO.R29	CH16.LEM007	relocated	Fix the input precision that determines the observed legal image. A prescribed direction can retain only part of the ternary clock.
+CH24	ISO.R13	CH03.LEM003	inspect	Verify both pure-word witness cylinders and the seed asymmetry. The Mersenne ancestor identity alone recovers only one side.
+CH24	PFM.L14	CH09.PROP004	relocated	The path to 81 and the power-of-three launcher belong to the explicit descent calculation. Check their costs before citing the example.
+CH24	PFM.L15	CH09.PROP004	relocated	The staircase from 769 through 121 uses eight V steps in the entire address. Separate the certificate of minimality from the route itself.
+CH24	DIA.L21	CH03.LEM003	inspect	Check the global headroom for every earlier state as well as the terminal powers. A bound on the final run is weaker.
+CH24	DIA.L22	CH03.PROP005	relocated	The return to 31 requires a size-eligible segment of consecutive launches. The general threshold has been recovered in Chapter 3.
+CH24	DIA.L23	CH03.THM006	relocated	Chapter 24 prices missing seeds on disjoint rays. Their pairing follows from Chapter 3, with the budget-zero split confined to the root.
+CH24	DIA.L24	CH07.PROP006	scope	The cylinder count is an ambient census over all odds. It gives no occupation rate for the numerical component of 1.
+CH24	DIA.L26	CH08.THM004	scope	Reference weights compound on labelled refinements. Conversion to actual physical mass requires the affine corrections.
+CH24	DIA.L27	CH11.PROP003	inspect	Compare the all-wait normalization with the starting-trit law under mass selection. State the averaging measure in the martingale identity.
+CH24	DIA.L28	CH08.LEM003	relocated	Use the explicit affine loss to compare physical weights. Equal multiplier height need not give equal weights.
+CH24	DIA.L29	CH06.COR004	relocated	Charge overlaps by incidence when summing signed errors. A seed partition avoids that loss only after disjointness is proved.
+CH24	DIA.L30	CH08.THM010	scope	The historical 35 percent sufficient estimate uses exponent 3/2. At 9/8 the limiting coefficient for that cap exceeds one.
+CH24	DIA.L32	CH15.LEM007	inspect	Supply the disjoint nonroot diagonal sum and its limit. The recurring C atom belongs to the labelled model, never to fresh births.
+CH24	DIA.L34	CH14.PROP007	relocated	The six phases describe signed Fourier modes. Relate the damped mode to the actual ray law before taking a limit.
+CH24	DIA.L35	CH17.COR003	relocated	A full permutation shell has cancelling interior terms. Check the start and exit convention on any incomplete shell.
+CH24	DIA.L36	CH15.LEM006	inspect	Recover the coordinatewise greedy choice for every wait and compare its numerical endpoint. Residue dominance alone is insufficient.
+CH24	DIA.L37	CH14.LEM008	scope	Ambient entrance and exit counts balance. The reached set can select different numbers from the two sides.
+CH24	DIA.L38	CH14.THM008	relocated	The finite-window current has explicit entering and leaving terms. Verify the transition to the unbounded mass test before discarding them.
+CH24	DIA.L40	CH06.THM001	relocated	The equal-cost exchange directions give an additive box. Check injectivity before translating its labelled size to endpoint density.
+CH24	DIA.L42	CH06.THM003	relocated	Bound the complex Fourier coefficient first and recover colour errors by inversion. Check the normalization in this direction.
+CH24	DIA.L43	CH06.LEM004	scope	Logarithmic distortion controls within-packet weights. A tolerance for one cube does not enforce a cap for the whole missing population.
+CH24	DIA.L44	CH06.COR001	relocated	Both switch levels must fit the same V budget. Keep the conditioning on a fixed outer pattern when counting inner exchanges.
+CH24	DIA.L45	CH06.THM007	scope	The growing-precision estimate applies on a constructed family with extra headroom. It cannot certify occupation of every numerical endpoint.
+CH24	VX.L02	CH04.THM009	relocated	Check uninterrupted A or C depth on a V ray with the exceptional initial C suppressed at 1.
+CH24	VX.L03	CH04.EX002	inspect	Extend the small comb demonstration to all complete periods and verify the exact multiplicity for each pure depth.
+CH24	VX.L05	CH07.LEM002	relocated	A daughter column runs through every trit class under its own legal index. Its orientation depends on the chosen word.
+CH24	VX.L06	CH04.PROP001	scope	Root rotation permutes the modular clock. Actual weights and the first admissible tick can still depend on the root.
+CH24	VX.L07	CH11.LEM005	inspect	Specialize the physical mixture to one pure run. Recover the first V index, three colour classes and the missing terminal tail.
+CH24	VX.L08	CH07.LEM001	relocated	Keep the signed affine offset under composition. The height multiplier by itself cannot be used to compute a renewal mass.
+CH24	VX.L09	CH08.LEM006	relocated	Retain enough trits for the last colour after all intervening divisions, with positive separators for adjacent equal directions.
+CH24	VX.C01	CH07.COR002	inspect	Match the requested pure word and starting phase to a least tick. Check whether the worst simultaneous steering target suffices.
+CH24	VX.T01	CH08.LEM006	inspect	Reconcile the cell kernel with a sum over all lengths at fixed run count before identifying a cumulative physical law.

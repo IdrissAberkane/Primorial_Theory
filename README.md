@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[The source register](Foundations/SOURCE_REGISTER.md) compares 276 arguments and passages with their destinations and locates 433 pieces of evidence. [Session 045](Sessions/045.md) records the provisional judgments, computations and offline HTML reader. The [proof checks](Ledger/proof-queue.tsv) are ordered by book pass.
+
 [Physical mirrors](Foundations/PHYSICAL_MIRRORS.md) follows the two paths from 121 to 31 and 63, proves which adjacent launches survive at every depth, and partitions the positive odd integers into disjoint pairs of V rays. [Session 044](Sessions/044.md) records the seven new proofs and their downstream uses. The [offline reader](Tools/physical_mirror_reader.py) draws these passages from Chapters 2, 3, 7 and 15.
 
 [Chapter 1 · The hereditary Primorial fractal and its conservation laws](Chapters/CH01.md) opens with the twenty integers from 6 to 25. It derives the exact cost of a refinement, isolates interactions between several directions and follows the same observations through legal affine words. There are 13 results with proofs, nine [coloured diagrams](Figures/README.md) and five [new Lean units](Lean/README.md).

@@ -1,5 +1,13 @@
 # Primorial Theory · Current state
 
+**Session 045 · 15 December 2026 · [Source register](Foundations/SOURCE_REGISTER.md) · [Verification](Sessions/045.md) · Prompt 16 of 40 complete**
+
+The [comparisons](Ledger/source-review.tsv) cover 160 numbered results, 84 discussion headings and 32 additional passages. The original 244 have 19 partial and 12 corrected or qualified entries. The supplement adds nine partial and one corrected entry. [Evidence](Ledger/source-evidence.tsv) locates 433 occurrences. All 73 original chapter assignment differences and 16 uncited discussion headings have a disposition. These are editorial judgments. The earlier 966 proved and three open records retain their status.
+
+The [reader](Tools/source_register_reader.py) produces the standalone offline HTML register. Preserve the six originals and the authored inputs in Foundations/Register. The [final HTML book](Foundations/ASSEMBLY.md) is deferred until explicitly requested.
+
+**Next means prompt 17 of the [grand roadmap](GRAND_ROADMAP.md), the Book I proof pass.** Use session 046. Read [Chapter 1](Chapters/CH01.md), [Chapter 2](Chapters/CH02.md) and [Chapter 3](Chapters/CH03.md) against the prompt 17 rows of the [queue](Ledger/proof-queue.tsv). Reconstruct the CRT inverse and refinement laws, check fibre sizes, physical and divisor mirrors, and separate the energy normalizations. Record a written review of each result, its hypotheses, proof and dependencies. Include the five partial and six corrected comparisons led here. Supply the 15 missing inline Lean excerpts reported by the [publication audit](Tools/publication_audit.py), eight in Chapter 1 and seven in Chapter 2. Verify and trace any corrections before signing off Book I.
+
 **Session 044 · 15 December 2026 · [Physical mirrors](Foundations/PHYSICAL_MIRRORS.md) · [Verification](Sessions/044.md) · Prompt 15 of 40 complete**
 
 The six flagged source arguments and DIA.L22 have full proofs in [Chapter 2](Chapters/CH02.md#physical-mirrors), [Chapter 3](Chapters/CH03.md#mirror-descent), [Chapter 7](Chapters/CH07.md#mirror-histories) and [Chapter 15](Chapters/CH15.md#mirror-colours). Eight earlier entries now use these results explicitly. At maximal cuts the seeds are C and B. At earlier cuts they are both A. The historical two-rail share $448/511$ uses $s=3/2$. At the working exponent $s=9/8$ the A share of an A pair is about $79.72\%$. No earlier mathematical status changed. The 27 chapters contain 966 proved and three open records.

@@ -1,0 +1,368 @@
+prompt	kind	id	destination	action	cited_here	check
+17	pass	I · Chapters 1–3		verify		Reconstruct the CRT inverse and refinement laws. Check fibre sizes, mirror parameters and the distinct energy normalizations. Supply the 15 missing Lean excerpts.
+17	numbered	DIA.L01	CH03.THM002 CH03.THM006 CH07.COR001	partial		Strip the shorter of two addresses and show that unequal lengths force a positive return to their common root.
+17	numbered	DIA.L02	CH01.THM004 CH01.PROP003 CH08.THM006	equivalent		Translate offsets to odd x, test a failed intermediate division and keep the last V gap free.
+17	numbered	DIA.L03	CH01.LEM005 CH02.PROP002 CH04.PROP001	equivalent		Extend the positive exponent proof by inversion for negative m and check the first jump at r = 0.
+17	numbered	DIA.L06	CH02.PROP002 CH02.THM006	equivalent		Check the three aligned lifts preserve every lower digit and keep d = 0 outside the half-and-half count.
+17	numbered	DIA.L07	CH02.PROP002 CH13.PROP004	equivalent		Recover the constant-slope case, d·2^(d−1) toggle edges and 4^(d−1) unordered opposite-parity pairs separately.
+17	numbered	DIA.L09	CH02.LEM005	matched		Check all three domains, the B-to-C step and the A pair at the shorter cut x = 13, ℓ = 1.
+17	numbered	DIA.L10	CH02.THM006	matched		Check the first root pair at d = 1 and the one-entry denominator change at every positive depth after pruning.
+17	numbered	DIA.L11	CH02.PROP002 CH08.LEM002	matched		Verify h = 0 and sum over 2ᵈ prefixes without duplicating a physical copy of 1.
+17	numbered	DIA.L12	CH02.PROP003	matched		Check both shifts modulo 3ᵈ and the exceptional reduced wait 3ᵈ for the all-C word at 1.
+17	numbered	DIA.L21	CH03.LEM003 CH02.LEM005 CH09.PROP004	partial		State the unpruned root case and compare the two cylinders at equal bit cost. Telescope the lower multiplier 2/3 for x+1 through all suffixes.
+17	numbered	DIA.L22	CH03.PROP005 CH07.LEM002	matched		Check the equality boundary at 121 leading to 31 and why the upper landing 63 does not satisfy this ceiling.
+17	numbered	DIA.L23	CH03.THM006	matched		Rule out an upper seed at binary exponent one, and check the split at budget zero and complete root family at budget one.
+17	numbered	DIA.L39	CH02.PROP002 CH06.THM005	matched		Test f=0 and one fixed A. Do not equate orientation parity with the three endpoint colours.
+17	numbered	GEN.P01	CH01.PROP001	matched		Check Q = 1, complete periods and H < Q. For a nonunit step distinguish uniformity on the visited coset from uniformity modulo Q.
+17	numbered	GEN.P02	CH01.PROP001 CH20.LEM001	equivalent		Check H = p^(d+1) with d fixed using log(p#) ∼ p. Replace Q by the full product of powers for repeated prime precision.
+17	numbered	GEN.P03	CH01.LEM001 CH03.PROP001 CH07.THM004	equivalent		Check that ⌈y/b⌉ decreases for y ≥ 2 and that every finite cylinder has an integer representative. Group the prime factors of a composite radix.
+17	numbered	GEN.P04	CH01.PROP002 CH23.LEM004	equivalent		Count six preimages of each value of 2i+3j on the full box modulo six. Preserve tuple multiplicities and check continuity for the compact group extension.
+17	numbered	GEN.P06	CH01.LEM003 CH13.COR002	equivalent		Keep the quotient fixed in the limit. Test squaring modulo five to distinguish the induced law of a nonlinear observable from uniformity on its codomain.
+17	numbered	GEN.P11	CH01.THM004 CH07.LEM001	matched		Check the ratio on finer cylinders for composite radices. Verify prefix integrality separately from positivity or any extra branch restrictions.
+17	numbered	GEN.P12	CH01.LEM005 CH07.LEM002	matched		Construct a common carrier exponent and check the doubling step at two. Verify that congruence modulo two alone does not suffice.
+17	numbered	GEN.P13	CH01.LEM005 CH07.LEM002	matched		Verify strict increase via (B−1)u−1 > 0 on the supported clock. Restrict the resampling assertion to primes dividing Q.
+17	numbered	ISO.R01	CH01.THM004 CH01.LEM005 CH07.THM008	matched		Derive every prefix congruence from final divisibility and isolate deletion of C at the actual root
+17	numbered	ISO.R06	CH01.PROP003	matched		Bound the measure of arbitrary covering sets by their enclosing ternary balls and verify the eight no-wait depth-three residues
+17	numbered	ISO.R13	CH03.LEM003 CH09.LEM005 CH07.COR001 CH09.THM007	equivalent		Recover x=31 and 27 from u residues 16 and 14 modulo 27 with (k,e)=(38,65),(40,68) and use 27 for the first positive zero residue
+17	numbered	ISO.R15	CH01.THM004 CH07.LEM001	matched		Invert both congruences and divide image volume by domain volume to check sign and direction
+17	numbered	ISO.R16	CH03.THM002 CH07.COR001	matched		Prove finite branching, closure of legal paths and a further split after every prefix including the initial forced V
+17	numbered	ISO.R19	CH01.PROP001 CH07.LEM002 CH07.THM005	matched		Count four heavy cells at N=22 and q=9 and check whether grouping overshooting leaves preserves equality or only an upper bound
+17	numbered	ISO.R30	CH01.PROP002 CH01.LEM003	equivalent		Count the six preimages of each value of 2i+3j modulo 6 and test a character trivial on a proper image subgroup
+17	numbered	ISO.R31	CH03.PROP001	equivalent		Check that only j=b−1 fixes 1 and that reversing a nonzero digit expansion yields the claimed address order
+17	numbered	ISO.R32	CH01.THM004 CH07.LEM001 CH07.THM001	matched		Check repeated prime exponents inside a composite radix and verify prefix divisibility before applying the fixed-carrier formula
+17	numbered	ISO.R33	CH01.LEM005	matched		Test B=16 at 3 and 5 and exhibit failure of the binary lifting step if only congruence modulo 2 is imposed
+17	numbered	ISO.R34	CH01.LEM005 CH07.LEM002	matched		Check cancellation prime by prime when D and Q overlap and restrict the unit-step guarantee to the observed places
+17	numbered	ISO.R37	CH01.LEM001 CH23.COR008	matched		Choose a finite cylinder approximation before passing to the measure limit and bound both approximation errors
+17	numbered	ISO.R38	CH01.PROP001 CH07.LEM002	matched		Check H<Q, H a multiple of Q and a prime-power observation whose prime divides the step
+17	numbered	ISO.R43	CH01.PROP001 CH07.THM005 CH21.COR001 CH23.COR008	equivalent		Separate fixed d from a growing full taboo menu and test the implication against the persistent relative error in ISO.R42
+17	numbered	PFM.L06	CH03.PROP003 CH09.THM007	matched		Recount the 5,374 states, rule out depths 35 and 41 at the respective caps and check capacity one for all three monomials.
+17	numbered	PFM.L23	CH03.THM002 CH07.COR001 CH07.LEM003	equivalent		Strip terminal V letters before decoding X, test k=0 and distinguish the mean occupied gap from each successive gap.
+17	numbered	VX.L01	CH03.THM002 CH08.LEM006	matched		Strip a common suffix and show that unequal lengths force a positive return to 1 after the loop deletion.
+17	numbered	VX.L04	CH01.LEM005 CH04.PROP001 CH04.THM009	matched		Cancel the unit 4ᵗ(3x+1) in the difference formula and check the same rotation on the A and C targets.
+17	discussion	ARC.S02.00	CH01.THM004 CH01.LEM005 CH04.THM003 CH07.THM004 CH07.THM007 CH15.THM003 CH15.THM005	equivalent		Use the least common multiple of the prime orders. Check occupied slices, complete sample periods, the modulus-one convention and the distinction between prepared and raw populations.
+17	discussion	ARC.S03.00	CH01.PROP001 CH20.COR008 CH23.THM012	corrected		Check the interval endpoints, allowed prime product and reference measure. Do not infer joint Haar from single-coordinate estimates.
+17	discussion	ARC.S03.01	CH02.THM001 CH07.LEM004 CH23.COR008	historical		Keep each population and test scale explicit when moving from an interval to a transported law.
+17	discussion	ARC.S03.02	CH01.LEM001 CH23.THM012	equivalent		Verify both CRT inverses and the prime number theorem input. A finite address specifies an integer modulo the product.
+17	discussion	ARC.S03.03	CH02.LEM001 CH01.LEM001	matched		Check the vertices 1 and P and the failure of complementation at repeated prime factors.
+17	discussion	ARC.S03.04	CH01.LEM002 CH02.THM001	matched		Check the idempotent sum and product identities and distinguish the midpoint swap at 2 from zero-centred negation.
+17	discussion	ARC.S03.05	CH02.THM002 CH02.COR001	equivalent		Test L = P/Q, Q = 1 and both parities of the residual length. Keep repeated held residues in the longer-window formula.
+17	discussion	ARC.S03.06	CH02.THM001 CH08.THM001	matched		Trace the empty subset cancellation and the zero-expenditure term in the formal inverse. Reversing two legal transfers need not preserve the path.
+17	discussion	ARC.S03.07	CH01.LEM004 CH01.PROP002 CH13.LEM001 CH13.THM001	equivalent		Check the orientation of both exposed endpoints and the case where they coincide after reduction.
+17	discussion	ARC.S03.08	CH01.PROP001 CH23.THM012	matched		Test Q = 1, complete periods and the half-period maximum. Check that the step is a unit for all requested quotients.
+17	discussion	ARC.S03.09	CH01.PROP001 CH20.THM001 CH20.COR001 CH20.COR008 CH22.THM005	matched		Recalculate the four lengths and percentages. Check the prime approximation needed to attain the pair optimum and keep the cutoff fixed across rows.
+17	discussion	ARC.S03.10	CH01.PROP002 CH20.LEM005	corrected		Test the constant character, a complete period and a translation of the first observation.
+17	discussion	ARC.S03.11	CH01.LEM003 CH01.PROP001	equivalent		Check division by Q−1 only for the mean. Retain the one-line exceptional-count deduction even when the bound exceeds one.
+17	discussion	ARC.S03.12	CH01.THM002 CH20.LEM002 CH20.THM002	equivalent		Check the constant character separately, the φ(Q) multiplicity and the Mertens product. Take a square root only when reporting RMS.
+17	discussion	ARC.S03.14	CH01.THM004 CH07.LEM001	matched		Check whether conditional probability or ambient Haar mass is being transported and verify positivity if inputs are restricted.
+17	discussion	ARC.S03.15	CH01.PROP001 CH07.THM005 CH07.LEM004	equivalent		Check both signs of the mass error, the partition sum of reciprocal carrier powers and label merging. Replacing N by L/D requires controlling rounding.
+17	discussion	ARC.S03.17	CH01.PROP001 CH20.THM002 CH07.LEM004 CH22.THM005	matched		Verify the endpoints, PNT and Mertens inputs, and distinguish relative error on a rare event from TV and spectral mean square.
+17	discussion	ARC.S04.00	CH02.PROP002 CH04.PROP001 CH04.PROP003	equivalent		Track the sign when changing from odd value to half-coordinate or from a local input digit to launch time.
+17	discussion	ARC.S04.04	CH01.LEM003 CH04.THM004 CH04.COR002	corrected		Check zero-length terms without dividing by M. Preserve the difference between a uniform worst-case estimate and an individual row.
+17	discussion	ARC.S05.00	CH01.THM004 CH01.LEM005 CH03.LEM001	corrected		Check the simultaneous prefix congruences and allowed start set before claiming that every finite word is available.
+17	discussion	ARC.S05.01	CH01.LEM001 CH02.LEM001	matched		Check that the endpoint quotient is square-free for each Boolean interval and that projection preserves earlier residues.
+17	discussion	ARC.S05.02	CH01.THM004 CH07.LEM001 CH07.THM001	matched		Check every prefix and the invertibility of bᵉ modulo E. Verify the least positive representative separately when a lower cutoff is imposed.
+17	discussion	ARC.S05.03	CH01.PROP003 CH02.PROP002	matched		Check the diameter convention and the lower bound for arbitrary covers. Keep the wait sequence fixed when taking the limit.
+17	discussion	ARC.S05.04	CH01.LEM005 CH07.LEM002	corrected		Prove the valuation equality at each selected prime, including the condition at 2. Separate complete legal progressions from reduced-root waiting rules.
+17	discussion	ARC.S05.05	CH01.PROP003 CH03.COR001 CH07.COR001	matched		Test the empty marker 1, leading zero digits of β and the root C loop. Keep the residue distinct from the signed word offset.
+17	discussion	ARC.S05.06	CH01.LEM001 CH04.PROP001 CH07.LEM001	equivalent		Track the carry and discarded q digits. Check that the selected prime is coprime to b before using a unit inverse.
+17	discussion	ARC.S05.07	CH01.THM004 CH07.LEM004 CH16.LEM007	equivalent		Separate the ancestry cells modulo bᵉQ from projections modulo Q. Recount when a carrier prime divides Q or a prefix restriction trims the interval.
+17	discussion	ARC.S05.08	CH01.PROP003 CH01.LEM005 CH07.COR001 CH24.COR006	historical		Pair the embedding statement with a test of occupation in the original numerical window. Preserve the quantifier over each finite precision.
+17	discussion	ARC.S06.00	CH01.LEM001 CH01.THM004 CH07.THM001	historical		Keep the six links in ARC-015 distinct from the number of books and from any asserted cancellation rate.
+17	discussion	ARC.S06.02	CH01.LEM001 CH01.PROP003 CH04.THM002	historical		Test reciprocity on odd prime powers and the binary exception. Verify what information the marker bit retains.
+17	discussion	ARC.S06.04	CH01.THM001 CH13.LEM001 CH17.THM002 CH19.COR008	historical		Check the transported signs and cross terms before combining successive discrepancy estimates.
+17	discussion	ARC.S06.05	CH01.PROP001 CH17.THM001 CH20.COR008 CH21.THM003 CH22.THM001	historical		Pin down the test family, progression step, cutoff and translation law before using any proposed sampling guarantee.
+17	discussion	ARC.S06.06	CH01.LEM001 CH01.THM001 CH01.PROP001 CH01.THM004	equivalent		Multiply the probability identity by L² before comparing counts. Test an empty parent and a step trapped in one daughter.
+17	discussion	ARC.S06.07	CH01.THM001 CH01.THM004 CH07.COR001	historical		Check that each transfer of numerical occupation has a reached start or is stated as an equality of indicators.
+17	discussion	ARC.S07.05	CH01.PROP001 CH05.COR002 CH18.THM001	equivalent		Recompute the ten prime columns through 29. Compare unit row weights with row sizes before applying an integrated bound.
+17	discussion	ARC.S09.02	CH01.LEM004 CH13.LEM001	matched		Test both composition orders and coincident ends modulo L. Keep renormalization after deletion separate from linear pushforward.
+17	discussion	ARC.S09.07	CH01.PROP001 CH13.PROP002 CH17.THM002	matched		Evaluate L = 1 and L = P. Compare the joint test with the directed defect and the single-coordinate marginal.
+17	discussion	ARC.S10.00	CH03.LEM001 CH10.LEM001 CH10.THM001	historical		Check chapter titles, glossary and introductory descriptions against this choice. Distinguish the capacity of an observation from its realized entropy.
+17	discussion	ARC.S10.01	CH03.LEM001 CH08.LEM001 CH13.THM001	matched		Read each word chronologically, check every prefix and count the chosen labels separately from the available moves at a vertex.
+17	discussion	ARC.S11.00	CH03.THM001 CH03.THM004	matched		Fix the generators and grade in advance. Check reachability in each chart before comparing minima.
+17	discussion	ARC.S11.01	CH03.LEM002 CH03.PROP001 CH03.THM004	corrected		Regenerate 5, 21, 85, 341 and 1365. Count m-letter reduced SG words of grade d by choosing d − 1 breaks among m − 1 gaps for m ≥ 1.
+17	discussion	ARC.S11.02	CH03.PROP002 CH03.PROP003 CH09.THM007	matched		Check the two offsets and every legal prefix. Reproduce the exhaustive eight-V search with root returns pruned and verify the third birth at 41.
+17	discussion	ARC.S11.03	CH03.LEM001 CH03.THM001 CH08.COR004	equivalent		Derive the output progression of each admissible class. Check all prefixes, lower bounds and fixed roots before equating targets.
+17	discussion	ARC.S11.04	CH03.PROP001 CH03.THM004 CH03.THM005	partial		Check positivity of denominators, identify the family witnessing each direction and keep chart-specific grades distinct from algorithmic description length.
+17	discussion	ARC.S11.05	CH03.THM001 CH01.THM004 CH07.LEM001 CH11.THM001	partial		Write both fixed-root equations, verify the Jacobian on the integral fibre and state the ensemble used for any statistical claim.
+17	discussion	ARC.S11.06	CH03.THM001 CH03.THM004	partial		Record which generators are chosen independently of the target and where finiteness is used. Separate existence for one family from a universal representation claim.
+17	supplement	GEN.U01	CH01.THM004 CH01.PROP001	matched		Reconcile the ACV alphabet, finite Haar convention and meaning of one fibre with the common notation.
+17	supplement	ISO.U01	CH03.THM002 CH08.PROP003	matched		Translate the residues in both directions. Check the smallest legal inputs and distinguish clipping from pruning.
+17	supplement	DIA.U01	CH02.THM006 CH03.THM002	matched		Check the zero row, digit three for residue zero, and whether a count includes the initial C loop.
+17	supplement	DIA.U04	CH02.THM006 CH03.THM002	historical		Check all three precisions, the unpruned diagonal and the reduced first-hit count independently. Check the threshold for the associated launch bound.
+17	assignment	CH01 GEN.P05	CH16.THM005	slice	NONE	A fixed congruence selects a smaller progression. Recover its step before applying Chapter 1 to the conditional law.
+17	assignment	CH01 ISO.R39	CH16.LEM005	slice	NONE	A projected cell may be empty. Use the conditional product calculation only on cells with positive mass.
+17	assignment	CH01 ISO.R43	CH21.COR008	scope	NONE	Chapter 1 fixes the observed quotient. Check the uniform window limit separately from the joint law on the whole primorial.
+17	assignment	CH02 DIA.L09	CH02.LEM005	restored	CH02.LEM005 CH02.THM006	The S and G identities now precede the proof of simultaneous survival, including nonmaximal cuts.
+17	assignment	CH03 GEN.P14	CH07.THM004	scope	NONE	Universal coverage in the constructed alphabet needs its own parent descent. The ACV first-hit criterion does not supply it.
+17	assignment	CH03 GEN.P16	CH07.COR001	relocated	NONE	A unique finite address suffices in Chapter 3. The topology and the condition for embedding an entire tree belong with the boundary.
+17	assignment	CH03 ISO.R14	CH07.COR001	relocated	NONE	Keep the pruned pointed tree distinct from the full profinite correspondence when reading the inverse address.
+17	assignment	CH03 ISO.R35	CH07.THM004	scope	NONE	Check the code widths and strict decrease for the alternative coprime alphabet independently of the ACV construction.
+17	assignment	CH03 PFM.L21	CH08.PROP004	inspect	NONE	Check the S-pair dovetail across consecutive launch levels explicitly. Forced binary tails alone do not count every adjacent lift.
+17	assignment	CH03 DIA.L05	CH08.LEM002	relocated	NONE	Count surviving labels on a complete unpruned diagonal. The address count in Chapter 3 removes the root loop.
+17	assignment	CH03 DIA.L09	CH03.PROP005	restored	CH03.PROP005 CH03.THM006	The lower pincer condition now appears immediately before the address of 31, with the exact launch ceiling.
+17	assignment	CH03 DIA.L23	CH03.THM006	restored	CH03.THM006	The last-letter test now yields the global family partition with the root exception at budget zero.
+17	assignment	CH03 DIA.L24	CH07.PROP006	relocated	NONE	The mirror parent is defined in Chapter 3. The two compositions and the exact binary cylinder follow the strip law in Chapter 7.
+17	assignment	CH03 DIA.L37	CH14.LEM008	relocated	NONE	A single forced tail does not count ambient entrances. Check the two finite interval endpoints in the current calculation.
+17	assignment	CH03 DIA.L38	CH14.THM008	relocated	NONE	Use the signed recurrence on an entire numerical window, keeping the contribution at the deleted root.
+18	pass	II · Chapters 4–6		verify		Separate the pointwise CCT, angular estimates and integrated bounds. Audit cutoffs at prime squares and resolve the Chapter 6 forward use.
+18	numbered	DIA.L14	CH06.LEM002	equivalent		Test an empty short packet, then reindex survivors before imposing a numerical interval on a monotone packet.
+18	numbered	DIA.L15	CH06.THM001 CH06.COR001	corrected		Require simultaneous ordering for every switch combination. Check that the later physical bounds use only nonzero phase increments.
+18	numbered	DIA.L16	CH06.COR001 CH08.COR003	equivalent		Recompute least waits after each previous choice and prove injectivity with equal total length for every excess budget.
+18	numbered	DIA.L17	CH06.COR001 CH08.COR003	matched		Verify the final wait bound 3q−1, the prefix maximum and the degenerate one-phase column.
+18	numbered	DIA.L29	CH06.LEM003 CH06.COR004	matched		Check the last partial sum when q divides N. Count every overlap in b before normalization.
+18	numbered	DIA.L30	CH06.COR004 CH15.LEM001	equivalent		Test a residual concentrated in one colour and verify pointwise domination when several packets use the same endpoint.
+18	numbered	DIA.L40	CH06.THM001 CH06.COR001 CH06.THM004	equivalent		Divide each Z increment by three before taking the endpoint trit. Check simultaneous order and the singleton m=0.
+18	numbered	DIA.L41	CH06.COR004 CH06.THM004	equivalent		Recover the threshold from (1−2^(−6))/(39/40) and test D=1 before applying any physical correction.
+18	numbered	DIA.L42	CH06.THM004 CH06.THM003	equivalent		Check 1−u+u² ≤ 1 on [0,1] and the uniform mean of Z. Do not infer the same Fourier bound from a share cap alone.
+18	numbered	DIA.L43	CH06.LEM004 CH06.THM004 CH06.COR002	equivalent		Sort launches and verify the ith is at least 3i. Distinguish the Z ratio about 1.736 from the historical weight ratio about 2.287.
+18	numbered	DIA.L44	CH06.COR001 CH06.COR002	matched		Check the last shifted timing fits T and allow equality at neighbouring positions. Charge the initial V from 1 to 5 separately.
+18	numbered	DIA.L45	CH06.COR002	matched		Check m=0 at d=1, the initial V required at 1 and the forced wait at 3. Distinguish sublinear extra cost from total cost.
+18	numbered	GEN.P23	CH06.THM002 CH15.LEM001	equivalent		Check disjointness or count addresses with multiplicity. For state-dependent weights re-evaluate the distortion. Test (2,2,2) growing to (3,2,2) to separate capacity from normalized contrast.
+18	numbered	GEN.P28	CH04.THM003	equivalent		Check the trivial effective modulus and the corrected order 18 for M = 109 in place of 54. Recompute the required depth and count only consecutive samples of a nonempty slice.
+18	numbered	GEN.P29	CH06.LEM002	matched		Test k = r and any packet containing the root loop. Check the existence of the full packet before applying the result and recompute for unequal weights.
+18	numbered	GEN.P31	CH06.LEM003 CH14.LEM006 CH19.LEM004	corrected		Check actual prefix discrepancies before weighted transfer. For several directions take mixed differences after clipping and retain boundary terms. A translated geometric V-rail keeps its weight ratio.
+18	numbered	ISO.R08	CH04.PROP004 CH07.LEM002	partial		Verify T at the next level differs by 3ʳ and reduce the odd-coordinate slope after a launch increment of 3^(k+r)
+18	numbered	ISO.R10	CH06.LEM002 CH07.LEM002 CH07.COR001	equivalent		Check spacing 2·3ᵏ before division and cancel exactly k valuations on legal launch differences
+18	numbered	ISO.R29	CH04.THM003 CH07.LEM002	matched		Verify the order by modular powers, compare x=145 at 109 and charge one boundary per occupied index direction
+18	numbered	PFM.L18	CH06.PROP001 CH08.COR004 CH13.PROP006	matched		Check CVC and VAVA at 7 mod 9 and verify all eleven shifts at the stated source cost before comparing minimality.
+18	numbered	VX.L02	CH04.THM009 CH04.PROP004	matched		Check t=0 separately for the unpruned C loop, then test both first launches and the preceding ticks.
+18	numbered	VX.L03	CH04.THM009 CH04.EX002	equivalent		Count the two extremal words at k=1,2, then add q/3 ray points per colour and verify that root 1 fills the deficit only for odd k.
+18	numbered	VX.L05	CH04.PROP001 CH07.LEM002	equivalent		Derive the sign from 2ʲ or 4ʲ modulo 3 and reproduce the nine first A² waits on the first A daughters.
+18	numbered	VX.C01	CH04.PROP004 CH04.PROP005 CH07.COR002	partial		Show the normalized initial trits are 2 and 1, multiply by 2ʲ and 4ʲ respectively and solve the first cancellation including h=0.
+18	discussion	ARC.S01.01	CH06.COR001 CH06.COR002 CH08.THM001 CH08.LEM002 CH09.LEM001 CH09.THM001 CH07.LEM002	equivalent		Check the initial V from 1, primitive shifts and the multiplicity 2ᵐ times the number of ways to select c of d positions and (3^(m+1) − 3)/2 extra ticks. Compare the fixed-k binomial count with the phase mean before summing.
+18	discussion	ARC.S03.13	CH06.LEM001 CH06.PROP001	matched		Check uniqueness by place value, the last partial block and the character order. A Baker tiling of an arbitrary interval would require its own construction.
+18	discussion	ARC.S04.01	CH04.LEM001 CH04.THM001	corrected		Recheck those four centred residues and the positive half-turn convention at 2. Require enough precision before inferring a unique integer.
+18	discussion	ARC.S04.02	CH04.LEM002 CH04.THM002	matched		Verify the sign of each opposite-pair swap and the exponent in the prime-power extension. Treat the binary component separately.
+18	discussion	ARC.S04.03	CH04.THM004 CH04.COR002	matched		Check the full set of r extensions, including the trivial new component. Compare old length M with new length rM.
+18	discussion	ARC.S04.05	CH04.LEM005 CH04.COR002 CH04.PROP001	equivalent		Sum over the new labels before iterating. Keep the old marginal unchanged for a fixed population and specify any scaling of length.
+18	discussion	ARC.S06.03	CH06.LEM001 CH07.THM001 CH08.THM001 CH09.THM002	historical		For compound directions verify simultaneous legality and whether labelled constructions give distinct numerical endpoints.
+18	discussion	ARC.S07.00	CH05.LEM001 CH05.THM001 CH05.THM003 CH05.PROP003	matched		For the a-th power test the threshold Q = n^(1/a) and avoid applying the one-digit argument to an arbitrary tensor.
+18	discussion	ARC.S07.01	CH05.LEM001 CH05.THM001 CH05.COR002	matched		Recompute n = 49 under both conventions. Keep q = 2 for the centre and separate the odd-prime spin law.
+18	discussion	ARC.S07.02	CH05.PROP001 CH05.COR001	equivalent		Exclude n = a, charge only highest prime powers and recompute the new 11 and 13 columns. Preserve the prime number theorem input for the sharp leading coefficient.
+18	discussion	ARC.S07.03	CH05.THM001 CH05.THM002 CH05.COR002	matched		Verify uniformity at both sector endpoints and prime squares. Keep the asymptotic constants separate from a finite threshold.
+18	discussion	ARC.S07.04	CH05.LEM002 CH05.LEM003 CH05.LEM004 CH05.PROP002 CH05.THM001	matched		Recheck the two product endpoints, the shift R = floor(Y^(1/9)), the logarithm allowance 1/180, prime-power removal and the single charge for small primes.
+18	discussion	ARC.S07.06	CH05.PROP003 CH13.PROP002 CH20.COR004	equivalent		Test n/p bounded in the Legendre window and compare with n/p tending to infinity before changing horizons.
+18	discussion	ARC.S08.01	CH05.THM001 CH05.COR002 CH14.LEM001	matched		Check empty prefixes, subtraction of two prefix sums and the factor K/b when normalizing a shorter band of size b.
+18	discussion	ARC.S08.07	CH06.THM008 CH06.PROP004 CH16.COR006	equivalent		Test the vertex 1, the unrestricted base factor in the upper bound and the small log d₀ hypothesis for a matching exponential order.
+18	supplement	DIA.U03	CH06.THM004 CH06.THM007	partial		Recompute the logarithmic and exponential factors at each exponent. Supply a separate coverage hypothesis for any larger population.
+18	supplement	DIA.U05	CH06.THM001 CH06.THM007	historical		Separate the exact word and endpoint tests from weight comparisons. Document any missing executable parameters.
+18	assignment	CH04 DIA.L09	CH02.LEM005	relocated	NONE	Read physical S pairs in the odd coordinate before changing to the signed turn coordinates of Chapter 4.
+18	assignment	CH04 DIA.L10	CH02.THM006	relocated	NONE	The alternating six digits use neighbours before filtering. The orientation of a launch column alone cannot select them.
+18	assignment	CH04 DIA.L12	CH02.PROP003	relocated	NONE	The complement map translates a word’s starting tick. Keep that move separate from a turn on a fixed wheel.
+18	assignment	CH04 DIA.L13	CH07.LEM002	relocated	NONE	Check both the growing launch and the redistribution of a fixed total V budget. The latter requires a nonzero exchange offset.
+18	assignment	CH04 VX.C01	CH07.COR002	inspect	NONE	Verify the exact least wait for the prescribed extremal word. A worst cell for a combined target is a different optimization.
+18	assignment	CH06 DIA.L09	CH02.LEM005	relocated	NONE	An additive switch need not be a physical S pair. Use the explicit three identities only on their legal classes.
+18	assignment	CH06 DIA.L10	CH02.THM006	scope	NONE	The paired fraction applies to consecutive original ticks. Keep the much larger inventory of opposite cube orientations separate.
+18	assignment	CH06 DIA.L12	CH02.PROP003	scope	NONE	Complementing all letters changes the launch class and may change numerator cost. Equal-cost exchanges need their own proof.
+18	assignment	CH06 DIA.L27	CH08.THM004	inspect	NONE	Check summation over all allowed V gaps before normalizing the reference measure. A fixed exchange box alone has no such integration.
+18	assignment	CH06 PFM.L12	CH09.PROP004	relocated	NONE	Resolve pincer depth at its actual launch. The descent factors depend on the chosen rail and the starting coordinate.
+19	pass	III · Chapters 7–8		verify		Verify Baker decoding, legal addresses, multiplicities and mixed-radix transport. Recheck the lower summation condition of Chapter 8 (25).
+19	numbered	DIA.L04	CH07.COR001 CH07.LEM003 CH03.COR001	equivalent		Use the least output b to read (b−1)/2 in e padded bits, including the empty word and unrestricted root loop.
+19	numbered	DIA.L05	CH08.LEM002 CH02.THM006	matched		Compare the two launch windows at their endpoints and reconstruct each ordered diagonal by reducing precision one trit per step.
+19	numbered	DIA.L13	CH07.LEM002	matched		Check the largest feasible index, singleton packets and why a further congruence filter need not preserve consecutive indices.
+19	numbered	DIA.L24	CH07.PROP006	equivalent		Check both least representatives and the empty case, then reproduce 150 histories at g = 3, K = 6, E = 13.
+19	numbered	DIA.L26	CH08.THM004 CH08.LEM002	matched		Include refinements blocked before h letters in the initial denominator and test h=0.
+19	numbered	DIA.L27	CH08.THM004	matched		Check Q=1 at both endpoints and Q≈0.947290 at s=3/2. Count the terminal run exactly once.
+19	numbered	DIA.L33	CH08.THM010 CH15.LEM007	matched		Check seed inclusion and evaluate the bound at p=7/20, s=3/2, L=388 and again at s=9/8 even as L tends to infinity.
+19	numbered	GEN.P14	CH07.THM004	matched		Check residues 0, 8 and 15 with B = 16 and denominators 3, 5 and 1. Verify the loop separately and avoid transferring descent to original ACV.
+19	numbered	GEN.P15	CH07.LEM003 CH07.THM005	matched		Sum overshooting leaves by carrier class and retain multiplicity unless disjointness is proved. Check physical weights at exponent 9/8 independently.
+19	numbered	GEN.P16	CH07.COR001	matched		Check branching after the compulsory first V, clopen prefix cylinders and the absence of a nontrivial return to 1. Retain the finite weights separately from the ambient closure.
+19	numbered	GEN.P17	CH07.COR001 CH07.THM004	equivalent		Test necessity on the empty continuation and sufficiency on concatenated legal prefixes. Rule out a return by the unique parent of 1.
+19	numbered	GEN.P18	CH07.LEM001 CH11.LEM001	equivalent		Compose two different branches in order. With initial difference of exact valuation k, test that the same next exchange cannot be legal on both. Check the physical weight correction by telescoping.
+19	numbered	GEN.P19	CH07.THM003 CH07.COR002 CH07.PROP002	matched		Check m = 0, the binary-only case and one-bit overshoot. Deleting a root C-loop preserves the endpoint but changes the address. Density alone cannot prove numerical coverage.
+19	numbered	GEN.P20	CH07.THM005	matched		Verify actual launch counts N for each leaf before taking a common bound. A digit budget alone does not supply a population of that size.
+19	numbered	GEN.P21	CH07.THM007 CH07.COR004	matched		Recompute the one-trit transition matrix and the permutation of labels. Distinguish uniqueness for random ternary iteration from uniqueness among all invariant measures of the full map.
+19	numbered	GEN.P22	CH07.LEM005	matched		Test r = 0, already coincident inputs and the all-V itinerary. Keep the expectation separate from any uniform assertion about fixed itineraries.
+19	numbered	GEN.P25	CH08.THM006	matched		Check the free terminal tail, zero count for negative lower budget and the debit of the initial V before applying the estimate to reduced root 1.
+19	numbered	GEN.P26	CH08.LEM003 CH08.PROP003	matched		Check that the cut gives one interval on each rail and distinguish final from peak height. Count distinct launches or retain address multiplicity when rails overlap.
+19	numbered	GEN.P30	CH08.COR001 CH11.LEM001 CH08.COR003	matched		Reserve the compulsory initial V at reduced root 1, where a first C needs three Vs. Check both chronological factorizations on a mixed word and avoid inferring analytic convergence.
+19	numbered	ISO.R02	CH08.THM002 CH08.COR001	matched		Regenerate successors with x digits read from the right and sum the 27 row counts against 5³
+19	numbered	ISO.R03	CH08.THM002 CH08.LEM004	matched		Enumerate the three bounded wait ranges and difference cumulative counts to recover exact coefficients
+19	numbered	ISO.R04	CH08.PROP003 CH08.THM002 CH08.COR001	matched		Recount the eight entries at phase 222 and H=2 using 2ᵉ≤4·3ᵏ and distinguish the generic 001 row
+19	numbered	ISO.R05	CH08.COR001	corrected		Exhibit one-wait and two-wait C launches attaining the bounds and test the preceding run lengths
+19	numbered	ISO.R07	CH08.LEM002 CH08.THM003 CH09.THM001	matched		Check the initial V and both final launch choices in the reserve and compare the bound with exact counts at B=0,1
+19	numbered	ISO.R09	CH02.LEM005 CH08.LEM005 CH06.PROP001 CH13.THM006	partial		Check the CVC and VAVA gap of two on x≡7 modulo 9 and prove density of −k log₂3 modulo one separately from physical reachability
+19	numbered	ISO.R11	CH08.LEM005 CH07.THM008	matched		Check negative counters, the k=0 V term and the roots-of-unity projector before deleting any loop
+19	numbered	ISO.R12	CH08.LEM003 CH08.THM004 CH06.PROP003 CH06.THM003	equivalent		Check qₛ<1 at 9/8 and bound the complete ternary grid charge for s>0 by (s) rising d times min(Z)^(−s−d) times the product of axis spans
+19	numbered	ISO.R14	CH07.LEM001 CH07.COR001 CH07.LEM003	equivalent		Check each inverse on its strip and account for a final odd binary digit requiring one further bit
+19	numbered	ISO.R17	CH08.LEM001 CH08.THM001	matched		Compare coefficients when either mark has degree zero and verify the empty word and free terminal run occur exactly once
+19	numbered	ISO.R18	CH07.LEM003 CH07.THM003 CH07.COR002 CH07.PROP002	matched		Check r=0 and replace a forbidden zero launch at root 1 by a positive full period
+19	numbered	ISO.R20	CH07.LEM005 CH07.THM007 CH07.COR004	matched		Solve the transition system in u order (11,8,2)/21 and distinguish the independent-label stationary problem from arbitrary invariant laws
+19	numbered	ISO.R21	CH07.LEM005 CH10.LEM005 CH15.LEM001	matched		Trace the additions 11, 7 and 9 at X-depths 3 to 5 and recompute the minimum and TV at each depth
+19	numbered	ISO.R23	CH08.THM006	matched		Invert the successive coordinates and deduct the compulsory root V once before evaluating either bound
+19	numbered	ISO.R24	CH08.LEM003 CH08.PROP003	matched		Check the pure V case, a one-point rail and a complete period before averaging over nonempty rails
+19	numbered	ISO.R26	CH07.THM005 CH15.THM003 CH15.THM005	matched		Sum both leaves when decoding overshoots m and bound exceptional unweighted addresses by ⌈m/2⌉ per terminal rail
+19	numbered	ISO.R28	CH07.LEM002 CH07.THM002 CH07.THM005 CH08.PROP003	matched		Check endpoint clipping preserves index order on a single fibre and weight truncated fibres by their counts
+19	numbered	ISO.R35	CH07.THM004	equivalent		Check decreasing parents including residues 0 and 1 and verify the reserved branch j=15 for B=16
+19	numbered	ISO.R36	CH07.LEM003 CH07.THM005	matched		Count K/D lifts per suffix per output phase and sum leaf masses over every requested carrier class
+19	numbered	PFM.L01	CH08.THM002	matched		Test negative V budget before the empty case, the reduced k>0 and v=0 boundary, and exclusion of terminal V.
+19	numbered	PFM.L02	CH08.THM002 CH08.THM001	matched		Check that a blocked horizontal step permits the V cut there but excludes longer prefixes, and that no cut follows X number k.
+19	numbered	PFM.L07	CH08.PROP003 CH04.PROP004 CH03.THM002	equivalent		Check u≥3ʳ for Aʳ and u≥1+3ʳ for a nonloop Cʳ. Keep summability separate from any claim of a finite X maximum.
+19	numbered	PFM.L08	CH08.LEM002 CH08.PROP001	matched		Sum over the V budget to recover binom(k+v,v) and check that the average runs over phases rather than reduced starts at 1.
+19	numbered	PFM.L09	CH08.PROP002	matched		Bracket the root using the positive derivative, bound the floor error and reverse the inequality when quoting k/v.
+19	numbered	PFM.L10	CH08.THM004	matched		Check the sign substitution at one A and one V, recover the v=0 geometric series and test convergence before summing over v.
+19	numbered	PFM.L16	CH08.LEM005 CH13.LEM006	matched		Compose one A and one V in both orders, verify the empty coefficient one and block X terms at k=0.
+19	numbered	PFM.L19	CH07.COR001 CH08.COR004 CH13.PROP006	matched		Verify the selected outputs from 31 and the progression from 3845+13122n, checking the deleted loop before inferring occupation.
+19	numbered	PFM.L20	CH08.LEM002 CH04.PROP001 CH08.PROP004	matched		Compute the three next colours for a mixed word and remove both tick zero and the depth-zero term from the new count.
+19	numbered	PFM.L21	CH08.PROP004 CH02.THM006	matched		Check 113 and 227 at j=1 and their continuations 75 and 151, then verify the cycle modulo 3.
+19	numbered	PFM.L22	CH08.PROP004	matched		Check strict equality at the cutoff, the first admissible tick and the order of limits in the summed multiplier law.
+19	numbered	VX.L06	CH07.LEM002	matched		Prove divisibility before taking the quotient and check that changing p by a full period leaves the rotation unchanged.
+19	numbered	VX.L07	CH08.LEM006 CH11.LEM005	equivalent		Substitute the general root, show D/Λ<1 at the first launch and sum n=b+3m with the correct colour.
+19	numbered	VX.L08	CH08.LEM006	matched		Expand two unequal runs in both orders and check the last correction has the empty suffix product one.
+19	numbered	VX.L09	CH08.LEM006 CH07.THM002	matched		Raise one wait by its period, track the surviving trits through the suffix and reject zero waits that would join identical neighbours.
+19	numbered	VX.T01	CH08.LEM006 CH11.LEM005	matched		Check the rising factorial at total degree, trace why the degrees are suffix sums and recover the one-run kernel.
+19	numbered	VX.L10	CH08.THM010	matched		Apply the operator to one occupied residue and verify that its column sum is ρ/(1−ρ).
+19	numbered	VX.T02	CH08.LEM006 CH08.THM010 CH24.LEM007	partial		Check W₂=W₁+ℛB₁+B₂, recover the scalar sum from column totals and prove the cutoff conversion before applying any finite-depth estimate.
+19	numbered	VX.L11	CH24.LEM007 CH24.THM008 CH08.LEM006	partial		Include each finite word and its trailing wait in both exhaustions, use the initial mass as a positive denominator and audit the omitted-family bounds separately.
+19	discussion	ARC.S09.04	CH07.LEM001 CH07.THM001 CH12.LEM003	matched		Check orientation of the Jacobian on one letter and verify disjointness and coverage up to null sets before summing the strips.
+19	discussion	ARC.S10.05	CH08.THM001 CH11.LEM001 CH11.LEM002	corrected		Compare the Pascal and Muhammad sections with exact and rounded height separately. Check that equal heights force equal k and equal 2v + c before claiming an exchange.
+19	supplement	ISO.U02	CH07.THM007 CH04.THM003	corrected		Recompute the three stationary equations and the prime-power period. Check that the old values do not enter a later bound.
+19	supplement	VX.U01	CH08.LEM003 CH08.THM010	matched		Check the sign of the logarithmic correction and its negative power in the mass formula.
+19	supplement	VX.U03	CH08.LEM006 CH08.THM010	partial		Prove disjointness and write the union at orders zero, one and two. Compare with the cumulative individual-letter budget in Chapter 24.
+20	pass	III · Chapter 9		verify		Check generating functions, roots, oscillation, finite certificates and rate hypotheses. Reconcile all four forward uses from Chapter 8.
+20	numbered	DIA.L18	CH09.LEM004 CH06.COR001	equivalent		Separate address and endpoint counts and verify backwards decoding under the common-length or unique-address hypothesis.
+20	numbered	DIA.L19	CH09.THM006 CH09.LEM004	equivalent		Check the nine lifts over the residual class modulo D/3 and the prefix cost 2T+2−log₂3 before iteration.
+20	numbered	DIA.L20	CH09.THM009 CH09.LEM007	equivalent		Multiply the absolute cell error by 3ʳ for relative discrepancy and retain the terminal ray and root convention.
+20	numbered	GEN.P27	CH09.LEM007 CH09.THM009	matched		Check the two floors in the binomial ratio, the root debit log₂3 < 2 and the zero-exchange ray. Use convexity for unions and address counts when a root can cycle.
+20	numbered	ISO.R25	CH09.LEM007 CH09.THM009	matched		Check m≥0 after the initial V debit, bound the two lattice floors within k and include the k=0 rail in the convex combination
+20	numbered	PFM.L03	CH09.LEM001	matched		Count allocations of at most m packets, prove final-clock bijectivity and test the single-letter case at r=0.
+20	numbered	PFM.L04	CH09.THM001	matched		Verify initial counts 2, 2, 6, the 222 births at r=1 and v=19, and the zero and one phase continuations.
+20	numbered	PFM.L05	CH09.LEM005 CH08.THM002	matched		Start phase zero at q, return zero capacity below the first representative, and account separately for any trailing V letters.
+20	numbered	PFM.L11	CH09.PROP004 CH07.COR001	matched		Compute the order of 2 modulo 3ʳ, exclude 3∣m and remove the next-depth class if counting exact depth.
+20	numbered	PFM.L12	CH09.PROP004 CH02.LEM005	equivalent		Invert the map for a unit output, exclude the deleted root loop and distinguish local descent from the cost of the preceding climb.
+20	numbered	PFM.L13	CH09.LEM005 CH03.THM002	matched		Check both inverse branches by substitution and stop at 1. Termination here uses the reached-state hypothesis.
+20	numbered	PFM.L14	CH09.PROP004 CH03.PROP002	matched		Verify the valuation at j=n−1, then replay VAV²A³VC to 81 and check the depth four at 769.
+20	numbered	PFM.L15	CH09.PROP004 CH09.THM018	matched		Recompute each column, inspect the alternatives 31 and 63 from 121, and add the prefix of eight X and five V to recover the full cost.
+20	discussion	ARC.S03.16	CH09.THM002 CH23.COR008	historical		Keep the historical order separate from the approved chapter order. Check that growth refers to a specified waiting construction.
+20	supplement	PFM.U03	CH08.THM001 CH09.THM001 CH09.THM007	partial		Derive the means two and one from complete periods. Check the reservation before invoking any universal bound.
+20	supplement	PFM.U04	CH09.THM007	historical		Give a fuel bound and a retained-precision argument before equating any executable recursion to a theorem.
+21	pass	IV · Chapters 10–11		verify		Recheck normalization, conserved quantities, entropy and the observations held fixed during each transformation.
+21	numbered	DIA.L28	CH11.THM002 CH08.LEM003	equivalent		Check the timing t=0 at 1 before pruning and cancel the common reference mass only at fixed height.
+21	discussion	ARC.S10.02	CH10.THM001 CH10.PROP001	matched		Count residues in Q consecutive integers. Test a law with dependent marginals and verify the equality condition before normalizing.
+21	discussion	ARC.S10.03	CH10.LEM001 CH10.THM002 CH10.COR001	matched		Recompute all eight capacity labels. Track the same hundred consecutive integers at Q = 30 and 210 and compare absolute and normalized changes.
+21	discussion	ARC.S10.04	CH10.THM003 CH10.THM004 CH10.PROP003	equivalent		Check zero-mass blocks, preservation of π and the equality condition ρK = ρ. Separate a coordinate permutation from actual averaging.
+21	discussion	ARC.S10.06	CH11.LEM001 CH11.THM001 CH09.THM001	equivalent		Hold support fixed during differentiation, justify convergence and compare the weight (3y + 1)^(−9/8) with counting. Check distinctness before using the birth bound.
+21	discussion	ARC.S10.07	CH10.LEM005 CH10.COR001 CH11.LEM001	partial		Specify the population and observation at each level. Verify nesting for the core and distinguish absolute from normalized entropy.
+21	supplement	VX.U04	CH11.LEM005 CH04.EX002	partial		Recover each least launch, the leading trit after division, the three kernel offsets and the initial V ray. Check C at the first positive tick of its legal period.
+21	supplement	VX.U05	CH08.LEM006 CH11.LEM005	partial		Justify the infinite regrouping by positivity and unique decoding. Check consecutive equal directions separated by a positive wait.
+21	supplement	VX.U07	CH11.COR005	equivalent		Check the first omitted degree and the product of geometric denominators before bounding by a geometric tail.
+21	supplement	VX.U08	CH11.COR005 CH08.LEM006	partial		Recover both cutoffs, the ceiling and the first tail term, including positive final tails. Do not claim uniformity as the number of runs increases.
+21	supplement	VX.U09	CH11.COR005	historical		Check the bound from the two geometric tails and retain separate arithmetic uncertainty. Preserve the original precision settings.
+22	pass	IV · Chapter 12		verify		Derive the path sums and extremal comparisons. Separate identities, inequalities and physical interpretations.
+22	discussion	ARC.S08.02	CH12.LEM001 CH12.THM001 CH12.PROP001	matched		Extract the coefficient for a fixed active set, then sum over sets. Test the empty product and zero displacement at odd length.
+22	discussion	ARC.S08.03	CH12.LEM002 CH12.THM002	equivalent		Check u = ±1, the convention 0 log 0 = 0 and the two nearest attainable centres when m is odd.
+22	discussion	ARC.S08.08	CH12.THM006 CH14.THM003 CH06.THM008 CH18.COR003	equivalent		Recheck which estimates inherit the CCT rate and which are finite identities. Distinguish a vanishing normalized charge from an identically zero sum.
+22	discussion	ARC.S09.05	CH12.LEM004 CH12.THM004 CH12.COR004	matched		Check the sign in the exponential, the zero correction around a loop, and finite positive total weight before normalizing a bridge.
+22	discussion	ARC.S09.06	CH12.PROP001 CH05.COR002 CH14.THM001	matched		Recover the normalizing denominator at t = 0 and account for neutral divisors before computing the two half-circle proportions.
+23	pass	V · Chapters 13–14		verify		Identify the symmetry, invariant and boundary data. Check orientations, flux signs and the finite Gauss–Green identities.
+23	numbered	DIA.L08	CH13.COR004	matched		Check the wrap from the last row to the first and distinguish a row shift from an adjacent-tick comparison.
+23	numbered	DIA.L34	CH14.PROP007 CH14.COR007	equivalent		Pass from finite sums by absolute convergence. Take the square root of the energy factor to recover √(3/7) at s=1 and 7/√73 at s=3/2.
+23	numbered	DIA.L35	CH13.LEM007	matched		Test the empty prefix at k=1 and avoid division by the mean when all counts vanish.
+23	numbered	DIA.L37	CH14.LEM008	matched		Test n=3 and both endpoints of the u interval. Keep the count independent of reach.
+23	numbered	DIA.L38	CH13.PROP007 CH13.COR007	equivalent		Check A+C+V=N in all four residues and set empty-window counts and normalized densities to zero.
+23	numbered	ISO.R22	CH13.PROP005 CH15.THM003	corrected		Count 3^(k−j) input cells per target for each suffix and test loose bounds, zero weights and deduplicated overlaps separately
+23	numbered	PFM.L17	CH13.LEM006 CH08.LEM005	matched		Test the sign on C, include q=1 and hold any pruning independent of the varying launch phase.
+23	discussion	ARC.S08.04	CH14.THM002 CH18.THM001	matched		Count each repeated angle once per cell. For spin exclude the half-turn at 2 or state a separate convention.
+23	discussion	ARC.S08.05	CH14.LEM002 CH14.THM002 CH14.PROP002 CH18.THM001	matched		Verify the half-open arc endpoints and divide by total cells only once. For a selection of positive spins recompute the run counts instead of using the full rectangle.
+23	discussion	ARC.S08.06	CH14.LEM001 CH14.THM001 CH14.PROP001	matched		Check the wrap at residue q−1, the sign of the reverse edge, and the counterclockwise convention on a single cell and an interior hole.
+23	discussion	ARC.S09.00	CH13.LEM001 CH13.THM001 CH17.THM002	equivalent		Specify the carrier, test and legal population before attributing a conserved quantity to a symmetry.
+23	discussion	ARC.S09.01	CH13.LEM001 CH13.THM001 CH13.THM006 CH04.THM004 CH08.THM001	matched		Check that each comparison preserves the same labels and weights. A compensated exchange can change physical mass while retaining multiplier height.
+23	discussion	ARC.S09.03	CH13.LEM002 CH13.THM002 CH13.PROP002	matched		Verify the empty-sector constant and the norm under uniform measure. Test a law with uniform marginals and a nonzero interaction sector.
+23	discussion	ARC.S09.08	CH13.THM001	historical		Keep the earlier proposed name as provenance only. Use Primorial Theory, μ-arithmetic and arithmodynamics throughout the edition.
+24	pass	V · Chapter 15		verify		Check the Hurwitz exponent, normalization, tail and root terms. Reproduce the colour bound and connect it to the physical mirror calculation.
+24	numbered	DIA.L25	CH08.LEM003 CH15.PROP009 CH24.LEM008	partial		Enumerate Z modulo 18 as 16,10,4 in A,B,C order and bound the product on d launches with Z ≥ Z₀ > 1.
+24	numbered	DIA.L31	CH15.PROP009	matched		Check both seeds 17 and 35 on the cut from 13. Recompute the fraction at s=9/8 before using a numerical colour bound.
+24	numbered	DIA.L32	CH15.LEM007 CH03.THM002	partial		Show every nonroot endpoint fixes its reduced X depth, sum residual masses over d, then add the single repeated atom only once at each d.
+24	numbered	DIA.L36	CH15.LEM006 CH06.THM001	partial		Start with the least nonnegative first timing, compare each successor to any feasible vector and retain the terminal budget. Keep minima local to their classes.
+24	numbered	GEN.P24	CH15.PROP001	matched		Check share √f/(1+√f) for f < 1 and handle f = 1 separately. Distinguish sharpness over capacities from attainment in a given discrete partition.
+24	numbered	GEN.P32	CH15.THM005 CH07.THM005	matched		Check K = 0 and keep m fixed. Contrast these unweighted endpoints with prepared Jacobian transport and with the monotonicity of absolute balanced mass.
+24	numbered	ISO.R27	CH15.PROP001	matched		Optimize the two-level occupancy case and check f=0 and f=1 with positive retained mass
+24	numbered	PFM.L26	CH15.LEM007 CH15.COR007	partial		Repeat the interval calculation at scale 10²⁴ with 64 iterations of each cyclic sum and keep the uniform mean separate from the measured phase sum.
+24	supplement	ISO.U03	CH07.COR001 CH15.THM001 CH21.COR008	partial		Trace the phase hypothesis and weights through each transfer. Keep the all-prime taboo obstruction beside the marginal theorem.
+24	supplement	PFM.U01	CH03.THM002 CH15.COR008	matched		Recalculate the three class progressions in the physical coordinate and check the normalization before comparing percentages.
+24	supplement	PFM.U05	CH03.PROP003 CH15.LEM007 CH15.THM007	historical		Replay the input and output together. Recover rounding direction and the actual block length. Do not iterate the ratio without renewed hypotheses.
+24	supplement	VX.U02	CH15.COR008 CH24.LEM007	matched		Rebuild the zeta shifts and verify the full law at 9/8. Keep the reference distinct from uniform thirds.
+25	pass	VI · Chapter 16		verify		Check each volume, its counting law, image measure, conditioning and support. Validate degenerate dimensions.
+25	numbered	ISO.R39	CH16.THM005 CH23.LEM004 CH23.THM004	partial		Use translation invariance for the pushforward and split by the sign of μ(S)−α, taking complements within S for negative discrepancy
+26	pass	VI · Chapter 17		verify		Recount boundary terms and corners at several scales. Check which estimates are uniform as resolution grows.
+26	assignment	CH17 ISO.R12	CH06.THM003	relocated	NONE	The independent alphabet proof supplies mixed cancellation. Check that signed averaging survives the boundary restriction used in Chapter 17.
+26	assignment	CH17 DIA.L30	CH15.COR001	scope	NONE	A bound on deleted packet mass is an event inequality. The energy of a boundary tensor alone does not give the colour cap.
+26	assignment	CH17 DIA.L41	CH06.THM004	relocated	NONE	Compare the common submass against the exact cube profile before charging the uncovered part to the boundary.
+27	pass	VI · Chapters 18–19		verify		Verify CCT integration and the cooperation of symmetries. Check intersections and conditional information before adding costs.
+27	discussion	ARC.S08.00	CH12.THM006 CH14.THM002 CH18.PROP008	partial		For a proposed family compute the minimum required row constant. Only unbounded growth contradicts a uniform estimate with unspecified constant.
+27	assignment	CH18 GEN.P04	CH16.LEM002	relocated	NONE	Remove frozen coordinates and determine the effective image of the projection before integrating the discrepancy.
+27	assignment	CH19 GEN.P30	CH08.THM001	relocated	NONE	Use the chronological transfer and terminal condition to count legal placements before combining symmetries.
+27	assignment	CH19 ISO.R34	CH07.LEM002	relocated	NONE	Each prime must see a unit step after the denominator is removed. Check this before multiplying independent periods.
+27	assignment	CH19 ISO.R43	CH21.COR008	scope	NONE	The cooperation bound applies to the reported observation. Uniformity over a moving family needs its own length estimates.
+27	assignment	CH19 PFM.L18	CH13.THM006	inspect	NONE	Verify the local VAVA tiling including the unmatched edge. Preserving all gaps under exchange does not alone give a complete tiling.
+27	assignment	CH19 DIA.L39	CH06.THM005	relocated	NONE	Balance is over free choices in an orientation face. Keep the actual weighted endpoint law separate.
+28	pass	VII · Chapters 20–21		verify		Check window lengths, support bounds and uniformity for short intervals and progressions. Index the analytic inputs.
+28	numbered	GEN.P07	CH21.LEM005 CH22.LEM001 CH01.PROP001	equivalent		Omit inactive primes and the empty term's zero error. Check ρ = 0 separately and require a fixed menu for the stated relative O(1/H) estimate.
+28	numbered	GEN.P10	CH20.LEM006 CH22.THM005	matched		Check the floor and the excluded multiple p² at u = 2. Keep the cutoff p fixed across each interval when comparing with a moving square-root cutoff.
+28	numbered	ISO.R42	CH20.LEM006 CH22.COR003	matched		Exclude u=1, remove the lower endpoint contribution and check the square p² is sieved out at the inclusive upper endpoint
+28	assignment	CH20 GEN.P03	CH01.LEM001	relocated	NONE	Retain the complete address modulus of the projected prime set before comparing the Legendre window with a full period.
+28	assignment	CH20 GEN.P08	CH22.THM001	scope	NONE	Count taboo overlaps under translation before specializing to a window. A translated variance cannot decide the fixed start.
+28	assignment	CH21 GEN.P03	CH02.THM001	relocated	NONE	Use the product of active prime axes and its successor cycle to interpret supports varying with window length.
+28	assignment	CH21 GEN.P13	CH07.LEM002	relocated	NONE	Check that each short-window stride actually runs through the claimed clock. A shared factor shortens its orbit.
+28	assignment	CH21 GEN.P28	CH04.THM003	relocated	NONE	The slice period depends on the order of the carrier modulo the numerical constraint, including the corrected order at 109.
+28	assignment	CH21 ISO.R19	CH07.THM005	scope	NONE	An optimal boundary error for a complete cycle applies to prepared packets. Check the input weights before treating a short integer sample that way.
+28	assignment	CH21 ISO.R29	CH16.LEM007	relocated	NONE	Fix the input precision that determines the observed legal image. A prescribed direction can retain only part of the ternary clock.
+29	pass	VII · Chapter 22		verify		Recheck taboo collisions, variance, the Dickman limit and sieve tolerances used by Chapters 25 and 26.
+29	numbered	GEN.P08	CH22.LEM001 CH22.THM001	matched		Verify C(0) = ρ, H = 1 and the factor two. Chebyshev bounds a fraction of translates and cannot certify a specified start.
+29	numbered	GEN.P09	CH22.COR001	matched		Recount all 30030 circular starts for H = 156, 169, 390 and 1000. Check the first two moments against the overlap formula and the start convention against GEN-B033.
+29	numbered	ISO.R40	CH22.LEM001 CH22.THM001	matched		Check lag zero, an empty or full taboo set and H larger than one period against direct circular counts
+29	numbered	ISO.R41	CH22.COR001 CH22.PROP001	matched		Sum histogram frequencies and the first two moments, confirm the first sampled integer is 14 and repeat the three additional lengths
+29	supplement	GEN.U02	CH22.THM005 CH08.THM009	partial		Read the polynomial-window counterexample together with the fixed-depth binary obstruction. State the two limiting orders.
+29	supplement	GEN.U03	CH22.COR001 CH07.THM004	historical		Recompute the four lengths at 13 from the complete period. Separate the finite parent tests from the descent argument.
+29	supplement	ISO.U05	CH08.COR001 CH22.COR001	historical		Reproduce the counts from the specified inputs. Keep the corrected symbolic costs separate from the executed decimals.
+30	pass	VIII · Chapter 23 A–H		verify		Trace every hypothesis of the master theorem back to a proved estimate. Test what happens outside its resolution range.
+30	numbered	GEN.P05	CH23.LEM001 CH23.LEM004	equivalent		Check μ(S) ≥ α−ε and divide the signed test integral by α. Reduce to the partition S∩E, S∖E and the complement of S. Exclude null slices.
+31	pass	VIII · Chapter 23 I–P		verify		Check exchangeability and the de Finetti reading, coding costs, divisor overlap, Mersenne covariance, overshoot and all normalizations.
+32	pass	VIII · Chapter 24		verify		Reproduce the exact limits and counterexamples. Review the two conjectures and four conditional applications with their precise logical direction.
+32	numbered	PFM.L24	CH24.LEM007 CH24.THM007	partial		Prove inclusion of the missing final V tails and the next X step by level k+2, then extract separated successes and recheck both thresholds.
+32	numbered	PFM.L25	CH24.LEM007 CH24.THM007 CH24.COR007	partial		Replay the subseries bounds and distinguish its first gap 667 from the permanent-set cutoff 2049 before bounding the affine correction.
+32	supplement	PFM.U02	CH24.LEM007	historical		Retain the cutoff next to each number. Exclude the late plateau as evidence for limiting reach or decay.
+32	supplement	VX.U06	CH08.THM010 CH24.LEM007	partial		Reconstruct the exact denominator from the unequal tail ranges. Avoid reusing the individual-letter formula unchanged.
+32	assignment	CH24 ISO.R13	CH03.LEM003	inspect	NONE	Verify both pure-word witness cylinders and the seed asymmetry. The Mersenne ancestor identity alone recovers only one side.
+32	assignment	CH24 PFM.L14	CH09.PROP004	relocated	NONE	The path to 81 and the power-of-three launcher belong to the explicit descent calculation. Check their costs before citing the example.
+32	assignment	CH24 PFM.L15	CH09.PROP004	relocated	NONE	The staircase from 769 through 121 uses eight V steps in the entire address. Separate the certificate of minimality from the route itself.
+32	assignment	CH24 DIA.L21	CH03.LEM003	inspect	NONE	Check the global headroom for every earlier state as well as the terminal powers. A bound on the final run is weaker.
+32	assignment	CH24 DIA.L22	CH03.PROP005	relocated	NONE	The return to 31 requires a size-eligible segment of consecutive launches. The general threshold has been recovered in Chapter 3.
+32	assignment	CH24 DIA.L23	CH03.THM006	relocated	NONE	Chapter 24 prices missing seeds on disjoint rays. Their pairing follows from Chapter 3, with the budget-zero split confined to the root.
+32	assignment	CH24 DIA.L24	CH07.PROP006	scope	NONE	The cylinder count is an ambient census over all odds. It gives no occupation rate for the numerical component of 1.
+32	assignment	CH24 DIA.L26	CH08.THM004	scope	NONE	Reference weights compound on labelled refinements. Conversion to actual physical mass requires the affine corrections.
+32	assignment	CH24 DIA.L27	CH11.PROP003	inspect	NONE	Compare the all-wait normalization with the starting-trit law under mass selection. State the averaging measure in the martingale identity.
+32	assignment	CH24 DIA.L28	CH08.LEM003	relocated	NONE	Use the explicit affine loss to compare physical weights. Equal multiplier height need not give equal weights.
+32	assignment	CH24 DIA.L29	CH06.COR004	relocated	NONE	Charge overlaps by incidence when summing signed errors. A seed partition avoids that loss only after disjointness is proved.
+32	assignment	CH24 DIA.L30	CH08.THM010	scope	NONE	The historical 35 percent sufficient estimate uses exponent 3/2. At 9/8 the limiting coefficient for that cap exceeds one.
+32	assignment	CH24 DIA.L32	CH15.LEM007	inspect	NONE	Supply the disjoint nonroot diagonal sum and its limit. The recurring C atom belongs to the labelled model, never to fresh births.
+32	assignment	CH24 DIA.L34	CH14.PROP007	relocated	NONE	The six phases describe signed Fourier modes. Relate the damped mode to the actual ray law before taking a limit.
+32	assignment	CH24 DIA.L35	CH17.COR003	relocated	NONE	A full permutation shell has cancelling interior terms. Check the start and exit convention on any incomplete shell.
+32	assignment	CH24 DIA.L36	CH15.LEM006	inspect	NONE	Recover the coordinatewise greedy choice for every wait and compare its numerical endpoint. Residue dominance alone is insufficient.
+32	assignment	CH24 DIA.L37	CH14.LEM008	scope	NONE	Ambient entrance and exit counts balance. The reached set can select different numbers from the two sides.
+32	assignment	CH24 DIA.L38	CH14.THM008	relocated	NONE	The finite-window current has explicit entering and leaving terms. Verify the transition to the unbounded mass test before discarding them.
+32	assignment	CH24 DIA.L40	CH06.THM001	relocated	NONE	The equal-cost exchange directions give an additive box. Check injectivity before translating its labelled size to endpoint density.
+32	assignment	CH24 DIA.L42	CH06.THM003	relocated	NONE	Bound the complex Fourier coefficient first and recover colour errors by inversion. Check the normalization in this direction.
+32	assignment	CH24 DIA.L43	CH06.LEM004	scope	NONE	Logarithmic distortion controls within-packet weights. A tolerance for one cube does not enforce a cap for the whole missing population.
+32	assignment	CH24 DIA.L44	CH06.COR001	relocated	NONE	Both switch levels must fit the same V budget. Keep the conditioning on a fixed outer pattern when counting inner exchanges.
+32	assignment	CH24 DIA.L45	CH06.THM007	scope	NONE	The growing-precision estimate applies on a constructed family with extra headroom. It cannot certify occupation of every numerical endpoint.
+32	assignment	CH24 VX.L02	CH04.THM009	relocated	NONE	Check uninterrupted A or C depth on a V ray with the exceptional initial C suppressed at 1.
+32	assignment	CH24 VX.L03	CH04.EX002	inspect	NONE	Extend the small comb demonstration to all complete periods and verify the exact multiplicity for each pure depth.
+32	assignment	CH24 VX.L05	CH07.LEM002	relocated	NONE	A daughter column runs through every trit class under its own legal index. Its orientation depends on the chosen word.
+32	assignment	CH24 VX.L06	CH04.PROP001	scope	NONE	Root rotation permutes the modular clock. Actual weights and the first admissible tick can still depend on the root.
+32	assignment	CH24 VX.L07	CH11.LEM005	inspect	NONE	Specialize the physical mixture to one pure run. Recover the first V index, three colour classes and the missing terminal tail.
+32	assignment	CH24 VX.L08	CH07.LEM001	relocated	NONE	Keep the signed affine offset under composition. The height multiplier by itself cannot be used to compute a renewal mass.
+32	assignment	CH24 VX.L09	CH08.LEM006	relocated	NONE	Retain enough trits for the last colour after all intervening divisions, with positive separators for adjacent equal directions.
+32	assignment	CH24 VX.C01	CH07.COR002	inspect	NONE	Match the requested pure word and starting phase to a least tick. Check whether the worst simultaneous steering target suffices.
+32	assignment	CH24 VX.T01	CH08.LEM006	inspect	NONE	Reconcile the cell kernel with a sum over all lengths at fixed run count before identifying a cumulative physical law.
+33	pass	IX · Chapters 25–27		verify		Independently rederive the most delicate new bounds and examples. Trace the sign of Robin’s gap and the logical limits back to the original equations.
+34	pass	All books		verify		Reconcile every source disposition, theorem, figure, excerpt and computation. Standardize notation, glossary, front matter and the index of open questions.
+34	discussion	ARC.S01.00	NONE	historical		Retain the archive note and attribution. Check the numerical claims against the individual compendia.
+34	discussion	ARC.S06.01	NONE	historical		Use the approved briefs for sequencing and check each of the four phase descriptions separately.
+34	supplement	ARC.U01	NONE	historical		Check the 24 brief links against the edition order. Preserve the ninth book separately.
+34	supplement	ARC.U02	NONE	historical		Keep working notes outside the book. Check the five required elements on every result.
+34	supplement	ARC.U03	NONE	historical		Compare all byte sizes and hashes before release. Distinguish handoff diagrams from original observations.
+34	supplement	ISO.U04	NONE	historical		Match each publication excerpt to its own checked unit, imports and axiom report.
+34	supplement	PFM.U06	NONE	historical		Preserve each pair of byte locators. Count one mathematical statement per pair and compare each text independently.
+34	supplement	DIA.U02	NONE	historical		Check all imported declarations against the formal units before reusing them.
+34	supplement	DIA.U06	NONE	historical		Keep prior designations attached to the supplied proof. Do not create additional independent sources from them.

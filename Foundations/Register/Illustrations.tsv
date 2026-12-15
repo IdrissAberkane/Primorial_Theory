@@ -1,0 +1,209 @@
+id	form	reading
+ARC-001	schematic	For each of 2ᵈ outer A/C choices, keep a separate cube of 2ᵐ compensated V timings.
+ARC-002	example	Multiply the three independent residue counts 2, 3 and 5 to get 30 CRT cells.
+ARC-003	example	Pair the divisors of 30 across the cube as 1·30, 2·15, 3·10 and 5·6.
+ARC-004	example	Read the order-five multiplicities 1, 5, 10, 10, 5, 1 before assigning signs to the mixed difference.
+ARC-005	proof	Translating the interval one step cancels every interior term and leaves two endpoints with opposite signs.
+ARC-006	data	At p = 13, 101, 1009 and 10007 the percentage bound is 25/(p−1) for a window of p(p−1) terms.
+ARC-007	schematic	Small average Fourier energy can coexist with exceptional modes. The peaks are illustrative.
+ARC-008	proof	Weight legal suffixes of unequal mass 1/D by D/bᵉ when combining their residuals.
+ARC-009	example	The centred residues of 13 modulo 3, 5, 7 and 11 are 1, −2, −1 and 2.
+ARC-010	schematic	The character energy at length M splits, possibly unequally, among r descendants at length rM, illustrated with five.
+ARC-011	example	Multiplying the divisor square 1, 2, 3, 6 by 36 gives the copy 36, 72, 108, 216.
+ARC-012	schematic	Keep the blocked B class distinct from the legal A and C classes as orientation permutes the labels.
+ARC-013	schematic	Decode the history from its ternary input constraint and binary output address.
+ARC-014	schematic	Trace how orientation and hereditary embeddings enter the Pascal–Muhammad and Baker estimates for distance from Haar.
+ARC-015	schematic	The historical six-part scheme gives Gödel coding its own place among the proposed mechanisms.
+ARC-016	schematic	Splitting a cell into r daughters adds an axis for a new prime or refines an existing prime coordinate.
+ARC-017	example	At 209 the added residues 0/11 and 1/13 lower the displayed mean from about 0.706 to 0.483.
+ARC-018	schematic	Equal angular sectors illustrate the proposed relative CCT law. Uniformity needs separate justification.
+ARC-019	data	Compare rows for 1000 through 1006 across primes 2 through 29 with the boundary changes down each column.
+ARC-020	schematic	The plotted confinement of spin paths assumes the proposed CCT bound. The curves are illustrative.
+ARC-021	example	Six binary spins give multiplicities 1, 6, 15, 20, 15, 6, 1 with 20 paths of zero net spin.
+ARC-022	schematic	Apply the moving square-root cutoff row by row before taking differences along a prime column.
+ARC-023	proof	Opposite orientations cancel each interior edge, leaving boundary circulation to sum local vorticity.
+ARC-024	schematic	Track the size of the divisor cube in each conditional CCT rate.
+ARC-025	schematic	For each proposed symmetry, identify the preserved quantity and record the defect when transport breaks it.
+ARC-026	example	Group the modes modulo 30 into eight prime supports, including the empty support for Haar.
+ARC-027	proof	Both paths gain the same endpoint correction, preserving their action difference.
+ARC-028	schematic	Distinguish exact invariance from what survives a hereditary embedding and what incurs a transport defect.
+ARC-029	schematic	Compare the successor chain from 1 to 7 with the branching choices of several unary operations.
+ARC-030	data	The rounded natural logarithm of the primorial rises from 0.69 at 2 to 16.09 at 19.
+ARC-031	schematic	Pascal fixes k and Muhammad fixes v. The equal-height line is drawn for fixed c in real coordinates. Exact integer counts then fix both k and v.
+ARC-032	schematic	Place the proposed μ-arithmetic and arithmodynamics programmes under Primorial Theory.
+ARC-033	example	Compare alternating S and G operations with the V orbit 5, 21, 85, 341, 1365.
+ARC-034	schematic	Keep the represented integer fixed across Peano, SG, ACV, mixed and CRT descriptions.
+ARC-035	schematic	Specify the generating system before comparing entropy changes for a Diophantine potential.
+ARC-036	schematic	Retain the proposed cooperation theorem as a historical goal with unproved links.
+ARC-037	schematic	The central spin peak depicts a proposed entropy profile, with no measured frequencies.
+ARC-038	example	At p = 101 the natural logs of p, the 10100-term window and the primorial are about 4.6, 9.2 and 88.3.
+ARC-039	workflow	The Chat and Work selector records the original collaboration procedure.
+GEN-001	example	Thirteen consecutive positions from zero cover two periods modulo 5 and give residues 0, 1 and 2 one extra hit each.
+GEN-002	schematic	For fixed projection order d, compare H to pᵈ as a sufficient scale for small marginal errors.
+GEN-003	schematic	Combine levels of the binary, ternary and further radix trees by the CRT.
+GEN-004	example	In the 6 by 6 grid of 2i + 3j modulo 6 each target appears six times.
+GEN-005	proof	Conditioning on a slice of positive mass α can enlarge error ε to ε/α.
+GEN-006	proof	Pass from finite character tests to continuous functions by approximating them on cylinders.
+GEN-007	schematic	Separate the expected Hρ survivors of local taboos from the incomplete-period correction.
+GEN-008	proof	For the second moment, group pairs by their displacement and count overlapping forbidden residues locally.
+GEN-009	data	Across 30030 starts of length 156 the counts 26 to 33 occur 28, 420, 3032, 7744, 9208, 6704, 2546 and 348 times.
+GEN-010	schematic	For zero taboos and H = pᵘ in 1 < u ≤ 2, compare survivor density with the limiting ratio exp(γ)/u.
+GEN-011	proof	A legal input fraction 1/D contributes output weight 1/bᵉ after normalization.
+GEN-012	proof	Use B ≡ 1 modulo each odd q and modulo 4 at 2 to preserve clock distances.
+GEN-013	proof	In DQ consecutive ticks, selecting one class modulo D leaves Q equally spaced legal ticks.
+GEN-014	example	Trace the 16 binary output classes through denominator 3 or 5 branches and decreasing parents to 1.
+GEN-015	proof	Combine prepared Haar input with the Jacobian on each cell of a complete suffix partition.
+GEN-016	schematic	Separate finite words rooted at 1 from the limiting address space over the 3-adic and 2-adic integers.
+GEN-017	schematic	Prefixing by an address already reached at x embeds a copy of the continuation tree.
+GEN-018	proof	A legal word using k of r ternary digits leaves r−k free digits.
+GEN-019	schematic	Choose a suffix for the desired binary address, then adjust the wait to hit the ternary target.
+GEN-020	schematic	After reserving k of K prepared trits, each extra trit divides the displayed error bound by three.
+GEN-021	schematic	In inverse Haar transport, A and C contract 3-adic distances while V preserves them.
+GEN-022	proof	Once a common word contains enough X steps, the two trajectories agree permanently at the chosen precision.
+GEN-023	proof	If all fine weights lie between L and U with L positive, compare transported cell weights by U/L.
+GEN-024	schematic	Relate the filled fraction f of a nested capacity to the permanent bound on total variation.
+GEN-025	proof	Bound the displaced k-dimensional wait region between Pascal regions with a shift of at most 2k.
+GEN-026	example	Group sites on each illustrative rail into complete triples and count the end remainder separately.
+GEN-027	schematic	Compare the displaced boundary rails with the full volume to choose a polynomial height for the desired error.
+GEN-028	schematic	Track which period factors of 3 remain after X steps before claiming Haar balance on occupied slices.
+GEN-029	proof	Reindex the horizontal packet by its spacing while keeping the vertical clock fixed.
+GEN-030	schematic	For a known prefix, charge mandatory waits before comparing the two expansion cutoffs.
+GEN-031	proof	A zero-sum mixed difference cancels the constant interior, leaving boundary terms and weight variation.
+GEN-032	schematic	Long V tails can sweep ternary phases while concentrating binary mass, so check binary regeneration separately.
+ISO-001	proof	From 3ʳ phases, fixing k legal trits selects 3ʳ⁻ᵏ phases for k ≤ r.
+ISO-002	example	The 125 prefixes over 27 abstract phases give six at 001, reduced to two by the root-1 convention.
+ISO-003	example	The successive cycles modulo 27, 9 and 3 supply 18·6·2 = 216 templates.
+ISO-004	data	In the 27-phase depth-three table with 001 unpruned, row 222 reads 2, 4, 6, 8, 10, 14, 26, 47 at ceilings −1, 0, 1, 2, 3, 4, 6, 8.
+ISO-005	example	For 0222, 1222 and 2222 the AAAC, AAAVC and AAAA heights are about −1.340, 0.660 and −2.340 bits.
+ISO-006	data	The depth-three zero-wait phases are 001, 002, 101, 111, 122, 202, 211 and 222.
+ISO-007	schematic	Count each schedule reaching a shared phase when adding multiplicities.
+ISO-008	schematic	Reflect the C pole at zero against the A pole at (3ᵏ−1)/2 in a full ternary period.
+ISO-009	example	CVC and VAVA have common slope 64/9 and offsets −7/9 and 11/9, giving gap two.
+ISO-010	example	Selecting one class from nine consecutive inputs gives three outputs covering all trits.
+ISO-011	schematic	At fixed e and k, apply a finite character filter to the word congruence before counting legal words.
+ISO-012	proof	In the Latin array BAC, CBA, ACB equal weights cancel each contrast, while varying weights leave a mixed difference.
+ISO-013	example	At fixed phase modulo 27, apply the height ceiling before testing the eight-V singleton certificate.
+ISO-014	schematic	V accepts every ternary input, whereas binary output classes separate A on evens, C at 1 and V at 3 modulo 4.
+ISO-015	proof	Multiply the legal input share by the branch Jacobian 3ᵏ/2ᵉ.
+ISO-016	schematic	Distinguish the finite rooted points at each depth from convergence along an infinite address.
+ISO-017	schematic	Group V runs between X moves for Pascal slicing and X runs between V moves for Muhammad slicing.
+ISO-018	proof	Reserve k trits for suffix legality and r for precision to find a wait below 3ʳ⁺ᵏ.
+ISO-019	example	With N = 22 and modulus 9, four sites receive a third hit and total variation is 20/198.
+ISO-020	data	The stationary A, B and C shares 11/21, 2/21 and 8/21 round to 52.38%, 9.52% and 38.10%.
+ISO-021	schematic	Separate six permanent sites from the three sites still being filled in the next renewal.
+ISO-022	proof	On a full 3ʳ⁺ᵏ block, equal suffix multiplicities for j ≤ k transfer fine weight bounds L and U.
+ISO-023	proof	Charge at most two sites per wait coordinate when comparing k waits and the tail with a displaced simplex.
+ISO-024	example	The illustrated rails of lengths 15, 13 and 11 leave zero, one and two sites after grouping triples.
+ISO-025	schematic	The decreasing envelope bounds future error without requiring each successive error to decrease.
+ISO-026	schematic	Distribute the prepared 3ʳ⁺ᵐ input through branch weights over 3ʳ·2ᵐ joint cells.
+ISO-027	data	At 10%, 30%, 50%, 70%, 90% and full filling the rounded bounds are 51.9%, 29.2%, 17.2%, 8.9%, 2.6% and zero.
+ISO-028	data	For surplus K−j−r from 0 to 6 the envelope drops from 25% to about 0.0343%, with zero error at complete periods.
+ISO-029	example	Each of the steps 1, 2 and 4 lists every residue modulo 9 once per period.
+ISO-030	example	Transposing the 2i + 3j grid modulo 6 preserves six hits per residue.
+ISO-031	example	Compare odd parents for binary offsets ±1, ternary offsets 0 and ±2, and quinary offsets through ±4.
+ISO-032	schematic	Combine input powers of 3, 5 and 7 before transferring their CRT cells into binary addresses.
+ISO-033	schematic	Select the common carrier power B = bᴸ from the local unit conditions independently of the root.
+ISO-034	proof	Restricting the clock to legal spacing D restores the joint distance comparison.
+ISO-035	example	Sort the 16 binary labels by their denominator 3, denominator 5 and V branches.
+ISO-036	proof	On a complete partition the factor D/bᵉ converts each legal Haar mass to its binary cell weight.
+ISO-037	example	Each of 15 consecutive residues occurs once in the 3 by 5 CRT array.
+ISO-038	schematic	Even when H is much smaller than the primorial, a local modulus q gives variation at most q/(4H).
+ISO-039	proof	Divide the joint error allowance by the positive slice mass when restricting the sample.
+ISO-040	proof	Use the number of common taboo sites at each shift to compute the survivor variance.
+ISO-041	data	The length-156 census over 30030 starts peaks at 30 survivors with 9208 starts and ranges from 26 to 33.
+ISO-042	schematic	The limiting rough-number ratio exp(γ)/u approaches exp(γ) from the right at 1 and about 0.890536 at 2.
+ISO-043	schematic	Follow the CRT projection through Baker transport and slice conditioning before applying the boundary estimate at Q.
+PFM-001	schematic	Intersect fixed-X Pascal and fixed-V Muhammad budgets to isolate the shaded finite family.
+PFM-002	schematic	Decompose at the first V by listing all legal horizontal prefixes where that V can be spent.
+PFM-003	proof	Each prefix permutes the final X phases and so contributes once to every target in a full cycle.
+PFM-004	data	For even supplementary budgets B through 20, plot four times the Bth Fibonacci number plus two on a base-ten log scale, reaching 27062.
+PFM-005	data	At X depths 38, 39 and 40, the unique positive half-coordinates under their phase ceilings are 16, 21 and 14 modulo 27.
+PFM-006	data	With eight V moves the actual top counts at depths 34 through 41 are 9, 6, 3, 2, 1, 1, 1, 0.
+PFM-007	data	V budgets 0 to 8 attain unique maximum X depths 0, 1, 5, 9, 12, 21, 31, 34 and 40.
+PFM-008	schematic	The repeated lattice from PFM-001 locates the finite joint budget before taking phase averages.
+PFM-009	data	At depth 40 the mean rises from about 0.73662 at v = 6 to 4.8407 at v = 7, crossing the plotted log baseline of 8.
+PFM-010	data	The mean growth rate changes sign near α = 0.13099, with the marked allowance α = 0.2 on the growth side.
+PFM-011	data	At s = 9/8 the integrated homothetic mass falls from about 3.2949 to 0.9670 over v = 0 to 12.
+PFM-012	example	The first 18 powers of 2 exhaust the units modulo 27 before repeating.
+PFM-013	proof	Factor 4u−1 as 3ʳm to read the two half-coordinate seeds 2ʳ⁻¹m and 2ʳm.
+PFM-014	workflow	Undo the A run first, then distinguish C from V modulo 4 and terminate at the reduced root.
+PFM-015	example	The route V, A, V², A³, V, C visits 1, 5, 3, 53, 15, 61 and 81 at the indicated stops.
+PFM-016	example	From 81 apply V to reach 325, then C four times to reach 433, 577, 769 and 1025. Use 769 for the depth-four pincer.
+PFM-017	example	Retain the descent landmarks 769, 607, 319, 111, 121, 31 and 27 for checking the staircase.
+PFM-018	data	The V step lowers the cumulative guarantee from about 2.77444 to 0.77444 bits before recovery to about 4.7188.
+PFM-019	proof	Choose one remainder update at a time, using 2b−q for A, 4b−q for C or 4b+q for V.
+PFM-020	proof	Sum the nine root-of-unity projections to isolate the unique legal input phase for each address.
+PFM-021	data	The gap-two blocks of lengths 2, 3, 4 and 11 begin at 49, 387, 4481 and 614403 respectively.
+PFM-022	schematic	Translate all eleven endpoints together with the common input to preserve their relative spacing.
+PFM-023	data	Among the first 27 nontrivial launches, successive diagonal survivor counts are 27, 18, 12 and 8.
+PFM-024	example	Of the six positions in CB, AA and BC, four continue to the second diagonal.
+PFM-025	schematic	Read the first twelve fractional multiplier phases with symbol size indicating geometrically declining abundance.
+PFM-026	example	Sort the odd slots through 31 by last action, giving A one half and C and V one quarter each.
+PFM-027	data	At 50% and 99% recovery the illustrative sufficient deviations are about 3.4185 and 0.0345 percentage points.
+PFM-028	data	The certified subseries covers approximately 70.59%, 73.60% and 80.89% of the ambient A, B and C masses.
+PFM-029	data	The upper outstanding share of the initial deficit starts at 100%, falls to about 97.0271% after one renewal and reaches 83.7729% after six.
+PFM-030	data	Compare the approximate VX stages 0, 1, 2, 4, 8, 12 and 16 with the rounded full odd reference.
+PFM-031	schematic	As in VX-001, a switch or positive wait opens another pure run and the last run has no V tail.
+PFM-032	example	The launch comb shared with VX-002 records trailing ternary ones and zeros through t = 27, excluding the C loop at zero.
+PFM-033	example	The normalized periods in VX-003 show the A pole short of the midpoint by 1/(2·3ᵏ) and the first positive C copy at 3ᵏ.
+PFM-034	data	As in VX-004, group the nine daughter indices modulo 3 to recover the nested permutation of first A² waits.
+PFM-035	data	The s = 9/8 comparison shared with VX-005 shows how heavy early launches skew VX1 and VX2 relative to all odds.
+DIA-001	example	Decoding 9, 13 and 15 modulo 8 recovers parents 7, 3 and 23, with edge colours indicating the actions.
+DIA-002	example	CA is legal in class 4 modulo 9, as the odd representative 13 maps through 17 to 11.
+DIA-003	example	The V cycle 1, 5, 3, 4, 8, 6, 7, 2, 0 modulo 9 refines into three lifts per seat modulo 27.
+DIA-004	proof	A maps 5+6j bijectively to 3+4j. The progression describes all legal inputs across roots.
+DIA-005	example	Removing B seats from a full V cycle modulo 9 and applying X leaves the row 13 22 31.
+DIA-006	proof	Pairing y with 2y+1 turns the lower residues 1, 2, 0 into 0, 2, 1, explaining the first palindrome.
+DIA-007	example	After the initial point, the first five rows have lengths 3, 6, 12, 24 and 48. Higher rows can lose reflection symmetry.
+DIA-008	example	With baseline trit zero, even A parity visits 0, 1, 2 and odd parity visits 0, 2, 1.
+DIA-009	example	In CC, CA, AA, AC order the blocks 1311, 2223 and 3132 give sibling differences covering all three residues.
+DIA-010	schematic	Every edge of the three-choice A/C cube flips A parity within a common gear block.
+DIA-011	proof	The rotations by ±120° both have real part −1/2 and their imaginary parts cancel in pairs.
+DIA-012	example	From 121 the paired values 161 and 323 stay related by doubling plus one through four A steps to 31 and 63.
+DIA-013	schematic	Only the fraction 2¹⁻ᵈ of the labelled row marked as consecutive surviving launches carries the pairing.
+DIA-014	proof	Each of four two-letter extensions of a prefix reaches all three residues once on its full refined cycle.
+DIA-015	example	A phase translation aligns the AAC and CCA seats at equal least waits even when their endpoints differ.
+DIA-016	example	From 5, putting A after 0, 3 or 6 of six V moves gives 13653, 14549 and 14563 respectively.
+DIA-017	proof	Writing a legal index as i = 1+3m offsets one consumed trit and restores the distance law in m.
+DIA-018	example	For AC from 5 at T = 16, the two independent shifts 9 and 3 give corner residues 2, 1, 0 and 2.
+DIA-019	proof	After a least wait t in 0, 1, 2, append 2−t copies of V after the prescribed X to fix the total.
+DIA-020	example	At depth three the columns contain 3, 9, 9 and 3 positions when ordered by residue.
+DIA-021	proof	Each of three least-wait classes maps its three input residues bijectively to the output trits.
+DIA-022	proof	Nine compensated arrangements supply two digits while one X consumes one, for a net gain of one digit.
+DIA-023	schematic	In the two-dimensional example volume grows quadratically and boundary length linearly. The discrepancy estimate holds at fixed depth.
+DIA-024	example	The A² and C parent tests select −1 and 1 modulo 8 respectively, each of relative odd mass one quarter.
+DIA-025	example	Track 121, 161, 107, 71, 47, 31 in log₂(y+1) to see four equal A drops ending at height five.
+DIA-026	example	At u = 13, ℓ = 3 and M = 1 the two disjoint V tails start at 7 and 15.
+DIA-027	example	At g = 3, s = 6 and E = 13, the paired compositions give 150 histories of binary mass 2⁻¹³ each.
+DIA-028	example	At the historical exponent 3/2 the ray 1, 5, 21, 85, 341 has weight ratio 1/8, so sum the tail with factor 8/7.
+DIA-029	proof	Each colour receives c², ca, ac and a² within each equally weighted prefix refinement, for total (a+c)².
+DIA-030	proof	Averaging the three lifted normalized kernels recovers the parent kernel, a statement about variation across roots.
+DIA-031	data	At root 5 and waits 0, 3, 6 the displayed physical-to-reference ratios are approximately 1.101649, 1.001467 and 1.000023.
+DIA-032	proof	Abel summation charges the weight range for a complete triple and the first weight for an incomplete packet.
+DIA-033	example	At exponent 3/2 a ray starting in A splits its weight in the ratio 64 to 8 to 1, preserving the A share on a paired family.
+DIA-034	schematic	Every unpruned pure-X diagonal repeats the atom at 1 while the remaining endpoint sets are disjoint.
+DIA-035	data	The historical homothetic V-tail factors for A, B and C are about 2.099563, 0 and 0.742307. Apply the affine correction for physical weights.
+DIA-036	schematic	A single next trit drives the three baseline colours in both orientations before V closure damps the Fourier mode.
+DIA-037	proof	Count a singleton as one bonus and a doubleton as a common bonus less the excluded trit, then subtract the mean.
+DIA-038	proof	Move one X earlier by an admissible period while preserving order to isolate its contribution to descent.
+DIA-039	data	For band lengths 4, 5, 6, 8 and 12 the ambient odd counts are 4, 8, 16, 64 and 1024. Each outer category takes the ceiling of a third.
+DIA-040	proof	Partition missing slots by unique parent, adding the two active X slices at k−1 and the V contribution at k.
+DIA-041	example	The three A/C decisions give A-subset sizes with multiplicities 1, 3, 3 and 1, alternating in parity.
+DIA-042	schematic	The historical absolute parity ratio at exponent 3/2 is about 0.477592 per decision, with sign alternating in depth.
+DIA-043	example	The schematic starts at residue 1 with three increments of +1, so colour follows subset size modulo 3.
+DIA-044	example	At root 5 with AAA and T = 45, shifts of 27, 9 and 3 generate eight legal vertices for testing endpoint additivity.
+DIA-045	data	The equal-weight maximum share bound falls from about 35.417% with five switches to 34.375% with six.
+DIA-046	proof	Factor the Laplace integrand over additive displacements and bound the normalizing denominator below by convexity.
+DIA-047	proof	The chord factor has squared modulus 1−u+u², at most one for 0 ≤ u ≤ 1.
+DIA-048	schematic	Compare the six-switch common-submass and physical Laplace bounds on the same Z ratio axis, including the marker near 1.736.
+DIA-049	data	The finite bound needs at most six switches at depths 6, 10 and 50, seven at 100 and 1000, and eight at a million. Availability is separate.
+DIA-050	schematic	Attach an independent exchange cube to each outer pattern CC, CA, AC and AA.
+DIA-051	example	For ACA from 5 with T = 18, reserve displacements 9 and 3 after the last two X positions so all four choices fit.
+DIA-052	schematic	The logarithmic plots through d = 2²⁴ compare the discrepancy bound and the extra V fraction for the constructed population.
+DIA-053	data	At depths 8, 64, 512, 4096 and 32768 the construction spends 3, 12, 39, 120 and 363 extra V moves respectively.
+DIA-HTML-03	example	Distribute 97.5% equally, then give the remaining 2.5% to blue for final shares 35%, 32.5% and 32.5%.
+VX-001	schematic	Consecutive identical letters without a wait form one run. Start a new run at a switch or positive wait and omit final V closure.
+VX-002	example	For t from 0 to 27 count trailing base-three ones for A and zeros for C, omitting the zero C pole.
+VX-003	example	For depths 1 through 4, the least A waits are 1, 4, 13 and 40 and the least positive C waits are 3, 9, 27 and 81.
+VX-004	data	After closing A¹ at root 1, the first A² waits on the nine daughter rays are 2, 6, 4, 5, 0, 7, 8, 3 and 1.
+VX-005	data	At s = 9/8 the rounded A, B and C percentages are 13.56, 24.51, 61.93 for VX1 and 18.58, 25.07, 56.35 for VX2 against 27.21, 30.45, 42.34 for all odds.

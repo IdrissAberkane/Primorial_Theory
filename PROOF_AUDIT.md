@@ -1623,3 +1623,26 @@ Codex, arithmetic and finite-computation review. The address uniqueness conventi
 | CH15.PROP009 | Complete disjoint families on the odds including seeds. Physical exponent greater than one. Finite-type deletion test subject to its cap assumptions. | Summed the three delay classes before normalization. Absolute convergence permits any union. Distinguished thirds from the weighted ambient reference and tracked the sufficient box relaxation. Both historical and working exponents use the same two A seeds. |
 
 **Downstream review.** CH07.COR001, CH09.PROP004 and CH13.THM006 now refer to CH02.LEM005 on the physical domains. CH03.PROP002, CH07.LEM002 and CH09.THM018 use the size and packet tests of CH03.PROP005. CH15.LEM007 and CH24.PROP007 use the family and seed normalizations of CH15.PROP009. The last two still use exact renewal for actual outstanding rays. CH08.THM010, CH15.COR008 and CH24.COR007 retain their own assumptions, exponents and conclusions. These eight added uses and all seven new records follow the order of the manuscript. No earlier statement or numerical bound changed.
+
+## Session 045 · 15 December 2026 · Source correspondence
+
+The [register](Foundations/SOURCE_REGISTER.md) assigns a check to every numbered result, discussion heading and supplementary passage. Each comparison states the reason for the destination or historical disposition. The [queue](Ledger/proof-queue.tsv) records the chapter where each original assignment will be reviewed. Proof status follows the [969 manuscript entries](Ledger/claims.json) unchanged. No source was promoted to a theorem during this pass.
+
+### Corrections to check in the book proofs
+
+| Source | Scope of correction | Effect on later arguments |
+|---|---|---|
+| DIA.L15 | An increment divisible by the required power of three may be divisible by the next one as well. A displacement of nine across a single A at 5 preserves the residue. | CH06.THM001 and CH06.COR001 require a nonzero phase change for cancellation. Test simultaneous ordering for every combination of switches. |
+| GEN.P31 | In the balanced period 00001111 with four unit weights then four zeros, the excess at zero is two and the total variation is one half. | CH06.LEM003 uses the actual prefix bound. Check the boundary terms in CH14.LEM006 and CH19.LEM004. Complete product cancellation still holds. |
+| ISO.R05 | The next free and prescribed costs are at most $4-\log_2 3$ and $6-\log_2 3$ respectively. The original displayed costs omit one bit. | The thresholds five and eight in CH08.COR001 survive. Recheck the worst C waits and both preceding lengths. |
+| ISO.R22 | Positive total suffix weight is necessary. Loose bounds on cell masses need not be attained. | Keep multiplicities and the bound $U/L$ in CH13.PROP005 and CH15.THM003. A deduplicated image needs a separate comparison. |
+| ARC.S03.00 and S03.10 | Marginal control permits joint total variation $1-L/P$ when $L\le P$. At integral frequency use the continuous value of the geometric quotient. | Track the observed quotient, support size and zero frequency through Chapters 1, 20 and 23. |
+| ARC.S04.01 and S04.04 | A finite step spectrum determines a value modulo the observed product. A sufficient length condition need not be necessary when the correction vanishes. | Check the modulus of reconstruction and the zero-remainder case in Chapters 1 and 4. |
+| ARC.S05.00 and S05.04 | Prefix conditions can conflict without coprimality. Additional resolution requires a clock covering every observed factor. | Enforce the actual root set and clock period in Chapters 1, 3 and 7. A legal odd launch cannot cover both parities. |
+| ARC.S10.05 | At fixed C count the constant-height line in real coordinates contains at most one integer pair of X and V counts by irrationality of $\log_2(3/2)$. | Distinguish exact multiplier height, rounded bands and permutations of a fixed schedule in Chapters 8 and 11. |
+| ARC.S11.01 | Both reduced dimensions vanish at the empty address. The one-phase cost starts with the first nonempty word. | Check the base case before counting runs and forming ratios in Chapter 3. |
+| ISO.U02 | The stationary vector in A, B, C order is $(11,2,8)/21$. The order of four modulo 109 is 18. | Check the coordinate order and the actual slice depth two in Chapters 4 and 7. |
+
+The first ten rows cover the twelve corrected or restricted numbered and discussion entries. ISO.U02 is a supplementary comparison. The [partial list](Foundations/SOURCE_REGISTER.md) separates nineteen comparisons in the original list from nine additional passages. All 31 partial or corrected source IDs from the original list were traced. ARC.S05.00 and ARC.S08.00 have no recorded downstream use. The proof queue explicitly assigns their mathematical checks to prompts 17 and 27. The trace follows declared links and does not establish mathematical dependence on the disputed clause.
+
+[Session 045](Sessions/045.md) records the numerical replays, reference counts and reader checks. The unverified VX80 observation, the V2 cube narrative and floating rounding control remain separate from the matched finite outputs.
