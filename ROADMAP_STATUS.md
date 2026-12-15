@@ -8,6 +8,10 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Book V · Chapter 15 and combined reading copy
+
+[Session 053](Sessions/053.md) completes prompt 24. The [33 proof reviews](PROOF_AUDIT.md#session-053--15-december-2026--book-v-proof-pass-for-chapter-15) and [12 comparisons](Foundations/Review/Book_V_15.tsv) cover protected mixing, the working Hurwitz weight, the measured six-step calculation and the actual root. The [HTML reading copy](Tools/book5_reader.py) combines Chapters 13–15. Prompt 25 opens Book VI.
+
 ## Book V · Chapters 13 and 14
 
 [Session 052](Sessions/052.md) completes prompt 23. The [64 proof reviews](PROOF_AUDIT.md#session-052--15-december-2026--book-v-proof-pass-for-chapters-13-and-14) and [14 source comparisons](Foundations/Review/Book_V_13_14.tsv) cover signed defects, matching by digits, suffix multiplicities, circulation and recent excursions. The [HTML reading copy](Tools/book5_reader.py) includes the proofs, figures and checks. Prompt 24 reviews Chapter 15.

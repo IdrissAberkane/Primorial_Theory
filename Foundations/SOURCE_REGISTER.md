@@ -16,6 +16,8 @@ The counts below preserve the provisional comparisons of session 045. [Session 0
 
 [Session 052](../Sessions/052.md) checks [seven numbered entries and seven discussion headings](Review/Book_V_13_14.tsv) for Chapters 13 and 14. Nine entries are checked directly and three require a translation between formulations. ISO.R22 requires labelled positive transport with the correct lift count. ARC.S09.08 records naming history. The [proof audit](../PROOF_AUDIT.md#session-052--15-december-2026--book-v-proof-pass-for-chapters-13-and-14) gives the mathematical changes.
 
+[Session 053](../Sessions/053.md) closes Book V with [eight numbered entries and four supplements](Review/Book_V_15.tsv). Ten entries are checked. ISO.U03 is qualified by the observation and the input law. PFM.U05 is historical. The [audit](../PROOF_AUDIT.md#session-053--15-december-2026--book-v-proof-pass-for-chapter-15) retains the outward integer bound behind the displayed six-step decimal.
+
 ## What the entries mean
 
 Each source argument has a location and a specific test. For a chapter pass, start with the rows for its prompt in the proof checks. Read the corresponding source range and the chapter proof together. Apply the test under the stated domain. Record the result in the proof audit, including any correction, its downstream uses and any work still required before the book can be signed off. A reference records where a source was used. The destination column identifies where to examine the argument, even when no citation exists there.

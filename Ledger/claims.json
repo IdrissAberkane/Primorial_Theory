@@ -10486,7 +10486,7 @@
   {
     "id": "CH15.LEM001",
     "title": "What a balanced mass carries through a transformation",
-    "hypotheses": "Nonnegative finite transport carries the positive reference to a positive multiple of the next. Equal column sums are required for the general normalized guarantee.",
+    "hypotheses": "Nonnegative finite transport carries the positive reference to a positive multiple of the next. With no additions and positive output mass, normalized protection for all inputs is equivalent to the column test (2a). Equal column sums suffice.",
     "status": "proved",
     "sources": [
       "GEN.P23",
@@ -10508,7 +10508,7 @@
     "certificates": [
       "Certificates/ch15_safety.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM001",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM001 · Session 053 · 15 December 2026 · Book V proof review · Replaces the earlier claim of necessity of equal column sums with (2a).",
     "supersedes": null
   },
   {
@@ -10539,13 +10539,13 @@
     "certificates": [
       "Certificates/ch15_safety.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM001",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM001 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH15.PROP001",
     "title": "Exact protection by sedimentation",
-    "hypotheses": "Prescribed positive capacities with coordinatewise lower bounds of positive total. Every filling of the box is permitted.",
+    "hypotheses": "Prescribed positive capacities with coordinatewise lower bounds of positive total. Every filling of the box is permitted. The sharp fixed-total envelope (6a) allows variable capacities and common floors down to zero.",
     "status": "proved",
     "sources": [
       "GEN.P24",
@@ -10567,7 +10567,7 @@
     "certificates": [
       "Certificates/ch15_safety.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP001",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP001 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10596,13 +10596,13 @@
     "certificates": [
       "Certificates/ch15_safety.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR001",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR001 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH15.PROP009",
     "title": "The physical colour weights of two rails",
-    "hypotheses": "Complete disjoint families on the odds including seeds. Physical exponent greater than one. Finite-type deletion test subject to its cap assumptions.",
+    "hypotheses": "Complete disjoint families on the odds including seeds. Physical exponent greater than one. Finite-type deletion test subject to its cap assumptions. For (8a), remove only whole families whose lower seed meets a common physical lower bound, and cap deleted ray masses by seed colour. The maximum is over the relaxed region.",
     "status": "proved",
     "sources": [
       "DIA.L23",
@@ -10611,6 +10611,7 @@
     ],
     "uses": [
       "CH03.THM006",
+      "CH08.LEM003",
       "CH08.THM010",
       "CH15.COR001"
     ],
@@ -10624,7 +10625,7 @@
     "certificates": [
       "Certificates/physical_mirrors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH15.PROP009",
+    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH15.PROP009 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10652,7 +10653,7 @@
     "certificates": [
       "Certificates/ch15_inverse.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM002",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM002 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10679,7 +10680,7 @@
     "certificates": [
       "Certificates/ch15_inverse.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM002",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM002 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10694,7 +10695,8 @@
     "uses": [
       "CH15.THM002",
       "CH07.COR004",
-      "CH07.THM007"
+      "CH07.THM007",
+      "CH14.LEM007"
     ],
     "figures": [
       "Figures/Original/CH15-04.svg"
@@ -10706,7 +10708,7 @@
     "certificates": [
       "Certificates/ch15_inverse.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP002",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP002 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10733,7 +10735,7 @@
     "certificates": [
       "Certificates/ch15_inverse.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR002",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR002 · Session 053 · 15 December 2026 · Book V proof review · The translate weights in (16a) give a logarithm plus an iterated logarithm lower bound on mean squares.",
     "supersedes": null
   },
   {
@@ -10768,13 +10770,13 @@
     "certificates": [
       "Certificates/ch15_forward.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM003",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM003 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH15.THM003",
     "title": "Inherited contrast and the binary law of a changed exponent",
-    "hypotheses": "Real exponent t on the Jacobian. Bounds on input cell masses and stage factors, full legal cylinders, total trit cost within the prepared precision.",
+    "hypotheses": "Real exponent t on the Jacobian. Bounds on input cell masses and stage factors, full legal cylinders, total trit cost within the prepared precision. Keep branch multiplicities and a positive reference on each group under comparison.",
     "status": "proved",
     "sources": [
       "DIA.L18",
@@ -10787,7 +10789,8 @@
       "CH15.LEM003",
       "CH06.THM002",
       "CH07.THM006",
-      "CH10.COR004"
+      "CH10.COR004",
+      "CH13.PROP005"
     ],
     "figures": [
       "Figures/Original/CH15-05.svg"
@@ -10799,7 +10802,7 @@
     "certificates": [
       "Certificates/ch15_forward.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM003",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM003 · Session 053 · 15 December 2026 · Book V proof review · Corrected the clipped-list example. A proper sublist can still cover all residual trits. Count active seeds.",
     "supersedes": null
   },
   {
@@ -10828,13 +10831,13 @@
     "certificates": [
       "Certificates/ch15_forward.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP003",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP003 · Session 053 · 15 December 2026 · Book V proof review · The exact moment (22a) retains the final incomplete decision.",
     "supersedes": null
   },
   {
     "id": "CH15.COR003",
     "title": "Sharp tolerance for a forward weight error",
-    "hypotheses": "Fixed positive physical exponent, growing m, arbitrary r and bounded t varying with m.",
+    "hypotheses": "Fixed positive physical exponent, growing m, arbitrary r and bounded t varying with m. The overlap estimate is uniform over any fixed compact interval of word exponents, for the binary and the joint observation.",
     "status": "proved",
     "sources": [
       "GEN.P15",
@@ -10857,7 +10860,7 @@
     "certificates": [
       "Certificates/ch15_forward.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR003",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR003 · Session 053 · 15 December 2026 · Book V proof review · Equation (24a) gives the exponential rate and the transition prefactor under the physical law.",
     "supersedes": null
   },
   {
@@ -10885,7 +10888,7 @@
     "certificates": [
       "Certificates/ch15_spectrum.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM004",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM004 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10915,13 +10918,13 @@
     "certificates": [
       "Certificates/ch15_spectrum.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM004",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM004 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH15.PROP004",
     "title": "The sharp obstruction to contracting every spectral direction equally",
-    "hypotheses": "Equally likely permutation lists on q positions. The ratio compares output to input energy. The square construction uses primes congruent to three modulo four.",
+    "hypotheses": "Equally likely permutation lists on q positions. The ratio compares output to input energy. The square construction uses primes congruent to three modulo four. For the sharp fixed-list minimum in (30a) require q at least three and remainder two or q minus two.",
     "status": "proved",
     "sources": [
       "ARC.S09.03",
@@ -10943,7 +10946,7 @@
     "certificates": [
       "Certificates/ch15_spectrum.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP004",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP004 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -10971,7 +10974,7 @@
     "certificates": [
       "Certificates/ch15_spectrum.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR004",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR004 · Session 053 · 15 December 2026 · Book V proof review · Inverting the event bound gives the exact smallest entropy cost for each attainable discrepancy.",
     "supersedes": null
   },
   {
@@ -11000,13 +11003,13 @@
     "certificates": [
       "Certificates/ch15_binary.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM005",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM005 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH15.THM005",
     "title": "Sharp rail density and the terminal waiting law",
-    "hypotheses": "Reduced positive endpoints from 1, equal counts through K or one pattern of depth K. Height per dimension dominates the squared logarithm of K plus two.",
+    "hypotheses": "Reduced positive endpoints from 1, equal counts through K or one pattern of depth K. Height per dimension dominates the squared logarithm of K plus two. Equation (36a) gives the finite root rail for K zero.",
     "status": "proved",
     "sources": [
       "DIA.L20",
@@ -11031,7 +11034,7 @@
     "certificates": [
       "Certificates/ch15_binary.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM005 · Session 049 · 15 December 2026 · Direct input CH09.LEM007 for the simplex bounds in the rail comparison.",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM005 · Session 049 · 15 December 2026 · Direct input CH09.LEM007 for the simplex bounds in the rail comparison. · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -11059,13 +11062,13 @@
     "certificates": [
       "Certificates/ch15_binary.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP005",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP005 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH15.COR005",
     "title": "Successive thresholds for the overlap with joint Haar",
-    "hypotheses": "Joint counting overlap with product Haar through any fixed number of transitions. Binary TV tends to one at every diverging bit precision.",
+    "hypotheses": "Joint counting overlap with product Haar through any fixed number of transitions. Binary TV tends to one at every diverging bit precision. The first correction assumes K at least one. Equation (40a) gives the separate exact depth-zero formula.",
     "status": "proved",
     "sources": [
       "GEN.P32",
@@ -11086,13 +11089,13 @@
     "certificates": [
       "Certificates/ch15_binary.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR005",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR005 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH15.LEM006",
     "title": "Numerical capacity along synchronized lifts",
-    "hypotheses": "One formal word, a prescribed terminal ternary phase and a finite numerical ceiling.",
+    "hypotheses": "One formal word, a prescribed terminal ternary phase and a finite numerical ceiling. The timing minimum fixes every cumulative timing class and total budget. From root 1 in the reduced tree the first timing must be positive.",
     "status": "proved",
     "sources": [
       "DIA.L36",
@@ -11101,7 +11104,8 @@
     ],
     "uses": [
       "CH07.COR001",
-      "CH13.LEM006"
+      "CH13.LEM006",
+      "CH06.THM001"
     ],
     "figures": [
       "Figures/Original/CH15-11.svg"
@@ -11113,7 +11117,7 @@
     "certificates": [
       "Certificates/ch15_packets.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM006",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM006 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -11142,13 +11146,13 @@
     "certificates": [
       "Certificates/ch15_packets.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM006",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM006 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH15.PROP006",
     "title": "Many disjoint packets in every sufficiently high narrow band",
-    "hypotheses": "Reduced root 1, any prescribed template and ternary resolution satisfying (45). Uses the computer-assisted lower bound CH11.THM008.",
+    "hypotheses": "Reduced root 1, any prescribed template and ternary resolution satisfying (45). Uses the computer-assisted lower bound CH11.THM008. The certified exponent may be raised to the larger value in CH11.THM008.",
     "status": "proved",
     "sources": [
       "PFM.L05",
@@ -11172,13 +11176,13 @@
     "certificates": [
       "Certificates/ch15_packets.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP006",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP006 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH15.COR006",
     "title": "Permanent mass after an arbitrarily long vertical continuation",
-    "hypotheses": "One fixed suffix with at most r divisions and any number of vertical letters. Count self-contained packets with physical exponent s positive.",
+    "hypotheses": "One fixed suffix with at most r divisions and any number of vertical letters. Count self-contained packets with physical exponent s positive. The sharper estimate (48a) uses the common affine offset and the minimum spacing of legal inputs.",
     "status": "proved",
     "sources": [
       "DIA.L36",
@@ -11201,13 +11205,13 @@
     "certificates": [
       "Certificates/ch15_packets.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR006",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR006 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH15.LEM007",
     "title": "The two phase tests for outstanding mass",
-    "hypotheses": "All missing positive odds at an individual X ceiling with U positive. Physical exponent 9/8. Births exclude V children.",
+    "hypotheses": "All missing positive odds at an individual X ceiling with U positive. Physical exponent 9/8. Births exclude V children. For the six-step application use the measured complement of the prefix-closed 32-run subseries with at most twelve nonterminal V letters. Pure-X diagonals with the root retained are a separate comparison for s > 1.",
     "status": "proved",
     "sources": [
       "DIA.L32",
@@ -11229,15 +11233,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch15_renewal.py"
+      "Certificates/ch15_renewal.py",
+      "Certificates/ch15_phase6.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM007",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM007 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH15.THM007",
     "title": "Exact worst case with conditional trit errors",
-    "hypotheses": "Uniform upper bound ε between zero and one third on the TV error of each conditional input trit in a finite phase tree.",
+    "hypotheses": "Uniform upper bound ε between zero and one third on the TV error of each conditional input trit in a finite phase tree. The optimized mean increases strictly with the cap for every nonconstant leaf test.",
     "status": "proved",
     "sources": [
       "PFM.L24",
@@ -11257,7 +11262,7 @@
     "certificates": [
       "Certificates/ch15_renewal.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM007",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM007 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -11285,13 +11290,13 @@
     "certificates": [
       "Certificates/ch15_renewal.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP007",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP007 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH15.COR007",
     "title": "A ten-renewal test with exceptions",
-    "hypotheses": "k at least 65, physical missing birth law on ten trits, three percent conditional cap or weighted exceptions as specified.",
+    "hypotheses": "k at least 65, physical missing birth law on ten trits, three percent conditional cap or weighted exceptions as specified. The critical cap in (56a) concerns the ten-step upper estimate with fixed floor 2049 and no exception term.",
     "status": "proved",
     "sources": [
       "PFM.L24",
@@ -11313,9 +11318,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch15_renewal.py"
+      "Certificates/ch15_renewal.py",
+      "Certificates/ch15_threshold.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR007",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR007 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -11341,13 +11347,13 @@
     "certificates": [
       "Certificates/ch15_shield.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM008",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.LEM008 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH15.THM008",
     "title": "A lower bound on every missing number from its parity record",
-    "hypotheses": "Assume a verified first-hit bound below B. The budget includes the odd steps up to a maximizing parity prefix.",
+    "hypotheses": "Assume a verified first-hit bound below B. The budget includes the odd steps up to a maximizing parity prefix. The parity string always continues for n steps even if the representative hits 1 sooner.",
     "status": "proved",
     "sources": [
       "PFM.L05",
@@ -11369,7 +11375,7 @@
     "certificates": [
       "Certificates/ch15_shield.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM008",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM008 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
@@ -11397,13 +11403,13 @@
     "certificates": [
       "Certificates/ch15_shield.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP008",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP008 · Session 053 · 15 December 2026 · Book V proof review",
     "supersedes": null
   },
   {
     "id": "CH15.COR008",
-    "title": "Permanent protection below 0.86 percentage points",
-    "hypotheses": "Any union of complete V-rays containing the reduced cumulative Pascal polytope at 395. Compare at exponent 9/8 to the full weighted odd law.",
+    "title": "Permanent colour protection for complete rays and mirror families",
+    "hypotheses": "Any union of complete V-rays containing the reduced cumulative Pascal polytope at 395. Compare at exponent 9/8 to the full weighted odd law. For the actual reduced cumulative sets from 1 at each k ≥ 395 and their increasing limit, the retained fraction exceeds 0.962 and the colour TV is below 0.0039 by (65).",
     "status": "proved",
     "sources": [
       "DIA.L30",
@@ -11417,19 +11423,28 @@
       "CH15.COR001",
       "CH15.PROP008",
       "CH14.LEM007",
-      "CH03.THM002"
+      "CH03.THM002",
+      "CH03.THM006",
+      "CH15.PROP009",
+      "CH15.LEM007",
+      "CH15.LEM008",
+      "CH15.THM008"
     ],
     "figures": [
-      "Figures/Original/CH15-16.svg"
+      "Figures/Original/CH15-16.svg",
+      "Figures/Original/CH15-16a.svg"
     ],
     "lean": [
-      "Lean/Checked/PhysicalShield.lean"
+      "Lean/Checked/PhysicalShield.lean",
+      "Lean/Checked/PairedProtection.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch15_shield.py"
+      "Certificates/ch15_shield.py",
+      "Certificates/ch15_paired.py",
+      "Tools/ch15_pair_figure.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR008",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR008 · Session 053 · 15 December 2026 · Book V proof review · Equations (65)–(68) combine whole mirror families, a three-birth pullback and the nesting of the missing seed sets.",
     "supersedes": null
   },
   {
@@ -20249,7 +20264,7 @@
     "certificates": [
       "Certificates/ch24_hurwitz.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM007",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM007 · Session 053 · 15 December 2026 · The improved uniform colour bound in CH15.COR008 still controls absolute error only. The recurrent test is unchanged.",
     "supersedes": null
   },
   {

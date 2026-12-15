@@ -367,6 +367,7 @@ The [chapter](../Chapters/CH15.md) uses sixteen plates drawn with a [shared SVG 
 | [15.14](Original/CH15-14.svg) | [Renewal](../Tools/ch15_renewal.py) | Ten renewals bring the bound below one |
 | [15.15](Original/CH15-15.svg) | [Shield](../Tools/ch15_shield.py) | The strongest barrier occurs at step 22 |
 | [15.16](Original/CH15-16.svg) | [Shield](../Tools/ch15_shield.py) | All six colour bounds clear the threshold |
+| [15.16a](Original/CH15-16a.svg) | [Paired tests](../Tools/ch15_pair_figure.py) | The six signed upper costs after whole-pair deletion and the improvement from nesting on two of them. |
 
 ## Chapter 16 · 13 December 2026
 

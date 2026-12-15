@@ -43,6 +43,9 @@ def packet(m,r):
     require(len(y)==N and sorted((v+1)//2%N for v in y)==list(range(N)))
     if N==9:
         require([(v+1)//2%N for v in y]==[5,3,1,8,6,4,2,0,7])
+        # Cutting off the last placement can leave every output trit active.
+        active=[(i,((apply(v,'A')+1)//2)%3) for i,v in enumerate(y[:8]) if apply(v,'A') is not None]
+        require(active==[(1,2),(4,1),(7,0)])
     coords=set()
     bycode={}
     actual=Counter()

@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Book V, Chapters 13–15](Sessions/053.md) has all 97 reviews in one [offline HTML reading copy](Tools/book5_reader.py). [Chapter 15](Chapters/CH15.md) combines the physical weights of two mirror rails with the nesting of the missing seeds. For each reduced cumulative X budget from 395 onward, all three shares are within 0.39 percentage points of the full odd law at exponent $9/8$. The [audit](PROOF_AUDIT.md#session-053--15-december-2026--book-v-proof-pass-for-chapter-15) gives the scope and corrections.
+
 [Book V, Chapters 13–14](Sessions/052.md) has 64 reviewed results in an [offline HTML reading copy](Tools/book5_reader.py). [Chapter 13](Chapters/CH13.md) proves sharp repair bounds for a permutation and tracks the missing population through signed flux. [Chapter 14](Chapters/CH14.md) computes the circulation around a hole and the exact cost of switching primitives. The [review](Foundations/Review/Book_V_13_14.tsv) compares 14 original passages.
 
 [Book IV, Chapters 10–12](Sessions/051.md) has all 98 reviews in one [offline HTML reading copy](Tools/book4_reader.py). [Chapter 12](Chapters/CH12.md) derives the Pascal–CCT path integral, compares [finite multiplicity and action](Figures/Original/CH12-03a.svg) and bounds the loss along every simple positive ACV path.

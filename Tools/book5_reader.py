@@ -1,6 +1,6 @@
 """Make one standalone Book V reading copy, using Pandoc only at build time.
 
-python3 -B Tools/book5_reader.py /tmp/Primorial_Theory_Book_V_Chapters_13_14.html
+python3 -B Tools/book5_reader.py /tmp/Primorial_Theory_Book_V.html
 """
 import argparse
 from html import escape
@@ -13,7 +13,8 @@ from physical_mirror_reader import convert_math
 from register_notation import html_text
 
 CH = {'CH13':'The Noetherian calculus of Primorial Theory',
-      'CH14':'Gauss–Green and arithmetic fluid mechanics'}
+      'CH14':'Gauss–Green and arithmetic fluid mechanics',
+      'CH15':'Irreversibility and hereditary mixingness'}
 
 
 def loop():
@@ -52,11 +53,11 @@ def front():
     @media(max-width:620px){h1{font-size:clamp(1.9rem,10vw,2.5rem)}.device{display:block;margin:1.3rem auto 0}.device svg{max-width:195px}}
     </style></head>
 <body id="top"><a href="#CH13" class="skip">Skip to Chapter 13</a><div class="wrap">
-<header><div class="top"><a href="#contents">Primorial Theory</a><span>Book V &nbsp; / &nbsp; Chapters 13–14</span></div>
+<header><div class="top"><a href="#contents">Primorial Theory</a><span>Book V &nbsp; / &nbsp; Chapters 13–15</span></div>
 <div class="mast"><div><div class="label">Book V &nbsp; · &nbsp; Reading copy &nbsp; · &nbsp; 15 December 2026</div>
-<h1>Conservation and vorticity</h1>
-<p>Remove a single positive spin from the middle of a rectangle. Its outside boundary stays put, yet the total drops from two to one. How does a walk along the boundary detect the missing unit?</p>
-<div class="jump"><a href="#CH13">Start reading ↓</a><a href="#CH13.THM001">Conservation</a><a href="#CH13-eq-22a">Repairing a permutation</a><a href="#CH14.THM001">Gauss–Green</a><a href="#CH14-eq-4a">The clockwise walk</a><a href="#CH14.THM008">Missing endpoints</a></div>
+<h1>Conservation, vorticity and irreversibility</h1>
+<p>Remove a single positive spin from the middle of a rectangle. Its outside boundary stays put, yet the total drops from two to one. How does the boundary detect the missing unit? The same accounting of lost mass will tell us how far a colour share can move in the arithmetic of A, C and V.</p>
+<div class="jump"><a href="#CH13">Start reading ↓</a><a href="#CH13.THM001">Conservation</a><a href="#CH13-eq-22a">Repairing a permutation</a><a href="#CH14.THM001">Gauss–Green</a><a href="#CH14-eq-4a">The clockwise walk</a><a href="#CH14.THM008">Missing endpoints</a><a href="#CH15">Protected mixing</a><a href="#CH15.PROP009">Mirror pairs</a><a href="#CH15-eq-65">The 0.39-point bound</a></div>
 </div><div class="device">"""+loop()+"""Outer loop +2 &nbsp; · &nbsp; Inner loop −1</div></div></header>
 <div class="shelf"><nav id="contents" aria-label="Contents"><div class="eyebrow">Book V &nbsp; / &nbsp; Contents</div>"""
 
@@ -66,7 +67,9 @@ def notation():
 
 On the grid, move right to increase the integer $n$ and up to increase the odd prime $q_j$. A spin is positive for $0<[n]_{q_j}<q_j/2$, negative for $q_j/2<[n]_{q_j}<q_j$, and zero at a multiple. Keep the occupied cells on the left. Outer boundaries run counterclockwise and boundaries of holes clockwise.
 
-Read ACV words in chronological order on odd integers. A vertical move $V(x)=4x+1$ is always legal. The horizontal moves $A(x)=(2x-1)/3$ and $C(x)=(4x-1)/3$ require residues two and one modulo three respectively. Write $u=(x+1)/2$ for the half-coordinate. The working weight on positive endpoints is $(3x+1)^{-9/8}$. Retain path labels whenever the population consists of words."""
+Read ACV words in chronological order on odd integers. A vertical move $V(x)=4x+1$ is always legal. The horizontal moves $A(x)=(2x-1)/3$ and $C(x)=(4x-1)/3$ require residues two and one modulo three respectively. Write $u=(x+1)/2$ for the half-coordinate. The working weight on positive endpoints is $(3x+1)^{-9/8}$.
+
+In Chapter 15, letters A, B and C as colours refer to odd residues $2,0,1$ modulo three, in that order. Write $H$ for the weight of all positive odds in the closing calculation. At X budget $k$, include every reduced address from 1 using at most $k$ horizontal letters, with no bound on V moves. Count the root once. A colour error of $0.0039$ is 0.39 percentage points of normalized weight. Retain path labels whenever the population consists of words."""
     maths,_=convert_math(text)
     return ''.join('<p>'+re.sub(r'\$[^$]+\$',lambda m:maths[m[0]],p)+'</p>' for p in text.split('\n\n'))
 
@@ -74,6 +77,7 @@ Read ACV words in chronological order on odd integers. A vertical move $V(x)=4x+
 def appendix(db, back, files, texts, refs, cites):
     aliases={'Archive/S08.md':'ARC.S08.06'}
     texts['CH14']=re.sub(r'\[([^]]+)\]\(CH05\.md\)',r'\1',texts['CH14'])
+    texts['CH15']=texts['CH15'].replace('<a id="mirror-colours"></a>','')
     # The opening dictionary also cites earlier results as examples.
     for ch,src in texts.items():
         key=ch
@@ -117,9 +121,9 @@ def appendix(db, back, files, texts, refs, cites):
 
 
 def render():
-    page=render_book('Book V',CH,(64,34,66),front(),appendix)
+    page=render_book('Book V',CH,(97,52,102),front(),appendix)
     require(not re.search(r'<object|<script| (?:href|src)="(?!#)',page),'External dependency')
-    require(page.count('class="eqmark"')==138,'Equation inventory')
+    require(page.count('class="eqmark"')==219,'Equation inventory')
     return page
 
 

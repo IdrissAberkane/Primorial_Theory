@@ -360,13 +360,13 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH15.THM001](Chapters/CH15.md) | The protected arithmetic mixing theorem | proved | CH15.LEM001, CH10.LEM003, CH13.THM001 | partial |
 | [CH15.PROP001](Chapters/CH15.md) | Exact protection by sedimentation | proved | CH15.THM001, CH10.PROP005 | partial |
 | [CH15.COR001](Chapters/CH15.md) | When entire packets must be removed together | proved | CH15.THM001, CH15.PROP001, CH14.LEM007 | partial |
-| [CH15.PROP009](Chapters/CH15.md) | The physical colour weights of two rails | proved | CH03.THM006, CH08.THM010, CH15.COR001 | partial |
+| [CH15.PROP009](Chapters/CH15.md) | The physical colour weights of two rails | proved | CH03.THM006, CH08.LEM003, CH08.THM010, CH15.COR001 | partial |
 | [CH15.LEM002](Chapters/CH15.md) | One trit per completed X and a binomial law per bit | proved | CH07.LEM003, CH07.LEM005, CH10.LEM001 | partial |
 | [CH15.THM002](Chapters/CH15.md) | Exact loss of rank when the itinerary is hidden | proved | CH15.LEM002, CH07.THM007 | partial |
-| [CH15.PROP002](Chapters/CH15.md) | Two stationary laws and the exact overlap identity | proved | CH15.THM002, CH07.COR004, CH07.THM007 | partial |
+| [CH15.PROP002](Chapters/CH15.md) | Two stationary laws and the exact overlap identity | proved | CH15.THM002, CH07.COR004, CH07.THM007, CH14.LEM007 | partial |
 | [CH15.COR002](Chapters/CH15.md) | Neither stationary law has a square-integrable Haar density | proved | CH15.PROP002, CH15.LEM002 | partial |
 | [CH15.LEM003](Chapters/CH15.md) | The least single-A preparation for labelled regeneration | proved | CH03.THM002, CH06.LEM002, CH07.LEM002, CH07.LEM003, CH07.THM005, CH09.THM006 | partial |
-| [CH15.THM003](Chapters/CH15.md) | Inherited contrast and the binary law of a changed exponent | proved | CH15.LEM003, CH06.THM002, CH07.THM006, CH10.COR004 | partial |
+| [CH15.THM003](Chapters/CH15.md) | Inherited contrast and the binary law of a changed exponent | proved | CH15.LEM003, CH06.THM002, CH07.THM006, CH10.COR004, CH13.PROP005 | partial |
 | [CH15.PROP003](Chapters/CH15.md) | The physical correction is exponentially small on the packet | proved | CH15.LEM003, CH15.THM003, CH08.LEM003 | partial |
 | [CH15.COR003](Chapters/CH15.md) | Sharp tolerance for a forward weight error | proved | CH15.THM003, CH15.PROP003, CH07.PROP003 | partial |
 | [CH15.LEM004](Chapters/CH15.md) | The energy lost when a digit is discarded | proved | CH10.PROP003, CH13.LEM002, CH01.LEM003 | partial |
@@ -377,7 +377,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH15.THM005](Chapters/CH15.md) | Sharp rail density and the terminal waiting law | proved | CH15.LEM005, CH08.PROP003, CH03.THM002, CH09.LEM007 | partial |
 | [CH15.PROP005](Chapters/CH15.md) | Reading a binary residue as a subset of bit positions | proved | CH15.THM005, CH03.THM002, CH07.COR001 | partial |
 | [CH15.COR005](Chapters/CH15.md) | Successive thresholds for the overlap with joint Haar | proved | CH15.PROP005, CH15.THM005 | partial |
-| [CH15.LEM006](Chapters/CH15.md) | Numerical capacity along synchronized lifts | proved | CH07.COR001, CH13.LEM006 | partial |
+| [CH15.LEM006](Chapters/CH15.md) | Numerical capacity along synchronized lifts | proved | CH07.COR001, CH13.LEM006, CH06.THM001 | partial |
 | [CH15.THM006](Chapters/CH15.md) | A complete packet of bounded diameter from every reached start | proved | CH15.LEM006, CH07.LEM002, CH13.PROP006, CH13.COR006 | partial |
 | [CH15.PROP006](Chapters/CH15.md) | Many disjoint packets in every sufficiently high narrow band | proved | CH15.THM006, CH11.LEM008, CH11.THM008, CH07.COR001 | partial |
 | [CH15.COR006](Chapters/CH15.md) | Permanent mass after an arbitrarily long vertical continuation | proved | CH15.PROP006, CH15.LEM006, CH10.LEM005 | partial |
@@ -388,7 +388,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH15.LEM008](Chapters/CH15.md) | A finite foundation with a sharp first-hit count | proved | CH03.THM002 | partial |
 | [CH15.THM008](Chapters/CH15.md) | A lower bound on every missing number from its parity record | proved | CH15.LEM008, CH03.THM002 | partial |
 | [CH15.PROP008](Chapters/CH15.md) | Three infinite seed-mass bounds by exact summation | proved | CH15.THM008, CH03.THM002, CH01.LEM001 | partial |
-| [CH15.COR008](Chapters/CH15.md) | Permanent protection below 0.86 percentage points | proved | CH15.COR001, CH15.PROP008, CH14.LEM007, CH03.THM002 | partial |
+| [CH15.COR008](Chapters/CH15.md) | Permanent colour protection for complete rays and mirror families | proved | CH15.COR001, CH15.PROP008, CH14.LEM007, CH03.THM002, CH03.THM006, CH15.PROP009, CH15.LEM007, CH15.LEM008, CH15.THM008 | partial |
 | [CH04.PROP007](Chapters/CH04.md) | Recovering a nested Pascal tope from one phase | proved | CH01.LEM005, CH04.PROP001, CH04.PROP004 | partial |
 | [CH04.COR005](Chapters/CH04.md) | The unique matching pair of embedded phases | proved | CH04.PROP007, CH01.LEM005, CH04.PROP004, CH02.LEM005, CH02.THM006 | partial |
 | [CH16.LEM001](Chapters/CH16.md) | The cost of forgetting addresses | proved | CH02.PROP001 | partial |
