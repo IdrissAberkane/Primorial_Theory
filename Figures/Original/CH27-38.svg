@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-38-title pt27-38-desc">
+<title id="pt27-38-title">Exceptions can occur in every cell</title>
+<desc id="pt27-38-desc">The integers 5 plus 15 times n lie in the same class modulo 15. Modulo 105 the class splits into seven classes, containing the integers 5, 20, 35, 50, 65, 80 and 95 respectively. Each child still contains both integers and noninteger addresses.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.38</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Exceptions can occur in every cell</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The embedded integers have mass zero. Every finite residue specification still contains integers.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="498" y1="216" x2="112" y2="290" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="498" y1="216" x2="241" y2="290" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="498" y1="216" x2="370" y2="290" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="498" y1="216" x2="499" y2="290" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="498" y1="216" x2="628" y2="290" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="498" y1="216" x2="757" y2="290" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="498" y1="216" x2="886" y2="290" stroke="#CCD9DB" stroke-width="2"/>
+<rect x="361" y="156" width="274" height="66" rx="6" fill="#E1ECFB"/>
+<text x="498" y="182" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">5 modulo 15</text>
+<text x="498" y="208" font-size="18" fill="#215EA6" font-weight="550" text-anchor="middle" letter-spacing="0">5 + 15n</text>
+<rect x="56" y="284" width="112" height="82" rx="5" fill="#DBF0E9"/>
+<text x="112" y="316" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="112" y="349" font-size="17" fill="#006E66" font-weight="550" text-anchor="middle" letter-spacing="0">mod 105</text>
+<rect x="185" y="284" width="112" height="82" rx="5" fill="#DBF0E9"/>
+<text x="241" y="316" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">20</text>
+<text x="241" y="349" font-size="17" fill="#006E66" font-weight="550" text-anchor="middle" letter-spacing="0">mod 105</text>
+<rect x="314" y="284" width="112" height="82" rx="5" fill="#DBF0E9"/>
+<text x="370" y="316" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">35</text>
+<text x="370" y="349" font-size="17" fill="#006E66" font-weight="550" text-anchor="middle" letter-spacing="0">mod 105</text>
+<rect x="443" y="284" width="112" height="82" rx="5" fill="#DBF0E9"/>
+<text x="499" y="316" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">50</text>
+<text x="499" y="349" font-size="17" fill="#006E66" font-weight="550" text-anchor="middle" letter-spacing="0">mod 105</text>
+<rect x="572" y="284" width="112" height="82" rx="5" fill="#DBF0E9"/>
+<text x="628" y="316" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">65</text>
+<text x="628" y="349" font-size="17" fill="#006E66" font-weight="550" text-anchor="middle" letter-spacing="0">mod 105</text>
+<rect x="701" y="284" width="112" height="82" rx="5" fill="#DBF0E9"/>
+<text x="757" y="316" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">80</text>
+<text x="757" y="349" font-size="17" fill="#006E66" font-weight="550" text-anchor="middle" letter-spacing="0">mod 105</text>
+<rect x="830" y="284" width="112" height="82" rx="5" fill="#DBF0E9"/>
+<text x="886" y="316" font-size="23" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">95</text>
+<text x="886" y="349" font-size="17" fill="#006E66" font-weight="550" text-anchor="middle" letter-spacing="0">mod 105</text>
+<text x="500" y="416" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Each child contains an entire progression.</text>
+<text x="500" y="458" font-size="19" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">Each also contains uncountably many other addresses.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Excluding every embedded integer leaves conditional mass one in every cell, yet no cell certifies yes.</text>
+</g>
+</svg>

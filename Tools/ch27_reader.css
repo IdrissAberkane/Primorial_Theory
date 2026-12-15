@@ -43,7 +43,7 @@ h4 {font-size:1.5rem; margin-top:2rem}
 nav {position:sticky; top:0; max-height:97vh; overflow:auto;
      padding:2.3rem .85rem 1.4rem 0; font:500 .92rem/1.4 var(--ui)}
 nav a {color:var(--ink); text-decoration:none; display:block}
-nav .sect {display:grid; grid-template-columns:2.2rem 1fr; gap:.25rem; padding:.88rem 0;
+nav .sect {display:grid; grid-template-columns:2.3rem 1fr; gap:.25rem; padding:.59rem 0;
            border-bottom:1px solid var(--rule)}
 nav b {font-weight:600; color:var(--teal); font-variant-numeric:tabular-nums}
 nav .minor {margin-top:1.35rem; display:grid; gap:.8rem}
@@ -68,6 +68,7 @@ strong {color:var(--teal); font:700 .9em/1.4 var(--ui)}
 figure {margin:1.85rem 0 1.25rem}
 figure svg {display:block; width:100%; height:auto; border:1px solid var(--rule)}
 figcaption {margin:.66rem 0 0; color:#354f5a}
+figcaption a:last-child {white-space:nowrap; margin-left:.3em; font-weight:600; font-size:.84rem}
 .scroll {max-width:100%; overflow-x:auto; overscroll-behavior-inline:contain}
 math {font-family:"STIX Two Math","Cambria Math","Latin Modern Math",math; font-size:1.025em}
 math[display="inline"] {white-space:nowrap; max-width:100%; vertical-align:baseline}
@@ -132,7 +133,7 @@ code {font-family:var(--mono)}
  @page {size:A4; margin:18mm}
  body {background:white; font-size:11pt}
  .wrap {width:auto} .shelf,main {display:block}
- nav,.jump,.back,.byline a+a,.skip,.device {display:none!important}
+ nav,.jump,.back,.byline a+a,.skip,.device,figcaption a:last-child {display:none!important}
  .mast {display:block; padding:1em 0}
  .mast .jump {display:none}
  section+section {break-before:page}

@@ -98,6 +98,8 @@ Each of the original 24 chapter files contains the assignment approved in the [c
 
 [Section VII](Chapters/CH27.md#ordered-trials) recovers countable quantifiers from ordered limits on one integer modulo $M_k^L$. [Section VIII](Chapters/CH27.md#order-of-limits) shows how the same finite comparison yields opposite truths. With equal list lengths the first nonzero probabilities have every subsequential limit from zero to one quarter, while the first zero probabilities tend to one half. [Section IX](Chapters/CH27.md#recoding) gives the sharp cost of independent repetition and states the open Primorial Conjecture. [Session 042](Sessions/042.md) records the checks and the expanded HTML reading copy.
 
+[Section X](Chapters/CH27.md#primorial-logic) follows the address of five from $7/15$ to $1/5$ to certainty. [Section XI](Chapters/CH27.md#symmetry-and-certainty) proves conditional averaging and identifies the boundary as the set of addresses never certified. [Section XII](Chapters/CH27.md#certificate-cost) compares the cost of retaining a witness with the cost of finding one. [Section XIII](Chapters/CH27.md#stable-answers) constructs every feasible waiting law at constant score one and connects the wait for a zero to the proportion of units and Robin’s criterion. [Session 043](Sessions/043.md) closes the draft of Book IX and records the standalone HTML reading copy for Chapter 27.
+
 | Book | Subject | Chapter files |
 |---|---|---|
 | I | Universal geometry | [01](Chapters/CH01.md) · [02](Chapters/CH02.md) · [03](Chapters/CH03.md) |
@@ -108,7 +110,7 @@ Each of the original 24 chapter files contains the assignment approved in the [c
 | VI | Quantitative Haarness of arithmetic volumes | [16](Chapters/CH16.md) · [17](Chapters/CH17.md) · [18](Chapters/CH18.md) · [19](Chapters/CH19.md) |
 | VII | Legendre and general short windows | [20](Chapters/CH20.md) · [21](Chapters/CH21.md) · [22](Chapters/CH22.md) |
 | VIII | Synthesis and limits | [23](Chapters/CH23.md) · [24](Chapters/CH24.md) |
-| IX | Arithmetic volumes, counterexamples and truth | [25](Chapters/CH25.md) · [26](Chapters/CH26.md) · [27](Chapters/CH27.md) (I–IX) |
+| IX | Arithmetic volumes, counterexamples and truth | [25](Chapters/CH25.md) · [26](Chapters/CH26.md) · [27](Chapters/CH27.md) (I–XIII) |
 
 ## Research record
 

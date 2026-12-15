@@ -957,6 +957,19 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH27.PROP007](Chapters/CH27.md) | Which permutations can change the names cheaply? | proved | CH27.LEM003, CH27.COR008, CH27.LEM007 | partial |
 | [CH27.COR010](Chapters/CH27.md) | Joint observations and the two prime readings | proved | CH27.COR003, CH27.LEM003, CH27.COR006, CH27.LEM007, CH27.THM012 | partial |
 | [CH27.CONJ001](Chapters/CH27.md) | The strong Primorial Conjecture | open | CH27.PROP001, CH27.THM009, CH27.COR008, CH27.LEM007, CH27.THM012, CH27.COR010 | partial |
+| [CH27.LEM008](Chapters/CH27.md) | The score forced by a cell | proved | CH01.LEM001, CH01.THM001, CH27.LEM001, CH27.THM001, CH23.THM036 | partial |
+| [CH27.PROP008](Chapters/CH27.md) | Exactly how much disagreement a projection hides | proved | CH27.LEM002, CH27.LEM008 | partial |
+| [CH27.THM013](Chapters/CH27.md) | The parent score is the average of its children | proved | CH01.THM001, CH10.THM002, CH27.PROP001, CH27.LEM008 | partial |
+| [CH27.COR011](Chapters/CH27.md) | The exact decrease in disagreement | proved | CH27.THM013, CH23.COR011 | partial |
+| [CH27.THM014](Chapters/CH27.md) | Convergence of the scores | proved | CH27.PROP008, CH27.THM013, CH27.COR011, CH23.COR011 | partial |
+| [CH27.LEM009](Chapters/CH27.md) | When every continuation agrees | proved | CH01.LEM001, CH27.LEM008, CH27.THM013 | partial |
+| [CH27.PROP009](Chapters/CH27.md) | A score of one with no finite certificate anywhere | proved | CH01.LEM001, CH27.LEM003, CH27.LEM008, CH27.COR011, CH27.THM014, CH27.LEM009 | partial |
+| [CH27.THM015](Chapters/CH27.md) | Identical scores and different waiting times | proved | CH27.LEM003, CH27.LEM008, CH27.LEM009, CH27.PROP009 | partial |
+| [CH27.PROP010](Chapters/CH27.md) | Which prime should we inspect next? | proved | CH01.THM001, CH27.LEM003, CH27.THM015 | partial |
+| [CH27.THM016](Chapters/CH27.md) | The cheapest exact residue certificate | proved | CH27.LEM001, CH27.LEM003, CH27.LEM009, CH27.THM015, CH27.PROP010, CH20.THM002, CH20.COR002, CH27.COR006 | partial |
+| [CH27.COR012](Chapters/CH27.md) | The best search with a fixed budget in bits | proved | CH27.PROP010, CH27.THM016, CH20.THM002, CH20.COR002, CH27.COR006 | partial |
+| [CH27.THM017](Chapters/CH27.md) | Every possible waiting law at constant score one | proved | CH01.LEM001, CH27.LEM008, CH27.LEM009, CH27.PROP009 | partial |
+| [CH27.COR013](Chapters/CH27.md) | The proportion of units measures continuity and the wait for certainty | proved | CH27.THM007, CH27.THM008, CH27.COR007, CH27.THM015, CH27.THM016, CH27.COR012 | partial |
 
 ## Approved objectives
 
@@ -997,7 +1010,7 @@ The [edition index](Ledger/edition.json) records the source of each brief. Sessi
 |---|---|---|---:|
 | [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 82 |
 | [CH26](Chapters/CH26.md) | [027](Sessions/027.md) | CH01, CH20, CH21, CH22, CH23, CH25 | 70 |
-| [CH27](Chapters/CH27.md) | [028](Sessions/028.md) · [028.1](Sessions/028.1.md) | CH01, CH10, CH20, CH22, CH23, CH24, CH25, CH26 | 37 |
+| [CH27](Chapters/CH27.md) | [028](Sessions/028.md) · [028.1](Sessions/028.1.md) | CH01, CH10, CH20, CH22, CH23, CH24, CH25, CH26 | 50 |
 
 ## Conditional uses of the CCT rate
 

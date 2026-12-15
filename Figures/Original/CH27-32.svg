@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-32-title pt27-32-desc">
+<title id="pt27-32-title">The same integer seen three times</title>
+<desc id="pt27-32-desc">All fifteen residues are possible at first. Reading residue 2 modulo 3 leaves 2, 5, 8, 11 and 14. Reading residue zero modulo 5 then leaves 5 alone. The shares are 7/15, 1/5 and 1.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.32</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The same integer seen three times</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Keep the address 5 fixed. Which of the compatible integers are divisible by 3 or by 5?</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="50" y="158" width="19" height="19" rx="3" fill="#006E66"/>
+<text x="80" y="174" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Accept</text>
+<rect x="212" y="158" width="19" height="19" rx="3" fill="#E8EEEE"/>
+<text x="242" y="174" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Reject</text>
+<line x1="365" y1="168" x2="384" y2="168" stroke="#CCD9DB" stroke-width="3"/>
+<text x="395" y="174" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Ruled out</text>
+<text x="941" y="174" font-size="18" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">Accepted share</text>
+<text x="48" y="240" font-size="19" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">No reading</text>
+<rect x="207" y="211" width="36" height="44" rx="4" fill="#006E66"/>
+<text x="225" y="239" font-size="17" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="248" y="211" width="36" height="44" rx="4" fill="#E8EEEE"/>
+<text x="266" y="239" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="289" y="211" width="36" height="44" rx="4" fill="#E8EEEE"/>
+<text x="307" y="239" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="330" y="211" width="36" height="44" rx="4" fill="#006E66"/>
+<text x="348" y="239" font-size="17" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="371" y="211" width="36" height="44" rx="4" fill="#E8EEEE"/>
+<text x="389" y="239" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="410" y="205" width="40" height="56" rx="6" fill="#A74024"/>
+<rect x="413" y="208" width="34" height="50" rx="5" fill="#FCFCF8"/>
+<rect x="415" y="211" width="30" height="44" rx="4" fill="#006E66"/>
+<text x="430" y="239" font-size="17" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="453" y="211" width="36" height="44" rx="4" fill="#006E66"/>
+<text x="471" y="239" font-size="17" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="494" y="211" width="36" height="44" rx="4" fill="#E8EEEE"/>
+<text x="512" y="239" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="535" y="211" width="36" height="44" rx="4" fill="#E8EEEE"/>
+<text x="553" y="239" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="576" y="211" width="36" height="44" rx="4" fill="#006E66"/>
+<text x="594" y="239" font-size="17" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="617" y="211" width="36" height="44" rx="4" fill="#006E66"/>
+<text x="635" y="239" font-size="17" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="658" y="211" width="36" height="44" rx="4" fill="#E8EEEE"/>
+<text x="676" y="239" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="699" y="211" width="36" height="44" rx="4" fill="#006E66"/>
+<text x="717" y="239" font-size="17" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="740" y="211" width="36" height="44" rx="4" fill="#E8EEEE"/>
+<text x="758" y="239" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="781" y="211" width="36" height="44" rx="4" fill="#E8EEEE"/>
+<text x="799" y="239" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">14</text>
+<text x="931" y="241" font-size="26" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">7/15</text>
+<text x="48" y="336" font-size="19" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">2 mod 3</text>
+<line x1="215" y1="329" x2="235" y2="329" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="256" y1="329" x2="276" y2="329" stroke="#CCD9DB" stroke-width="3"/>
+<rect x="289" y="307" width="36" height="44" rx="4" fill="#E8EEEE"/>
+<text x="307" y="335" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="338" y1="329" x2="358" y2="329" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="379" y1="329" x2="399" y2="329" stroke="#CCD9DB" stroke-width="3"/>
+<rect x="410" y="301" width="40" height="56" rx="6" fill="#A74024"/>
+<rect x="413" y="304" width="34" height="50" rx="5" fill="#FCFCF8"/>
+<rect x="415" y="307" width="30" height="44" rx="4" fill="#006E66"/>
+<text x="430" y="335" font-size="17" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="461" y1="329" x2="481" y2="329" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="502" y1="329" x2="522" y2="329" stroke="#CCD9DB" stroke-width="3"/>
+<rect x="535" y="307" width="36" height="44" rx="4" fill="#E8EEEE"/>
+<text x="553" y="335" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">8</text>
+<line x1="584" y1="329" x2="604" y2="329" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="625" y1="329" x2="645" y2="329" stroke="#CCD9DB" stroke-width="3"/>
+<rect x="658" y="307" width="36" height="44" rx="4" fill="#E8EEEE"/>
+<text x="676" y="335" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">11</text>
+<line x1="707" y1="329" x2="727" y2="329" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="748" y1="329" x2="768" y2="329" stroke="#CCD9DB" stroke-width="3"/>
+<rect x="781" y="307" width="36" height="44" rx="4" fill="#E8EEEE"/>
+<text x="799" y="335" font-size="17" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">14</text>
+<text x="931" y="337" font-size="26" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">1/5</text>
+<text x="48" y="432" font-size="19" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Then 0 mod 5</text>
+<line x1="215" y1="425" x2="235" y2="425" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="256" y1="425" x2="276" y2="425" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="297" y1="425" x2="317" y2="425" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="338" y1="425" x2="358" y2="425" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="379" y1="425" x2="399" y2="425" stroke="#CCD9DB" stroke-width="3"/>
+<rect x="410" y="397" width="40" height="56" rx="6" fill="#A74024"/>
+<rect x="413" y="400" width="34" height="50" rx="5" fill="#FCFCF8"/>
+<rect x="415" y="403" width="30" height="44" rx="4" fill="#006E66"/>
+<text x="430" y="431" font-size="17" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="461" y1="425" x2="481" y2="425" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="502" y1="425" x2="522" y2="425" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="543" y1="425" x2="563" y2="425" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="584" y1="425" x2="604" y2="425" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="625" y1="425" x2="645" y2="425" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="666" y1="425" x2="686" y2="425" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="707" y1="425" x2="727" y2="425" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="748" y1="425" x2="768" y2="425" stroke="#CCD9DB" stroke-width="3"/>
+<line x1="789" y1="425" x2="809" y2="425" stroke="#CCD9DB" stroke-width="3"/>
+<text x="931" y="433" font-size="26" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">1</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The outline follows 5. Its row of possible companions shrinks from fifteen entries to five, then to one.</text>
+</g>
+</svg>

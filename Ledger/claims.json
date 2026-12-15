@@ -27635,5 +27635,387 @@
     ],
     "review": "PROOF_AUDIT.md · Session 042 · 15 December 2026 · CH27.CONJ001",
     "supersedes": null
+  },
+  {
+    "id": "CH27.LEM008",
+    "title": "The score forced by a cell",
+    "hypotheses": "Actual measurable predicates on the product of odd prime residue groups with Haar probability. A finite set of observed coordinates including the empty set.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.02",
+      "ARC.S10.03",
+      "GEN.P05"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.THM001",
+      "CH27.LEM001",
+      "CH27.THM001",
+      "CH23.THM036"
+    ],
+    "figures": [
+      "Figures/Original/CH27-32.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeFiltration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_filtration.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 043 · 15 December 2026 · CH27.LEM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.PROP008",
+    "title": "Exactly how much disagreement a projection hides",
+    "hypotheses": "Two predicates on the same address with the same finite observations.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "ARC.S10.02",
+      "GEN.P05"
+    ],
+    "uses": [
+      "CH27.LEM002",
+      "CH27.LEM008"
+    ],
+    "figures": [
+      "Figures/Original/CH27-33.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeFiltration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_filtration.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 043 · 15 December 2026 · CH27.PROP008",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM013",
+    "title": "The parent score is the average of its children",
+    "hypotheses": "A previously unread prime splits each parent under product Haar. The answer is a fixed binary test.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.02",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH01.THM001",
+      "CH10.THM002",
+      "CH27.PROP001",
+      "CH27.LEM008"
+    ],
+    "figures": [
+      "Figures/Original/CH27-34.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeFiltration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_filtration.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 043 · 15 December 2026 · CH27.THM013",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.COR011",
+    "title": "The exact decrease in disagreement",
+    "hypotheses": "Two conditionally independent continuations drawn inside a common cell selected by its mass.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.03",
+      "ARC.S07.05",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH27.THM013",
+      "CH23.COR011"
+    ],
+    "figures": [
+      "Figures/Original/CH27-35.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeFiltration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_filtration.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 043 · 15 December 2026 · CH27.COR011",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM014",
+    "title": "Convergence of the scores",
+    "hypotheses": "Every fixed exhaustive prime order and each measurable predicate, including completion of the product law.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.03",
+      "ARC.S07.05",
+      "ISO.R43"
+    ],
+    "uses": [
+      "CH27.PROP008",
+      "CH27.THM013",
+      "CH27.COR011",
+      "CH23.COR011"
+    ],
+    "figures": [
+      "Figures/Original/CH27-36.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeFiltration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_filtration.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 043 · 15 December 2026 · CH27.THM014",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.LEM009",
+    "title": "When every continuation agrees",
+    "hypotheses": "Every product address. A certificate fixes membership for all continuations. Every prime is eventually read.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH27.LEM008",
+      "CH27.THM013"
+    ],
+    "figures": [
+      "Figures/Original/CH27-37.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeFiltration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_filtration.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 043 · 15 December 2026 · CH27.LEM009",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.PROP009",
+    "title": "A score of one with no finite certificate anywhere",
+    "hypotheses": "Full product address space, including all continuations outside the ordinary integers. Predicates of probability one.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH27.LEM003",
+      "CH27.LEM008",
+      "CH27.COR011",
+      "CH27.THM014",
+      "CH27.LEM009"
+    ],
+    "figures": [
+      "Figures/Original/CH27-38.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeFiltration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_filtration.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 043 · 15 December 2026 · CH27.PROP009",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM015",
+    "title": "Identical scores and different waiting times",
+    "hypotheses": "First zero and first nonzero among odd primes in increasing order. Include addresses without witnesses.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.02",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH27.LEM003",
+      "CH27.LEM008",
+      "CH27.LEM009",
+      "CH27.PROP009"
+    ],
+    "figures": [
+      "Figures/Original/CH27-39.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeFiltration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_filtration.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 043 · 15 December 2026 · CH27.THM015",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.PROP010",
+    "title": "Which prime should we inspect next?",
+    "hypotheses": "At most k previously unread prime queries, no side information, independent randomization allowed. Finite menus or all odd primes.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH01.THM001",
+      "CH27.LEM003",
+      "CH27.THM015"
+    ],
+    "figures": [
+      "Figures/Original/CH27-40.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeFiltration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_filtration.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 043 · 15 December 2026 · CH27.PROP010",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM016",
+    "title": "The cheapest exact residue certificate",
+    "hypotheses": "Finite exact residue cylinders through the tested address, charged by the logarithm of their modulus. Price infinity when no yes certificate exists.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.02",
+      "GEN.P03",
+      "GEN.P06",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH27.LEM001",
+      "CH27.LEM003",
+      "CH27.LEM009",
+      "CH27.THM015",
+      "CH27.PROP010",
+      "CH20.THM002",
+      "CH20.COR002",
+      "CH27.COR006"
+    ],
+    "figures": [
+      "Figures/Original/CH27-41.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeFiltration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_filtration.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 043 · 15 December 2026 · CH27.THM016",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.COR012",
+    "title": "The best search with a fixed budget in bits",
+    "hypotheses": "Every path has total inspection cost at most b bits including misses. Any finite set of distinct odd primes with product at most two to the b is available.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.02",
+      "ARC.S10.03",
+      "GEN.P06",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH27.PROP010",
+      "CH27.THM016",
+      "CH20.THM002",
+      "CH20.COR002",
+      "CH27.COR006"
+    ],
+    "figures": [
+      "Figures/Original/CH27-42.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeFiltration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_filtration.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 043 · 15 December 2026 · CH27.COR012",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM017",
+    "title": "Every possible waiting law at constant score one",
+    "hypotheses": "Increasing odd primes. All conditional scores one, at least one exception for (167). The prescribed closed-set version permits arbitrary product addresses.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.02",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH27.LEM008",
+      "CH27.LEM009",
+      "CH27.PROP009"
+    ],
+    "figures": [
+      "Figures/Original/CH27-43.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeFiltration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_filtration.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 043 · 15 December 2026 · CH27.THM017",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.COR013",
+    "title": "The proportion of units measures continuity and the wait for certainty",
+    "hypotheses": "All scales k at least one for (171). Robin uses n above 5040 with a prime endpoint at least five covering the support.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.02",
+      "GEN.P03",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH27.THM007",
+      "CH27.THM008",
+      "CH27.COR007",
+      "CH27.THM015",
+      "CH27.THM016",
+      "CH27.COR012"
+    ],
+    "figures": [
+      "Figures/Original/CH27-44.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeFiltration.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_filtration.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 043 · 15 December 2026 · CH27.COR013",
+    "supersedes": null
   }
 ]

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-39-title pt27-39-desc">
+<title id="pt27-39-title">Equal probability, different waiting times</title>
+<desc id="pt27-39-desc">The chance of still seeking a zero is the fraction of units. The chance of still seeking a nonzero is one divided by the product of the primes read. Their expected waits are infinite and less than 3/2.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.39</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Equal probability, different waiting times</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Read the odd primes in order. Each point gives the probability of still having no witness after k readings.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="83" y1="420.0" x2="624" y2="420.0" stroke="#516779" stroke-width="1"/>
+<text x="71" y="425.0" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0</text>
+<line x1="83" y1="361.5" x2="624" y2="361.5" stroke="#CCD9DB" stroke-width="1"/>
+<text x="71" y="366.5" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1/4</text>
+<line x1="83" y1="303.0" x2="624" y2="303.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="71" y="308.0" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1/2</text>
+<line x1="83" y1="244.5" x2="624" y2="244.5" stroke="#CCD9DB" stroke-width="1"/>
+<text x="71" y="249.5" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">3/4</text>
+<line x1="83" y1="186.0" x2="624" y2="186.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="71" y="191.0" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1</text>
+<text x="98" y="449" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<text x="162" y="449" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<text x="226" y="449" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<text x="290" y="449" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<text x="354" y="449" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<text x="418" y="449" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<text x="482" y="449" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<text x="546" y="449" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">7</text>
+<text x="610" y="449" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">8</text>
+<polyline points="98.0,186.0 162.0,264.0 226.0,295.2 290.0,313.029 354.0,322.753 418.0,330.234 482.0,335.514 546.0,339.961 610.0,343.441" fill="none" stroke="#006E66" stroke-width="2.5"/>
+<circle cx="98" cy="186.0" r="5" fill="#006E66"/>
+<circle cx="162" cy="264.0" r="5" fill="#006E66"/>
+<circle cx="226" cy="295.2" r="5" fill="#006E66"/>
+<circle cx="290" cy="313.029" r="5" fill="#006E66"/>
+<circle cx="354" cy="322.753" r="5" fill="#006E66"/>
+<circle cx="418" cy="330.234" r="5" fill="#006E66"/>
+<circle cx="482" cy="335.514" r="5" fill="#006E66"/>
+<circle cx="546" cy="339.961" r="5" fill="#006E66"/>
+<circle cx="610" cy="343.441" r="5" fill="#006E66"/>
+<polyline points="98.0,186.0 162.0,342.0 226.0,404.4 290.0,417.771 354.0,419.797 418.0,419.984 482.0,419.999 546.0,420.0 610.0,420.0" fill="none" stroke="#215EA6" stroke-width="2.5"/>
+<circle cx="98" cy="186.0" r="5" fill="#215EA6"/>
+<circle cx="162" cy="342.0" r="5" fill="#215EA6"/>
+<circle cx="226" cy="404.4" r="5" fill="#215EA6"/>
+<circle cx="290" cy="417.771" r="5" fill="#215EA6"/>
+<circle cx="354" cy="419.797" r="5" fill="#215EA6"/>
+<circle cx="418" cy="419.984" r="5" fill="#215EA6"/>
+<circle cx="482" cy="419.999" r="5" fill="#215EA6"/>
+<circle cx="546" cy="420.0" r="5" fill="#215EA6"/>
+<circle cx="610" cy="420.0" r="5" fill="#215EA6"/>
+<circle cx="98" cy="186.0" r="6" fill="#102D47"/>
+<text x="343" y="480" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Number of primes read</text>
+<line x1="646" y1="155" x2="646" y2="474" stroke="#CCD9DB" stroke-width="1"/>
+<circle cx="682" cy="192" r="6" fill="#006E66"/>
+<text x="699" y="199" font-size="21" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">First zero</text>
+<text x="674" y="241" font-size="18" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">After three primes     16/35</text>
+<text x="674" y="283" font-size="21" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">Infinite mean wait</text>
+<circle cx="682" cy="345" r="6" fill="#215EA6"/>
+<text x="699" y="352" font-size="21" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">First nonzero</text>
+<text x="674" y="394" font-size="18" fill="#516779" font-weight="500" text-anchor="start" letter-spacing="0">After three primes     1/105</text>
+<text x="674" y="436" font-size="21" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">Mean wait below 3/2</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Both tests have a witness almost surely. Adding the probabilities of still waiting gives the mean wait.</text>
+</g>
+</svg>

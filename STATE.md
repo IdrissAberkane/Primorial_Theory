@@ -1,5 +1,13 @@
 # Primorial Theory · Current state
 
+**Session 043 · 15 December 2026 · [Chapter 27 X–XIII](Chapters/CH27.md#primorial-logic) · [Verification](Sessions/043.md) · Prompt 14 of 40 complete**
+
+The three continuation chapters are written. Chapter 27 closes with the boundary criterion (151), the distinction between certificate and search prices (160)–(165), the characterization of all waiting laws at score one (167) and the bridge back to Robin (171)–(172). The strong Primorial Conjecture is open. The chapter has 49 proved results, one open conjecture, 44 figures and 103 Lean excerpts. Book IX contains 202 entries. The whole project contains 962 records, including three open entries.
+
+**Delivery.** The [reading copy renderer](Tools/ch27_reading_copy.py) covers all thirteen sections of Chapter 27. The [final book](Foundations/ASSEMBLY.md) remains one self-contained offline HTML for all nine books. Keep original sources unchanged. Full assembly is deferred until requested.
+
+**Next means prompt 15 of the [grand roadmap](GRAND_ROADMAP.md), recovery of the physical mirror arguments.** Use sections 03 and 07 of the plan. Match DIA.L09, L10, L12, L23, L24 and L31 to their first natural uses. Check legality, normalization and exceptions in that order. In particular inspect CH02.PROP002, the physical S and G identities in Chapters 7 and 9, and the two rails in CH24.PROP007. Recover simultaneous survival at every depth for L10. Trace L22 and the colour-mass consequences. Preserve the historical $3/2$ example of L31 separately from the current $9/8$ convention. Record corrections and downstream uses. Prompt 16 is the full source register. Use session 044.
+
 **Session 042 · 15 December 2026 · [Chapter 27 VII–IX](Chapters/CH27.md#ordered-trials) · [Verification](Sessions/042.md) · Prompt 13 of 40 complete**
 
 Equations (89)–(133) recover countable quantifiers in order, identify the two different diagonal behaviours, and compute the cost of changing names and repeating a joint test. The conjecture uses a bound per independent trial, uniform across matched resolutions, and exact invariance for symmetries and uniform refinements. CH27.CONJ001 is open. The chapter contains 36 proved results, one open conjecture, 31 figures and 77 Lean excerpts. There are 949 project records, including three open entries.

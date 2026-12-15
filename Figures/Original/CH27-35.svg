@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-35-title pt27-35-desc">
+<title id="pt27-35-title">The first prime determines the first drop</title>
+<desc id="pt27-35-desc">Before any reading the expected disagreement is 112/225. With 3 read first it falls to 48/225. With 5 first it falls to 80/225. After both readings it is zero.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.35</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The first prime determines the first drop</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Vertical scale in units of 1/225. Compare two independent continuations given the same readings.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="91" y1="433" x2="623" y2="433" stroke="#516779" stroke-width="1"/>
+<text x="75" y="439" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0</text>
+<line x1="91" y1="373" x2="623" y2="373" stroke="#CCD9DB" stroke-width="1"/>
+<text x="75" y="379" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">30</text>
+<line x1="91" y1="313" x2="623" y2="313" stroke="#CCD9DB" stroke-width="1"/>
+<text x="75" y="319" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">60</text>
+<line x1="91" y1="253" x2="623" y2="253" stroke="#CCD9DB" stroke-width="1"/>
+<text x="75" y="259" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">90</text>
+<line x1="91" y1="193" x2="623" y2="193" stroke="#CCD9DB" stroke-width="1"/>
+<text x="75" y="199" font-size="17" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">120</text>
+<text x="123" y="468" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Neither</text>
+<text x="357" y="468" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">One prime</text>
+<text x="591" y="468" font-size="18" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Both</text>
+<polyline points="123.0,209.0 357.0,337.0 591.0,433.0" fill="none" stroke="#006E66" stroke-width="3"/>
+<circle cx="357" cy="337" r="7" fill="#006E66"/>
+<text x="357" y="370" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">48</text>
+<polyline points="123.0,209.0 357.0,273.0 591.0,433.0" fill="none" stroke="#215EA6" stroke-width="3"/>
+<circle cx="357" cy="273" r="7" fill="#215EA6"/>
+<text x="357" y="256" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">80</text>
+<circle cx="123" cy="209" r="7" fill="#102D47"/>
+<text x="123" y="191" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">112</text>
+<circle cx="591" cy="433" r="7" fill="#102D47"/>
+<text x="591" y="415" font-size="20" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="654" y1="157" x2="654" y2="474" stroke="#CCD9DB" stroke-width="1"/>
+<text x="692" y="188" font-size="22" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">First drop</text>
+<circle cx="699" cy="229" r="6" fill="#006E66"/>
+<text x="717" y="235" font-size="20" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">Read 3 first</text>
+<text x="693" y="277" font-size="26" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">64/225</text>
+<circle cx="699" cy="347" r="6" fill="#215EA6"/>
+<text x="717" y="353" font-size="20" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">Read 5 first</text>
+<text x="693" y="395" font-size="26" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">32/225</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Reading 3 first reduces mean disagreement twice as much as reading 5 first. Both orders finish at zero.</text>
+</g>
+</svg>

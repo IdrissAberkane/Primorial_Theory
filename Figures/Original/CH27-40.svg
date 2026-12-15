@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-40-title pt27-40-desc">
+<title id="pt27-40-title">Which two primes should we inspect?</title>
+<desc id="pt27-40-desc">In the search for zero, 3 and 5 give the smallest miss probability of 8/15. In the search for a nonzero, 5 and 7 give the smallest miss probability of 1/35.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.40</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Which two primes should we inspect?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Choose two distinct primes from 3, 5 and 7. A shorter bar means a lower chance of missing the witness.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="100" y="177" font-size="19" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">Pair</text>
+<text x="100" y="239" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">3 and 5</text>
+<text x="100" y="313" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">3 and 7</text>
+<text x="100" y="387" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">5 and 7</text>
+<text x="358" y="177" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">Seek a zero</text>
+<rect x="200" y="216" width="236" height="32" rx="2" fill="#E8EEEE"/>
+<rect x="200" y="216" width="167.822" height="32" rx="2" fill="#006E66"/>
+<text x="529" y="239" font-size="20" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">8/15</text>
+<rect x="200" y="290" width="236" height="32" rx="2" fill="#E8EEEE"/>
+<rect x="200" y="290" width="179.81" height="32" rx="2" fill="#CCD9DB"/>
+<text x="529" y="313" font-size="20" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">4/7</text>
+<rect x="200" y="364" width="236" height="32" rx="2" fill="#E8EEEE"/>
+<rect x="200" y="364" width="215.771" height="32" rx="2" fill="#CCD9DB"/>
+<text x="529" y="387" font-size="20" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">24/35</text>
+<line x1="200" y1="415" x2="436" y2="415" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="200" y1="411" x2="200" y2="421" stroke="#516779" stroke-width="1"/>
+<text x="200" y="448" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="436" y1="411" x2="436" y2="421" stroke="#516779" stroke-width="1"/>
+<text x="436" y="448" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3/4</text>
+<text x="767" y="177" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">Seek a nonzero</text>
+<rect x="609" y="216" width="236" height="32" rx="2" fill="#E8EEEE"/>
+<rect x="609" y="216" width="209.778" height="32" rx="2" fill="#CCD9DB"/>
+<text x="938" y="239" font-size="20" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">1/15</text>
+<rect x="609" y="290" width="236" height="32" rx="2" fill="#E8EEEE"/>
+<rect x="609" y="290" width="149.841" height="32" rx="2" fill="#CCD9DB"/>
+<text x="938" y="313" font-size="20" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">1/21</text>
+<rect x="609" y="364" width="236" height="32" rx="2" fill="#E8EEEE"/>
+<rect x="609" y="364" width="89.905" height="32" rx="2" fill="#215EA6"/>
+<text x="938" y="387" font-size="20" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">1/35</text>
+<line x1="609" y1="415" x2="845" y2="415" stroke="#CCD9DB" stroke-width="2"/>
+<line x1="609" y1="411" x2="609" y2="421" stroke="#516779" stroke-width="1"/>
+<text x="609" y="448" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="845" y1="411" x2="845" y2="421" stroke="#516779" stroke-width="1"/>
+<text x="845" y="448" font-size="17" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3/40</text>
+<line x1="566" y1="159" x2="566" y2="469" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The scales differ by a factor of ten. Both minima hold even if the second choice depends on the first reading.</text>
+</g>
+</svg>
