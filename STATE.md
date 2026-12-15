@@ -1,5 +1,13 @@
 # Primorial Theory · Current state
 
+**Session 044 · 15 December 2026 · [Physical mirrors](Foundations/PHYSICAL_MIRRORS.md) · [Verification](Sessions/044.md) · Prompt 15 of 40 complete**
+
+The six flagged source arguments and DIA.L22 have full proofs in [Chapter 2](Chapters/CH02.md#physical-mirrors), [Chapter 3](Chapters/CH03.md#mirror-descent), [Chapter 7](Chapters/CH07.md#mirror-histories) and [Chapter 15](Chapters/CH15.md#mirror-colours). Eight earlier entries now use these results explicitly. At maximal cuts the seeds are C and B. At earlier cuts they are both A. The historical two-rail share $448/511$ uses $s=3/2$. At the working exponent $s=9/8$ the A share of an A pair is about $79.72\%$. No earlier mathematical status changed. The 27 chapters contain 966 proved and three open records.
+
+**Delivery.** The [reading copy renderer](Tools/physical_mirror_reader.py) selects the seven proofs, diagrams and 14 Lean excerpts for a single offline HTML reading copy. The final [one-file book](Foundations/ASSEMBLY.md) is deferred until requested. Preserve all sources.
+
+**Next means prompt 16 of the [grand roadmap](GRAND_ROADMAP.md), the full source register.** Use session 045. Record provisional dispositions for all 160 numbered entries and 84 discussion headings. Review the original 73 chapter assignment differences, including the three newly matched in session 044. Check the 16 discussion headings without a direct citation, unnumbered derivations and source-only figures, computations and diagrams. Preserve both locators when VX and PFM Appendix B overlap. Queue specific proof obligations for the book passes. Reuse the [physical mirror comparison](Foundations/PHYSICAL_MIRRORS.md). The [publication audit](Tools/publication_audit.py) now finds 552 of 622 assignments cited in the assigned chapter. A citation alone does not establish equivalence.
+
 **Session 043 · 15 December 2026 · [Chapter 27 X–XIII](Chapters/CH27.md#primorial-logic) · [Verification](Sessions/043.md) · Prompt 14 of 40 complete**
 
 The three continuation chapters are written. Chapter 27 closes with the boundary criterion (151), the distinction between certificate and search prices (160)–(165), the characterization of all waiting laws at score one (167) and the bridge back to Robin (171)–(172). The strong Primorial Conjecture is open. The chapter has 49 proved results, one open conjecture, 44 figures and 103 Lean excerpts. Book IX contains 202 entries. The whole project contains 962 records, including three open entries.

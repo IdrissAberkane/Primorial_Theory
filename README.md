@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Physical mirrors](Foundations/PHYSICAL_MIRRORS.md) follows the two paths from 121 to 31 and 63, proves which adjacent launches survive at every depth, and partitions the positive odd integers into disjoint pairs of V rays. [Session 044](Sessions/044.md) records the seven new proofs and their downstream uses. The [offline reader](Tools/physical_mirror_reader.py) draws these passages from Chapters 2, 3, 7 and 15.
+
 [Chapter 1 · The hereditary Primorial fractal and its conservation laws](Chapters/CH01.md) opens with the twenty integers from 6 to 25. It derives the exact cost of a refinement, isolates interactions between several directions and follows the same observations through legal affine words. There are 13 results with proofs, nine [coloured diagrams](Figures/README.md) and five [new Lean units](Lean/README.md).
 
 [Chapter 2 · The divisor hypercube and its embedded symmetries](Chapters/CH02.md) shows how a mirror can preserve every selected residue count yet move every full residue out of a window. It gives the exact loss at each length, the total over a period, and the division of energy among reflection parities. The [second session](Sessions/002.md) records 13 more results and their checks.

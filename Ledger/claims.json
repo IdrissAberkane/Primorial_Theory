@@ -779,6 +779,87 @@
     "supersedes": null
   },
   {
+    "id": "CH02.LEM005",
+    "title": "Two physical paths from one ternary signature",
+    "hypotheses": "Positive odd x, unpruned ACV. Every positive cut of the valuation of 2x+1.",
+    "status": "proved",
+    "sources": [
+      "DIA.L02",
+      "DIA.L09"
+    ],
+    "uses": [
+      "CH01.PROP003"
+    ],
+    "figures": [
+      "Figures/Original/CH02-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhysicalMirrors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/physical_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH02.LEM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH02.THM006",
+    "title": "The alternating palindrome at every depth",
+    "hypotheses": "Launch labels from the first V ray, d positive horizontal actions and r nonnegative residual trits.",
+    "status": "proved",
+    "sources": [
+      "DIA.L03",
+      "DIA.L06",
+      "DIA.L09",
+      "DIA.L10"
+    ],
+    "uses": [
+      "CH01.LEM005",
+      "CH02.PROP002",
+      "CH02.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH02-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhysicalMirrors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/physical_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH02.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH02.PROP003",
+    "title": "The cost of complementing a word",
+    "hypotheses": "Pure nonempty words, all ticks modulo three to the word length, integral legality.",
+    "status": "proved",
+    "sources": [
+      "DIA.L02",
+      "DIA.L03",
+      "DIA.L12"
+    ],
+    "uses": [
+      "CH01.LEM005",
+      "CH02.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH02-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhysicalMirrors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/physical_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH02.PROP003",
+    "supersedes": null
+  },
+  {
     "id": "CH03.LEM001",
     "title": "Integer domains of arbitrary affine words",
     "hypotheses": "Positive affine multipliers and denominators, signed integer offsets. Test each prefix for exact division.",
@@ -961,6 +1042,34 @@
     "supersedes": null
   },
   {
+    "id": "CH03.PROP005",
+    "title": "The launch interval for a return below a binary ceiling",
+    "hypotheses": "Unpruned ACV prefix and j positive A steps or a lower pincer of length j. Consecutive size-eligible launches on a complete residue clock.",
+    "status": "proved",
+    "sources": [
+      "DIA.L09",
+      "DIA.L13",
+      "DIA.L21",
+      "DIA.L22"
+    ],
+    "uses": [
+      "CH01.THM004",
+      "CH02.LEM005"
+    ],
+    "figures": [
+      "Figures/Original/CH03-04a.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhysicalMirrors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/physical_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH03.PROP005",
+    "supersedes": null
+  },
+  {
     "id": "CH03.PROP002",
     "title": "The exact addresses of 31 and 27",
     "hypotheses": "Reduced addresses for the odd targets 31 and 27. Coefficients and offsets expressed in u.",
@@ -977,7 +1086,8 @@
       "CH03.THM001",
       "CH03.LEM002",
       "CH03.THM002",
-      "CH03.COR001"
+      "CH03.COR001",
+      "CH03.PROP005"
     ],
     "figures": [
       "Figures/Original/CH03-01.svg",
@@ -1054,6 +1164,33 @@
       "Certificates/ch03_clocks.py"
     ],
     "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH03.THM006",
+    "title": "Every positive odd integer belongs to one pair of rails",
+    "hypotheses": "All positive odds, arbitrary nonmaximal or maximal cuts, reduced X depth from one including infinity.",
+    "status": "proved",
+    "sources": [
+      "DIA.L01",
+      "DIA.L09",
+      "DIA.L23"
+    ],
+    "uses": [
+      "CH02.LEM005",
+      "CH03.THM002"
+    ],
+    "figures": [
+      "Figures/Original/CH03-06a.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhysicalMirrors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/physical_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH03.THM006",
     "supersedes": null
   },
   {
@@ -3037,7 +3174,8 @@
       "CH07.LEM001",
       "CH03.THM002",
       "CH06.PROP001",
-      "CH01.LEM005"
+      "CH01.LEM005",
+      "CH02.LEM005"
     ],
     "figures": [
       "Figures/Original/CH07-07.svg"
@@ -3050,6 +3188,33 @@
       "Certificates/ch07_exchange.py"
     ],
     "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH07.PROP006",
+    "title": "The binary cylinder of a mirror history",
+    "hypotheses": "Every finite list of mirror labels, child first, retaining the unpruned parent of one. Population of all positive odds.",
+    "status": "proved",
+    "sources": [
+      "DIA.L04",
+      "DIA.L23",
+      "DIA.L24"
+    ],
+    "uses": [
+      "CH03.THM006",
+      "CH07.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH07-02a.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhysicalMirrors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/physical_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH07.PROP006",
     "supersedes": null
   },
   {
@@ -3078,7 +3243,8 @@
       "CH01.LEM005",
       "CH01.PROP001",
       "CH04.PROP001",
-      "CH04.THM003"
+      "CH04.THM003",
+      "CH03.PROP005"
     ],
     "figures": [
       "Figures/Original/CH07-03.svg"
@@ -4844,7 +5010,8 @@
       "CH01.LEM005",
       "CH07.COR001",
       "CH09.LEM005",
-      "CH09.THM007"
+      "CH09.THM007",
+      "CH02.LEM005"
     ],
     "figures": [
       "Figures/Original/CH09-10.svg"
@@ -8760,7 +8927,8 @@
     ],
     "uses": [
       "CH13.LEM006",
-      "CH07.COR001"
+      "CH07.COR001",
+      "CH02.LEM005"
     ],
     "figures": [
       "Figures/Original/CH13-11.svg"
@@ -10170,6 +10338,34 @@
     "supersedes": null
   },
   {
+    "id": "CH15.PROP009",
+    "title": "The physical colour weights of two rails",
+    "hypotheses": "Complete disjoint families on the odds including seeds. Physical exponent greater than one. Finite-type deletion test subject to its cap assumptions.",
+    "status": "proved",
+    "sources": [
+      "DIA.L23",
+      "DIA.L25",
+      "DIA.L31"
+    ],
+    "uses": [
+      "CH03.THM006",
+      "CH08.THM010",
+      "CH15.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH15-02a.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PhysicalMirrors.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/physical_mirrors.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH15.PROP009",
+    "supersedes": null
+  },
+  {
     "id": "CH15.LEM002",
     "title": "One trit per completed X and a binomial law per bit",
     "hypotheses": "Independent binary Haar carrier, arbitrary initial ternary law, and complete inverse labels from a fixed budget of itinerary code bits.",
@@ -10759,7 +10955,8 @@
     "uses": [
       "CH03.THM002",
       "CH08.THM010",
-      "CH14.LEM007"
+      "CH14.LEM007",
+      "CH15.PROP009"
     ],
     "figures": [
       "Figures/Original/CH15-13.svg"
@@ -19799,7 +19996,8 @@
       "CH15.THM008",
       "CH15.PROP008",
       "CH23.LEM008",
-      "CH23.COR008"
+      "CH23.COR008",
+      "CH15.PROP009"
     ],
     "figures": [
       "Figures/Original/CH24-14.svg"
@@ -20039,7 +20237,8 @@
       "CH04.EX001",
       "CH07.COR001",
       "CH09.THM007",
-      "CH09.PROP004"
+      "CH09.PROP004",
+      "CH03.PROP005"
     ],
     "figures": [
       "Figures/Original/CH09-27.svg"

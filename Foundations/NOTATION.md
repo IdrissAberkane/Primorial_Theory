@@ -433,6 +433,8 @@ Endpoint colours in **A, B, C** order are blue, red, green. Their $x$ residues a
 
 ### Counting conventions
 
+**[Physical mirrors](PHYSICAL_MIRRORS.md).** The odd start in $2x+1=3^\ell M$ is $x$, so $4u-1=3^\ell M$ in the half-coordinate. Locally $z=2^\ell M-1$ denotes a seed in the odd coordinate. Its partner is $S(z)$. Each cut $1\le\ell\le v_3(2x+1)$ defines a different family. Use $\kappa$ for reduced X depth, infinite on unreached integers. The history label $(\ell,j)$ has $j=2t$ or $2t+1$ on the lower or upper rail at V position $t$. It fixes $\ell+j+1$ binary digits beyond oddness. History totals are $K=\sum\ell_i$ and $E=\sum(\ell_i+j_i+1)$. Unpruned histories retain the parent of 1. Complete physical rays include the seed at $t=0$ and use $\rho=4^{-s}$.
+
 | Population | Index and endpoint rule | Source |
 | --- | --- | --- |
 | Reduced root-1 closure | Omit $C(1)=1$. For other roots retain cycle hypotheses when identifying address counts with distinct endpoints. | [DIA#l01][], [GEN#P16][]–[GEN#P17][] |

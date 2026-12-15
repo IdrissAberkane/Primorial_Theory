@@ -34,15 +34,20 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH02.LEM004](Chapters/CH02.md) | Resolving a histogram by conductor and mirror parity | proved | CH02.THM001, CH02.THM002, CH01.LEM003 | partial |
 | [CH02.THM005](Chapters/CH02.md) | Exact equipartition among the even mirror parities | proved | CH02.LEM004, CH02.THM002, CH02.THM004, CH01.LEM003, CH01.THM002 | partial |
 | [CH02.PROP002](Chapters/CH02.md) | Prefix faces and the orientation of every launch column | proved | CH02.LEM001, CH01.THM004, CH01.LEM005, CH01.PROP003 | partial |
+| [CH02.LEM005](Chapters/CH02.md) | Two physical paths from one ternary signature | proved | CH01.PROP003 | partial |
+| [CH02.THM006](Chapters/CH02.md) | The alternating palindrome at every depth | proved | CH01.LEM005, CH02.PROP002, CH02.LEM005 | partial |
+| [CH02.PROP003](Chapters/CH02.md) | The cost of complementing a word | proved | CH01.LEM005, CH02.PROP002 | partial |
 | [CH03.LEM001](Chapters/CH03.md) | Integer domains of arbitrary affine words | proved | CH01.LEM001, CH01.THM004 | partial |
 | [CH03.THM001](Chapters/CH03.md) | Simultaneous constraints in the Diophantine atlas | proved | CH03.LEM001, CH01.LEM001, CH02.LEM002 | partial |
 | [CH03.PROP001](Chapters/CH03.md) | Radix addresses and the cost of a change of alphabet | proved | CH03.LEM001, CH03.THM001 | partial |
 | [CH03.LEM002](Chapters/CH03.md) | The two edges of the SG Pascal triangle | proved | CH03.PROP001 | partial |
 | [CH03.THM002](Chapters/CH03.md) | The ACV parent and the exact first-hit count | proved | CH03.LEM001 | partial |
 | [CH03.COR001](Chapters/CH03.md) | The rooted Gödel code and the joint binary suffix | proved | CH03.LEM001, CH03.LEM002, CH03.THM002, CH01.THM004, CH01.PROP003 | partial |
-| [CH03.PROP002](Chapters/CH03.md) | The exact addresses of 31 and 27 | proved | CH03.LEM001, CH03.THM001, CH03.LEM002, CH03.THM002, CH03.COR001 | partial |
+| [CH03.PROP005](Chapters/CH03.md) | The launch interval for a return below a binary ceiling | proved | CH01.THM004, CH02.LEM005 | partial |
+| [CH03.PROP002](Chapters/CH03.md) | The exact addresses of 31 and 27 | proved | CH03.LEM001, CH03.THM001, CH03.LEM002, CH03.THM002, CH03.COR001, CH03.PROP005 | partial |
 | [CH03.PROP003](Chapters/CH03.md) | The eight-V section closes exactly | proved | CH03.THM002, CH03.PROP002 | partial |
 | [CH03.LEM003](Chapters/CH03.md) | Forced tails and the Mersenne ancestor | proved | CH03.LEM002, CH03.THM002, CH03.PROP002 | partial |
+| [CH03.THM006](Chapters/CH03.md) | Every positive odd integer belongs to one pair of rails | proved | CH02.LEM005, CH03.THM002 | partial |
 | [CH03.THM003](Chapters/CH03.md) | Opposite changes on the same pair of reached points | proved | CH03.LEM002, CH03.THM002, CH03.LEM003 | partial |
 | [CH03.LEM004](Chapters/CH03.md) | A bounded cost for continuing indefinitely | proved | CH03.THM002 | partial |
 | [CH03.THM004](Chapters/CH03.md) | Relative arithmetic dimensionality and complexity inversion | proved | CH03.LEM002, CH03.THM002, CH03.PROP002, CH03.LEM004 | partial |
@@ -110,8 +115,9 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH07.LEM001](Chapters/CH07.md) | The two strips and the exact local scale | proved | CH01.THM004, CH04.PROP001 | partial |
 | [CH07.THM001](Chapters/CH07.md) | The hereditary Baker theorem for a chain of carriers | proved | CH07.LEM001, CH03.LEM001 | partial |
 | [CH07.PROP001](Chapters/CH07.md) | Joining two μ-arithmetics across a shared prime | proved | CH07.THM001, CH03.THM001 | partial |
-| [CH07.COR001](Chapters/CH07.md) | Synchronized occupation and the boundary of addresses | proved | CH07.LEM001, CH03.THM002, CH06.PROP001, CH01.LEM005 | partial |
-| [CH07.LEM002](Chapters/CH07.md) | A moving launch and a fixed-budget launch | proved | CH07.LEM001, CH01.LEM005, CH01.PROP001, CH04.PROP001, CH04.THM003 | partial |
+| [CH07.COR001](Chapters/CH07.md) | Synchronized occupation and the boundary of addresses | proved | CH07.LEM001, CH03.THM002, CH06.PROP001, CH01.LEM005, CH02.LEM005 | partial |
+| [CH07.PROP006](Chapters/CH07.md) | The binary cylinder of a mirror history | proved | CH03.THM006, CH07.COR001 | partial |
+| [CH07.LEM002](Chapters/CH07.md) | A moving launch and a fixed-budget launch | proved | CH07.LEM001, CH01.LEM005, CH01.PROP001, CH04.PROP001, CH04.THM003, CH03.PROP005 | partial |
 | [CH07.THM002](Chapters/CH07.md) | Independent residual digits at every intermediate stop | proved | CH07.LEM001, CH07.LEM002, CH06.LEM002 | partial |
 | [CH07.LEM003](Chapters/CH07.md) | Stopping at a carrier resolution | proved | CH07.LEM001, CH01.PROP003 | partial |
 | [CH07.THM003](Chapters/CH07.md) | First visits and the exact steering radius | proved | CH07.LEM001, CH07.LEM002, CH07.LEM003, CH07.COR001 | partial |
@@ -169,7 +175,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH09.PROP003](Chapters/CH09.md) | The exact time to a fresh phase | proved | CH09.THM006, CH09.LEM004, CH07.LEM002 | partial |
 | [CH09.LEM005](Chapters/CH09.md) | Numerical capacity and the backward block decoder | proved | CH07.COR001 | partial |
 | [CH09.THM007](Chapters/CH09.md) | The eight-V extremum and the first tied maximum | proved | CH07.COR001, CH08.THM002, CH09.LEM005 | partial |
-| [CH09.PROP004](Chapters/CH09.md) | The horizontal clock and the pincer staircase to 27 | proved | CH01.LEM005, CH07.COR001, CH09.LEM005, CH09.THM007 | partial |
+| [CH09.PROP004](Chapters/CH09.md) | The horizontal clock and the pincer staircase to 27 | proved | CH01.LEM005, CH07.COR001, CH09.LEM005, CH09.THM007, CH02.LEM005 | partial |
 | [CH09.LEM006](Chapters/CH09.md) | A local inequality for a finite set of horizontal choices | proved | CH07.COR001, CH09.PROP002 | partial |
 | [CH09.THM008](Chapters/CH09.md) | A uniform reproduction factor of 29/10 | proved | CH09.LEM006, CH09.LEM001, CH09.PROP002, CH07.COR001 | partial |
 | [CH09.LEM007](Chapters/CH09.md) | How much budget reaches the last half? | proved | CH07.LEM002, CH08.LEM003, CH08.PROP003 | partial |
@@ -303,7 +309,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH13.PROP005](Chapters/CH13.md) | When do legal suffixes preserve the extremes? | proved | CH06.THM002, CH10.LEM005 | partial |
 | [CH13.COR005](Chapters/CH13.md) | Sharp amplification before the selected ACV row becomes Haar | proved | CH11.PROP009, CH13.PROP005 | partial |
 | [CH13.LEM006](Chapters/CH13.md) | Reading both ends of a word from its remainder | proved | CH08.LEM005, CH08.COR004, CH01.PROP003, CH07.LEM002 | partial |
-| [CH13.THM006](Chapters/CH13.md) | Simultaneous exchanges preserve every output gap | proved | CH13.LEM006, CH07.COR001 | partial |
+| [CH13.THM006](Chapters/CH13.md) | Simultaneous exchanges preserve every output gap | proved | CH13.LEM006, CH07.COR001, CH02.LEM005 | partial |
 | [CH13.PROP006](Chapters/CH13.md) | The first eleven consecutive outputs at a common cost | proved | CH13.LEM006, CH13.THM006, CH07.COR001, CH01.PROP003 | partial |
 | [CH13.COR006](Chapters/CH13.md) | Repeating consecutive blocks at one multiplier height | proved | CH13.PROP006, CH07.LEM002, CH07.LEM001 | partial |
 | [CH13.LEM007](Chapters/CH13.md) | Charges at the last root trit | proved | CH03.LEM001, CH07.LEM002 | partial |
@@ -354,6 +360,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH15.THM001](Chapters/CH15.md) | The protected arithmetic mixing theorem | proved | CH15.LEM001, CH10.LEM003, CH13.THM001 | partial |
 | [CH15.PROP001](Chapters/CH15.md) | Exact protection by sedimentation | proved | CH15.THM001, CH10.PROP005 | partial |
 | [CH15.COR001](Chapters/CH15.md) | When entire packets must be removed together | proved | CH15.THM001, CH15.PROP001, CH14.LEM007 | partial |
+| [CH15.PROP009](Chapters/CH15.md) | The physical colour weights of two rails | proved | CH03.THM006, CH08.THM010, CH15.COR001 | partial |
 | [CH15.LEM002](Chapters/CH15.md) | One trit per completed X and a binomial law per bit | proved | CH07.LEM003, CH07.LEM005, CH10.LEM001 | partial |
 | [CH15.THM002](Chapters/CH15.md) | Exact loss of rank when the itinerary is hidden | proved | CH15.LEM002, CH07.THM007 | partial |
 | [CH15.PROP002](Chapters/CH15.md) | Two stationary laws and the exact overlap identity | proved | CH15.THM002, CH07.COR004, CH07.THM007 | partial |
@@ -374,7 +381,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH15.THM006](Chapters/CH15.md) | A complete packet of bounded diameter from every reached start | proved | CH15.LEM006, CH07.LEM002, CH13.PROP006, CH13.COR006 | partial |
 | [CH15.PROP006](Chapters/CH15.md) | Many disjoint packets in every sufficiently high narrow band | proved | CH15.THM006, CH11.LEM008, CH11.THM008, CH07.COR001 | partial |
 | [CH15.COR006](Chapters/CH15.md) | Permanent mass after an arbitrarily long vertical continuation | proved | CH15.PROP006, CH15.LEM006, CH10.LEM005 | partial |
-| [CH15.LEM007](Chapters/CH15.md) | The two phase tests for outstanding mass | proved | CH03.THM002, CH08.THM010, CH14.LEM007 | partial |
+| [CH15.LEM007](Chapters/CH15.md) | The two phase tests for outstanding mass | proved | CH03.THM002, CH08.THM010, CH14.LEM007, CH15.PROP009 | partial |
 | [CH15.THM007](Chapters/CH15.md) | Exact worst case with conditional trit errors | proved | CH15.LEM007 | partial |
 | [CH15.PROP007](Chapters/CH15.md) | A permanent improvement from vertical waiting | proved | CH15.THM007, CH15.LEM007, CH07.LEM002 | partial |
 | [CH15.COR007](Chapters/CH15.md) | A ten-renewal test with exceptions | proved | CH15.LEM007, CH15.THM007, CH15.PROP007, CH03.THM002 | partial |
@@ -686,7 +693,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH24.COR006](Chapters/CH24.md) | Exact mixed phases with vanishing numerical occupation | proved | CH24.PROP006, CH24.THM006, CH09.COR006, CH23.LEM006, CH07.COR001 | partial |
 | [CH24.LEM007](Chapters/CH24.md) | The signed reading and the mass still missing | proved | CH03.THM002, CH15.LEM007, CH15.LEM008, CH15.PROP008 | partial |
 | [CH24.THM007](Chapters/CH24.md) | Exact equilibrium and two recurrent tests | proved | CH24.LEM007, CH13.COR007, CH15.COR007, CH15.COR008, CH23.COR008 | partial |
-| [CH24.PROP007](Chapters/CH24.md) | A signed test on five trits of missing seeds | proved | CH24.LEM007, CH15.LEM007, CH15.THM008, CH15.PROP008, CH23.LEM008, CH23.COR008 | partial |
+| [CH24.PROP007](Chapters/CH24.md) | A signed test on five trits of missing seeds | proved | CH24.LEM007, CH15.LEM007, CH15.THM008, CH15.PROP008, CH23.LEM008, CH23.COR008, CH15.PROP009 | partial |
 | [CH24.COR007](Chapters/CH24.md) | A single colour suffices at the limit | proved | CH24.LEM007, CH24.THM007, CH24.PROP007, CH15.COR008 | partial |
 | [CH24.LEM008](Chapters/CH24.md) | The exact mass concealed inside a residue | proved | CH01.THM001, CH11.LEM001, CH23.COR008 | partial |
 | [CH24.THM008](Chapters/CH24.md) | A single weighted residue recovers numerical coverage | proved | CH03.THM002, CH11.LEM007, CH24.LEM008 | partial |
@@ -694,7 +701,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH24.COR008](Chapters/CH24.md) | Exponential mass convergence and logarithmic first hits | proved | CH03.THM002, CH11.LEM001, CH15.LEM008, CH24.THM008 | partial |
 | [CH24.CONJ001](Chapters/CH24.md) | Polynomial stability below the first invisible size | open | CH24.LEM001, CH24.THM001 | partial |
 | [CH24.CONJ002](Chapters/CH24.md) | Exponential decay of the late Hurwitz mass | open | CH03.THM002, CH24.COR008 | partial |
-| [CH09.THM018](Chapters/CH09.md) | Three lifts on the path through 31 to 27 | proved | CH03.PROP002, CH03.PROP003, CH03.LEM003, CH04.PROP001, CH04.PROP004, CH04.EX001, CH07.COR001, CH09.THM007, CH09.PROP004 | partial |
+| [CH09.THM018](Chapters/CH09.md) | Three lifts on the path through 31 to 27 | proved | CH03.PROP002, CH03.PROP003, CH03.LEM003, CH04.PROP001, CH04.PROP004, CH04.EX001, CH07.COR001, CH09.THM007, CH09.PROP004, CH03.PROP005 | partial |
 | [CH09.PROP008](Chapters/CH09.md) | The price of testing five trits | proved | CH03.PROP003, CH04.PROP004, CH09.THM007, CH09.THM018 | partial |
 | [CH09.THM019](Chapters/CH09.md) | Iterated folds with any prescribed A and C pattern | proved | CH04.PROP001, CH07.LEM002, CH09.COR006 | partial |
 | [CH09.THM020](Chapters/CH09.md) | Complete phase coverage at one subpower V budget | proved | CH01.LEM005, CH03.THM002, CH04.PROP001, CH06.COR001, CH07.COR001, CH09.THM010, CH09.COR002, CH09.THM015 | partial |
@@ -978,12 +985,12 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | Chapter | Objective | Planned inputs | Registered claims |
 |---|---|---|---:|
 | [CH01](Chapters/CH01.md) | hereditary Primorial fractal theorem | — | 13 |
-| [CH02](Chapters/CH02.md) | Primorial symmetry algebra | CH01 | 13 |
-| [CH03](Chapters/CH03.md) | relative arithmetic dimensionality and complexity-inversion theorem | CH01, CH02 | 14 |
+| [CH02](Chapters/CH02.md) | Primorial symmetry algebra | CH01 | 16 |
+| [CH03](Chapters/CH03.md) | relative arithmetic dimensionality and complexity-inversion theorem | CH01, CH02 | 16 |
 | [CH04](Chapters/CH04.md) | recursive spirality and spectral redistribution theorem | CH01, CH02 | 28 |
 | [CH05](Chapters/CH05.md) | pointwise relative spectral Haarness and spin confinement | CH01, CH04 | 16 |
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
-| [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 26 |
+| [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 27 |
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 35 |
 | [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 46 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
@@ -991,7 +998,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 32 |
 | [CH13](Chapters/CH13.md) | discrete arithmetic conservation theorem | CH01, CH02, CH04, CH07, CH10 | 32 |
 | [CH14](Chapters/CH14.md) | arithmetic Gauss–Green theorem | CH05, CH13 | 32 |
-| [CH15](Chapters/CH15.md) | protected arithmetic mixing theorem | CH07, CH09, CH10, CH13 | 32 |
+| [CH15](Chapters/CH15.md) | protected arithmetic mixing theorem | CH07, CH09, CH10, CH13 | 33 |
 | [CH16](Chapters/CH16.md) | multidimensional arithmetic volume theorem | CH01, CH02, CH04, CH06, CH07 | 32 |
 | [CH17](Chapters/CH17.md) | compounded boundary-energy theorem | CH01, CH04, CH13, CH14, CH16 | 32 |
 | [CH18](Chapters/CH18.md) | bidirectional arithmetic volume rigidity theorem | CH05, CH14, CH16, CH17 | 32 |

@@ -8,9 +8,13 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Source review
+
+[Session 044](Sessions/044.md) completes prompt 15 with seven proved [physical mirror results](Foundations/PHYSICAL_MIRRORS.md). All 160 numbered source entries now have at least one direct citation. The register contains 969 manuscript records. Prompt 16 compares exact statements and proofs across the source corpus.
+
 ## Book IX · Arithmetic volumes, counterexamples and truth
 
-[Session 043](Sessions/043.md) completes prompt 14. The [ordered edition](Ledger/edition.json) contains all six parts of Chapter 25, all nine sections of Chapter 26 and all thirteen sections of Chapter 27. The draft of Book IX has 201 proved results and one open conjecture. All 27 chapters now have manuscript text. Prompt 15 begins recovery of the physical mirror arguments. The [single HTML specification](Foundations/ASSEMBLY.md) covers all nine books. Full assembly is deferred until requested.
+[Session 043](Sessions/043.md) completes prompt 14. The [ordered edition](Ledger/edition.json) contains all six parts of Chapter 25, all nine sections of Chapter 26 and all thirteen sections of Chapter 27. The draft of Book IX has 201 proved results and one open conjecture. All 27 chapters now have manuscript text. The [single HTML specification](Foundations/ASSEMBLY.md) covers all nine books. Full assembly is deferred until requested.
 
 | Chapter | Scope and stage |
 |---|---|

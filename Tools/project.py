@@ -402,7 +402,8 @@ def main():
                        'Certificates/ch27_costs.py','Tools/ch27_costs.py',
                        'Certificates/ch27_readings.py','Tools/ch27_readings.py',
                        'Certificates/ch27_trials.py','Tools/ch27_trials.py',
-                       'Certificates/ch27_filtration.py','Tools/ch27_filtration.py')
+                       'Certificates/ch27_filtration.py','Tools/ch27_filtration.py',
+                       'Certificates/physical_mirrors.py','Tools/physical_mirrors.py')
         run_checks(runners,args.jobs)
 if __name__=='__main__':
     main()

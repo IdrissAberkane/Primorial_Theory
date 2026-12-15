@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt3-4a-title pt3-4a-desc">
+<title id="pt3-4a-title">The return from 121 to 31</title>
+<desc id="pt3-4a-desc">The actual path rises under C from 121 to 161, then falls by four equal log steps via 107, 71 and 47 to 31. Starting at 2 times 121 plus one, five multiplications by two thirds give 32, exactly the final value plus one.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK I</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 03      ·      FIG. 3.4a</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The return from 121 to 31</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The vertical coordinate is log₂(y + 1). The dashed segment starts at the auxiliary value 2x + 1.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="88" y="434.0" font-size="18" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">5</text>
+<line x1="109" y1="427.0" x2="953" y2="427.0" stroke="#102D47" stroke-width="1.5"/>
+<text x="88" y="352.0" font-size="18" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">6</text>
+<line x1="109" y1="345.0" x2="953" y2="345.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="88" y="270.0" font-size="18" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">7</text>
+<line x1="109" y1="263.0" x2="953" y2="263.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="88" y="188.0" font-size="18" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">8</text>
+<line x1="109" y1="181.0" x2="192" y2="181.0" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="400" y1="181.0" x2="953" y2="181.0" stroke="#CCD9DB" stroke-width="1"/>
+<circle cx="162" cy="187.165" r="7" fill="#6B4E9B"/>
+<text x="199" y="189.165" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="start" letter-spacing="0">2x + 1 = 243</text>
+<line x1="162" y1="187.165" x2="307" y2="235.132" stroke="#6B4E9B" stroke-width="2.5" stroke-dasharray="6 5"/>
+<line x1="162" y1="268.68" x2="307" y2="235.132" stroke="#102D47" stroke-width="3"/>
+<line x1="307" y1="235.132" x2="452" y2="283.099" stroke="#102D47" stroke-width="3"/>
+<line x1="452" y1="283.099" x2="597" y2="331.066" stroke="#102D47" stroke-width="3"/>
+<line x1="597" y1="331.066" x2="742" y2="379.033" stroke="#102D47" stroke-width="3"/>
+<line x1="742" y1="379.033" x2="887" y2="427.0" stroke="#102D47" stroke-width="3"/>
+<circle cx="162" cy="268.68" r="9" fill="#006E66"/>
+<rect x="138" y="285.68" width="48" height="23" rx="0" fill="#FCFCF8"/>
+<text x="162" y="303.68" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">121</text>
+<text x="162" y="471" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Start</text>
+<circle cx="307" cy="235.132" r="9" fill="#215EA6"/>
+<rect x="283" y="196.132" width="48" height="23" rx="0" fill="#FCFCF8"/>
+<text x="307" y="214.132" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">161</text>
+<text x="307" y="471" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">C</text>
+<circle cx="452" cy="283.099" r="9" fill="#215EA6"/>
+<rect x="428" y="244.099" width="48" height="23" rx="0" fill="#FCFCF8"/>
+<text x="452" y="262.099" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">107</text>
+<text x="452" y="471" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">A</text>
+<circle cx="597" cy="331.066" r="9" fill="#215EA6"/>
+<rect x="573" y="292.066" width="48" height="23" rx="0" fill="#FCFCF8"/>
+<text x="597" y="310.066" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">71</text>
+<text x="597" y="471" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">A</text>
+<circle cx="742" cy="379.033" r="9" fill="#215EA6"/>
+<rect x="718" y="340.033" width="48" height="23" rx="0" fill="#FCFCF8"/>
+<text x="742" y="358.033" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">47</text>
+<text x="742" y="471" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">A</text>
+<circle cx="887" cy="427.0" r="9" fill="#006E66"/>
+<rect x="863" y="388.0" width="48" height="23" rx="0" fill="#FCFCF8"/>
+<text x="887" y="406.0" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">31</text>
+<text x="887" y="471" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">A</text>
+<text x="125" y="412" font-size="19" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">y + 1 = 32</text>
+<text x="941" y="211" font-size="18" fill="#102D47" font-weight="650" text-anchor="end" letter-spacing="0">Each A step multiplies y + 1 by 2/3.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">With x = 121, the five factors of 2/3 take 243 to 32. The endpoint 31 is just below the cutoff.</text>
+</g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt15-2a-title pt15-2a-desc">
+<title id="pt15-2a-title">How much mass stays with colour A?</title>
+<desc id="pt15-2a-desc">For the historical exponent three halves, the shares in A, B and C have ratio 64 to 8 to 1. At the current exponent nine eighths the shares are approximately 79.72, 16.76 and 3.52 percent. The bars show the total normalized mass of the pair at each exponent.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK V</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 15      ·      FIG. 15.2a</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How much mass stays with colour A?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">The seeds 17 and 35 both have type A. The two rails follow the same colour cycle under V.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<circle cx="258" cy="169" r="8" fill="#215EA6"/>
+<text x="275" y="175" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">A   ·   residue 2</text>
+<circle cx="501" cy="169" r="8" fill="#AC3441"/>
+<text x="518" y="175" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">B   ·   residue 0</text>
+<circle cx="744" cy="169" r="8" fill="#006E66"/>
+<text x="761" y="175" font-size="18" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">C   ·   residue 1</text>
+<text x="45" y="229" font-size="18" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Historical</text>
+<text x="45" y="261" font-size="23" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">s = 3/2</text>
+<rect x="218" y="210" width="640.0" height="52" rx="0" fill="#215EA6"/>
+<text x="251" y="301" font-size="19" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">A    64/73   ≈   87.67%</text>
+<rect x="858.0" y="210" width="80.0" height="52" rx="0" fill="#AC3441"/>
+<text x="494" y="301" font-size="19" fill="#AC3441" font-weight="700" text-anchor="start" letter-spacing="0">B    8/73   ≈   10.96%</text>
+<rect x="938.0" y="210" width="10.0" height="52" rx="0" fill="#006E66"/>
+<text x="737" y="301" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">C    1/73   ≈   1.37%</text>
+<line x1="40" y1="323" x2="960" y2="323" stroke="#CCD9DB" stroke-width="1"/>
+<text x="45" y="371" font-size="18" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Current</text>
+<text x="45" y="403" font-size="23" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">s = 9/8</text>
+<rect x="218" y="352" width="581.943" height="52" rx="0" fill="#215EA6"/>
+<text x="251" y="443" font-size="19" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">A    79.72%</text>
+<rect x="799.943" y="352" width="122.339" height="52" rx="0" fill="#AC3441"/>
+<text x="494" y="443" font-size="19" fill="#AC3441" font-weight="700" text-anchor="start" letter-spacing="0">B    16.76%</text>
+<rect x="922.282" y="352" width="25.718" height="52" rx="0" fill="#006E66"/>
+<text x="737" y="443" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">C    3.52%</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Each bar sums both V rails and divides by their combined weight. The historical A share is 448/511.</text>
+</g>
+</svg>
