@@ -10,6 +10,8 @@ The counts below preserve the provisional comparisons of session 045. [Session 0
 
 [Session 049](../Sessions/049.md) completes the Book III pass with the [Chapter 9 findings](Review/Book_III_9.tsv) and [46 proof reviews](../PROOF_AUDIT.md#session-049--15-december-2026--book-iii-proof-pass-for-chapter-9). The 13 numbered passages, one discussion heading and two supplements give nine checked, four translated, one qualified and two historical entries. PFM.U03 records the population for the means and PFM.U04 records the recursion limits.
 
+[Session 050](../Sessions/050.md) records [eleven Book IV findings](Review/Book_IV_10_11.tsv) and [66 proof reviews](../PROOF_AUDIT.md#session-050--15-december-2026--book-iv-proof-pass-for-chapters-10-and-11). The review distinguishes a growing nested family at fixed observation from a refined observation. The VX comparisons track individual X letters, pure runs, terminal waits and historical truncation separately.
+
 ## What the entries mean
 
 Each source argument has a location and a specific test. For a chapter pass, start with the rows for its prompt in the proof checks. Read the corresponding source range and the chapter proof together. Apply the test under the stated domain. Record the result in the proof audit, including any correction, its downstream uses and any work still required before the book can be signed off. A reference records where a source was used. The destination column identifies where to examine the argument, even when no citation exists there.

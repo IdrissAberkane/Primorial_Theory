@@ -5447,7 +5447,7 @@
   {
     "id": "CH10.LEM001",
     "title": "Entropy of addresses, integers and observations",
-    "hypotheses": "Finite weighted addresses with positive total. Relative entropy can be infinite.",
+    "hypotheses": "Finite lists with nonnegative weights of positive total. Conditional comparisons require positive reference mass on occupied parents. KL may be infinite.",
     "status": "proved",
     "sources": [
       "ARC.S10.00",
@@ -5465,13 +5465,13 @@
     "certificates": [
       "Certificates/ch10_first.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM001",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM001 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.THM001",
     "title": "The first principle of arithmodynamics",
-    "hypotheses": "Positive integer modulus. The ratio requires Q greater than one.",
+    "hypotheses": "A probability law on a finite quotient of order Q ≥ 1. Support bounds use its nonempty occupied set. Normalized Haarness requires Q > 1.",
     "status": "proved",
     "sources": [
       "ARC.S03.02",
@@ -5494,13 +5494,13 @@
     "certificates": [
       "Certificates/ch10_first.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM001",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM001 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.PROP001",
     "title": "Dependence hidden by Haar marginals",
-    "hypotheses": "Finite CRT product, then a binary and an odd uniform margin.",
+    "hypotheses": "Pairwise coprime finite factors. The two-row maximum assumes both marginals uniform and the second factor odd and at least three.",
     "status": "proved",
     "sources": [
       "ARC.S03.08",
@@ -5510,7 +5510,8 @@
     ],
     "uses": [
       "CH10.LEM001",
-      "CH10.THM001"
+      "CH10.THM001",
+      "CH01.LEM001"
     ],
     "figures": [
       "Figures/Original/CH10-02.svg"
@@ -5522,13 +5523,13 @@
     "certificates": [
       "Certificates/ch10_first.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP001",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP001 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.THM002",
     "title": "The exact cost of a new digit",
-    "hypotheses": "Same weighted population before and after the digit split.",
+    "hypotheses": "One law observed at Q ≥ 1 and dQ with d ≥ 2. A residue modulo d can label daughters if d and Q are coprime. Compare normalized values only for Q > 1.",
     "status": "proved",
     "sources": [
       "ARC.S10.03",
@@ -5550,13 +5551,13 @@
     "certificates": [
       "Certificates/ch10_refine.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM002",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM002 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.PROP002",
     "title": "Fixed populations and moving resolutions",
-    "hypotheses": "Compatible tower, countable fixed law or explicitly moving samples.",
+    "hypotheses": "Nested moduli from one, successive factors at least two. The entropy limit holds for a single countable law on ordinary integers, including infinite entropy. Moving examples use a new population at each level.",
     "status": "proved",
     "sources": [
       "ARC.S10.03",
@@ -5580,18 +5581,19 @@
     "certificates": [
       "Certificates/ch10_refine.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP002",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP002 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.LEM002",
     "title": "Entropy lost at the boundary of a segment",
-    "hypotheses": "Equal weights on a unit-step progression relative to the observation modulus.",
+    "hypotheses": "L ≥ 1 equally weighted observations modulo D ≥ 1. A progression requires step coprime to D. The two curvature bounds require L ≥ D.",
     "status": "proved",
     "sources": [
       "GEN.P02",
       "ARC.S03.07",
-      "ARC.S03.08"
+      "ARC.S03.08",
+      "GEN.P01"
     ],
     "uses": [
       "CH01.PROP001",
@@ -5607,13 +5609,13 @@
     "certificates": [
       "Certificates/ch10_refine.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM002",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM002 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.COR001",
     "title": "Strict loss of normalized Haarness on a coprime progression",
-    "hypotheses": "Fixed run of positive length, step a unit modulo dQ, Q and d at least two.",
+    "hypotheses": "Positive run length and fixed equal weights. Integers Q,d ≥ 2 and a step coprime to dQ. No coprimality between Q and d is needed.",
     "status": "proved",
     "sources": [
       "GEN.P02",
@@ -5623,7 +5625,8 @@
     "uses": [
       "CH01.PROP001",
       "CH10.THM002",
-      "CH10.LEM002"
+      "CH10.LEM002",
+      "CH10.THM001"
     ],
     "figures": [
       "Figures/Original/CH10-04.svg"
@@ -5635,13 +5638,13 @@
     "certificates": [
       "Certificates/ch10_refine.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR001",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR001 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.LEM003",
     "title": "What a transition forgets",
-    "hypotheses": "Fixed finite stochastic kernel and strictly positive initial reference.",
+    "hypotheses": "Finite row-stochastic kernel, possibly rectangular. Strictly positive input reference. Compare the output to the transported reference.",
     "status": "proved",
     "sources": [
       "ARC.S10.04",
@@ -5660,13 +5663,13 @@
     "certificates": [
       "Certificates/ch10_mix.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM003",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM003 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.THM003",
     "title": "The second principle on a fixed Primorial",
-    "hypotheses": "Conditional resampling in fixed blocks. Uniform reference for the entropy gain.",
+    "hypotheses": "Fixed partition and strictly positive reference. The comparison law covers the input and uses the reference proportions on input-occupied blocks. Ordinary entropy gain uses uniform reference.",
     "status": "proved",
     "sources": [
       "ARC.S10.04",
@@ -5676,7 +5679,9 @@
     "uses": [
       "CH10.LEM001",
       "CH10.THM001",
-      "CH01.LEM002"
+      "CH01.LEM002",
+      "CH10.LEM003",
+      "CH10.PROP001"
     ],
     "figures": [
       "Figures/Original/CH10-05.svg"
@@ -5688,13 +5693,13 @@
     "certificates": [
       "Certificates/ch10_mix.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM003",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM003 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.PROP003",
     "title": "Permutations and hidden choices",
-    "hypotheses": "Fixed probabilities on permutations, independent of input.",
+    "hypotheses": "Finite family of permutations chosen independently of the input. Omit choices of zero probability. Uniform group choice for orbit averaging.",
     "status": "proved",
     "sources": [
       "ARC.S10.04",
@@ -5704,7 +5709,8 @@
     "uses": [
       "CH10.LEM001",
       "CH10.THM003",
-      "CH04.THM001"
+      "CH04.THM001",
+      "CH10.PROP001"
     ],
     "figures": [
       "Figures/Original/CH10-06.svg"
@@ -5716,13 +5722,13 @@
     "certificates": [
       "Certificates/ch10_mix.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP003",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP003 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.THM004",
     "title": "Which transitions obey the exact production law?",
-    "hypotheses": "A universal exact KL identity in a neighbourhood of a positive reference.",
+    "hypotheses": "One fixed stochastic matrix on n ≥ 1 states and a strictly positive reference. The identity near the reference is tested in the relative topology of the probability simplex.",
     "status": "proved",
     "sources": [
       "ARC.S10.04"
@@ -5742,13 +5748,13 @@
     "certificates": [
       "Certificates/ch10_mix.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM004",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM004 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.LEM004",
     "title": "The gain from a direction depends on what is still observed",
-    "hypotheses": "Any ordering of whole CRT coordinate averages.",
+    "hypotheses": "A finite CRT product of pairwise coprime axes, possibly composite. Average every direction outside J at least once and every retained direction zero times.",
     "status": "proved",
     "sources": [
       "ARC.S03.12",
@@ -5758,7 +5764,9 @@
     "uses": [
       "CH10.LEM001",
       "CH10.THM003",
-      "CH01.THM003"
+      "CH01.THM003",
+      "CH01.LEM001",
+      "CH10.THM001"
     ],
     "figures": [
       "Figures/Original/CH10-07.svg"
@@ -5770,13 +5778,13 @@
     "certificates": [
       "Certificates/ch10_schedule.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM004",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM004 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.THM005",
     "title": "Sharp control by the chance of missing one direction",
-    "hypotheses": "Random averaging schedule independent of the initial sample.",
+    "hypotheses": "A random finite schedule of whole coordinate averages independent of the input. Conditional on the schedule use fresh independent uniform draws, independent of the input. Schedule entries may be dependent.",
     "status": "proved",
     "sources": [
       "ARC.S03.13",
@@ -5786,7 +5794,8 @@
       "CH10.LEM004",
       "CH10.LEM001",
       "CH10.THM001",
-      "CH10.THM003"
+      "CH10.THM003",
+      "CH10.PROP001"
     ],
     "figures": [
       "Figures/Original/CH10-07.svg"
@@ -5796,15 +5805,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch10_schedule.py"
+      "Certificates/ch10_schedule.py",
+      "Certificates/book4_normalization.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM005",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM005 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.COR002",
     "title": "A sharper rate when all low-order marginals are Haar",
-    "hypotheses": "Uniform subset of given size and exact Haar through order d.",
+    "hypotheses": "For 0 ≤ d < n every d-axis marginal is exactly product Haar. Retain a uniform subset of size 0 ≤ j ≤ n. Sharpness allows the pairwise coprime moduli to vary.",
     "status": "proved",
     "sources": [
       "GEN.P02",
@@ -5814,7 +5824,10 @@
     "uses": [
       "CH10.LEM004",
       "CH10.THM005",
-      "CH10.LEM001"
+      "CH10.LEM001",
+      "CH01.LEM001",
+      "CH10.PROP001",
+      "CH10.THM001"
     ],
     "figures": [
       "Figures/Original/CH10-08.svg"
@@ -5826,13 +5839,13 @@
     "certificates": [
       "Certificates/ch10_schedule.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR002",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR002 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.PROP004",
     "title": "The entropy decay rate after pooling schedules",
-    "hypotheses": "Independent repetitions at a fixed finite resolution, pooled laws.",
+    "hypotheses": "Fixed finite quotient. Independent repetitions of one schedule law with independent fresh draws. Define the maximum only for nonuniform input, over active nonconstant Fourier coefficients.",
     "status": "proved",
     "sources": [
       "GEN.P06",
@@ -5855,23 +5868,26 @@
     "certificates": [
       "Certificates/ch10_schedule.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP004",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP004 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.COR003",
     "title": "The entropy gained on a vertical ACV ray",
-    "hypotheses": "Common independent waits on a finite tick wheel. Physical calculation on positive odd labels.",
+    "hypotheses": "A common nonnegative wait independent of the launch tick. For the physical law use finitely many positive odd launch labels, nonnegative coefficients of positive sum, s > 0 and every labelled wait including zero.",
     "status": "proved",
     "sources": [
       "ARC.S05.04",
       "ARC.S09.01",
-      "ARC.S10.04"
+      "ARC.S10.04",
+      "VX.L04"
     ],
     "uses": [
       "CH04.THM009",
       "CH10.PROP003",
-      "CH10.THM001"
+      "CH10.THM001",
+      "CH01.LEM005",
+      "CH10.LEM001"
     ],
     "figures": [
       "Figures/Original/CH10-08.svg"
@@ -5883,13 +5899,13 @@
     "certificates": [
       "Certificates/ch10_schedule.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR003",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR003 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.LEM005",
     "title": "A balanced core can survive an entropy loss",
-    "hypotheses": "Nested finite masses on a fixed partition.",
+    "hypotheses": "Nonnegative masses of positive finite total on a fixed finite partition with a fixed positive reference. Nested additions keep earlier weights. Complete packets require equal shares and integer counts.",
     "status": "proved",
     "sources": [
       "ISO.R21",
@@ -5897,7 +5913,10 @@
       "ARC.S10.07"
     ],
     "uses": [
-      "CH10.THM001"
+      "CH10.THM001",
+      "CH06.THM002",
+      "CH03.THM002",
+      "CH10.LEM001"
     ],
     "figures": [
       "Figures/Original/CH10-09.svg"
@@ -5909,18 +5928,19 @@
     "certificates": [
       "Certificates/ch10_capacity.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM005",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM005 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.THM006",
     "title": "Sharp relative entropy bounds in both directions",
-    "hypotheses": "Positive reference capacities and common positive fractional floor.",
+    "hypotheses": "Fixed positive capacities of finite sum on finitely many cells. Occupation fractions in [f,1] with 0 < f < 1, with f = 1 treated separately. Sharpness allows the reference shares to vary.",
     "status": "proved",
     "sources": [
       "GEN.P24",
       "ISO.R21",
-      "ARC.S10.02"
+      "ARC.S10.02",
+      "ISO.R27"
     ],
     "uses": [
       "CH10.LEM001",
@@ -5936,13 +5956,13 @@
     "certificates": [
       "Certificates/ch10_capacity.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM006",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM006 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.PROP005",
     "title": "Exact finite capacity and fixed population size",
-    "hypotheses": "Finite capacity box with optional total constraint.",
+    "hypotheses": "Independent positive occupation intervals in a finite capacity box. Round the lower endpoints up for integer counts. The prescribed-total conclusion uses common integer limits 0 < L < H and feasible integer total QL through QH.",
     "status": "proved",
     "sources": [
       "GEN.P24",
@@ -5962,13 +5982,13 @@
     "certificates": [
       "Certificates/ch10_capacity.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP005",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP005 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.COR004",
     "title": "Entropy guaranteed after selecting legal suffixes",
-    "hypotheses": "Prepared ternary counts, fixed-word suffix weights, addresses with multiplicity.",
+    "hypotheses": "Full integrality cylinders for finitely many fixed suffixes of denominators dividing K and slopes with numerator coprime to KQ. Positive masses in [L,U] modulo KQ and bounded multipliers as in (36). Positive total, multiplicities or disjointness and Q > 1.",
     "status": "proved",
     "sources": [
       "ISO.R22",
@@ -5990,13 +6010,13 @@
     "certificates": [
       "Certificates/ch10_capacity.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR004",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR004 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.LEM006",
     "title": "The input law seen by a transported address",
-    "hypotheses": "Complete decoding stop, exact integrality cylinders, carrier coprime to Q.",
+    "hypotheses": "Finite complete stopping partition, full integrality cylinders, carrier coprime to Q and Jacobian weights on all legal incidences. Use Z > 0 to normalize. The contrast bound assumes positive input floor.",
     "status": "proved",
     "sources": [
       "GEN.P15",
@@ -6007,7 +6027,8 @@
     ],
     "uses": [
       "CH07.LEM003",
-      "CH07.THM005"
+      "CH07.THM005",
+      "CH07.LEM001"
     ],
     "figures": [
       "Figures/Original/CH10-11.svg"
@@ -6019,13 +6040,13 @@
     "certificates": [
       "Certificates/ch10_baker.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM006",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM006 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.THM007",
     "title": "Exact relative entropy balance for Baker regeneration",
-    "hypotheses": "Positive total transported mass. Use the two tilted input laws.",
+    "hypotheses": "The two tilted input laws and their shared kernel from (37), with Z > 0. Restrict to rows of positive weight and omit conditionals at outputs of zero probability.",
     "status": "proved",
     "sources": [
       "ARC.S10.04",
@@ -6035,7 +6056,8 @@
     "uses": [
       "CH10.LEM006",
       "CH10.LEM001",
-      "CH10.THM001"
+      "CH10.THM001",
+      "CH10.LEM003"
     ],
     "figures": [
       "Figures/Original/CH10-11.svg"
@@ -6047,13 +6069,13 @@
     "certificates": [
       "Certificates/ch10_baker.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM007",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM007 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.PROP006",
     "title": "Sharp transmission of the last trit",
-    "hypotheses": "ACV stopping after at least m bits. Input Haar modulo one lower trit.",
+    "hypotheses": "Unpruned ACV stopping after at least m bits, m and r positive, Q = 3^r. Full integrality cylinders with Jacobian weights. The input projects to Haar modulo 3^(m+r−1).",
     "status": "proved",
     "sources": [
       "GEN.P15",
@@ -6066,7 +6088,8 @@
       "CH10.THM001",
       "CH07.LEM001",
       "CH07.LEM003",
-      "CH07.THM005"
+      "CH07.THM005",
+      "CH10.THM007"
     ],
     "figures": [
       "Figures/Original/CH10-12.svg"
@@ -6078,13 +6101,13 @@
     "certificates": [
       "Certificates/ch10_baker.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP006",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP006 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.COR005",
     "title": "What unit total mass permits",
-    "hypotheses": "Same stop. Separate last-trit preparation from unit mass normalization.",
+    "hypotheses": "Nonuniform equality in (43) for the normalized loss. For the counterexample retain the same Jacobian stop with m = 1, r = 2 and Z = 1 while dropping (41).",
     "status": "proved",
     "sources": [
       "GEN.P15",
@@ -6095,7 +6118,8 @@
     "uses": [
       "CH10.PROP006",
       "CH10.LEM006",
-      "CH10.THM001"
+      "CH10.THM001",
+      "CH07.LEM001"
     ],
     "figures": [
       "Figures/Original/CH10-12.svg"
@@ -6107,13 +6131,13 @@
     "certificates": [
       "Certificates/ch10_baker.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR005",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR005 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.PROP007",
     "title": "The phase mean as a difference of entropies",
-    "hypotheses": "Uniform formal birth words at exact X and V counts, unpruned phase census.",
+    "hypotheses": "Uniform formal ACV words with exactly k ≥ 1 individual X letters, exactly v ≥ 0 Vs and final letter X. Use the full input class including the root loop, without a terminal V tail.",
     "status": "proved",
     "sources": [
       "PFM.L08",
@@ -6136,13 +6160,13 @@
     "certificates": [
       "Certificates/ch10_census.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP007",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP007 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.COR006",
     "title": "Persistent first-trit bias above the phase threshold",
-    "hypotheses": "At least three X actions, exact V budget. Finite limiting ratio.",
+    "hypotheses": "Formal word experiment of (45) with k ≥ 3 and exact nonnegative V count. The limiting statements use k tending to infinity and a finite limiting ratio v/k.",
     "status": "proved",
     "sources": [
       "PFM.L08",
@@ -6152,7 +6176,9 @@
     "uses": [
       "CH10.PROP007",
       "CH08.PROP002",
-      "CH10.LEM001"
+      "CH10.LEM001",
+      "CH07.LEM001",
+      "CH10.THM001"
     ],
     "figures": [
       "Figures/Original/CH10-13.svg"
@@ -6164,18 +6190,21 @@
     "certificates": [
       "Certificates/ch10_census.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR006",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR006 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.LEM007",
     "title": "The complete layers and the residual count",
-    "hypotheses": "Equal signed pure labels for one lap with one reference.",
+    "hypotheses": "One sign at a time. Every nonempty legal pure prefix at ticks 1 through 3^k with the reference once, equally weighted. Test a uniform odd-coordinate residue modulo 3^r, 1 ≤ r ≤ k.",
     "status": "proved",
     "sources": [
       "ARC.S05.04",
       "ARC.S03.11",
-      "ARC.S10.02"
+      "ARC.S10.02",
+      "VX.L03",
+      "VX.L04",
+      "VX.L05"
     ],
     "uses": [
       "CH04.THM009",
@@ -6190,24 +6219,28 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch10_occupancy.py"
+      "Certificates/ch10_occupancy.py",
+      "Certificates/book4_normalization.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM007",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM007 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.THM008",
     "title": "Joint distribution of inverse launch positions",
-    "hypotheses": "One fixed sign, finitely many distinct word, depth and V shift triples.",
+    "hypotheses": "One sign and a fixed finite set of distinct triples of letter, positive depth and nonnegative shift. Uniform test cells with precision tending to infinity. Interval tests are fixed on the rescaled occurrence positions.",
     "status": "proved",
     "sources": [
       "ARC.S05.04",
       "ARC.S09.02",
-      "GEN.P06"
+      "GEN.P06",
+      "VX.L04",
+      "VX.L05"
     ],
     "uses": [
       "CH10.LEM007",
-      "CH01.LEM005"
+      "CH01.LEM005",
+      "CH04.THM009"
     ],
     "figures": [
       "Figures/Original/CH10-14.svg"
@@ -6219,13 +6252,13 @@
     "certificates": [
       "Certificates/ch10_occupancy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM008",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM008 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.THM009",
     "title": "The limiting occupancy law of a complete signed lap",
-    "hypotheses": "Fixed gap and fixed finite shifts. Test a uniform residue as precision increases.",
+    "hypotheses": "A fixed sign, a fixed nonnegative gap k−r and a fixed finite list of distinct nonnegative shifts. Test one uniform residue as r increases. Empty phases refer to the full-precision pure-prefix population.",
     "status": "proved",
     "sources": [
       "ARC.S05.04",
@@ -6246,13 +6279,13 @@
     "certificates": [
       "Certificates/ch10_occupancy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM009",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM009 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.COR007",
     "title": "The exact precision criterion for horizontal launches",
-    "hypotheses": "Growing lap, any requested positive precision through the lap exponent.",
+    "hypotheses": "Either sign separately, k tending to infinity and any integer precision 1 ≤ r ≤ k. For (57) hold k−r fixed.",
     "status": "proved",
     "sources": [
       "ARC.S03.08",
@@ -6275,18 +6308,19 @@
     "certificates": [
       "Certificates/ch10_occupancy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR007",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR007 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH10.THM010",
     "title": "Transfer from horizontal launches to consecutive vertical positions",
-    "hypotheses": "Equal labels and uniform consecutive vertical positions. Growing lap.",
+    "hypotheses": "One signed lap at a time, equal launch weights, independent uniform waits on the first T consecutive nonnegative integers. For (58) hold gap and length fixed. For (59) vary both with k.",
     "status": "proved",
     "sources": [
       "ARC.S05.04",
       "ARC.S10.04",
-      "GEN.P06"
+      "GEN.P06",
+      "VX.L04"
     ],
     "uses": [
       "CH10.THM009",
@@ -6294,7 +6328,8 @@
       "CH10.COR003",
       "CH04.THM009",
       "CH10.THM001",
-      "CH10.COR007"
+      "CH10.COR007",
+      "CH04.COR004"
     ],
     "figures": [
       "Figures/Original/CH10-16.svg"
@@ -6306,7 +6341,7 @@
     "certificates": [
       "Certificates/ch10_occupancy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM010",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM010 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
@@ -6458,7 +6493,7 @@
   {
     "id": "CH11.LEM001",
     "title": "The legal address ensemble",
-    "hypotheses": "Any fixed nonempty legal address family. Positive finite sum for probabilities.",
+    "hypotheses": "Fixed nonempty legal addresses at a positive odd start. Retain the chosen root convention and terminal rule. Normalize only for finite total mass.",
     "status": "proved",
     "sources": [
       "ARC.S10.05",
@@ -6470,14 +6505,16 @@
       "ISO.R04",
       "ISO.R17",
       "GEN.P18",
-      "GEN.P30"
+      "GEN.P30",
+      "ARC.S10.07"
     ],
     "uses": [
       "CH07.COR001",
       "CH08.LEM001",
       "CH08.THM001",
       "CH08.THM002",
-      "CH10.LEM001"
+      "CH10.LEM001",
+      "CH08.LEM003"
     ],
     "figures": [
       "Figures/Original/CH11-01.svg"
@@ -6489,20 +6526,21 @@
     "certificates": [
       "Certificates/ch11_gibbs.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM001",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM001 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.THM001",
     "title": "The arithmodynamic equations of state",
-    "hypotheses": "Finite ensemble or interior of the finite domain. Fixed observation.",
+    "hypotheses": "Fixed address family and observation. Finite support or interior of the domain of convergence in the varying fields.",
     "status": "proved",
     "sources": [
       "ARC.S10.05",
       "ARC.S10.06",
       "ARC.S11.05",
       "PFM.L07",
-      "GEN.P18"
+      "GEN.P18",
+      "ARC.S10.07"
     ],
     "uses": [
       "CH11.LEM001",
@@ -6516,15 +6554,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch11_gibbs.py"
+      "Certificates/ch11_gibbs.py",
+      "Certificates/book4_normalization.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM001",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM001 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.PROP001",
     "title": "Which arithmetic means determine the fields?",
-    "hypotheses": "Finite family with strictly positive base weights as in (1).",
+    "hypotheses": "Finite nonempty address family with counting base measure, unrestricted finite fields and the inverse problem in the relative interior of the feature hull.",
     "status": "proved",
     "sources": [
       "ARC.S10.05",
@@ -6546,13 +6585,13 @@
     "certificates": [
       "Certificates/ch11_gibbs.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP001",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP001 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.COR001",
     "title": "The smallest budgets that separate the four fields",
-    "hypotheses": "Reduced root 1, nonnegative integer ceilings K and B, all endpoints.",
+    "hypotheses": "Complete reduced box at 1 with nonnegative integer ceilings K and B and finite fields.",
     "status": "proved",
     "sources": [
       "GEN.P18",
@@ -6562,7 +6601,9 @@
     ],
     "uses": [
       "CH11.LEM001",
-      "CH11.PROP001"
+      "CH11.PROP001",
+      "CH11.THM001",
+      "CH07.COR001"
     ],
     "figures": [
       "Figures/Original/CH11-02.svg"
@@ -6574,26 +6615,28 @@
     "certificates": [
       "Certificates/ch11_gibbs.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR001",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR001 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.LEM002",
     "title": "The exact fixed-height section",
-    "hypotheses": "Fixed start above 1 after any compulsory V. Unrestricted terminal slots.",
+    "hypotheses": "Positive odd start above 1 after the compulsory V if needed. All legal words with terminal waits. For the permutation criterion use a fixed finite label set and a fixed wheel.",
     "status": "proved",
     "sources": [
       "GEN.P18",
       "PFM.L22",
       "ISO.R05",
       "ARC.S10.05",
-      "ARC.S08.02"
+      "ARC.S08.02",
+      "DIA.L28"
     ],
     "uses": [
       "CH11.LEM001",
       "CH11.THM001",
       "CH08.COR001",
-      "CH10.PROP003"
+      "CH10.PROP003",
+      "CH08.LEM003"
     ],
     "figures": [
       "Figures/Original/CH11-03.svg"
@@ -6605,13 +6648,13 @@
     "certificates": [
       "Certificates/ch11_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM002",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM002 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.THM002",
     "title": "Strict entropy response of a compensated exchange",
-    "hypotheses": "One horizontal letter with total V fixed. Positive size tilt for strict loss.",
+    "hypotheses": "One prescribed X, fixed total V count, common positive odd start above 1. At least two timings and positive size exponent for strict entropy loss. Use the root convention separately at 1.",
     "status": "proved",
     "sources": [
       "DIA.L25",
@@ -6623,7 +6666,10 @@
       "CH11.LEM002",
       "CH11.THM001",
       "CH06.COR001",
-      "CH10.LEM001"
+      "CH10.LEM001",
+      "CH11.LEM001",
+      "CH08.LEM003",
+      "CH07.LEM002"
     ],
     "figures": [
       "Figures/Original/CH11-03.svg"
@@ -6635,13 +6681,13 @@
     "certificates": [
       "Certificates/ch11_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM002",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM002 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.PROP002",
     "title": "The leading cost of an incomplete lap",
-    "hypotheses": "Fixed start, letter, exponent and output modulus. Fixed remainder of the timing count.",
+    "hypotheses": "Common start and letter, fixed nonnegative exponent and fixed ternary precision. The length tends to infinity along one remainder class.",
     "status": "proved",
     "sources": [
       "DIA.L28",
@@ -6663,13 +6709,13 @@
     "certificates": [
       "Certificates/ch11_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP002",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP002 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.COR002",
     "title": "The exponent that concentrates a timing packet",
-    "hypotheses": "Fixed start and letter, growing timing family and nonnegative varying size exponent.",
+    "hypotheses": "Common start and letter, nonnegative exponent varying with family size. For the limits assume convergence of the shifted exponent and growing ternary precision for spectral entropy.",
     "status": "proved",
     "sources": [
       "DIA.L25",
@@ -6693,13 +6739,13 @@
     "certificates": [
       "Certificates/ch11_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR002",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR002 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.LEM003",
     "title": "A distribution on words with three activities",
-    "hypotheses": "Uniform starting trits, unpruned multiplier weight, normalization after averaging.",
+    "hypotheses": "Independent uniform starting trits before weighting. Unpruned multiplier weights, arbitrary terminal V runs and normalization after averaging. Finite fields and positive stopping probability for the all-word law.",
     "status": "proved",
     "sources": [
       "DIA.L26",
@@ -6724,13 +6770,13 @@
     "certificates": [
       "Certificates/ch11_mean.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM003",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM003 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.THM003",
     "title": "Inverting the equations of state and fixing either budget",
-    "hypotheses": "Positive activities and the indicated normalizability condition in each section.",
+    "hypotheses": "Positive activities, with sum below one for the joint law. A single fixed budget requires only that the free ratio be below one. The field inverse fixes the multiplier exponent.",
     "status": "proved",
     "sources": [
       "ARC.S10.05",
@@ -6754,13 +6800,13 @@
     "certificates": [
       "Certificates/ch11_mean.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM003",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM003 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.PROP003",
     "title": "Which starting trits are seen by a weighted word?",
-    "hypotheses": "Independent uniform input trits before weighting, exact X depth, positive exponent and zero count prices.",
+    "hypotheses": "Uniform input trits before multiplier weighting at exact X depth, positive exponent, zero count prices, initial and terminal waits allowed.",
     "status": "proved",
     "sources": [
       "DIA.L26",
@@ -6773,7 +6819,9 @@
       "CH11.THM003",
       "CH08.THM004",
       "CH10.LEM001",
-      "CH10.THM001"
+      "CH10.THM001",
+      "CH11.LEM003",
+      "CH08.LEM002"
     ],
     "figures": [
       "Figures/Original/CH11-06.svg"
@@ -6785,13 +6833,13 @@
     "certificates": [
       "Certificates/ch11_mean.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP003",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP003 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.COR003",
     "title": "A Haar input and a mass-selected input can have disjoint typical sets",
-    "hypotheses": "Almost every ternary input for the multiplier estimates. Fixed exponent for singularity.",
+    "hypotheses": "Uniform trits and unpruned multiplier weights. Singularity for each fixed exponent at or above the entropy crossing. One uniform-input full-measure set suffices for convergence at every exponent above one.",
     "status": "proved",
     "sources": [
       "DIA.L27",
@@ -6801,7 +6849,9 @@
     ],
     "uses": [
       "CH11.PROP003",
-      "CH11.LEM003"
+      "CH11.LEM003",
+      "CH08.COR001",
+      "CH11.LEM001"
     ],
     "figures": [
       "Figures/Original/CH11-06.svg"
@@ -6813,13 +6863,13 @@
     "certificates": [
       "Certificates/ch11_mean.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR003",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR003 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.LEM004",
     "title": "The exact vertical susceptibility of a pattern",
-    "hypotheses": "One prescribed nonempty pattern, with or without a terminal wait, positive V price.",
+    "hypotheses": "Fixed positive odd start and nonempty X pattern. Unpruned paths or the compulsory V from 1, fixed terminal rule, positive vertical price and no endpoint tilt.",
     "status": "proved",
     "sources": [
       "ISO.R03",
@@ -6846,13 +6896,13 @@
     "certificates": [
       "Certificates/ch11_pascal.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM004",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM004 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.THM004",
     "title": "Every free wait suppresses phase error",
-    "hypotheses": "Same pattern. Fixed positive ternary precision.",
+    "hypotheses": "Positive vertical price with zero endpoint tilt. Bound for every ternary precision, start and pattern, including mixtures at prescribed depth and terminal rule. Joint limit at fixed depth and precision.",
     "status": "proved",
     "sources": [
       "GEN.P25",
@@ -6865,7 +6915,8 @@
     "uses": [
       "CH11.LEM004",
       "CH07.LEM002",
-      "CH08.LEM004"
+      "CH08.LEM004",
+      "CH09.THM009"
     ],
     "figures": [
       "Figures/Original/CH11-07.svg"
@@ -6877,13 +6928,13 @@
     "certificates": [
       "Certificates/ch11_pascal.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM004",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM004 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.PROP004",
     "title": "The leading trit response and its cancellation",
-    "hypotheses": "First output trit on one pattern. Price tends to zero from above.",
+    "hypotheses": "Single fixed nonempty pattern under the vertical-price law with zero endpoint tilt. First output trit and price tending to zero through positive values.",
     "status": "proved",
     "sources": [
       "GEN.P18",
@@ -6906,25 +6957,27 @@
     "certificates": [
       "Certificates/ch11_pascal.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP004",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP004 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.COR004",
     "title": "The leading phase response survives physical weighting",
-    "hypotheses": "Fixed pattern under physical size tilt tending to zero. No extra vertical price.",
+    "hypotheses": "Fixed nonempty pattern, same start and terminal rule for both laws. Positive endpoint exponent with zero count prices compared with pure vertical price s log 4. Small-price bound uniform in ternary precision.",
     "status": "proved",
     "sources": [
       "DIA.L25",
       "GEN.P26",
       "ISO.R24",
-      "PFM.L07"
+      "PFM.L07",
+      "DIA.L28"
     ],
     "uses": [
       "CH11.LEM004",
       "CH11.THM004",
       "CH11.PROP004",
-      "CH08.LEM003"
+      "CH08.LEM003",
+      "CH11.LEM001"
     ],
     "figures": [
       "Figures/Original/CH11-08.svg"
@@ -6936,13 +6989,13 @@
     "certificates": [
       "Certificates/ch11_pascal.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR004",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR004 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.LEM005",
     "title": "A physical cell is a mixture of geometric waits",
-    "hypotheses": "One legal phase cell with every nonnegative lift, positive size exponent.",
+    "hypotheses": "One legal cell of positive-length maximal runs from the reduced root, with all nonnegative lifts and no terminal wait. A positive size exponent and finite real prices. Unpriced sums over all run patterns are finite for exponent above one.",
     "status": "proved",
     "sources": [
       "DIA.L25",
@@ -6950,12 +7003,18 @@
       "GEN.P18",
       "VX.L07",
       "VX.T01",
-      "ARC.S10.06"
+      "ARC.S10.06",
+      "VX.L02",
+      "VX.L05",
+      "VX.L09"
     ],
     "uses": [
       "CH08.LEM006",
       "CH11.LEM001",
-      "CH11.THM001"
+      "CH11.THM001",
+      "CH04.EX002",
+      "CH07.COR001",
+      "CH08.THM010"
     ],
     "figures": [
       "Figures/Original/CH11-09.svg"
@@ -6967,13 +7026,13 @@
     "certificates": [
       "Certificates/ch11_physical.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM005",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM005 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.THM005",
     "title": "Increasing the price of one internal wait shortens every internal wait",
-    "hypotheses": "Same complete cell. Internal waits, positive exponent and ratios strictly between zero and one.",
+    "hypotheses": "A complete cell as in LEM005 with positive exponent and ratios strictly between zero and one. Increasing tests have finite second moments. A separate terminal wait must be unfiltered and summable.",
     "status": "proved",
     "sources": [
       "DIA.L25",
@@ -6994,13 +7053,13 @@
     "certificates": [
       "Certificates/ch11_physical.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM005",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM005 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.PROP005",
     "title": "Successive orders of the affine response",
-    "hypotheses": "Fixed cell and size exponent. All internal geometric ratios approach one from below.",
+    "hypotheses": "Fixed legal cell and positive size exponent. All internal ratios approach one from below at arbitrary relative speeds, with derivatives taken in the interior.",
     "status": "proved",
     "sources": [
       "GEN.P18",
@@ -7022,21 +7081,23 @@
     "certificates": [
       "Certificates/ch11_physical.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP005",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP005 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.COR005",
     "title": "Certified error for the infinite physical mixture",
-    "hypotheses": "Truncation by total degree. Raw moments of order at most two.",
+    "hypotheses": "Truncation by total degree for one cell as in LEM005, with the ratio bound below one. Uncentred moments through order two. The separate omitted-family bound assumes zero prices, size exponent above one and fixed run order.",
     "status": "proved",
     "sources": [
       "VX.T01",
-      "DIA.L25"
+      "DIA.L25",
+      "VX.L07"
     ],
     "uses": [
       "CH11.LEM005",
-      "CH11.PROP005"
+      "CH11.PROP005",
+      "CH08.THM010"
     ],
     "figures": [
       "Figures/Original/CH11-10.svg"
@@ -7046,15 +7107,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch11_physical.py"
+      "Certificates/ch11_physical.py",
+      "Certificates/book4_normalization.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR005",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR005 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.LEM006",
     "title": "An exact increment at the next V",
-    "hypotheses": "Exact V rows of the reduced tree. Positive horizontal activity and no C price.",
+    "hypotheses": "Exact V rows of the reduced tree at 1, all terminal waits included and no C price. Count response for positive horizontal activity below one, or arbitrary positive activity for two finite rows. The separate physical normalizer uses size exponent above one.",
     "status": "proved",
     "sources": [
       "PFM.L02",
@@ -7081,25 +7143,27 @@
     "certificates": [
       "Certificates/ch11_muhammad.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM006",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM006 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.THM006",
     "title": "The first infinite row would have a simple pole",
-    "hypotheses": "Equal-count generating series by X depth. Conditional on a first infinite row for the pole formula.",
+    "hypotheses": "Reduced exact V rows at 1 with zero C price and zero size exponent. A first infinite row is assumed only for (43) and (44). The uniform finite-activity lower bounds hold on every row for activity strictly between zero and one.",
     "status": "proved",
     "sources": [
       "PFM.L02",
       "PFM.L07",
       "PFM.L09",
-      "ISO.R17"
+      "ISO.R17",
+      "PFM.L04"
     ],
     "uses": [
       "CH11.LEM006",
       "CH09.THM007",
       "CH09.THM010",
-      "CH07.COR001"
+      "CH07.COR001",
+      "CH09.THM008"
     ],
     "figures": [
       "Figures/Original/CH11-11.svg"
@@ -7111,13 +7175,13 @@
     "certificates": [
       "Certificates/ch11_muhammad.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM006",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM006 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.PROP006",
     "title": "Horizontal depth increases in stochastic order through thirteen Vs",
-    "hypotheses": "Reduced rows through V count thirteen. Positive horizontal activity, zero size and C prices.",
+    "hypotheses": "Reduced exact rows through thirteen Vs. Positive horizontal activity, zero size and C prices. Thresholds start at one and end at the later maximum.",
     "status": "proved",
     "sources": [
       "PFM.L01",
@@ -7139,13 +7203,13 @@
     "certificates": [
       "Certificates/ch11_muhammad.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP006",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP006 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.COR006",
     "title": "Reversal of the weighted response at seven Vs",
-    "hypotheses": "Same thirteen-row ceiling, exponent nine eighths and zero C price.",
+    "hypotheses": "Exact rows zero through thirteen, size exponent nine eighths, no C price and positive horizontal activity. The mixed law uses all rows through the stated ceiling and a positive vertical activity.",
     "status": "proved",
     "sources": [
       "PFM.L07",
@@ -7167,13 +7231,13 @@
     "certificates": [
       "Certificates/ch11_muhammad.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR006",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR006 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.LEM007",
     "title": "Incoming mass on the entire reached set",
-    "hypotheses": "Reduced closure of 1, finite normalizer.",
+    "hypotheses": "All finite reduced addresses from 1, finite real fields and finite normalizer. Test functions integrable under the reached-point law. No coverage assumption.",
     "status": "proved",
     "sources": [
       "PFM.L01",
@@ -7197,13 +7261,13 @@
     "certificates": [
       "Certificates/ch11_flux.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM007",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM007 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.THM007",
     "title": "Exact response of the two occupation cuts",
-    "hypotheses": "Same probability space, integrable tests.",
+    "hypotheses": "The complete reached-point law of LEM007, integrable tests and exact joint or marginal count cells. Conditional formulas use occupied marginal layers.",
     "status": "proved",
     "sources": [
       "PFM.L01",
@@ -7213,7 +7277,8 @@
       "ARC.S10.06"
     ],
     "uses": [
-      "CH11.LEM007"
+      "CH11.LEM007",
+      "CH11.LEM006"
     ],
     "figures": [
       "Figures/Original/CH11-13.svg"
@@ -7225,13 +7290,13 @@
     "certificates": [
       "Certificates/ch11_flux.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM007",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM007 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.PROP007",
     "title": "Tail fluxes without a moment assumption",
-    "hypotheses": "Physical exponent above one, zero count prices, root assigned to itself.",
+    "hypotheses": "Physical law with size exponent above one and zero count prices. The deterministic parent observation fixes 1 and leaves the reduced counts unchanged. No first moment for the counts is required.",
     "status": "proved",
     "sources": [
       "ISO.R04",
@@ -7253,13 +7318,13 @@
     "certificates": [
       "Certificates/ch11_flux.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP007",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP007 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.COR007",
     "title": "Entropy lost on passing to the parent",
-    "hypotheses": "Same physical law and its deterministic parent observation.",
+    "hypotheses": "Physical law of PROP007 and the deterministic parent observation including the self-parent at 1. Entropies and relative entropy in nats.",
     "status": "proved",
     "sources": [
       "ARC.S10.02",
@@ -7283,19 +7348,20 @@
     "certificates": [
       "Certificates/ch11_flux.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR007",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR007 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.LEM008",
     "title": "A first crossing converts growth into distinct integers",
-    "hypotheses": "Tree below 5, bounded positive test, local growth at least one, first crossing above the start.",
+    "hypotheses": "Full reduced subtree at 5 after V from 1. Every legal child is included. Assume 0 < f ≤ M, a > 0 and a uniform local factor L ≥ 1. First crossing of Z ≥ Y for real Y > 16.",
     "status": "proved",
     "sources": [
       "GEN.P18",
       "GEN.P30",
       "PFM.L01",
-      "PFM.L02"
+      "PFM.L02",
+      "DIA.L01"
     ],
     "uses": [
       "CH03.THM002",
@@ -7312,20 +7378,21 @@
     "certificates": [
       "Certificates/ch11_pressure.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM008",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM008 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.THM008",
     "title": "A certified physical growth exponent above nine tenths",
-    "hypotheses": "Reduced positive closure of 1. Exact integer table on seventeen trits.",
+    "hypotheses": "Reduced positive closure of 1. Computer-assisted lower bound using all 3^17 rows and the minimum over each legal lift triple. The stronger factor L₊ uses the same positive minimum slack. The field restriction concerns divergence at s = 9/10 only.",
     "status": "proved",
     "sources": [
       "PFM.L01",
       "PFM.L07",
       "GEN.P18",
       "ISO.R03",
-      "ISO.R04"
+      "ISO.R04",
+      "ARC.S10.06"
     ],
     "uses": [
       "CH11.LEM008",
@@ -7342,13 +7409,13 @@
     "certificates": [
       "Certificates/ch11_pressure.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM008",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.THM008 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.PROP008",
     "title": "Every sufficiently high binary band contains fresh launches in each phase",
-    "hypotheses": "Each prescribed ternary phase. Height threshold depends explicitly on the modulus.",
+    "hypotheses": "Reduced closure of 1, each prescribed odd-coordinate phase modulo q = 3^r, r ≥ 0, and H ≥ 2^(18q+13). Last letter A, open Z band, unrestricted earlier heights. The suffix may begin with a positive wait. Both σ and σ₊ apply.",
     "status": "proved",
     "sources": [
       "GEN.P25",
@@ -7357,58 +7424,65 @@
       "ISO.R23",
       "ISO.R24",
       "ISO.R25",
-      "PFM.L22"
+      "PFM.L22",
+      "DIA.L13",
+      "ISO.R01"
     ],
     "uses": [
       "CH11.THM008",
       "CH11.LEM008",
       "CH07.LEM002",
       "CH07.COR001",
-      "CH11.LEM002"
-    ],
-    "figures": [
-      "Figures/Original/CH11-16.svg"
-    ],
-    "lean": [
-      "Lean/Checked/BandPressure.lean"
-    ],
-    "lean_status": "partial",
-    "certificates": [
-      "Certificates/ch11_pressure.py"
-    ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP008",
-    "supersedes": null
-  },
-  {
-    "id": "CH11.COR008",
-    "title": "One physical abscissa for the tree and every prescribed A phase",
-    "hypotheses": "Physical partition without count prices. Fixed modulus and residue.",
-    "status": "proved",
-    "sources": [
-      "DIA.L25",
-      "PFM.L07",
-      "GEN.P18",
-      "ISO.R04",
-      "VX.T01"
-    ],
-    "uses": [
-      "CH11.THM008",
-      "CH11.PROP008",
-      "CH07.COR001",
-      "CH08.THM013",
+      "CH11.LEM002",
+      "CH01.LEM005",
       "CH11.LEM001"
     ],
     "figures": [
       "Figures/Original/CH11-16.svg"
     ],
     "lean": [
+      "Lean/Checked/BandPressure.lean",
+      "Lean/Checked/SuffixEntropy.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch11_pressure.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP008 · Session 050 · 15 December 2026 · Book IV proof review",
+    "supersedes": null
+  },
+  {
+    "id": "CH11.COR008",
+    "title": "One physical abscissa for the tree and every prescribed A phase",
+    "hypotheses": "All count prices set to zero on the reduced closure of 1. Fixed q = 3^r and b modulo q. The comparison includes boundary convergence. For (64) require H ≥ 2^(18q+13) and s > σ, or s > σ₊ for the strengthened version.",
+    "status": "proved",
+    "sources": [
+      "DIA.L25",
+      "PFM.L07",
+      "GEN.P18",
+      "ISO.R04",
+      "VX.T01",
+      "ARC.S10.06"
+    ],
+    "uses": [
+      "CH11.THM008",
+      "CH11.PROP008",
+      "CH07.COR001",
+      "CH08.THM013",
+      "CH11.LEM001",
+      "CH11.LEM008"
+    ],
+    "figures": [
+      "Figures/Original/CH11-16.svg"
+    ],
+    "lean": [
       "Lean/Checked/BandPressure.lean"
     ],
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch11_pressure.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR008",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR008 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
@@ -8371,18 +8445,22 @@
   {
     "id": "CH11.THM009",
     "title": "What one generation inherits",
-    "hypotheses": "All legal immediate children of parents equidistributed modulo 3q. No deletion in the tested edges. Inverse-slope weights specified separately.",
+    "hypotheses": "Signed odd inputs with equal multiplicities modulo 3q, q = 3^r with r ≥ 0. Include all legal edges. Distinctness assumes distinct parents. Inverse-slope weights are separate from unit counts. Iteration at all precisions refers to Haar on the ternary integers or limits of empirical populations.",
     "status": "proved",
     "sources": [
       "DIA.L18",
       "ISO.R01",
       "PFM.L01",
-      "PFM.L08"
+      "PFM.L08",
+      "DIA.L01",
+      "ISO.R26"
     ],
     "uses": [
       "CH06.THM002",
       "CH07.THM005",
-      "CH11.LEM003"
+      "CH11.LEM003",
+      "CH03.THM002",
+      "CH08.PROP005"
     ],
     "figures": [
       "Figures/Original/CH11-17.svg"
@@ -8394,24 +8472,28 @@
     "certificates": [
       "Certificates/ch11_reproduce.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013.1 · 12 December 2026 · CH11.THM009",
+    "review": "PROOF_AUDIT.md · Session 013.1 · 12 December 2026 · CH11.THM009 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.PROP009",
     "title": "Two complete copies at the original precision",
-    "hypotheses": "The doubled row has equal inputs modulo q, a power of three at least three. The rank-one formula allows any counts. Pre-action waits zero, q and 2q. Distinctness needs separated parents and no deleted step.",
+    "hypotheses": "Unpruned labelled continuations with q = 3^r, r ≥ 1 and waits 0, q, 2q before each X. Uniform inputs for immediate doubling, arbitrary nonnegative counts for the rank-one formula. Distinct endpoints within each generation require separated distinct parents and no deleted step in the continuations.",
     "status": "proved",
     "sources": [
       "DIA.L18",
       "ISO.R01",
-      "PFM.L01"
+      "PFM.L01",
+      "DIA.L01",
+      "DIA.L03",
+      "VX.L04"
     ],
     "uses": [
       "CH01.LEM005",
       "CH06.THM002",
       "CH11.THM009",
-      "CH07.COR001"
+      "CH07.COR001",
+      "CH08.PROP005"
     ],
     "figures": [
       "Figures/Original/CH11-17.svg",
@@ -8425,20 +8507,22 @@
     "certificates": [
       "Certificates/ch11_reproduce.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013.1 · 12 December 2026 · CH11.PROP009",
+    "review": "PROOF_AUDIT.md · Session 013.1 · 12 December 2026 · CH11.PROP009 · Session 050 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH11.THM010",
     "title": "Haar balance forces doubling in consecutive physical bands",
-    "hypotheses": "Fixed signed odd root, all horizontal depths and unit counts. Assume Haar convergence at every fixed precision for launches or endpoints in binary bands, or for endpoint counts below integer bit cutoffs.",
+    "hypotheses": "All distinct endpoints of the full numerical closure at a fixed signed odd root, deleting returns to that root. Unit counts at all depths. Assume Haar convergence at every fixed ternary precision for launches or endpoints in physical bands, or for endpoint counts below the integer bit cutoffs. The final word, modulus and bounded shift interval are fixed as the bit length tends to infinity. For the joint entropy conclusion fix the number of terminal X blocks, the ternary precision and the number of equal magnitude bins. Sample band endpoints with at least that many X actions uniformly.",
     "status": "proved",
     "sources": [
       "ISO.R01",
       "PFM.L01",
       "PFM.L07",
       "PFM.L08",
-      "PFM.L22"
+      "PFM.L22",
+      "DIA.L01",
+      "DIA.L02"
     ],
     "uses": [
       "CH08.THM013",
@@ -8446,19 +8530,26 @@
       "CH08.LEM002",
       "CH11.THM009",
       "CH11.LEM003",
-      "CH08.PROP005"
+      "CH08.PROP005",
+      "CH07.LEM001",
+      "CH11.LEM001",
+      "CH11.COR008",
+      "CH10.LEM001"
     ],
     "figures": [
-      "Figures/Original/CH11-18.svg"
+      "Figures/Original/CH11-18.svg",
+      "Figures/Original/CH11-20.svg"
     ],
     "lean": [
-      "Lean/Checked/RenewalRatio.lean"
+      "Lean/Checked/RenewalRatio.lean",
+      "Lean/Checked/SuffixEntropy.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch11_reproduce.py"
+      "Certificates/ch11_reproduce.py",
+      "Tools/ch11_suffix_entropy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013.1 · 12 December 2026 · CH11.THM010",
+    "review": "PROOF_AUDIT.md · Session 013.1 · 12 December 2026 · CH11.THM010 · Session 050 · 15 December 2026 · Book IV proof review · Equation (77) adds a summable entropy bound over all terminal waits at each fixed block depth. The finite checks treat complete ambient cells.",
     "supersedes": null
   },
   {

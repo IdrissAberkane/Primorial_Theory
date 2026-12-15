@@ -296,6 +296,9 @@ The symbol $C$ in (54) names a random count, distinct from the ACV generator whe
 | $E_v,P_{v,s}(t)$ | All reduced endpoints with exactly $v$ Vs. Sum $t^k Z^{-s}$ with $t=e^{-\alpha}$ and no C penalty. Include terminal V runs. |
 | $d,H(y),R(y),R^*(y)$ | Ratios of vertical, horizontal and total outgoing mass to parent mass. At zero count prices add the root loop only for the parent observation, leaving addresses reduced. |
 | $F_Y,\sigma,s_c$ | First crossings of $Z\ge Y$ from 5, certified growth exponent and physical abscissa. In (61) $H$ is a size threshold and $b$ is an odd-coordinate residue. |
+| $L_+,\sigma_+$ | In CH11.THM008 use the minimum integer slack in (60) divided by $1000D\max f$ as an increment to $L$. Set $\sigma_+=9/10+\log_4 L_+$. |
+| $F(t),F_{q,b}(t),T_n$ | In CH11.THM010 count reached endpoints of magnitude below $2^t$, their restriction to phase $b$ and the difference $F(n)-F(n-1)$. Here $F$ counts endpoints and the earlier $F(s)$ in CH11.COR008 sums weights. |
+| $P_n,Q,\mathbf d,e$ in (77) | Joint band law and product reference for $k$ terminal X blocks, $q$ phases and $M$ equal magnitude bins. The digit $d_i=2v_i+\mathbf1_{X_i=C}$ records the following V wait, $e=k+\sum_i d_i$ and $Q(\mathbf d,b,j)=2^{-e}/(qM)$. |
 
 ### Refinement in [Chapter 1](../Chapters/CH01.md)
 

@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Book IV, Chapters 10–11](Sessions/050.md) has 66 reviewed results in an [offline HTML reading copy](Tools/book4_reader.py). [Chapter 10](Chapters/CH10.md) distinguishes a refinement from a change of weights. [Chapter 11](Chapters/CH11.md) derives the physical growth bound and, under its fixed-precision Haar hypothesis, the [two-bit limit for an X and its V wait](Figures/Original/CH11-20.svg).
+
 [Book III, Chapters 7–9](Sessions/049.md) has 108 reviewed results in one [offline HTML reading copy](Tools/book3_reader.py). [Chapter 9](Chapters/CH09.md) derives the periodic limits of the charged counts and proves $195520/67409<\chi\le3$ for the universal cut rate. The [new figure](Figures/Original/CH09-03a.svg) illustrates distinct limits at adjacent budgets.
 
 [Book III, Chapters 7–8](Sessions/048.md) has individual reviews of 62 results, [62 source findings](Foundations/Review/Book_III_7_8.tsv) and an [offline HTML reader](Tools/book3_reader.py). [Figure 8.12a](Figures/Original/CH08-12a.svg) compares a count of low binary classes with eleven consecutive odd endpoints. The construction in CH08.THM008 repeats at every exact X depth from seven onwards.

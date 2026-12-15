@@ -8,6 +8,10 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Book IV · Chapters 10 and 11
+
+[Session 050](Sessions/050.md) completes prompt 21. The [66 proof reviews](PROOF_AUDIT.md#session-050--15-december-2026--book-iv-proof-pass-for-chapters-10-and-11) and [eleven source findings](Foundations/Review/Book_IV_10_11.tsv) identify the population, weights and observations in each entropy comparison. The [HTML reader](Tools/book4_reader.py) covers both chapters. Prompt 22 is the Chapter 12 pass on arithmetic path integrals and extremal comparisons.
+
 ## Book III · Chapter 9 and combined reading copy
 
 [Session 049](Sessions/049.md) completes prompt 20. The [46 proof reviews](PROOF_AUDIT.md#session-049--15-december-2026--book-iii-proof-pass-for-chapter-9) and [16 source findings](Foundations/Review/Book_III_9.tsv) close the Book III review. The [offline renderer](Tools/book3_reader.py) joins all 108 results of Chapters 7–9 and verifies the four Chapter 8 references in both directions. The positive table proves a new lower bound on the universal cut rate. The individual reviews of Book IV begin with prompt 21.

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt11-20-title pt11-20-desc">
+<title id="pt11-20-title">Two bits in the last horizontal block</title>
+<desc id="pt11-20-desc">Nested strips for A, C and AV. The unresolved tail falls from one half to one eighth. Entropy rises from one bit to seven quarters of a bit, approaching two.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IV</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 11      ·      FIG. 11.20</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Two bits in the last horizontal block</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Under the band Haar hypothesis, each new observation splits the unresolved share in half.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="175" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">CUTOFF</text>
+<text x="138" y="175" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">SHARE OF ENDPOINTS</text>
+<text x="956" y="175" font-size="14" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">BITS</text>
+<text x="40" y="228" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">m = 1</text>
+<rect x="138" y="197" width="350" height="49" rx="4" fill="#006E66"/>
+<text x="313.0" y="228" font-size="16" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">A   1/2</text>
+<rect x="490" y="197" width="350" height="49" rx="4" fill="#6B4E9B"/>
+<text x="665.0" y="228" font-size="16" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">≥ 1   1/2</text>
+<text x="955" y="229" font-size="23" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">1</text>
+<text x="40" y="297" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">m = 2</text>
+<rect x="138" y="266" width="350" height="49" rx="4" fill="#006E66"/>
+<text x="313.0" y="297" font-size="16" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">A   1/2</text>
+<rect x="490" y="266" width="174" height="49" rx="4" fill="#215EA6"/>
+<text x="577.0" y="297" font-size="16" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">C   1/4</text>
+<rect x="666" y="266" width="174" height="49" rx="4" fill="#6B4E9B"/>
+<text x="753.0" y="297" font-size="16" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">≥ 2   1/4</text>
+<text x="955" y="298" font-size="23" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">3/2</text>
+<text x="40" y="366" font-size="18" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">m = 3</text>
+<rect x="138" y="335" width="350" height="49" rx="4" fill="#006E66"/>
+<text x="313.0" y="366" font-size="16" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">A   1/2</text>
+<rect x="490" y="335" width="174" height="49" rx="4" fill="#215EA6"/>
+<text x="577.0" y="366" font-size="16" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">C   1/4</text>
+<rect x="666" y="335" width="86" height="49" rx="4" fill="#A74024"/>
+<text x="709.0" y="366" font-size="16" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">AV   1/8</text>
+<rect x="754" y="335" width="86" height="49" rx="4" fill="#6B4E9B"/>
+<text x="797.0" y="366" font-size="16" fill="#FCFCF8" font-weight="600" text-anchor="middle" letter-spacing="0">≥ 3   1/8</text>
+<text x="955" y="367" font-size="23" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">7/4</text>
+<line x1="40" y1="407" x2="960" y2="407" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="441" font-size="18" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">A</text>
+<text x="65" y="441" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">no wait</text>
+<text x="196" y="441" font-size="18" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">C</text>
+<text x="222" y="441" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">no wait</text>
+<text x="357" y="441" font-size="18" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">AV</text>
+<text x="395" y="441" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">one V after A</text>
+<text x="608" y="441" font-size="18" fill="#6B4E9B" font-weight="700" text-anchor="start" letter-spacing="0">≥ m</text>
+<text x="659" y="441" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">all digits at least m</text>
+<text x="40" y="476" font-size="17" fill="#102D47" font-weight="400" text-anchor="start" letter-spacing="0">The height slice and output residue stay fixed. Width gives probability in that cell.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At cutoff 3, the last eighth of the population holds the final quarter bit of information.</text>
+</g>
+</svg>

@@ -83,7 +83,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',13),('CH02',19),('CH03',19),('CH04',28),('CH05',17),('CH06',20),('CH07',28),('CH08',36),('CH09',49),('CH10',31),('CH11',35),('CH12',32),('CH13',32),('CH14',32),('CH15',32),('CH16',32),('CH17',32),('CH18',32),('CH19',32),('CH20',32),('CH21',32),('CH22',32),('CH23',97),('CH24',34)):
+    for ch,minimum in (('CH01',13),('CH02',19),('CH03',19),('CH04',28),('CH05',17),('CH06',20),('CH07',28),('CH08',36),('CH09',49),('CH10',31),('CH11',37),('CH12',32),('CH13',32),('CH14',32),('CH15',32),('CH16',32),('CH17',32),('CH18',32),('CH19',32),('CH20',32),('CH21',32),('CH22',32),('CH23',97),('CH24',34)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -279,6 +279,7 @@ def main():
                        'Tools/ch11_mean.py','Tools/ch11_pascal.py',
                        'Tools/ch11_physical.py','Tools/ch11_muhammad.py',
                        'Tools/ch11_flux.py','Tools/ch11_pressure.py',
+                       'Tools/ch11_suffix_entropy.py','Certificates/book4_normalization.py',
                        'Certificates/ch12_spin.py','Certificates/ch12_action.py',
                        'Certificates/ch12_words.py','Certificates/ch12_gauge.py',
                        'Certificates/ch12_cylinder.py','Certificates/ch12_row.py',

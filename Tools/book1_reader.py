@@ -22,7 +22,7 @@ CH = {'CH01':'The hereditary Primorial fractal and its conservation laws',
       'CH03':'μ-arithmetic and Diophantine potential'}
 LINKS = re.compile(r'\[([^\[\]\n]+)\]\(\.\./([^)]+)\)')
 SOURCE = r'(?:ARC\.S\d\d\.\d\d|(?:DIA|GEN|VX|PFM|ISO)\.[LRPCT]\d\d)'
-REF = re.compile(r'\b(?:(?:CH\d\d\.)?(?:PROP|LEM|THM|COR)\d{3}|'+SOURCE+r'|Figure \d\.\d+[a-z]?)\b|(?<!\w)\(\d+\)')
+REF = re.compile(r'\b(?:(?:CH\d\d\.)?(?:PROP|LEM|THM|COR)\d{3}|'+SOURCE+r'|Figure \d+\.\d+[a-z]?)\b|(?<!\w)\(\d+[a-z]?\)')
 SVG_NS = '{http://www.w3.org/2000/svg}'
 CSS = """
 h1{font-size:clamp(2.5rem,4.7vw,4.4rem)}
@@ -105,7 +105,11 @@ def tokenize(src, chapter):
                    lambda z:z[1]+escape(raw.strip(),quote=False)+z[2],out,flags=re.S)
         if TAG.search(raw):
             num,=TAG.findall(raw)
-            eqs.append(int(num))
+            if num.isdecimal():
+                require(int(num)==1+sum(label.isdecimal() for label in eqs),chapter+' equation '+num)
+            else:
+                require(eqs and num==eqs[-1]+'a',chapter+' secondary equation '+num)
+            eqs.append(num)
             target=f'{chapter}-eq-{num}'
             out=out.replace('<div class="eq',f'<div id="{target}" class="eq',1)
             out=out[:-6]+f'<a class="eqmark" href="#{target}">({num})</a></div>'
@@ -113,7 +117,7 @@ def tokenize(src, chapter):
         s=f'ZZ{typ}{len(pieces)}ZZ'
         return '\n\n'+s+'\n\n' if typ=='EQ' else s
     body=MATH.sub(token,src)
-    require(eqs==list(range(1,1+len(eqs))) and '$' not in body,chapter+' equation labels')
+    require(len(eqs)==len(set(eqs)) and '$' not in body,chapter+' equation labels')
     return re.split(r'\n\s*\n',body.strip()),pieces,code
 
 
@@ -205,7 +209,7 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
         nextlink=jump(order[ix+1],'Next result →') if ix+1<len(order) else jump('evidence','Verification →')
         return end+f'<div class="trail">{jump(ch,"Chapter opening ↑")}{jump("contents","Contents ↑")}{nextlink}</div></article>'
 
-    parts=[f'<section id="{ch}"><div class="label">Chapter {int(ch[-1])} &nbsp; / &nbsp; {book}</div><h2>{escape(titles[ch])}</h2>']
+    parts=[f'<section id="{ch}"><div class="label">Chapter {int(ch[2:])} &nbsp; / &nbsp; {book}</div><h2>{escape(titles[ch])}</h2>']
     key=None
     j=0
     while j<len(blocks):
