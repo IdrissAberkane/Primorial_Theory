@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-2-title pt27-2-desc">
+<title id="pt27-2-title">Paying for a pair, then for one member</title>
+<desc id="pt27-2-desc">The first two addresses occupy one quarter of the original strip. Conditioning on that pair gives weights one third and two thirds. Keeping only the first address costs another log base two of three bits.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.2</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Paying for a pair, then for one member</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each strip has total mass one. The four addresses start with weights 1, 2, 3 and 6.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="44" y="170" font-size="18" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Selection</text>
+<text x="223" y="170" font-size="18" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Conditional mass by address</text>
+<text x="949" y="170" font-size="18" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">Total cost in bits</text>
+<text x="44" y="232" font-size="20" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Original law</text>
+<rect x="223" y="198" width="44" height="54" rx="0" fill="#006E66"/>
+<text x="245.0" y="232" font-size="19" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="267" y="198" width="88" height="54" rx="0" fill="#215EA6"/>
+<text x="311.0" y="232" font-size="19" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="355" y="198" width="132" height="54" rx="0" fill="#6B4E9B"/>
+<text x="421.0" y="232" font-size="19" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="487" y="198" width="264" height="54" rx="0" fill="#516779"/>
+<text x="619.0" y="232" font-size="19" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">D</text>
+<text x="949" y="232" font-size="22" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">0</text>
+<text x="44" y="322" font-size="20" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Keep A and B</text>
+<rect x="223" y="288" width="176" height="54" rx="0" fill="#006E66"/>
+<text x="311.0" y="322" font-size="19" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="399" y="288" width="352" height="54" rx="0" fill="#215EA6"/>
+<text x="575.0" y="322" font-size="19" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">B</text>
+<text x="949" y="322" font-size="22" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">2</text>
+<text x="44" y="412" font-size="20" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Keep only A</text>
+<rect x="223" y="378" width="528" height="54" rx="0" fill="#006E66"/>
+<text x="487.0" y="412" font-size="19" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">A</text>
+<text x="949" y="412" font-size="22" fill="#102D47" font-weight="700" text-anchor="end" letter-spacing="0">2 + log₂ 3</text>
+<text x="487" y="478" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">A keeps one third of the mass of the pair.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The two successive selections cost 2 + log₂ 3 = log₂ 12 bits, the direct price of A.</text>
+</g>
+</svg>

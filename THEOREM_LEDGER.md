@@ -920,6 +920,17 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH26.LEM020](Chapters/CH26.md) | The common oscillation under RH | proved | CH26.THM013, CH26.COR012, CH26.PROP014, CH26.LEM019, CH26.COR013, CH26.THM020 | partial |
 | [CH26.THM021](Chapters/CH26.md) | The spectrum from local counts alone | proved | CH26.THM017, CH26.THM019, CH26.LEM020 | partial |
 | [CH26.COR014](Chapters/CH26.md) | Recurring low margins and the local threshold | proved | CH26.THM019, CH26.THM020, CH26.LEM020, CH26.THM021 | partial |
+| [CH27.LEM001](Chapters/CH27.md) | The two costs of a predicate | proved | CH01.LEM001, CH23.THM019 | partial |
+| [CH27.THM001](Chapters/CH27.md) | The least change of law that forces an answer | proved | CH27.LEM001, CH10.THM002, CH23.THM036 | partial |
+| [CH27.COR001](Chapters/CH27.md) | Counting, negentropy and successive demands | proved | CH27.LEM001, CH27.THM001, CH23.THM019 | partial |
+| [CH27.PROP001](Chapters/CH27.md) | What a refinement preserves | proved | CH01.LEM001, CH01.THM001, CH27.LEM001 | partial |
+| [CH27.THM002](Chapters/CH27.md) | Why the price is logarithmic | proved | — | partial |
+| [CH27.THM003](Chapters/CH27.md) | Two translated twin tests on one address | proved | CH01.LEM001, CH22.LEM001, CH25.LEM001, CH27.PROP001, CH27.COR001 | partial |
+| [CH27.PROP002](Chapters/CH27.md) | Six gives the smallest positive overlap | proved | CH27.THM003, CH27.COR001 | partial |
+| [CH27.COR002](Chapters/CH27.md) | All 210 shifts and their prices | proved | CH27.THM003, CH27.PROP002 | partial |
+| [CH27.LEM002](Chapters/CH27.md) | Continuity on a common address | proved | CH27.LEM001, CH24.LEM001 | partial |
+| [CH27.THM004](Chapters/CH27.md) | The sharp change in cost under disagreement | proved | CH27.LEM001, CH27.LEM002 | partial |
+| [CH27.COR003](Chapters/CH27.md) | What two marginal prices leave undetermined | proved | CH27.LEM001, CH27.LEM002, CH27.COR002 | partial |
 
 ## Approved objectives
 
@@ -960,6 +971,7 @@ The [edition index](Ledger/edition.json) records the source of each brief. Sessi
 |---|---|---|---:|
 | [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 82 |
 | [CH26](Chapters/CH26.md) | [027](Sessions/027.md) | CH01, CH20, CH21, CH22, CH23, CH25 | 70 |
+| [CH27](Chapters/CH27.md) | [028](Sessions/028.md) · [028.1](Sessions/028.1.md) | CH01, CH10, CH20, CH22, CH23, CH24, CH25, CH26 | 11 |
 
 ## Conditional uses of the CCT rate
 

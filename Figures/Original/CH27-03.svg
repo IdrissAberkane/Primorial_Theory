@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-3-title pt27-3-desc">
+<title id="pt27-3-title">Three lifts for each residue</title>
+<desc id="pt27-3-desc">The five old classes each split into three equal pieces. Classes 1 and 2 give six accepted addresses out of fifteen. The fraction stays at two fifths.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.3</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Three lifts for each residue</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Accept residues 1 and 2 modulo 5. Each column contains all addresses with the same answer.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="42" y="196" font-size="20" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Modulo 5</text>
+<text x="42" y="342" font-size="20" fill="#102D47" font-weight="650" text-anchor="start" letter-spacing="0">Modulo 15</text>
+<rect x="189" y="162" width="98" height="54" rx="5" fill="#516779"/>
+<text x="238" y="196" font-size="21" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="238" y1="216" x2="238" y2="248" stroke="#516779" stroke-width="2"/>
+<rect x="189" y="248" width="98" height="177" rx="5" fill="#E8EEEE"/>
+<text x="238" y="284" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="199" y1="307" x2="277" y2="307" stroke="#FCFCF8" stroke-width="2"/>
+<text x="238" y="343" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="199" y1="366" x2="277" y2="366" stroke="#FCFCF8" stroke-width="2"/>
+<text x="238" y="402" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="308" y="162" width="98" height="54" rx="5" fill="#006E66"/>
+<text x="357" y="196" font-size="21" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="357" y1="216" x2="357" y2="248" stroke="#006E66" stroke-width="2"/>
+<rect x="308" y="248" width="98" height="177" rx="5" fill="#DBF0E9"/>
+<text x="357" y="284" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="318" y1="307" x2="396" y2="307" stroke="#FCFCF8" stroke-width="2"/>
+<text x="357" y="343" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<line x1="318" y1="366" x2="396" y2="366" stroke="#FCFCF8" stroke-width="2"/>
+<text x="357" y="402" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="427" y="162" width="98" height="54" rx="5" fill="#006E66"/>
+<text x="476" y="196" font-size="21" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="476" y1="216" x2="476" y2="248" stroke="#006E66" stroke-width="2"/>
+<rect x="427" y="248" width="98" height="177" rx="5" fill="#DBF0E9"/>
+<text x="476" y="284" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="437" y1="307" x2="515" y2="307" stroke="#FCFCF8" stroke-width="2"/>
+<text x="476" y="343" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<line x1="437" y1="366" x2="515" y2="366" stroke="#FCFCF8" stroke-width="2"/>
+<text x="476" y="402" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="546" y="162" width="98" height="54" rx="5" fill="#516779"/>
+<text x="595" y="196" font-size="21" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="595" y1="216" x2="595" y2="248" stroke="#516779" stroke-width="2"/>
+<rect x="546" y="248" width="98" height="177" rx="5" fill="#E8EEEE"/>
+<text x="595" y="284" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="556" y1="307" x2="634" y2="307" stroke="#FCFCF8" stroke-width="2"/>
+<text x="595" y="343" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<line x1="556" y1="366" x2="634" y2="366" stroke="#FCFCF8" stroke-width="2"/>
+<text x="595" y="402" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="665" y="162" width="98" height="54" rx="5" fill="#516779"/>
+<text x="714" y="196" font-size="21" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="714" y1="216" x2="714" y2="248" stroke="#516779" stroke-width="2"/>
+<rect x="665" y="248" width="98" height="177" rx="5" fill="#E8EEEE"/>
+<text x="714" y="284" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="675" y1="307" x2="753" y2="307" stroke="#FCFCF8" stroke-width="2"/>
+<text x="714" y="343" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<line x1="675" y1="366" x2="753" y2="366" stroke="#FCFCF8" stroke-width="2"/>
+<text x="714" y="402" font-size="21" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">14</text>
+<text x="887" y="196" font-size="25" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2 / 5</text>
+<text x="887" y="342" font-size="25" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">6 / 15</text>
+<text x="478" y="470" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">The accepted columns carry exactly the same total mass.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Refining the address preserves both costs whenever the answer depends only on the old residue.</text>
+</g>
+</svg>

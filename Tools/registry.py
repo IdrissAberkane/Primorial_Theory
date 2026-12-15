@@ -48,7 +48,7 @@ The [chapter plan](Sessions/027.md) starts with Robin’s criterion for $n>5040$
 
 Specify the arithmetic volume and its Haar measure. Recover the exact divisor sum, then compare the error in the prime product with the loss from truncating the digit trains and the change in the size threshold. The prime number theorem gives $\log(p\#)\sim p$. The Riemann hypothesis requires the strict sign of the full comparison at every required input.
 
-### CH27 · The Primorial Conjecture
+### CH27 · The Primorial Conjecture and Primorial Logic
 
 The [preparation](Sessions/028.md) asks whether every logical question admits an arithmetic volume whose Haar measure gives the negentropy required by each answer. Begin with a pair of complementary costs. Derive a continuous degree of truth from counting and preserve the joint events needed by the logical connectives.
 

@@ -26623,5 +26623,300 @@
     ],
     "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.COR014",
     "supersedes": null
+  },
+  {
+    "id": "CH27.LEM001",
+    "title": "The two costs of a predicate",
+    "hypotheses": "Measurable predicate on a specified probability space. The attainable continuum allows variation of the experiment.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH23.THM019"
+    ],
+    "figures": [
+      "Figures/Original/CH27-01.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AnswerCosts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_costs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 040 · 15 December 2026 · CH27.LEM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM001",
+    "title": "The least change of law that forces an answer",
+    "hypotheses": "Arbitrary reference probability and laws requiring a fixed measurable event almost surely. Relative entropy in bits, infinite without a density.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.02",
+      "ARC.S10.03",
+      "GEN.P05"
+    ],
+    "uses": [
+      "CH27.LEM001",
+      "CH10.THM002",
+      "CH23.THM036"
+    ],
+    "figures": [
+      "Figures/Original/CH27-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AnswerCosts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_costs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 040 · 15 December 2026 · CH27.THM001",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.COR001",
+    "title": "Counting, negentropy and successive demands",
+    "hypotheses": "Finite uniform entropy maximum on a nonempty event. Successive demands on any common probability space with positive first mass.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.02",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH27.LEM001",
+      "CH27.THM001",
+      "CH23.THM019"
+    ],
+    "figures": [
+      "Figures/Original/CH27-02.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AnswerCosts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_costs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 040 · 15 December 2026 · CH27.COR001",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.PROP001",
+    "title": "What a refinement preserves",
+    "hypotheses": "All subsets of a finite cyclic group and reduction from an arbitrary multiple, including a multiplier of one.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.02",
+      "GEN.P03"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.THM001",
+      "CH27.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH27-03.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AnswerCosts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_costs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 040 · 15 December 2026 · CH27.PROP001",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM002",
+    "title": "Why the price is logarithmic",
+    "hypotheses": "Finite real cost on a multiplicatively closed subset of positive masses at most one, containing one and one half. Monotonicity and normalized additivity.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.02",
+      "ARC.S10.03"
+    ],
+    "uses": [],
+    "figures": [
+      "Figures/Original/CH27-04.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AnswerCosts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_costs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 040 · 15 December 2026 · CH27.THM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM003",
+    "title": "Two translated twin tests on one address",
+    "hypotheses": "Square-free positive modulus including one. Uniform shared start and a prescribed shift. For the distribution count each shift once.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH22.LEM001",
+      "CH25.LEM001",
+      "CH27.PROP001",
+      "CH27.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH27-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AnswerCosts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_costs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 040 · 15 December 2026 · CH27.THM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.PROP002",
+    "title": "Six gives the smallest positive overlap",
+    "hypotheses": "Primorial through a prime at least three. Joint survival normalized by independent survival under uniform starts.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P08"
+    ],
+    "uses": [
+      "CH27.THM003",
+      "CH27.COR001"
+    ],
+    "figures": [
+      "Figures/Original/CH27-05.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AnswerCosts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_costs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 040 · 15 December 2026 · CH27.PROP002",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.COR002",
+    "title": "All 210 shifts and their prices",
+    "hypotheses": "Uniform addresses modulo 210 and each possible translation of one twin sieve.",
+    "status": "proved",
+    "sources": [
+      "GEN.P07",
+      "GEN.P08",
+      "ISO.R40"
+    ],
+    "uses": [
+      "CH27.THM003",
+      "CH27.PROP002"
+    ],
+    "figures": [
+      "Figures/Original/CH27-06.svg",
+      "Figures/Original/CH27-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AnswerCosts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_costs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 040 · 15 December 2026 · CH27.COR002",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.LEM002",
+    "title": "Continuity on a common address",
+    "hypotheses": "Events modulo null sets on one probability space. Any finite Boolean function evaluated pointwise.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "GEN.P05"
+    ],
+    "uses": [
+      "CH27.LEM001",
+      "CH24.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH27-06.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AnswerCosts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_costs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 040 · 15 December 2026 · CH27.LEM002",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM004",
+    "title": "The sharp change in cost under disagreement",
+    "hypotheses": "Two acceptance masses at least a positive floor, with a cap on disagreement. For rejection impose the floor on complement masses.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.03",
+      "GEN.P05"
+    ],
+    "uses": [
+      "CH27.LEM001",
+      "CH27.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH27-08.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AnswerCosts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_costs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 040 · 15 December 2026 · CH27.THM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.COR003",
+    "title": "What two marginal prices leave undetermined",
+    "hypotheses": "Two given marginal masses, over arbitrary joint experiments or all pairs of subsets on a uniform finite block.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "GEN.P08"
+    ],
+    "uses": [
+      "CH27.LEM001",
+      "CH27.LEM002",
+      "CH27.COR002"
+    ],
+    "figures": [
+      "Figures/Original/CH27-07.svg"
+    ],
+    "lean": [
+      "Lean/Checked/AnswerCosts.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_costs.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 040 · 15 December 2026 · CH27.COR003",
+    "supersedes": null
   }
 ]

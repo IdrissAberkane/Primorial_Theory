@@ -415,5 +415,26 @@
       "CH23",
       "CH25"
     ]
+  },
+  {
+    "id": "CH27",
+    "book": "IX",
+    "book_name": "Arithmetic volumes, counterexamples and truth",
+    "title": "The Primorial Conjecture and Primorial Logic",
+    "path": "Chapters/CH27.md",
+    "origins": [
+      "Sessions/028.md",
+      "Sessions/028.1.md"
+    ],
+    "planned_inputs": [
+      "CH01",
+      "CH10",
+      "CH20",
+      "CH22",
+      "CH23",
+      "CH24",
+      "CH25",
+      "CH26"
+    ]
   }
 ]

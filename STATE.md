@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 040 · 15 December 2026 · [Chapter 27 I–II](Chapters/CH27.md#answer-costs) · [Verification](Sessions/040.md) · Prompt 11 of 40 complete**
+
+Equations (1)–(40) specify the costs of both answers, derive the logarithm and quantify continuity on a common arithmetic volume. At every primorial through a prime at least three, shift six attains the least positive overlap of the two twin sieves, with ratio greater than $98/45$ to independent survival. The assignment of intrinsic experiments remains conjectural. Chapter 27 has 11 proofs, eight figures and 23 Lean excerpts. The project has 923 records.
+
+**Next means prompt 12 of the [grand roadmap](GRAND_ROADMAP.md), Chapter 27 III–VI.** Continue [the chapter](Chapters/CH27.md) after (40) using [028](Sessions/028.md), III–VI. Read the first zero and the first nonzero on the same odd prime coordinates. Prove the support, range, decoding and continuity statements. Give the exact modulus at $1/M_k$ with $k\ge2$ and check the first scale separately. Apply the result to Robin with $n>5040$, the prime endpoint at least five, absent factors included and the factor of two restored. Use [Chapter 26](Chapters/CH26.md) and verify the example at 10080. Keep the universal strict inequality open. Reserve quantifier order and recoding for prompt 13. Begin at Figure 27.9. Next IDs by kind are LEM003, PROP003, THM005 and COR004. Use session 041.
+
 **Session 039 · 15 December 2026 · [Chapter 26 VIII–IX](Chapters/CH26.md#signed-margin) · [Verification](Sessions/039.md) · Prompt 10 of 40 complete**
 
 Equations (197)–(270) close Chapter 26. Every optimizer satisfies the exact half-window identity (206). The scaled gap has limiting infimum $2\sqrt2-2-\beta$ under RH and $-\infty$ under its negation, using Nicolas. Formula (248) needs only counts between consecutive squares in one band. The eventual inequality $L_m<1$ in (270) is equivalent to RH and remains open. Chapter 26 has 70 proofs, 51 figures and 154 Lean excerpts. The project has 912 records.

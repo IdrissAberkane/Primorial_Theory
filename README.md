@@ -90,7 +90,9 @@ Each of the original 24 chapter files contains the assignment approved in the [c
 
 [Section VI](Chapters/CH26.md#fixed-support) gives a finite search at each largest prime $p\ge13$. Every optimum divides every optimum at a larger prime. [Section VII](Chapters/CH26.md#optimal-layers) gives the sharp cost $C_p\sim 2\sqrt2/(\sqrt p\log p)$ and locates the last prime receiving a $j$th copy at $(jp)^{1/j}$ to leading order for each fixed $j\ge2$. [Session 038](Sessions/038.md) records the calculations.
 
-[Section VIII](Chapters/CH26.md#signed-margin) extends the half-window identity to every optimizing integer and computes the gap $C_p-E_p$. The same question can be asked using only the $3m$ prime counts between successive squares from $m^2$ to $16m^2$. [Section IX](Chapters/CH26.md#margin-spectrum) proves that RH is equivalent to the weighted sum $L_m$ in (248) being less than one for all sufficiently large $m$. That assertion remains open. Under RH the limiting Fourier coefficients of these counts recover the ordinates and multiplicities of the zeros. [Session 039](Sessions/039.md) records the inputs and checks. Chapter 27 takes up the [Primorial Conjecture](Sessions/028.md).
+[Section VIII](Chapters/CH26.md#signed-margin) extends the half-window identity to every optimizing integer and computes the gap $C_p-E_p$. The same question can be asked using only the $3m$ prime counts between successive squares from $m^2$ to $16m^2$. [Section IX](Chapters/CH26.md#margin-spectrum) proves that RH is equivalent to the weighted sum $L_m$ in (248) being less than one for all sufficiently large $m$. That assertion remains open. Under RH the limiting Fourier coefficients of these counts recover the ordinates and multiplicities of the zeros. [Session 039](Sessions/039.md) records the inputs and checks.
+
+[Chapter 27 · The Primorial Conjecture and Primorial Logic](Chapters/CH27.md) opens with the least relative entropy required to force either answer. [Section II](Chapters/CH27.md#common-address) gives the exact prices for a second twin sieve on the same address. At every primorial starting at six, shift six gives the smallest positive overlap. Equations (34)–(38) bound the change in cost and recover the joint table from the masses and their disagreement. [Session 040](Sessions/040.md) records the checks.
 
 | Book | Subject | Chapter files |
 |---|---|---|
@@ -102,7 +104,7 @@ Each of the original 24 chapter files contains the assignment approved in the [c
 | VI | Quantitative Haarness of arithmetic volumes | [16](Chapters/CH16.md) · [17](Chapters/CH17.md) · [18](Chapters/CH18.md) · [19](Chapters/CH19.md) |
 | VII | Legendre and general short windows | [20](Chapters/CH20.md) · [21](Chapters/CH21.md) · [22](Chapters/CH22.md) |
 | VIII | Synthesis and limits | [23](Chapters/CH23.md) · [24](Chapters/CH24.md) |
-| IX | Arithmetic volumes, counterexamples and truth | [25](Chapters/CH25.md) · Parts I–II |
+| IX | Arithmetic volumes, counterexamples and truth | [25](Chapters/CH25.md) · [26](Chapters/CH26.md) · [27](Chapters/CH27.md) (I–II) |
 
 ## Research record
 

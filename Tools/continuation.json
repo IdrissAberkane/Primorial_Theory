@@ -12,5 +12,12 @@
     "sessions": ["027"],
     "brief": "Start with Robin’s criterion for $n>5040$. Express each Euler factor of $\\sigma(n)/n$ as a finite train of ones in its prime base. Organize superabundant records into nested primorial layers and compare the gain from each extra digit with its cost in $\\log n$.\n\nSpecify the arithmetic volume and its Haar measure. Recover the exact divisor sum, then compare the error in the prime product with the loss from truncating the digit trains and the change in the size threshold. The prime number theorem gives $\\log(p\\#)\\sim p$. The Riemann hypothesis requires the strict sign of the full comparison at every required input.",
     "planned_inputs": ["CH01", "CH20", "CH21", "CH22", "CH23", "CH25"]
+  },
+  {
+    "id": "CH27",
+    "title": "The Primorial Conjecture and Primorial Logic",
+    "sessions": ["028", "028.1"],
+    "brief": "Ask whether the objects, admissible tests and symmetries of a logical question determine an arithmetic volume before its answer is known. Measure the negentropy required by each answer and keep the joint events needed by the logical connectives.\n\nCompare two readings of the same prime coordinates, derive the Robin specialization and recover quantifiers in their logical order. Test invariance under changes of presentation. Develop Primorial Logic through filtration, symmetry breaking and the stability of answers under refinement. Keep the universal assignment conjectural.",
+    "planned_inputs": ["CH01", "CH10", "CH20", "CH22", "CH23", "CH24", "CH25", "CH26"]
   }
 ]
