@@ -7488,7 +7488,7 @@
   {
     "id": "CH12.LEM001",
     "title": "Exact lifts of a prescribed spin path",
-    "hypotheses": "Complete block of distinct odd primes with any specified neutral positions.",
+    "hypotheses": "Distinct odd prime axes on a complete block or a coprime progression of one full period. Include all zero residues at the prescribed neutral sites and allow the empty product.",
     "status": "proved",
     "sources": [
       "ARC.S08.01",
@@ -7510,13 +7510,13 @@
     "certificates": [
       "Certificates/ch12_spin.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM001",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM001 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.THM001",
     "title": "Pascal bridges at prescribed prime cutoffs",
-    "hypotheses": "Prescribed active mask and feasible endpoint, chronological prime order.",
+    "hypotheses": "Uniform complete block conditional on an active mask and a reachable endpoint, or on active count and endpoint alone. Time after deleting neutral positions counts active sites.",
     "status": "proved",
     "sources": [
       "ARC.S08.01",
@@ -7536,13 +7536,13 @@
     "certificates": [
       "Certificates/ch12_spin.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM001",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM001 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.PROP001",
     "title": "Site fields, neutral steps and the full partition polynomial",
-    "hypotheses": "Complete prime product with individual real fields or formal Laurent variables.",
+    "hypotheses": "Formal activity variables and invertible spin variables on distinct odd primes. Probabilities refer to a uniform complete block. Real exponential fields give positive weights.",
     "status": "proved",
     "sources": [
       "ARC.S08.02",
@@ -7563,13 +7563,13 @@
     "certificates": [
       "Certificates/ch12_spin.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP001",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP001 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.COR001",
     "title": "The exact peak with all neutral residues retained",
-    "hypotheses": "All residues retained, distinct odd primes, including the empty product.",
+    "hypotheses": "All residues retained on a complete block of distinct odd primes. Include the empty product for the mode. The asymptotic comparison is uniform over the list as its length grows.",
     "status": "proved",
     "sources": [
       "ARC.S08.02",
@@ -7590,13 +7590,13 @@
     "certificates": [
       "Certificates/ch12_spin.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR001",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR001 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.LEM002",
     "title": "The entropy cost of one displacement",
-    "hypotheses": "Uniform active signs, attainable displacement, natural logarithms.",
+    "hypotheses": "At least one active sign. Independent fair signs conditional on the mask. Only reachable displacements enter the two-sided point bound. The upper tail accepts arbitrary real thresholds in the stated range.",
     "status": "proved",
     "sources": [
       "ARC.S08.02",
@@ -7617,13 +7617,13 @@
     "certificates": [
       "Certificates/ch12_action.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM002",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM002 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.THM002",
     "title": "Least action through checkpoints and the entropy of a bridge",
-    "hypotheses": "Disjoint consecutive blocks and feasible observations, free or pinned endpoint.",
+    "hypotheses": "Positive consecutive block lengths, with feasible displacements. The bridge fixes the total displacement. For the mode comparison use a single cut of an integral bridge.",
     "status": "proved",
     "sources": [
       "ARC.S08.02",
@@ -7636,22 +7636,26 @@
       "CH10.LEM001"
     ],
     "figures": [
-      "Figures/Original/CH12-03.svg"
+      "Figures/Original/CH12-03.svg",
+      "Figures/Original/CH12-03a.svg"
     ],
     "lean": [
-      "Lean/Checked/SpinAction.lean"
+      "Lean/Checked/SpinAction.lean",
+      "Lean/Checked/PathRecords.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch12_action.py"
+      "Certificates/ch12_action.py",
+      "Certificates/ch12_records.py",
+      "Tools/ch12_rankings.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM002",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM002 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.PROP002",
     "title": "Exact first-contact reflection and maximal deviations",
-    "hypotheses": "Uniform fair signs or a reachable endpoint bridge with integral barrier.",
+    "hypotheses": "Uniform fair signs or a reachable endpoint bridge with integral barrier strictly above both endpoints for reflection. The first-contact time counts active steps.",
     "status": "proved",
     "sources": [
       "ARC.S08.01",
@@ -7670,15 +7674,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch12_action.py"
+      "Certificates/ch12_action.py",
+      "Certificates/ch12_records.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP002",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP002 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.COR002",
     "title": "A trajectory large-deviation principle and the shape of a rare crossing",
-    "hypotheses": "Piecewise linear paths in uniform norm. Pinned displacements have a limiting speed.",
+    "hypotheses": "Uniform norm on linearly interpolated paths of fair signs, or bridges to reachable endpoints with a limiting speed. For conditional crossings require integral barriers strictly above both limiting endpoint heights in normalized units and a reachable reflected endpoint.",
     "status": "proved",
     "sources": [
       "ARC.S08.01",
@@ -7700,7 +7705,7 @@
     "certificates": [
       "Certificates/ch12_action.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR002",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR002 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
@@ -7735,13 +7740,13 @@
     "certificates": [
       "Certificates/ch12_words.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM003",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM003 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.THM003",
     "title": "Resolving the Pascal action into letters, short waits and full turns",
-    "hypotheses": "Unpruned uniform input trits, exact positive X depth, final X and bounded V to X ratio.",
+    "hypotheses": "Unpruned ACV births, exact positive X depth, uniform ternary inputs at the specified precision. Use the logarithmic error uniformly on bounded V to X ratios, with feasible types.",
     "status": "proved",
     "sources": [
       "ARC.S08.03",
@@ -7771,7 +7776,7 @@
     "certificates": [
       "Certificates/ch12_words.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM003",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM003 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
@@ -7802,7 +7807,7 @@
     "certificates": [
       "Certificates/ch12_words.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP003",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP003 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
@@ -7836,13 +7841,13 @@
     "certificates": [
       "Certificates/ch12_words.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR003",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR003 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.LEM004",
     "title": "The exact boundary correction and the bridge law",
-    "hypotheses": "Additive edge action and finite or convergent bridge kernels.",
+    "hypotheses": "Countable directed graph, finite real actions and potentials at each state. Normalize only for finite positive total weight. For free endpoints compare two normalizable families, with oscillation bounds as stated.",
     "status": "proved",
     "sources": [
       "ARC.S09.05",
@@ -7863,7 +7868,7 @@
     "certificates": [
       "Certificates/ch12_gauge.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM004",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM004 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
@@ -7888,13 +7893,13 @@
     "certificates": [
       "Certificates/ch12_gauge.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM004",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM004 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.PROP004",
     "title": "A uniform bound on the affine loss along every simple ACV path",
-    "hypotheses": "Any simple positive ACV path. No restriction on earlier excursions.",
+    "hypotheses": "Simple positive ACV path with no restriction on earlier excursions. The bound (30) is strengthened to exp(−6) by a finite rational comparison on 324 full dyadic blocks.",
     "status": "proved",
     "sources": [
       "ARC.S09.04",
@@ -7916,15 +7921,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch12_gauge.py"
+      "Certificates/ch12_gauge.py",
+      "Certificates/ch12_affine_loss.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP004",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP004 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.COR004",
     "title": "A bounded change from multiplier to physical weights",
-    "hypotheses": "Reduced tree for the bounded potential. Nonnegative coefficients on simple positive paths for the series comparison.",
+    "hypotheses": "Reduced root 1 for the bounded potential. Nonnegative coefficients on simple positive paths for both series. Use finite positive totals to compare event probabilities. The strengthened loss estimate gives exp(6 times the absolute exponent).",
     "status": "proved",
     "sources": [
       "ARC.S09.04",
@@ -7949,15 +7955,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch12_gauge.py"
+      "Certificates/ch12_gauge.py",
+      "Certificates/ch12_affine_loss.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR004",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR004 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.LEM005",
     "title": "A common progression for every intermediate value",
-    "hypotheses": "Fixed unpruned ACV word and all its legal positive odd inputs.",
+    "hypotheses": "One unpruned ACV word, including the empty word, on all its legal positive odd inputs. Neutral positions use primes at least five.",
     "status": "proved",
     "sources": [
       "ARC.S09.04",
@@ -7982,13 +7989,13 @@
     "certificates": [
       "Certificates/ch12_cylinder.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM005",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM005 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.THM005",
     "title": "The joint path integral over arithmetic time and prime coordinates",
-    "hypotheses": "Complete periods in the legal input parameter. Distinct primes above three.",
+    "hypotheses": "Complete periods in the legal input parameter at distinct primes above three. For finite nonempty word families use constant nonnegative weight per legal word-input pair, with a positive total for normalization.",
     "status": "proved",
     "sources": [
       "ARC.S08.02",
@@ -8016,13 +8023,13 @@
     "certificates": [
       "Certificates/ch12_cylinder.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM005",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM005 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.PROP005",
     "title": "Exactly which temporal bits are independent?",
-    "hypotheses": "Continuous uniform input with arbitrary shifts. Prime grid with neutral flags for the finite bound.",
+    "hypotheses": "Finite list of positive integer slopes, a continuous uniform input and independence for every choice of shifts. For the finite grid use the ACV progression and flag every zero residue.",
     "status": "proved",
     "sources": [
       "ARC.S08.01",
@@ -8044,13 +8051,13 @@
     "certificates": [
       "Certificates/ch12_cylinder.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP005",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP005 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.COR005",
     "title": "The exact large-prime criterion for joint temporal balance",
-    "hypotheses": "Fixed word and disjoint bits. Complete products with minimum prime tending to infinity.",
+    "hypotheses": "Fixed word and disjoint bit intervals. Complete products with minimum prime tending to infinity. Incomplete samples use consecutive legal inputs with the sublist error in (40).",
     "status": "proved",
     "sources": [
       "ARC.S08.02",
@@ -8074,13 +8081,13 @@
     "certificates": [
       "Certificates/ch12_cylinder.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR005",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR005 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.LEM006",
     "title": "The entropy cost of recording a row",
-    "hypotheses": "Specified neutral mask and consecutive records. Omit empty active bands.",
+    "hypotheses": "Fixed active mask on a finite row of odd primes, with consecutive bands fixed for the count. Ignore bands with no active signs. The all-neutral case has zero cost.",
     "status": "proved",
     "sources": [
       "ARC.S08.01",
@@ -8103,13 +8110,13 @@
     "certificates": [
       "Certificates/ch12_row.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM006",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM006 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.THM006",
     "title": "The Pascal–CCT path-integral theorem",
-    "hypotheses": "Either relative prime cutoff at one integer. Uniform over partitions satisfying the stated bound.",
+    "hypotheses": "Either relative prime cutoff at one integer. Uniform over partitions at fixed readings. The multiplicity rate uses b times the complete-row CCT error tending to zero. The exact counting identities hold at finite size.",
     "status": "proved",
     "sources": [
       "ARC.S07.02",
@@ -8117,6 +8124,7 @@
       "ARC.S08.01",
       "ARC.S08.02",
       "ARC.S08.03",
+      "ARC.S08.08",
       "ARC.S09.06"
     ],
     "uses": [
@@ -8136,13 +8144,13 @@
     "certificates": [
       "Certificates/ch12_row.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM006",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM006 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.PROP006",
     "title": "How many adaptive cuts preserve fertility?",
-    "hypotheses": "Active sign sequence with adaptive band cuts.",
+    "hypotheses": "Active sign sequence of length m at least one, up to b consecutive bands with 1 ≤ b ≤ m. Selected cuts stay fixed for the count. Maximal variation and maximal cost can use different cuts.",
     "status": "proved",
     "sources": [
       "ARC.S08.01",
@@ -8161,15 +8169,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch12_row.py"
+      "Certificates/ch12_row.py",
+      "Certificates/ch12_records.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP006",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP006 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.COR006",
     "title": "Numerical rows inside a fertile class",
-    "hypotheses": "All odd primes through the square root of the common window base.",
+    "hypotheses": "All odd primes through the square root of the common window base X. Uniform complete-period path draw conditional on the fixed mask and band readings. For the asymptotic statements assume b times the CCT error tends to zero, or use the variation criterion. For the finite refinement use the conditional uniform law with a fixed mask and band counts. Each completed target is fixed independently of the random draw.",
     "status": "proved",
     "sources": [
       "ARC.S07.03",
@@ -8190,19 +8199,21 @@
       "Figures/Original/CH12-12.svg"
     ],
     "lean": [
-      "Lean/Checked/PascalCCT.lean"
+      "Lean/Checked/PascalCCT.lean",
+      "Lean/Checked/PathRecords.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch12_row.py"
+      "Certificates/ch12_row.py",
+      "Certificates/ch12_records.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR006",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR006 · Session 051 · 15 December 2026 · Book IV proof review · The weighted distance polynomial preserves all readings. Equation (48a) gives the finite radius. Revealing minority locations gives the separate concentration estimate.",
     "supersedes": null
   },
   {
     "id": "CH12.LEM007",
     "title": "A common prime horizon for several affine observations",
-    "hypotheses": "Consecutive bands through Q. Integer quotient between the two powers in (49).",
+    "hypotheses": "Q ≥ 3. Integer quotient between the two powers in (49). Consecutive bands of odd primes through Q, with absolute error scaled by the whole row.",
     "status": "proved",
     "sources": [
       "ARC.S07.03",
@@ -8228,13 +8239,13 @@
     "certificates": [
       "Certificates/ch12_time.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM007",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM007 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.THM007",
     "title": "A time history measured across primes at one input",
-    "hypotheses": "Positive affine observations on a common quotient. Horizon between observed square roots.",
+    "hypotheses": "Positive integer affine observations on a common nonnegative quotient with 0 < a_i < b_i. Horizon between observed square roots. The relative bound uses a common grid with N ≤ Q^δ/2, C ≤ 2N and positive model probability.",
     "status": "proved",
     "sources": [
       "ARC.S07.03",
@@ -8259,13 +8270,13 @@
     "certificates": [
       "Certificates/ch12_time.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM007",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM007 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.PROP007",
     "title": "Independent bits along a growing legal path",
-    "hypotheses": "One legal path. Use the specified disjoint bit positions and an odd-prime row with at least one observation.",
+    "hypotheses": "One legal word from an odd input x ≥ 9. Use the specified disjoint bit positions and an odd-prime row with at least one observation. For the growing-length thresholds use Q = √x.",
     "status": "proved",
     "sources": [
       "ARC.S08.01",
@@ -8286,15 +8297,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch12_time.py"
+      "Certificates/ch12_time.py",
+      "Certificates/ch12_records.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP007",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP007 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.COR007",
     "title": "The temporal Pascal law and its entropy action",
-    "hypotheses": "One bit per time, nonnegative payoffs on ordinary histories. Prime-independent path weights.",
+    "hypotheses": "One bit per time at a common odd-prime horizon, nonnegative payoffs on ordinary histories, zero payoff on neutral cases, and prime-independent path weights. The relative bounds require the stated length restriction or common grid condition.",
     "status": "proved",
     "sources": [
       "ARC.S08.02",
@@ -8307,7 +8319,8 @@
       "CH12.LEM002",
       "CH12.THM002",
       "CH12.COR002",
-      "CH12.LEM003"
+      "CH12.LEM003",
+      "CH12.THM007"
     ],
     "figures": [
       "Figures/Original/CH12-14.svg"
@@ -8319,13 +8332,13 @@
     "certificates": [
       "Certificates/ch12_time.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR007",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR007 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.LEM008",
     "title": "The two costs that determine a spin correlation",
-    "hypotheses": "Finite compatible family at one odd input varying in its common class.",
+    "hypotheses": "Fixed finite compatible family at one positive odd input varying in its common class. The same prime is used in each pair and zero residues give spin zero.",
     "status": "proved",
     "sources": [
       "ARC.S08.01",
@@ -8351,13 +8364,13 @@
     "certificates": [
       "Certificates/ch12_branch.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM008",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.LEM008 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.THM008",
     "title": "The spin law at one binary expenditure",
-    "hypotheses": "One binary expenditure, distinct horizontal depths in descending order.",
+    "hypotheses": "Fixed compatible words at one binary expenditure, distinct horizontal depths in descending order. Repetitions at equal expenditure and equal depth copy the sign in the limiting experiment.",
     "status": "proved",
     "sources": [
       "ARC.S08.02",
@@ -8381,13 +8394,13 @@
     "certificates": [
       "Certificates/ch12_branch.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM008",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.THM008 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.PROP008",
     "title": "The disagreement process on two vertical rays",
-    "hypotheses": "Odd input above one congruent to one modulo three. Compare the two specified V rays.",
+    "hypotheses": "Odd input x ≥ 9 equal to 1 modulo three for the finite estimate. Compare CV^j with V^(j+1) across all odd primes through √x. Keep neutral cases separate. Fixed-length limits or a growing sequence with 4^m Δ(√x) tending to zero.",
     "status": "proved",
     "sources": [
       "ARC.S08.02",
@@ -8398,7 +8411,8 @@
     "uses": [
       "CH12.LEM008",
       "CH12.THM008",
-      "CH12.THM007"
+      "CH12.THM007",
+      "CH12.PROP007"
     ],
     "figures": [
       "Figures/Original/CH12-16.svg"
@@ -8408,15 +8422,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch12_branch.py"
+      "Certificates/ch12_branch.py",
+      "Certificates/ch12_records.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP008",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP008 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {
     "id": "CH12.COR008",
     "title": "Least action for a prescribed number of branch disagreements",
-    "hypotheses": "Growing comparison length below the logarithmic threshold, no neutral observation in a counted history.",
+    "hypotheses": "Comparison length m tending to infinity with m ≤ κ log₂ x, κ < 7/328. Count only histories with no neutral case, divide by the number of all sampled primes. The cyclic weighting formula holds for every finite chain length.",
     "status": "proved",
     "sources": [
       "ARC.S08.03",
@@ -8427,19 +8442,22 @@
       "CH12.PROP008",
       "CH12.LEM002",
       "CH10.LEM001",
-      "CH12.COR007"
+      "CH12.COR007",
+      "CH12.THM007"
     ],
     "figures": [
       "Figures/Original/CH12-16.svg"
     ],
     "lean": [
-      "Lean/Checked/BranchSpin.lean"
+      "Lean/Checked/BranchSpin.lean",
+      "Lean/Checked/PathRecords.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch12_branch.py"
+      "Certificates/ch12_branch.py",
+      "Certificates/ch12_records.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR008",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR008 · Session 051 · 15 December 2026 · Book IV proof review",
     "supersedes": null
   },
   {

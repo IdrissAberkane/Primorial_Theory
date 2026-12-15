@@ -280,11 +280,11 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH12.LEM007](Chapters/CH12.md) | A common prime horizon for several affine observations | proved | CH05.PROP001, CH05.LEM002, CH05.LEM003, CH05.LEM004, CH05.LEM005, CH05.LEM006, CH05.THM002 | partial |
 | [CH12.THM007](Chapters/CH12.md) | A time history measured across primes at one input | proved | CH12.LEM007, CH12.LEM005, CH12.PROP005, CH05.PROP001 | partial |
 | [CH12.PROP007](Chapters/CH12.md) | Independent bits along a growing legal path | proved | CH12.LEM005, CH12.PROP005, CH12.THM007 | partial |
-| [CH12.COR007](Chapters/CH12.md) | The temporal Pascal law and its entropy action | proved | CH12.PROP007, CH12.LEM002, CH12.THM002, CH12.COR002, CH12.LEM003 | partial |
+| [CH12.COR007](Chapters/CH12.md) | The temporal Pascal law and its entropy action | proved | CH12.PROP007, CH12.LEM002, CH12.THM002, CH12.COR002, CH12.LEM003, CH12.THM007 | partial |
 | [CH12.LEM008](Chapters/CH12.md) | The two costs that determine a spin correlation | proved | CH12.LEM005, CH12.PROP005, CH12.THM007, CH07.LEM001, CH05.PROP001 | partial |
 | [CH12.THM008](Chapters/CH12.md) | The spin law at one binary expenditure | proved | CH12.LEM008, CH12.THM007, CH10.LEM001, CH12.LEM003 | partial |
-| [CH12.PROP008](Chapters/CH12.md) | The disagreement process on two vertical rays | proved | CH12.LEM008, CH12.THM008, CH12.THM007 | partial |
-| [CH12.COR008](Chapters/CH12.md) | Least action for a prescribed number of branch disagreements | proved | CH12.PROP008, CH12.LEM002, CH10.LEM001, CH12.COR007 | partial |
+| [CH12.PROP008](Chapters/CH12.md) | The disagreement process on two vertical rays | proved | CH12.LEM008, CH12.THM008, CH12.THM007, CH12.PROP007 | partial |
+| [CH12.COR008](Chapters/CH12.md) | Least action for a prescribed number of branch disagreements | proved | CH12.PROP008, CH12.LEM002, CH10.LEM001, CH12.COR007, CH12.THM007 | partial |
 | [CH11.THM009](Chapters/CH11.md) | What one generation inherits | proved | CH06.THM002, CH07.THM005, CH11.LEM003, CH03.THM002, CH08.PROP005 | partial |
 | [CH11.PROP009](Chapters/CH11.md) | Two complete copies at the original precision | proved | CH01.LEM005, CH06.THM002, CH11.THM009, CH07.COR001, CH08.PROP005 | partial |
 | [CH11.THM010](Chapters/CH11.md) | Haar balance forces doubling in consecutive physical bands | proved | CH08.THM013, CH07.COR001, CH08.LEM002, CH11.THM009, CH11.LEM003, CH08.PROP005, CH07.LEM001, CH11.LEM001, CH11.COR008, CH10.LEM001 | partial |

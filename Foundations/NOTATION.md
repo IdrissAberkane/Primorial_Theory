@@ -380,6 +380,9 @@ In the fixed-list example of CH05.PROP003 let $n/p\to c$ with $1\le c<\infty$ an
 | $\mathcal A,D,V_b$ | Action of the observed partition, logarithmic deficit $m\log2-\log W$ and greatest sum of absolute displacements with at most $b$ consecutive bands. |
 | $A_a(\gamma),K_m$ | Sum of edge actions and weighted kernel for length $m$. Adding $\phi(y)-\phi(x)$ to each oriented edge multiplies the path sum by $\exp(\phi(\mathrm{start})-\phi(\mathrm{end}))$. |
 | $R_w,\psi$ | Ratio of actual $Z$ growth to multiplier growth. On the reduced tree $\psi(y)$ is the natural log of this ratio along the unique address to $y$. |
+| $H_{i,a}(t),M_i,B_i$ in (48a) | The distance polynomial for band $i$ against an active target with $a$ positive signs, its largest value across targets and its largest single weighted coefficient. In this experiment $0<t<1$. |
+| $\bar h_y,z_y,u_y$ | Conditional mean distance from target $y$, target zeros on active axes and target nonzeros off the active mask. The mask and every band total are fixed. |
+| $N$ in the relative estimate after (52) | Number of equal intervals in a common grid, divisible by every $d_i b_i$. For the two vertical rays use $48\cdot4^{m-1}$ at $m$ comparisons. |
 | $a_i+b_i t,\ d_i$ | Intermediate odd value on the legal progression and number $2^{r_i}$ of binary bins. Flag a zero residue separately. The prime observation and the input quotient vary in different experiments. |
 | $K(Q),\Delta(Q)$ | Number of odd primes through $Q$ and $Q^{-7/82}\log^{175/82}(2Q)$. In the time experiment put $Q=\sqrt x$ unless stated otherwise. |
 | $D_j,F(u,r)$ | C and V branch disagreement indicator and cyclic empirical transition table in (61)–(64). Its cost $J(u,r)$ is a relative entropy, separate from the path functional in (15). |

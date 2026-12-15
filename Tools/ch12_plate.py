@@ -30,7 +30,8 @@ def finish(foot):
     g.s.extend(['</g>', '</svg>'])
     val = '\n'.join(g.s)+'\n'
     ET.fromstring(val)
-    files[f'CH12-{number:02}.svg'] = val
+    name = str(number).rjust(3 if str(number)[-1].isalpha() else 2, '0')
+    files[f'CH12-{name}.svg'] = val
 
 
 def verify():

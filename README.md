@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Book IV, Chapters 10–12](Sessions/051.md) has all 98 reviews in one [offline HTML reading copy](Tools/book4_reader.py). [Chapter 12](Chapters/CH12.md) derives the Pascal–CCT path integral, compares [finite multiplicity and action](Figures/Original/CH12-03a.svg) and bounds the loss along every simple positive ACV path.
+
 [Book IV, Chapters 10–11](Sessions/050.md) has 66 reviewed results in an [offline HTML reading copy](Tools/book4_reader.py). [Chapter 10](Chapters/CH10.md) distinguishes a refinement from a change of weights. [Chapter 11](Chapters/CH11.md) derives the physical growth bound and, under its fixed-precision Haar hypothesis, the [two-bit limit for an X and its V wait](Figures/Original/CH11-20.svg).
 
 [Book III, Chapters 7–9](Sessions/049.md) has 108 reviewed results in one [offline HTML reading copy](Tools/book3_reader.py). [Chapter 9](Chapters/CH09.md) derives the periodic limits of the charged counts and proves $195520/67409<\chi\le3$ for the universal cut rate. The [new figure](Figures/Original/CH09-03a.svg) illustrates distinct limits at adjacent budgets.

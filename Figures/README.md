@@ -273,6 +273,7 @@ The [sixteen plates](../Chapters/CH12.md) use [common settings](../Tools/ch12_pl
 | [12.1](Original/CH12-01.svg) | [Spin](../Tools/ch12_spin.py) | Twenty returning sign paths on six active axes. |
 | [12.2](Original/CH12-02.svg) | [Spin](../Tools/ch12_spin.py) | Modes at three and four prime axes including the neutral steps. |
 | [12.3](Original/CH12-03.svg) | [Action](../Tools/ch12_action.py) | The exact bridge count through intermediate points. |
+| [12.3a](Original/CH12-03a.svg) | [Rankings](../Tools/ch12_rankings.py) | At the first cut after two steps, the largest class and the least action occur at distinct heights. |
 | [12.4](Original/CH12-04.svg) | [Action](../Tools/ch12_action.py) | First contact, reflection and the minimizing tent. |
 | [12.5](Original/CH12-05.svg) | [Words](../Tools/ch12_words.py) | Stopping coverage and short-wait inventories. |
 | [12.6](Original/CH12-06.svg) | [Words](../Tools/ch12_words.py) | Twenty greedy waits and the final two letters reserved for steering. |

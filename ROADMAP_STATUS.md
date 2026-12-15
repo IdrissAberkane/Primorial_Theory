@@ -8,6 +8,10 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Book IV · Chapter 12 and combined reading copy
+
+[Session 051](Sessions/051.md) completes prompt 22. The [32 proof reviews](PROOF_AUDIT.md#session-051--15-december-2026--book-iv-proof-pass-for-chapter-12) and [five source findings](Foundations/Review/Book_IV_12.tsv) close the Book IV pass. The [reader](Tools/book4_reader.py) combines Chapters 10–12 in one offline HTML file. Prompt 23 begins Book V with symmetries and flux in Chapters 13 and 14.
+
 ## Book IV · Chapters 10 and 11
 
 [Session 050](Sessions/050.md) completes prompt 21. The [66 proof reviews](PROOF_AUDIT.md#session-050--15-december-2026--book-iv-proof-pass-for-chapters-10-and-11) and [eleven source findings](Foundations/Review/Book_IV_10_11.tsv) identify the population, weights and observations in each entropy comparison. The [HTML reader](Tools/book4_reader.py) covers both chapters. Prompt 22 is the Chapter 12 pass on arithmetic path integrals and extremal comparisons.

@@ -12,6 +12,8 @@ The counts below preserve the provisional comparisons of session 045. [Session 0
 
 [Session 050](../Sessions/050.md) records [eleven Book IV findings](Review/Book_IV_10_11.tsv) and [66 proof reviews](../PROOF_AUDIT.md#session-050--15-december-2026--book-iv-proof-pass-for-chapters-10-and-11). The review distinguishes a growing nested family at fixed observation from a refined observation. The VX comparisons track individual X letters, pure runs, terminal waits and historical truncation separately.
 
+[Session 051](../Sessions/051.md) completes Book IV with the [Chapter 12 comparisons](Review/Book_IV_12.tsv) and [32 individual reviews](../PROOF_AUDIT.md#session-051--15-december-2026--book-iv-proof-pass-for-chapter-12). The finite spin counts, action bounds and changes of potential are separated from the relative prime-row estimates in the original conservation discussion.
+
 ## What the entries mean
 
 Each source argument has a location and a specific test. For a chapter pass, start with the rows for its prompt in the proof checks. Read the corresponding source range and the chapter proof together. Apply the test under the stated domain. Record the result in the proof audit, including any correction, its downstream uses and any work still required before the book can be signed off. A reference records where a source was used. The destination column identifies where to examine the argument, even when no citation exists there.
