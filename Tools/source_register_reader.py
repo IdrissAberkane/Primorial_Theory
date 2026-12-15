@@ -280,8 +280,10 @@ def body(reg,assets,queue):
 <p>For example, the cost of a launch in ISO.R05 is one bit higher than in the source display. The proof and decimals give the corrected bounds. The stated thresholds of five and eight survive.</p>'''
     yield chips_for('corrected',('numbered','discussion'))
     yield '<div class="label">One additional qualification</div>'+chips_for('corrected',('supplement',))
-    yield '''</div></div><div class="panel"><h3>Where the original assignments changed</h3>
-<p>In session 029, 549 of 622 chapter assignments had a direct citation at the assigned location. The mirror proofs restored three, bringing the count to 552. Each of the 73 original differences has a reason and a destination below.</p>'''
+    same=sum(sum(any(c.startswith(ch+'.') for c in r['citations'].split()) for ch in r['assigned'].split())
+             for r in reg.values())
+    yield f'''</div></div><div class="panel"><h3>Where the original assignments changed</h3>
+<p>In session 029, 549 of 622 chapter assignments had a direct citation at the assigned location. The mirror proofs restored three, bringing the count to 552. The current ledger records {same} of 622. Each of the 73 original differences is grouped by its session 045 assessment below.</p>'''
     for name,label in [('restored','Restored in the assigned chapter'),('relocated','Argument located elsewhere'),('scope','Change of scope'),('slice','Conditional slice'),('inspect','Inspect in the assigned chapter')]:
         qs=[q for q in queue if q['kind']=='assignment' and q['action']==name]
         yield f'<details><summary>{label} · {len(qs)}</summary><ol>'
@@ -289,8 +291,9 @@ def body(reg,assets,queue):
             k=q['id'].replace(' ','-')
             yield '<li>'+link('route-'+k,q['id'])+' → <code>'+esc(q['destination'])+'</code> &nbsp;'+fmt(q['check'])+'</li>'
         yield '</ol></details>'
-    yield '''<details><summary>16 discussion headings without a direct citation</summary>
-<p>Eleven preserve project history. The five substantive headings have destinations to check. The unqualified legality assertion in ARC.S05.00 needs a restriction to the coprime grammar.</p>'''
+    history=sum(reg[k]['verdict']=='historical' for k in gaps)
+    yield f'''<details><summary>{len(gaps)} discussion headings without a direct citation</summary>
+<p>The first group contains {len(gaps)-history} substantive headings with destinations to check. The second contains {history} historical headings. These citation counts follow the current ledger.</p>'''
     for state in [False,True]:
         yield navgroup([k for k in gaps if (reg[k]['verdict']=='historical')==state],reg)
     yield '''</details></div></section>

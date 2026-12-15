@@ -2,7 +2,7 @@
   {
     "id": "CH01.LEM001",
     "title": "Finite addresses and hereditary cylinders",
-    "hypotheses": "Positive integer resolutions. Any factor r ≥ 2 for the split. Prime r for the next-digit interpretation.",
+    "hypotheses": "Positive integer resolutions. Any factor r ≥ 2 for the split. Prime r for the next-digit interpretation. Each quotient is fixed for convergence, and the continuous test is fixed before taking the limit.",
     "status": "proved",
     "sources": [
       "ARC.S03.02",
@@ -23,9 +23,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch01.py"
+      "Certificates/ch01.py",
+      "Certificates/book1_sources.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.LEM001",
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.LEM001 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -51,7 +52,7 @@
     "certificates": [
       "Certificates/ch01.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.LEM002",
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.LEM002 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -77,9 +78,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch01.py"
+      "Certificates/ch01.py",
+      "Certificates/book1_sources.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.THM001",
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.THM001 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -109,7 +111,7 @@
     "certificates": [
       "Certificates/ch01.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.LEM003",
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.LEM003 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -135,13 +137,13 @@
     "certificates": [
       "Certificates/ch01.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.LEM004",
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.LEM004 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
     "id": "CH01.PROP001",
     "title": "Intervals, nonunit steps and complete cycles",
-    "hypotheses": "L ≥ 1 visits of weight 1. Integral offset and step, including step 0. Prime r for the two daughter cases.",
+    "hypotheses": "L ≥ 1 visits of weight 1. Integral offset and step, including step 0. Prime r for the two daughter cases. Conditional comparison on a finite set with reference slice mass strictly greater than the TV error. A conditional sample requires positive mass.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -149,7 +151,12 @@
       "ISO.R38",
       "ARC.S03.08",
       "ARC.S03.11",
-      "ARC.S06.06"
+      "ARC.S06.06",
+      "GEN.P05",
+      "ISO.R39",
+      "ISO.R43",
+      "ARC.S03.00",
+      "ISO.R19"
     ],
     "uses": [
       "CH01.THM001",
@@ -166,9 +173,10 @@
     "lean_status": "partial",
     "certificates": [
       "Certificates/boundary.py",
-      "Certificates/ch01.py"
+      "Certificates/ch01.py",
+      "Certificates/book1_sources.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.PROP001",
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.PROP001 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -179,7 +187,8 @@
     "sources": [
       "GEN.P04",
       "ISO.R30",
-      "ARC.S03.07"
+      "ARC.S03.07",
+      "ARC.S03.10"
     ],
     "uses": [
       "CH01.LEM003",
@@ -196,7 +205,7 @@
     "certificates": [
       "Certificates/ch01.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.PROP002",
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.PROP002 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -225,7 +234,7 @@
     "certificates": [
       "Certificates/ch01_interaction.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.THM002",
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.THM002 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -252,7 +261,7 @@
     "certificates": [
       "Certificates/ch01_interaction.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.COR001",
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.COR001 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -280,9 +289,10 @@
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch01.py",
-      "Certificates/ch01_interaction.py"
+      "Certificates/ch01_interaction.py",
+      "Certificates/book1_contrasts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.THM003",
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.THM003 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -302,7 +312,8 @@
       "DIA.L02",
       "PFM.L16",
       "PFM.L23",
-      "VX.L08"
+      "VX.L08",
+      "ARC.S05.00"
     ],
     "uses": [
       "CH01.LEM001",
@@ -322,13 +333,13 @@
     "certificates": [
       "Certificates/ch01_words.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.THM004",
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.THM004 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
     "id": "CH01.LEM005",
     "title": "A complete clock for the legal launch positions",
-    "hypotheses": "Integral root and word as in THM004. B a positive power of the carrier, 1 modulo each input prime and 1 modulo 4 when 2 occurs. Resolutions supported on input primes.",
+    "hypotheses": "Integral root and word as in THM004. B a positive power of the carrier, 1 modulo each input prime and 1 modulo 4 when 2 occurs. Resolutions supported on input primes. Resampling step coprime to the observed modulus. Increasing numerical order uses B ≥ 3 and u ≥ 1.",
     "status": "proved",
     "sources": [
       "ARC.S05.04",
@@ -337,7 +348,8 @@
       "ISO.R01",
       "ISO.R33",
       "ISO.R34",
-      "DIA.L06"
+      "DIA.L06",
+      "DIA.L03"
     ],
     "uses": [
       "CH01.THM004",
@@ -353,7 +365,7 @@
     "certificates": [
       "Certificates/ch01_words.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.LEM005",
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.LEM005 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -382,7 +394,7 @@
     "certificates": [
       "Certificates/ch01_words.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.PROP003",
+    "review": "PROOF_AUDIT.md · Session 001 · 12 December 2026 · CH01.PROP003 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -409,7 +421,7 @@
     "certificates": [
       "Certificates/ch02_algebra.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.LEM001",
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.LEM001 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -436,9 +448,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch02_structure.py"
+      "Certificates/ch02_structure.py",
+      "Certificates/book1_contrasts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.LEM002",
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.LEM002 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -473,7 +486,7 @@
       "Certificates/ch02_algebra.py",
       "Certificates/ch02_structure.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM001",
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM001 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -500,9 +513,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch02_structure.py"
+      "Certificates/ch02_structure.py",
+      "Certificates/book1_contrasts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.LEM003",
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.LEM003 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -531,9 +545,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch02_mirrors.py"
+      "Certificates/ch02_mirrors.py",
+      "Certificates/book1_contrasts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM002",
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM002 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -556,9 +571,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch02_mirrors.py"
+      "Certificates/ch02_mirrors.py",
+      "Certificates/book1_contrasts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.COR001",
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.COR001 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -585,9 +601,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch02_mirrors.py"
+      "Certificates/ch02_mirrors.py",
+      "Certificates/book1_contrasts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM003",
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM003 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -617,9 +634,10 @@
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch02_mirrors.py",
-      "Certificates/ch02_structure.py"
+      "Certificates/ch02_structure.py",
+      "Certificates/book1_contrasts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.PROP001",
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.PROP001 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -647,7 +665,7 @@
       "Certificates/ch02_mirrors.py",
       "Certificates/ch02_structure.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.COR002",
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.COR002 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -673,9 +691,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch02_mirrors.py"
+      "Certificates/ch02_mirrors.py",
+      "Certificates/book1_contrasts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM004",
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM004 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -704,7 +723,7 @@
     "certificates": [
       "Certificates/ch02_algebra.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.LEM004",
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.LEM004 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -736,9 +755,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch02_algebra.py"
+      "Certificates/ch02_algebra.py",
+      "Certificates/book1_contrasts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM005",
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM005 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -750,6 +770,7 @@
       "ARC.S04.01",
       "ARC.S05.03",
       "ARC.S05.04",
+      "DIA.L03",
       "DIA.L06",
       "DIA.L07",
       "DIA.L08",
@@ -775,7 +796,7 @@
       "Certificates/ch02_structure.py",
       "Certificates/ch01_words.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.PROP002",
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.PROP002 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -798,9 +819,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/physical_mirrors.py"
+      "Certificates/physical_mirrors.py",
+      "Certificates/book1_sources.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH02.LEM005",
+    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH02.LEM005 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -829,7 +851,7 @@
     "certificates": [
       "Certificates/physical_mirrors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH02.THM006",
+    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH02.THM006 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -840,11 +862,13 @@
     "sources": [
       "DIA.L02",
       "DIA.L03",
-      "DIA.L12"
+      "DIA.L12",
+      "ISO.R08"
     ],
     "uses": [
       "CH01.LEM005",
-      "CH02.PROP002"
+      "CH02.PROP002",
+      "CH02.THM006"
     ],
     "figures": [
       "Figures/Original/CH02-12.svg"
@@ -856,7 +880,7 @@
     "certificates": [
       "Certificates/physical_mirrors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH02.PROP003",
+    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH02.PROP003 · Session 046 · 15 December 2026 · Book I proof review",
     "supersedes": null
   },
   {
@@ -869,7 +893,8 @@
       "ARC.S10.01",
       "ARC.S11.03",
       "GEN.P18",
-      "DIA.L02"
+      "DIA.L02",
+      "ARC.S05.00"
     ],
     "uses": [
       "CH01.LEM001",
@@ -885,13 +910,13 @@
     "certificates": [
       "Certificates/ch03_atlas.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.LEM001",
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.LEM001 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {
     "id": "CH03.THM001",
     "title": "Simultaneous constraints in the Diophantine atlas",
-    "hypotheses": "Nonempty finite family in a common integer coordinate. Distinguish free inputs, one common input and fixed roots.",
+    "hypotheses": "Nonempty finite list of affine constructions in one integer coordinate. Separate independent, shared and prescribed inputs. The Jacobian uses the full integral progressions and the entropy calculation transports the same weights.",
     "status": "proved",
     "sources": [
       "ARC.S11.03",
@@ -903,7 +928,8 @@
     "uses": [
       "CH03.LEM001",
       "CH01.LEM001",
-      "CH02.LEM002"
+      "CH02.LEM002",
+      "CH01.THM004"
     ],
     "figures": [
       "Figures/Original/CH03-02.svg"
@@ -915,7 +941,7 @@
     "certificates": [
       "Certificates/ch03_atlas.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.THM001",
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.THM001 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {
@@ -927,11 +953,13 @@
       "ARC.S10.01",
       "ARC.S11.03",
       "ARC.S11.04",
-      "ISO.R31"
+      "ISO.R31",
+      "GEN.P03"
     ],
     "uses": [
       "CH03.LEM001",
-      "CH03.THM001"
+      "CH03.THM001",
+      "CH01.LEM001"
     ],
     "figures": [
       "Figures/Original/CH03-03.svg"
@@ -942,9 +970,10 @@
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch03_addresses.py",
-      "Certificates/ch03_clocks.py"
+      "Certificates/ch03_clocks.py",
+      "Certificates/book1_sources.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.PROP001",
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.PROP001 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {
@@ -972,13 +1001,13 @@
     "certificates": [
       "Certificates/ch03_addresses.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.LEM002",
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.LEM002 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {
     "id": "CH03.THM002",
     "title": "The ACV parent and the exact first-hit count",
-    "hypotheses": "Positive odd integers, root 1, deletion of its C loop. The first-hit formula is for nonempty reduced paths.",
+    "hypotheses": "Positive odd integers. A root off all unpruned parent cycles has unique addresses. At root 1 delete its C loop. The depth law includes infinity and the first-hit formula concerns nonempty root-1 paths.",
     "status": "proved",
     "sources": [
       "DIA.L01",
@@ -987,7 +1016,8 @@
       "PFM.L23",
       "GEN.P17",
       "VX.L01",
-      "ISO.R16"
+      "ISO.R16",
+      "ISO.R13"
     ],
     "uses": [
       "CH03.LEM001"
@@ -1000,9 +1030,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch03_addresses.py"
+      "Certificates/ch03_addresses.py",
+      "Certificates/book1_sources.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.THM002",
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.THM002 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {
@@ -1038,13 +1069,13 @@
     "certificates": [
       "Certificates/ch03_addresses.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.COR001",
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.COR001 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {
     "id": "CH03.PROP005",
     "title": "The launch interval for a return below a binary ceiling",
-    "hypotheses": "Unpruned ACV prefix and j positive A steps or a lower pincer of length j. Consecutive size-eligible launches on a complete residue clock.",
+    "hypotheses": "Positive odd starts for an unpruned ACV prefix and j positive A steps or a lower pincer of length j. Consecutive size-eligible launches on a complete residue clock measured at the suffix entrance.",
     "status": "proved",
     "sources": [
       "DIA.L09",
@@ -1064,9 +1095,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/physical_mirrors.py"
+      "Certificates/physical_mirrors.py",
+      "Certificates/book1_sources.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH03.PROP005",
+    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH03.PROP005 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {
@@ -1100,7 +1132,7 @@
     "certificates": [
       "Certificates/ch03_addresses.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.PROP002",
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.PROP002 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {
@@ -1112,11 +1144,14 @@
       "ARC.S11.02",
       "PFM.L06",
       "PFM.L07",
-      "VX.L01"
+      "VX.L01",
+      "PFM.L05",
+      "ISO.R13"
     ],
     "uses": [
       "CH03.THM002",
-      "CH03.PROP002"
+      "CH03.PROP002",
+      "CH03.COR001"
     ],
     "figures": [
       "Figures/Original/CH03-05.svg",
@@ -1129,13 +1164,13 @@
     "certificates": [
       "Certificates/ch03_atlas.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.PROP003",
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.PROP003 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {
     "id": "CH03.LEM003",
     "title": "Forced tails and the Mersenne ancestor",
-    "hypotheses": "Maximal terminal powers for reached x greater than one. The Mersenne bridge is legal without a root assumption.",
+    "hypotheses": "Forward domains and inverse cylinders on unpruned positive odds, including the C loop. The global upper bound uses only an X budget. Maximal reduced tails concern reached x greater than one. The Mersenne bridge is legal without a root assumption.",
     "status": "proved",
     "sources": [
       "ARC.S11.01",
@@ -1161,9 +1196,10 @@
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch03_addresses.py",
-      "Certificates/ch03_clocks.py"
+      "Certificates/ch03_clocks.py",
+      "Certificates/book1_sources.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.LEM003",
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.LEM003 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {
@@ -1174,11 +1210,15 @@
     "sources": [
       "DIA.L01",
       "DIA.L09",
-      "DIA.L23"
+      "DIA.L23",
+      "DIA.L05",
+      "PFM.L21"
     ],
     "uses": [
       "CH02.LEM005",
-      "CH03.THM002"
+      "CH03.THM002",
+      "CH02.PROP002",
+      "CH02.THM006"
     ],
     "figures": [
       "Figures/Original/CH03-06a.svg"
@@ -1188,9 +1228,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/physical_mirrors.py"
+      "Certificates/physical_mirrors.py",
+      "Certificates/book1_sources.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH03.THM006",
+    "review": "PROOF_AUDIT.md · Session 044 · 15 December 2026 · CH03.THM006 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {
@@ -1223,7 +1264,7 @@
     "certificates": [
       "Certificates/ch03_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.THM003",
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.THM003 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {
@@ -1249,9 +1290,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch03_blocks.py"
+      "Certificates/ch03_blocks.py",
+      "Certificates/book1_contrasts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.LEM004",
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.LEM004 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {
@@ -1287,9 +1329,10 @@
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch03_addresses.py",
-      "Certificates/ch03_blocks.py"
+      "Certificates/ch03_blocks.py",
+      "Certificates/book1_contrasts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.THM004",
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.THM004 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {
@@ -1320,7 +1363,7 @@
     "certificates": [
       "Certificates/ch03_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.THM005",
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.THM005 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {
@@ -1348,7 +1391,7 @@
     "certificates": [
       "Certificates/ch03_blocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.PROP004",
+    "review": "PROOF_AUDIT.md · Session 003 · 12 December 2026 · CH03.PROP004 · Session 046 · 15 December 2026 · Book I proof pass",
     "supersedes": null
   },
   {

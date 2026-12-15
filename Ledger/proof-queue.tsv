@@ -89,16 +89,16 @@ prompt	kind	id	destination	action	cited_here	check
 17	supplement	ISO.U01	CH03.THM002 CH08.PROP003	matched		Translate the residues in both directions. Check the smallest legal inputs and distinguish clipping from pruning.
 17	supplement	DIA.U01	CH02.THM006 CH03.THM002	matched		Check the zero row, digit three for residue zero, and whether a count includes the initial C loop.
 17	supplement	DIA.U04	CH02.THM006 CH03.THM002	historical		Check all three precisions, the unpruned diagonal and the reduced first-hit count independently. Check the threshold for the associated launch bound.
-17	assignment	CH01 GEN.P05	CH16.THM005	slice	NONE	A fixed congruence selects a smaller progression. Recover its step before applying Chapter 1 to the conditional law.
-17	assignment	CH01 ISO.R39	CH16.LEM005	slice	NONE	A projected cell may be empty. Use the conditional product calculation only on cells with positive mass.
-17	assignment	CH01 ISO.R43	CH21.COR008	scope	NONE	Chapter 1 fixes the observed quotient. Check the uniform window limit separately from the joint law on the whole primorial.
+17	assignment	CH01 GEN.P05	CH16.THM005	slice	CH01.PROP001	A fixed congruence selects a smaller progression. Recover its step before applying Chapter 1 to the conditional law.
+17	assignment	CH01 ISO.R39	CH16.LEM005	slice	CH01.PROP001	A projected cell may be empty. Use the conditional product calculation only on cells with positive mass.
+17	assignment	CH01 ISO.R43	CH21.COR008	scope	CH01.PROP001	Chapter 1 fixes the observed quotient. Check the uniform window limit separately from the joint law on the whole primorial.
 17	assignment	CH02 DIA.L09	CH02.LEM005	restored	CH02.LEM005 CH02.THM006	The S and G identities now precede the proof of simultaneous survival, including nonmaximal cuts.
 17	assignment	CH03 GEN.P14	CH07.THM004	scope	NONE	Universal coverage in the constructed alphabet needs its own parent descent. The ACV first-hit criterion does not supply it.
 17	assignment	CH03 GEN.P16	CH07.COR001	relocated	NONE	A unique finite address suffices in Chapter 3. The topology and the condition for embedding an entire tree belong with the boundary.
 17	assignment	CH03 ISO.R14	CH07.COR001	relocated	NONE	Keep the pruned pointed tree distinct from the full profinite correspondence when reading the inverse address.
 17	assignment	CH03 ISO.R35	CH07.THM004	scope	NONE	Check the code widths and strict decrease for the alternative coprime alphabet independently of the ACV construction.
-17	assignment	CH03 PFM.L21	CH08.PROP004	inspect	NONE	Check the S-pair dovetail across consecutive launch levels explicitly. Forced binary tails alone do not count every adjacent lift.
-17	assignment	CH03 DIA.L05	CH08.LEM002	relocated	NONE	Count surviving labels on a complete unpruned diagonal. The address count in Chapter 3 removes the root loop.
+17	assignment	CH03 PFM.L21	CH08.PROP004	inspect	CH03.THM006	Check the S-pair dovetail across consecutive launch levels explicitly. Forced binary tails alone do not count every adjacent lift.
+17	assignment	CH03 DIA.L05	CH08.LEM002	relocated	CH03.THM006	Count surviving labels on a complete unpruned diagonal. The address count in Chapter 3 removes the root loop.
 17	assignment	CH03 DIA.L09	CH03.PROP005	restored	CH03.PROP005 CH03.THM006	The lower pincer condition now appears immediately before the address of 31, with the exact launch ceiling.
 17	assignment	CH03 DIA.L23	CH03.THM006	restored	CH03.THM006	The last-letter test now yields the global family partition with the root exception at budget zero.
 17	assignment	CH03 DIA.L24	CH07.PROP006	relocated	NONE	The mirror parent is defined in Chapter 3. The two compositions and the exact binary cylinder follow the strip law in Chapter 7.

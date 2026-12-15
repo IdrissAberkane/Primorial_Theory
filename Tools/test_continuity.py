@@ -55,6 +55,21 @@ def test(where):
     chapter.write_bytes(text_before.replace(b'Approved scope',b'Altered scope',1))
     check('check','approved brief changed')
     chapter.write_bytes(text_before)
+    # A whole chapter can still have many excerpts after a single claim loses its own.
+    for row in edition[:3]:
+        page=root/row['path']
+        original=page.read_bytes()
+        block=original.split(b'```lean\n',1)[1].split(b'\n```',1)[0]
+        page.write_bytes(original.replace(b'```lean\n'+block+b'\n```',b'',1))
+        check('check','missing inline Lean excerpt')
+        page.write_bytes(original.replace(block,b'-- altered excerpt\n'+block,1))
+        check('check','excerpt differs from assigned Lean source')
+        page.write_bytes(original)
+    register=root/'Foundations/Review/Book_I.tsv'
+    original=register.read_bytes()
+    register.write_bytes(b'\n'.join(original.splitlines()[:-1])+b'\n')
+    check('check','Book I review differs from the prompt 17 queue')
+    register.write_bytes(original)
     for row in edition[24:]:
         live=root/row['path']
         original=live.read_bytes()
@@ -67,7 +82,7 @@ def test(where):
     p.chmod(0o644)
     p.write_bytes(p.read_bytes()+b' ')
     check('check','VX integrity')
-    print('PASS  Two updates retained. Preserved archive and edition order. Rejected cycles, unsupported promotion, changed briefs, altered Lean excerpt and source corruption.')
+    print('PASS  Two updates retained. Preserved archive and edition order. Rejected cycles, unsupported promotion, changed briefs, missing and altered Lean excerpts, incomplete Book I review and source corruption.')
 
 if __name__=='__main__':
     with tempfile.TemporaryDirectory() as where:

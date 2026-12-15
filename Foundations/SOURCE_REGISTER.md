@@ -2,6 +2,8 @@
 
 [Session 045](../Sessions/045.md) · [Grand roadmap](../GRAND_ROADMAP.md) · [Comparisons](../Ledger/source-review.tsv) · [Evidence](../Ledger/source-evidence.tsv) · [Proof checks](../Ledger/proof-queue.tsv)
 
+The counts below preserve the provisional comparisons of session 045. [Session 046](../Sessions/046.md) added the [Book I findings](Review/Book_I.tsv) and the [individual proof reviews](../PROOF_AUDIT.md#session-046--15-december-2026--book-i-proof-pass). Direct citations now cover 557 of 622 assignments in the assigned chapter and 69 of 84 discussion headings. The [reader](../Tools/source_register_reader.py) recomputes these citation counts from the current manuscript.
+
 ## What the entries mean
 
 Each source argument has a location and a specific test. For a chapter pass, start with the rows for its prompt in the proof checks. Read the corresponding source range and the chapter proof together. Apply the test under the stated domain. Record the result in the proof audit, including any correction, its downstream uses and any work still required before the book can be signed off. A reference records where a source was used. The destination column identifies where to examine the argument, even when no citation exists there.

@@ -8,6 +8,10 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Book I · Proof review
+
+[Session 046](Sessions/046.md) completes prompt 17. All 45 results have individual reviews. The [findings](Foundations/Review/Book_I.tsv) cover every source and assignment in this pass. The 15 restored Lean excerpts bring Book I to 51, each checked against its assigned unit. Prompt 18 reviews Chapters 4–6, including the prime-square cutoffs and the order of the Chapter 6 proofs.
+
 ## Source review
 
 [Session 045](Sessions/045.md) completes prompt 16. The [source register](Foundations/SOURCE_REGISTER.md) compares the 160 numbered entries, 84 discussion headings and 32 additional passages. [Proof checks](Ledger/proof-queue.tsv) start with Book I in prompt 17. The final edition is deferred until requested.

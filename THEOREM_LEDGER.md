@@ -36,18 +36,18 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH02.PROP002](Chapters/CH02.md) | Prefix faces and the orientation of every launch column | proved | CH02.LEM001, CH01.THM004, CH01.LEM005, CH01.PROP003 | partial |
 | [CH02.LEM005](Chapters/CH02.md) | Two physical paths from one ternary signature | proved | CH01.PROP003 | partial |
 | [CH02.THM006](Chapters/CH02.md) | The alternating palindrome at every depth | proved | CH01.LEM005, CH02.PROP002, CH02.LEM005 | partial |
-| [CH02.PROP003](Chapters/CH02.md) | The cost of complementing a word | proved | CH01.LEM005, CH02.PROP002 | partial |
+| [CH02.PROP003](Chapters/CH02.md) | The cost of complementing a word | proved | CH01.LEM005, CH02.PROP002, CH02.THM006 | partial |
 | [CH03.LEM001](Chapters/CH03.md) | Integer domains of arbitrary affine words | proved | CH01.LEM001, CH01.THM004 | partial |
-| [CH03.THM001](Chapters/CH03.md) | Simultaneous constraints in the Diophantine atlas | proved | CH03.LEM001, CH01.LEM001, CH02.LEM002 | partial |
-| [CH03.PROP001](Chapters/CH03.md) | Radix addresses and the cost of a change of alphabet | proved | CH03.LEM001, CH03.THM001 | partial |
+| [CH03.THM001](Chapters/CH03.md) | Simultaneous constraints in the Diophantine atlas | proved | CH03.LEM001, CH01.LEM001, CH02.LEM002, CH01.THM004 | partial |
+| [CH03.PROP001](Chapters/CH03.md) | Radix addresses and the cost of a change of alphabet | proved | CH03.LEM001, CH03.THM001, CH01.LEM001 | partial |
 | [CH03.LEM002](Chapters/CH03.md) | The two edges of the SG Pascal triangle | proved | CH03.PROP001 | partial |
 | [CH03.THM002](Chapters/CH03.md) | The ACV parent and the exact first-hit count | proved | CH03.LEM001 | partial |
 | [CH03.COR001](Chapters/CH03.md) | The rooted Gödel code and the joint binary suffix | proved | CH03.LEM001, CH03.LEM002, CH03.THM002, CH01.THM004, CH01.PROP003 | partial |
 | [CH03.PROP005](Chapters/CH03.md) | The launch interval for a return below a binary ceiling | proved | CH01.THM004, CH02.LEM005 | partial |
 | [CH03.PROP002](Chapters/CH03.md) | The exact addresses of 31 and 27 | proved | CH03.LEM001, CH03.THM001, CH03.LEM002, CH03.THM002, CH03.COR001, CH03.PROP005 | partial |
-| [CH03.PROP003](Chapters/CH03.md) | The eight-V section closes exactly | proved | CH03.THM002, CH03.PROP002 | partial |
+| [CH03.PROP003](Chapters/CH03.md) | The eight-V section closes exactly | proved | CH03.THM002, CH03.PROP002, CH03.COR001 | partial |
 | [CH03.LEM003](Chapters/CH03.md) | Forced tails and the Mersenne ancestor | proved | CH03.LEM002, CH03.THM002, CH03.PROP002 | partial |
-| [CH03.THM006](Chapters/CH03.md) | Every positive odd integer belongs to one pair of rails | proved | CH02.LEM005, CH03.THM002 | partial |
+| [CH03.THM006](Chapters/CH03.md) | Every positive odd integer belongs to one pair of rails | proved | CH02.LEM005, CH03.THM002, CH02.PROP002, CH02.THM006 | partial |
 | [CH03.THM003](Chapters/CH03.md) | Opposite changes on the same pair of reached points | proved | CH03.LEM002, CH03.THM002, CH03.LEM003 | partial |
 | [CH03.LEM004](Chapters/CH03.md) | A bounded cost for continuing indefinitely | proved | CH03.THM002 | partial |
 | [CH03.THM004](Chapters/CH03.md) | Relative arithmetic dimensionality and complexity inversion | proved | CH03.LEM002, CH03.THM002, CH03.PROP002, CH03.LEM004 | partial |

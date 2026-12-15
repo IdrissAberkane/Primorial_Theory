@@ -1,5 +1,13 @@
 # Primorial Theory · Current state
 
+**Session 046 · 15 December 2026 · [Book I proof review](PROOF_AUDIT.md#session-046--15-december-2026--book-i-proof-pass) · [Verification](Sessions/046.md) · Prompt 17 of 40 complete**
+
+The three chapters have 45 individual proof reviews and 51 checked Lean excerpts. All 15 missing excerpts have been restored. Lean coverage is partial. The [104 findings](Foundations/Review/Book_I.tsv) include the eleven partial or corrected source comparisons. Book I now derives the common normalization behind the raw interaction $5$ and the density interaction $3/8$, and states the phase condition at the entrance to a prescribed suffix. All 244 Lean files passed. The project still has 966 proved and three open records.
+
+The [Book I renderer](Tools/book1_reader.py) generates an offline HTML reading copy of Chapters 1–3. The [single-file edition](Foundations/ASSEMBLY.md) of all nine books is deferred until requested. Preserve the originals.
+
+**Next means prompt 18 of the [grand roadmap](GRAND_ROADMAP.md), the Book II proof pass.** Use session 047. Review the 64 results of [Chapter 4](Chapters/CH04.md), [Chapter 5](Chapters/CH05.md) and [Chapter 6](Chapters/CH06.md) against the [queue](Ledger/proof-queue.tsv). Distinguish the pointwise Chinese Central Theorem, angular estimates and integrated bounds. Check both sides of each prime-square cutoff. Resolve the forward use of CH06.THM003 by CH06.PROP003. The pass includes 24 numbered entries, 15 discussion headings, two supplements and ten chapter assignments. Inspect DIA.L15, GEN.P31, ISO.R08, VX.C01, ARC.S04.01 and DIA.U03 in particular. Separate the historical exponent $3/2$ from the working $9/8$ in weighted switch estimates. Record individual findings and trace the affected claims.
+
 **Session 045 · 15 December 2026 · [Source register](Foundations/SOURCE_REGISTER.md) · [Verification](Sessions/045.md) · Prompt 16 of 40 complete**
 
 The [comparisons](Ledger/source-review.tsv) cover 160 numbered results, 84 discussion headings and 32 additional passages. The original 244 have 19 partial and 12 corrected or qualified entries. The supplement adds nine partial and one corrected entry. [Evidence](Ledger/source-evidence.tsv) locates 433 occurrences. All 73 original chapter assignment differences and 16 uncited discussion headings have a disposition. These are editorial judgments. The earlier 966 proved and three open records retain their status.
