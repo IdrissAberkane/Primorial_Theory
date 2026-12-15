@@ -262,14 +262,20 @@ def derive(src,items,discussion,plan,assets,out):
         here=' '.join(t for t in cited[key] if t.startswith(ch+'.'))
         task(PASSES[int(ch[2:])],'assignment',ch+' '+key,a['destination'],a['review'],a['reason'],here or 'NONE')
     tasks.sort(key=lambda t:int(t['prompt']))
-    with (ROOT/'Foundations/Review/Book_I.tsv').open(encoding='utf-8',newline='') as fp:
-        review=index(list(csv.DictReader(fp,delimiter='\t',quoting=csv.QUOTE_NONE)))
-    checks={t['id'] for t in tasks if t['prompt']=='17' and t['kind']!='pass'}
-    require(review.keys()==checks,'Book I review differs from the prompt 17 queue')
-    for key,row in review.items():
-        dest=row['destination'].split()
-        require(bool(dest) and set(dest)<=claims.keys() and row['finding'].strip() and
-                row['disposition'] in {'checked','qualified','translated','historical'},key+' review')
+    for numeral,prompt in [('I','17'),('II','18')]:
+        with (ROOT/f'Foundations/Review/Book_{numeral}.tsv').open(encoding='utf-8',newline='') as fp:
+            review=index(list(csv.DictReader(fp,delimiter='\t',quoting=csv.QUOTE_NONE)))
+        checks={t['id']:t for t in tasks if t['prompt']==prompt and t['kind']!='pass'}
+        require(review.keys()==checks.keys(),f'Book {numeral} review differs from the prompt {prompt} queue')
+        for key,row in review.items():
+            dest=row['destination'].split()
+            require(bool(dest) and set(dest)<=claims.keys() and row['finding'].strip() and
+                    row['disposition'] in {'checked','qualified','translated','historical'},key+' review')
+            if prompt=='18':
+                require(set(checks[key]['destination'].split())<=set(dest),key+' missing original destination')
+                if checks[key]['kind']=='assignment':
+                    current=checks[key]['cited_here'].split()
+                    require(current and set(current)<=set(dest),key+' missing Book II argument')
     out['Ledger/source-review.tsv']=as_tsv(list(registry.values()))
     out['Ledger/source-evidence.tsv']=as_tsv(evidence)
     out['Ledger/proof-queue.tsv']=as_tsv(tasks)

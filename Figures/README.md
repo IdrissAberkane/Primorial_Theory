@@ -92,7 +92,7 @@ The [geometry generator](../Tools/ch04_geometry.py) reproduces Figures 4.1–4.5
 
 ## Chapter 5 · The Chinese Central Theorem
 
-The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourier generator](../Tools/ch05_analysis.py) covers 5.7–5.9 and the [dual and digit generator](../Tools/ch05_dual.py) covers 5.10–5.12. Run the scripts without arguments to compare the saved plates, or with `--write` to rebuild them. [Chapter 5](../Chapters/CH05.md) gives the underlying calculations.
+The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourier generator](../Tools/ch05_analysis.py) covers 5.7–5.9 and the [dual and digit generator](../Tools/ch05_dual.py) covers 5.10–5.12. The [half-turn calculation](../Tools/ch05_half_turn.py) gives Figure 5.13. Run the scripts without arguments to compare the saved plates, or with `--write` to rebuild them. [Chapter 5](../Chapters/CH05.md) gives the underlying calculations.
 
 | Figure | Reading the figure |
 |---|---|
@@ -108,6 +108,7 @@ The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourie
 | [5.10](Original/CH05-10.svg) | Two integer slopes contribute stationary points for the wave with numerator 512. |
 | [5.11](Original/CH05-11.svg) | Comparison of derivative orders in the leading dual estimate. |
 | [5.12](Original/CH05-12.svg) | All 24 boxes for normalized digit triples and angles at the same 1,229 primes. |
+| [5.13](Original/CH05-13.svg) | A semicircle of excess prime mass at four finite ratios, with a telescoping tail bound. |
 
 ## Chapter 6 · The recursive Double Hypercube
 

@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Book II](Sessions/047.md) has individual reviews of all 64 results, [51 source findings](Foundations/Review/Book_II.tsv) and an [offline HTML reader](Tools/book2_reader.py). [Figure 5.13](Figures/Original/CH05-13.svg) shows the excess mass of a semicircle on the fixed prime list. The [proof audit](PROOF_AUDIT.md#session-047--15-december-2026--book-ii-proof-pass) separates that list from the relative prime spectrum and its integrated bounds.
+
 [Book I](Sessions/046.md) has a [written review](PROOF_AUDIT.md#session-046--15-december-2026--book-i-proof-pass) for each of its 45 results and [104 source findings](Foundations/Review/Book_I.tsv). The [offline HTML reader](Tools/book1_reader.py) brings Chapters 1–3 together with the figures, Lean excerpts and verification files.
 
 [The source register](Foundations/SOURCE_REGISTER.md) compares 276 arguments and passages with their destinations and locates 433 pieces of evidence. [Session 045](Sessions/045.md) records the provisional judgments, computations and offline HTML reader. The [proof checks](Ledger/proof-queue.tsv) are ordered by book pass.

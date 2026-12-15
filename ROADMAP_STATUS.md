@@ -8,6 +8,10 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Book II · Proof review
+
+[Session 047](Sessions/047.md) completes prompt 18. The [64 proof reviews](PROOF_AUDIT.md#session-047--15-december-2026--book-ii-proof-pass) and [51 source findings](Foundations/Review/Book_II.tsv) cover Chapters 4–6. CH06.PROP003 has a self-contained derivation of the mixed difference bound. Prompt 19 covers Chapters 7–8. Prompt 20 reconciles the four uses of Chapter 9.
+
 ## Book I · Proof review
 
 [Session 046](Sessions/046.md) completes prompt 17. All 45 results have individual reviews. The [findings](Foundations/Review/Book_I.tsv) cover every source and assignment in this pass. The 15 restored Lean excerpts bring Book I to 51, each checked against its assigned unit. Prompt 18 reviews Chapters 4–6, including the prime-square cutoffs and the order of the Chapter 6 proofs.

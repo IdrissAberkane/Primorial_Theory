@@ -146,16 +146,16 @@ prompt	kind	id	destination	action	cited_here	check
 18	discussion	ARC.S08.07	CH06.THM008 CH06.PROP004 CH16.COR006	equivalent		Test the vertex 1, the unrestricted base factor in the upper bound and the small log d₀ hypothesis for a matching exponential order.
 18	supplement	DIA.U03	CH06.THM004 CH06.THM007	partial		Recompute the logarithmic and exponential factors at each exponent. Supply a separate coverage hypothesis for any larger population.
 18	supplement	DIA.U05	CH06.THM001 CH06.THM007	historical		Separate the exact word and endpoint tests from weight comparisons. Document any missing executable parameters.
-18	assignment	CH04 DIA.L09	CH02.LEM005	relocated	NONE	Read physical S pairs in the odd coordinate before changing to the signed turn coordinates of Chapter 4.
-18	assignment	CH04 DIA.L10	CH02.THM006	relocated	NONE	The alternating six digits use neighbours before filtering. The orientation of a launch column alone cannot select them.
-18	assignment	CH04 DIA.L12	CH02.PROP003	relocated	NONE	The complement map translates a word’s starting tick. Keep that move separate from a turn on a fixed wheel.
-18	assignment	CH04 DIA.L13	CH07.LEM002	relocated	NONE	Check both the growing launch and the redistribution of a fixed total V budget. The latter requires a nonzero exchange offset.
-18	assignment	CH04 VX.C01	CH07.COR002	inspect	NONE	Verify the exact least wait for the prescribed extremal word. A worst cell for a combined target is a different optimization.
-18	assignment	CH06 DIA.L09	CH02.LEM005	relocated	NONE	An additive switch need not be a physical S pair. Use the explicit three identities only on their legal classes.
-18	assignment	CH06 DIA.L10	CH02.THM006	scope	NONE	The paired fraction applies to consecutive original ticks. Keep the much larger inventory of opposite cube orientations separate.
-18	assignment	CH06 DIA.L12	CH02.PROP003	scope	NONE	Complementing all letters changes the launch class and may change numerator cost. Equal-cost exchanges need their own proof.
-18	assignment	CH06 DIA.L27	CH08.THM004	inspect	NONE	Check summation over all allowed V gaps before normalizing the reference measure. A fixed exchange box alone has no such integration.
-18	assignment	CH06 PFM.L12	CH09.PROP004	relocated	NONE	Resolve pincer depth at its actual launch. The descent factors depend on the chosen rail and the starting coordinate.
+18	assignment	CH04 DIA.L09	CH02.LEM005	relocated	CH04.COR005	Read physical S pairs in the odd coordinate before changing to the signed turn coordinates of Chapter 4.
+18	assignment	CH04 DIA.L10	CH02.THM006	relocated	CH04.COR005	The alternating six digits use neighbours before filtering. The orientation of a launch column alone cannot select them.
+18	assignment	CH04 DIA.L12	CH02.PROP003	relocated	CH04.PROP004	The complement map translates a word’s starting tick. Keep that move separate from a turn on a fixed wheel.
+18	assignment	CH04 DIA.L13	CH07.LEM002	relocated	CH04.PROP001	Check both the growing launch and the redistribution of a fixed total V budget. The latter requires a nonzero exchange offset.
+18	assignment	CH04 VX.C01	CH07.COR002	inspect	CH04.PROP005	Verify the exact least wait for the prescribed extremal word. A worst cell for a combined target is a different optimization.
+18	assignment	CH06 DIA.L09	CH02.LEM005	relocated	CH06.THM005	An additive switch need not be a physical S pair. Use the explicit three identities only on their legal classes.
+18	assignment	CH06 DIA.L10	CH02.THM006	scope	CH06.THM005	The paired fraction applies to consecutive original ticks. Keep the much larger inventory of opposite cube orientations separate.
+18	assignment	CH06 DIA.L12	CH02.PROP003	scope	CH06.THM005	Complementing all letters changes the launch class and may change numerator cost. Equal-cost exchanges need their own proof.
+18	assignment	CH06 DIA.L27	CH08.THM004	inspect	CH06.THM002	Check summation over all allowed V gaps before normalizing the reference measure. A fixed exchange box alone has no such integration.
+18	assignment	CH06 PFM.L12	CH09.PROP004	relocated	CH06.THM005	Resolve pincer depth at its actual launch. The descent factors depend on the chosen rail and the starting coordinate.
 19	pass	III · Chapters 7–8		verify		Verify Baker decoding, legal addresses, multiplicities and mixed-radix transport. Recheck the lower summation condition of Chapter 8 (25).
 19	numbered	DIA.L04	CH07.COR001 CH07.LEM003 CH03.COR001	equivalent		Use the least output b to read (b−1)/2 in e padded bits, including the empty word and unrestricted root loop.
 19	numbered	DIA.L05	CH08.LEM002 CH02.THM006	matched		Compare the two launch windows at their endpoints and reconstruct each ordered diagonal by reducing precision one trit per step.

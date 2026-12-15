@@ -365,6 +365,8 @@ In (12) the prime-sum scale is $Y$, and $M,K$ are the longer and shorter factor 
 
 Use $Q$ for a general bound on the prime base. At precision $i$ put $d_i=[\lfloor n/q^{i-1}\rfloor]_q$. The angle $\theta_{q^i}(n)$ exceeds or equals $d_i/q$ by $[n]_{q^{i-1}}/q^i<1/q$. A common list $q\le Q$ and a modulus ceiling $q^i\le X$ sample different primes as $i$ changes.
 
+In the fixed-list example of CH05.PROP003 let $n/p\to c$ with $1\le c<\infty$ and take primes through $p$. The limiting share $B(c)$ measures the half-open semicircle starting at $\{c\}$, with wraparound. It is $1/2+G_c(1/2)$ in Chapter 20. For the relative list the cutoff is $\sqrt n$ and the corresponding ratio diverges. Equal weighting of complete rows uses $1/L$ for each of $L$ nonempty rows. Pooling cells uses $K_\star(n)/\sum_m K_\star(m)$.
+
 ### Arithmetic path integrals in [Chapter 12](../Chapters/CH12.md)
 
 | Notation | Convention |

@@ -2,7 +2,9 @@
 
 [Session 045](../Sessions/045.md) · [Grand roadmap](../GRAND_ROADMAP.md) · [Comparisons](../Ledger/source-review.tsv) · [Evidence](../Ledger/source-evidence.tsv) · [Proof checks](../Ledger/proof-queue.tsv)
 
-The counts below preserve the provisional comparisons of session 045. [Session 046](../Sessions/046.md) added the [Book I findings](Review/Book_I.tsv) and the [individual proof reviews](../PROOF_AUDIT.md#session-046--15-december-2026--book-i-proof-pass). Direct citations now cover 557 of 622 assignments in the assigned chapter and 69 of 84 discussion headings. The [reader](../Tools/source_register_reader.py) recomputes these citation counts from the current manuscript.
+The counts below preserve the provisional comparisons of session 045. [Session 046](../Sessions/046.md) added the [Book I findings](Review/Book_I.tsv) and the [individual proof reviews](../PROOF_AUDIT.md#session-046--15-december-2026--book-i-proof-pass). At session 046 direct citations covered 557 of 622 assignments in the assigned chapter and 69 of 84 discussion headings. The [reader](../Tools/source_register_reader.py) recomputes these citation counts from the current manuscript.
+
+[Session 047](../Sessions/047.md) added the [Book II findings](Review/Book_II.tsv) and [64 proof reviews](../PROOF_AUDIT.md#session-047--15-december-2026--book-ii-proof-pass). The ten original assignment differences in Chapters 4 and 6 now have arguments in the assigned chapters. Direct coverage stands at 567 of 622 assignments and 69 of 84 headings. The earlier destination of each comparison is retained.
 
 ## What the entries mean
 

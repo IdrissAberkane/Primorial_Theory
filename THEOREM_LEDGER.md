@@ -87,28 +87,28 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH05.COR003](Chapters/CH05.md) | Prime-power layers and a pooled spectrum | proved | CH05.THM002, CH05.THM003, CH05.PROP001 | partial |
 | [CH05.PROP003](Chapters/CH05.md) | The transition at the critical cutoff | proved | CH05.PROP001, CH05.THM003, CH05.COR003 | partial |
 | [CH04.PROP003](Chapters/CH04.md) | Opposite turns on the ACV wheel | proved | CH01.LEM005, CH04.PROP001 | partial |
-| [CH04.PROP004](Chapters/CH04.md) | Turns along a pure run from the midpoint | proved | CH03.THM003, CH04.PROP003, CH01.LEM005, CH04.PROP001 | partial |
+| [CH04.PROP004](Chapters/CH04.md) | Turns along a pure run from the midpoint | proved | CH03.THM003, CH04.PROP003, CH01.LEM005, CH04.PROP001, CH02.PROP003 | partial |
 | [CH06.LEM001](Chapters/CH06.md) | Which independent directions cancel a character? | proved | CH01.LEM003, CH01.PROP002 | partial |
-| [CH06.PROP001](Chapters/CH06.md) | Mixed radices on an interval and on a reached pair | proved | CH06.LEM001, CH01.THM004, CH01.LEM005 | partial |
-| [CH06.LEM002](Chapters/CH06.md) | Precision through a prescribed suffix | proved | CH01.THM004 | partial |
+| [CH06.PROP001](Chapters/CH06.md) | Mixed radices on an interval and on a reached pair | proved | CH06.LEM001, CH01.THM004, CH01.LEM005, CH03.THM002 | partial |
+| [CH06.LEM002](Chapters/CH06.md) | Precision through a prescribed suffix | proved | CH01.THM004, CH01.LEM005 | partial |
 | [CH06.THM001](Chapters/CH06.md) | A legal exchange construction on any finite set of prime axes | proved | CH01.LEM005, CH04.PROP001, CH06.LEM001 | partial |
 | [CH06.COR001](Chapters/CH06.md) | The two ACV cubes at fixed expenditure | proved | CH06.THM001, CH06.LEM001, CH03.THM002, CH06.LEM002 | partial |
 | [CH06.PROP002](Chapters/CH06.md) | Conditioning an exchange box on legality | proved | CH06.LEM001, CH06.LEM002 | partial |
 | [CH06.THM002](Chapters/CH06.md) | Reproduction and gain of precision | proved | CH06.LEM002, CH06.COR001 | partial |
 | [CH06.LEM003](Chapters/CH06.md) | The sharp cost of a decreasing weight | proved | CH06.LEM002 | partial |
-| [CH06.PROP003](Chapters/CH06.md) | Boundary terms in every dimension | proved | CH06.LEM003, CH06.THM003 | partial |
+| [CH06.PROP003](Chapters/CH06.md) | Boundary terms in every dimension | proved | CH06.LEM003 | partial |
 | [CH06.THM003](Chapters/CH06.md) | Physical cancellation for independent alphabets | proved | CH06.LEM001 | partial |
 | [CH06.LEM004](Chapters/CH06.md) | The physical spread paid for by a legal reserve | proved | CH06.COR001, CH03.THM002 | partial |
 | [CH06.THM004](Chapters/CH06.md) | Five binary switches are necessary and sufficient on a complete cube | proved | CH06.LEM001, CH06.COR001, CH06.THM003, CH06.LEM004 | partial |
 | [CH06.COR002](Chapters/CH06.md) | Physical decay on the binary Double Hypercube | proved | CH06.COR001, CH06.LEM004, CH06.THM004 | partial |
-| [CH06.THM005](Chapters/CH06.md) | Physical orientation on every outer face | proved | CH06.COR001, CH04.PROP001, CH06.LEM004 | partial |
+| [CH06.THM005](Chapters/CH06.md) | Physical orientation on every outer face | proved | CH06.COR001, CH04.PROP001, CH06.LEM004, CH02.LEM005, CH02.THM006, CH02.PROP003 | partial |
 | [CH06.THM006](Chapters/CH06.md) | The positive remainder after every complete direction cancels | proved | CH06.LEM001, CH06.THM003 | partial |
 | [CH06.THM007](Chapters/CH06.md) | Compounded physical cancellation at growing precision | proved | CH06.COR001, CH06.THM005, CH06.THM006 | partial |
 | [CH06.COR003](Chapters/CH06.md) | How much vertical cost buys a prescribed precision? | proved | CH06.THM007 | partial |
 | [CH06.THM008](Chapters/CH06.md) | The Chinese Central Theorem on every divisor face | proved | CH02.LEM001, CH05.LEM001, CH05.THM002 | partial |
 | [CH06.PROP004](Chapters/CH06.md) | What really contracts across overlapping faces | proved | CH06.THM008, CH06.LEM001 | partial |
 | [CH06.COR004](Chapters/CH06.md) | Incidence accounting for a union | proved | CH06.THM006, CH06.THM004 | partial |
-| [CH04.PROP005](Chapters/CH04.md) | The shortest arc containing a pure run | proved | CH04.PROP004, CH01.LEM005 | partial |
+| [CH04.PROP005](Chapters/CH04.md) | The shortest arc containing a pure run | proved | CH04.PROP004, CH01.LEM005, CH04.PROP001 | partial |
 | [CH04.THM008](Chapters/CH04.md) | The largest empty arc at almost all depths | proved | CH04.PROP005, CH04.THM001 | partial |
 | [CH04.EX001](Chapters/CH04.md) | Following the integer 485 on the 243-tick wheel | proved | CH04.PROP003, CH04.PROP005 | partial |
 | [CH04.EX002](Chapters/CH04.md) | All output phases on the first 27 launches | proved | CH01.LEM005, CH04.PROP001, CH04.PROP004 | partial |
@@ -157,7 +157,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH08.THM009](Chapters/CH08.md) | Physical Hurwitz balance at every fixed depth | proved | CH08.THM008, CH08.THM005, CH08.LEM003 | partial |
 | [CH08.LEM006](Chapters/CH08.md) | From letter counts to an exact run kernel | proved | CH08.LEM004, CH08.LEM003, CH07.THM002 | partial |
 | [CH08.THM010](Chapters/CH08.md) | What a colour bound buys at the working exponent | proved | CH08.LEM003, CH08.PROP003, CH03.THM002, CH07.COR001 | partial |
-| [CH04.THM009](Chapters/CH04.md) | Horizontal launches, vertical transfer and the two roots | proved | CH01.LEM005, CH04.EX002, CH04.PROP006 | partial |
+| [CH04.THM009](Chapters/CH04.md) | Horizontal launches, vertical transfer and the two roots | proved | CH01.LEM005, CH04.EX002, CH04.PROP006, CH03.THM002 | partial |
 | [CH04.COR004](Chapters/CH04.md) | A permanent loss in dyadic address mass | proved | CH04.THM009 | partial |
 | [CH09.LEM001](Chapters/CH09.md) | Muhammad–Mountain at fixed horizontal depth | proved | CH07.COR001, CH07.LEM002 | partial |
 | [CH09.THM001](Chapters/CH09.md) | The Fibonacci–Muhammad lower bound | proved | CH09.LEM001, CH07.COR001, CH08.LEM002, CH08.PROP002 | partial |
@@ -390,7 +390,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH15.PROP008](Chapters/CH15.md) | Three infinite seed-mass bounds by exact summation | proved | CH15.THM008, CH03.THM002, CH01.LEM001 | partial |
 | [CH15.COR008](Chapters/CH15.md) | Permanent protection below 0.86 percentage points | proved | CH15.COR001, CH15.PROP008, CH14.LEM007, CH03.THM002 | partial |
 | [CH04.PROP007](Chapters/CH04.md) | Recovering a nested Pascal tope from one phase | proved | CH01.LEM005, CH04.PROP001, CH04.PROP004 | partial |
-| [CH04.COR005](Chapters/CH04.md) | The unique matching pair of embedded phases | proved | CH04.PROP007, CH01.LEM005, CH04.PROP004 | partial |
+| [CH04.COR005](Chapters/CH04.md) | The unique matching pair of embedded phases | proved | CH04.PROP007, CH01.LEM005, CH04.PROP004, CH02.LEM005, CH02.THM006 | partial |
 | [CH16.LEM001](Chapters/CH16.md) | The cost of forgetting addresses | proved | CH02.PROP001 | partial |
 | [CH16.THM001](Chapters/CH16.md) | The complete occupancy table from bounded differences | proved | CH16.LEM001, CH01.PROP002 | partial |
 | [CH16.PROP001](Chapters/CH16.md) | A finite family of progressions as complete turns and residual arcs | proved | CH16.LEM001, CH01.PROP001 | partial |

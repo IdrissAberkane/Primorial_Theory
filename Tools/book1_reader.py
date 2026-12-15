@@ -136,7 +136,11 @@ def unit_id(path):
     return ('lean-' if path.endswith('.lean') else 'calc-')+Path(path).stem
 
 
-def body(ch, src, data, order, files, back, published):
+def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book I",
+         aliases=None, references=REF, extra_sources=()):
+    """Render a chapter using its own book's contents and internal destinations."""
+    aliases = aliases or {}
+    source_pattern = re.compile(SOURCE)
     blocks,maths,programs=tokenize(src,ch)
     def ref(m):
         val=m[0]
@@ -144,7 +148,7 @@ def body(ch, src, data, order, files, back, published):
             target=ch+'-eq-'+val[1:-1]
         elif val.startswith('Figure '):
             target=published[val.split()[1]]
-        elif re.fullmatch(SOURCE,val):
+        elif source_pattern.fullmatch(val) or val in extra_sources:
             target=val
         else:
             target=val if val.startswith('CH') else ch+'.'+val
@@ -153,7 +157,7 @@ def body(ch, src, data, order, files, back, published):
     def inline(t):
         # Resolve Markdown links separately to keep IDs out of attributes and code.
         def render(part):
-            a=REF.sub(ref,escape(part,quote=False))
+            a=references.sub(ref,escape(part,quote=False))
             a=re.sub(r'\*\*(.*?)\*\*',r'<strong>\1</strong>',a)
             a=re.sub(r'\*([^*]+?)\*',r'<em>\1</em>',a)
             a=re.sub(chr(96)+r'(.+?)'+chr(96),r'<code>\1</code>',a)
@@ -165,6 +169,8 @@ def body(ch, src, data, order, files, back, published):
             parts.append(render(t[pos:match.start()]))
             if path in files:
                 anchor=unit_id(path)
+            elif path in aliases:
+                anchor=aliases[path]
             else:
                 anchor={'Ledger/discussion.json':'references','THEOREM_LEDGER.md':'references','Lean/README.md':'evidence'}[path]
             parts.append(jump(anchor,name))
@@ -180,12 +186,18 @@ def body(ch, src, data, order, files, back, published):
                         for name,a in published.items() if a==art_id(p))
         require(targets,key+' has no figure in this reader')
         end='<div class="related">'+targets+'</div>'
+        if aliases:
+            article=''.join(parts).rsplit('<article ',1)[-1]
+            extra=[k for k in data[key]['sources'] if f'href="#{k}"' not in article]
+            if extra:
+                end+='<div class="related">Additional source links &nbsp; '+''.join(jump(k,k) for k in extra)+'</div>'
+            require(all(f'href="#{k}"' in article for k in data[key]['uses']),key+' missing input link')
         if used:
-            end+='<div class="related">Used later in Book I &nbsp; '+used+'</div>'
+            end+='<div class="related">Used later in '+book+' &nbsp; '+used+'</div>'
         nextlink=jump(order[ix+1],'Next result →') if ix+1<len(order) else jump('evidence','Verification →')
         return end+f'<div class="trail">{jump(ch,"Chapter opening ↑")}{jump("contents","Contents ↑")}{nextlink}</div></article>'
 
-    parts=[f'<section id="{ch}"><div class="label">Chapter {int(ch[-1])} &nbsp; / &nbsp; Book I</div><h2>{escape(CH[ch])}</h2>']
+    parts=[f'<section id="{ch}"><div class="label">Chapter {int(ch[-1])} &nbsp; / &nbsp; {book}</div><h2>{escape(titles[ch])}</h2>']
     key=None
     j=0
     while j<len(blocks):
@@ -202,7 +214,7 @@ def body(ch, src, data, order, files, back, published):
             parts.append(close(key))
             key=None
             title=b.split(' ',1)[1]
-            if title!=CH[ch]:
+            if title!=titles[ch]:
                 parts.append('<h4 class="bridge">'+inline(title)+'</h4>')
         elif b.startswith('<a id='):
             require(re.fullmatch('<a id="[a-z-]+"></a>',b),'Unexpected anchor')
@@ -230,6 +242,19 @@ def body(ch, src, data, order, files, back, published):
                 parts.append(piece)
         elif b.startswith('ZZEQ'):
             parts.append(maths[int(b[4:-2])-1])
+        elif b.startswith('* '):
+            items=[]
+            while True:
+                item=inline(b[2:])
+                if j<len(blocks) and blocks[j].startswith('ZZEQ'):
+                    item+=maths[int(blocks[j][4:-2])-1]
+                    j+=1
+                items.append('<li>'+item+'</li>')
+                if j==len(blocks) or not blocks[j].startswith('* '):
+                    break
+                b=blocks[j]
+                j+=1
+            parts.append('<ul>'+''.join(items)+'</ul>')
         elif b.startswith('|'):
             parts.append(table(b,inline))
         elif re.match(r'^1\. ',b):
@@ -251,53 +276,64 @@ def body(ch, src, data, order, files, back, published):
     return '\n'.join(parts)
 
 
-def render():
+def render_book(book, chapters, counts, front, addon=None):
+    """Render a reading copy of one book. Verify chapter objects before writing."""
+    results, plates, snippets = counts
+
     db=json.loads((ROOT/'Ledger/claims.json').read_text())
-    data={c['id']:c for c in db if c['id'][:4] in CH}
-    texts={ch:(ROOT/'Chapters'/f'{ch}.md').read_text().split('## Manuscript\n',1)[1].strip() for ch in CH}
+    data={c['id']:c for c in db if c['id'][:4] in chapters}
+    texts={ch:(ROOT/'Chapters'/f'{ch}.md').read_text().split('## Manuscript\n',1)[1].strip() for ch in chapters}
     order=[k for s in texts.values() for k in re.findall(r'^### (CH\d\d\.\w+) · ',s,re.M)]
-    require(len(order)==len(data)==45 and set(order)==data.keys(),'Book I result inventory')
+    require(len(order)==len(data)==results and set(order)==data.keys(),book+' result inventory')
     published={}
     for s in texts.values():
         for path,label in re.findall(r'^!\[.*?\]\(\.\./(Figures/Original/[^)]+\.svg)\)\s+\*Figure (\d+\.\d+[a-z]?)\.',s,re.M):
             published[label]=art_id(path)
-    require(len(published)==34,'Book I plates')
+    require(len(published)==plates,book+' plates')
     files={p:(ROOT/p).read_text() for c in data.values() for p in c['lean']+c['certificates']}
     back=defaultdict(list)
     for k in order:
         for dep in data[k]['uses']:
-            require(dep in order and order.index(dep)<order.index(k),'Input out of order '+dep)
+            if addon and dep not in order:
+                require(dep[:4]<k[:4],'External input out of order '+dep)
+            else:
+                require(dep in order and order.index(dep)<order.index(k),'Input out of order '+dep)
             back[dep].append(k)
     refs={row['id']:row for row in read_table('Ledger/source-review.tsv')}
     cites=sorted({source for c in data.values() for source in c['sources']})
-    sections=[body(ch,texts[ch],data,order,files,back,published) for ch in CH]
-    start=HEAD.replace('Physical mirrors · Primorial Theory','Book I · Primorial Theory')
-    out=[start,(ROOT/'Tools/ch27_reader.css').read_text(),CSS,'''</style></head>
-<body id="top"><a href="#CH01" class="skip">Skip to Chapter 1</a><div class="wrap">
-<header><div class="top"><a href="#contents">Primorial Theory</a><span>Book I &nbsp; / &nbsp; Chapters 1–3</span></div>
-<div class="mast"><div><div class="label">Book I &nbsp; · &nbsp; Reading copy &nbsp; · &nbsp; 15 December 2026</div>
-<h1>The universal geometry of Primorial Theory</h1>
-<p>Take the integers from 6 to 25. Each residue modulo five occurs four times. Ten cells modulo thirty are empty. Which new observation first reveals the imbalance?</p>
-<div class="jump"><a href="#CH01">Start reading ↓</a><a href="#CH02">Mirror symmetries</a><a href="#CH03">The paths to 31</a></div>
-</div><div class="device">''',picture(),'''The twenty observations modulo 30</div></div></header>
-<div class="shelf"><nav id="contents" aria-label="Contents"><div class="eyebrow">Book I &nbsp; / &nbsp; Contents</div>''']
-    for ch,title in CH.items():
+    options,aside,sidebar={},'',''
+    if addon:
+        options,aside,sidebar=addon(db,back,files,texts,refs,cites)
+    # Supplementary passages have locations but are outside the numbered claim register.
+    # Record their actual in-chapter links for the return path without editing the ledger.
+    supplement_users=defaultdict(list)
+    for src in texts.values():
+        for block in src.split('\n### ')[1:]:
+            key=block.split(' · ',1)[0]
+            for ref in options.get('extra_sources',()):
+                if ref in block:
+                    supplement_users[ref].append(key)
+    sections=[body(ch,texts[ch],data,order,files,back,published,titles=chapters,book=book,**options)
+              for ch in chapters]
+    start=HEAD.replace('Physical mirrors · Primorial Theory',book+' · Primorial Theory')
+    out=[start,(ROOT/'Tools/ch27_reader.css').read_text(),CSS,front]
+    for ch,title in chapters.items():
         out.append(f'<a href="#{ch}" class="sect"><b>{ch[-2:]}</b><span>{escape(title)}</span></a>')
         keys=[i for i in order if i.startswith(ch)]
         out.append(f'<details><summary>Browse {len(keys)} results</summary>')
         for k in keys:
             out.append(f'<a href="#{k}"><span class="mini">{k}</span>{escape(data[k]["title"])}</a>')
         out.append('</details>')
-    out+=['''<div class="minor"><a href="#plates">Figures</a><a href="#evidence">Lean and numerical checks</a>
+    out+=['''<div class="minor">''' + sidebar + '''<a href="#plates">Figures</a><a href="#evidence">Lean and numerical checks</a>
 <a href="#references">Source locations</a><a href="#top">Return to top ↑</a></div></nav><main>''',*sections,
-          '<section id="plates"><div class="label">Book I · Index</div><h2>Figures</h2><ul class="refs">']
+          f'<section id="plates"><div class="label">{book} · Index</div><h2>Figures</h2><ul class="refs">']
     for name,key in published.items():
         fn=key[4:]+'.svg'
         root=ET.parse(ROOT/'Figures/Original'/fn).getroot()
         out.append('<li><span>Figure '+name+'</span>'+jump(key,root.find(SVG_NS+'title').text)+'</li>')
-    out+=['''</ul></section><section id="evidence"><div class="label">Book I · Verification</div>
+    out+=['</ul></section>'+aside+f'''<section id="evidence"><div class="label">{book} · Verification</div>
 <h2>Lean and numerical checks</h2>
-<p>All 45 results have written proofs. Each Lean excerpt checks the declaration shown with its definitions and hypotheses in the linked unit. Each result includes links to its figures and subsequent uses within Book I. The formal coverage of each result is partial. The programs below are included as text. Nothing runs when the page opens.</p>''']
+<p>All {results} results have written proofs. Each Lean excerpt checks the declaration shown with its definitions and hypotheses in the linked unit. Each result includes links to its figures and subsequent uses within {book}. The formal coverage of each result is partial. The programs below are included as text. Nothing runs when the page opens.</p>''']
     for title,ext,scope in [('Lean units','.lean','Compiled with Lean 4.36.0. Open the unit to read its definitions, proofs and axiom checks.'),
                            ('Finite checks','.py','These programs check specified cases. Some read tables from the local manuscript or use other project files.')]:
         out.append(f'<h3>{title}</h3><p class="formal">{scope}</p>')
@@ -307,20 +343,20 @@ def render():
                 users=' '.join(jump(k,k) for k in order if path in data[k]['lean']+data[k]['certificates'])
                 out.append(f'<details class="unit" id="{unit_id(path)}"><summary>{escape(Path(path).name)}</summary>'
                            f'<p class="related">{users}</p><pre tabindex="0"><code>{escape(s)}</code></pre></details>')
-    out+=['''</section><section id="references"><div class="label">Book I · Provenance</div>
+    out+=[f'''</section><section id="references"><div class="label">{book} · Provenance</div>
 <h2>Source locations</h2><p>Each identifier names a passage in the six original files. The ranges use UTF-8 bytes with an exclusive upper limit. The first two discussions were reconstructed in the archive. Repeated VX passages also have a location in the Pascal–Muhammad appendix.</p><ul class="refs">''']
     for k in cites:
         r=refs[k]
         loc=escape(r['locator']+(' · '+r['parallel'] if r['parallel'] else ''))
-        users=' '.join(jump(i,i) for i in order if k in data[i]['sources'])
+        users=' '.join(jump(i,i) for i in order if k in data[i]['sources'] or i in supplement_users[k])
         out.append(f'<li id="{k}"><span>{k}</span><div>{html_text(r["title"])}<code>{loc}</code><div class="related">{users}</div></div></li>')
     out+=['</ul><a href="#top" class="back">Return to top ↑</a></section></main></div></div></body></html>']
     page='\n'.join(out)+'\n'
     ids=re.findall(r' id="([^"]+)"',page)
     links=set(re.findall(r' href="#([^"]+)"',page))
-    require(len(ids)==len(set(ids)) and not links-set(ids),'Book I unresolved links '+str(links-set(ids)))
+    require(len(ids)==len(set(ids)) and not links-set(ids),book+' unresolved links '+str(links-set(ids)))
     require(not re.search(r'ZZ(?:M|EQ|CODE)\d+ZZ|<script|<iframe|<img |<link ',page),'Unconverted object or script')
-    require(page.count('<article ')==45 and page.count('<figure ')==34 and page.count('class="snippet"')==51,'Object inventory')
+    require(page.count('<article ')==results and page.count('<figure ')==plates and page.count('class="snippet"')==snippets,'Object inventory')
     expected=[(m[1] or m[2]).strip() for src in texts.values() for m in MATH.finditer(FENCE.sub('',src))]
     found=[unescape(t) for t in re.findall(r'<annotation encoding="application/x-tex">(.*?)</annotation>',page.split('<section id="plates">')[0],re.S)]
     require(expected==found,'Formula order or annotation changed')
@@ -328,6 +364,19 @@ def render():
     for article in page.split('<article ')[1:]:
         require(all(marker in article.split('</article>')[0] for marker in ('Statement','Proof','class="plain"','class="snippet"','View figure')),'Article incomplete')
     return page
+
+
+def render():
+    front='\n'.join(['''</style></head>
+<body id="top"><a href="#CH01" class="skip">Skip to Chapter 1</a><div class="wrap">
+<header><div class="top"><a href="#contents">Primorial Theory</a><span>Book I &nbsp; / &nbsp; Chapters 1–3</span></div>
+<div class="mast"><div><div class="label">Book I &nbsp; · &nbsp; Reading copy &nbsp; · &nbsp; 15 December 2026</div>
+<h1>The universal geometry of Primorial Theory</h1>
+<p>Take the integers from 6 to 25. Each residue modulo five occurs four times. Ten cells modulo thirty are empty. Which new observation first reveals the imbalance?</p>
+<div class="jump"><a href="#CH01">Start reading ↓</a><a href="#CH02">Mirror symmetries</a><a href="#CH03">The paths to 31</a></div>
+</div><div class="device">''',picture(),'''The twenty observations modulo 30</div></div></header>
+<div class="shelf"><nav id="contents" aria-label="Contents"><div class="eyebrow">Book I &nbsp; / &nbsp; Contents</div>'''])
+    return render_book('Book I',CH,(45,34,51),front)
 
 
 if __name__=='__main__':
