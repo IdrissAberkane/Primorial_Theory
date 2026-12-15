@@ -1,5 +1,13 @@
 # Primorial Theory · Current state
 
+**Session 041 · 15 December 2026 · [Chapter 27 III–VI](Chapters/CH27.md#two-readings) · [Verification](Sessions/041.md) · Prompt 12 of 40 complete**
+
+Equations (41)–(88) give the two readings, the range and the code, the exact modulus at every primorial scale including $1/3$, a formula for all radii, and the equivalent Robin inequality. Chapter 27 has 24 proofs, 18 figures and 51 Lean excerpts. The project has 936 records. The universal strict bound and the intrinsic assignment are open.
+
+**Delivery.** The final book is one self-contained offline Primorial_Theory.html for all nine books, including Book IX. Follow [the corrected specification](Foundations/ASSEMBLY.md) and [edition index](Ledger/edition.json). Keep full assembly deferred until requested. For the chapter reading copy use offline HTML. [The renderer](Tools/ch27_reading_copy.py) currently covers I–VI and can be extended for the next sections. Generate reading copies in scratch outside the manuscript tree.
+
+**Next means prompt 13 of the [grand roadmap](GRAND_ROADMAP.md), Chapter 27 VII–IX.** Continue [the chapter](Chapters/CH27.md) after (88) following [028](Sessions/028.md). Establish the countable representation with independent lists shared across earlier choices, the finite truncation error and the order of the iterated limits. Check the example that reverses the order. Treat changes of coding and the difference between a per-trial price bound and a bound uniform over arbitrary independent repetitions. Keep the strong conjecture explicit. Reserve [028.1](Sessions/028.1.md) for prompt 14. Begin at Figure 27.19. Next IDs by kind are LEM005, PROP006, THM009 and COR008. Use session 042.
+
 **Session 040 · 15 December 2026 · [Chapter 27 I–II](Chapters/CH27.md#answer-costs) · [Verification](Sessions/040.md) · Prompt 11 of 40 complete**
 
 Equations (1)–(40) specify the costs of both answers, derive the logarithm and quantify continuity on a common arithmetic volume. At every primorial through a prime at least three, shift six attains the least positive overlap of the two twin sieves, with ratio greater than $98/45$ to independent survival. The assignment of intrinsic experiments remains conjectural. Chapter 27 has 11 proofs, eight figures and 23 Lean excerpts. The project has 923 records.

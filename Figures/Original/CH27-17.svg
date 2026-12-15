@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-17-title pt27-17-desc">
+<title id="pt27-17-title">What it costs to keep reading</title>
+<desc id="pt27-17-desc">At twelve odd primes, keeping only all-zero prefixes costs 47.112 bits and keeping the units costs 1.785 bits. The two rising sequences are plotted on separate scales.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.17</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">What it costs to keep reading</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Both panels count bits after k primes. The vertical scales differ so that both sequences are visible.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="85" y="173" font-size="20" fill="#215EA6" font-weight="700" text-anchor="start" letter-spacing="0">First nonzero</text>
+<line x1="85" y1="418.0" x2="472" y2="418.0" stroke="#516779" stroke-width="1"/>
+<text x="75" y="424.0" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0</text>
+<line x1="85" y1="317.5" x2="472" y2="317.5" stroke="#CCD9DB" stroke-width="1"/>
+<text x="75" y="323.5" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">25</text>
+<line x1="85" y1="217.0" x2="472" y2="217.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="75" y="223.0" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">50</text>
+<rect x="92" y="411.628" width="18" height="6.372" rx="0" fill="#215EA6"/>
+<text x="101" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="124" y="402.294" width="18" height="15.706" rx="0" fill="#215EA6"/>
+<text x="133" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="156" y="391.009" width="18" height="26.991" rx="0" fill="#215EA6"/>
+<text x="165" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="188" y="377.102" width="18" height="40.898" rx="0" fill="#215EA6"/>
+<text x="197" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="220" y="362.226" width="18" height="55.774" rx="0" fill="#215EA6"/>
+<text x="229" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="252" y="345.794" width="18" height="72.206" rx="0" fill="#215EA6"/>
+<text x="261" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="284" y="328.718" width="18" height="89.282" rx="0" fill="#215EA6"/>
+<text x="293" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="316" y="310.533" width="18" height="107.467" rx="0" fill="#215EA6"/>
+<text x="325" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="348" y="291.004" width="18" height="126.996" rx="0" fill="#215EA6"/>
+<text x="357" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="380" y="271.088" width="18" height="146.912" rx="0" fill="#215EA6"/>
+<text x="389" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="412" y="250.146" width="18" height="167.854" rx="0" fill="#215EA6"/>
+<text x="421" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="444" y="228.609" width="18" height="189.391" rx="0" fill="#215EA6"/>
+<text x="453" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">12</text>
+<text x="460" y="198" font-size="17" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">47.112 bits</text>
+<text x="277" y="474" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Number of primes read</text>
+<text x="561" y="173" font-size="20" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">First zero</text>
+<line x1="561" y1="418.0" x2="948" y2="418.0" stroke="#516779" stroke-width="1"/>
+<text x="551" y="424.0" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0</text>
+<line x1="561" y1="317.5" x2="948" y2="317.5" stroke="#CCD9DB" stroke-width="1"/>
+<text x="551" y="323.5" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1</text>
+<line x1="561" y1="217.0" x2="948" y2="217.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="551" y="223.0" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">2</text>
+<rect x="568" y="359.211" width="18" height="58.789" rx="0" fill="#006E66"/>
+<text x="577" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="600" y="326.857" width="18" height="91.143" rx="0" fill="#006E66"/>
+<text x="609" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="632" y="304.507" width="18" height="113.493" rx="0" fill="#006E66"/>
+<text x="641" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="664" y="290.688" width="18" height="127.312" rx="0" fill="#006E66"/>
+<text x="673" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="696" y="279.082" width="18" height="138.918" rx="0" fill="#006E66"/>
+<text x="705" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="728" y="270.292" width="18" height="147.708" rx="0" fill="#006E66"/>
+<text x="737" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="760" y="262.453" width="18" height="155.547" rx="0" fill="#006E66"/>
+<text x="769" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="792" y="256.008" width="18" height="161.992" rx="0" fill="#006E66"/>
+<text x="801" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="824" y="250.92" width="18" height="167.08" rx="0" fill="#006E66"/>
+<text x="833" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="856" y="246.166" width="18" height="171.834" rx="0" fill="#006E66"/>
+<text x="865" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="888" y="242.193" width="18" height="175.807" rx="0" fill="#006E66"/>
+<text x="897" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="920" y="238.613" width="18" height="179.387" rx="0" fill="#006E66"/>
+<text x="929" y="442" font-size="15" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">12</text>
+<text x="936" y="198" font-size="17" fill="#006E66" font-weight="700" text-anchor="end" letter-spacing="0">1.785 bits</text>
+<text x="753" y="474" font-size="16" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Number of primes read</text>
+<line x1="495" y1="155" x2="495" y2="475" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Only the zero address keeps the first-nonzero scan going. Every unit keeps the first-zero scan going.</text>
+</g>
+</svg>

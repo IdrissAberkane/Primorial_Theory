@@ -931,6 +931,19 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH27.LEM002](Chapters/CH27.md) | Continuity on a common address | proved | CH27.LEM001, CH24.LEM001 | partial |
 | [CH27.THM004](Chapters/CH27.md) | The sharp change in cost under disagreement | proved | CH27.LEM001, CH27.LEM002 | partial |
 | [CH27.COR003](Chapters/CH27.md) | What two marginal prices leave undetermined | proved | CH27.LEM001, CH27.LEM002, CH27.COR002 | partial |
+| [CH27.LEM003](Chapters/CH27.md) | The two stopping laws | proved | CH01.LEM001, CH01.THM001, CH27.PROP001 | partial |
+| [CH27.PROP003](Chapters/CH27.md) | The exact joint law on one address | proved | CH27.LEM003, CH27.COR003, CH23.THM045 | partial |
+| [CH27.THM005](Chapters/CH27.md) | Every value is a first-zero mass | proved | CH27.LEM003 | partial |
+| [CH27.COR004](Chapters/CH27.md) | Effective choices without testing equality | proved | CH27.LEM003, CH27.THM005 | partial |
+| [CH27.THM006](Chapters/CH27.md) | Separating and decoding the first different bit | proved | CH27.LEM003 | partial |
+| [CH27.COR005](Chapters/CH27.md) | The first exception fixes a narrow price interval | proved | CH27.LEM001, CH27.LEM003, CH27.THM006 | partial |
+| [CH27.PROP004](Chapters/CH27.md) | Boolean operations on the code | proved | CH27.LEM002, CH27.LEM003, CH27.THM006 | partial |
+| [CH27.LEM004](Chapters/CH27.md) | The intervals that contain all codes | proved | CH27.LEM003, CH27.THM005, CH27.THM006 | partial |
+| [CH27.THM007](Chapters/CH27.md) | The unresolved variation equals the proportion of units | proved | CH27.LEM003, CH27.THM006, CH27.LEM004 | partial |
+| [CH27.PROP005](Chapters/CH27.md) | An exact formula at every radius | proved | CH27.LEM003, CH27.THM006, CH27.THM007 | partial |
+| [CH27.COR006](Chapters/CH27.md) | The rate of logical continuity | proved | CH27.LEM001, CH27.LEM003, CH27.THM007, CH20.THM002, CH20.COR002 | partial |
+| [CH27.THM008](Chapters/CH27.md) | The divisor sum from the modulus | proved | CH27.THM007, CH26.LEM003, CH26.LEM001 | partial |
+| [CH27.COR007](Chapters/CH27.md) | Independence of the endpoint and the case 10080 | proved | CH27.THM007, CH27.THM008, CH26.LEM002 | partial |
 
 ## Approved objectives
 
@@ -971,7 +984,7 @@ The [edition index](Ledger/edition.json) records the source of each brief. Sessi
 |---|---|---|---:|
 | [CH25](Chapters/CH25.md) | [026](Sessions/026.md) · [026.1](Sessions/026.1.md) | CH02, CH10, CH20, CH22, CH23, CH24 | 82 |
 | [CH26](Chapters/CH26.md) | [027](Sessions/027.md) | CH01, CH20, CH21, CH22, CH23, CH25 | 70 |
-| [CH27](Chapters/CH27.md) | [028](Sessions/028.md) · [028.1](Sessions/028.1.md) | CH01, CH10, CH20, CH22, CH23, CH24, CH25, CH26 | 11 |
+| [CH27](Chapters/CH27.md) | [028](Sessions/028.md) · [028.1](Sessions/028.1.md) | CH01, CH10, CH20, CH22, CH23, CH24, CH25, CH26 | 24 |
 
 ## Conditional uses of the CCT rate
 

@@ -10,13 +10,13 @@
 
 ## Book IX · Arithmetic volumes, counterexamples and truth
 
-[Session 040](Sessions/040.md) completes prompt 11. The [ordered edition](Ledger/edition.json) contains all six parts of Chapter 25, all nine sections of Chapter 26 and Sections I–II of Chapter 27. Prompt 12 treats the two prime readings, their exact modulus of continuity and Robin’s criterion.
+[Session 041](Sessions/041.md) completes prompt 12. The [ordered edition](Ledger/edition.json) contains all six parts of Chapter 25, all nine sections of Chapter 26 and Sections I–VI of Chapter 27. Prompt 13 treats quantifier order, countable coding and recoding costs. The [single HTML specification](Foundations/ASSEMBLY.md) includes all nine books.
 
 | Chapter | Scope and stage |
 |---|---|
 | CH25 · Arithmetic volumes and the cost of a counterexample | [I · Twins](Chapters/CH25.md#translated-windows), [II · Goldbach, Sophie Germain and consecutive gaps](Chapters/CH25.md#paired-windows), [III · Landau and polynomial primes](Chapters/CH25.md#landau-windows), [IV · Sierpiński, Proth, Pierpont and taboo order](Chapters/CH25.md#exponential-windows), [V · Egyptian fractions and three signed cubes](Chapters/CH25.md#mirrors-cubes) and [VI · Mersenne, Fibonacci, strong divisibility and the closing price tables](Chapters/CH25.md#prime-witnesses) are written. |
 | CH26 · Riemann, Robin and the layers of a primorial | [I · Robin’s threshold](Chapters/CH26.md#robin-threshold), [II · Primorial layers](Chapters/CH26.md#primorial-layers), [III · Projective Haar measure](Chapters/CH26.md#projective-haar), [IV · The harmonic half-window](Chapters/CH26.md#harmonic-window), [V · The side of approach](Chapters/CH26.md#dickman-window), [VI · The finite search](Chapters/CH26.md#fixed-support), [VII · Optimal layers](Chapters/CH26.md#optimal-layers), [VIII · The signed margin](Chapters/CH26.md#signed-margin) and [IX · The spectrum from local counts](Chapters/CH26.md#margin-spectrum) are written. The equivalent tests (204) and (270) leave RH open. |
-| CH27 · The Primorial Conjecture and Primorial Logic | [I · The two costs](Chapters/CH27.md#answer-costs) and [II · What the arithmetic forces](Chapters/CH27.md#common-address) contain 11 proofs, 40 numbered equations and eight figures. The [preparation](Sessions/028.md) and [Primorial Logic](Sessions/028.1.md) guide III–XIII. The intrinsic assignment of arithmetic volumes remains conjectural. |
+| CH27 · The Primorial Conjecture and Primorial Logic | [I · The two costs](Chapters/CH27.md#answer-costs), [II · Common addresses](Chapters/CH27.md#common-address), [III · Two readings](Chapters/CH27.md#two-readings), [IV · The interval and the code](Chapters/CH27.md#interval-code), [V · Exact continuity](Chapters/CH27.md#code-modulus) and [VI · Robin](Chapters/CH27.md#robin-continuity) contain 24 proofs, 88 numbered equations and 18 figures. The universal assignment of arithmetic volumes remains conjectural. |
 
 ## Book VIII conclusions
 

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-10-title pt27-10-desc">
+<title id="pt27-10-title">Exactly one scan stops at 3</title>
+<desc id="pt27-10-desc">The first row contains 0, 28, 6, 1. The first column contains 0, 14, 8, 48. All other entries vanish. Address 15 has indices 1 and 3. Address 10 has indices 2 and 1.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.10</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Exactly one scan stops at 3</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Rows give the first zero index. Columns give the first nonzero index. A count in the last row or column is a tail.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="331" y="163" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">First nonzero</text>
+<text x="44" y="203" font-size="18" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">First zero</text>
+<text x="181" y="203" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="81" y="249" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="281" y="203" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="81" y="307" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="381" y="203" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="81" y="365" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="481" y="203" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">&gt; 3</text>
+<text x="81" y="423" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">&gt; 3</text>
+<rect x="134" y="216" width="94" height="52" rx="3" fill="#E8EEEE"/>
+<text x="181" y="249" font-size="20" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="234" y="216" width="94" height="52" rx="3" fill="#E1ECFB"/>
+<text x="281" y="249" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">28</text>
+<rect x="334" y="216" width="94" height="52" rx="3" fill="#E1ECFB"/>
+<text x="381" y="249" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="434" y="216" width="94" height="52" rx="3" fill="#E1ECFB"/>
+<text x="481" y="249" font-size="20" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="134" y="274" width="94" height="52" rx="3" fill="#DBF0E9"/>
+<text x="181" y="307" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">14</text>
+<rect x="234" y="274" width="94" height="52" rx="3" fill="#E8EEEE"/>
+<text x="281" y="307" font-size="20" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="334" y="274" width="94" height="52" rx="3" fill="#E8EEEE"/>
+<text x="381" y="307" font-size="20" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="434" y="274" width="94" height="52" rx="3" fill="#E8EEEE"/>
+<text x="481" y="307" font-size="20" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="134" y="332" width="94" height="52" rx="3" fill="#DBF0E9"/>
+<text x="181" y="365" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="234" y="332" width="94" height="52" rx="3" fill="#E8EEEE"/>
+<text x="281" y="365" font-size="20" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="334" y="332" width="94" height="52" rx="3" fill="#E8EEEE"/>
+<text x="381" y="365" font-size="20" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="434" y="332" width="94" height="52" rx="3" fill="#E8EEEE"/>
+<text x="481" y="365" font-size="20" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="134" y="390" width="94" height="52" rx="3" fill="#DBF0E9"/>
+<text x="181" y="423" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">48</text>
+<rect x="234" y="390" width="94" height="52" rx="3" fill="#E8EEEE"/>
+<text x="281" y="423" font-size="20" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="334" y="390" width="94" height="52" rx="3" fill="#E8EEEE"/>
+<text x="381" y="423" font-size="20" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="434" y="390" width="94" height="52" rx="3" fill="#E8EEEE"/>
+<text x="481" y="423" font-size="20" fill="#516779" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="566" y1="158" x2="566" y2="474" stroke="#CCD9DB" stroke-width="1"/>
+<text x="761" y="186" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Residues at 3, 5 and 7</text>
+<text x="761" y="240" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">x = 15     →     (0, 0, 1)</text>
+<text x="761" y="278" font-size="18" fill="#215EA6" font-weight="600" text-anchor="middle" letter-spacing="0">Index pair  (1, 3)</text>
+<text x="761" y="372" font-size="21" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">x = 10     →     (1, 0, 3)</text>
+<text x="761" y="410" font-size="18" fill="#006E66" font-weight="600" text-anchor="middle" letter-spacing="0">Index pair  (2, 1)</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Of the 105 addresses, 35 start with a zero modulo 3. The other 70 start with a nonzero residue.</text>
+</g>
+</svg>

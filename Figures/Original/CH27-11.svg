@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-11-title pt27-11-desc">
+<title id="pt27-11-title">Two overlapping choices at every step</title>
+<desc id="pt27-11-desc">At each step the exclusion interval goes from 0 to the remaining tail. The inclusion interval extends from the next weight to the old tail. The greedy rule includes 1 and 2, then excludes 3.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.11</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Two overlapping choices at every step</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">For a target of 1/2, each row shows which residuals permit exclusion or inclusion of index j.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<line x1="157" y1="162" x2="177" y2="162" stroke="#215EA6" stroke-width="7"/>
+<text x="187" y="168" font-size="17" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">Exclude</text>
+<line x1="319" y1="162" x2="339" y2="162" stroke="#006E66" stroke-width="7"/>
+<text x="349" y="168" font-size="17" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">Include</text>
+<circle cx="492" cy="162" r="6" fill="#A74024"/>
+<text x="512" y="168" font-size="17" fill="#A74024" font-weight="650" text-anchor="start" letter-spacing="0">Residual</text>
+<text x="842" y="168" font-size="18" fill="#102D47" font-weight="700" text-anchor="middle" letter-spacing="0">Greedy choice</text>
+<text x="41" y="221" font-size="19" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">j = 1</text>
+<text x="41" y="249" font-size="16" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">v = 1/3</text>
+<line x1="156.0" y1="212" x2="512.667" y2="212" stroke="#215EA6" stroke-width="9"/>
+<line x1="334.333" y1="233" x2="691.0" y2="233" stroke="#006E66" stroke-width="9"/>
+<text x="156.0" y="262" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">0</text>
+<text x="691.0" y="262" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="423.5" y1="200" x2="423.5" y2="244" stroke="#A74024" stroke-width="2"/>
+<circle cx="423.5" cy="233" r="6" fill="#A74024"/>
+<text x="842" y="218" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">Include 1</text>
+<text x="842" y="248" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">1/2   →   1/6</text>
+<text x="41" y="319" font-size="19" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">j = 2</text>
+<text x="41" y="347" font-size="16" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">v = 2/15</text>
+<line x1="156.0" y1="310" x2="441.333" y2="310" stroke="#215EA6" stroke-width="9"/>
+<line x1="227.333" y1="331" x2="512.667" y2="331" stroke="#006E66" stroke-width="9"/>
+<text x="156.0" y="360" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">0</text>
+<text x="512.667" y="360" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">2/3</text>
+<line x1="245.167" y1="298" x2="245.167" y2="342" stroke="#A74024" stroke-width="2"/>
+<circle cx="245.167" cy="331" r="6" fill="#A74024"/>
+<text x="842" y="316" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">Include 2</text>
+<text x="842" y="346" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">1/6   →   1/30</text>
+<text x="41" y="417" font-size="19" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">j = 3</text>
+<text x="41" y="445" font-size="16" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">v = 8/105</text>
+<line x1="156.0" y1="408" x2="400.571" y2="408" stroke="#215EA6" stroke-width="9"/>
+<line x1="196.762" y1="429" x2="441.333" y2="429" stroke="#006E66" stroke-width="9"/>
+<text x="156.0" y="458" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">0</text>
+<text x="441.333" y="458" font-size="16" fill="#516779" font-weight="550" text-anchor="middle" letter-spacing="0">8/15</text>
+<line x1="173.833" y1="396" x2="173.833" y2="440" stroke="#A74024" stroke-width="2"/>
+<circle cx="173.833" cy="408" r="6" fill="#A74024"/>
+<text x="842" y="414" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">Exclude 3</text>
+<text x="842" y="444" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">1/30   →   1/30</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">After the first two choices, 1/3 + 2/15 = 7/15. The remaining 1/30 is smaller than the third weight 8/105.</text>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-13-title pt27-13-desc">
+<title id="pt27-13-title">The first exception occurs at index three</title>
+<desc id="pt27-13-desc">If the first exception is at the third index, the code lies between 6/105 and 7/105. The corresponding price decreases from about 4.1293 bits to 3.9069 bits. Both extremes occur.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.13</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The first exception occurs at index three</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">After two zeros, the third answer contributes 6/105. Subsequent answers together contribute at most 1/105.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="164.0" y="189" font-size="18" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">Third absent</text>
+<line x1="108" y1="222" x2="220" y2="222" stroke="#215EA6" stroke-width="14"/>
+<text x="836.0" y="189" font-size="18" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">Third present</text>
+<line x1="780" y1="222" x2="892" y2="222" stroke="#006E66" stroke-width="14"/>
+<line x1="220" y1="222" x2="780" y2="222" stroke="#CCD9DB" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="500.0" y="207" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Open gap of length 5/105</text>
+<circle cx="108" cy="222" r="8" fill="#215EA6"/>
+<text x="108" y="262" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<circle cx="220" cy="222" r="8" fill="#215EA6"/>
+<text x="220" y="262" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">1/105</text>
+<circle cx="780" cy="222" r="8" fill="#006E66"/>
+<text x="780" y="262" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">6/105</text>
+<circle cx="892" cy="222" r="8" fill="#006E66"/>
+<text x="892" y="262" font-size="18" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">7/105</text>
+<text x="211" y="328" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Exception indices</text>
+<text x="511" y="328" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Code</text>
+<text x="793" y="328" font-size="18" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">Price in bits</text>
+<line x1="74" y1="343" x2="926" y2="343" stroke="#CCD9DB" stroke-width="1"/>
+<text x="211" y="380" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">Only 3</text>
+<text x="511" y="380" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">6/105</text>
+<text x="793" y="380" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4.1293</text>
+<line x1="74" y1="408" x2="926" y2="408" stroke="#CCD9DB" stroke-width="1"/>
+<text x="211" y="445" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">All indices from 3</text>
+<text x="511" y="445" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">7/105</text>
+<text x="793" y="445" font-size="20" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3.9069</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The two endpoints differ in price by log₂(7/6) bits. A larger code gives a smaller price.</text>
+</g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-16-title pt27-16-desc">
+<title id="pt27-16-title">Exact values of the modulus on five scales</title>
+<desc id="pt27-16-desc">On a base two logarithmic axis for the reciprocal radius the known plateaus are at heights 2/3, 8/15, 16/35, 32/77 and 384/1001. The first is a single point. The right ends mark primorial radii.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.16</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Exact values of the modulus on five scales</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Moving right shrinks the radius δ. The modulus is constant along each segment. Blank intervals are omitted.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="58" y="166" font-size="17" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Modulus</text>
+<line x1="142.0" y1="435" x2="142.0" y2="442" stroke="#516779" stroke-width="1"/>
+<text x="142.0" y="462" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="256.0" y1="435" x2="256.0" y2="442" stroke="#516779" stroke-width="1"/>
+<text x="256.0" y="462" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="370.0" y1="435" x2="370.0" y2="442" stroke="#516779" stroke-width="1"/>
+<text x="370.0" y="462" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="484.0" y1="435" x2="484.0" y2="442" stroke="#516779" stroke-width="1"/>
+<text x="484.0" y="462" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<line x1="598.0" y1="435" x2="598.0" y2="442" stroke="#516779" stroke-width="1"/>
+<text x="598.0" y="462" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">8</text>
+<line x1="712.0" y1="435" x2="712.0" y2="442" stroke="#516779" stroke-width="1"/>
+<text x="712.0" y="462" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<line x1="826.0" y1="435" x2="826.0" y2="442" stroke="#516779" stroke-width="1"/>
+<text x="826.0" y="462" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">12</text>
+<line x1="940.0" y1="435" x2="940.0" y2="442" stroke="#516779" stroke-width="1"/>
+<text x="940.0" y="462" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">14</text>
+<line x1="142.0" y1="435" x2="940.0" y2="435" stroke="#516779" stroke-width="1"/>
+<text x="520" y="485" font-size="17" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">log₂(1/δ)</text>
+<text x="127" y="201.4" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">2/3</text>
+<line x1="142.0" y1="195.4" x2="232.343" y2="195.4" stroke="#CCD9DB" stroke-width="1.1" stroke-dasharray="4 4"/>
+<circle cx="232.343" cy="195.4" r="7" fill="#215EA6"/>
+<text x="232.343" y="181.4" font-size="16" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">k = 1</text>
+<text x="127" y="308.6" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">8/15</text>
+<line x1="142.0" y1="302.6" x2="364.693" y2="302.6" stroke="#CCD9DB" stroke-width="1.1" stroke-dasharray="4 4"/>
+<line x1="274.35" y1="302.6" x2="364.693" y2="302.6" stroke="#006E66" stroke-width="5"/>
+<circle cx="274.35" cy="302.6" r="5" fill="#006E66"/>
+<circle cx="364.693" cy="302.6" r="7" fill="#215EA6"/>
+<text x="319.5215" y="288.6" font-size="16" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">k = 2</text>
+<text x="127" y="369.857" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">16/35</text>
+<line x1="142.0" y1="363.857" x2="524.712" y2="363.857" stroke="#CCD9DB" stroke-width="1.1" stroke-dasharray="4 4"/>
+<line x1="392.362" y1="363.857" x2="524.712" y2="363.857" stroke="#006E66" stroke-width="5"/>
+<circle cx="392.362" cy="363.857" r="5" fill="#006E66"/>
+<circle cx="524.712" cy="363.857" r="7" fill="#215EA6"/>
+<text x="458.53700000000003" y="349.857" font-size="16" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">k = 3</text>
+<text x="127" y="403.27" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">32/77</text>
+<line x1="142.0" y1="397.27" x2="721.9" y2="397.27" stroke="#CCD9DB" stroke-width="1.1" stroke-dasharray="4 4"/>
+<line x1="541.214" y1="397.27" x2="721.9" y2="397.27" stroke="#006E66" stroke-width="5"/>
+<circle cx="541.214" cy="397.27" r="5" fill="#006E66"/>
+<circle cx="721.9" cy="397.27" r="7" fill="#215EA6"/>
+<text x="631.557" y="383.27" font-size="16" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">k = 4</text>
+<text x="127" y="428.972" font-size="17" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">384/1001</text>
+<line x1="142.0" y1="422.972" x2="932.825" y2="422.972" stroke="#CCD9DB" stroke-width="1.1" stroke-dasharray="4 4"/>
+<line x1="735.637" y1="422.972" x2="932.825" y2="422.972" stroke="#006E66" stroke-width="5"/>
+<circle cx="735.637" cy="422.972" r="5" fill="#006E66"/>
+<circle cx="932.825" cy="422.972" r="7" fill="#215EA6"/>
+<text x="834.231" y="408.972" font-size="16" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">k = 5</text>
+<circle cx="618" cy="171" r="7" fill="#215EA6"/>
+<text x="634" y="177" font-size="17" fill="#215EA6" font-weight="600" text-anchor="start" letter-spacing="0">Radius 1 / odd primorial</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Both endpoints are included. For k = 3 the modulus equals 16/35 throughout the radius interval [1/105, 5/105].</text>
+</g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt27-9-title pt27-9-desc">
+<title id="pt27-9-title">Two stopping rules on the same 105 addresses</title>
+<desc id="pt27-9-desc">The first zero occurs at 3, 5 or 7 for 35, 14 or 8 addresses and 48 remain. For the first nonzero the corresponding counts are 70, 28 and 6, with one address left.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="650" text-anchor="end" letter-spacing="0">CHAPTER 27      ·      FIG. 27.9</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Two stopping rules on the same 105 addresses</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Read residues modulo 3, 5 and 7 in order. Each strip groups the addresses by the first place the scan stops.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="51" y="182" font-size="22" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">First zero</text>
+<rect x="81" y="201" width="280" height="48" rx="0" fill="#006E66"/>
+<text x="221" y="232" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">35</text>
+<rect x="361" y="201" width="112" height="48" rx="0" fill="#215EA6"/>
+<text x="417" y="232" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">14</text>
+<rect x="473" y="201" width="64" height="48" rx="0" fill="#6B4E9B"/>
+<text x="505" y="232" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="537" y="201" width="384" height="48" rx="0" fill="#516779"/>
+<text x="729" y="232" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">48</text>
+<text x="51" y="335" font-size="22" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">First nonzero</text>
+<rect x="81" y="354" width="560" height="48" rx="0" fill="#006E66"/>
+<text x="361" y="385" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">70</text>
+<rect x="641" y="354" width="224" height="48" rx="0" fill="#215EA6"/>
+<text x="753" y="385" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">28</text>
+<rect x="865" y="354" width="48" height="48" rx="0" fill="#6B4E9B"/>
+<text x="889" y="385" font-size="20" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="913" y="354" width="8" height="48" rx="0" fill="#516779"/>
+<line x1="917" y1="339" x2="917" y2="354" stroke="#516779" stroke-width="2"/>
+<text x="917" y="332" font-size="18" fill="#516779" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="129" y="449" width="20" height="20" rx="3" fill="#006E66"/>
+<text x="159" y="466" font-size="18" fill="#006E66" font-weight="650" text-anchor="start" letter-spacing="0">At 3</text>
+<rect x="338" y="449" width="20" height="20" rx="3" fill="#215EA6"/>
+<text x="368" y="466" font-size="18" fill="#215EA6" font-weight="650" text-anchor="start" letter-spacing="0">At 5</text>
+<rect x="547" y="449" width="20" height="20" rx="3" fill="#6B4E9B"/>
+<text x="577" y="466" font-size="18" fill="#6B4E9B" font-weight="650" text-anchor="start" letter-spacing="0">At 7</text>
+<rect x="756" y="449" width="20" height="20" rx="3" fill="#516779"/>
+<text x="786" y="466" font-size="18" fill="#516779" font-weight="650" text-anchor="start" letter-spacing="0">Still reading</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The first scan continues on the 48 units modulo 105. The second continues only at residue zero.</text>
+</g>
+</svg>

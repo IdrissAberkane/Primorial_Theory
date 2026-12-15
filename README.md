@@ -94,6 +94,8 @@ Each of the original 24 chapter files contains the assignment approved in the [c
 
 [Chapter 27 · The Primorial Conjecture and Primorial Logic](Chapters/CH27.md) opens with the least relative entropy required to force either answer. [Section II](Chapters/CH27.md#common-address) gives the exact prices for a second twin sieve on the same address. At every primorial starting at six, shift six gives the smallest positive overlap. Equations (34)–(38) bound the change in cost and recover the joint table from the masses and their disagreement. [Session 040](Sessions/040.md) records the checks.
 
+[Section III](Chapters/CH27.md#two-readings) reads the first zero and the first nonzero on the same odd prime coordinates. [Section IV](Chapters/CH27.md#interval-code) gives an interval of values in one reading and exact recovery of every membership bit in the other. [Section V](Chapters/CH27.md#code-modulus) computes the modulus of continuity of the conversion. At radius $1/M_k$ the modulus equals $\varphi(M_k)/M_k$. [Section VI](Chapters/CH27.md#robin-continuity) expresses Robin’s criterion as the strict bound (83), which remains open. [Session 041](Sessions/041.md) records the checks and the offline HTML reading copy.
+
 | Book | Subject | Chapter files |
 |---|---|---|
 | I | Universal geometry | [01](Chapters/CH01.md) · [02](Chapters/CH02.md) · [03](Chapters/CH03.md) |
@@ -104,7 +106,7 @@ Each of the original 24 chapter files contains the assignment approved in the [c
 | VI | Quantitative Haarness of arithmetic volumes | [16](Chapters/CH16.md) · [17](Chapters/CH17.md) · [18](Chapters/CH18.md) · [19](Chapters/CH19.md) |
 | VII | Legendre and general short windows | [20](Chapters/CH20.md) · [21](Chapters/CH21.md) · [22](Chapters/CH22.md) |
 | VIII | Synthesis and limits | [23](Chapters/CH23.md) · [24](Chapters/CH24.md) |
-| IX | Arithmetic volumes, counterexamples and truth | [25](Chapters/CH25.md) · [26](Chapters/CH26.md) · [27](Chapters/CH27.md) (I–II) |
+| IX | Arithmetic volumes, counterexamples and truth | [25](Chapters/CH25.md) · [26](Chapters/CH26.md) · [27](Chapters/CH27.md) (I–VI) |
 
 ## Research record
 

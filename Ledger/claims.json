@@ -26918,5 +26918,358 @@
     ],
     "review": "PROOF_AUDIT.md · Session 040 · 15 December 2026 · CH27.COR003",
     "supersedes": null
+  },
+  {
+    "id": "CH27.LEM003",
+    "title": "The two stopping laws",
+    "hypotheses": "Uniform compatible odd prime residues. Stop at the first zero or first nonzero. Allow any subset of the positive indices.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.02",
+      "GEN.P03"
+    ],
+    "uses": [
+      "CH01.LEM001",
+      "CH01.THM001",
+      "CH27.PROP001"
+    ],
+    "figures": [
+      "Figures/Original/CH27-09.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeReadings.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_readings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 041 · 15 December 2026 · CH27.LEM003",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.PROP003",
+    "title": "The exact joint law on one address",
+    "hypotheses": "The two stopping rules read a single Haar address. Two arbitrary predicates in (47), the same predicate in (48).",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.02"
+    ],
+    "uses": [
+      "CH27.LEM003",
+      "CH27.COR003",
+      "CH23.THM045"
+    ],
+    "figures": [
+      "Figures/Original/CH27-10.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeReadings.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_readings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 041 · 15 December 2026 · CH27.PROP003",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM005",
+    "title": "Every value is a first-zero mass",
+    "hypotheses": "First-zero weights, unrestricted membership bits and any fixed finite prefix.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH27.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH27-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeReadings.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_readings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 041 · 15 December 2026 · CH27.THM005",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.COR004",
+    "title": "Effective choices without testing equality",
+    "hypotheses": "Computable real input in the closed interval. Decidability over positive indices.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH27.LEM003",
+      "CH27.THM005"
+    ],
+    "figures": [
+      "Figures/Original/CH27-11.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeReadings.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_readings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 041 · 15 December 2026 · CH27.COR004",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM006",
+    "title": "Separating and decoding the first different bit",
+    "hypotheses": "Two first-nonzero codes of arbitrary sets. All error estimates for a valid code and the correctly decoded earlier bits.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH27.LEM003"
+    ],
+    "figures": [
+      "Figures/Original/CH27-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeReadings.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_readings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 041 · 15 December 2026 · CH27.THM006",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.COR005",
+    "title": "The first exception fixes a narrow price interval",
+    "hypotheses": "Nonempty exception set with least positive index m. Empty demand treated separately.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.02",
+      "ARC.S10.03"
+    ],
+    "uses": [
+      "CH27.LEM001",
+      "CH27.LEM003",
+      "CH27.THM006"
+    ],
+    "figures": [
+      "Figures/Original/CH27-13.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeReadings.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_readings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 041 · 15 December 2026 · CH27.COR005",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.PROP004",
+    "title": "Boolean operations on the code",
+    "hypotheses": "On the image of the first-nonzero code with absolute distance and the sum of input distances.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "GEN.P05"
+    ],
+    "uses": [
+      "CH27.LEM002",
+      "CH27.LEM003",
+      "CH27.THM006"
+    ],
+    "figures": [
+      "Figures/Original/CH27-14.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeReadings.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_readings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 041 · 15 December 2026 · CH27.PROP004",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.LEM004",
+    "title": "The intervals that contain all codes",
+    "hypotheses": "All prefixes of the first-nonzero code, with endpoint tails included.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S03.12"
+    ],
+    "uses": [
+      "CH27.LEM003",
+      "CH27.THM005",
+      "CH27.THM006"
+    ],
+    "figures": [
+      "Figures/Original/CH27-12.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeReadings.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_readings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 041 · 15 December 2026 · CH27.LEM004",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM007",
+    "title": "The unresolved variation equals the proportion of units",
+    "hypotheses": "Pairwise code distance at most the radius, including the first split and both endpoints of each interval in (66).",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "ARC.S10.02",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH27.LEM003",
+      "CH27.THM006",
+      "CH27.LEM004"
+    ],
+    "figures": [
+      "Figures/Original/CH27-15.svg",
+      "Figures/Original/CH27-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeReadings.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_readings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 041 · 15 December 2026 · CH27.THM007",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.PROP005",
+    "title": "An exact formula at every radius",
+    "hypotheses": "Every real radius between zero and one with exact comparisons. Signed differences of arbitrary membership strings.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.12",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH27.LEM003",
+      "CH27.THM006",
+      "CH27.THM007"
+    ],
+    "figures": [
+      "Figures/Original/CH27-16.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeReadings.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_readings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 041 · 15 December 2026 · CH27.PROP005",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.COR006",
+    "title": "The rate of logical continuity",
+    "hypotheses": "All code pairs. Only (78) uses the prime number theorem and Mertens’ product formula.",
+    "status": "proved",
+    "sources": [
+      "ARC.S10.02",
+      "GEN.P06",
+      "GEN.P10"
+    ],
+    "uses": [
+      "CH27.LEM001",
+      "CH27.LEM003",
+      "CH27.THM007",
+      "CH20.THM002",
+      "CH20.COR002"
+    ],
+    "figures": [
+      "Figures/Original/CH27-17.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeReadings.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_readings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 041 · 15 December 2026 · CH27.COR006",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.THM008",
+    "title": "The divisor sum from the modulus",
+    "hypotheses": "All integers at least two with prime endpoint at least five covering the support. Use Robin’s criterion for all integers above 5040.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "GEN.P03",
+      "GEN.P06"
+    ],
+    "uses": [
+      "CH27.THM007",
+      "CH26.LEM003",
+      "CH26.LEM001"
+    ],
+    "figures": [
+      "Figures/Original/CH27-18.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeReadings.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_readings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 041 · 15 December 2026 · CH27.THM008",
+    "supersedes": null
+  },
+  {
+    "id": "CH27.COR007",
+    "title": "Independence of the endpoint and the case 10080",
+    "hypotheses": "Larger eligible endpoints and the individual example 10080.",
+    "status": "proved",
+    "sources": [
+      "ARC.S03.02",
+      "GEN.P03"
+    ],
+    "uses": [
+      "CH27.THM007",
+      "CH27.THM008",
+      "CH26.LEM002"
+    ],
+    "figures": [
+      "Figures/Original/CH27-18.svg"
+    ],
+    "lean": [
+      "Lean/Checked/PrimeReadings.lean"
+    ],
+    "lean_status": "partial",
+    "certificates": [
+      "Certificates/ch27_readings.py"
+    ],
+    "review": "PROOF_AUDIT.md · Session 041 · 15 December 2026 · CH27.COR007",
+    "supersedes": null
   }
 ]

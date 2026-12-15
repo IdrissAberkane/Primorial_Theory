@@ -399,7 +399,8 @@ def main():
                        'Certificates/ch26_window.py','Tools/ch26_window.py',
                        'Certificates/ch26_optimum.py','Tools/ch26_optimum.py',
                        'Certificates/ch26_margin.py','Tools/ch26_margin.py',
-                       'Certificates/ch27_costs.py','Tools/ch27_costs.py')
+                       'Certificates/ch27_costs.py','Tools/ch27_costs.py',
+                       'Certificates/ch27_readings.py','Tools/ch27_readings.py')
         run_checks(runners,args.jobs)
 if __name__=='__main__':
     main()
