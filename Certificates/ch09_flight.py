@@ -118,6 +118,13 @@ def price():
         slack.append(86*f[a%n]-43*f[(4*a-1)%n]-64*y)
     check(min(slack)==212764 and max(f)<4*min(f))
     check(2**4*43**5*10**4<29**4*32**5)
+    # Absorb the common relative slack into the two letter weights.
+    P = 86*max(f)
+    D = P-min(slack)
+    check(32*P < 43*D and P < 2*D)
+    check(2**500*43**629*10**500*D**1129 < 29**500*32**629*P**1129)
+    check(2**1000*43**1259*67409**1000*D**2259 < 195520**1000*32**1259*P**2259)
+    print("PASS | short-flight cutoffs 629/500 and 1259/1000")
     print("PASS |",len(slack),"upper inequalities on trit lifts, minimum slack",min(slack))
 
 

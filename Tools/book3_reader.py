@@ -1,6 +1,6 @@
-"""Build the offline reading copy of Book III, Chapters 7 and 8.
+"""Build the offline reading copy of Book III, Chapters 7–9.
 
-python3 -B Tools/book3_reader.py /tmp/Primorial_Theory_Book_III_Chapters_7_8.html
+python3 -B Tools/book3_reader.py /tmp/Primorial_Theory_Book_III.html
 """
 import argparse
 from html import escape
@@ -13,9 +13,10 @@ from physical_mirror_reader import convert_math
 from register_notation import html_text
 
 CH = {'CH07':'The universal hereditary Baker correspondence',
-      'CH08':'The multidimensional Pascal–Muhammad vector field'}
+      'CH08':'The multidimensional Pascal–Muhammad vector field',
+      'CH09':'Generalized Fibonacci–Muhammad'}
 
-# Keep each external use separate from references to local equation numbers.
+# Keep each forward use separate from references to local equation numbers.
 LATER = {
     'CH09.THM011':('CH08.THM015',49,
         r'For a fresh $u>1$ and births at exactly eight X steps, the least common exact V budget covering every phase modulo $27$ from every start is ten when the C count can vary.'),
@@ -52,11 +53,11 @@ def front():
     @media(max-width:620px){.device{display:block;margin:1.3rem auto 0}.device svg{max-width:180px}}
     </style></head>
 <body id="top"><a href="#CH07" class="skip">Skip to Chapter 7</a><div class="wrap">
-<header><div class="top"><a href="#contents">Primorial Theory</a><span>Book III &nbsp; / &nbsp; Chapters 7–8</span></div>
+<header><div class="top"><a href="#contents">Primorial Theory</a><span>Book III &nbsp; / &nbsp; Chapters 7–9</span></div>
 <div class="mast"><div><div class="label">Book III &nbsp; · &nbsp; Reading copy &nbsp; · &nbsp; 15 December 2026</div>
 <h1>The dynamics of coprime arithmetic exploration</h1>
 <p>Start at 1. One vertical move takes us to 5. From there we can turn to 3 or climb to 21. How much of that journey can we recover from the last few digits of the endpoint?</p>
-<div class="jump"><a href="#CH07">Start reading ↓</a><a href="#CH08">Pascal and Muhammad</a><a href="#local-order">Ten gaps of two</a></div>
+<div class="jump"><a href="#CH07">Start reading ↓</a><a href="#CH08">Pascal and Muhammad</a><a href="#CH09">Fibonacci–Muhammad</a><a href="#CH09.COR003">The 29-V count</a></div>
 </div><div class="device">"""+tree()+"""The first choice on the reduced tree</div></div></header>
 <div class="shelf"><nav id="contents" aria-label="Contents"><div class="eyebrow">Book III &nbsp; / &nbsp; Contents</div>"""
 
@@ -68,24 +69,26 @@ def math_text(text):
 
 def appendix(db, back, files, texts, refs, cites):
     aliases={'Tools/Graft/math.js':'CH07.PROP004','Sessions/020.1.md':'CH07.PROP004',
+             'Chapters/CH03.md':'CH03.PROP002','Tools/Muhammad/diagonals.js':'fig-CH09-19',
              'Chapters/CH06.md':'CH06.COR001','Figures/Original/CH06-03.svg':'earlier-pair'}
     for path in files:
         if path.endswith('.lean'):
             aliases['Lean/'+Path(path).stem+'.md']=unit_id(path)
     prior={c['id']:c for c in db if c['id'] in back and c['id'][:4] not in CH}
-    require({k for k in prior if k.startswith('CH09.')}==set(LATER),'Chapter 9 inputs')
+    route={(reader,target):num for target,(reader,num,_) in LATER.items()}
+    for (reader,target),num in route.items():
+        src=texts[target[:4]].split('### '+target+' · ')[1].split('\n### ')[0]
+        require(reader in back[target] and r'\tag{'+str(num)+'}' in src,target+' forward reference')
+
     appendix=['<section id="notation" class="states"><div class="label">Book III · Reference</div>',
        '<h2>Notation and related results</h2><p>',
        math_text(r'Read words from left to right. At an odd integer $x$, $V(x)=4x+1$, $A(x)=(2x-1)/3$ and $C(x)=(4x-1)/3$. Either horizontal move X requires an integral result. Delete the loop $C(1)=1$ on the reduced tree. Use $u=(x+1)/2$ for the half-coordinate, $Z=3x+1$ for physical weight $Z^{-9/8}$. Earlier calculations at $s=3/2$ retain their stated exponent.'),
-       '</p><h3 id="later">Four inputs from Chapter 9</h3><p>Each entry gives the precise fact used here and a return link. Chapter 9 itself lies outside this reading copy.</p><ul class="refs">']
+       '</p><h3 id="later">Four inputs from Chapter 9</h3><p>Each entry links to the equation used in Chapter 8 and back to the argument that needs it.</p><ul class="refs">']
     for k,(user,num,note) in LATER.items():
-        require(back[k]==[user],k+' return link')
-        appendix.append(f'<li id="{k}"><span>{k}</span><div><strong>Chapter 9, equation {num}</strong><br>'
+        appendix.append(f'<li><span>{jump(k,k)}</span><div><strong>'+jump('CH09-eq-'+str(num),'Chapter 9, equation '+str(num))+'</strong><br>'
                         +math_text(note)+'<div class="related">'+jump(user,'Return to '+user)+'</div></div></li>')
     appendix.append('</ul><h3>Inputs from Books I and II</h3><ul class="refs">')
     for k,item in sorted(prior.items()):
-        if k in LATER:
-            continue
         users=' '.join(jump(i,i) for i in back[k])
         appendix.append(f'<li id="{k}"><span>{k}</span><div><strong>{escape(item["title"])}</strong><br>'
                         +html_text(item['hypotheses'])+f'<div class="related">{users}</div></div></li>')
@@ -99,13 +102,18 @@ def appendix(db, back, files, texts, refs, cites):
             cites.append(k)
     cites.sort()
     pattern=REF.pattern.replace('THM|COR','THM|COR|EX').replace('[LRPCT]','[LRPCTU]')
-    options=dict(aliases=aliases,references=re.compile(pattern),extra_sources=extra)
+    options=dict(aliases=aliases,references=re.compile(pattern),extra_sources=extra,forward_eq=route)
     return options,''.join(appendix),jump('notation','Notation and related results')+jump('later','Chapter 9 inputs')
 
 
 def render():
     permitted={(v[0],k) for k,v in LATER.items()}
-    page=render_book('Book III',CH,(62,39,64),front(),appendix,forward=permitted)
+    page=render_book('Book III',CH,(108,75,113),front(),appendix,forward=permitted)
+    for target,(reader,num,_) in LATER.items():
+        before=page.split(f'<article id="{reader}">')[1].split('</article>')[0]
+        after=page.split(f'<article id="{target}">')[1].split('</article>')[0]
+        require(f'href="#CH09-eq-{num}"' in before and f'id="CH09-eq-{num}"' in after
+                and f'href="#{reader}">Return to {reader}</a>' in after, target+' navigation')
     require(not re.search(r'<object|<script| (?:href|src)="(?!#)',page),'External dependency')
     return page
 

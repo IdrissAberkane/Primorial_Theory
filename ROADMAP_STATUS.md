@@ -8,6 +8,10 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Book III · Chapter 9 and combined reading copy
+
+[Session 049](Sessions/049.md) completes prompt 20. The [46 proof reviews](PROOF_AUDIT.md#session-049--15-december-2026--book-iii-proof-pass-for-chapter-9) and [16 source findings](Foundations/Review/Book_III_9.tsv) close the Book III review. The [offline renderer](Tools/book3_reader.py) joins all 108 results of Chapters 7–9 and verifies the four Chapter 8 references in both directions. The positive table proves a new lower bound on the universal cut rate. The individual reviews of Book IV begin with prompt 21.
+
 ## Book III · Chapters 7 and 8
 
 [Session 048](Sessions/048.md) completes prompt 19 with [62 individual reviews](PROOF_AUDIT.md#session-048--15-december-2026--book-iii-proof-pass-for-chapters-7-and-8) and [62 source findings](Foundations/Review/Book_III_7_8.tsv). The [offline reader](Tools/book3_reader.py) connects Baker decoding to the physical order of endpoints. Equation (25) shows the required residue condition. The four uses of Chapter 9 have explicit return links for prompt 20.

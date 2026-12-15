@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Book III, Chapters 7–9](Sessions/049.md) has 108 reviewed results in one [offline HTML reading copy](Tools/book3_reader.py). [Chapter 9](Chapters/CH09.md) derives the periodic limits of the charged counts and proves $195520/67409<\chi\le3$ for the universal cut rate. The [new figure](Figures/Original/CH09-03a.svg) illustrates distinct limits at adjacent budgets.
+
 [Book III, Chapters 7–8](Sessions/048.md) has individual reviews of 62 results, [62 source findings](Foundations/Review/Book_III_7_8.tsv) and an [offline HTML reader](Tools/book3_reader.py). [Figure 8.12a](Figures/Original/CH08-12a.svg) compares a count of low binary classes with eleven consecutive odd endpoints. The construction in CH08.THM008 repeats at every exact X depth from seven onwards.
 
 [Book II](Sessions/047.md) has individual reviews of all 64 results, [51 source findings](Foundations/Review/Book_II.tsv) and an [offline HTML reader](Tools/book2_reader.py). [Figure 5.13](Figures/Original/CH05-13.svg) shows the excess mass of a semicircle on the fixed prime list. The [proof audit](PROOF_AUDIT.md#session-047--15-december-2026--book-ii-proof-pass) separates that list from the relative prime spectrum and its integrated bounds.
@@ -38,7 +40,7 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Chapter 8 · The multidimensional Pascal–Muhammad vector field](Chapters/CH08.md) counts the same legal paths by different choices of direction. At fixed horizontal depth the differences between ACV phase counts repeat in actual binary bands. The chapter gives a uniform discrepancy bound for physical Hurwitz weights, including $s=9/8$. [Session 009](Sessions/009.md) records 24 results, fourteen figures and nine new Lean units.
 
-[Chapter 9 · Generalized Fibonacci–Muhammad](Chapters/CH09.md) completes Book III. The chapter converts local waiting costs into exponential growth rates and gives sharp budgets for reaching every phase on three ternary wheels. At 29 Vs the bound from 1 exceeds 743 million distinct births per phase modulo 27. [Session 010](Sessions/010.md) records 26 results, fourteen figures and nine Lean units.
+[Chapter 9 · Generalized Fibonacci–Muhammad](Chapters/CH09.md) completes Book III. The chapter converts local waiting costs into exponential growth rates and gives sharp budgets for reaching every phase on three ternary wheels. With at most 29 Vs, the bound from 1 is at least 746,704,214 distinct births per phase modulo 27. [Session 010](Sessions/010.md) records 26 results, fourteen figures and nine Lean units.
 
 [Session 014.1](Sessions/014.1.md) gives the geometry of the Muhammad polytope. [Figure 9.16](Figures/Original/CH09-16.svg) shows the first six gaps in the triangular prism.
 

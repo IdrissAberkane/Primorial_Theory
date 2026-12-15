@@ -137,9 +137,11 @@ def unit_id(path):
 
 
 def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book I",
-         aliases=None, references=REF, extra_sources=()):
+         aliases=None, references=REF, extra_sources=(), forward_eq=None):
     """Render a chapter using its own book's contents and internal destinations."""
     aliases = aliases or {}
+    forward_eq = forward_eq or {}
+    original_titles = dict(re.findall(r'^### (CH\d+\.\w+) · (.+)$',src,re.M))
     source_pattern = re.compile(SOURCE)
     blocks,maths,programs=tokenize(src,ch)
     def ref(m):
@@ -181,7 +183,7 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
         if not key:
             return ''
         ix=order.index(key)
-        used=' '.join(jump(k,k) for k in back[key])
+        used=' '.join(jump(k,k) for k in back[key] if (k,key) not in forward_eq)
         targets=''.join(jump(art_id(p),'Figure '+name) for p in data[key]['figures']
                         for name,a in published.items() if a==art_id(p))
         require(targets,key+' has no figure in this reader')
@@ -192,6 +194,12 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
             if extra:
                 end+='<div class="related">Additional source links &nbsp; '+''.join(jump(k,k) for k in extra)+'</div>'
             require(all(f'href="#{k}"' in article for k in data[key]['uses']),key+' missing input link')
+        for (reader,target),num in forward_eq.items():
+            eq = target[:4]+'-eq-'+str(num)
+            if reader==key:
+                end+='<div class="related">See '+jump(eq,'Chapter '+str(int(target[2:4]))+', equation '+str(num))+' in '+jump(target,target)+'</div>'
+            if target==key:
+                end+='<div class="related">'+jump(reader,'Return to '+reader)+'</div>'
         if used:
             end+='<div class="related">Used later in '+book+' &nbsp; '+used+'</div>'
         nextlink=jump(order[ix+1],'Next result →') if ix+1<len(order) else jump('evidence','Verification →')
@@ -207,7 +215,7 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
             parts.append(close(key))
             key,title=b[4:].split(' · ',1)
             record=data[key]
-            require(title==record['title'] and record['status']=='proved' and record['lean_status']=='partial',key+' title or status')
+            require(original_titles[key]==record['title'] and record['status']=='proved' and record['lean_status']=='partial',key+' title or status')
             first=art_id(record['figures'][0])
             parts.append(f'<article id="{key}"><div class="byline">{jump(key,key)}{jump(first,"View figure")}</div><h3>{inline(title)}</h3>')
         elif b.startswith(('## ','#### ')):
@@ -305,7 +313,7 @@ def render_book(book, chapters, counts, front, addon=None, *, forward=()):
             if addon and dep not in order:
                 require(dep[:4]<k[:4] or (k,dep) in forward,'External input out of order '+dep)
             else:
-                require(dep in order and order.index(dep)<order.index(k),'Input out of order '+dep)
+                require(dep in order and (order.index(dep)<order.index(k) or (k,dep) in forward),'Input out of order '+dep)
             back[dep].append(k)
     refs={row['id']:row for row in read_table('Ledger/source-review.tsv')}
     cites=sorted({source for c in data.values() for source in c['sources']})
@@ -330,7 +338,12 @@ def render_book(book, chapters, counts, front, addon=None, *, forward=()):
         keys=[i for i in order if i.startswith(ch)]
         out.append(f'<details><summary>Browse {len(keys)} results</summary>')
         for k in keys:
-            out.append(f'<a href="#{k}"><span class="mini">{k}</span>{escape(data[k]["title"])}</a>')
+            name = data[k]['title']
+            label = escape(name)
+            if '$' in name:
+                formulas,_ = convert_math(name)
+                label = MATH.sub(lambda m:formulas[m[0]],label)
+            out.append(f'<a href="#{k}"><span class="mini">{k}</span>{label}</a>')
         out.append('</details>')
     out+=['''<div class="minor">''' + sidebar + '''<a href="#plates">Figures</a><a href="#evidence">Lean and numerical checks</a>
 <a href="#references">Source locations</a><a href="#top">Return to top ↑</a></div></nav><main>''',*sections,
@@ -343,6 +356,8 @@ def render_book(book, chapters, counts, front, addon=None, *, forward=()):
 <p>All {results} results have written proofs. Each Lean excerpt checks the declaration shown with its definitions and hypotheses in the linked unit. Each result includes links to its figures and subsequent uses within {book}. The formal coverage of each result is partial. The programs below are included as text. Nothing runs when the page opens.</p>''']
     for title,ext,scope in [('Lean units','.lean','Compiled with Lean 4.36.0. Open the unit to read its definitions, proofs and axiom checks.'),
                            ('Finite checks','.py','These programs check specified cases. Some read tables from the local manuscript or use other project files.')]:
+        if ext=='.py':
+            ext=('.py','.c')
         out.append(f'<h3>{title}</h3><p class="formal">{scope}</p>')
         for path in sorted(files):
             if path.endswith(ext):
@@ -365,7 +380,7 @@ def render_book(book, chapters, counts, front, addon=None, *, forward=()):
     require(not re.search(r'ZZ(?:M|EQ|CODE)\d+ZZ|<script|<iframe|<img |<link ',page),'Unconverted object or script')
     require(page.count('<article ')==results and page.count('<figure ')==plates and page.count('class="snippet"')==snippets,'Object inventory')
     expected=[(m[1] or m[2]).strip() for src in texts.values() for m in MATH.finditer(FENCE.sub('',src))]
-    found=[unescape(t) for t in re.findall(r'<annotation encoding="application/x-tex">(.*?)</annotation>',page.split('<section id="plates">')[0],re.S)]
+    found=[unescape(t) for t in re.findall(r'<annotation encoding="application/x-tex">(.*?)</annotation>',page.split('<main>')[1].split('<section id="plates">')[0],re.S)]
     require(expected==found,'Formula order or annotation changed')
     print(len(expected),'expressions,',len(cites),'source references,',len(ids),'unique identifiers')
     for article in page.split('<article ')[1:]:

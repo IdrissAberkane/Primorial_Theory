@@ -80,7 +80,8 @@ def split_check():
     # e lies between 8/3 and 11/4 by its series and a geometric tail.
     check(2**18 * 3**13 < 8**13)
     check(28**2*13*16 < 2**18)
-    check((326*36+7)*25 < 68*4320)  # 326/120 = sum through 1/5!\n    check(68**7 * 5**4 < 29**4 * 25**7)
+    check((326*36+7)*25 < 68*4320)  # 326/120 = sum through 1/5!
+    check(68**7 * 5**4 < 29**4 * 25**7)
     check(2*2**2 < 3**2)  # 2(2+sqrt(2)) < 7
     print('PASS | five exact binomial tails and the enlarged simplex at dimension 1024')
 

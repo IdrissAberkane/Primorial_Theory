@@ -169,22 +169,22 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH09.PROP001](Chapters/CH09.md) | The two launches for one target | proved | CH07.LEM002, CH07.THM003, CH09.LEM001 | partial |
 | [CH09.THM004](Chapters/CH09.md) | The least universal budget for a single exchange | proved | CH09.PROP001, CH07.LEM002, CH08.COR003 | partial |
 | [CH09.PROP002](Chapters/CH09.md) | Cutting each address at its last allotted V | proved | CH07.COR001, CH08.LEM002, CH09.LEM001 | partial |
-| [CH09.THM005](Chapters/CH09.md) | The cost of independent observations | proved | CH09.PROP001, CH09.PROP002, CH09.THM004, CH07.THM003, CH07.LEM003, CH07.COR001 | partial |
+| [CH09.THM005](Chapters/CH09.md) | The cost of independent observations | proved | CH09.PROP001, CH09.PROP002, CH09.THM004, CH07.THM003, CH07.LEM003, CH07.COR001, CH07.COR002, CH07.LEM002 | partial |
 | [CH09.LEM004](Chapters/CH09.md) | The least wait is a recoverable digit | proved | CH07.LEM002, CH07.COR001, CH06.THM002, CH08.COR003 | partial |
 | [CH09.THM006](Chapters/CH09.md) | The sharp price of gaining precision | proved | CH09.LEM004, CH07.LEM002, CH06.THM002, CH08.COR003, CH07.COR001 | partial |
-| [CH09.PROP003](Chapters/CH09.md) | The exact time to a fresh phase | proved | CH09.THM006, CH09.LEM004, CH07.LEM002 | partial |
-| [CH09.LEM005](Chapters/CH09.md) | Numerical capacity and the backward block decoder | proved | CH07.COR001 | partial |
+| [CH09.PROP003](Chapters/CH09.md) | The exact time to a fresh phase | proved | CH09.THM006, CH09.LEM004, CH07.LEM002, CH03.PROP002 | partial |
+| [CH09.LEM005](Chapters/CH09.md) | Numerical capacity and the backward block decoder | proved | CH07.COR001, CH03.THM002 | partial |
 | [CH09.THM007](Chapters/CH09.md) | The eight-V extremum and the first tied maximum | proved | CH07.COR001, CH08.THM002, CH09.LEM005 | partial |
-| [CH09.PROP004](Chapters/CH09.md) | The horizontal clock and the pincer staircase to 27 | proved | CH01.LEM005, CH07.COR001, CH09.LEM005, CH09.THM007, CH02.LEM005 | partial |
+| [CH09.PROP004](Chapters/CH09.md) | The horizontal clock and the pincer staircase to 27 | proved | CH01.LEM005, CH07.COR001, CH09.LEM005, CH09.THM007, CH02.LEM005, CH03.PROP002 | partial |
 | [CH09.LEM006](Chapters/CH09.md) | A local inequality for a finite set of horizontal choices | proved | CH07.COR001, CH09.PROP002 | partial |
 | [CH09.THM008](Chapters/CH09.md) | A uniform reproduction factor of 29/10 | proved | CH09.LEM006, CH09.LEM001, CH09.PROP002, CH07.COR001 | partial |
 | [CH09.LEM007](Chapters/CH09.md) | How much budget reaches the last half? | proved | CH07.LEM002, CH08.LEM003, CH08.PROP003 | partial |
 | [CH09.THM009](Chapters/CH09.md) | A uniform height radius of order $K\log^2 K$ at fixed accuracy | proved | CH09.LEM007, CH08.PROP003, CH07.COR001 | partial |
 | [CH09.THM010](Chapters/CH09.md) | A variational formula for the universal rate | proved | CH09.PROP002, CH09.LEM006, CH09.THM008, CH08.LEM002, CH07.LEM001, CH07.LEM002 | partial |
 | [CH09.COR002](Chapters/CH09.md) | A fixed terminal phase has the same worst-case rate | proved | CH09.THM010, CH09.PROP001, CH09.PROP002, CH09.LEM001, CH07.LEM002 | partial |
-| [CH09.PROP005](Chapters/CH09.md) | Buying many independent samples with a horizontal ceiling | proved | CH09.THM005, CH09.THM008, CH09.PROP002, CH08.LEM002 | partial |
+| [CH09.PROP005](Chapters/CH09.md) | Buying many independent samples with a horizontal ceiling | proved | CH09.THM005, CH09.THM008, CH09.PROP002, CH08.LEM002, CH09.THM010, CH09.LEM006 | partial |
 | [CH09.THM011](Chapters/CH09.md) | Sharp universal budgets for eight horizontal moves | proved | CH08.THM002, CH09.THM005, CH09.PROP001, CH07.COR001 | partial |
-| [CH09.COR003](Chapters/CH09.md) | Exponential supply on the 27-phase wheel | proved | CH09.THM011, CH09.THM008, CH09.PROP002, CH09.THM005, CH07.COR001, CH09.THM007 | partial |
+| [CH09.COR003](Chapters/CH09.md) | Exponential supply on the 27-phase wheel | proved | CH09.THM011, CH09.THM008, CH09.PROP002, CH09.THM005, CH07.COR001, CH09.THM007, CH09.THM010 | partial |
 | [CH10.LEM001](Chapters/CH10.md) | Entropy of addresses, integers and observations | proved | — | partial |
 | [CH10.THM001](Chapters/CH10.md) | The first principle of arithmodynamics | proved | CH10.LEM001, CH01.LEM001, CH01.LEM003 | partial |
 | [CH10.PROP001](Chapters/CH10.md) | Dependence hidden by Haar marginals | proved | CH10.LEM001, CH10.THM001 | partial |
@@ -374,7 +374,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH15.PROP004](Chapters/CH15.md) | The sharp obstruction to contracting every spectral direction equally | proved | CH15.LEM004, CH15.THM004, CH01.LEM003 | partial |
 | [CH15.COR004](Chapters/CH15.md) | Exact protection under a conditional entropy budget | proved | CH15.THM004, CH10.LEM001, CH10.LEM003 | partial |
 | [CH15.LEM005](Chapters/CH15.md) | A two-sided estimate for the height left to a suffix | proved | CH09.LEM007, CH08.LEM003, CH07.LEM002 | partial |
-| [CH15.THM005](Chapters/CH15.md) | Sharp rail density and the terminal waiting law | proved | CH15.LEM005, CH08.PROP003, CH03.THM002 | partial |
+| [CH15.THM005](Chapters/CH15.md) | Sharp rail density and the terminal waiting law | proved | CH15.LEM005, CH08.PROP003, CH03.THM002, CH09.LEM007 | partial |
 | [CH15.PROP005](Chapters/CH15.md) | Reading a binary residue as a subset of bit positions | proved | CH15.THM005, CH03.THM002, CH07.COR001 | partial |
 | [CH15.COR005](Chapters/CH15.md) | Successive thresholds for the overlap with joint Haar | proved | CH15.PROP005, CH15.THM005 | partial |
 | [CH15.LEM006](Chapters/CH15.md) | Numerical capacity along synchronized lifts | proved | CH07.COR001, CH13.LEM006 | partial |
@@ -625,7 +625,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH22.THM008](Chapters/CH22.md) | The sharp cost of undoing the zero sieve | proved | CH22.LEM008, CH01.LEM001 | partial |
 | [CH22.PROP008](Chapters/CH22.md) | How several directions reduce the translated variance | proved | CH16.LEM002, CH17.THM008, CH21.LEM002, CH21.COR008, CH22.LEM002, CH22.LEM008 | partial |
 | [CH22.COR008](Chapters/CH22.md) | The collective spectral rigidity theorem | proved | CH01.LEM001, CH16.LEM002, CH21.LEM001, CH21.COR001, CH22.LEM001, CH22.THM001, CH22.THM002, CH22.LEM003, CH22.THM003, CH22.COR003, CH22.THM004, CH22.PROP004, CH22.COR004, CH22.THM005, CH22.PROP005, CH22.THM006, CH22.COR007, CH22.LEM008, CH22.THM008, CH22.PROP008 | partial |
-| [CH09.THM015](Chapters/CH09.md) | Two births per phase from every point of a Muhammad row | proved | CH07.COR001, CH09.LEM001, CH09.THM001, CH09.THM003, CH09.LEM006, CH09.THM008, CH09.THM012, CH09.PROP006, CH09.PROP007 | partial |
+| [CH09.THM015](Chapters/CH09.md) | Two births per phase from every point of a Muhammad row | proved | CH07.COR001, CH09.LEM001, CH09.THM001, CH09.THM003, CH09.LEM006, CH09.THM008, CH09.THM012, CH09.PROP006, CH09.PROP007, CH09.PROP002, CH09.THM011, CH09.THM010, CH09.COR002 | partial |
 | [CH23.LEM001](Chapters/CH23.md) | Carrying a signed error through changing totals | proved | CH13.THM001, CH15.LEM001, CH17.THM002 | partial |
 | [CH23.THM001](Chapters/CH23.md) | Two pairs suffice to witness missing precision | proved | CH23.LEM001, CH15.THM001, CH01.LEM001 | partial |
 | [CH23.PROP001](Chapters/CH23.md) | The least sufficient input modulus | proved | CH23.THM001, CH01.LEM003, CH13.THM001 | partial |
@@ -704,7 +704,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH09.THM018](Chapters/CH09.md) | Three lifts on the path through 31 to 27 | proved | CH03.PROP002, CH03.PROP003, CH03.LEM003, CH04.PROP001, CH04.PROP004, CH04.EX001, CH07.COR001, CH09.THM007, CH09.PROP004, CH03.PROP005 | partial |
 | [CH09.PROP008](Chapters/CH09.md) | The price of testing five trits | proved | CH03.PROP003, CH04.PROP004, CH09.THM007, CH09.THM018 | partial |
 | [CH09.THM019](Chapters/CH09.md) | Iterated folds with any prescribed A and C pattern | proved | CH04.PROP001, CH07.LEM002, CH09.COR006 | partial |
-| [CH09.THM020](Chapters/CH09.md) | Complete phase coverage at one subpower V budget | proved | CH01.LEM005, CH03.THM002, CH04.PROP001, CH06.COR001, CH07.COR001, CH09.THM010, CH09.COR002, CH09.THM015 | partial |
+| [CH09.THM020](Chapters/CH09.md) | Complete phase coverage at one subpower V budget | proved | CH01.LEM005, CH03.THM002, CH04.PROP001, CH06.COR001, CH07.COR001, CH09.THM010, CH09.COR002, CH09.THM015, CH08.LEM002, CH09.PROP002 | partial |
 | [CH23.LEM009](Chapters/CH23.md) | The concealed integer is the mixing variable | proved | CH01.LEM001, CH23.LEM007 | partial |
 | [CH23.THM009](Chapters/CH23.md) | Two majorities detect hidden disagreement at the sharp scale | proved | CH23.LEM009 | partial |
 | [CH23.THM010](Chapters/CH23.md) | A predictive form of the Chinese Central Theorem | proved | CH23.LEM009, CH05.THM002, CH05.COR002, CH23.PROP007 | partial |
@@ -719,7 +719,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH09.THM022](Chapters/CH09.md) | What a complete V period embeds | proved | CH03.LEM001, CH03.THM002, CH04.PROP001, CH07.THM001, CH08.LEM002, CH09.THM020, CH09.THM021 | partial |
 | [CH09.THM023](Chapters/CH09.md) | Exponentially many long flights at exact V expenditure | proved | CH03.THM002, CH03.PROP002, CH08.THM002, CH08.LEM002, CH08.THM003, CH08.PROP002, CH09.THM021 | partial |
 | [CH09.COR007](Chapters/CH09.md) | Complete phase periods inside long flights | proved | CH03.THM002, CH09.THM020, CH09.THM022, CH09.THM023 | partial |
-| [CH09.THM024](Chapters/CH09.md) | Short flights form an exponentially small share | proved | CH03.THM002, CH09.THM008, CH09.THM015, CH09.THM020 | partial |
+| [CH09.THM024](Chapters/CH09.md) | Short flights form an exponentially small share | proved | CH03.THM002, CH09.THM008, CH09.THM015, CH09.THM020, CH09.PROP002, CH09.THM010 | partial |
 | [CH23.THM012](Chapters/CH23.md) | Simultaneous entropy optimality under adaptive prime readings | proved | CH01.PROP001, CH10.LEM001, CH10.LEM002, CH21.COR001, CH23.PROP010 | partial |
 | [CH23.COR012](Chapters/CH23.md) | The sharp two-clock loss in the Legendre window | proved | CH23.THM012, CH10.LEM002, CH05.PROP003 | partial |
 | [CH23.LEM011](Chapters/CH23.md) | The energy of the ordinary prime clocks | proved | CH23.LEM010, CH21.LEM004, CH21.PROP004, CH05.PROP001 | partial |

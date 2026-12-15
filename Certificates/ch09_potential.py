@@ -1,4 +1,4 @@
-"""Finite integer certificate for CH09.LEM006 and CH09.THM008.
+"""Finite integer certificate for CH09.LEM006, CH09.THM008 and CH09.THM010.
 
 Only Python's standard library is needed. Values are ordered by u mod 3^d.
 The optional --small flag reproduces the nine-class calculation only.
@@ -103,6 +103,45 @@ def shortened(f):
     return shortfall, tight
 
 
+def improved(f):
+    """CH09.THM010. Use the same fourteen trits and 19 block choices.
+
+    The discount is still 10/29 while preparing the table. The larger
+    factor is tested by integer substitution only after all 30 updates.
+    """
+    g = array('I', (1000*x for x in f))
+    for _ in range(30):
+        base = array('I', (10*x//29 for x in vertical(g)))
+        g = combine(g, base)
+    require((min(g), max(g), g[3]) == (2221273, 46749165, 6776151))
+    v = vertical(g)
+    s = array('I', [0])*len(g)
+    for _ in range(18):
+        s = combine(s, v)
+    # Verify both the local condition and the full 19-option inequality
+    # directly on every row. At the tight blocked row only V is available.
+    p, q = 195520, 67409
+    require(2000*p > 5801*q and 22*min(g) > max(g))
+    tight = 1852469
+    require(tight % 3 == 2 and (v[tight],g[tight]) == (84*p,84*q))
+    margin = None
+    for a, ga in enumerate(g):
+        va = g[(4*a-1) % len(g)]
+        delta = ga-xlower(g,a)
+        require(q*va >= p*delta)
+        require(q*(va+xlower(s,a)) >= p*ga)
+        slack = 2000*va-5801*delta
+        if margin is None or slack < margin:
+            margin = slack
+    require(margin == 29780)
+    require(count_at(20,p,q,g[3],max(g)) == 514879138)
+    require(count_at(21,p,q,g[3],max(g))//2 == 746704214)
+    print('PASS | 30 updates from 1000 F67, min, max, g(3)',
+          min(g), max(g), g[3], flush=True)
+    print('PASS | 19 choices, exact rate bound 195520/67409, tight index',
+          tight, 'minimum local margin at 5801/2000', margin, flush=True)
+
+
 def count_at(B, p, q, weight, cap):
     """Twice the integer ceiling of the prefix bound."""
     n, d = (p**B)*weight, (q**B)*cap
@@ -120,6 +159,7 @@ def run():
     print('PASS | deficient classes after 18 options, tight classes after 19', shortened(f), flush=True)
     print('PASS | guaranteed per-phase births at excess budgets 10, 20, 40',
           [count_at(b, P, Q, f[3], max(f)) for b in (10, 20, 40)])
+    improved(f)
 
 
 if __name__ == '__main__':

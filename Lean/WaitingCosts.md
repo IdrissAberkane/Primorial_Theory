@@ -22,3 +22,9 @@ The chapter gives the stronger bounds with the true real root, proved by averagi
 Run `lean -DwarningAsError=true Checked/WaitingCosts.lean` in this directory. The printed dependencies of `packet_split`, `initial_counts` and `initial_bracket` are `propext`. Those of `propagate`, `mixed_bounds` and `addresses` are `propext` and `Quot.sound`.
 
 SHA-256 `619230220cabacd27c89c5d5743bc64f359c078aff3ed7b892a704bbdb93b788`
+
+## Session 049 · 15 December 2026
+
+Lean 4.36.0 compiled [the unit](Checked/WaitingCosts.lean) with warnings treated as errors. The direct report for bracket uses no axioms. The report for parent_unique uses propext and Quot.sound. All earlier proof terms are unchanged.
+
+SHA-256 `a0af3d34a4b27d7426e17ae4b1e9442460cdfa51eabb74aa8005c146ebe85f1f`

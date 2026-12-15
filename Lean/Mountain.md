@@ -21,3 +21,9 @@ For free budget $B+3$, prepend either direction with no packets to a plan at bud
 Run `lean -DwarningAsError=true Checked/Mountain.lean` in this directory. The printed dependencies of `waits`, `charge` and `fibonacci` are `propext` and `Quot.sound`. The declaration `immediate` uses `propext`. The declarations `one_launch`, `no_repetition` and `inventory` also use `Classical.choice`.
 
 SHA-256 `ad68b371d5b02a69432ef6e7ad22455cfcd028ae5073b17c42650df28be85507`
+
+## Session 049 · 15 December 2026
+
+Lean 4.36.0 compiled [the unit](Checked/Mountain.lean) with warnings treated as errors. The direct report for first_range uses propext and Quot.sound. All earlier proof terms are unchanged.
+
+SHA-256 `c1ec34ccb389818c57eea7141e1160e0ea296ff33ba7b1040ac80f87cca6f69d`

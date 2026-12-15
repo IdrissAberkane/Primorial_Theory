@@ -489,6 +489,9 @@ Endpoint colours in **A, B, C** order are blue, red, green. Their $x$ residues a
 | $N^{(k)}_{v,r}(b), N_{v,r}(b)$ | Distinct reduced births from 1 with $k$ X actions, or summed over positive depths. V count at most $v$. Observe $u\bmod q$, $q=3^r$. A terminal V tail changes the population. |
 | $B,H_B,\mathcal H_B$ | $B=v-3q$ in the single-letter reserve. $H_B$ includes the two final directions in (3). The general inventory count $\mathcal H_B$ in (6) counts only the preceding list. A charge is an upper bound on the actual V cost. |
 | $d_i,D_i,\mathcal L,\gamma$ | Base charge, packet period, multiset of positive recurrence lags, and the associated positive root exceeding one. |
+| $g,\rho,A,J,C$ in CH09.THM002 | Divide the lags by their gcd $g$. Set $\rho=\gamma^{-g}$ and take $A$ as the polynomial of compressed lags with multiplicities. The compressed numerator is $J$. The normalized limits at $B=gn+a$ are $\gamma^{-a}C$ with $C=J(\rho)/(\rho A'(\rho))$. |
+| $R_{\rm joint}(q,m)$ | In (22) the cost includes every V in the chosen binary stopping suffix as well as the initial wait. The worst start needs $3^m q-1$ Vs. |
+| $L_*,f_*,B_*(j)$ | In CH09.THM010 and COR003 use $L_*=195520/67409$ for the improved fourteen-trit table $f_*$. At input 3 the guaranteed number of cut parents is $B_*(j)=\lceil f_*(3)L_*^j/\max f_*\rceil$. |
 | $D_i(B),T_B,\tau$ | Ranked pre-X lists of length $i$, their total over $i$ and its tribonacci growth base. The ranks are recomputed from each actual input. |
 | $\delta_b,R_b$ | Directed distance in V ticks from the C launch to the A launch on the $3q$ clock, and the worst wait to either launch. |
 | $\mathcal C_j(u), C_j(u),m_j$ | Legal words stopping exactly at V number $j$, their count, and its minimum over integer half-coordinates above 1. The zeroth cut is empty-word only. |

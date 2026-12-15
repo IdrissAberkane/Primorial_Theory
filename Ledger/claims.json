@@ -4678,13 +4678,13 @@
     "certificates": [
       "Certificates/ch09_mountain.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM001",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM001 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH09.THM001",
     "title": "The Fibonacci–Muhammad lower bound",
-    "hypotheses": "Reduced births, at least 3q Vs allowed. Count the charged plans.",
+    "hypotheses": "Reduced births, at least 3q Vs allowed. Count the charged plans. The positive diagonal prefix means use complete periods and a separate depth cutoff.",
     "status": "proved",
     "sources": [
       "ARC.S01.01",
@@ -4709,7 +4709,7 @@
     "certificates": [
       "Certificates/ch09_mountain.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM001",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM001 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4738,13 +4738,13 @@
     "certificates": [
       "Certificates/ch09_costs.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM002",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM002 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH09.THM002",
     "title": "Generalized Fibonacci–Muhammad growth and its inverse",
-    "hypotheses": "Same inventory. Compare cumulative counts with a common terminal reserve.",
+    "hypotheses": "Same inventory. Compare cumulative counts with a common terminal reserve. The gcd of all charges and periods gives the number of normalized limiting values.",
     "status": "proved",
     "sources": [
       "ARC.S03.16",
@@ -4755,16 +4755,19 @@
       "CH09.LEM002"
     ],
     "figures": [
-      "Figures/Original/CH09-03.svg"
+      "Figures/Original/CH09-03.svg",
+      "Figures/Original/CH09-03a.svg"
     ],
     "lean": [
-      "Lean/Checked/WaitingCosts.lean"
+      "Lean/Checked/WaitingCosts.lean",
+      "Lean/Checked/ChargeWindows.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch09_costs.py"
+      "Certificates/ch09_costs.py",
+      "Tools/ch09_windows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM002",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM002 · Session 049 · 15 December 2026 · Book III proof review. A common positive coefficient bounds the geometric error in each compressed window. Figure 9.3a tests two normalized subsequences.",
     "supersedes": null
   },
   {
@@ -4794,13 +4797,13 @@
     "certificates": [
       "Certificates/ch09_costs.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.COR001",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.COR001 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH09.LEM003",
     "title": "Ordering the legal waits",
-    "hypotheses": "Full legality after the boundary. Earlier rank decisions made afresh.",
+    "hypotheses": "Full legality after the boundary. Earlier rank decisions made afresh. The height bound charges six additional bits per optional packet.",
     "status": "proved",
     "sources": [
       "PFM.L03",
@@ -4822,7 +4825,7 @@
     "certificates": [
       "Certificates/ch09_rank.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM003",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM003 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4851,7 +4854,7 @@
     "certificates": [
       "Certificates/ch09_rank.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM003",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM003 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4879,7 +4882,7 @@
     "certificates": [
       "Certificates/ch09_rank.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.PROP001",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.PROP001 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4907,7 +4910,7 @@
     "certificates": [
       "Certificates/ch09_rank.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM004",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM004 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -4936,13 +4939,13 @@
     "certificates": [
       "Certificates/ch09_cuts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.PROP002",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.PROP002 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH09.THM005",
     "title": "The cost of independent observations",
-    "hypotheses": "Selected cut parents, consecutive phase readings, equal weights. Optional joint target at the end.",
+    "hypotheses": "Selected cut parents, consecutive phase readings, equal weights. Optional joint target at the end. The sharp joint cap counts every V in a single wait followed by a stopping suffix, uniformly over fresh starts.",
     "status": "proved",
     "sources": [
       "GEN.P19",
@@ -4958,26 +4961,30 @@
       "CH09.THM004",
       "CH07.THM003",
       "CH07.LEM003",
-      "CH07.COR001"
+      "CH07.COR001",
+      "CH07.COR002",
+      "CH07.LEM002"
     ],
     "figures": [
       "Figures/Original/CH09-13.svg"
     ],
     "lean": [
-      "Lean/Checked/VerticalCuts.lean"
+      "Lean/Checked/VerticalCuts.lean",
+      "Lean/Checked/ChargeWindows.lean"
     ],
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch09_rank.py",
-      "Certificates/ch09_cuts.py"
+      "Certificates/ch09_cuts.py",
+      "Certificates/book3_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM005",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM005 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH09.LEM004",
     "title": "The least wait is a recoverable digit",
-    "hypotheses": "Full input row, one prime denominator, specified common block length.",
+    "hypotheses": "Full input row, one prime denominator, specified common block length. The general count is labelled. Counting distinct endpoints requires distinct extensions and unique ancestry.",
     "status": "proved",
     "sources": [
       "DIA.L16",
@@ -4998,9 +5005,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch09_lift.py"
+      "Certificates/ch09_lift.py",
+      "Certificates/book3_precision.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM004",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM004 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -5029,9 +5037,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch09_lift.py"
+      "Certificates/ch09_lift.py",
+      "Certificates/book3_precision.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM006",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM006 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -5046,7 +5055,8 @@
     "uses": [
       "CH09.THM006",
       "CH09.LEM004",
-      "CH07.LEM002"
+      "CH07.LEM002",
+      "CH03.PROP002"
     ],
     "figures": [
       "Figures/Original/CH09-08.svg"
@@ -5058,7 +5068,7 @@
     "certificates": [
       "Certificates/ch09_lift.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.PROP003",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.PROP003 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -5071,7 +5081,8 @@
       "PFM.L13"
     ],
     "uses": [
-      "CH07.COR001"
+      "CH07.COR001",
+      "CH03.THM002"
     ],
     "figures": [
       "Figures/Original/CH09-09.svg"
@@ -5081,9 +5092,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch09_extremum.py"
+      "Certificates/ch09_extremum.py",
+      "Certificates/book3_precision.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM005",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM005 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -5110,9 +5122,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch09_extremum.py"
+      "Certificates/ch09_extremum.py",
+      "Certificates/book3_precision.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM007",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM007 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -5132,7 +5145,8 @@
       "CH07.COR001",
       "CH09.LEM005",
       "CH09.THM007",
-      "CH02.LEM005"
+      "CH02.LEM005",
+      "CH03.PROP002"
     ],
     "figures": [
       "Figures/Original/CH09-10.svg"
@@ -5144,7 +5158,7 @@
     "certificates": [
       "Certificates/ch09_extremum.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.PROP004",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.PROP004 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -5172,7 +5186,7 @@
     "certificates": [
       "Certificates/ch09_potential.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM006",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM006 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -5201,7 +5215,7 @@
     "certificates": [
       "Certificates/ch09_potential.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM008",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM008 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -5229,13 +5243,13 @@
     "certificates": [
       "Certificates/ch09_radius.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM007",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.LEM007 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH09.THM009",
     "title": "A uniform height radius of order $K\\log^2 K$ at fixed accuracy",
-    "hypotheses": "All orders through a finite depth, unweighted counts at or above the specified relative height.",
+    "hypotheses": "All ordered patterns through finite depth, unweighted counts under a final relative height ceiling satisfying (41). Include terminal V tails. A root on a cycle requires address counts unless the root loop has been removed.",
     "status": "proved",
     "sources": [
       "ISO.R25",
@@ -5257,13 +5271,13 @@
     "certificates": [
       "Certificates/ch09_radius.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM009",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM009 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH09.THM010",
     "title": "A variational formula for the universal rate",
-    "hypotheses": "Minimize cut cardinality over all positive integer half-coordinates above 1.",
+    "hypotheses": "Minimize cut cardinality over all positive integer half-coordinates above 1. The improved certificate uses the operators of (38), 30 integer updates and the 19-option block test. The sharp table factor is strictly below the unrestricted rate.",
     "status": "proved",
     "sources": [
       "PFM.L04",
@@ -5291,7 +5305,7 @@
       "Certificates/ch09_cuts.py",
       "Certificates/ch09_potential.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM010",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM010 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -5324,7 +5338,7 @@
       "Certificates/ch09_cuts.py",
       "Certificates/ch09_rank.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.COR002",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.COR002 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -5344,7 +5358,9 @@
       "CH09.THM005",
       "CH09.THM008",
       "CH09.PROP002",
-      "CH08.LEM002"
+      "CH08.LEM002",
+      "CH09.THM010",
+      "CH09.LEM006"
     ],
     "figures": [
       "Figures/Original/CH09-13.svg"
@@ -5358,13 +5374,13 @@
       "Certificates/ch09_rank.py",
       "Certificates/ch09_potential.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.PROP005",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.PROP005 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH09.THM011",
     "title": "Sharp universal budgets for eight horizontal moves",
-    "hypotheses": "Full integrality, nonempty births, eight X slots. Each budget is exact or capped as stated.",
+    "hypotheses": "All integer half-coordinates above one. Positive X depth with a final X. Eight X slots and the stated exact or capped V budget, unrestricted C count, observed modulo 3, 9 or 27.",
     "status": "proved",
     "sources": [
       "PFM.L03",
@@ -5390,13 +5406,13 @@
     "certificates": [
       "Certificates/ch09_access.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM011",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM011 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH09.COR003",
     "title": "Exponential supply on the 27-phase wheel",
-    "hypotheses": "Root 1 after mandatory V. Output modulus 27. Either a single capped observation or repeated exact blocks.",
+    "hypotheses": "Reduced root 1 after the mandatory V. A cap on one observation modulo 27, or repeated exact blocks and uniform counting on one suffix per phase from each selected parent.",
     "status": "proved",
     "sources": [
       "PFM.L03",
@@ -5410,20 +5426,22 @@
       "CH09.PROP002",
       "CH09.THM005",
       "CH07.COR001",
-      "CH09.THM007"
+      "CH09.THM007",
+      "CH09.THM010"
     ],
     "figures": [
       "Figures/Original/CH09-14.svg"
     ],
     "lean": [
-      "Lean/Checked/PhaseAccess.lean"
+      "Lean/Checked/PhaseAccess.lean",
+      "Lean/Checked/ChargeWindows.lean"
     ],
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch09_access.py",
       "Certificates/ch09_potential.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.COR003",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.COR003 · Session 049 · 15 December 2026 · Book III proof review. The improved potential yields 746,704,214 distinct births per phase modulo 27 at a ceiling of 29 Vs. ChargeWindows checks the rounding.",
     "supersedes": null
   },
   {
@@ -9377,7 +9395,7 @@
     "certificates": [
       "Certificates/ch09_geometry.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014.1 · 13 December 2026 · CH09.THM012",
+    "review": "PROOF_AUDIT.md · Session 014.1 · 13 December 2026 · CH09.THM012 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -9401,7 +9419,7 @@
     "certificates": [
       "Certificates/ch09_geometry.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014.1 · 13 December 2026 · CH09.PROP006",
+    "review": "PROOF_AUDIT.md · Session 014.1 · 13 December 2026 · CH09.PROP006 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -10313,7 +10331,7 @@
     "certificates": [
       "Certificates/ch09_conics.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015.1 · 13 December 2026 · CH09.THM013",
+    "review": "PROOF_AUDIT.md · Session 015.1 · 13 December 2026 · CH09.THM013 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -10340,7 +10358,7 @@
     "certificates": [
       "Certificates/ch09_conics.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015.1 · 13 December 2026 · CH09.COR004",
+    "review": "PROOF_AUDIT.md · Session 015.1 · 13 December 2026 · CH09.COR004 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -10878,7 +10896,8 @@
     "uses": [
       "CH15.LEM005",
       "CH08.PROP003",
-      "CH03.THM002"
+      "CH03.THM002",
+      "CH09.LEM007"
     ],
     "figures": [
       "Figures/Original/CH15-09.svg"
@@ -10890,7 +10909,7 @@
     "certificates": [
       "Certificates/ch15_binary.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM005",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.THM005 · Session 049 · 15 December 2026 · Direct input CH09.LEM007 for the simplex bounds in the rail comparison.",
     "supersedes": null
   },
   {
@@ -12260,7 +12279,7 @@
     "certificates": [
       "Certificates/ch09_orthogonal.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017.4 · 13 December 2026 · CH09.PROP007",
+    "review": "PROOF_AUDIT.md · Session 017.4 · 13 December 2026 · CH09.PROP007 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -12286,7 +12305,7 @@
     "certificates": [
       "Certificates/ch09_orthogonal.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017.4 · 13 December 2026 · CH09.THM014",
+    "review": "PROOF_AUDIT.md · Session 017.4 · 13 December 2026 · CH09.THM014 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -12314,7 +12333,7 @@
     "certificates": [
       "Certificates/ch09_orthogonal.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017.4 · 13 December 2026 · CH09.COR005",
+    "review": "PROOF_AUDIT.md · Session 017.4 · 13 December 2026 · CH09.COR005 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -18053,7 +18072,7 @@
   {
     "id": "CH09.THM015",
     "title": "Two births per phase from every point of a Muhammad row",
-    "hypotheses": "Reduced root 1, V ceiling v ≥ 3q with q = 3^r, fixed q in (77). All X depths in (75) and (77), explicit ceiling in (76).",
+    "hypotheses": "Reduced root 1. V ceiling v ≥ 3q with q = 3^r, fixed q in (77). All X depths in (75) and (77), explicit ceiling in (76). The additional capped and exact small-wheel bounds use q = 3, 9 or 27 and a separate fresh V from each parent.",
     "status": "proved",
     "sources": [
       "PFM.L02",
@@ -18069,7 +18088,11 @@
       "CH09.THM008",
       "CH09.THM012",
       "CH09.PROP006",
-      "CH09.PROP007"
+      "CH09.PROP007",
+      "CH09.PROP002",
+      "CH09.THM011",
+      "CH09.THM010",
+      "CH09.COR002"
     ],
     "figures": [
       "Figures/Original/CH09-22.svg"
@@ -18080,9 +18103,10 @@
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch09_rowphases.py",
-      "Certificates/ch09_census19.c"
+      "Certificates/ch09_census19.c",
+      "Certificates/ch09_access.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023.1 · 13 December 2026 · CH09.THM015",
+    "review": "PROOF_AUDIT.md · Session 023.1 · 13 December 2026 · CH09.THM015 · Session 049 · 15 December 2026 · Book III proof review. The first two prices in (49) give uniform lower bounds on births by and at the final V count via the next V cut. At v = 19 and q = 3 they give 3,480,207 and 869,805 per phase respectively.",
     "supersedes": null
   },
   {
@@ -19276,13 +19300,13 @@
     "certificates": [
       "Certificates/ch09_fold.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024.2 · 13 December 2026 · CH09.THM016",
+    "review": "PROOF_AUDIT.md · Session 024.2 · 13 December 2026 · CH09.THM016 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH09.THM017",
     "title": "The cost of reaching a matching pair",
-    "hypotheses": "Odd input above 1. Two launch sites with C contributing the longer piece. Charge the full wait and each path separately.",
+    "hypotheses": "Odd input above 1. Two launch sites with C contributing the longer piece. Charge the full wait and each path separately. The sharpened lower bound already holds over odd C starts above 1.",
     "status": "proved",
     "sources": [
       "DIA.L03",
@@ -19303,9 +19327,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch09_fold.py"
+      "Certificates/ch09_fold.py",
+      "Certificates/book3_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024.2 · 13 December 2026 · CH09.THM017",
+    "review": "PROOF_AUDIT.md · Session 024.2 · 13 December 2026 · CH09.THM017 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -19343,7 +19368,7 @@
     "certificates": [
       "Certificates/ch09_fold.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024.2 · 13 December 2026 · CH09.COR006",
+    "review": "PROOF_AUDIT.md · Session 024.2 · 13 December 2026 · CH09.COR006 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -20375,9 +20400,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch09_roll.py"
+      "Certificates/ch09_roll.py",
+      "Certificates/book3_precision.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.1 · 13 December 2026 · CH09.THM018",
+    "review": "PROOF_AUDIT.md · Session 025.1 · 13 December 2026 · CH09.THM018 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -20409,7 +20435,7 @@
       "Certificates/ch09_roll.py",
       "Certificates/ch09_signed.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.1 · 13 December 2026 · CH09.PROP008",
+    "review": "PROOF_AUDIT.md · Session 025.1 · 13 December 2026 · CH09.PROP008 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -20442,13 +20468,13 @@
     "certificates": [
       "Certificates/ch09_signed.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.1 · 13 December 2026 · CH09.THM019",
+    "review": "PROOF_AUDIT.md · Session 025.1 · 13 December 2026 · CH09.THM019 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH09.THM020",
     "title": "Complete phase coverage at one subpower V budget",
-    "hypotheses": "Powers of three. Every positive odd input. Exact V count and terminal X. The construction selects the fixed horizontal pattern for each final letter. Constants and depth depend on the chosen exponent.",
+    "hypotheses": "Powers of three. Every positive odd input. Exact V count and terminal X. The construction selects the fixed horizontal pattern for each final letter. Constants and depth depend on the chosen exponent. The stronger necessary count assumes one prescribed pattern for one final direction across every input.",
     "status": "proved",
     "sources": [
       "DIA.L03",
@@ -20467,7 +20493,9 @@
       "CH07.COR001",
       "CH09.THM010",
       "CH09.COR002",
-      "CH09.THM015"
+      "CH09.THM015",
+      "CH08.LEM002",
+      "CH09.PROP002"
     ],
     "figures": [
       "Figures/Original/CH09-30.svg"
@@ -20479,7 +20507,7 @@
     "certificates": [
       "Certificates/ch09_moments.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.1 · 13 December 2026 · CH09.THM020",
+    "review": "PROOF_AUDIT.md · Session 025.1 · 13 December 2026 · CH09.THM020 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -20793,7 +20821,7 @@
     "certificates": [
       "Certificates/ch09_flight.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.THM021",
+    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.THM021 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -20827,7 +20855,7 @@
     "certificates": [
       "Certificates/ch09_flight.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.THM022",
+    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.THM022 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -20864,7 +20892,7 @@
       "Certificates/ch09_flight.py",
       "Certificates/ch09_runway.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.THM023",
+    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.THM023 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
@@ -20896,13 +20924,13 @@
       "Certificates/ch09_moments.py",
       "Certificates/ch09_runway.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.COR007",
+    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.COR007 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {
     "id": "CH09.THM024",
     "title": "Short flights form an exponentially small share",
-    "hypotheses": "Uniform counting of reduced endpoints from 1. For fractions use finite populations, polynomial phase modulus and sufficiently large v.",
+    "hypotheses": "Uniform counting of reduced endpoints from 1. For fractions use finite populations, polynomial phase modulus and sufficiently large v. The improved short ratio uses the certified table slack and the uniform minimum over starts. For infinite rows compare with a finite selected family.",
     "status": "proved",
     "sources": [
       "ARC.S11.02",
@@ -20916,7 +20944,9 @@
       "CH03.THM002",
       "CH09.THM008",
       "CH09.THM015",
-      "CH09.THM020"
+      "CH09.THM020",
+      "CH09.PROP002",
+      "CH09.THM010"
     ],
     "figures": [
       "Figures/Original/CH09-35.svg"
@@ -20930,7 +20960,7 @@
       "Certificates/ch09_potential.py",
       "Certificates/ch09_moments.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.THM024",
+    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.THM024 · Session 049 · 15 December 2026 · Book III proof review",
     "supersedes": null
   },
   {

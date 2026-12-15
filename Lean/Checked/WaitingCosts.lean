@@ -205,4 +205,6 @@ theorem addresses {r y : Nat} {v w : List Letter}
 #print axioms initial_bracket
 #print axioms mixed_bounds
 #print axioms addresses
+#print axioms bracket
+#print axioms parent_unique
 end Primorial.WaitingCosts

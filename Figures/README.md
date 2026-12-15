@@ -177,6 +177,7 @@ The [row generator](../Tools/ch05_rows.py) covers Figures 5.1–5.6, the [Fourie
 | [9.1](Original/CH09-01.svg) | [Mountain](../Tools/ch09_mountain.py) | Eight lists each supply all three final phases. |
 | [9.2](Original/CH09-02.svg) | [Mountain](../Tools/ch09_mountain.py) | The original six depth contributions add to 222 at excess budget ten. |
 | [9.3](Original/CH09-03.svg) | [Waiting costs](../Tools/ch09_costs.py) | A common period of fifteen produces a recurrence with nine lags counted with multiplicity. |
+| [9.3a](Original/CH09-03a.svg) | [Charge windows](../Tools/ch09_windows.py) | The same count at two adjacent budgets gives different limits after normalization. |
 | [9.4](Original/CH09-04.svg) | [Waiting costs](../Tools/ch09_costs.py) | Two final directions yield 48,011 births per phase modulo 15. |
 | [9.5](Original/CH09-05.svg) | [Ranked waits](../Tools/ch09_rank.py) | Saving one tick on the earlier legal move changes the growth rate. |
 | [9.6](Original/CH09-06.svg) | [Ranked waits](../Tools/ch09_rank.py) | The distance between the two launches controls the worst wait. |

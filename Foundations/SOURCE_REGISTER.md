@@ -8,6 +8,8 @@ The counts below preserve the provisional comparisons of session 045. [Session 0
 
 [Session 048](../Sessions/048.md) adds the [Book III findings for Chapters 7–8](Review/Book_III_7_8.tsv) and [62 proof reviews](../PROOF_AUDIT.md#session-048--15-december-2026--book-iii-proof-pass-for-chapters-7-and-8). Prompt 19 has 57 numbered sources, two headings and three supplements. The comparison table gives 41 checked, 11 translated and ten qualified entries. Supplemental IDs remain outside the numbered ledger.
 
+[Session 049](../Sessions/049.md) completes the Book III pass with the [Chapter 9 findings](Review/Book_III_9.tsv) and [46 proof reviews](../PROOF_AUDIT.md#session-049--15-december-2026--book-iii-proof-pass-for-chapter-9). The 13 numbered passages, one discussion heading and two supplements give nine checked, four translated, one qualified and two historical entries. PFM.U03 records the population for the means and PFM.U04 records the recursion limits.
+
 ## What the entries mean
 
 Each source argument has a location and a specific test. For a chapter pass, start with the rows for its prompt in the proof checks. Read the corresponding source range and the chapter proof together. Apply the test under the stated domain. Record the result in the proof audit, including any correction, its downstream uses and any work still required before the book can be signed off. A reference records where a source was used. The destination column identifies where to examine the argument, even when no citation exists there.

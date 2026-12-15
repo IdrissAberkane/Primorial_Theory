@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt9-3a-title pt9-3a-desc">
+<title id="pt9-3a-title">One count, two limiting values</title>
+<desc id="pt9-3a-desc">The even budgets converge to 1.1708 and the odd budgets to 0.9204. Every even budget and the following odd budget have identical unscaled counts.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 09      ·      FIG. 9.3a</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">One count, two limiting values</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">One block costs 2, 6, 10, … vertical steps. Each dot gives the count divided by its exponential trend.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="42" y="163" font-size="14" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1">NORMALIZED COUNT</text>
+<circle cx="610" cy="158" r="5" fill="#006E66"/>
+<text x="623" y="164" font-size="16" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">Even budget</text>
+<circle cx="792" cy="158" r="5" fill="#A74024"/>
+<text x="805" y="164" font-size="16" fill="#A74024" font-weight="600" text-anchor="start" letter-spacing="0">Odd budget</text>
+<line x1="95" y1="423.0" x2="810" y2="423.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="80" y="429.0" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.8</text>
+<line x1="95" y1="369.0" x2="810" y2="369.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="80" y="375.0" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">0.9</text>
+<line x1="95" y1="315.0" x2="810" y2="315.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="80" y="321.0" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1.0</text>
+<line x1="95" y1="261.0" x2="810" y2="261.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="80" y="267.0" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1.1</text>
+<line x1="95" y1="207.0" x2="810" y2="207.0" stroke="#CCD9DB" stroke-width="1"/>
+<text x="80" y="213.0" font-size="16" fill="#516779" font-weight="500" text-anchor="end" letter-spacing="0">1.2</text>
+<line x1="93" y1="222.757" x2="815" y2="222.757" stroke="#006E66" stroke-width="1.3" stroke-dasharray="5 6"/>
+<text x="831" y="228.757" font-size="18" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">1.1708</text>
+<line x1="100" y1="315.0" x2="166" y2="187.523" stroke="#006E66" stroke-width="2"/>
+<line x1="166" y1="187.523" x2="232" y2="236.215" stroke="#006E66" stroke-width="2"/>
+<line x1="232" y1="236.215" x2="298" y2="217.616" stroke="#006E66" stroke-width="2"/>
+<line x1="298" y1="217.616" x2="364" y2="224.72" stroke="#006E66" stroke-width="2"/>
+<line x1="364" y1="224.72" x2="430" y2="222.007" stroke="#006E66" stroke-width="2"/>
+<line x1="430" y1="222.007" x2="496" y2="223.043" stroke="#006E66" stroke-width="2"/>
+<line x1="496" y1="223.043" x2="562" y2="222.648" stroke="#006E66" stroke-width="2"/>
+<line x1="562" y1="222.648" x2="628" y2="222.799" stroke="#006E66" stroke-width="2"/>
+<line x1="628" y1="222.799" x2="694" y2="222.741" stroke="#006E66" stroke-width="2"/>
+<line x1="694" y1="222.741" x2="760" y2="222.763" stroke="#006E66" stroke-width="2"/>
+<line x1="93" y1="357.961" x2="815" y2="357.961" stroke="#A74024" stroke-width="1.3" stroke-dasharray="5 6"/>
+<text x="831" y="363.961" font-size="18" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">0.9204</text>
+<line x1="133" y1="430.478" x2="199" y2="330.262" stroke="#A74024" stroke-width="2"/>
+<line x1="199" y1="330.262" x2="265" y2="368.541" stroke="#A74024" stroke-width="2"/>
+<line x1="265" y1="368.541" x2="331" y2="353.92" stroke="#A74024" stroke-width="2"/>
+<line x1="331" y1="353.92" x2="397" y2="359.505" stroke="#A74024" stroke-width="2"/>
+<line x1="397" y1="359.505" x2="463" y2="357.372" stroke="#A74024" stroke-width="2"/>
+<line x1="463" y1="357.372" x2="529" y2="358.186" stroke="#A74024" stroke-width="2"/>
+<line x1="529" y1="358.186" x2="595" y2="357.875" stroke="#A74024" stroke-width="2"/>
+<line x1="595" y1="357.875" x2="661" y2="357.994" stroke="#A74024" stroke-width="2"/>
+<line x1="661" y1="357.994" x2="727" y2="357.949" stroke="#A74024" stroke-width="2"/>
+<line x1="727" y1="357.949" x2="793" y2="357.966" stroke="#A74024" stroke-width="2"/>
+<circle cx="100" cy="315.0" r="5" fill="#006E66"/>
+<text x="100" y="471" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<circle cx="133" cy="430.478" r="5" fill="#A74024"/>
+<circle cx="166" cy="187.523" r="5" fill="#006E66"/>
+<text x="166" y="471" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">2</text>
+<circle cx="199" cy="330.262" r="5" fill="#A74024"/>
+<circle cx="232" cy="236.215" r="5" fill="#006E66"/>
+<text x="232" y="471" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">4</text>
+<circle cx="265" cy="368.541" r="5" fill="#A74024"/>
+<circle cx="298" cy="217.616" r="5" fill="#006E66"/>
+<text x="298" y="471" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">6</text>
+<circle cx="331" cy="353.92" r="5" fill="#A74024"/>
+<circle cx="364" cy="224.72" r="5" fill="#006E66"/>
+<text x="364" y="471" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">8</text>
+<circle cx="397" cy="359.505" r="5" fill="#A74024"/>
+<circle cx="430" cy="222.007" r="5" fill="#006E66"/>
+<text x="430" y="471" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<circle cx="463" cy="357.372" r="5" fill="#A74024"/>
+<circle cx="496" cy="223.043" r="5" fill="#006E66"/>
+<text x="496" y="471" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">12</text>
+<circle cx="529" cy="358.186" r="5" fill="#A74024"/>
+<circle cx="562" cy="222.648" r="5" fill="#006E66"/>
+<text x="562" y="471" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">14</text>
+<circle cx="595" cy="357.875" r="5" fill="#A74024"/>
+<circle cx="628" cy="222.799" r="5" fill="#006E66"/>
+<text x="628" y="471" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">16</text>
+<circle cx="661" cy="357.994" r="5" fill="#A74024"/>
+<circle cx="694" cy="222.741" r="5" fill="#006E66"/>
+<text x="694" y="471" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">18</text>
+<circle cx="727" cy="357.949" r="5" fill="#A74024"/>
+<circle cx="760" cy="222.763" r="5" fill="#006E66"/>
+<text x="760" y="471" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">20</text>
+<circle cx="793" cy="357.966" r="5" fill="#A74024"/>
+<text x="831" y="471" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Budget</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">At budgets 6 and 7 both counts are 5. The extra step changes only the denominator.</text>
+</g>
+</svg>

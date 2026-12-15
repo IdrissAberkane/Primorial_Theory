@@ -236,4 +236,5 @@ theorem fibonacci (n : Nat) :
 #print axioms inventory
 #print axioms fibonacci
 
+#print axioms first_range
 end Primorial.Mountain
