@@ -1,12 +1,16 @@
 # Primorial Theory · Where the manuscript stands
 
-**15 December 2026 · [Planned continuation](ROADMAP.md#planned-continuation) · [Closing inventory of Book VIII](Chapters/CH24.md#inventory)**
+**16 December 2026 · [Planned continuation](ROADMAP.md#planned-continuation) · [Closing inventory of Book VIII](Chapters/CH24.md#inventory)**
 
 **The original 24 chapters have manuscript text.** [The master theorem of arithmetic Haarness](Chapters/CH23.md) and [Applications, exact limits and research frontier](Chapters/CH24.md) complete Book VIII. [Session 025](Sessions/025.md) records the close of the original sequence on 13 December 2026.
 
 [Master roadmap](ROADMAP.md) · [Current state](STATE.md) · [Theorem ledger](THEOREM_LEDGER.md) · [Proof audit](PROOF_AUDIT.md)
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
+
+## Book VI · Chapter 16
+
+[Session 054](Sessions/054.md) completes prompt 25. The [32 reviews](PROOF_AUDIT.md#session-054--16-december-2026--book-vi-proof-pass-for-chapter-16) and [ISO.R39 comparison](Foundations/Review/Book_VI_16.tsv) cover counting laws, Haar transport, conditioning and degenerate cases. The [reader](Tools/book6_reader.py) builds the opening chapter of Book VI. Prompt 26 continues with the multiscale boundary tensor.
 
 ## Book V · Chapter 15 and combined reading copy
 

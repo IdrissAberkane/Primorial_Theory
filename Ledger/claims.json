@@ -11511,7 +11511,7 @@
   {
     "id": "CH16.LEM001",
     "title": "The cost of forgetting addresses",
-    "hypotheses": "Nonempty finite address list. Equal votes for the sharp bound.",
+    "hypotheses": "Finite nonempty list of integer outputs, Q ≥ 1 and one vote per labelled address. For the projected maximum hold the represented integers and the total fixed. Weighted laws require positive total mass.",
     "status": "proved",
     "sources": [
       "GEN.P04",
@@ -11531,13 +11531,13 @@
     "certificates": [
       "Certificates/ch16_counts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM001",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM001 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.THM001",
     "title": "The complete occupancy table from bounded differences",
-    "hypotheses": "Integral affine box with positive integer lengths. Integer equality or equality at fixed modulus.",
+    "hypotheses": "Integral affine box with positive integer lengths, including the empty product. Equality in the integers or at a fixed positive modulus. Count labelled addresses even when steps vanish.",
     "status": "proved",
     "sources": [
       "ARC.S03.13",
@@ -11559,13 +11559,13 @@
     "certificates": [
       "Certificates/ch16_counts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM001",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM001 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.PROP001",
     "title": "A finite family of progressions as complete turns and residual arcs",
-    "hypotheses": "A finite pool of unit-vote progressions of arbitrary integer steps. Common resolution, unit steps for the sharp residual criterion.",
+    "hypotheses": "Nonempty finite pool of labelled progressions with integer steps, positive lengths and Q ≥ 1. Coprimality of every step with Q for the common residual formula. The TV minimum holds for all nonnegative integer histograms of positive total.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -11587,13 +11587,13 @@
     "certificates": [
       "Certificates/ch16_counts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP001",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP001 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.COR001",
     "title": "Counting a union once at the integer level",
-    "hypotheses": "Finite set union of progressions, including negative and zero steps.",
+    "hypotheses": "Finite union of integer progressions as sets, at fixed positive modulus. Treat empty and singleton members separately and reverse negative steps before clipping.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -11613,13 +11613,13 @@
     "certificates": [
       "Certificates/ch16_counts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR001",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR001 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.LEM002",
     "title": "The effective quotient and the surviving conductors",
-    "hypotheses": "Independent uniform integer digits. Constant coordinates removed before coset reduction.",
+    "hypotheses": "Independent uniform digits of positive lengths and Q ≥ 1. Delete length-one digits before generating the coset. Allow zero steps and the trivial quotient. Arbitrary weights need a separate Fourier test.",
     "status": "proved",
     "sources": [
       "GEN.P04",
@@ -11644,13 +11644,13 @@
     "certificates": [
       "Certificates/ch16_energy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM002",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM002 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.THM002",
     "title": "An exact product and a lower bound for each surviving frequency class",
-    "hypotheses": "Positive lengths and a nontrivial surviving order. Raw counts on the reduced cyclic quotient.",
+    "hypotheses": "Raw address counts on the reduced cyclic quotient. Product bound for surviving orders greater than one with independent uniform digits. The folded energy recursion and congruence hold for every integer histogram.",
     "status": "proved",
     "sources": [
       "ARC.S03.11",
@@ -11660,7 +11660,8 @@
     ],
     "uses": [
       "CH16.LEM002",
-      "CH01.LEM003"
+      "CH01.LEM003",
+      "CH01.LEM001"
     ],
     "figures": [
       "Figures/Original/CH16-03.svg"
@@ -11672,13 +11673,13 @@
     "certificates": [
       "Certificates/ch16_energy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM002",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM002 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.PROP002",
     "title": "How much energy can certify repeated coverage?",
-    "hypotheses": "Integer counts in at least two cells, with k no larger than their mean and fewer than all cells marked.",
+    "hypotheses": "Nonnegative integer counts in m ≥ 2 cells. Integers 1 ≤ k ≤ floor(M/m) and 1 ≤ h < m. For the total deficit test take 1 ≤ w ≤ k(m−1).",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -11700,13 +11701,13 @@
     "certificates": [
       "Certificates/ch16_energy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP002",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP002 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.COR002",
     "title": "A signed permutation gives one exceptional cell",
-    "hypotheses": "Steps are units and multiplication by the corresponding lengths gives a signed permutation.",
+    "hypotheses": "Uniform box on m > 1 cells with unit steps in the reduced coordinate and a signed permutation of their endpoints. The converse concerns nonnegative integer counts. The move bound assumes M = mq ± 1.",
     "status": "proved",
     "sources": [
       "ARC.S03.13",
@@ -11717,7 +11718,8 @@
     "uses": [
       "CH16.LEM002",
       "CH16.THM002",
-      "CH16.PROP001"
+      "CH16.PROP001",
+      "CH16.PROP002"
     ],
     "figures": [
       "Figures/Original/CH16-04.svg"
@@ -11729,13 +11731,13 @@
     "certificates": [
       "Certificates/ch16_energy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR002",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR002 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.LEM003",
     "title": "Removing a complete direction",
-    "hypotheses": "One digit of arbitrary positive length, with the other addresses counted individually.",
+    "hypotheses": "Integer steps on a positive cyclic modulus, equal votes and positive integral lengths. Other addresses retain their labels.",
     "status": "proved",
     "sources": [
       "GEN.P04",
@@ -11754,15 +11756,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch16_tiling.py"
+      "Certificates/ch16_tiling.py",
+      "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM003",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM003 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.THM003",
     "title": "The multidimensional arithmetic volume theorem",
-    "hypotheses": "Equal-vote affine box on its least coset. The lengths and directions are fixed.",
+    "hypotheses": "Equal-vote affine box on its least coset. Remove singleton directions, allowing a zero-dimensional box of one address.",
     "status": "proved",
     "sources": [
       "GEN.P03",
@@ -11786,13 +11789,13 @@
     "certificates": [
       "Certificates/ch16_tiling.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM003",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM003 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.PROP003",
     "title": "The least period is independent of every reduction choice",
-    "hypotheses": "Any sequence of strict reductions continued until none applies.",
+    "hypotheses": "Any sequence of strict reductions continued until none applies. Use the histogram on the effective clock, with the original translation retained.",
     "status": "proved",
     "sources": [
       "ARC.S03.12",
@@ -11812,15 +11815,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch16_tiling.py"
+      "Certificates/ch16_tiling.py",
+      "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP003",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP003 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.COR003",
     "title": "Minimum cost for exact balance with prescribed directions",
-    "hypotheses": "Lengths selectable from one to the prescribed caps. Nondecreasing separable costs vanishing at length one.",
+    "hypotheses": "Finite list of steps on a prescribed cyclic target. Positive integer lengths with optional caps and nondecreasing separable costs vanishing at one. For repeated balance require at least K positive integral votes per phase.",
     "status": "proved",
     "sources": [
       "GEN.P04",
@@ -11839,15 +11843,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch16_tiling.py"
+      "Certificates/ch16_tiling.py",
+      "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR003",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR003 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.LEM004",
     "title": "The holes left between consecutive starts",
-    "hypotheses": "Any finite multiset of starts, integer last step and positive integral modulus and length.",
+    "hypotheses": "Finite multiset of starts, integer last step, positive integral modulus and nonnegative integral length. Probabilities require positive total count.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -11868,13 +11873,13 @@
     "certificates": [
       "Certificates/ch16_gaps.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM004",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM004 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.THM004",
     "title": "All multiplicities from the ordered gaps",
-    "hypotheses": "Count parameter addresses including repetitions, integer target k at least one.",
+    "hypotheses": "Count labelled final addresses. The minimum target k is a positive integer and the ceiling b is a nonnegative integer. Conditional distance requires a populated class and positive length.",
     "status": "proved",
     "sources": [
       "GEN.P04",
@@ -11892,15 +11897,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch16_gaps.py"
+      "Certificates/ch16_gaps.py",
+      "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM004",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM004 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.PROP004",
     "title": "Which starts attain every optimal length?",
-    "hypotheses": "A single populated coset with arbitrary placement of a fixed positive number of starts.",
+    "hypotheses": "A single populated coset with arbitrary placement of a fixed positive number of labelled starts. The length is integral and positive for the probability law.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -11908,7 +11914,8 @@
     ],
     "uses": [
       "CH16.LEM004",
-      "CH16.THM004"
+      "CH16.THM004",
+      "CH16.PROP001"
     ],
     "figures": [
       "Figures/Original/CH16-08.svg"
@@ -11918,15 +11925,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch16_gaps.py"
+      "Certificates/ch16_gaps.py",
+      "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP004",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP004 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.COR004",
     "title": "The unique obstruction one phase short of guaranteed coverage",
-    "hypotheses": "All active directions units, Q at least two. The inverse assertion requires the linear bound strictly below Q.",
+    "hypotheses": "All active directions units, Q at least two. The inverse assertion requires the linear bound strictly below Q. Splitting digits preserves only support.",
     "status": "proved",
     "sources": [
       "GEN.P04",
@@ -11934,7 +11942,8 @@
       "ISO.R38"
     ],
     "uses": [
-      "CH16.LEM004"
+      "CH16.LEM004",
+      "CH16.PROP004"
     ],
     "figures": [
       "Figures/Original/CH16-08.svg"
@@ -11944,15 +11953,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch16_gaps.py"
+      "Certificates/ch16_gaps.py",
+      "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR004",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR004 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.LEM005",
     "title": "A product before conditioning and a sum after it",
-    "hypotheses": "Integer affine label and scalar output modulo Q on a finite parameter box with equal address weights.",
+    "hypotheses": "Equal votes on an integer parameter box, nonnegative dimensions d and s, positive Q and lengths. A zero length is allowed only for the unnormalized identity. Condition only on rows of positive mass.",
     "status": "proved",
     "sources": [
       "GEN.P04",
@@ -11974,13 +11984,13 @@
     "certificates": [
       "Certificates/ch16_slices.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM005",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM005 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.THM005",
     "title": "The step of a constrained projection",
-    "hypotheses": "Integral restrictions modulo Q, arbitrary integer solutions for support, complete periods for equal counts.",
+    "hypotheses": "Unrestricted integer solutions for the label and output coset modulo Q. Equal address weights with each length a multiple of Q for the Haar counts. Arbitrary positive lengths for the conditional Fourier criterion. Zero dimensions and Q = 1 are included. Haar probabilities on compact Hausdorff groups use continuous surjective homomorphisms and positive-mass cosets. Compare positive row masses. For (36a) assume full reference support on finite addresses, a uniform reference row, a fixed observed row mass, an allowed set and freely chosen nonnegative real weights.",
     "status": "proved",
     "sources": [
       "GEN.P04",
@@ -11993,22 +12003,25 @@
       "CH01.LEM001"
     ],
     "figures": [
-      "Figures/Original/CH16-09.svg"
+      "Figures/Original/CH16-09.svg",
+      "Figures/Original/CH16-09a.svg"
     ],
     "lean": [
-      "Lean/Checked/AffineFibres.lean"
+      "Lean/Checked/AffineFibres.lean",
+      "Lean/Checked/SliceVariation.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch16_slices.py"
+      "Certificates/ch16_slices.py",
+      "Certificates/ch16_conditioning.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM005",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM005 · Session 054 · 16 December 2026 · Book VI proof review · Verified both discrepancy signs and proved the exact interval under allowed support and a global TV budget.",
     "supersedes": null
   },
   {
     "id": "CH16.PROP005",
     "title": "Energy charged only to accessible cells",
-    "hypotheses": "Arbitrary positive side lengths, counting addresses inside the unrestricted output coset for each row.",
+    "hypotheses": "Arbitrary positive side lengths, counting addresses inside each unrestricted attainable coset. Empty rows contribute zero energy. The integer TV optimum assumes a positive row mass, at least two cells and an upper bound on the square sum.",
     "status": "proved",
     "sources": [
       "GEN.P05",
@@ -12018,7 +12031,8 @@
     "uses": [
       "CH16.LEM005",
       "CH16.THM005",
-      "CH01.LEM003"
+      "CH01.LEM003",
+      "CH16.PROP002"
     ],
     "figures": [
       "Figures/Original/CH16-10.svg"
@@ -12030,13 +12044,13 @@
     "certificates": [
       "Certificates/ch16_slices.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP005",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP005 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.COR005",
     "title": "A sharp integer threshold for covering every slice",
-    "hypotheses": "Integer counts with at least m visits in every attainable label and m at least two.",
+    "hypotheses": "Every unrestricted attainable label has mass at least the common coset size m ≥ 2. Optimal costs for one or several missing cells range over all nonnegative integer tables with the prescribed row masses.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -12058,13 +12072,13 @@
     "certificates": [
       "Certificates/ch16_slices.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR005",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR005 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.LEM006",
     "title": "An exact histogram on each gcd stratum",
-    "hypotheses": "Every divisor of D receives one vote after multiplication by B. Positive Q, reduction by gcd(B,Q), all gcd layers including zero.",
+    "hypotheses": "Positive B dividing positive C and Q ≥ 1. Count every positive divisor of D = C/B once after multiplication by B. Reduce by gcd(B,Q), retaining every gcd stratum, including empty strata and the zero cell.",
     "status": "proved",
     "sources": [
       "ARC.S03.03",
@@ -12087,13 +12101,13 @@
     "certificates": [
       "Certificates/ch16_divisors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM006",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM006 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.THM006",
     "title": "The least multiplicity is already visible on the units",
-    "hypotheses": "Complete divisor interval at arbitrary positive modulus. Count every cell after the base reduction.",
+    "hypotheses": "Complete equally weighted divisor interval at arbitrary positive modulus. Count every cell after base reduction. Coverage in the original modulus also requires a coprime base.",
     "status": "proved",
     "sources": [
       "ARC.S05.01",
@@ -12114,13 +12128,13 @@
     "certificates": [
       "Certificates/ch16_divisors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM006",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM006 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.PROP006",
     "title": "A size bound for divisor covers and its equality test",
-    "hypotheses": "At least k visits at every reduced cell with positive integer k. External exponents are independent full lists starting at zero.",
+    "hypotheses": "At least k visits at every reduced cell with positive integer k. External exponents are independent full lists starting at zero. The binary equality test assumes square-free D.",
     "status": "proved",
     "sources": [
       "ARC.S03.03",
@@ -12142,13 +12156,13 @@
     "certificates": [
       "Certificates/ch16_divisors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP006",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP006 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.COR006",
     "title": "A sharp discrepancy floor that tends to one on primorials",
-    "hypotheses": "All equal-weight divisor intervals covering the modulus with coprime base. The limit concerns square-free moduli with increasing prime count.",
+    "hypotheses": "Equal votes on complete divisor intervals covering the modulus R with coprime base. Exact nontrivial Haar classification for R ≥ 2. The overlap bounds hold for every R ≥ 1, with 0 < ε < 1 and a constant independent of R.",
     "status": "proved",
     "sources": [
       "ARC.S03.03",
@@ -12172,13 +12186,13 @@
     "certificates": [
       "Certificates/ch16_divisors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR006",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR006 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.LEM007",
     "title": "The least input precision for a legal output",
-    "hypotheses": "Finite input multiset with extra domain restrictions applied, coprime carrier word and integral output modulus q positive.",
+    "hypotheses": "Finite retained input multiset after additional restrictions. A coprime carrier word and a positive output modulus. For pooling, common strip, slope and parents with labelled words. Normalize only positive mass.",
     "status": "proved",
     "sources": [
       "ARC.S05.02",
@@ -12203,15 +12217,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch16_baker.py"
+      "Certificates/ch16_baker.py",
+      "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM007",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM007 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.THM007",
     "title": "Exact selection under lower and upper phase quotas",
-    "hypotheses": "Integral capacities, consecutive cyclic packets of common positive width, independent parent selection and integer quotas.",
+    "hypotheses": "Finite nonnegative integral start capacities, independent selection of whole cyclic packets of common positive width, common step, integral quotas and nonnegative integral total. Apply the cycle test per orbit for a nonunit step.",
     "status": "proved",
     "sources": [
       "PFM.L18",
@@ -12229,15 +12244,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch16_baker.py"
+      "Certificates/ch16_baker.py",
+      "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM007",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM007 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.PROP007",
     "title": "One order optimal at every divisor and every prefix",
-    "hypotheses": "One packet available at each start. The minimum uses lower quotas uniform over cells at each divisor.",
+    "hypotheses": "Uniform supply of one parent per start or c identical choices per start with fresh labels. Consecutive packets of common positive width. At each divisor the integer quota bounds are constant across cells.",
     "status": "proved",
     "sources": [
       "GEN.P29",
@@ -12254,15 +12270,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch16_baker.py"
+      "Certificates/ch16_baker.py",
+      "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP007",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP007 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.COR007",
     "title": "Two incomplete legal images at one expenditure",
-    "hypotheses": "Reduced ACV root 1, q a positive power of three above one, two fixed suffixes and the selected parents of (55).",
+    "hypotheses": "Reduced ACV root 1, q a power of three above one, fixed suffixes CVC and VAVA. The minimum wait concerns all q starts in the single-A exchange family from 5 with the filter of (55).",
     "status": "proved",
     "sources": [
       "DIA.L13",
@@ -12284,15 +12301,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch16_baker.py"
+      "Certificates/ch16_baker.py",
+      "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR007",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR007 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.LEM008",
     "title": "Counting through a sequence of legal prefixes",
-    "hypotheses": "Finite fixed-depth address tree of partial integer affine maps with periodic guards. Full integer recursion permits arbitrary partial maps.",
+    "hypotheses": "Finite label lists by level at fixed nonnegative depth and a single integer root. Periodic guards including divisibility for affine labels, positive observation modulus. Local minimality uses least periods and omits empty domains. Integer recursion allows arbitrary partial maps.",
     "status": "proved",
     "sources": [
       "ARC.S05.02",
@@ -12310,15 +12328,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch16_recursive.py"
+      "Certificates/ch16_recursive.py",
+      "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM008",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.LEM008 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.THM008",
     "title": "Exact loss under local and global branch limits",
-    "hypotheses": "Equal branching at each level, uncut event totals differing by at most one at each level. Independent upper limits per live parent and per level.",
+    "hypotheses": "Equal branching by level, adjacent integer loads at every level for one terminal event. Independent local and global upper caps without transfer. The interval of outcomes uses feasible fixed deletion totals.",
     "status": "proved",
     "sources": [
       "GEN.P03",
@@ -12335,15 +12354,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch16_recursive.py"
+      "Certificates/ch16_recursive.py",
+      "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM008",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM008 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.PROP008",
     "title": "A sharp coverage test for pruned mixed radices",
-    "hypotheses": "Prescribed radix schedule with padding, fixed integer root, affine observation on its effective coset, cuts as in (59).",
+    "hypotheses": "Nonnegative integer root and fixed-width mixed radix digits with padding. Positive observation modulus and integral affine observation on its effective coset. Cuts as in (59), with positive terminal size for normalization.",
     "status": "proved",
     "sources": [
       "GEN.P03",
@@ -12365,13 +12385,13 @@
     "certificates": [
       "Certificates/ch16_recursive.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP008",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP008 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {
     "id": "CH16.COR008",
     "title": "Two generations suffice at the sharp radix",
-    "hypotheses": "Constant radix, modulus at least two, at least one permitted deletion per parent but fewer than the radix, with no global cap.",
+    "hypotheses": "Constant radix, modulus at least two, positive depth and local deletion cap at least one but below the radix, without a global limit. The fraction in (64a) uses all allowed deletions.",
     "status": "proved",
     "sources": [
       "GEN.P03",
@@ -12388,9 +12408,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch16_recursive.py"
+      "Certificates/ch16_recursive.py",
+      "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR008",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR008 · Session 054 · 16 December 2026 · Book VI proof review",
     "supersedes": null
   },
   {

@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 054 · 16 December 2026 · [Chapter 16 proof review](PROOF_AUDIT.md#session-054--16-december-2026--book-vi-proof-pass-for-chapter-16) · [Verification](Sessions/054.md) · Prompt 25 of 40 complete**
+
+The [Book VI reading copy](Tools/book6_reader.py) opens with the 32 results of [Chapter 16](Chapters/CH16.md), 17 chapter figures and 35 Lean excerpts. The [ISO.R39 comparison](Foundations/Review/Book_VI_16.tsv) covers Haar pushforward, positive cosets and both discrepancy signs. Equation (36a) computes the complete conditional error interval with allowed addresses and real weights. Equation (56a) saves 40 bits in the specified ACV family. Equation (64a) gives the surviving phase fraction after local cuts.
+
+**Next means prompt 26 of the [grand roadmap](GRAND_ROADMAP.md), Book VI, [Chapter 17](Chapters/CH17.md).** Use session 055. Review the 32 results against the three assignments in the [queue](Ledger/proof-queue.tsv). Recount boundary terms and corners across scales, tracking uniformity as resolution grows. Check signed cancellation in ISO.R12, the event bound in DIA.L30 and the common submass in DIA.L41. Extend the offline HTML reading copy. Defer the full nine-book assembly until requested.
+
 **Session 053 · 15 December 2026 · [Chapter 15 proof review](PROOF_AUDIT.md#session-053--15-december-2026--book-v-proof-pass-for-chapter-15) · [Verification](Sessions/053.md) · Prompt 24 of 40 complete**
 
 The [Book V reading copy](Tools/book5_reader.py) contains all 97 results of Chapters 13–15 with 52 chapter figures and 102 Lean excerpts. The [12 source comparisons](Foundations/Review/Book_V_15.tsv) and 33 proof reviews close Chapter 15. CH15.LEM001 corrects the condition on column sums. CH15.THM003 counts active seeds after clipping. At $s=9/8$, CH15.COR008 gives $W/H>0.962$ and colour TV below $0.0039$ for all actual cumulative X budgets $k\ge395$ and for their limit. The earlier $0.0086$ estimate covers arbitrary complete-ray supersets of the budget-395 population. All 251 Lean files compiled. Formal coverage is partial. There are 966 proved and three open claims. Keep sources frozen and the [single-file edition](Foundations/ASSEMBLY.md) deferred until explicitly requested.

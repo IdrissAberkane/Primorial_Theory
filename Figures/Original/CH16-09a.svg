@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt16-9a-title pt16-9a-desc">
+<title id="pt16-9a-title">Where should the ninth unit go?</title>
+<desc id="pt16-9a-desc">Eight units survive. Adding one to output 10 gives a variation of one ninth. Adding it to output 2 instead gives two ninths.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 16      ·      FIG. 16.9a</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Where should the ninth unit go?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Row 2 modulo 12. The dashed line marks the uniform target of three units per output.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="188" y="175" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Surviving addresses</text>
+<rect x="79" y="349" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="79" y="316" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="79" y="283" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="79" y="250" width="58" height="29" rx="3" fill="#215EA6"/>
+<text x="108" y="236" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="108" y="409" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="159" y="349" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="159" y="316" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="159" y="283" width="58" height="29" rx="3" fill="#215EA6"/>
+<text x="188" y="269" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="188" y="409" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="239" y="349" width="58" height="29" rx="3" fill="#215EA6"/>
+<text x="268" y="335" font-size="19" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="268" y="409" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<line x1="56" y1="281" x2="320" y2="281" stroke="#102D47" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="56" y1="382" x2="320" y2="382" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="51" y="431" width="274" height="42" rx="6" fill="#E1ECFB"/>
+<text x="188" y="458" font-size="18" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">8 units kept out of 12</text>
+<text x="500" y="175" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Add to output 10</text>
+<rect x="391" y="349" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="391" y="316" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="391" y="283" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="391" y="250" width="58" height="29" rx="3" fill="#215EA6"/>
+<text x="420" y="236" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="420" y="409" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="471" y="349" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="471" y="316" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="471" y="283" width="58" height="29" rx="3" fill="#215EA6"/>
+<text x="500" y="269" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="500" y="409" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="551" y="349" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="551" y="316" width="58" height="29" rx="3" fill="#006E66"/>
+<text x="580" y="337" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="580" y="302" font-size="19" fill="#006E66" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="580" y="409" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<line x1="368" y1="281" x2="632" y2="281" stroke="#102D47" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="368" y1="382" x2="632" y2="382" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="363" y="431" width="274" height="42" rx="6" fill="#DBF0E9"/>
+<text x="500" y="458" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">Minimum error   1 / 9</text>
+<text x="812" y="175" font-size="20" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Add to output 2</text>
+<rect x="703" y="349" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="703" y="316" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="703" y="283" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="703" y="250" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="703" y="217" width="58" height="29" rx="3" fill="#A74024"/>
+<text x="732" y="238" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="732" y="203" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="732" y="409" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="783" y="349" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="783" y="316" width="58" height="29" rx="3" fill="#215EA6"/>
+<rect x="783" y="283" width="58" height="29" rx="3" fill="#215EA6"/>
+<text x="812" y="269" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="812" y="409" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="863" y="349" width="58" height="29" rx="3" fill="#215EA6"/>
+<text x="892" y="335" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="892" y="409" font-size="17" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<line x1="680" y1="281" x2="944" y2="281" stroke="#102D47" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="680" y1="382" x2="944" y2="382" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="675" y="431" width="274" height="42" rx="6" fill="#FCE5D5"/>
+<text x="812" y="458" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">Maximum error   2 / 9</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Of the four units available, three are needed outside the row. The last unit determines the error.</text>
+</g>
+</svg>

@@ -217,10 +217,15 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 |---|---|
 | $\Omega,f,m_x,M,S$ in §A | Labelled addresses, integer map, fibre counts, total number of addresses and number of distinct integers. $n_r$ retains labels and $d_r$ retains one vote per integer. |
 | $g,m,u_i,F,c$ in §§B–C | After deleting length-one digits use the gcd of the active steps and $Q$, the effective modulus $Q/g$, the divided steps and the unnormalized positive transform. The conductor $c$ is the order of the character. |
+| $T_t,D_k,D$ in (12a)–(16a) | Energy at exact character order $t$, total number of missing votes at quota $k$, and minimum votes moved to restore the single exceptional cell. |
 | $q_j,r_j,p_*$ | Successive moduli, their ratios and the least period of the full multiplicity table. The order of the chosen reductions can vary. |
 | $M,m_s,x_i,G_{s,k}$ in §D | Period of the last direction, number of starts in coset $s$, ordered lifts with repetitions and largest distance to the $k$th subsequent start. |
+| $N,J,P$ in (32a) | Number of binary copies used to count support, largest class of unit steps up to sign and maximum number of disjoint unlike pairs. |
 | $\Delta_Q(A),\mathcal U_R$ | In §E the gcd uses the full row minors after adjoining $QI$. In §F the script letter denotes the unit group. $U_Q$ elsewhere denotes the uniform probability. |
+| $\alpha,\beta,B,c_j,A_k,t$ in (36a) | Reference and observed row masses, allowed addresses, surviving reference masses in decreasing order, their prefix sums and budget after the outside cost. The masses are unconditional. |
+| $F(R)$ in (47)–(48a) | Smallest TV distance from uniform residues among covering divisor intervals with coprime base. The number of divisors is $\tau(R)$. |
 | $M,D$ in §G and $P_i,R_i$ in §H | Numerator multiplier and denominator of a legal affine word. In a pruned tree count live prefixes and deletions at level $i$ separately. |
+| $T_{\min},n_i,u_i,A,e_t$ in (56a), (60a), (64a) | Least wait in the stated exchange family, extreme loads at fixed cut totals, surviving children per parent under full local cuts and digits of $1/m$ in base $b$. |
 
 ### Protection and physical mass in [Chapter 15](../Chapters/CH15.md)
 

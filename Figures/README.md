@@ -384,6 +384,7 @@ The [sixteen figures](../Chapters/CH16.md) share a [layout and geometry check](.
 | [16.7](Original/CH16-07.svg) | [Part D](../Tools/ch16_gaps.py) | How many visits can a phase afford to lose? |
 | [16.8](Original/CH16-08.svg) | [Part D](../Tools/ch16_gaps.py) | One missing phase, full coverage, triple coverage |
 | [16.9](Original/CH16-09.svg) | [Part E](../Tools/ch16_slices.py) | Uniform margins, restricted slices |
+| [16.9a](Original/CH16-09a.svg) | [Conditional variation](../Tools/ch16_slice_figure.py) | The same nine units give conditional errors of one ninth or two ninths according to the placement of the last unit. |
 | [16.10](Original/CH16-10.svg) | [Part E](../Tools/ch16_slices.py) | The exact cost of a missing cell |
 | [16.11](Original/CH16-11.svg) | [Part F](../Tools/ch16_divisors.py) | Three binary choices cover all eight units |
 | [16.12](Original/CH16-12.svg) | [Part F](../Tools/ch16_divisors.py) | Every cell is hit, yet the best TV tends to one |
