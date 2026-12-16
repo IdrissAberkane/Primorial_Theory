@@ -233,7 +233,7 @@ def build_ledger(items,jobs,discussions,assets,out):
         for a in c['figures']+c['lean']+c['certificates']:
             p=(ROOT/a).resolve()
             require(ROOT in p.parents and p.is_file(),i+' missing or invalid '+a)
-        if ch in live or ch in {'CH01','CH02','CH03','CH04','CH05','CH06','CH07','CH08','CH09','CH10','CH11','CH12','CH13','CH14','CH15','CH16','CH17','CH18','CH19'}:
+        if ch in live or ch in {'CH01','CH02','CH03','CH04','CH05','CH06','CH07','CH08','CH09','CH10','CH11','CH12','CH13','CH14','CH15','CH16','CH17','CH18','CH19','CH20','CH21'}:
             excerpts=re.findall(r'^```lean\n(.*?)\n```$',part,re.S|re.M)
             if c['status'] in ('proved','conditional'):
                 require(excerpts,i+' missing inline Lean excerpt')

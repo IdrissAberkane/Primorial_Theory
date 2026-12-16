@@ -8,6 +8,10 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Book VII · Chapters 20 and 21
+
+[Session 057](Sessions/057.md) completes prompt 28. The [64 reviews](PROOF_AUDIT.md#session-057--16-december-2026--book-vii-proof-pass-for-chapters-20-and-21), [ten comparisons](Foundations/Review/Book_VII_20_21.tsv) and [analytic index](Foundations/Review/Book_VII_Analytic.md) cover the Legendre window and the uniform short-window theorem. The [reading copy](Tools/book7_reader.py) includes both chapters. Prompt 29 covers Chapter 22.
+
 ## Book VI · Chapters 18 and 19 and complete reading copy
 
 [Session 056](Sessions/056.md) completes prompt 27. The [64 reviews](PROOF_AUDIT.md#session-056--16-december-2026--book-vi-proof-pass-for-chapters-18-and-19) and [seven comparisons](Foundations/Review/Book_VI_18_19.tsv) cover integrated CCT bounds, exact deletion thresholds, intersections and conditional information. The [reading copy](Tools/book6_reader.py) contains all 128 results in Chapters 16–19. Prompt 28 starts Book VII.

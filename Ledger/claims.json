@@ -15287,35 +15287,39 @@
   {
     "id": "CH20.LEM001",
     "title": "The two costs at any resolution",
-    "hypotheses": "Uniform integer in the Legendre window, any divisor of the primorial, any occupied conditional slice with coprime factors.",
+    "hypotheses": "Uniform integer in the Legendre window, any divisor of the primorial, any occupied conditional slice with coprime factors. For (2) both moduli are at most the cutoff. The entropy cost uses natural logarithms. Two translates in (2a) use equal lengths and the same complete projected address.",
     "status": "proved",
     "sources": [
       "GEN.P01",
       "GEN.P05",
       "ISO.R38",
-      "ISO.R39"
+      "ISO.R39",
+      "GEN.P03"
     ],
     "uses": [
       "CH01.PROP001",
-      "CH10.LEM002"
+      "CH10.LEM002",
+      "CH01.LEM001"
     ],
     "figures": [
       "Figures/Original/CH20-01.svg"
     ],
     "lean": [
-      "Lean/Checked/LegendrePairs.lean"
+      "Lean/Checked/LegendrePairs.lean",
+      "Lean/Checked/ShortWindows.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch20_pairs.py"
+      "Certificates/ch20_pairs.py",
+      "Certificates/book7_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM001",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM001 · Session 057 · Resolve the clock into two possible visit counts and use a pointwise increasing family of unnormalized densities to compare conditional TV. · Removing the common turns reduces the TV of two translates to the shorter displacement capped by the shorter run.",
     "supersedes": null
   },
   {
     "id": "CH20.THM001",
     "title": "The limiting law and sharp extremes for a pair of primes",
-    "hypotheses": "Two different uniformly drawn primes through the integer cutoff. Pair limits use the prime number theorem.",
+    "hypotheses": "Two different uniformly drawn primes through the integer cutoff. Pair limits use the prime number theorem. For (4a) the ratio of the product to the length is at least one half.",
     "status": "proved",
     "sources": [
       "GEN.P02",
@@ -15338,13 +15342,13 @@
     "certificates": [
       "Certificates/ch20_pairs.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM001",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM001 · Session 057 · Compute the product law by two independent prime draws before removing collisions. The two gaps in (4a) are quadratic near different maximizers.",
     "supersedes": null
   },
   {
     "id": "CH20.PROP001",
     "title": "Counting every subprimorial below a given error",
-    "hypotheses": "One vote per square-free subprimorial. Fixed positive multiple of L or fixed TV tolerance strictly between zero and one.",
+    "hypotheses": "One vote per square-free subprimorial. Fixed positive multiple of L or fixed TV tolerance strictly between zero and one. In (6a) first take the prime cutoff to infinity, then send the tolerance to zero.",
     "status": "proved",
     "sources": [
       "ISO.R37",
@@ -15366,13 +15370,13 @@
     "certificates": [
       "Certificates/ch20_pairs.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP001",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP001 · Session 057 · Count square-free integers with the large-prime correction and bound double counts. Sum the retained widths in each reciprocal interval.",
     "supersedes": null
   },
   {
     "id": "CH20.COR001",
     "title": "The information supplied by the third coordinate",
-    "hypotheses": "Random order of the primes independent of the sampled integer.",
+    "hypotheses": "Random order of the primes independent of the sampled integer. For (8a) draw three distinct primes in order and take the integer cutoff to infinity.",
     "status": "proved",
     "sources": [
       "GEN.P02",
@@ -15396,13 +15400,13 @@
     "certificates": [
       "Certificates/ch20_pairs.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR001",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR001 · Session 057 · Average the entropy increments by the chain rule. In the sharper count, order three primes by size and apply the prime number theorem to the largest one. Interpolation against the reciprocal cube converts the conditional mean in (8a) to a convergent logarithmic series.",
     "supersedes": null
   },
   {
     "id": "CH20.LEM002",
     "title": "An exact count at every interaction order",
-    "hypotheses": "Every conductor dividing the primorial. Energy sums include the constant only for conductor one.",
+    "hypotheses": "Every conductor dividing the primorial. Energy sums include the constant only for conductor one. The doubling formula (10a) requires an even square-free conductor.",
     "status": "proved",
     "sources": [
       "ARC.S03.10",
@@ -15425,15 +15429,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch20_conductors.py"
+      "Certificates/ch20_conductors.py",
+      "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM002",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM002 · Session 057 · Count agreeing ordered pairs and invert the divisor sum after subtracting the constant. Complementing the remainder keeps every energy unchanged.",
     "supersedes": null
   },
   {
     "id": "CH20.THM002",
     "title": "The sharp worst mean square over exact supports",
-    "hypotheses": "Maximum over nonempty exact prime supports as p tends to infinity. Prime number theorem and Mertens product theorem.",
+    "hypotheses": "Maximum over nonempty exact prime supports as p tends to infinity. Prime number theorem and Mertens product theorem. For (12a) the two lowest absolute numerators must be distinct.",
     "status": "proved",
     "sources": [
       "ARC.S03.10",
@@ -15456,13 +15461,13 @@
     "certificates": [
       "Certificates/ch20_conductors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM002",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM002 · Session 057 · Keep the restrictions at two, three and five at small ratios. For larger ratios the missing primes in the harmonic product cancel the conductor density.",
     "supersedes": null
   },
   {
     "id": "CH20.PROP002",
     "title": "A quantitative law for the entire random support",
-    "hypotheses": "Energy sampling with length at most P. Removing the constant requires length strictly less than P.",
+    "hypotheses": "Energy sampling with length at most P. Removing the constant requires length strictly less than P. The exact independent marginal in (14a) requires complementary period at least the window length.",
     "status": "proved",
     "sources": [
       "ARC.S03.11",
@@ -15484,13 +15489,13 @@
     "certificates": [
       "Certificates/ch20_conductors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP002",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP002 · Session 057 · Multiply by the parity of the support size before taking the four-term difference. Removing the constant costs its exact mass.",
     "supersedes": null
   },
   {
     "id": "CH20.COR002",
     "title": "The number and the product of the missing primes",
-    "hypotheses": "Nonconstant energy law. Classical continuity theorem, prime number theorem and Mertens estimates as stated.",
+    "hypotheses": "Nonconstant energy law. Classical continuity theorem, prime number theorem and Mertens estimates as stated. The nonconstant law is used only for lengths strictly below the full period.",
     "status": "proved",
     "sources": [
       "ARC.S03.12",
@@ -15511,13 +15516,13 @@
     "certificates": [
       "Certificates/ch20_conductors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR002",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR002 · Session 057 · Use the independent omissions with the TV error of PROP002. Pass from logarithmic prime weights to uniform measure and construct the limiting Poisson sum.",
     "supersedes": null
   },
   {
     "id": "CH20.LEM003",
     "title": "The common mass is a rounded reciprocal",
-    "hypotheses": "Midpoint mirror, even observed modulus dividing P and at least the squared window length.",
+    "hypotheses": "Midpoint mirror, even observed modulus dividing P and at least the squared window length. For intersections use the same even ambient modulus and the same midpoint.",
     "status": "proved",
     "sources": [
       "ARC.S03.05",
@@ -15538,15 +15543,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch20_mirrors.py"
+      "Certificates/ch20_mirrors.py",
+      "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM003",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM003 · Session 057 · Full reversal exchanges the two choices of reflected factor. The held factor forces equal integers whenever the odd factor is short enough for any match.",
     "supersedes": null
   },
   {
     "id": "CH20.THM003",
     "title": "The law of the exceptional mirrors",
-    "hypotheses": "Uniform choice of reflected subset and P at least the squared length. Fixed positive tail index.",
+    "hypotheses": "Uniform choice of reflected subset and P at least the squared length. Fixed positive tail index. Higher moments in (20a) use fixed real order strictly above one.",
     "status": "proved",
     "sources": [
       "ARC.S03.05",
@@ -15568,13 +15574,13 @@
     "certificates": [
       "Certificates/ch20_mirrors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM003",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM003 · Session 057 · Count odd square-free integers with one large prime removed. Partial summation of reciprocals gives the mean on a different scale from each fixed tail.",
     "supersedes": null
   },
   {
     "id": "CH20.PROP003",
     "title": "The parity spectrum at one length",
-    "hypotheses": "Single Legendre length in the same large-modulus range. Raw counting norm, constant component included.",
+    "hypotheses": "Single Legendre length in the same large-modulus range. Raw counting norm, constant component included. For (22a) the restriction is projection to the signs of one odd divisor.",
     "status": "proved",
     "sources": [
       "ARC.S03.12",
@@ -15598,13 +15604,13 @@
     "certificates": [
       "Certificates/ch20_mirrors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP003",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP003 · Session 057 · Apply orthogonality of subset signs to the rounded reciprocal. Truncate the ratio of divisor to length on both sides before taking the limit.",
     "supersedes": null
   },
   {
     "id": "CH20.COR003",
     "title": "Which prime coordinates carry the odd signs?",
-    "hypotheses": "Joint parity and conductor law on the full tensor with the constant component included.",
+    "hypotheses": "Joint parity and conductor law on the full tensor with the constant component included. For (24a) omission and sign lists are disjoint, with the held modulus at least the length.",
     "status": "proved",
     "sources": [
       "ARC.S03.12",
@@ -15629,13 +15635,13 @@
     "certificates": [
       "Certificates/ch20_mirrors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR003",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR003 · Session 057 · Project the raw histogram first, then recover each exact omission pattern by inclusion and exclusion. The exponent at two fixes the final sign.",
     "supersedes": null
   },
   {
     "id": "CH20.LEM004",
     "title": "The limiting row at a finite distance in units of p",
-    "hypotheses": "Individual integer with ratio n over p approaching a finite real at least one. Prime number theorem.",
+    "hypotheses": "Individual integer with ratio n over p approaching a finite real at least one. Prime number theorem. In (26a) first pass to the continuous law and then send its parameter to infinity.",
     "status": "proved",
     "sources": [
       "ARC.S07.00",
@@ -15656,13 +15662,13 @@
     "certificates": [
       "Certificates/ch20_rows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM004",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM004 · Session 057 · Trim small scaled primes, pull sectors back to finitely many intervals and sum the density of each turn from its true starting point.",
     "supersedes": null
   },
   {
     "id": "CH20.THM004",
     "title": "The exact band maximum at the edge",
-    "hypotheses": "Fixed ratio at the edge, with the stronger quantitative prime number theorem for the uniform extension through logarithmic powers.",
+    "hypotheses": "Fixed ratio at the edge, with the stronger quantitative prime number theorem for the uniform extension through logarithmic powers. For (28a) complement a negative test before interpreting length and starting point.",
     "status": "proved",
     "sources": [
       "ARC.S07.03",
@@ -15682,15 +15688,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch20_rows.py"
+      "Certificates/ch20_rows.py",
+      "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM004",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM004 · Session 057 · A decreasing weight bounds the gain by the first increasing segment of the primitive. The square and the start displacement in (28a) measure the two losses.",
     "supersedes": null
   },
   {
     "id": "CH20.PROP004",
     "title": "A fixed-cutoff Chinese Central Theorem beyond the edge",
-    "hypotheses": "Fixed prime list through p, integer in the Legendre window, all consecutive prime bands.",
+    "hypotheses": "Fixed prime list through p, integer in the Legendre window, all consecutive prime bands. For (30a) clip the first-derivative estimate by the interval length before summing.",
     "status": "proved",
     "sources": [
       "ARC.S07.03",
@@ -15716,13 +15723,13 @@
     "certificates": [
       "Certificates/ch20_rows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP004",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP004 · Session 057 · The widened frequency cells preserve the large-slope bounds from CH05.THM002. For small slopes combine multiples of the actual gcd before applying Cauchy–Schwarz.",
     "supersedes": null
   },
   {
     "id": "CH20.COR004",
     "title": "Exactly when the two horizons agree on angular balance",
-    "hypotheses": "Integer sequences in the window, fixed list versus the individual square-root list.",
+    "hypotheses": "Integer sequences in the window, fixed list versus the individual square-root list. For (32a) the band tolerance lies between a fixed inverse power of the logarithm and one.",
     "status": "proved",
     "sources": [
       "ARC.S07.00",
@@ -15748,13 +15755,13 @@
     "certificates": [
       "Certificates/ch20_rows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR004",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR004 · Session 057 · A convergent subsequence at the lower edge obstructs balance. For sufficiency use the logarithmic prime remainder up to a power of the logarithm and (29) above.",
     "supersedes": null
   },
   {
     "id": "CH20.LEM005",
     "title": "A finite test for the joint angles",
-    "hypotheses": "Distinct prime clocks observed on a common uniformly sampled run, positive length. Circular boxes.",
+    "hypotheses": "Distinct prime clocks observed on a common uniformly sampled run, positive length. Circular boxes. The forward approximation assumes continuous uniform marginals of the comparison. The reverse bound (34a) holds for arbitrary probability laws.",
     "status": "proved",
     "sources": [
       "GEN.P06",
@@ -15775,13 +15782,13 @@
     "certificates": [
       "Certificates/ch20_angles.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM005",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM005 · Session 057 · 16 December 2026 · Enlarge and shrink the entire product before bounding the kernel tail. Expanding one derivative integral per axis yields the explicit reverse inequality.",
     "supersedes": null
   },
   {
     "id": "CH20.THM005",
     "title": "Typical prime tuples at growing order",
-    "hypotheses": "Uniformly sampled ordered distinct prime tuples in the range of (35). Equal and length-biased moving samples are separate.",
+    "hypotheses": "Uniformly sampled ordered distinct prime tuples in the range of (35). Equal and length-biased moving samples are separate. The lower bound (36a) holds for any law on the grid, with equality on the uniform product.",
     "status": "proved",
     "sources": [
       "GEN.P02",
@@ -15806,13 +15813,13 @@
     "certificates": [
       "Certificates/ch20_angles.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM005",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM005 · Session 057 · 16 December 2026 · Sum the spaced frequencies conditional on the other primes. Pay separately for the largest prime at the moving cutoff. Coupling membership bits proves the product grid cost.",
     "supersedes": null
   },
   {
     "id": "CH20.PROP005",
     "title": "The exact pair test and a moving diagonal",
-    "hypotheses": "Two primes comparable to p and common length comparable to the squared cutoff in the criterion. Shorter lengths are treated in the examples.",
+    "hypotheses": "Two primes comparable to p and common length comparable to the squared cutoff in the criterion. Shorter lengths are treated in the examples. The limiting strip has independent uniform base and drift parameters. Its exact box cost separates full and fractional turns.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -15833,15 +15840,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch20_angles.py"
+      "Certificates/ch20_angles.py",
+      "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP005",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP005 · Session 057 · 16 December 2026 · Separate divergent and bounded reciprocal numerators. Integrate the overlap of two arcs over the unfinished turn. Its unit slope bound is attained by half circles.",
     "supersedes": null
   },
   {
     "id": "CH20.COR005",
     "title": "A correlation invisible to every proper subtuple",
-    "hypotheses": "Fixed even dimension at least four. Any exponent below the threshold in (39). Both cutoffs.",
+    "hypotheses": "Fixed even dimension at least four. Any exponent below the threshold in (39). Both cutoffs. The dimension is fixed before sending the cutoff to infinity. The large-order equivalent concerns only the limiting constants.",
     "status": "proved",
     "sources": [
       "GEN.P02",
@@ -15864,41 +15872,46 @@
     "certificates": [
       "Certificates/ch20_angles.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR005",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR005 · Session 057 · 16 December 2026 · Count equal-sum lists before discarding short extra relations. The Fourier estimate controls proper lists even on their own longer runs. Fejér approximation gives (40a).",
     "supersedes": null
   },
   {
     "id": "CH20.LEM006",
     "title": "Equal survival and unequal reference populations",
-    "hypotheses": "All primes including two, row survival above p through a real upper bound at most p squared.",
+    "hypotheses": "All primes including two, row survival above p through a real upper bound at most p squared. The inclusive comparison keeps each square, and the strict reference omits exactly the last factor there. Equation (42a) uses the logarithmic prime number theorem remainder for a fixed logarithmic loss. Only the readings move in the translation experiment.",
     "status": "proved",
     "sources": [
       "GEN.P07",
       "GEN.P09",
       "GEN.P10",
       "ISO.R41",
-      "ISO.R42"
+      "ISO.R42",
+      "GEN.P08"
     ],
     "uses": [
-      "CH01.LEM001"
+      "CH01.LEM001",
+      "CH20.THM004"
     ],
     "figures": [
-      "Figures/Original/CH20-11.svg"
+      "Figures/Original/CH20-11.svg",
+      "Figures/Original/CH20-10a.svg"
     ],
     "lean": [
-      "Lean/Checked/LegendreSieve.lean"
+      "Lean/Checked/LegendreSieve.lean",
+      "Lean/Checked/ShortWindows.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch20_sieve.py"
+      "Certificates/ch20_sieve.py",
+      "Certificates/book7_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM006",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM006 · Session 057 · 16 December 2026 · Count primes by the least-divisor test. Restrict the moving product to the long terminal portion, then charge omitted rows and strict squares at absolute cost one. · The two inclusive survivor counts at thirteen agree at exactly one of 30,030 translations. A second proof lifts the admissible starts one prime at a time.",
     "supersedes": null
   },
   {
     "id": "CH20.THM006",
     "title": "The cost of the missing zeros",
-    "hypotheses": "Zero sets retain prime labels. Uniform integer and a separate independent comparison at the same row cutoff.",
+    "hypotheses": "Zero sets retain prime labels. Uniform integer and a separate independent comparison at the same row cutoff. In (44a) the integer label is retained under both laws.",
     "status": "proved",
     "sources": [
       "GEN.P07",
@@ -15920,13 +15933,13 @@
     "certificates": [
       "Certificates/ch20_sieve.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM006",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM006 · Session 057 · 16 December 2026 · Sum the cofactor intervals and telescope the reference decrements. With labels retained, conditional TV equals the removed-zero probability. Pair intersections contribute only a lower order term.",
     "supersedes": null
   },
   {
     "id": "CH20.PROP006",
     "title": "The logarithmic region for several simultaneous zeros",
-    "hypotheses": "Fixed positive lower logarithmic cutoff below one. Factorial moments at fixed order.",
+    "hypotheses": "Fixed positive lower logarithmic cutoff below one. Factorial moments at fixed order. The bound on the number of labels allows exact inversion at every count through the cap.",
     "status": "proved",
     "sources": [
       "ISO.R38",
@@ -15949,13 +15962,13 @@
     "certificates": [
       "Certificates/ch20_sieve.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP006",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP006 · Session 057 · 16 December 2026 · Charge one rounding error per feasible prime product. Use the reciprocal-prime estimate on interval sections. Recover each count probability by expanding at one.",
     "supersedes": null
   },
   {
     "id": "CH20.COR006",
     "title": "The TV limit when every zero keeps its prime label",
-    "hypotheses": "Same band. TV of labelled zero positions against the matching Haar experiment under each convention.",
+    "hypotheses": "Same band. TV of labelled zero positions against the matching Haar experiment under each convention. Comparison of named and unnamed sets uses the same fixed logarithmic band.",
     "status": "proved",
     "sources": [
       "GEN.P07",
@@ -15978,13 +15991,13 @@
     "certificates": [
       "Certificates/ch20_sieve.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR006",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR006 · Session 057 · 16 December 2026 · Sum all inclusion and exclusion errors before taking minima. Counts alone attain the limiting TV at lower exponent at least two thirds. At exponent one half the two-name errors have both signs on positive measure sets.",
     "supersedes": null
   },
   {
     "id": "CH20.LEM007",
     "title": "The three regions and their weights",
-    "hypotheses": "Odd primes and one vote per cell, either square convention. Classical prime number and reciprocal prime estimates.",
+    "hypotheses": "Odd primes and one vote per cell, either square convention. Classical prime number and reciprocal prime estimates. The conditional prime-size laws in (50a) sample zero cells only.",
     "status": "proved",
     "sources": [
       "ARC.S08.04",
@@ -16007,13 +16020,13 @@
     "certificates": [
       "Certificates/ch20_circulation.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM007",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM007 · Session 057 · 16 December 2026 · Use the run lengths for cell masses and their reciprocal weights for zeros. Uniformly bounded tests retain the negligible rounding error after conditioning on zero.",
     "supersedes": null
   },
   {
     "id": "CH20.THM007",
     "title": "The signed density of the two boundaries",
-    "hypotheses": "Real circular tests of bounded variation after subtracting their individual grid means.",
+    "hypotheses": "Real circular tests of bounded variation after subtracting their individual grid means. The error in (52a) uses the empirical discrepancy of scaled odd prime sizes against length.",
     "status": "proved",
     "sources": [
       "ARC.S07.03",
@@ -16038,13 +16051,13 @@
     "certificates": [
       "Certificates/ch20_circulation.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM007",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM007 · Session 057 · 16 December 2026 · Apply CCT at the exit with increasing weights. The entrance profile has logarithmic variation after cutting away a small interval near zero. Balance that cut with the empirical prime discrepancy.",
     "supersedes": null
   },
   {
     "id": "CH20.PROP007",
     "title": "How much prime spin the wedge cancels",
-    "hypotheses": "Same three regions with their respective masses and actual zero counts.",
+    "hypotheses": "Same three regions with their respective masses and actual zero counts. The uncorrected means in (54a) use the actual cell totals in each region.",
     "status": "proved",
     "sources": [
       "ARC.S08.01",
@@ -16068,13 +16081,13 @@
     "certificates": [
       "Certificates/ch20_circulation.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP007",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP007 · Session 057 · 16 December 2026 · Keep the zero correction at its own scale. In the wedge it has the same order as the first-moment integral. The spin receives no prime-square contribution.",
     "supersedes": null
   },
   {
     "id": "CH20.COR007",
     "title": "The strongest sector after the grid correction",
-    "hypotheses": "All half-open circular arcs, grid-centred counts scaled by p times the number of odd primes.",
+    "hypotheses": "All half-open circular arcs, grid-centred counts scaled by p times the number of odd primes. For endpoint convergence choose the complement to give positive excess.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -16096,13 +16109,13 @@
     "certificates": [
       "Certificates/ch20_circulation.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR007",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR007 · Session 057 · 16 December 2026 · Compare the primitive ranges uniformly over closed and half-open arcs. Strict signs in the limiting interiors force the two endpoints of any nearly optimal positive arc.",
     "supersedes": null
   },
   {
     "id": "CH20.LEM008",
     "title": "A bound for simultaneous alignment on large denominators",
-    "hypotheses": "Reduced approximants with denominators tending to infinity in (57), fixed test arc.",
+    "hypotheses": "Reduced approximants with denominators tending to infinity in (57), fixed test arc. For (58a) fix the split exponent strictly between zero and one half and choose fresh approximants with the stated accuracy.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -16125,13 +16138,13 @@
     "certificates": [
       "Certificates/ch20_sectors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM008",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM008 · Session 057 · 16 December 2026 · Use reduced progression sums in the small range and separated blocks above the split. Choose the sieve exponent below half the complementary exponent. The drift integral vanishes at infinite drift.",
     "supersedes": null
   },
   {
     "id": "CH20.THM008",
     "title": "The sharp grid loss and its unique limiting length",
-    "hypotheses": "Lengths from one over p to one excluded. Classical prime number theorem for fixed arithmetic progressions.",
+    "hypotheses": "Lengths from one over p to one excluded. Classical prime number theorem for fixed arithmetic progressions. For (60a) divide the weighted fractional sum by both the prime scale and the length. Only the bounded denominator, bounded drift case uses prime distribution in fixed progressions.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -16153,13 +16166,13 @@
     "certificates": [
       "Certificates/ch20_sectors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM008",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM008 · Session 057 · 16 December 2026 · Isolate the negative half-turn drift for the minimum. For denominators three and six retain the common offset in thirds. At the approach to one integrate over complete turns and the final fraction.",
     "supersedes": null
   },
   {
     "id": "CH20.PROP008",
     "title": "The exact angular discrepancy of all three regions",
-    "hypotheses": "Both square conventions, every sufficiently large cutoff. Arbitrary cell deletions at the indicated rates.",
+    "hypotheses": "Both square conventions, every sufficiently large cutoff. Arbitrary cell deletions at the indicated rates. Deletion thresholds concern arbitrary individual cells with the surviving denominator. In (62a) scale by p times the number of odd primes.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -16182,15 +16195,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch20_sectors.py"
+      "Certificates/ch20_sectors.py",
+      "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP008",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP008 · Session 057 · 16 December 2026 · Use the exact cumulative test at both sides of zero. Divide the grid loss by the same arc length. In the wedge only the backward half turn reaches the limiting threshold. Partial summation over cutoffs gives the lower fraction for the other two regions.",
     "supersedes": null
   },
   {
     "id": "CH20.COR008",
     "title": "The Legendre window mixing theorem",
-    "hypotheses": "Odd-prime cells with the uniform law in each region. Integer, tuple, mirror and taboo statements use their separately specified populations.",
+    "hypotheses": "Odd-prime cells with the uniform law in each region. Integer, tuple, mirror and taboo statements use their separately specified populations. The row comparison retains the integer label from a uniform cell in either region.",
     "status": "proved",
     "sources": [
       "ARC.S03.09",
@@ -16227,7 +16241,7 @@
     "certificates": [
       "Certificates/ch20_sectors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR008",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR008 · Session 057 · 16 December 2026 · Locate the exceptional prime columns before merging zero ticks. Compare sector probabilities through the wedge. Row multiplicity is monotone, so a single initial segment attains row TV.",
     "supersedes": null
   },
   {
@@ -16423,36 +16437,43 @@
   {
     "id": "CH21.LEM001",
     "title": "The exact cost of a mask inside the accessible coset",
-    "hypotheses": "Uniform progression indices, any integer step, divisor of the square-free primorial. Compare with the accessible coset or explicitly with the full grid.",
+    "hypotheses": "Uniform progression indices, any integer step, divisor of the square-free primorial. Compare with the accessible coset or explicitly with the full grid. The independence criterion in (2a) uses a uniform uninterrupted index run. The two observed periods can have a common factor.",
     "status": "proved",
     "sources": [
       "GEN.P01",
       "GEN.P04",
       "GEN.P05",
       "ISO.R38",
-      "ISO.R39"
+      "ISO.R39",
+      "GEN.P03",
+      "GEN.P13"
     ],
     "uses": [
       "CH01.PROP001",
-      "CH16.PROP001"
+      "CH16.PROP001",
+      "CH02.THM001",
+      "CH20.LEM001",
+      "CH07.LEM002"
     ],
     "figures": [
       "Figures/Original/CH21-01.svg"
     ],
     "lean": [
-      "Lean/Checked/WindowProjection.lean"
+      "Lean/Checked/WindowProjection.lean",
+      "Lean/Checked/ShortWindows.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch21_projection.py"
+      "Certificates/ch21_projection.py",
+      "Certificates/book7_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM001",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM001 · Session 057 · 16 December 2026 · Compare the two ambient masses at every occupied cell when the accessible period is smaller. On the coset the exact mask price vanishes for all masks at a complete turn. · For two nonconstant clocks independence requires coprime periods and complete joint turns. The extra stride shortens the daughter orbit by its gcd.",
     "supersedes": null
   },
   {
     "id": "CH21.THM001",
     "title": "A single prime exchange approaches the worst projection",
-    "hypotheses": "Order at most k in a nonempty active list with at least k primes. The mesh uses just one replacement.",
+    "hypotheses": "Order at most k in a nonempty active list with at least k primes. The mesh uses just one replacement. For (4a) use active periods r and rs with s greater than one.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -16472,9 +16493,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch21_projection.py"
+      "Certificates/ch21_projection.py",
+      "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM001",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM001 · Session 057 · 16 December 2026 · Expand the difference of two nested projection errors in (4a). Strict enlargement raises TV unless the larger period divides the length. The single exchange uses a quadratic loss at the peak.",
     "supersedes": null
   },
   {
@@ -16502,13 +16524,13 @@
     "certificates": [
       "Certificates/ch21_projection.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP001",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP001 · Session 057 · 16 December 2026 · Exclude the zero return before inverting and keep the relative radius of each cluster. Two products in one cluster differ by at most twice the TV times their sum.",
     "supersedes": null
   },
   {
     "id": "CH21.COR001",
     "title": "The sharp transition at every order",
-    "hypotheses": "Full active list and L small compared with P for the uniform envelope. Positive density through the smallest selected prime suffices for the stated nonunit criterion.",
+    "hypotheses": "Full active list and L small compared with P for the uniform envelope. Positive density through the smallest selected prime suffices for the stated nonunit criterion. The prime number theorem is used on fixed relative intervals. The identity (8a) holds for every active set admitting order k.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -16531,13 +16553,13 @@
     "certificates": [
       "Certificates/ch21_projection.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR001",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR001 · Session 057 · 16 December 2026 · Use a fixed mesh of relative intervals for the replacement argument and isolate bounded smallest primes. Equation (8a) separates the losses from a smaller product and an incomplete half turn.",
     "supersedes": null
   },
   {
     "id": "CH21.LEM002",
     "title": "Removing frozen primes and complete turns",
-    "hypotheses": "Characters restricted to the visited coset. The active conductor divides the period M. Residual lengths include zero.",
+    "hypotheses": "Characters restricted to the visited coset. The active conductor divides the period M. Residual lengths include zero. For (10a) the active period exceeds one.",
     "status": "proved",
     "sources": [
       "ARC.S03.10",
@@ -16560,13 +16582,13 @@
     "certificates": [
       "Certificates/ch21_spectrum.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM002",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM002 · Session 057 · 16 December 2026 · Erase complete turns, reflect the last part and compare the largest mean square with the mean over all characters. For composite periods the means differ unless at most one slot is left after reflection.",
     "supersedes": null
   },
   {
     "id": "CH21.THM002",
     "title": "Sharp upper bound and rigidity of the maximizing supports",
-    "hypotheses": "Length tending to infinity, arbitrary M, exact active supports. The rigidity statement concerns the whole normalized upper bound.",
+    "hypotheses": "Length tending to infinity, arbitrary M, exact active supports. The rigidity statement concerns the whole normalized upper bound. For (12a) the conductor is at most the length squared and the length to conductor ratio is at least one thirtieth. The product estimate is asymptotic.",
     "status": "proved",
     "sources": [
       "ARC.S03.11",
@@ -16589,13 +16611,13 @@
     "certificates": [
       "Certificates/ch21_spectrum.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM002",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM002 · Session 057 · 16 December 2026 · Retain the atom at one among the reduced numerators. The drop outside a short interval around the sine maximum controls the sum of reciprocals of omitted small primes.",
     "supersedes": null
   },
   {
     "id": "CH21.PROP002",
     "title": "Attaining the bound throughout the short range",
-    "hypotheses": "Unit step, both L and P divided by L tend to infinity. Prime number theorem and Mertens product estimate.",
+    "hypotheses": "Unit step, both L and P divided by L tend to infinity. Prime number theorem and Mertens product estimate. The strengthened lower bound (14a) permits any fixed positive exponent.",
     "status": "proved",
     "sources": [
       "ARC.S03.12",
@@ -16617,13 +16639,13 @@
     "certificates": [
       "Certificates/ch21_spectrum.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP002",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP002 · Session 057 · 16 December 2026 · Select distinct primes by successive adjacent exchanges. The minimum-prime condition persists with any fixed log power, using the same product and the same reciprocal estimate.",
     "supersedes": null
   },
   {
     "id": "CH21.COR002",
     "title": "A change of maximizing conductor at one sixth",
-    "hypotheses": "Unit step and length divided by P approaching an interior point. Exact ties refer to integer sixths.",
+    "hypotheses": "Unit step and length divided by P approaching an interior point. Exact ties refer to integer sixths. The additional finite tests use a square-free active period hU and length bU with b coprime to h for h equal to 2, 3, 5 or 6.",
     "status": "proved",
     "sources": [
       "ARC.S03.11",
@@ -16642,15 +16664,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch21_spectrum.py"
+      "Certificates/ch21_spectrum.py",
+      "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR002",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR002 · Session 057 · 16 December 2026 · Control large omitted products uniformly before maximizing. At exact halves, thirds and sixths invert on the two divisor lists. At fifths the sign modulo five factors out of the inverse sum.",
     "supersedes": null
   },
   {
     "id": "CH21.LEM003",
     "title": "The most visits a sector can collect",
-    "hypotheses": "Selected active odd primes and fixed masks of indices, with arbitrary starts and admissible steps.",
+    "hypotheses": "Selected active odd primes and fixed masks of indices, with arbitrary starts and admissible steps. The variance in (18a) averages over all starts and all nonzero step residues at one prime.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -16672,13 +16695,13 @@
     "certificates": [
       "Certificates/ch21_sectors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM003",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM003 · Session 057 · 16 December 2026 · Pull the ticks back along an invertible stride. Two different input residues have a uniform ordered pair of distinct images when both affine parameters are sampled uniformly.",
     "supersedes": null
   },
   {
     "id": "CH21.THM003",
     "title": "An exact sector maximum uniform in the translate",
-    "hypotheses": "Fixed index sets, one common integer start, free active step or a specified step. Optimize continuous sectors.",
+    "hypotheses": "Fixed index sets, one common integer start, free active step or a specified step. Optimize continuous sectors. For (20a) take an interval of indices in each column, step one and an arc beginning at zero.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -16701,7 +16724,7 @@
     "certificates": [
       "Certificates/ch21_sectors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM003",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM003 · Session 057 · 16 December 2026 · Maximize the accepted tick count simultaneously and use CRT to choose each attaining shift. Count containment of the shorter cyclic block to obtain the exact number of maximizing starts.",
     "supersedes": null
   },
   {
@@ -16727,15 +16750,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch21_sectors.py"
+      "Certificates/ch21_sectors.py",
+      "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP003",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP003 · Session 057 · 16 December 2026 · Average over the initial angle by exact interpolation. Subtract the realized height from each individual peak to find the loss forced by a common arc.",
     "supersedes": null
   },
   {
     "id": "CH21.COR003",
     "title": "Two directions of control for a clipped window",
-    "hypotheses": "A fixed nonzero step, clipped array of active cells and any two covering pieces as specified in (24).",
+    "hypotheses": "A fixed nonzero step, clipped array of active cells and any two covering pieces as specified in (24). The rounding result fixes the pieces first and then assigns a coefficient between zero and one to each.",
     "status": "proved",
     "sources": [
       "ARC.S07.03",
@@ -16760,13 +16784,13 @@
     "certificates": [
       "Certificates/ch21_sectors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR003",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR003 · Session 057 · 16 December 2026 · Bound only eligible row bands at the relative cutoff. Price each missed or double-counted cell with its correct sign. Opposed thresholds for row and column selections preserve these prices in expectation.",
     "supersedes": null
   },
   {
     "id": "CH21.LEM004",
     "title": "Counting nearby prime frequencies",
-    "hypotheses": "At most one reduced fraction per odd prime. Integer length at least p. Normalization by the whole prime count.",
+    "hypotheses": "At most one reduced fraction per odd prime. Integer length at least p. Normalization by the whole prime count. For the two-sided norm comparison in (26a) assume a nonempty frequency list.",
     "status": "proved",
     "sources": [
       "GEN.P06",
@@ -16788,13 +16812,13 @@
     "certificates": [
       "Certificates/ch21_rows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM004",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM004 · Session 057 · 16 December 2026 · Use a reduced rational centre, sieve the denominator in its one eligible progression and keep the omitted small primes in the error. A coherent arc attains the order of the norm bound for free phase choices.",
     "supersedes": null
   },
   {
     "id": "CH21.THM004",
     "title": "A uniform estimate for the exceptional rows",
-    "hypotheses": "Uniform progression indices, any start and step. Selected prime bands and sectors may depend on the row. Count only active clocks.",
+    "hypotheses": "Uniform progression indices, any start and step. Selected prime bands and sectors may depend on the row. Count only active clocks. For (28a) divide by the positive active count and retain its dependence in the frequency bound.",
     "status": "proved",
     "sources": [
       "ARC.S07.03",
@@ -16819,7 +16843,7 @@
     "certificates": [
       "Certificates/ch21_rows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM004",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM004 · Session 057 · 16 December 2026 · In the active normalization omit only the prime divisors of each harmonic. Combine the frequency count with separation and decompose bands by bisection. The bound applies even when the active density tends to zero.",
     "supersedes": null
   },
   {
@@ -16848,13 +16872,13 @@
     "certificates": [
       "Certificates/ch21_rows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP004",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP004 · Session 057 · 16 December 2026 · Average the squared divisor sieve over gaps with its diagonal cost. For adaptive bands, sum the same nonnegative pair majorants over disjoint blocks and choose the bisection depth for each harmonic.",
     "supersedes": null
   },
   {
     "id": "CH21.COR004",
     "title": "Sharpness and the cost of changing the stride",
-    "hypotheses": "Unit steps for the stride obstruction. Ordinary translates in the range of (31). Primorial multiplier in the range of (32).",
+    "hypotheses": "Unit steps for the stride obstruction. Ordinary translates in the range of (31). Primorial multiplier in the range of (32). Equation (32a) allows any fixed stride, a positive odd-prime count and arbitrary positive length.",
     "status": "proved",
     "sources": [
       "ARC.S07.02",
@@ -16880,13 +16904,13 @@
     "certificates": [
       "Certificates/ch21_rows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR004",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR004 · Session 057 · 16 December 2026 · Group the inverse-step frequencies by the reduced residue modulo the multiplier. A central triangular weight retains nonnegative pair contributions. Separately average over offsets to obtain a lower bound at every length.",
     "supersedes": null
   },
   {
     "id": "CH21.LEM005",
     "title": "A finite expansion by the labels read together",
-    "hypotheses": "A finite menu of marks per active prime, with the function defined also on the formal blank records.",
+    "hypotheses": "A finite menu of marks per active prime, with the function defined also on the formal blank records. A prime menu is fixed along the progression. In (34a) check frozen answers and zero density before forming a relative error.",
     "status": "proved",
     "sources": [
       "ARC.S03.12",
@@ -16902,19 +16926,21 @@
       "Figures/Original/CH21-09.svg"
     ],
     "lean": [
-      "Lean/Checked/WindowInteractions.lean"
+      "Lean/Checked/WindowInteractions.lean",
+      "Lean/Checked/ShortWindows.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch21_interactions.py"
+      "Certificates/ch21_interactions.py",
+      "Certificates/book7_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM005",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM005 · Session 057 · 16 December 2026 · Include the empty term in reconstruction and drop it only in the error. A fully marked prime permits formal blanks whose values cancel in reconstruction. · The interaction term is an intersection of two sets of known sizes, giving separate upper and lower bounds.",
     "supersedes": null
   },
   {
     "id": "CH21.THM005",
     "title": "A block estimate for the entire labelled law",
-    "hypotheses": "Disjoint blocks of active primes. Positive integer truncation depths. Full labelled distributions in absolute TV.",
+    "hypotheses": "Disjoint blocks of active primes. Positive integer truncation depths. Full labelled distributions in absolute TV. In (36a) count only the supports used by either truncation or its remainder.",
     "status": "proved",
     "sources": [
       "GEN.P07",
@@ -16934,15 +16960,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch21_interactions.py"
+      "Certificates/ch21_interactions.py",
+      "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM005",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM005 · Session 057 · 16 December 2026 · Group omitted products by the first selected hits. Haar independence evaluates the expectation of the majorant. Its support list misses every retained nonempty support.",
     "supersedes": null
   },
   {
     "id": "CH21.PROP005",
     "title": "A uniform rate for arbitrarily many sparse labels",
-    "hypotheses": "Fixed positive label cap, lengths below P and log L divided by log p tending to infinity.",
+    "hypotheses": "Fixed positive label cap, lengths below P and log L divided by log p tending to infinity. Formula (38a) also permits a cap growing more slowly than the length exponent, for the upper estimate.",
     "status": "proved",
     "sources": [
       "GEN.P07",
@@ -16962,13 +16989,13 @@
     "certificates": [
       "Certificates/ch21_interactions.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP005",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP005 · Session 057 · 16 December 2026 · The factorial in the first block pays for both tails. Mertens bounds the reciprocal weight of each block. Let the geometric ratio decrease after taking the length limit.",
     "supersedes": null
   },
   {
     "id": "CH21.COR005",
     "title": "The sharp threshold already occurs for divisibility",
-    "hypotheses": "Same cap and range. The lower example uses the ordinary run from one and only the zero label. Prime number theorem and Mertens estimates.",
+    "hypotheses": "Same cap and range. The lower example uses the ordinary run from one and only the zero label. Prime number theorem and Mertens estimates. The event in (40a) uses the interval starting at one.",
     "status": "proved",
     "sources": [
       "GEN.P07",
@@ -16989,13 +17016,13 @@
     "certificates": [
       "Certificates/ch21_interactions.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR005",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR005 · Session 057 · 16 December 2026 · Separate the regimes at the square root of the cutoff. Count distinct choices in the top band and use all hits if that band is too small.",
     "supersedes": null
   },
   {
     "id": "CH21.LEM006",
     "title": "The expenditure threshold at every start",
-    "hypotheses": "Positive odd arithmetic run, step twice an odd integer, modulus prime to six. Entire ordered list of K waits.",
+    "hypotheses": "Positive odd arithmetic run, step twice an odd integer, modulus prime to six. Entire ordered list of K waits. Formula (42a) counts deficits below budget and removes actual singleton overlap above it.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -17014,15 +17041,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch21_directions.py"
+      "Certificates/ch21_directions.py",
+      "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM006",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM006 · Session 057 · 16 December 2026 · Binary and accessible input periods are coprime. A list and input cell occupy one class. For an unfinished list each extra step consumes at least one bit.",
     "supersedes": null
   },
   {
     "id": "CH21.THM006",
     "title": "Joint residues with the expenditure of each pair disclosed",
-    "hypotheses": "Consecutive blocks, retaining the unordered pairs and each unpaired last wait. Same positive odd run.",
+    "hypotheses": "Consecutive blocks, retaining the unordered pairs and each unpaired last wait. Same positive odd run. The two-sided affinity estimate (44a) uses the same unordered disclosure and the full ordered-list error.",
     "status": "proved",
     "sources": [
       "GEN.P04",
@@ -17046,71 +17074,83 @@
     "certificates": [
       "Certificates/ch21_directions.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM006",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM006 · Session 057 · 16 December 2026 · Undo the observations by the affine offset relation at fixed expenditure. Average conditional affinities over independent disclosures. Transfer back with the ordered-list TV.",
     "supersedes": null
   },
   {
     "id": "CH21.PROP006",
     "title": "The cost of isolating a prescribed set of switches",
-    "hypotheses": "Fixed pair disclosures and nonnegative weights of positive retained mass. Count disjoint consecutive switch runs.",
+    "hypotheses": "Fixed pair disclosures and nonnegative weights of positive retained mass. Count disjoint consecutive switch runs. The exact rounding cost uses one unweighted interval and its retained index classes. Equation (46a) concerns unrestricted legal launches intersected with a compatible index progression and a nonempty external slice.",
     "status": "proved",
     "sources": [
       "GEN.P29",
       "GEN.P31",
-      "ISO.R30"
+      "ISO.R30",
+      "GEN.P28"
     ],
     "uses": [
       "CH21.THM006",
       "CH19.LEM002",
       "CH19.LEM008",
-      "CH01.LEM003"
+      "CH01.LEM003",
+      "CH04.THM003"
     ],
     "figures": [
-      "Figures/Original/CH21-12.svg"
+      "Figures/Original/CH21-12.svg",
+      "Figures/Original/CH21-11a.svg"
     ],
     "lean": [
-      "Lean/Checked/WindowDirections.lean"
+      "Lean/Checked/WindowDirections.lean",
+      "Lean/Checked/ShortWindows.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch21_directions.py"
+      "Certificates/ch21_directions.py",
+      "Certificates/book7_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP006",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP006 · Session 057 · 16 December 2026 · Fold the full weights before restriction, bound the selected range and telescope the integer lifts over each run. Residue observations may merge retained classes. · The root-adjusted order gives the numerical period. Intersecting two directions uses their least common multiple.",
     "supersedes": null
   },
   {
     "id": "CH21.COR006",
     "title": "Equal expenditure can attain the indivisible optimum",
-    "hypotheses": "The two modular power conditions on eight ninths and the specified consecutive pairs. Independent fair orientations for the exact offset count.",
+    "hypotheses": "The two modular power conditions on eight ninths and the specified consecutive pairs. Independent fair orientations for the exact offset count. Complement all free orientations simultaneously to locate the exceptional tick. Equation (48a) allocates an arbitrary positive integer budget to available complete phase permutations. It is an optimum for labelled votes.",
     "status": "proved",
     "sources": [
       "GEN.P01",
       "GEN.P06",
-      "GEN.P31"
+      "GEN.P31",
+      "ISO.R19",
+      "ISO.R29"
     ],
     "uses": [
       "CH21.PROP006",
       "CH21.THM006",
       "CH19.LEM008",
-      "CH01.LEM003"
+      "CH01.LEM003",
+      "CH07.THM005",
+      "CH16.LEM007",
+      "CH07.LEM002"
     ],
     "figures": [
       "Figures/Original/CH21-12.svg"
     ],
     "lean": [
-      "Lean/Checked/WindowDirections.lean"
+      "Lean/Checked/WindowDirections.lean",
+      "Lean/Checked/ShortWindows.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch21_directions.py"
+      "Certificates/ch21_directions.py",
+      "Certificates/book7_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR006",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR006 · Session 057 · 16 December 2026 · Squaring permutes the run phases up to signs. The nonconstant Fourier magnitudes force rounded counts. Complementation reflects the count histogram about its exceptional cell. · Price every cell of a leaf at its requested weight. The largest fractional gains determine the joint optimum.",
     "supersedes": null
   },
   {
     "id": "CH21.LEM007",
     "title": "The shape of the unfinished turns",
-    "hypotheses": "Full odd-prime list, length greater than p and at most its square. The limit requires L divided by p tending to infinity.",
+    "hypotheses": "Full odd-prime list, length greater than p and at most its square. The limit requires L divided by p tending to infinity. Formula (50a) locates both the weighted tent maximum and the optimal positive grid width at finite size.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -17132,13 +17172,13 @@
     "certificates": [
       "Certificates/ch21_transition.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM007",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM007 · Session 057 · 16 December 2026 · Integrate terminal-band discrepancies to control the weighted mean and both one-sided slopes. Beyond the permitted interval the loss grows at least quadratically.",
     "supersedes": null
   },
   {
     "id": "CH21.THM007",
     "title": "Every possible limiting profile of the grid error",
-    "hypotheses": "All short lengths with L over p tending to infinity and L over P tending to zero. Positive excess at prescribed length.",
+    "hypotheses": "All short lengths with L over p tending to infinity and L over P tending to zero. Positive excess at prescribed length. In (52a) the positive profile determines the interior measure and the combined endpoint mass.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -17160,13 +17200,13 @@
     "certificates": [
       "Certificates/ch21_transition.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM007",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM007 · Session 057 · 16 December 2026 · Pass to a weak limit and use a finite mesh for uniform convergence. Quantile sampling on the heavy primes and CRT realize each limit. One-sided derivatives recover the interior masses.",
     "supersedes": null
   },
   {
     "id": "CH21.PROP007",
     "title": "Reciprocal prime weight on an interior sector",
-    "hypotheses": "Interior lengths in (53), full odd-prime list. Uses the Siegel–Walfisz theorem in the stated form.",
+    "hypotheses": "Interior lengths in (53), full odd-prime list. Uses the Siegel–Walfisz theorem in the stated form. The extension (54a) is uniform up to the ends, for positive widths through half a turn and their reflections.",
     "status": "proved",
     "sources": [
       "ARC.S07.04",
@@ -17188,13 +17228,13 @@
     "certificates": [
       "Certificates/ch21_transition.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP007",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP007 · Session 057 · 16 December 2026 · Use the convolution identity at large denominators and Siegel–Walfisz with exponents 61 and 140 at small ones. Separate the primes through the reciprocal width before handling the remaining blocks.",
     "supersedes": null
   },
   {
     "id": "CH21.COR007",
     "title": "The sharp transition for continuous angular discrepancy",
-    "hypotheses": "Continuous Haar, all odd-prime columns and L over p tending to infinity. Exact dominance requires the strict asymptotic gap in (56).",
+    "hypotheses": "Continuous Haar, all odd-prime columns and L over p tending to infinity. Exact dominance requires the strict asymptotic gap in (56). When the scale ratio tends to one eighth, equation (56a) permits ties.",
     "status": "proved",
     "sources": [
       "ISO.R38",
@@ -17216,13 +17256,13 @@
     "certificates": [
       "Certificates/ch21_transition.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR007",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR007 · Session 057 · 16 December 2026 · Interior scores have a quadratic loss from the half turn. For the two end regions keep the exact grid jumps and compare the reciprocal loss with the unfinished turns.",
     "supersedes": null
   },
   {
     "id": "CH21.LEM008",
     "title": "One random start controls every sector",
-    "hypotheses": "Uniform start modulo the product of active primes and any fixed admissible step. Grid-centred sector counts.",
+    "hypotheses": "Uniform start modulo the product of active primes and any fixed admissible step. Grid-centred sector counts. In (58a) omit complete turns and use the exact length of the range of each increment.",
     "status": "proved",
     "sources": [
       "GEN.P08",
@@ -17245,13 +17285,13 @@
     "certificates": [
       "Certificates/ch21_placement.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM008",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM008 · Session 057 · 16 December 2026 · CRT makes the rotations independent. Bound the second derivative of the logarithmic moment function by the squared half-range. Apply the dyadic estimate to the reduced scale.",
     "supersedes": null
   },
   {
     "id": "CH21.THM008",
     "title": "The limiting fluctuations of an ordinary translated interval",
-    "hypotheses": "Uniform translate, consecutive integers, full odd list, length greater than p and at most its square with diverging ratio to p.",
+    "hypotheses": "Uniform translate, consecutive integers, full odd list, length greater than p and at most its square with diverging ratio to p. Equation (60a) allows longer windows in the short range along subsequences with a limiting square-weighted remainder law.",
     "status": "proved",
     "sources": [
       "GEN.P08",
@@ -17262,7 +17302,8 @@
       "CH21.LEM008",
       "CH21.LEM007",
       "CH20.COR004",
-      "CH21.PROP003"
+      "CH21.PROP003",
+      "CH21.THM007"
     ],
     "figures": [
       "Figures/Original/CH21-15.svg"
@@ -17274,13 +17315,13 @@
     "certificates": [
       "Certificates/ch21_placement.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM008",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM008 · Session 057 · 16 December 2026 · Integrate the overlap of two arcs after taking complements. Independence and bounded third moments give finite-dimensional convergence. Dyadic control yields tightness and uniform integrability.",
     "supersedes": null
   },
   {
     "id": "CH21.PROP008",
     "title": "A stride that minimizes every sector at once",
-    "hypotheses": "One stride chosen before the start and the arc. Selected active primes for the finite rule. Full odd list for eventual continuous dominance.",
+    "hypotheses": "One stride chosen before the start and the arc. Selected active primes for the finite rule. Full odd list for eventual continuous dominance. Equation (62a) concerns simultaneous minimization for every arc, with signs chosen independently on the active primes.",
     "status": "proved",
     "sources": [
       "ISO.R38",
@@ -17301,15 +17342,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch21_placement.py"
+      "Certificates/ch21_placement.py",
+      "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP008",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP008 · Session 057 · 16 December 2026 · The inverse step gives a floor difference. Conversely each column must hit its own ceiling. Prefix errors then occupy consecutive residues, and the shifted overlap forces the signed inverse.",
     "supersedes": null
   },
   {
     "id": "CH21.COR008",
     "title": "The uniform short-window Primorial theorem",
-    "hypotheses": "Uniform indices on a coset. Each line in (63) has its own observation and extremum. Moving cutoffs use positive rows, with a unit step for the capped version. Finite signed box expansion with positive total mass for (64).",
+    "hypotheses": "Uniform indices on a coset. Each line in (63) has its own observation and extremum. Moving cutoffs use positive rows, with a unit step for the capped version. Finite signed box expansion with positive total mass for (64). The fractional bound (64a) charges each primitive prime coordinate at most once in a box.",
     "status": "proved",
     "sources": [
       "ISO.R30",
@@ -17324,6 +17366,7 @@
       "GEN.P31"
     ],
     "uses": [
+      "CH01.LEM001",
       "CH01.LEM003",
       "CH05.THM002",
       "CH16.LEM002",
@@ -17353,7 +17396,7 @@
     "certificates": [
       "Certificates/ch21_placement.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR008",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR008 · Session 057 · 16 December 2026 · Separate the five observations in (63). Use opposite ordering for full relative rows and consecutive indices for capped columns. Iterated Hölder combines mean-square gains across overlapping supports.",
     "supersedes": null
   },
   {

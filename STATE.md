@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 057 · 16 December 2026 · [Chapters 20 and 21 proof review](PROOF_AUDIT.md#session-057--16-december-2026--book-vii-proof-pass-for-chapters-20-and-21) · [Verification](Sessions/057.md) · Prompt 28 of 40 complete**
+
+The [Book VII reading copy](Tools/book7_reader.py) contains the 64 results of Chapters 20–21, 34 chapter figures, 70 Lean excerpts and an [analytic index](Foundations/Review/Book_VII_Analytic.md). The [ten comparisons](Foundations/Review/Book_VII_20_21.tsv) cover the Legendre interval, projections, strides, labelled populations and numerical slices. At cutoff thirteen only one translation gives equal fixed and moving survivor counts. Chapter 21 gives a necessary and sufficient test for the independence of two nonconstant finite clocks.
+
+**Next means prompt 29 of the [grand roadmap](GRAND_ROADMAP.md), Book VII, [Chapter 22](Chapters/CH22.md).** Use session 058. Review the four numbered entries and three supplements in the [queue](Ledger/proof-queue.tsv). Recheck taboo collisions, variance, the Dickman limit and sieve tolerances used by Chapters 25 and 26. Complete the Book VII offline HTML reading copy with Chapter 22 and its analytic inputs. Defer the full nine-book assembly until requested.
+
 **Session 056 · 16 December 2026 · [Chapters 18 and 19 proof review](PROOF_AUDIT.md#session-056--16-december-2026--book-vi-proof-pass-for-chapters-18-and-19) · [Verification](Sessions/056.md) · Prompt 27 of 40 complete**
 
 The complete [Book VI reading copy](Tools/book6_reader.py) includes the 128 results in Chapters 16–19, 69 chapter figures and 140 Lean excerpts. The [seven comparisons](Foundations/Review/Book_VI_18_19.tsv) cover integrated CCT bounds and the cooperation of symmetries. Chapter 18 gives an exact deletion threshold and the mixture cost for a common last row. Chapter 19 tracks pooled capacity and the information cost of a rare inherited label.

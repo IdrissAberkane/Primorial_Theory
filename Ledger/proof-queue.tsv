@@ -300,13 +300,13 @@ prompt	kind	id	destination	action	cited_here	check
 28	numbered	GEN.P07	CH21.LEM005 CH22.LEM001 CH01.PROP001	equivalent		Omit inactive primes and the empty term's zero error. Check ρ = 0 separately and require a fixed menu for the stated relative O(1/H) estimate.
 28	numbered	GEN.P10	CH20.LEM006 CH22.THM005	matched		Check the floor and the excluded multiple p² at u = 2. Keep the cutoff p fixed across each interval when comparing with a moving square-root cutoff.
 28	numbered	ISO.R42	CH20.LEM006 CH22.COR003	matched		Exclude u=1, remove the lower endpoint contribution and check the square p² is sieved out at the inclusive upper endpoint
-28	assignment	CH20 GEN.P03	CH01.LEM001	relocated	NONE	Retain the complete address modulus of the projected prime set before comparing the Legendre window with a full period.
-28	assignment	CH20 GEN.P08	CH22.THM001	scope	NONE	Count taboo overlaps under translation before specializing to a window. A translated variance cannot decide the fixed start.
-28	assignment	CH21 GEN.P03	CH02.THM001	relocated	NONE	Use the product of active prime axes and its successor cycle to interpret supports varying with window length.
-28	assignment	CH21 GEN.P13	CH07.LEM002	relocated	NONE	Check that each short-window stride actually runs through the claimed clock. A shared factor shortens its orbit.
-28	assignment	CH21 GEN.P28	CH04.THM003	relocated	NONE	The slice period depends on the order of the carrier modulo the numerical constraint, including the corrected order at 109.
-28	assignment	CH21 ISO.R19	CH07.THM005	scope	NONE	An optimal boundary error for a complete cycle applies to prepared packets. Check the input weights before treating a short integer sample that way.
-28	assignment	CH21 ISO.R29	CH16.LEM007	relocated	NONE	Fix the input precision that determines the observed legal image. A prescribed direction can retain only part of the ternary clock.
+28	assignment	CH20 GEN.P03	CH01.LEM001	relocated	CH20.LEM001	Retain the complete address modulus of the projected prime set before comparing the Legendre window with a full period.
+28	assignment	CH20 GEN.P08	CH22.THM001	scope	CH20.LEM006	Count taboo overlaps under translation before specializing to a window. A translated variance cannot decide the fixed start.
+28	assignment	CH21 GEN.P03	CH02.THM001	relocated	CH21.LEM001	Use the product of active prime axes and its successor cycle to interpret supports varying with window length.
+28	assignment	CH21 GEN.P13	CH07.LEM002	relocated	CH21.LEM001	Check that each short-window stride actually runs through the claimed clock. A shared factor shortens its orbit.
+28	assignment	CH21 GEN.P28	CH04.THM003	relocated	CH21.PROP006	The slice period depends on the order of the carrier modulo the numerical constraint, including the corrected order at 109.
+28	assignment	CH21 ISO.R19	CH07.THM005	scope	CH21.COR006	An optimal boundary error for a complete cycle applies to prepared packets. Check the input weights before treating a short integer sample that way.
+28	assignment	CH21 ISO.R29	CH16.LEM007	relocated	CH21.COR006	Fix the input precision that determines the observed legal image. A prescribed direction can retain only part of the ternary clock.
 29	pass	VII · Chapter 22		verify		Recheck taboo collisions, variance, the Dickman limit and sieve tolerances used by Chapters 25 and 26.
 29	numbered	GEN.P08	CH22.LEM001 CH22.THM001	matched		Verify C(0) = ρ, H = 1 and the factor two. Chebyshev bounds a fraction of translates and cannot certify a specified start.
 29	numbered	GEN.P09	CH22.COR001	matched		Recount all 30030 circular starts for H = 156, 169, 390 and 1000. Check the first two moments against the overlap formula and the start convention against GEN-B033.

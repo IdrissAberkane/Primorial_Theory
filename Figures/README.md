@@ -482,6 +482,7 @@ Each [chapter figure](../Chapters/CH20.md) is a self-contained SVG. Run its gene
 | [20.8](Original/CH20-08.svg) | [Part D](../Tools/ch20_rows.py) | Two cutoffs on the same integers |
 | [20.9](Original/CH20-09.svg) | [Part E](../Tools/ch20_angles.py) | The same clocks in two different windows |
 | [20.10](Original/CH20-10.svg) | [Part E](../Tools/ch20_angles.py) | Four primes with two equal sums |
+| [20.10a](Original/CH20-10a.svg) | [Two cutoffs](../Tools/book7_figure.py) | At thirteen the maximum fixed score and minimum moving score both equal 33. Just one translation attains both. |
 | [20.11](Original/CH20-11.svg) | [Part F](../Tools/ch20_sieve.py) | Twenty-seven zeros disappear |
 | [20.12](Original/CH20-12.svg) | [Part F](../Tools/ch20_sieve.py) | Which prime labels occur together? |
 | [20.13](Original/CH20-13.svg) | [Part G](../Tools/ch20_circulation.py) | How the moving cutoff changes total spin |
@@ -510,6 +511,7 @@ Each [chapter figure](../Chapters/CH21.md) is a self-contained SVG. Run its gene
 | [21.9](Original/CH21-09.svg) | [Part E](../Tools/ch21_interactions.py) | Charge each pair of first hits once |
 | [21.10](Original/CH21-10.svg) | [Part E](../Tools/ch21_interactions.py) | The first impossible pair |
 | [21.11](Original/CH21-11.svg) | [Part F](../Tools/ch21_directions.py) | Two readings from one path |
+| [21.11a](Original/CH21-11a.svg) | [Numerical slices](../Tools/book7_figure.py) | At 109 the first three supports have three, nine and 27 cells. An added stride restores a nine-cell support. |
 | [21.12](Original/CH21-12.svg) | [Part F](../Tools/ch21_directions.py) | Sixteen votes at twelve bits |
 | [21.13](Original/CH21-13.svg) | [Part G](../Tools/ch21_transition.py) | Three lengths on the same prime grids |
 | [21.14](Original/CH21-14.svg) | [Part G](../Tools/ch21_transition.py) | Only three lengths beat the zero angle here |

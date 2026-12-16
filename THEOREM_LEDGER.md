@@ -522,7 +522,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH19.THM008](Chapters/CH19.md) | Joint Haarness inside the actual ancestor fibres | proved | CH19.LEM002, CH19.THM002, CH19.LEM007, CH19.PROP007, CH19.COR007, CH19.LEM008 | partial |
 | [CH19.PROP008](Chapters/CH19.md) | Spin transported across a packet | proved | CH05.COR002, CH05.THM002, CH05.PROP001, CH13.LEM001, CH19.LEM001 | partial |
 | [CH19.COR008](Chapters/CH19.md) | The grand cooperation theorem for arithmetic volumes | proved | CH19.THM002, CH19.COR002, CH19.THM008, CH19.PROP008, CH19.COR006, CH19.THM006, CH03.THM002, CH05.PROP001, CH19.PROP006 | partial |
-| [CH20.LEM001](Chapters/CH20.md) | The two costs at any resolution | proved | CH01.PROP001, CH10.LEM002 | partial |
+| [CH20.LEM001](Chapters/CH20.md) | The two costs at any resolution | proved | CH01.PROP001, CH10.LEM002, CH01.LEM001 | partial |
 | [CH20.THM001](Chapters/CH20.md) | The limiting law and sharp extremes for a pair of primes | proved | CH20.LEM001, CH10.PROP001, CH10.LEM002 | partial |
 | [CH20.PROP001](Chapters/CH20.md) | Counting every subprimorial below a given error | proved | CH20.LEM001, CH01.LEM001 | partial |
 | [CH20.COR001](Chapters/CH20.md) | The information supplied by the third coordinate | proved | CH20.LEM001, CH20.THM001, CH10.LEM001, CH10.THM002 | partial |
@@ -542,7 +542,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH20.THM005](Chapters/CH20.md) | Typical prime tuples at growing order | proved | CH20.LEM005, CH01.LEM003, CH01.PROP001, CH05.PROP001, CH05.PROP003 | partial |
 | [CH20.PROP005](Chapters/CH20.md) | The exact pair test and a moving diagonal | proved | CH20.LEM005, CH01.PROP001, CH05.PROP003 | partial |
 | [CH20.COR005](Chapters/CH20.md) | A correlation invisible to every proper subtuple | proved | CH20.LEM005, CH05.PROP003, CH05.LEM001 | partial |
-| [CH20.LEM006](Chapters/CH20.md) | Equal survival and unequal reference populations | proved | CH01.LEM001 | partial |
+| [CH20.LEM006](Chapters/CH20.md) | Equal survival and unequal reference populations | proved | CH01.LEM001, CH20.THM004 | partial |
 | [CH20.THM006](Chapters/CH20.md) | The cost of the missing zeros | proved | CH20.LEM006, CH05.PROP001 | partial |
 | [CH20.PROP006](Chapters/CH20.md) | The logarithmic region for several simultaneous zeros | proved | CH20.THM006, CH01.PROP001, CH05.PROP001 | partial |
 | [CH20.COR006](Chapters/CH20.md) | The TV limit when every zero keeps its prime label | proved | CH20.PROP006, CH20.THM006, CH01.LEM001 | partial |
@@ -561,7 +561,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH07.PROP005](Chapters/CH07.md) | A tiling by the opening fork | proved | CH07.PROP004, CH07.THM008, CH07.THM009 | partial |
 | [CH07.THM010](Chapters/CH07.md) | Aperiodic order and its exact diffraction | proved | CH07.PROP005, CH07.THM008 | partial |
 | [CH07.COR006](Chapters/CH07.md) | What repeats across the whole tree? | proved | CH07.LEM001, CH07.COR001, CH07.THM008, CH07.PROP005 | partial |
-| [CH21.LEM001](Chapters/CH21.md) | The exact cost of a mask inside the accessible coset | proved | CH01.PROP001, CH16.PROP001 | partial |
+| [CH21.LEM001](Chapters/CH21.md) | The exact cost of a mask inside the accessible coset | proved | CH01.PROP001, CH16.PROP001, CH02.THM001, CH20.LEM001, CH07.LEM002 | partial |
 | [CH21.THM001](Chapters/CH21.md) | A single prime exchange approaches the worst projection | proved | CH21.LEM001, CH01.LEM001 | partial |
 | [CH21.PROP001](Chapters/CH21.md) | What a sparse set of active primes can conceal | proved | CH21.LEM001, CH21.THM001 | partial |
 | [CH21.COR001](Chapters/CH21.md) | The sharp transition at every order | proved | CH21.LEM001, CH21.THM001, CH21.PROP001 | partial |
@@ -583,16 +583,16 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH21.COR005](Chapters/CH21.md) | The sharp threshold already occurs for divisibility | proved | CH21.PROP005, CH01.LEM001 | partial |
 | [CH21.LEM006](Chapters/CH21.md) | The expenditure threshold at every start | proved | CH19.LEM002, CH19.THM002 | partial |
 | [CH21.THM006](Chapters/CH21.md) | Joint residues with the expenditure of each pair disclosed | proved | CH21.LEM006, CH19.LEM002, CH19.LEM008, CH19.COR007 | partial |
-| [CH21.PROP006](Chapters/CH21.md) | The cost of isolating a prescribed set of switches | proved | CH21.THM006, CH19.LEM002, CH19.LEM008, CH01.LEM003 | partial |
-| [CH21.COR006](Chapters/CH21.md) | Equal expenditure can attain the indivisible optimum | proved | CH21.PROP006, CH21.THM006, CH19.LEM008, CH01.LEM003 | partial |
+| [CH21.PROP006](Chapters/CH21.md) | The cost of isolating a prescribed set of switches | proved | CH21.THM006, CH19.LEM002, CH19.LEM008, CH01.LEM003, CH04.THM003 | partial |
+| [CH21.COR006](Chapters/CH21.md) | Equal expenditure can attain the indivisible optimum | proved | CH21.PROP006, CH21.THM006, CH19.LEM008, CH01.LEM003, CH07.THM005, CH16.LEM007, CH07.LEM002 | partial |
 | [CH21.LEM007](Chapters/CH21.md) | The shape of the unfinished turns | proved | CH21.PROP003, CH20.COR004, CH05.PROP003 | partial |
 | [CH21.THM007](Chapters/CH21.md) | Every possible limiting profile of the grid error | proved | CH21.PROP003, CH21.LEM007, CH01.LEM001 | partial |
 | [CH21.PROP007](Chapters/CH21.md) | Reciprocal prime weight on an interior sector | proved | CH05.LEM004, CH05.LEM002, CH20.THM008 | partial |
 | [CH21.COR007](Chapters/CH21.md) | The sharp transition for continuous angular discrepancy | proved | CH21.THM003, CH21.LEM007, CH21.PROP007 | partial |
 | [CH21.LEM008](Chapters/CH21.md) | One random start controls every sector | proved | CH01.LEM001, CH14.LEM004, CH21.LEM003, CH21.PROP003 | partial |
-| [CH21.THM008](Chapters/CH21.md) | The limiting fluctuations of an ordinary translated interval | proved | CH21.LEM008, CH21.LEM007, CH20.COR004, CH21.PROP003 | partial |
+| [CH21.THM008](Chapters/CH21.md) | The limiting fluctuations of an ordinary translated interval | proved | CH21.LEM008, CH21.LEM007, CH20.COR004, CH21.PROP003, CH21.THM007 | partial |
 | [CH21.PROP008](Chapters/CH21.md) | A stride that minimizes every sector at once | proved | CH01.LEM001, CH21.LEM003, CH21.THM003, CH21.PROP007 | partial |
-| [CH21.COR008](Chapters/CH21.md) | The uniform short-window Primorial theorem | proved | CH01.LEM003, CH05.THM002, CH16.LEM002, CH21.LEM001, CH21.COR001, CH21.LEM002, CH21.THM002, CH21.PROP002, CH21.THM003, CH21.COR003, CH21.THM004, CH21.THM005, CH21.COR005, CH21.LEM006, CH21.THM006, CH21.PROP006, CH21.COR007, CH21.PROP008 | partial |
+| [CH21.COR008](Chapters/CH21.md) | The uniform short-window Primorial theorem | proved | CH01.LEM001, CH01.LEM003, CH05.THM002, CH16.LEM002, CH21.LEM001, CH21.COR001, CH21.LEM002, CH21.THM002, CH21.PROP002, CH21.THM003, CH21.COR003, CH21.THM004, CH21.THM005, CH21.COR005, CH21.LEM006, CH21.THM006, CH21.PROP006, CH21.COR007, CH21.PROP008 | partial |
 | [CH22.LEM001](Chapters/CH22.md) | Which translates can survive together? | proved | CH01.LEM001, CH21.LEM001 | partial |
 | [CH22.THM001](Chapters/CH22.md) | The joint law of translated windows | proved | CH22.LEM001, CH01.PROP001 | partial |
 | [CH22.PROP001](Chapters/CH22.md) | Recovering the spans between survivors | proved | CH22.THM001, CH01.PROP001 | partial |

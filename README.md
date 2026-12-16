@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Book VII, Chapters 20–21](Sessions/057.md) opens the [offline HTML reading copy](Tools/book7_reader.py) with 64 reviewed results and an [analytic index](Foundations/Review/Book_VII_Analytic.md). [Chapter 20](Chapters/CH20.md) counts the translations preserving the same survivor total at two cutoffs. [Chapter 21](Chapters/CH21.md) finds when two clocks are independent on an interval and how restrictions change the reachable residues.
+
 [Book VI, Chapters 16–19](Sessions/056.md) brings all 128 reviewed results together in the [offline HTML reader](Tools/book6_reader.py). [Chapter 18](Chapters/CH18.md) finds the exact number of deletions that preserve the zero-sector formula. [Chapter 19](Chapters/CH19.md) measures the cost of selecting a rare ancestral label after combining symmetries.
 
 [Book VI, Chapters 16–17](Sessions/055.md) includes the reviewed [multiscale boundary tensor](Chapters/CH17.md). [The offline HTML reader](Tools/book6_reader.py) now covers 64 results. It shows which cancellations survive a cut, how six Pascal–Muhammad layers balance, and how to select one packet placement across resolutions.

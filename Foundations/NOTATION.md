@@ -153,13 +153,17 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | Notation | Convention |
 |---|---|
 | $a,d,L,M,R$ | Sample the indices of $a+dt$, $0\le t<L$. The active primorial is $M=P/\gcd(P,d)$ and the observed period is $R=Q/\gcd(Q,d)$ for $Q\mid P$. A frozen prime gives a fixed label. |
+| $Y,Z,h,D,\delta_s$ in (2a) | Reading modulo $Q$, second index clock, its period, common period and entropy deficit of the uniform indices reduced modulo $s$. |
 | $W_k,B,\lambda,\Gamma$ in A | Largest TV on at most $k$ active primes, product of the $k$ largest, ratio $L/B$ and upper envelope of the one-period TV. In (63) the product is $B_k$. |
 | $A_D(L),U_D(L),W_M(L)$ in B | Sum of squared character averages on exact active conductor $D$, the same sum for unnormalized visits, and $L$ times the largest mean square. |
 | $j_q,y_q,h,H_L$ in C and G | $j_q=[L]_q$, $y_q=j_q/q$, $h(y,t)=\min(y,t)-yt$. In the rectangle $H_L(t)=\sum qh(y_q,t)$. |
 | $D_*,B_*$ | Worst absolute angular count errors over shifts, admissible strides and arcs, against continuous and separate grid Haar respectively. Use the retained index sets specified in C. |
 | $D_t,D_t^*$ in D | Largest whole-list or band error on a single row of active odd clocks, divided by the size of the full odd list. Norms average over progression indices. |
 | $V_\kappa,V_*,u$ in E | Worst TV for at most $\kappa$ labelled residues per prime, TV for divisibility on $1,\ldots,L$, and $u=\log L/\log p$. |
+| $e_S,c,j$ in (34a) | Excess simultaneous-hit count, number of marked addresses and length of the last incomplete turn. |
 | $R,h,K,W_i$ in F | Accessible input period, usable binary budget, total number of accelerated steps and the unordered pairs of waits disclosed in block $i$. Use the actual positive odd run of F. |
+| $T,h,D,g,K$ in (46a) | External slice period, index stride, combined step, its gcd with the ternary resolution and accessible support. |
+| $p_w,f_i,B$ in (48a) | Target leaf mass, sorted fractional cell targets and the integer budget after rounding each target down. |
 | $K,A,U,J_p$ in G | Number of odd primes, $pK$, reciprocal sum of the odd primes and sector loss $\sum_q\{qt\}/q$. In (22) alone $U$ is the sum of the primes. |
 | $G,T,Z,d_0$ in H | Spread excess on a prefix, square root of the sum of the squared primes, limiting Gaussian process and a step inverse to $L$ on the primes not dividing it. |
 | $\mathcal B_D$ in (64) | RMS bound at exact order $D$ from a signed box decomposition. Each box has its own lengths and common integer directions. |
@@ -169,11 +173,14 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | Notation | Convention |
 |---|---|
 | $F(x),G(x)$ in A | Total variation and entropy deficit at the scale $x=Q/L$ for a uniform integer. Conditional slices use their own lengths. |
+| $B(y)$ in (8a) | Conditional entropy still needed when the product of the first three primes read is $yL$ with $0<y\le1$. |
 | $A_D,\nu,\nu_+$ in B | Squared Fourier mass on exact conductor $D$, its normalized distribution including the constant and its distribution with the constant removed. Use $\nu_+$ only when $L<P$. |
 | $W_A,K$ in C | Joint midpoint parity projection, and number of common visits before and after a partial mirror. Here the prime two reverses parity. |
 | $T,d(n,x),D(n,x)$ in D | $T=n/p$. Band supremum and full-row angular discrepancy use the whole odd-prime list through $x$, with $x=p$ or $x=\sqrt n$. |
 | $T_f,T_m$ in E | Common lengths for one prime tuple at fixed or moving cutoff. The moving list requires the largest square to have entered. |
 | $F,R,R^-$ in F | Fixed, inclusive moving and strict moving lists including two. Every integer is one vote in each sieve experiment. |
+| $Z_F(t),Z_R(t)$ following (42a) | Surviving integers when one common shift changes the readings while the prime lists stay attached to the original rows. |
+| $D_X^*$ in (62a) | Maximum number of arbitrary cell deletions preserving the zero-sector formula in the specified region. |
 | $F,R,W$ in G–H | Fixed rectangle, relative region and removed wedge on **odd** primes. Each cell has one vote. The convention for $R$ also determines $W$. Write $K=\pi(p)-1$, $A=pK$, $s=0$ inclusive and $s=1$ strict. |
 | $M_X,Z_X,U_X,B_X$ | Cell count, number of zero angles, sum of reciprocal primes over cells and signed count after subtracting the individual grid means. |
 | $d_{\rm cell},d_{\rm prime},d_{\rm angle},d_{\rm arc}$ | TV on cells, prime labels or exact angles, followed by the supremum of probability differences on single arcs. These compare the two cutoffs with separate denominators. |
