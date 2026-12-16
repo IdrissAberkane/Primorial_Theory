@@ -637,3 +637,5 @@ Each [chapter figure](../Chapters/CH24.md) is a self-contained SVG. Run its gene
 | [24.14](Original/CH24-14.svg) | [Part G](../Tools/ch24_hurwitz.py) | The missing seeds must reproduce their own mass |
 | [24.15](Original/CH24-15.svg) | [Part H](../Tools/ch24_detection.py) | How the root can hide an omission |
 | [24.16](Original/CH24-16.svg) | [Part H](../Tools/ch24_detection.py) | What it costs to miss a seed |
+| [24.17](Original/CH24-17.svg) | [Binary stability](../Tools/ch24_frontier.py) | Sharp loss on the cube with one missing corner |
+| [24.18](Original/CH24-18.svg) | [Late weight](../Tools/ch24_frontier.py) | Lower bounds from tests with one through eleven trits |

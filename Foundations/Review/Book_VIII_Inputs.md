@@ -87,3 +87,29 @@ CH23.THM034 starts from complete tiles of legal waits. On a diagonal, CH23.THM03
 The original fraction of a turn is recovered by the logarithmic reading in CH23.THM040. The raw fraction of the exponentially larger modulus has a different mean. CH23.THM042 varies the exponent over a full period and measures the assembled angle. These three averages have different denominators. In CH23.THM039 the offset one lands at the middle tick on every axis. For an offset $a\ge2$ start from a face with $W_F\ge2^a-1$ and $D_F>2a$. Toggling one or more additional indices $q\ge a$ over every subset with equal weight places exactly half the images on each side.
 
 In CH23.THM043 covariance compares two physical intervals against their actual marginals. For a source fraction $\alpha>0$ divide the bound by $\alpha$ to condition, then use the target marginal estimate once. Equation (190a) improves the Mersenne rate at odd prime indices. At a fixed vertical address CH23.THM044 gives a resonance test instead. For legal waits the binary correction in (192a) shifts the surviving frequencies by half a period when $L/m$ is even. CH23.THM045 measures the second disclosure against the image of its actual reference. A repeatedly observed invertible label retains all the information of the original observation.
+
+## Chapter 24 · Can the observations identify the population?
+
+CH24.LEM001 counts the sites carrying a signed difference after common mass has cancelled. Each histogram reports joint cells on a chosen set of coordinates. Pairing individual observations across different histograms changes the problem. CH24.THM001 classifies the first invisible differences. CH24.PROP001 measures the shortest span with that minimal support. CH24.COR001 allows arbitrary support. The distinction accounts for the two different answers on the opening wheel.
+
+In CH24.CONJ001 a cube with one missing vertex forces a stability loss of order $n\log n$. The conjecture concerns a polynomial upper bound in all dimensions. The binary reduction preserves the signed weights but may require many questions. This is why the sharp answer when just one bit is unread does not decide the general question.
+
+## What is the denominator of the prime count?
+
+CH24.LEM002 uses the same band at both endpoints. CH24.THM002 first counts incidences, then pays for integers represented twice. Under the fixed-band hypotheses the number of hit integers in an interval of length $H$ is asymptotic to $H\log(\beta/\alpha)/\log X$, where $X=\sqrt n$. CH24.PROP002 samples a hit integer with equal weight. Its divisor is asymptotically uniform in logarithmic scale. Reading the cofactor as well requires control of the residue modulus relative to the interval length.
+
+CH24.LEM003 permits an empty interval in the decomposition of a weighted law. The common mean length must still be restored. CH24.THM003 maximizes over starts. CH24.PROP003 averages the squared error over translations before optimizing the shape. CH24.COR003 permits deletions after the sieve is read.
+
+## Does equilibrium determine a numerical root?
+
+CH24.COR004 holds for a uniform endpoint at the prescribed exact V cost and horizontal pattern. In the growing-depth regime the limiting run fluctuation has mean $3/8$ and variance $9/32$. Its right and left tails decay at rates two and six. Drawing an integer uniformly would give a different sampling rule.
+
+The systems in CH24.THM005 have identical stationary ternary laws and two possible counts of numerical roots. CH24.PROP005 specifies exactly which labels are hidden before testing the remaining information. In the original ACV tree, CH24.THM006 uses a V ceiling and allows all horizontal depths. CH24.COR006 counts a selected family with exact phase coverage inside that sparse population. These examples test the direction of the inference from phase data.
+
+## Which mass is still absent?
+
+At $s=9/8$ use all odd endpoints once, including every terminal V tail. CH24.LEM007 distinguishes the horizontal letter count from the historical run count. CH24.THM007 gives sufficient repeated contractions. CH24.PROP007 identifies a boundary term before taking the limit. CH24.COR007 turns the limiting A share into a necessary and sufficient test for full coverage.
+
+In Chapter 24 H, $H$ is total physical mass and $U_k$ is the mass still absent at depth $k$. The identity $U_k/H=U_\infty/H+D_k$ separates permanent omissions from future arrivals. CH24.THM008 reads the permanent fraction from the root cell. CH24.PROP008 prices the omission of a complete seed ray. CH24.COR008 gives the equivalence between a logarithmic first-hit bound on reached inputs and an exponential upper estimate for $D_k$.
+
+The lower estimate in CH24.CONJ002 uses all late seeds at once. The test function records eleven trits and the launch reads one extra trit for the exact division. The bound is applied to each generation before the test weights are removed. A positive exponential rate would require the generating series in (68) to converge at some argument strictly between one and $20/17$. The conjecture asks for that convergence.

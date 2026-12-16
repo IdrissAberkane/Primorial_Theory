@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt24-17-title pt24-17-desc">
+<title id="pt24-17-title">Seven weights on a cube with one missing corner</title>
+<desc id="pt24-17-desc">Two squares for the third bit. Adjacent signed weights add to plus or minus one. The total on each side is six.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 24      ·      FIG. 24.17</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Seven weights on a cube with one missing corner</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Read the first two bits. Each pair of vertices then supplies a single signed sum.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="153" y="179" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Third bit 0</text>
+<line x1="81" y1="251" x2="225" y2="251" stroke="#516779" stroke-width="2"/>
+<line x1="81" y1="408" x2="225" y2="408" stroke="#516779" stroke-width="2"/>
+<line x1="81" y1="251" x2="81" y2="408" stroke="#516779" stroke-width="2"/>
+<line x1="225" y1="251" x2="225" y2="408" stroke="#516779" stroke-width="2"/>
+<circle cx="81" cy="251" r="34" fill="#E1ECFB"/>
+<text x="81" y="260" font-size="26" fill="#516779" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="58" y="293" width="46" height="22" rx="3" fill="#FCFCF8"/>
+<text x="81" y="310" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">000</text>
+<circle cx="225" cy="251" r="34" fill="#FCE5D5"/>
+<text x="225" y="260" font-size="26" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="202" y="293" width="46" height="22" rx="3" fill="#FCFCF8"/>
+<text x="225" y="310" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">100</text>
+<circle cx="81" cy="408" r="34" fill="#FCE5D5"/>
+<text x="81" y="417" font-size="26" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="58" y="450" width="46" height="22" rx="3" fill="#FCFCF8"/>
+<text x="81" y="467" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">010</text>
+<circle cx="225" cy="408" r="34" fill="#DBF0E9"/>
+<text x="225" y="417" font-size="26" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+2</text>
+<rect x="202" y="450" width="46" height="22" rx="3" fill="#FCFCF8"/>
+<text x="225" y="467" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">110</text>
+<text x="435" y="179" font-size="19" fill="#102D47" font-weight="650" text-anchor="middle" letter-spacing="0">Third bit 1</text>
+<line x1="363" y1="251" x2="507" y2="251" stroke="#516779" stroke-width="2"/>
+<line x1="363" y1="408" x2="507" y2="408" stroke="#516779" stroke-width="2"/>
+<line x1="363" y1="251" x2="363" y2="408" stroke="#516779" stroke-width="2"/>
+<line x1="507" y1="251" x2="507" y2="408" stroke="#516779" stroke-width="2"/>
+<circle cx="363" cy="251" r="34" fill="#FCE5D5"/>
+<text x="363" y="260" font-size="26" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−1</text>
+<rect x="340" y="293" width="46" height="22" rx="3" fill="#FCFCF8"/>
+<text x="363" y="310" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">001</text>
+<circle cx="507" cy="251" r="34" fill="#DBF0E9"/>
+<text x="507" y="260" font-size="26" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+2</text>
+<rect x="484" y="293" width="46" height="22" rx="3" fill="#FCFCF8"/>
+<text x="507" y="310" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">101</text>
+<circle cx="363" cy="408" r="34" fill="#DBF0E9"/>
+<text x="363" y="417" font-size="26" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+2</text>
+<rect x="340" y="450" width="46" height="22" rx="3" fill="#FCFCF8"/>
+<text x="363" y="467" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">011</text>
+<circle cx="507" cy="408" r="34" fill="#FCE5D5"/>
+<text x="507" y="417" font-size="26" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−3</text>
+<rect x="484" y="450" width="46" height="22" rx="3" fill="#FCFCF8"/>
+<text x="507" y="467" font-size="16" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">111</text>
+<line x1="585" y1="166" x2="585" y2="462" stroke="#CCD9DB" stroke-width="1"/>
+<text x="668" y="180" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Read</text>
+<text x="770" y="180" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Sum</text>
+<text x="893" y="180" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Gap</text>
+<text x="668" y="234" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">00</text>
+<text x="770" y="234" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">0 − 1</text>
+<rect x="850" y="205" width="86" height="42" rx="6" fill="#FCE5D5"/>
+<text x="893" y="234" font-size="21" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−1</text>
+<text x="668" y="299" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">01</text>
+<text x="770" y="299" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">−1 + 2</text>
+<rect x="850" y="270" width="86" height="42" rx="6" fill="#DBF0E9"/>
+<text x="893" y="299" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="668" y="364" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<text x="770" y="364" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">−1 + 2</text>
+<rect x="850" y="335" width="86" height="42" rx="6" fill="#DBF0E9"/>
+<text x="893" y="364" font-size="21" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">+1</text>
+<text x="668" y="429" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">11</text>
+<text x="770" y="429" font-size="19" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">2 − 3</text>
+<rect x="850" y="400" width="86" height="42" rx="6" fill="#FCE5D5"/>
+<text x="893" y="429" font-size="21" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">−1</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Divide by six to obtain probabilities. Every two-bit gap is 1/6 in magnitude. The full TV distance is one.</text>
+</g>
+</svg>

@@ -166,10 +166,15 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
         return jump(target,val)
 
     def inline(t):
+        if ch=='CH24':
+            # Whole-chapter links in the inventory use the corresponding input index.
+            t=t.replace('[CH19.THM003 and THM008](CH19.md)','CH19.THM003 and CH19.THM008')
+            t=re.sub(r'\[(CH\d{2}\.\w+\d{3})\]\(CH\d{2}\.md\)',lambda z:z[1],t)
+            t=re.sub(r'\]\((CH\d{2}\.md)\)',lambda z:'](../Chapters/'+z[1]+')',t)
         # Resolve Markdown links separately to keep IDs out of attributes and code.
         def render(part):
             a=references.sub(ref,escape(part,quote=False))
-            a=re.sub(r'\[([A-Z])\]\(#([a-z-]+)\)',lambda z:jump(z[2],z[1]),a)
+            a=re.sub(r'\[([A-Z]|closing inventory)\]\(#([a-z-]+)\)',lambda z:jump(z[2],z[1]),a)
             a=re.sub(r'\*\*(.*?)\*\*',r'<strong>\1</strong>',a)
             a=re.sub(r'\*([^*]+?)\*',r'<em>\1</em>',a)
             a=re.sub(chr(96)+r'(.+?)'+chr(96),r'<code>\1</code>',a)
@@ -225,8 +230,11 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
             parts.append(close(key))
             key,title=b[4:].split(' · ',1)
             record=data[key]
-            require(original_titles[key]==record['title'] and record['status']=='proved' and record['lean_status']=='partial',key+' title or status')
+            expected_status='open' if '.CONJ' in key else 'proved'
+            require(original_titles[key]==record['title'] and record['status']==expected_status and record['lean_status']=='partial',key+' title or status')
             first=art_id(record['figures'][0])
+            if record['status']=='open':
+                title='Open conjecture · '+title
             parts.append(f'<article id="{key}"><div class="byline">{jump(key,key)}{jump(first,"View figure")}</div><h3>{inline(title)}</h3>')
         elif b.startswith(('## ','#### ','##### ')):
             parts.append(close(key))
@@ -236,7 +244,7 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
                 parts.append('<h4 class="bridge">'+inline(title)+'</h4>')
         elif b.startswith('<a id='):
             require(re.fullmatch('<a id="[a-z-]+"></a>',b),'Unexpected anchor')
-            if j<len(blocks) and blocks[j].strip().startswith('#### '):
+            if j<len(blocks) and blocks[j].strip().startswith(('#### ','## ')):
                 parts.append(close(key))
                 key=None
             parts.append(b)
@@ -367,9 +375,12 @@ def render_book(book, chapters, counts, front, addon=None, *, forward=(), select
     for name,key in published.items():
         root=ET.parse(ROOT/art_paths[name]).getroot()
         out.append('<li><span>Figure '+name+'</span>'+jump(key,root.find(SVG_NS+'title').text)+'</li>')
+    conjectures=sum(row['status']=='open' for row in data.values())
+    counts_text=(f'All {results} results have written proofs.' if not conjectures else
+                 f'{results-conjectures} results have written proofs. The {conjectures} open conjectures include partial results and finite tests. Their Lean excerpts do not prove the conjectures.')
     out+=['</ul></section>'+aside+f'''<section id="evidence"><div class="label">{book} · Verification</div>
 <h2>Lean and numerical checks</h2>
-<p>All {results} results have written proofs. Each Lean excerpt checks the declaration shown with its definitions and hypotheses in the linked unit. Each result includes links to its figures and subsequent uses within {book}. The formal coverage of each result is partial. The programs below are included as text. Nothing runs when the page opens.</p>''']
+<p>{counts_text} Each Lean excerpt checks the declaration shown with its definitions and hypotheses in the linked unit. Each result includes links to its figures and subsequent uses within {book}. The formal coverage of each result is partial. The programs below are included as text. Nothing runs when the page opens.</p>''']
     for title,ext,scope in [('Lean units','.lean','Compiled with Lean 4.36.0. Open the unit to read its definitions, proofs and axiom checks.'),
                            ('Finite checks','.py','These programs check specified cases. Some read tables from the local manuscript or use other project files.')]:
         if ext=='.py':
@@ -400,7 +411,9 @@ def render_book(book, chapters, counts, front, addon=None, *, forward=(), select
     require(expected==found,'Formula order or annotation changed')
     print(len(expected),'expressions,',len(cites),'source references,',len(ids),'unique identifiers')
     for article in page.split('<article ')[1:]:
-        require(all(marker in article.split('</article>')[0] for marker in ('Statement','Proof','class="plain"','class="snippet"','View figure')),'Article incomplete')
+        content=article.split('</article>')[0]
+        headings=('Open conjecture','Status','Evidence and limit') if '.CONJ' in content.split('>')[0] else ('Statement','Proof')
+        require(all(tag in content for tag in headings+('class="plain"','class="snippet"','View figure')),'Article incomplete')
     return page
 
 

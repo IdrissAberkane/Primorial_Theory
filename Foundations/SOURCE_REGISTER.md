@@ -32,6 +32,8 @@ The counts below preserve the provisional comparisons of session 045. [Session 0
 
 [Session 060](../Sessions/060.md) reviews the [65 results in Chapter 23 I–P](../PROOF_AUDIT.md#session-060--16-december-2026--book-viii-proof-pass-for-chapter-23-ip). Prompt 31 has no numbered, supplementary or reassigned passage in the queue. The complete reading copy links 77 distinct source locations.
 
+[Session 061](../Sessions/061.md) records [36 comparisons](Review/Book_VIII_24.tsv) for Chapter 24. PFM.L24, PFM.L25, PFM.U02 and VX.U06 are checked against the exact run, wait and depth conventions. The other 32 assignments are traced to the earlier arguments that use them. The original source texts and IDs are preserved.
+
 ## What the entries mean
 
 Each source argument has a location and a specific test. For a chapter pass, start with the rows for its prompt in the proof checks. Read the corresponding source range and the chapter proof together. Apply the test under the stated domain. Record the result in the proof audit, including any correction, its downstream uses and any work still required before the book can be signed off. A reference records where a source was used. The destination column identifies where to examine the argument, even when no citation exists there.

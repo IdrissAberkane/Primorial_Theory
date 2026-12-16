@@ -19716,7 +19716,7 @@
   {
     "id": "CH24.LEM001",
     "title": "The fewest sites that can escape detection",
-    "hypotheses": "Two probability laws on one CRT wheel, all cylinders of order at most t, strictly fewer than d coordinates.",
+    "hypotheses": "Two probability laws on one CRT wheel, all cylinders of order at most t, strictly fewer than d coordinates. For (2a) the zero-order reading on every restricted table is controlled by its parent cylinder.",
     "status": "proved",
     "sources": [
       "ARC.S03.12",
@@ -19736,15 +19736,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_recovery.py"
+      "Certificates/ch24_recovery.py",
+      "Certificates/ch24_review_ab.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM001",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM001 · Session 061 · The empty reading is included in the bound for a signed restriction. At most one site can avoid every minority slice. A small slice inherits the lower-order tests with no new loss. The three-site example attains (2a) at order one. The bound is quasipolynomial.",
     "supersedes": null
   },
   {
     "id": "CH24.THM001",
     "title": "Rigidity at the first invisible size",
-    "hypotheses": "Zero readings and exactly two to the power t+1 sites of nonzero difference.",
+    "hypotheses": "Zero readings and exactly two to the power t+1 sites of nonzero difference. In (4a) sites keep their CRT labels. Translations are counted when they change the support.",
     "status": "proved",
     "sources": [
       "ARC.S03.12",
@@ -19763,15 +19764,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_recovery.py"
+      "Certificates/ch24_recovery.py",
+      "Certificates/ch24_review_ab.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM001",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM001 · Session 061 · Read the opposite slice with all free bits of the first. Zero alternating sums on each square make every other varying coordinate a copy of one bit. The unordered bipartitions determine the blocks, so reversal within a block is divided out once. Formula (4a) counts 11,550 supports on the opening wheel.",
     "supersedes": null
   },
   {
     "id": "CH24.PROP001",
     "title": "Shortest interval at minimal support",
-    "hypotheses": "Integer representatives of a minimal support with pairwise coprime moduli.",
+    "hypotheses": "Integer representatives of a minimal support with pairwise coprime moduli. The finite optimization in (6a) retains every nonzero increment on its block, including nonunits.",
     "status": "proved",
     "sources": [
       "ISO.R42",
@@ -19790,15 +19792,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_recovery.py"
+      "Certificates/ch24_recovery.py",
+      "Certificates/ch24_review_ab.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP001",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP001 · Session 061 · Below half a period every edge has a unique short lift. To remove that restriction in (6a), optimize the largest cyclic gap over all block increments. A change may leave a proper factor of its block unchanged. For 2, 3 and 5 the two gap lengths give the exact eight-site minimum 23.",
     "supersedes": null
   },
   {
     "id": "CH24.COR001",
     "title": "Shortest interval with unlimited support",
-    "hypotheses": "Two probabilities supported in the same integer interval, arbitrary support size.",
+    "hypotheses": "Two probabilities supported in the same integer interval, arbitrary support size. The affine dimension statement in (8a) assumes a strictly positive probability on every site of the interval.",
     "status": "proved",
     "sources": [
       "ISO.R43",
@@ -19819,15 +19822,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_recovery.py"
+      "Certificates/ch24_recovery.py",
+      "Certificates/ch24_review_ab.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR001",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR001 · Session 061 · All readings vanish precisely on the multiples of the monic lcm. Count the retained characters once, including the trivial character. Nullity is the dimension of the multiplier space. At span 22 on the wheel of 30 the first direction exists, but eight sites do not suffice.",
     "supersedes": null
   },
   {
     "id": "CH24.LEM002",
     "title": "The same prime list at both ends",
-    "hypotheses": "Fixed lower prime fraction, scaled numerator with divisor at most the thirtieth root, all consecutive bands and all sectors. Use the full prime count in the error.",
+    "hypotheses": "Fixed lower prime fraction, scaled numerator with divisor at most the thirtieth root, all consecutive bands and all sectors. Use the full prime count in the error. The shifted count (10a) allows any one residue of the cofactor modulo the prescribed divisor.",
     "status": "proved",
     "sources": [
       "GEN.P10",
@@ -19851,15 +19855,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_primes.py"
+      "Certificates/ch24_primes.py",
+      "Certificates/ch24_review_ab.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM002",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM002 · Session 061 · Keep the same band at both endpoints. For a scaled phase with W below one, the second derivative estimate fits the first dual term. Translating the angular test by the cofactor residue costs at most two arcs. The finite floor check also runs beyond the asymptotic range.",
     "supersedes": null
   },
   {
     "id": "CH24.THM002",
     "title": "From prime incidences to distinct integers",
-    "hypotheses": "Uniform short intervals ending at n with T tending to infinity. The prime band stays above a fixed positive multiple of the square root.",
+    "hypotheses": "Uniform short intervals ending at n with T tending to infinity. The prime band stays above a fixed positive multiple of the square root. The exact pair correction assumes X exceeds the reciprocal cube of the lower band fraction.",
     "status": "proved",
     "sources": [
       "GEN.P10",
@@ -19879,15 +19884,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_primes.py"
+      "Certificates/ch24_primes.py",
+      "Certificates/ch24_review_ab.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM002",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM002 · Session 061 · Square the truncated divisor sum and invert its gcd form. The sieve includes every prime cofactor in range and every second band prime after removal of a bounded factor. For X above the reciprocal cube of the lower fraction, no third band prime fits. Formula (12a) counts the three double hits in the hundred-row example.",
     "supersedes": null
   },
   {
     "id": "CH24.PROP002",
     "title": "The location and size of the prime divisor",
-    "hypotheses": "Fixed positive relative band of nonzero width. Uniform draw among distinct hit integers with arbitrary tie breaking.",
+    "hypotheses": "Fixed positive relative band of nonzero width. Uniform draw among distinct hit integers with arbitrary tie breaking. For (14a) the cofactor modulus is at most the thirtieth root of X and the main term uses the actual reciprocal prime sums.",
     "status": "proved",
     "sources": [
       "GEN.P10",
@@ -19906,15 +19912,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_primes.py"
+      "Certificates/ch24_primes.py",
+      "Certificates/ch24_review_ab.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP002",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP002 · Session 061 · The prime number theorem supplies the harmonic mass of the full band. Restrict both the terminal interval and the prime band. One global coincidence count pays for all tie choices together. The cofactor estimate (14a) gives TV convergence for allowed divisors growing more slowly than T.",
     "supersedes": null
   },
   {
     "id": "CH24.COR002",
     "title": "A hidden prime clock and an exact primality test",
-    "hypotheses": "One fixed unknown integer with fresh independent hidden prime clocks in a fixed relative band. Exact recovery requires the indicated upper bound on interval length.",
+    "hypotheses": "One fixed unknown integer with fresh independent hidden prime clocks in a fixed relative band. Exact recovery requires the indicated upper bound on interval length. Formula (16a) also covers two composites. The product condition on the interval length suffices for reconstruction from two different clocks.",
     "status": "proved",
     "sources": [
       "GEN.P10",
@@ -19925,7 +19932,8 @@
       "CH24.LEM002",
       "CH23.PROP007",
       "CH20.LEM006",
-      "CH01.LEM001"
+      "CH01.LEM001",
+      "CH05.PROP003"
     ],
     "figures": [
       "Figures/Original/CH24-04.svg"
@@ -19935,15 +19943,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_primes.py"
+      "Certificates/ch24_primes.py",
+      "Certificates/ch24_review_ab.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR002",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR002 · Session 061 · Adaptive partitions use fresh clocks and the same rule on a common history. CH05.PROP003 gives the prime number theorem normalization for the fixed band. The nonzero atoms have equal individual masses, and zero can have unequal multiplicity. One ordering on the common support gives (16a). At two draws the example has TV 255/256.",
     "supersedes": null
   },
   {
     "id": "CH24.LEM003",
     "title": "The two ends of the sieve count",
-    "hypotheses": "Real centred periodic score. Free finite support, unit total and half the variation at most $1/x$ including the two ends.",
+    "hypotheses": "Real centred periodic score. Free finite support, unit total and half the variation at most $1/x$ including the two ends. For (18a) take a finite-dimensional centred vector and any norm.",
     "status": "proved",
     "sources": [
       "GEN.P10",
@@ -19962,15 +19971,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_sieve.py"
+      "Certificates/ch24_sieve.py",
+      "Certificates/ch24_review_cd.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM003",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM003 · Session 061 · Delete full periods from the layers, retain the mean-length inequality and lift back with adjacent numbers of periods. A norm is maximized at one residual interval or a pair with mean exactly x.",
     "supersedes": null
   },
   {
     "id": "CH24.THM003",
     "title": "Sharp relative accuracy at every starting integer",
-    "hypotheses": "Positive integer effective length $x$, unit steps, fixed cap on labels per prime and positive predicted mass in relative estimates.",
+    "hypotheses": "Positive integer effective length $x$, unit steps, fixed cap on labels per prime and positive predicted mass in relative estimates. For the earliest saturation length take the absolute optimum over starts and a fixed finite set of menus and events.",
     "status": "proved",
     "sources": [
       "ISO.R42",
@@ -19991,9 +20001,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_sieve.py"
+      "Certificates/ch24_sieve.py",
+      "Certificates/ch24_review_cd.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM003",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM003 · Session 061 · Use the sharp flat estimate in CH22.COR007 with its prime inputs. The short and long layers have different bounds. A shortest absolute maximizer controls the entire inverse tail.",
     "supersedes": null
   },
   {
@@ -20019,9 +20030,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_sieve.py"
+      "Certificates/ch24_sieve.py",
+      "Certificates/ch24_review_cd.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP003",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP003 · Session 061 · The Jensen bound uses full lengths and the one-Lipschitz tail. Applied to the vector over all translations, the residual formula gives the exact finite norm, with a single residual layer sufficient at half a period.",
     "supersedes": null
   },
   {
@@ -20037,7 +20049,8 @@
     "uses": [
       "CH24.THM003",
       "CH24.PROP003",
-      "CH23.PROP002"
+      "CH23.PROP002",
+      "CH24.LEM003"
     ],
     "figures": [
       "Figures/Original/CH24-06.svg"
@@ -20047,9 +20060,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_sieve.py"
+      "Certificates/ch24_sieve.py",
+      "Certificates/ch24_review_cd.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR003",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR003 · Session 061 · Apply both monotone deletion endpoints to the original extrema for the worst-start test. For the mean square the initial weights must stay fixed over translations.",
     "supersedes": null
   },
   {
@@ -20077,9 +20091,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_rigidity.py"
+      "Certificates/ch24_rigidity.py",
+      "Certificates/ch24_review_cd.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM004",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM004 · Session 061 · Long division runs through the units modulo three times P. Count cyclic transitions including the last join. Subtract the multiples of three in each dyadic interval for arbitrary binary patterns.",
     "supersedes": null
   },
   {
@@ -20107,15 +20122,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_rigidity.py"
+      "Certificates/ch24_rigidity.py",
+      "Certificates/ch24_review_cd.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM004",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM004 · Session 061 · Insert further turns only after one full turn to fix both joins. For the digit bound centre the carrier at one third, then sort the distinct horizontal inputs along the reduced address.",
     "supersedes": null
   },
   {
     "id": "CH24.PROP004",
     "title": "The complexity law at a fixed vertical expenditure",
-    "hypotheses": "Uniform endpoints at fixed pattern, positive horizontal depth k and exact V cost v at least three times k.",
+    "hypotheses": "Uniform endpoints at fixed pattern, positive horizontal depth k and exact V cost v at least three times k. Equation (30a) takes the fixed-depth simplex limit.",
     "status": "proved",
     "sources": [
       "VX.L04",
@@ -20136,15 +20152,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_rigidity.py"
+      "Certificates/ch24_rigidity.py",
+      "Certificates/ch24_review_cd.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP004",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP004 · Session 061 · Bound the feasible cubes between two simplices and couple by common volume. Sorting the exponential terms by sign at a threshold gives the exact piecewise polynomial tail.",
     "supersedes": null
   },
   {
     "id": "CH24.COR004",
     "title": "A non-Gaussian limit for growing horizontal depth",
-    "hypotheses": "Growing horizontal depth k and exact vertical cost v with k times three to the power k little-oh of v. Arbitrary prescribed patterns.",
+    "hypotheses": "Growing horizontal depth k and exact vertical cost v with k times three to the power k little-oh of v. Arbitrary prescribed patterns. The two tail estimates apply to the limiting law.",
     "status": "proved",
     "sources": [
       "PFM.L22",
@@ -20163,9 +20180,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_rigidity.py"
+      "Certificates/ch24_rigidity.py",
+      "Certificates/ch24_review_cd.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR004",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR004 · Session 061 · The coupling error vanishes after scaling under the stated growth condition. The independent first exponential gives exact one-sided integral equations, with integrable domination for the product constant.",
     "supersedes": null
   },
   {
@@ -20193,9 +20211,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_dynamics.py"
+      "Certificates/ch24_dynamics.py",
+      "Certificates/ch24_review_ef.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM005",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM005 · Session 061 · Count the empty and doubly filled classes after one step on product Haar. Equation (34a) gives the smallest positive error. At sixteen all 32,767 admissible assignments can be checked directly. The sharp gap is attained with just one contracting label.",
     "supersedes": null
   },
   {
@@ -20223,9 +20242,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_dynamics.py"
+      "Certificates/ch24_dynamics.py",
+      "Certificates/ch24_review_ef.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM005",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM005 · Session 061 · Every shorter path has a unique padding by its root loop. In (36a) the first contracting label separates distinct starting roots. At sixteen there are 49 common cells among the 64 cells per root through depth two. Both roots still have dense positive trees.",
     "supersedes": null
   },
   {
@@ -20253,15 +20273,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_dynamics.py"
+      "Certificates/ch24_dynamics.py",
+      "Certificates/ch24_review_ef.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP005",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP005 · Session 061 · At a hidden step identify the lost label from the bottom trits when possible. A partial hidden label makes the remaining precision uniform. For two point starts the conditional supports agree or are disjoint. Equation (38a) gives their exact total variation.",
     "supersedes": null
   },
   {
     "id": "CH24.COR005",
     "title": "Arbitrarily many dense numerical components at exact equilibrium",
-    "hypotheses": "Each prescribed pair of positive consecutive component counts. In (40) fix the system and ternary precision before letting time grow.",
+    "hypotheses": "Each prescribed pair of positive consecutive component counts. In (40) fix the system and ternary precision before letting time grow. For (40a) take a fixed table and growing time with the displayed standardized precision limit.",
     "status": "proved",
     "sources": [
       "GEN.P14",
@@ -20283,9 +20304,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_dynamics.py"
+      "Certificates/ch24_dynamics.py",
+      "Certificates/ch24_review_ef.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR005",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR005 · Session 061 · Irrational rotation supplies infinitely many widths for each pair of root counts. The leading binomial term in (40) uses fixed precision. For growing precision derive the normal transition (40a) by central probability ratios and a variance bound. At the nearest mean the limiting distance is one half.",
     "supersedes": null
   },
   {
@@ -20311,15 +20333,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_phases.py"
+      "Certificates/ch24_phases.py",
+      "Certificates/ch24_review_ef.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM006",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM006 · Session 061 · Both integer potentials use all three lifts and the complete V cycle. The final geometric run is included in (41) and (42a). At weight five fourteenths check the new inequality on every one of the 531,441 classes. The finite certificate enters the proof.",
     "supersedes": null
   },
   {
     "id": "CH24.THM006",
     "title": "One V per five bits leaves exponentially small density",
-    "hypotheses": "Reduced paths from one. Uniform numerical interval of half-coordinates through two to the H, V ceiling H/5, no X ceiling.",
+    "hypotheses": "Reduced paths from one. Uniform numerical interval of half-coordinates through two to the H, V ceiling H/5, no X ceiling. Equation (44a) permits the larger V ceiling 101H/500 using the second integer certificate.",
     "status": "proved",
     "sources": [
       "PFM.L05",
@@ -20343,9 +20366,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_phases.py"
+      "Certificates/ch24_phases.py",
+      "Certificates/ch24_review_ef.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM006",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM006 · Session 061 · The stopped suffix is sampled on the complete binary interval. Bound the total cost by charging the preceding positive ancestor even if the decoder has crossed the root loop. In (44a) control the centred combined cost by a conditional exponential moment. Exponentially small density still holds through 101 Vs per 500 bits without any X ceiling.",
     "supersedes": null
   },
   {
@@ -20373,9 +20397,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_phases.py"
+      "Certificates/ch24_phases.py",
+      "Certificates/ch24_review_ef.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP006",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP006 · Session 061 · Apply the row selection before imposing a physical cutoff. Both preparations recover the row point by backward decoding. Optimize the two ceiling inequalities for each paired choice in (46a). At eleven row steps the first preparation at three phases works through 121 bits.",
     "supersedes": null
   },
   {
@@ -20404,15 +20429,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_phases.py"
+      "Certificates/ch24_phases.py",
+      "Certificates/ch24_review_ef.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR006",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR006 · Session 061 · The mixed packet is a selection of distinct endpoints. Charge each suffix by its own trit and V costs in (48a). The three folded preparations require 19, 30 and 50 Vs before the suffix. At two binary places and one trit this lowers the sufficient height from 260 to 250.",
     "supersedes": null
   },
   {
     "id": "CH24.LEM007",
     "title": "The signed reading and the mass still missing",
-    "hypotheses": "Cumulative individual X depth from 1 with all terminal V allowed. Physical exponent 9/8 and depth at least 377.",
+    "hypotheses": "Cumulative individual X depth from 1 with all terminal V allowed. Physical exponent 9/8 and depth at least 377. For (50a) count positive tails only below the last run order.",
     "status": "proved",
     "sources": [
       "DIA.L33",
@@ -20425,7 +20451,9 @@
       "CH03.THM002",
       "CH15.LEM007",
       "CH15.LEM008",
-      "CH15.PROP008"
+      "CH15.PROP008",
+      "CH08.THM010",
+      "CH15.COR007"
     ],
     "figures": [
       "Figures/Original/CH24-13.svg"
@@ -20435,15 +20463,17 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_hurwitz.py"
+      "Certificates/ch24_hurwitz.py",
+      "Certificates/ch15_phase6.py",
+      "Certificates/ch24_review_gh.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM007",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM007 · Session 061 · Keep the last run separate in (50a). The individual X ceiling closes all terminal rays at once. The 32-run, twelve-pre-X-V census omits 667. Its own address uses thirteen V letters. The stronger cutoffs hold for the actual complement.",
     "supersedes": null
   },
   {
     "id": "CH24.THM007",
     "title": "Exact equilibrium and two recurrent tests",
-    "hypotheses": "Actual limiting law, or individual finite successes at depths at least 377 with positive missing mass.",
+    "hypotheses": "Actual limiting law, or individual finite successes at depths at least 377 with positive missing mass. For (52a) require a covered prefix below L and a positive outstanding run mass.",
     "status": "proved",
     "sources": [
       "PFM.L24",
@@ -20457,7 +20487,8 @@
       "CH13.COR007",
       "CH15.COR007",
       "CH15.COR008",
-      "CH23.COR008"
+      "CH23.COR008",
+      "CH03.THM002"
     ],
     "figures": [
       "Figures/Original/CH24-13.svg"
@@ -20467,15 +20498,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_hurwitz.py"
+      "Certificates/ch24_hurwitz.py",
+      "Certificates/ch24_review_gh.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM007 · Session 053 · 15 December 2026 · The improved uniform colour bound in CH15.COR008 still controls absolute error only. The recurrent test is unchanged.",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM007 · Session 053 · 15 December 2026 · The improved uniform colour bound in CH15.COR008 still controls absolute error only. The recurrent test is unchanged. · Session 061 · The last X parent of an omission at run order j+2 must be absent at j. In (52a) use the signed discrepancy on the actual run population. At 2049 the unsigned threshold exceeds 0.03418. Select successful orders at least two apart. For the other clock the exception test needs ten steps.",
     "supersedes": null
   },
   {
     "id": "CH24.PROP007",
     "title": "A signed test on five trits of missing seeds",
-    "hypotheses": "Permanent missing seeds only. Functions on 81 residues and upper envelopes on 243. Compare unnormalized seed mass.",
+    "hypotheses": "Permanent missing seeds only. Functions on 81 residues and upper envelopes on 243. Compare unnormalized seed mass. The additional identity (54a) uses the finite missing seed set and its one-step difference, without any class cap.",
     "status": "proved",
     "sources": [
       "DIA.L31",
@@ -20501,15 +20533,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_hurwitz.py"
+      "Certificates/ch24_hurwitz.py",
+      "Certificates/ch24_review_gh.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP007",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP007 · Session 061 · At a finite individual ceiling the stationarity calculation leaves exactly the newly admitted seed term (54a). Each finite missed seed beyond the next ceiling has one incoming launch. The five-trit cap in (54) is used only for the permanent set.",
     "supersedes": null
   },
   {
     "id": "CH24.COR007",
     "title": "A single colour suffices at the limit",
-    "hypotheses": "Actual limiting reduced closure at 9/8. Membership of every odd is equivalent to the stated one-sided test.",
+    "hypotheses": "Actual limiting reduced closure at 9/8. Membership of every odd is equivalent to the stated one-sided test. For (56a) use individual depths at least 377. Contraction requires positive missing mass.",
     "status": "proved",
     "sources": [
       "PFM.L24",
@@ -20528,13 +20561,15 @@
       "Figures/Original/CH24-14.svg"
     ],
     "lean": [
-      "Lean/Checked/FrontierHurwitz.lean"
+      "Lean/Checked/FrontierHurwitz.lean",
+      "Lean/Checked/FrontierBounds.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_hurwitz.py"
+      "Certificates/ch24_hurwitz.py",
+      "Certificates/ch24_review_gh.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR007",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR007 · Session 061 · Charge the new seed term using the largest LOW_A entry. The first array uses the lower cutoff alone. It gives (56a) before taking the limit. The signed one-colour test at 0.005 forces a factor below 0.99926. The limiting coefficient is at least 0.0056. The test is sufficient, and its recurrence is open.",
     "supersedes": null
   },
   {
@@ -20561,9 +20596,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_detection.py"
+      "Certificates/ch24_detection.py",
+      "Certificates/ch24_review_gh.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM008",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.LEM008 · Session 061 · To test (58a), retain one odd class modulo four. Each leading atom and its first translate give opposite signs. The same population realizes the tail order at every odd modulus. Its retained and excluded weights are both positive.",
     "supersedes": null
   },
   {
@@ -20590,9 +20626,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_detection.py"
+      "Certificates/ch24_detection.py",
+      "Certificates/ch24_review_gh.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM008",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.THM008 · Session 061 · At fixed retained root-cell mass maximize the remaining retained weight first. The exact error in (60a) is largest when the root is alone in its cell. A finite exact census reproduces both endpoints and the extremal loss. The root observation has a known unnormalized weight.",
     "supersedes": null
   },
   {
@@ -20620,15 +20657,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_detection.py"
+      "Certificates/ch24_detection.py",
+      "Certificates/ch24_review_gh.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP008",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.PROP008 · Session 061 · The mandatory root ray returns when the power of four is one modulo three times the cell modulus. The return sum gives (62a), with equality for the root ray alone under exact readings. Equality in the mass cutoff still permits an omission.",
     "supersedes": null
   },
   {
     "id": "CH24.COR008",
     "title": "Exponential mass convergence and logarithmic first hits",
-    "hypotheses": "Only reached odds enter the late mass. Fixed s above one. Natural logarithms and extended limits.",
+    "hypotheses": "Only reached odds enter the late mass. Fixed s above one. Natural logarithms and extended limits. For (64a) use the full reduced tree and the ternary modulus at the current depth.",
     "status": "proved",
     "sources": [
       "PFM.L05",
@@ -20640,7 +20678,9 @@
       "CH03.THM002",
       "CH11.LEM001",
       "CH15.LEM008",
-      "CH24.THM008"
+      "CH24.THM008",
+      "CH15.LEM007",
+      "CH03.PROP004"
     ],
     "figures": [
       "Figures/Original/CH24-16.svg"
@@ -20650,15 +20690,17 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_detection.py"
+      "Certificates/ch24_detection.py",
+      "Certificates/ch03_blocks.py",
+      "Certificates/ch24_review_gh.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR008",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR008 · Session 061 · Choose one or three triples per residue on each late seed. Removing the last three X letters and their waits recovers that seed, so restoring the rays gives (64a). The 27-class certificate rules out cancellation of late mass by the root-cell error. The nine-step cost estimate bounds the fastest possible rate separately.",
     "supersedes": null
   },
   {
     "id": "CH24.CONJ001",
     "title": "Polynomial stability below the first invisible size",
-    "hypotheses": "Open. Order-t readings and signed support below the first invisible size, with a constant and degree independent of all moduli.",
+    "hypotheses": "Open. Order-t readings and signed support below the first invisible size, with a constant and degree independent of all moduli. The sharp bound in (65) assumes t+1 separating binary coordinates. Binary reduction for the general problem may require n−1 questions.",
     "status": "open",
     "sources": [
       "ARC.S03.12",
@@ -20669,22 +20711,25 @@
       "CH24.THM001"
     ],
     "figures": [
-      "Figures/Original/CH24-01.svg"
+      "Figures/Original/CH24-01.svg",
+      "Figures/Original/CH24-17.svg"
     ],
     "lean": [
-      "Lean/Checked/FrontierRecovery.lean"
+      "Lean/Checked/FrontierRecovery.lean",
+      "Lean/Checked/FrontierBounds.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_recovery.py"
+      "Certificates/ch24_recovery.py",
+      "Certificates/ch24_frontier.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.CONJ001",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.CONJ001 · Session 061 · The punctured cube forces loss (n+1) log base two of (n+1) divided by four. Projection along one coordinate controls edge sums. This excludes every exponent at most one.",
     "supersedes": null
   },
   {
     "id": "CH24.CONJ002",
     "title": "Exponential decay of the late Hurwitz mass",
-    "hypotheses": "Open. Late mass relative to the actual reached population at exponent 9/8.",
+    "hypotheses": "Open. Late mass relative to the actual reached population at exponent 9/8. The lower comparison in (66) concerns arrivals after depth k on the reached set, with s=9/8 and no bound on terminal waits.",
     "status": "open",
     "sources": [
       "PFM.L05",
@@ -20693,19 +20738,23 @@
     ],
     "uses": [
       "CH03.THM002",
-      "CH24.COR008"
+      "CH24.COR008",
+      "CH24.PROP008"
     ],
     "figures": [
-      "Figures/Original/CH24-16.svg"
+      "Figures/Original/CH24-16.svg",
+      "Figures/Original/CH24-18.svg"
     ],
     "lean": [
-      "Lean/Checked/FrontierDetection.lean"
+      "Lean/Checked/FrontierDetection.lean",
+      "Lean/Checked/FrontierBounds.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch24_detection.py"
+      "Certificates/ch24_detection.py",
+      "Certificates/ch24_frontier.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.CONJ002",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.CONJ002 · Session 061 · A positive test on eleven trits gives a factor 17/20 on every step, verified on all twelve-trit starting classes. It excludes exponents above log(20/17). The series in (68) still needs a point of convergence above one.",
     "supersedes": null
   },
   {

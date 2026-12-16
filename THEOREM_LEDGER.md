@@ -674,11 +674,11 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH24.LEM002](Chapters/CH24.md) | The same prime list at both ends | proved | CH05.LEM001, CH05.LEM002, CH05.LEM003, CH05.LEM004, CH05.LEM005, CH05.LEM006, CH05.THM002 | partial |
 | [CH24.THM002](Chapters/CH24.md) | From prime incidences to distinct integers | proved | CH24.LEM002, CH05.PROP001, CH20.LEM006 | partial |
 | [CH24.PROP002](Chapters/CH24.md) | The location and size of the prime divisor | proved | CH24.LEM002, CH24.THM002, CH05.PROP003 | partial |
-| [CH24.COR002](Chapters/CH24.md) | A hidden prime clock and an exact primality test | proved | CH24.LEM002, CH23.PROP007, CH20.LEM006, CH01.LEM001 | partial |
+| [CH24.COR002](Chapters/CH24.md) | A hidden prime clock and an exact primality test | proved | CH24.LEM002, CH23.PROP007, CH20.LEM006, CH01.LEM001, CH05.PROP003 | partial |
 | [CH24.LEM003](Chapters/CH24.md) | The two ends of the sieve count | proved | CH23.LEM002, CH22.THM001 | partial |
 | [CH24.THM003](Chapters/CH24.md) | Sharp relative accuracy at every starting integer | proved | CH24.LEM003, CH22.COR007, CH22.THM004, CH21.COR005 | partial |
 | [CH24.PROP003](Chapters/CH24.md) | The largest variance under the same cap | proved | CH22.LEM003, CH22.THM003, CH22.COR003, CH24.LEM003 | partial |
-| [CH24.COR003](Chapters/CH24.md) | How much can be removed after the sieve is read? | proved | CH24.THM003, CH24.PROP003, CH23.PROP002 | partial |
+| [CH24.COR003](Chapters/CH24.md) | How much can be removed after the sieve is read? | proved | CH24.THM003, CH24.PROP003, CH23.PROP002, CH24.LEM003 | partial |
 | [CH24.LEM004](Chapters/CH24.md) | The binary block forced by one ternary turn | proved | CH01.THM004, CH03.LEM002, CH03.COR001, CH03.THM003 | partial |
 | [CH24.THM004](Chapters/CH24.md) | The exact generating function for two complexity measures | proved | CH24.LEM004, CH03.THM002, CH03.COR001, CH08.THM002 | partial |
 | [CH24.PROP004](Chapters/CH24.md) | The complexity law at a fixed vertical expenditure | proved | CH24.THM004, CH03.THM002, CH08.PROP001 | partial |
@@ -691,16 +691,16 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH24.THM006](Chapters/CH24.md) | One V per five bits leaves exponentially small density | proved | CH24.LEM006, CH07.COR001, CH07.LEM003, CH07.THM006, CH09.LEM005, CH09.THM007 | partial |
 | [CH24.PROP006](Chapters/CH24.md) | Exponential supply within the sparse section | proved | CH09.THM015, CH09.COR006, CH09.LEM005, CH09.THM008, CH24.THM006 | partial |
 | [CH24.COR006](Chapters/CH24.md) | Exact mixed phases with vanishing numerical occupation | proved | CH24.PROP006, CH24.THM006, CH09.COR006, CH23.LEM006, CH07.COR001 | partial |
-| [CH24.LEM007](Chapters/CH24.md) | The signed reading and the mass still missing | proved | CH03.THM002, CH15.LEM007, CH15.LEM008, CH15.PROP008 | partial |
-| [CH24.THM007](Chapters/CH24.md) | Exact equilibrium and two recurrent tests | proved | CH24.LEM007, CH13.COR007, CH15.COR007, CH15.COR008, CH23.COR008 | partial |
+| [CH24.LEM007](Chapters/CH24.md) | The signed reading and the mass still missing | proved | CH03.THM002, CH15.LEM007, CH15.LEM008, CH15.PROP008, CH08.THM010, CH15.COR007 | partial |
+| [CH24.THM007](Chapters/CH24.md) | Exact equilibrium and two recurrent tests | proved | CH24.LEM007, CH13.COR007, CH15.COR007, CH15.COR008, CH23.COR008, CH03.THM002 | partial |
 | [CH24.PROP007](Chapters/CH24.md) | A signed test on five trits of missing seeds | proved | CH24.LEM007, CH15.LEM007, CH15.THM008, CH15.PROP008, CH23.LEM008, CH23.COR008, CH15.PROP009 | partial |
 | [CH24.COR007](Chapters/CH24.md) | A single colour suffices at the limit | proved | CH24.LEM007, CH24.THM007, CH24.PROP007, CH15.COR008 | partial |
 | [CH24.LEM008](Chapters/CH24.md) | The exact mass concealed inside a residue | proved | CH01.THM001, CH11.LEM001, CH23.COR008 | partial |
 | [CH24.THM008](Chapters/CH24.md) | A single weighted residue recovers numerical coverage | proved | CH03.THM002, CH11.LEM007, CH24.LEM008 | partial |
 | [CH24.PROP008](Chapters/CH24.md) | A strict certificate for a numerical prefix | proved | CH03.THM002, CH15.LEM007, CH15.COR008, CH24.THM008 | partial |
-| [CH24.COR008](Chapters/CH24.md) | Exponential mass convergence and logarithmic first hits | proved | CH03.THM002, CH11.LEM001, CH15.LEM008, CH24.THM008 | partial |
+| [CH24.COR008](Chapters/CH24.md) | Exponential mass convergence and logarithmic first hits | proved | CH03.THM002, CH11.LEM001, CH15.LEM008, CH24.THM008, CH15.LEM007, CH03.PROP004 | partial |
 | [CH24.CONJ001](Chapters/CH24.md) | Polynomial stability below the first invisible size | open | CH24.LEM001, CH24.THM001 | partial |
-| [CH24.CONJ002](Chapters/CH24.md) | Exponential decay of the late Hurwitz mass | open | CH03.THM002, CH24.COR008 | partial |
+| [CH24.CONJ002](Chapters/CH24.md) | Exponential decay of the late Hurwitz mass | open | CH03.THM002, CH24.COR008, CH24.PROP008 | partial |
 | [CH09.THM018](Chapters/CH09.md) | Three lifts on the path through 31 to 27 | proved | CH03.PROP002, CH03.PROP003, CH03.LEM003, CH04.PROP001, CH04.PROP004, CH04.EX001, CH07.COR001, CH09.THM007, CH09.PROP004, CH03.PROP005 | partial |
 | [CH09.PROP008](Chapters/CH09.md) | The price of testing five trits | proved | CH03.PROP003, CH04.PROP004, CH09.THM007, CH09.THM018 | partial |
 | [CH09.THM019](Chapters/CH09.md) | Iterated folds with any prescribed A and C pattern | proved | CH04.PROP001, CH07.LEM002, CH09.COR006 | partial |

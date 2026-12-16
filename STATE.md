@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 061 · 16 December 2026 · [Chapter 24 proof review](PROOF_AUDIT.md#session-061--16-december-2026--book-viii-proof-pass-for-chapter-24) · [Verification](Sessions/061.md) · Prompt 32 of 40 complete**
+
+The [Book VIII reading copy](Tools/book8_reader.py) now contains Chapters 23 and 24 together, with 129 proved results and two open conjectures. [Chapter 24](Chapters/CH24.md) adds a sharp binary stability estimate, a finite one-colour test, and a lower bound on late Hurwitz mass across all future depths. The [four applications](Chapters/CH24.md#conditional-applications) specify their separate premises. All [36 source comparisons](Foundations/Review/Book_VIII_24.tsv) are recorded.
+
+**Next means prompt 33 of the [grand roadmap](GRAND_ROADMAP.md), Book IX, [Chapter 25](Chapters/CH25.md) through [Chapter 27](Chapters/CH27.md).** Use session 062. Independently rederive the most delicate new bounds and examples. Trace the sign of Robin’s gap and the logical limits back to the original equations. Defer the full nine-book assembly until requested.
+
 **Session 060 · 16 December 2026 · [Chapter 23 I–P proof review](PROOF_AUDIT.md#session-060--16-december-2026--book-viii-proof-pass-for-chapter-23-ip) · [Verification](Sessions/060.md) · Prompt 31 of 40 complete**
 
 The [Book VIII reading copy](Tools/book8_reader.py) now contains all 97 results of [Chapter 23](Chapters/CH23.md), 57 chapter figures, 107 Lean excerpts and the expanded [guide to hypotheses](Foundations/Review/Book_VIII_Inputs.md). The last 65 reviews include sharp identification of mixtures, cyclic table counts, unequal Mersenne lifts, the exceptional prime five in the cofactor test and a stronger covariance estimate.
