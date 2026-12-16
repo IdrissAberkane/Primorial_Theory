@@ -303,6 +303,15 @@ theorem r3_30 (c x : Int) :
     (11*(11*x + 10*c + 1) + 10*c) % 30 = (x + 11) % 30 := by
   omega
 
+/-- CH02.THM001. Preserving the directed successor fixes the entire orbit
+    once the image of zero is chosen. -/
+theorem peano_rigidity (M : Nat) (f : Nat → Nat) (h0 : f 0 < M)
+    (step : ∀ n, f (n+1) = (f n+1) % M) (n : Nat) :
+    f n = (f 0+n) % M := by
+  induction n with
+  | zero => exact (Nat.mod_eq_of_lt h0).symm
+  | succ n ih => rw [step, ih, Nat.mod_add_mod, Nat.add_assoc]
+
 end Primorial.Symmetry
 
 #print axioms Primorial.Symmetry.action_law
@@ -332,3 +341,4 @@ end Primorial.Symmetry
 #print axioms Primorial.Symmetry.successor_30
 #print axioms Primorial.Symmetry.expansion_30
 #print axioms Primorial.Symmetry.r3_30
+#print axioms Primorial.Symmetry.peano_rigidity

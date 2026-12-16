@@ -66,43 +66,43 @@ dep-CH02.LEM002	dependencies	CH02	CH02.LEM002		CH02.LEM002
 CH02.THM001	result	CH02	CH02	120	The Primorial symmetry algebra and the Peano successor
 item-CH02.THM001	index	CH02	CH02.THM001		CH02.THM001
 dep-CH02.THM001	dependencies	CH02	CH02.THM001		CH02.THM001
-CH02.LEM003	result	CH02	CH02	186	Conditional mirrors and the cost of seeing more digits
+CH02.LEM003	result	CH02	CH02	205	Conditional mirrors and the cost of seeing more digits
 item-CH02.LEM003	index	CH02	CH02.LEM003		CH02.LEM003
 dep-CH02.LEM003	dependencies	CH02	CH02.LEM003		CH02.LEM003
-CH02.THM002	result	CH02	CH02	239	The exact diamond count for an interval
+CH02.THM002	result	CH02	CH02	258	The exact diamond count for an interval
 item-CH02.THM002	index	CH02	CH02.THM002		CH02.THM002
 dep-CH02.THM002	dependencies	CH02	CH02.THM002		CH02.THM002
-CH02.COR001	result	CH02	CH02	297	The exact correction for repeated held residues
+CH02.COR001	result	CH02	CH02	316	The exact correction for repeated held residues
 item-CH02.COR001	index	CH02	CH02.COR001		CH02.COR001
 dep-CH02.COR001	dependencies	CH02	CH02.COR001		CH02.COR001
-CH02.THM003	result	CH02	CH02	345	The two extremes of mirror loss
+CH02.THM003	result	CH02	CH02	364	The two extremes of mirror loss
 item-CH02.THM003	index	CH02	CH02.THM003		CH02.THM003
 dep-CH02.THM003	dependencies	CH02	CH02.THM003		CH02.THM003
-CH02.PROP001	result	CH02	CH02	430	Progressions, additive boxes and changed weights
+CH02.PROP001	result	CH02	CH02	449	Progressions, additive boxes and changed weights
 item-CH02.PROP001	index	CH02	CH02.PROP001		CH02.PROP001
 dep-CH02.PROP001	dependencies	CH02	CH02.PROP001		CH02.PROP001
-CH02.COR002	result	CH02	CH02	467	Almost every partial mirror separates the Legendre window
+CH02.COR002	result	CH02	CH02	486	Almost every partial mirror separates the Legendre window
 item-CH02.COR002	index	CH02	CH02.COR002		CH02.COR002
 dep-CH02.COR002	dependencies	CH02	CH02.COR002		CH02.COR002
-CH02.THM004	result	CH02	CH02	509	Total loss over all lengths
+CH02.THM004	result	CH02	CH02	528	Total loss over all lengths
 item-CH02.THM004	index	CH02	CH02.THM004		CH02.THM004
 dep-CH02.THM004	dependencies	CH02	CH02.THM004		CH02.THM004
-CH02.LEM004	result	CH02	CH02	567	Resolving a histogram by conductor and mirror parity
+CH02.LEM004	result	CH02	CH02	586	Resolving a histogram by conductor and mirror parity
 item-CH02.LEM004	index	CH02	CH02.LEM004		CH02.LEM004
 dep-CH02.LEM004	dependencies	CH02	CH02.LEM004		CH02.LEM004
-CH02.THM005	result	CH02	CH02	618	Exact equipartition among the even mirror parities
+CH02.THM005	result	CH02	CH02	637	Exact equipartition among the even mirror parities
 item-CH02.THM005	index	CH02	CH02.THM005		CH02.THM005
 dep-CH02.THM005	dependencies	CH02	CH02.THM005		CH02.THM005
-CH02.PROP002	result	CH02	CH02	727	Prefix faces and the orientation of every launch column
+CH02.PROP002	result	CH02	CH02	746	Prefix faces and the orientation of every launch column
 item-CH02.PROP002	index	CH02	CH02.PROP002		CH02.PROP002
 dep-CH02.PROP002	dependencies	CH02	CH02.PROP002		CH02.PROP002
-CH02.LEM005	result	CH02	CH02	812	Two physical paths from one ternary signature
+CH02.LEM005	result	CH02	CH02	831	Two physical paths from one ternary signature
 item-CH02.LEM005	index	CH02	CH02.LEM005		CH02.LEM005
 dep-CH02.LEM005	dependencies	CH02	CH02.LEM005		CH02.LEM005
-CH02.THM006	result	CH02	CH02	863	The alternating palindrome at every depth
+CH02.THM006	result	CH02	CH02	882	The alternating palindrome at every depth
 item-CH02.THM006	index	CH02	CH02.THM006		CH02.THM006
 dep-CH02.THM006	dependencies	CH02	CH02.THM006		CH02.THM006
-CH02.PROP003	result	CH02	CH02	948	The cost of complementing a word
+CH02.PROP003	result	CH02	CH02	967	The cost of complementing a word
 item-CH02.PROP003	index	CH02	CH02.PROP003		CH02.PROP003
 dep-CH02.PROP003	dependencies	CH02	CH02.PROP003		CH02.PROP003
 CH02-eq-1	equation	CH02	CH02.LEM001	57	1
@@ -110,25 +110,25 @@ CH02-eq-2	equation	CH02	CH02.LEM002	96	2
 CH02-eq-3	equation	CH02	CH02.THM001	134	3
 CH02-eq-4	equation	CH02	CH02.THM001	143	4
 CH02-eq-5	equation	CH02	CH02.THM001	152	5
-CH02-eq-6	equation	CH02	CH02.LEM003	199	6
-CH02-eq-7	equation	CH02	CH02.THM002	258	7
-CH02-eq-8	equation	CH02	CH02.COR001	303	8
-CH02-eq-9	equation	CH02	CH02.THM003	351	9
-CH02-eq-10	equation	CH02	CH02.PROP001	436	10
-CH02-eq-11	equation	CH02	CH02.COR002	473	11
-CH02-eq-12	equation	CH02	CH02.THM004	515	12
-CH02-eq-13	equation	CH02	CH02.THM004	536	13
-CH02-eq-14	equation	CH02	CH02.LEM004	582	14
-CH02-eq-15	equation	CH02	CH02.THM005	630	15
-CH02-eq-16	equation	CH02	CH02.THM005	646	16
-CH02-eq-17	equation	CH02	CH02.THM005	672	17
-CH02-eq-18	equation	CH02	CH02.PROP002	735	18
+CH02-eq-6	equation	CH02	CH02.LEM003	218	6
+CH02-eq-7	equation	CH02	CH02.THM002	277	7
+CH02-eq-8	equation	CH02	CH02.COR001	322	8
+CH02-eq-9	equation	CH02	CH02.THM003	370	9
+CH02-eq-10	equation	CH02	CH02.PROP001	455	10
+CH02-eq-11	equation	CH02	CH02.COR002	492	11
+CH02-eq-12	equation	CH02	CH02.THM004	534	12
+CH02-eq-13	equation	CH02	CH02.THM004	555	13
+CH02-eq-14	equation	CH02	CH02.LEM004	601	14
+CH02-eq-15	equation	CH02	CH02.THM005	649	15
+CH02-eq-16	equation	CH02	CH02.THM005	665	16
+CH02-eq-17	equation	CH02	CH02.THM005	691	17
+CH02-eq-18	equation	CH02	CH02.PROP002	754	18
 sec-CH02-the-primorial-symmetry-algebra	section	CH02	CH02	37	The Primorial symmetry algebra
-sec-CH02-measuring-the-effect-of-omitted-coordinates	section	CH02	CH02	184	Measuring the effect of omitted coordinates
-sec-CH02-from-single-windows-to-exact-conservation-over-a-period	section	CH02	CH02	507	From single windows to exact conservation over a period
-sec-CH02-a-second-cube-in-the-acv-arithmetic	section	CH02	CH02	725	A second cube in the ACV arithmetic
-sec-CH02-what-the-two-cubes-conserve	section	CH02	CH02	994	What the two cubes conserve
-physical-mirrors	alias	CH02	CH02.LEM005	810	physical-mirrors
+sec-CH02-measuring-the-effect-of-omitted-coordinates	section	CH02	CH02	203	Measuring the effect of omitted coordinates
+sec-CH02-from-single-windows-to-exact-conservation-over-a-period	section	CH02	CH02	526	From single windows to exact conservation over a period
+sec-CH02-a-second-cube-in-the-acv-arithmetic	section	CH02	CH02	744	A second cube in the ACV arithmetic
+sec-CH02-what-the-two-cubes-conserve	section	CH02	CH02	1013	What the two cubes conserve
+physical-mirrors	alias	CH02	CH02.LEM005	829	physical-mirrors
 CH03	chapter	CH03	book-I	47	μ-arithmetic and Diophantine potential
 intro-CH03	intro	CH03	CH03	48	Chapter 3 opening
 CH03.LEM001	result	CH03	CH03	88	Integer domains of arbitrary affine words
@@ -3760,130 +3760,130 @@ dep-CH23.COR014	dependencies	CH23	CH23.COR014		CH23.COR014
 CH23.THM017	result	CH23	CH23	3187	Learning almost all the bits while learning almost nothing about location
 item-CH23.THM017	index	CH23	CH23.THM017		CH23.THM017
 dep-CH23.THM017	dependencies	CH23	CH23.THM017		CH23.THM017
-CH23.LEM013	result	CH23	CH23	3266	The price of moving within a divisor class
+CH23.LEM013	result	CH23	CH23	3274	The price of moving within a divisor class
 item-CH23.LEM013	index	CH23	CH23.LEM013		CH23.LEM013
 dep-CH23.LEM013	dependencies	CH23	CH23.LEM013		CH23.LEM013
-CH23.PROP013	result	CH23	CH23	3318	The divisor shadows and the broken symmetries balance exactly
+CH23.PROP013	result	CH23	CH23	3326	The divisor shadows and the broken symmetries balance exactly
 item-CH23.PROP013	index	CH23	CH23.PROP013		CH23.PROP013
 dep-CH23.PROP013	dependencies	CH23	CH23.PROP013		CH23.PROP013
-CH23.THM018	result	CH23	CH23	3367	A factorial obstruction to concentration on low-order spectra
+CH23.THM018	result	CH23	CH23	3375	A factorial obstruction to concentration on low-order spectra
 item-CH23.THM018	index	CH23	CH23.THM018		CH23.THM018
 dep-CH23.THM018	dependencies	CH23	CH23.THM018		CH23.THM018
-CH23.THM019	result	CH23	CH23	3439	What de Finetti charges once and what he charges repeatedly
+CH23.THM019	result	CH23	CH23	3447	What de Finetti charges once and what he charges repeatedly
 item-CH23.THM019	index	CH23	CH23.THM019		CH23.THM019
 dep-CH23.THM019	dependencies	CH23	CH23.THM019		CH23.THM019
-CH23.COR015	result	CH23	CH23	3498	No parking for families of public answers in the short window
+CH23.COR015	result	CH23	CH23	3506	No parking for families of public answers in the short window
 item-CH23.COR015	index	CH23	CH23.COR015		CH23.COR015
 dep-CH23.COR015	dependencies	CH23	CH23.COR015		CH23.COR015
-CH23.THM020	result	CH23	CH23	3547	A vertical price on the Pascal–Muhammad family of births
+CH23.THM020	result	CH23	CH23	3555	A vertical price on the Pascal–Muhammad family of births
 item-CH23.THM020	index	CH23	CH23.THM020		CH23.THM020
 dep-CH23.THM020	dependencies	CH23	CH23.THM020		CH23.THM020
-CH23.LEM014	result	CH23	CH23	3608	The cost of a table and the length of a recipe
+CH23.LEM014	result	CH23	CH23	3616	The cost of a table and the length of a recipe
 item-CH23.LEM014	index	CH23	CH23.LEM014		CH23.LEM014
 dep-CH23.LEM014	dependencies	CH23	CH23.LEM014		CH23.LEM014
-CH23.THM021	result	CH23	CH23	3675	The same integer as output address and future input
+CH23.THM021	result	CH23	CH23	3708	The same integer as output address and future input
 item-CH23.THM021	index	CH23	CH23.THM021		CH23.THM021
 dep-CH23.THM021	dependencies	CH23	CH23.THM021		CH23.THM021
-CH23.THM022	result	CH23	CH23	3732	When the parking and diagonal restrictions reinforce one another
+CH23.THM022	result	CH23	CH23	3765	When the parking and diagonal restrictions reinforce one another
 item-CH23.THM022	index	CH23	CH23.THM022		CH23.THM022
 dep-CH23.THM022	dependencies	CH23	CH23.THM022		CH23.THM022
-CH23.PROP014	result	CH23	CH23	3784	What a larger code must inherit
+CH23.PROP014	result	CH23	CH23	3817	What a larger code must inherit
 item-CH23.PROP014	index	CH23	CH23.PROP014		CH23.PROP014
 dep-CH23.PROP014	dependencies	CH23	CH23.PROP014		CH23.PROP014
-CH23.THM023	result	CH23	CH23	3837	The encoded family tested on its own prime spectrum
+CH23.THM023	result	CH23	CH23	3870	The encoded family tested on its own prime spectrum
 item-CH23.THM023	index	CH23	CH23.THM023		CH23.THM023
 dep-CH23.THM023	dependencies	CH23	CH23.THM023		CH23.THM023
-CH23.COR016	result	CH23	CH23	3904	When the loss of location compounds across scales
+CH23.COR016	result	CH23	CH23	3937	When the loss of location compounds across scales
 item-CH23.COR016	index	CH23	CH23.COR016		CH23.COR016
 dep-CH23.COR016	dependencies	CH23	CH23.COR016		CH23.COR016
-CH23.THM024	result	CH23	CH23	3966	Exact transport of the exponent clocks
+CH23.THM024	result	CH23	CH23	3999	Exact transport of the exponent clocks
 item-CH23.THM024	index	CH23	CH23.THM024		CH23.THM024
 dep-CH23.THM024	dependencies	CH23	CH23.THM024		CH23.THM024
-CH23.THM025	result	CH23	CH23	4016	Vertical transport and the overlap of prime powers
+CH23.THM025	result	CH23	CH23	4049	Vertical transport and the overlap of prime powers
 item-CH23.THM025	index	CH23	CH23.THM025		CH23.THM025
 dep-CH23.THM025	dependencies	CH23	CH23.THM025		CH23.THM025
-CH23.PROP015	result	CH23	CH23	4094	What every strong divisibility sequence transports
+CH23.PROP015	result	CH23	CH23	4127	What every strong divisibility sequence transports
 item-CH23.PROP015	index	CH23	CH23.PROP015		CH23.PROP015
 dep-CH23.PROP015	dependencies	CH23	CH23.PROP015		CH23.PROP015
-CH23.THM026	result	CH23	CH23	4130	Chinese overshoot for a factor and its cofactor
+CH23.THM026	result	CH23	CH23	4163	Chinese overshoot for a factor and its cofactor
 item-CH23.THM026	index	CH23	CH23.THM026		CH23.THM026
 dep-CH23.THM026	dependencies	CH23	CH23.THM026		CH23.THM026
-CH23.COR017	result	CH23	CH23	4171	The same two clocks separate 11 and 13
+CH23.COR017	result	CH23	CH23	4204	The same two clocks separate 11 and 13
 item-CH23.COR017	index	CH23	CH23.COR017		CH23.COR017
 dep-CH23.COR017	dependencies	CH23	CH23.COR017		CH23.COR017
-CH23.THM027	result	CH23	CH23	4207	Three mirror trees and the number of early representatives
+CH23.THM027	result	CH23	CH23	4240	Three mirror trees and the number of early representatives
 item-CH23.THM027	index	CH23	CH23.THM027		CH23.THM027
 dep-CH23.THM027	dependencies	CH23	CH23.THM027		CH23.THM027
-CH23.THM028	result	CH23	CH23	4263	The resolution at which the two windows diverge
+CH23.THM028	result	CH23	CH23	4296	The resolution at which the two windows diverge
 item-CH23.THM028	index	CH23	CH23.THM028		CH23.THM028
 dep-CH23.THM028	dependencies	CH23	CH23.THM028		CH23.THM028
-CH23.THM029	result	CH23	CH23	4313	The angular spectrum of almost every trial after sieving
+CH23.THM029	result	CH23	CH23	4346	The angular spectrum of almost every trial after sieving
 item-CH23.THM029	index	CH23	CH23.THM029		CH23.THM029
 dep-CH23.THM029	dependencies	CH23	CH23.THM029		CH23.THM029
-CH23.PROP016	result	CH23	CH23	4381	What de Finetti can price at the scale of one visit
+CH23.PROP016	result	CH23	CH23	4414	What de Finetti can price at the scale of one visit
 item-CH23.PROP016	index	CH23	CH23.PROP016		CH23.PROP016
 dep-CH23.PROP016	dependencies	CH23	CH23.PROP016		CH23.PROP016
-CH23.THM030	result	CH23	CH23	4432	A genuine factor pair can share very few transported axes
+CH23.THM030	result	CH23	CH23	4465	A genuine factor pair can share very few transported axes
 item-CH23.THM030	index	CH23	CH23.THM030		CH23.THM030
 dep-CH23.THM030	dependencies	CH23	CH23.THM030		CH23.THM030
-CH23.THM031	result	CH23	CH23	4538	An exact mixing test on every arithmetic volume
+CH23.THM031	result	CH23	CH23	4571	An exact mixing test on every arithmetic volume
 item-CH23.THM031	index	CH23	CH23.THM031		CH23.THM031
 dep-CH23.THM031	dependencies	CH23	CH23.THM031		CH23.THM031
-CH23.THM032	result	CH23	CH23	4583	Sharp conversion of boundary loss into predictive error
+CH23.THM032	result	CH23	CH23	4616	Sharp conversion of boundary loss into predictive error
 item-CH23.THM032	index	CH23	CH23.THM032		CH23.THM032
 dep-CH23.THM032	dependencies	CH23	CH23.THM032		CH23.THM032
-CH23.THM033	result	CH23	CH23	4625	From physical boundary to mixing on a lattice or a diagonal
+CH23.THM033	result	CH23	CH23	4658	From physical boundary to mixing on a lattice or a diagonal
 item-CH23.THM033	index	CH23	CH23.THM033		CH23.THM033
 dep-CH23.THM033	dependencies	CH23	CH23.THM033		CH23.THM033
-CH23.PROP017	result	CH23	CH23	4674	When different directions really compound
+CH23.PROP017	result	CH23	CH23	4707	When different directions really compound
 item-CH23.PROP017	index	CH23	CH23.PROP017		CH23.PROP017
 dep-CH23.PROP017	dependencies	CH23	CH23.PROP017		CH23.PROP017
-CH23.THM034	result	CH23	CH23	4728	Joint phase mixing on mixed-radix polytopes
+CH23.THM034	result	CH23	CH23	4761	Joint phase mixing on mixed-radix polytopes
 item-CH23.THM034	index	CH23	CH23.THM034		CH23.THM034
 dep-CH23.THM034	dependencies	CH23	CH23.THM034		CH23.THM034
-CH23.THM035	result	CH23	CH23	4782	The exact conservation law on a diagonal with unequal precisions
+CH23.THM035	result	CH23	CH23	4815	The exact conservation law on a diagonal with unequal precisions
 item-CH23.THM035	index	CH23	CH23.THM035		CH23.THM035
 dep-CH23.THM035	dependencies	CH23	CH23.THM035		CH23.THM035
-CH23.COR018	result	CH23	CH23	4846	A Gödel reading after a polytope cut
+CH23.COR018	result	CH23	CH23	4879	A Gödel reading after a polytope cut
 item-CH23.COR018	index	CH23	CH23.COR018		CH23.COR018
 dep-CH23.COR018	dependencies	CH23	CH23.COR018		CH23.COR018
-CH23.THM036	result	CH23	CH23	4893	The exact cost of concentrating on surviving lifts
+CH23.THM036	result	CH23	CH23	4926	The exact cost of concentrating on surviving lifts
 item-CH23.THM036	index	CH23	CH23.THM036		CH23.THM036
 dep-CH23.THM036	dependencies	CH23	CH23.THM036		CH23.THM036
-CH23.COR019	result	CH23	CH23	4956	Almost every cofactor mirror is active on every early row
+CH23.COR019	result	CH23	CH23	4989	Almost every cofactor mirror is active on every early row
 item-CH23.COR019	index	CH23	CH23.COR019		CH23.COR019
 dep-CH23.COR019	dependencies	CH23	CH23.COR019		CH23.COR019
-CH23.THM037	result	CH23	CH23	5019	The first lift past a cut
+CH23.THM037	result	CH23	CH23	5052	The first lift past a cut
 item-CH23.THM037	index	CH23	CH23.THM037		CH23.THM037
 dep-CH23.THM037	dependencies	CH23	CH23.THM037		CH23.THM037
-CH23.THM038	result	CH23	CH23	5057	The relative spectrum as a Peano integral
+CH23.THM038	result	CH23	CH23	5090	The relative spectrum as a Peano integral
 item-CH23.THM038	index	CH23	CH23.THM038		CH23.THM038
 dep-CH23.THM038	dependencies	CH23	CH23.THM038		CH23.THM038
-CH23.PROP018	result	CH23	CH23	5101	Transporting the modulus and sorting the image
+CH23.PROP018	result	CH23	CH23	5134	Transporting the modulus and sorting the image
 item-CH23.PROP018	index	CH23	CH23.PROP018		CH23.PROP018
 dep-CH23.PROP018	dependencies	CH23	CH23.PROP018		CH23.PROP018
-CH23.THM039	result	CH23	CH23	5138	A last tick becomes a midpoint and a face toggle reverses the side
+CH23.THM039	result	CH23	CH23	5171	A last tick becomes a midpoint and a face toggle reverses the side
 item-CH23.THM039	index	CH23	CH23.THM039		CH23.THM039
 dep-CH23.THM039	dependencies	CH23	CH23.THM039		CH23.THM039
-CH23.THM040	result	CH23	CH23	5180	Which Mersenne spectrum has centre one half?
+CH23.THM040	result	CH23	CH23	5213	Which Mersenne spectrum has centre one half?
 item-CH23.THM040	index	CH23	CH23.THM040		CH23.THM040
 dep-CH23.THM040	dependencies	CH23	CH23.THM040		CH23.THM040
-CH23.THM041	result	CH23	CH23	5227	The half-law one Peano integral later
+CH23.THM041	result	CH23	CH23	5260	The half-law one Peano integral later
 item-CH23.THM041	index	CH23	CH23.THM041		CH23.THM041
 dep-CH23.THM041	dependencies	CH23	CH23.THM041		CH23.THM041
-CH23.PROP019	result	CH23	CH23	5273	The concentration required to defeat a centre or a sector
+CH23.PROP019	result	CH23	CH23	5306	The concentration required to defeat a centre or a sector
 item-CH23.PROP019	index	CH23	CH23.PROP019		CH23.PROP019
 dep-CH23.PROP019	dependencies	CH23	CH23.PROP019		CH23.PROP019
-CH23.THM042	result	CH23	CH23	5315	The assembled Mersenne angle fills the circle
+CH23.THM042	result	CH23	CH23	5348	The assembled Mersenne angle fills the circle
 item-CH23.THM042	index	CH23	CH23.THM042		CH23.THM042
 dep-CH23.THM042	dependencies	CH23	CH23.THM042		CH23.THM042
-CH23.THM043	result	CH23	CH23	5358	Covariance of two physical cuts and a recurrence criterion
+CH23.THM043	result	CH23	CH23	5391	Covariance of two physical cuts and a recurrence criterion
 item-CH23.THM043	index	CH23	CH23.THM043		CH23.THM043
 dep-CH23.THM043	dependencies	CH23	CH23.THM043		CH23.THM043
-CH23.THM044	result	CH23	CH23	5444	Vertical lifts and the exact resonance of two clocks
+CH23.THM044	result	CH23	CH23	5477	Vertical lifts and the exact resonance of two clocks
 item-CH23.THM044	index	CH23	CH23.THM044		CH23.THM044
 dep-CH23.THM044	dependencies	CH23	CH23.THM044		CH23.THM044
-CH23.THM045	result	CH23	CH23	5501	How much negentropy can cross a change of order?
+CH23.THM045	result	CH23	CH23	5534	How much negentropy can cross a change of order?
 item-CH23.THM045	index	CH23	CH23.THM045		CH23.THM045
 dep-CH23.THM045	dependencies	CH23	CH23.THM045		CH23.THM045
 CH23-eq-1	equation	CH23	CH23.LEM001	81	1
@@ -4051,127 +4051,127 @@ CH23-eq-108a	equation	CH23	CH23.COR014	3170	108a
 CH23-eq-109	equation	CH23	CH23.THM017	3196	109
 CH23-eq-110	equation	CH23	CH23.THM017	3210	110
 CH23-eq-110a	equation	CH23	CH23.THM017	3229	110a
-CH23-eq-111	equation	CH23	CH23.LEM013	3271	111
-CH23-eq-112	equation	CH23	CH23.LEM013	3278	112
-CH23-eq-112a	equation	CH23	CH23.LEM013	3300	112a
-CH23-eq-113	equation	CH23	CH23.PROP013	3323	113
-CH23-eq-114	equation	CH23	CH23.PROP013	3329	114
-CH23-eq-114a	equation	CH23	CH23.PROP013	3347	114a
-CH23-eq-115	equation	CH23	CH23.THM018	3379	115
-CH23-eq-116	equation	CH23	CH23.THM018	3385	116
-CH23-eq-116a	equation	CH23	CH23.THM018	3417	116a
-CH23-eq-117	equation	CH23	CH23.THM019	3449	117
-CH23-eq-118	equation	CH23	CH23.THM019	3455	118
-CH23-eq-118a	equation	CH23	CH23.THM019	3482	118a
-CH23-eq-119	equation	CH23	CH23.COR015	3503	119
-CH23-eq-120	equation	CH23	CH23.COR015	3508	120
-CH23-eq-120a	equation	CH23	CH23.COR015	3523	120a
-CH23-eq-121	equation	CH23	CH23.THM020	3556	121
-CH23-eq-122	equation	CH23	CH23.THM020	3563	122
-CH23-eq-122a	equation	CH23	CH23.THM020	3576	122a
-CH23-eq-123	equation	CH23	CH23.LEM014	3617	123
-CH23-eq-124	equation	CH23	CH23.LEM014	3624	124
-CH23-eq-124a	equation	CH23	CH23.LEM014	3647	124a
-CH23-eq-125	equation	CH23	CH23.THM021	3685	125
-CH23-eq-126	equation	CH23	CH23.THM021	3689	126
-CH23-eq-126a	equation	CH23	CH23.THM021	3707	126a
-CH23-eq-127	equation	CH23	CH23.THM022	3737	127
-CH23-eq-128	equation	CH23	CH23.THM022	3743	128
-CH23-eq-128a	equation	CH23	CH23.THM022	3763	128a
-CH23-eq-129	equation	CH23	CH23.PROP014	3789	129
-CH23-eq-130	equation	CH23	CH23.PROP014	3794	130
-CH23-eq-130a	equation	CH23	CH23.PROP014	3808	130a
-CH23-eq-131	equation	CH23	CH23.THM023	3849	131
-CH23-eq-132	equation	CH23	CH23.THM023	3855	132
-CH23-eq-132a	equation	CH23	CH23.THM023	3877	132a
-CH23-eq-133	equation	CH23	CH23.COR016	3913	133
-CH23-eq-134	equation	CH23	CH23.COR016	3922	134
-CH23-eq-134a	equation	CH23	CH23.COR016	3932	134a
-CH23-eq-135	equation	CH23	CH23.THM024	3971	135
-CH23-eq-136	equation	CH23	CH23.THM024	3978	136
-CH23-eq-136a	equation	CH23	CH23.THM024	3990	136a
-CH23-eq-137	equation	CH23	CH23.THM025	4021	137
-CH23-eq-138	equation	CH23	CH23.THM025	4029	138
-CH23-eq-138a	equation	CH23	CH23.THM025	4065	138a
-CH23-eq-139	equation	CH23	CH23.PROP015	4099	139
-CH23-eq-140	equation	CH23	CH23.PROP015	4104	140
-CH23-eq-140a	equation	CH23	CH23.PROP015	4115	140a
-CH23-eq-141	equation	CH23	CH23.THM026	4135	141
-CH23-eq-142	equation	CH23	CH23.THM026	4142	142
-CH23-eq-141a	equation	CH23	CH23.THM026	4151	141a
-CH23-eq-143	equation	CH23	CH23.COR017	4176	143
-CH23-eq-144	equation	CH23	CH23.COR017	4181	144
-CH23-eq-145	equation	CH23	CH23.THM027	4212	145
-CH23-eq-146	equation	CH23	CH23.THM027	4223	146
-CH23-eq-147	equation	CH23	CH23.THM028	4268	147
-CH23-eq-148	equation	CH23	CH23.THM028	4277	148
-CH23-eq-147a	equation	CH23	CH23.THM028	4287	147a
-CH23-eq-149	equation	CH23	CH23.THM029	4318	149
-CH23-eq-150	equation	CH23	CH23.THM029	4325	150
-CH23-eq-149a	equation	CH23	CH23.THM029	4338	149a
-CH23-eq-151	equation	CH23	CH23.PROP016	4386	151
-CH23-eq-152	equation	CH23	CH23.PROP016	4393	152
-CH23-eq-152a	equation	CH23	CH23.PROP016	4408	152a
-CH23-eq-153	equation	CH23	CH23.THM030	4437	153
-CH23-eq-154	equation	CH23	CH23.THM030	4445	154
-CH23-eq-154a	equation	CH23	CH23.THM030	4452	154a
-CH23-eq-155	equation	CH23	CH23.THM031	4548	155
-CH23-eq-156	equation	CH23	CH23.THM031	4553	156
-CH23-eq-156a	equation	CH23	CH23.THM031	4562	156a
-CH23-eq-157	equation	CH23	CH23.THM032	4588	157
-CH23-eq-158	equation	CH23	CH23.THM032	4601	158
-CH23-eq-159	equation	CH23	CH23.THM033	4630	159
-CH23-eq-160	equation	CH23	CH23.THM033	4641	160
-CH23-eq-160a	equation	CH23	CH23.THM033	4656	160a
-CH23-eq-161	equation	CH23	CH23.PROP017	4684	161
-CH23-eq-162	equation	CH23	CH23.PROP017	4700	162
-CH23-eq-162a	equation	CH23	CH23.PROP017	4708	162a
-CH23-eq-163	equation	CH23	CH23.THM034	4740	163
-CH23-eq-164	equation	CH23	CH23.THM034	4746	164
-CH23-eq-165	equation	CH23	CH23.THM035	4792	165
-CH23-eq-166	equation	CH23	CH23.THM035	4797	166
-CH23-eq-166a	equation	CH23	CH23.THM035	4822	166a
-CH23-eq-166b	equation	CH23	CH23.THM035	4827	166b
-CH23-eq-167	equation	CH23	CH23.COR018	4851	167
-CH23-eq-168	equation	CH23	CH23.COR018	4858	168
-CH23-eq-169	equation	CH23	CH23.THM036	4898	169
-CH23-eq-170	equation	CH23	CH23.THM036	4903	170
-CH23-eq-170a	equation	CH23	CH23.THM036	4939	170a
-CH23-eq-171	equation	CH23	CH23.COR019	4961	171
-CH23-eq-172	equation	CH23	CH23.COR019	4966	172
-CH23-eq-171a	equation	CH23	CH23.COR019	4979	171a
-CH23-eq-173	equation	CH23	CH23.THM037	5024	173
-CH23-eq-174	equation	CH23	CH23.THM037	5030	174
-CH23-eq-174a	equation	CH23	CH23.THM037	5037	174a
-CH23-eq-175	equation	CH23	CH23.THM038	5062	175
-CH23-eq-176	equation	CH23	CH23.THM038	5067	176
-CH23-eq-176a	equation	CH23	CH23.THM038	5078	176a
-CH23-eq-177	equation	CH23	CH23.PROP018	5106	177
-CH23-eq-178	equation	CH23	CH23.PROP018	5111	178
-CH23-eq-179	equation	CH23	CH23.THM039	5143	179
-CH23-eq-180	equation	CH23	CH23.THM039	5148	180
-CH23-eq-180a	equation	CH23	CH23.THM039	5158	180a
-CH23-eq-181	equation	CH23	CH23.THM040	5185	181
-CH23-eq-182	equation	CH23	CH23.THM040	5193	182
-CH23-eq-181a	equation	CH23	CH23.THM040	5205	181a
-CH23-eq-183	equation	CH23	CH23.THM041	5232	183
-CH23-eq-184	equation	CH23	CH23.THM041	5240	184
-CH23-eq-184a	equation	CH23	CH23.THM041	5255	184a
-CH23-eq-185	equation	CH23	CH23.PROP019	5278	185
-CH23-eq-186	equation	CH23	CH23.PROP019	5285	186
-CH23-eq-186a	equation	CH23	CH23.PROP019	5296	186a
-CH23-eq-187	equation	CH23	CH23.THM042	5320	187
-CH23-eq-188	equation	CH23	CH23.THM042	5326	188
-CH23-eq-188a	equation	CH23	CH23.THM042	5339	188a
-CH23-eq-189	equation	CH23	CH23.THM043	5363	189
-CH23-eq-190	equation	CH23	CH23.THM043	5374	190
-CH23-eq-190a	equation	CH23	CH23.THM043	5404	190a
-CH23-eq-191	equation	CH23	CH23.THM044	5449	191
-CH23-eq-192	equation	CH23	CH23.THM044	5455	192
-CH23-eq-192a	equation	CH23	CH23.THM044	5480	192a
-CH23-eq-193	equation	CH23	CH23.THM045	5512	193
-CH23-eq-194	equation	CH23	CH23.THM045	5518	194
-CH23-eq-194a	equation	CH23	CH23.THM045	5532	194a
+CH23-eq-111	equation	CH23	CH23.LEM013	3279	111
+CH23-eq-112	equation	CH23	CH23.LEM013	3286	112
+CH23-eq-112a	equation	CH23	CH23.LEM013	3308	112a
+CH23-eq-113	equation	CH23	CH23.PROP013	3331	113
+CH23-eq-114	equation	CH23	CH23.PROP013	3337	114
+CH23-eq-114a	equation	CH23	CH23.PROP013	3355	114a
+CH23-eq-115	equation	CH23	CH23.THM018	3387	115
+CH23-eq-116	equation	CH23	CH23.THM018	3393	116
+CH23-eq-116a	equation	CH23	CH23.THM018	3425	116a
+CH23-eq-117	equation	CH23	CH23.THM019	3457	117
+CH23-eq-118	equation	CH23	CH23.THM019	3463	118
+CH23-eq-118a	equation	CH23	CH23.THM019	3490	118a
+CH23-eq-119	equation	CH23	CH23.COR015	3511	119
+CH23-eq-120	equation	CH23	CH23.COR015	3516	120
+CH23-eq-120a	equation	CH23	CH23.COR015	3531	120a
+CH23-eq-121	equation	CH23	CH23.THM020	3564	121
+CH23-eq-122	equation	CH23	CH23.THM020	3571	122
+CH23-eq-122a	equation	CH23	CH23.THM020	3584	122a
+CH23-eq-123	equation	CH23	CH23.LEM014	3625	123
+CH23-eq-124	equation	CH23	CH23.LEM014	3632	124
+CH23-eq-124a	equation	CH23	CH23.LEM014	3655	124a
+CH23-eq-125	equation	CH23	CH23.THM021	3718	125
+CH23-eq-126	equation	CH23	CH23.THM021	3722	126
+CH23-eq-126a	equation	CH23	CH23.THM021	3740	126a
+CH23-eq-127	equation	CH23	CH23.THM022	3770	127
+CH23-eq-128	equation	CH23	CH23.THM022	3776	128
+CH23-eq-128a	equation	CH23	CH23.THM022	3796	128a
+CH23-eq-129	equation	CH23	CH23.PROP014	3822	129
+CH23-eq-130	equation	CH23	CH23.PROP014	3827	130
+CH23-eq-130a	equation	CH23	CH23.PROP014	3841	130a
+CH23-eq-131	equation	CH23	CH23.THM023	3882	131
+CH23-eq-132	equation	CH23	CH23.THM023	3888	132
+CH23-eq-132a	equation	CH23	CH23.THM023	3910	132a
+CH23-eq-133	equation	CH23	CH23.COR016	3946	133
+CH23-eq-134	equation	CH23	CH23.COR016	3955	134
+CH23-eq-134a	equation	CH23	CH23.COR016	3965	134a
+CH23-eq-135	equation	CH23	CH23.THM024	4004	135
+CH23-eq-136	equation	CH23	CH23.THM024	4011	136
+CH23-eq-136a	equation	CH23	CH23.THM024	4023	136a
+CH23-eq-137	equation	CH23	CH23.THM025	4054	137
+CH23-eq-138	equation	CH23	CH23.THM025	4062	138
+CH23-eq-138a	equation	CH23	CH23.THM025	4098	138a
+CH23-eq-139	equation	CH23	CH23.PROP015	4132	139
+CH23-eq-140	equation	CH23	CH23.PROP015	4137	140
+CH23-eq-140a	equation	CH23	CH23.PROP015	4148	140a
+CH23-eq-141	equation	CH23	CH23.THM026	4168	141
+CH23-eq-142	equation	CH23	CH23.THM026	4175	142
+CH23-eq-141a	equation	CH23	CH23.THM026	4184	141a
+CH23-eq-143	equation	CH23	CH23.COR017	4209	143
+CH23-eq-144	equation	CH23	CH23.COR017	4214	144
+CH23-eq-145	equation	CH23	CH23.THM027	4245	145
+CH23-eq-146	equation	CH23	CH23.THM027	4256	146
+CH23-eq-147	equation	CH23	CH23.THM028	4301	147
+CH23-eq-148	equation	CH23	CH23.THM028	4310	148
+CH23-eq-147a	equation	CH23	CH23.THM028	4320	147a
+CH23-eq-149	equation	CH23	CH23.THM029	4351	149
+CH23-eq-150	equation	CH23	CH23.THM029	4358	150
+CH23-eq-149a	equation	CH23	CH23.THM029	4371	149a
+CH23-eq-151	equation	CH23	CH23.PROP016	4419	151
+CH23-eq-152	equation	CH23	CH23.PROP016	4426	152
+CH23-eq-152a	equation	CH23	CH23.PROP016	4441	152a
+CH23-eq-153	equation	CH23	CH23.THM030	4470	153
+CH23-eq-154	equation	CH23	CH23.THM030	4478	154
+CH23-eq-154a	equation	CH23	CH23.THM030	4485	154a
+CH23-eq-155	equation	CH23	CH23.THM031	4581	155
+CH23-eq-156	equation	CH23	CH23.THM031	4586	156
+CH23-eq-156a	equation	CH23	CH23.THM031	4595	156a
+CH23-eq-157	equation	CH23	CH23.THM032	4621	157
+CH23-eq-158	equation	CH23	CH23.THM032	4634	158
+CH23-eq-159	equation	CH23	CH23.THM033	4663	159
+CH23-eq-160	equation	CH23	CH23.THM033	4674	160
+CH23-eq-160a	equation	CH23	CH23.THM033	4689	160a
+CH23-eq-161	equation	CH23	CH23.PROP017	4717	161
+CH23-eq-162	equation	CH23	CH23.PROP017	4733	162
+CH23-eq-162a	equation	CH23	CH23.PROP017	4741	162a
+CH23-eq-163	equation	CH23	CH23.THM034	4773	163
+CH23-eq-164	equation	CH23	CH23.THM034	4779	164
+CH23-eq-165	equation	CH23	CH23.THM035	4825	165
+CH23-eq-166	equation	CH23	CH23.THM035	4830	166
+CH23-eq-166a	equation	CH23	CH23.THM035	4855	166a
+CH23-eq-166b	equation	CH23	CH23.THM035	4860	166b
+CH23-eq-167	equation	CH23	CH23.COR018	4884	167
+CH23-eq-168	equation	CH23	CH23.COR018	4891	168
+CH23-eq-169	equation	CH23	CH23.THM036	4931	169
+CH23-eq-170	equation	CH23	CH23.THM036	4936	170
+CH23-eq-170a	equation	CH23	CH23.THM036	4972	170a
+CH23-eq-171	equation	CH23	CH23.COR019	4994	171
+CH23-eq-172	equation	CH23	CH23.COR019	4999	172
+CH23-eq-171a	equation	CH23	CH23.COR019	5012	171a
+CH23-eq-173	equation	CH23	CH23.THM037	5057	173
+CH23-eq-174	equation	CH23	CH23.THM037	5063	174
+CH23-eq-174a	equation	CH23	CH23.THM037	5070	174a
+CH23-eq-175	equation	CH23	CH23.THM038	5095	175
+CH23-eq-176	equation	CH23	CH23.THM038	5100	176
+CH23-eq-176a	equation	CH23	CH23.THM038	5111	176a
+CH23-eq-177	equation	CH23	CH23.PROP018	5139	177
+CH23-eq-178	equation	CH23	CH23.PROP018	5144	178
+CH23-eq-179	equation	CH23	CH23.THM039	5176	179
+CH23-eq-180	equation	CH23	CH23.THM039	5181	180
+CH23-eq-180a	equation	CH23	CH23.THM039	5191	180a
+CH23-eq-181	equation	CH23	CH23.THM040	5218	181
+CH23-eq-182	equation	CH23	CH23.THM040	5226	182
+CH23-eq-181a	equation	CH23	CH23.THM040	5238	181a
+CH23-eq-183	equation	CH23	CH23.THM041	5265	183
+CH23-eq-184	equation	CH23	CH23.THM041	5273	184
+CH23-eq-184a	equation	CH23	CH23.THM041	5288	184a
+CH23-eq-185	equation	CH23	CH23.PROP019	5311	185
+CH23-eq-186	equation	CH23	CH23.PROP019	5318	186
+CH23-eq-186a	equation	CH23	CH23.PROP019	5329	186a
+CH23-eq-187	equation	CH23	CH23.THM042	5353	187
+CH23-eq-188	equation	CH23	CH23.THM042	5359	188
+CH23-eq-188a	equation	CH23	CH23.THM042	5372	188a
+CH23-eq-189	equation	CH23	CH23.THM043	5396	189
+CH23-eq-190	equation	CH23	CH23.THM043	5407	190
+CH23-eq-190a	equation	CH23	CH23.THM043	5437	190a
+CH23-eq-191	equation	CH23	CH23.THM044	5482	191
+CH23-eq-192	equation	CH23	CH23.THM044	5488	192
+CH23-eq-192a	equation	CH23	CH23.THM044	5513	192a
+CH23-eq-193	equation	CH23	CH23.THM045	5545	193
+CH23-eq-194	equation	CH23	CH23.THM045	5551	194
+CH23-eq-194a	equation	CH23	CH23.THM045	5565	194a
 sec-CH23-a-the-precision-of-a-future-observation	section	CH23	CH23	72	A · The precision of a future observation
 sec-CH23-b-how-much-can-the-boundary-of-an-interval-cost	section	CH23	CH23	281	B · How much can the boundary of an interval cost?
 sec-CH23-c-how-many-sides-must-change-before-a-box-loses-balance	section	CH23	CH23	472	C · How many sides must change before a box loses balance?
@@ -4189,20 +4189,20 @@ sec-CH23-when-the-prime-names-are-erased	section	CH23	CH23	2564	When the prime n
 sec-CH23-what-the-numbers-have-supplied	section	CH23	CH23	2827	What the numbers have supplied
 sec-CH23-k-the-arithmetic-principle-of-optimal-stirring	section	CH23	CH23	2837	K · The arithmetic principle of optimal stirring
 sec-CH23-l-maxwell-s-demon-and-the-cost-of-concentrating-spectra	section	CH23	CH23	3256	L · Maxwell's demon and the cost of concentrating spectra
-sec-CH23-m-the-godel-diagonal-of-a-concentrated-family	section	CH23	CH23	3602	M · The Gödel diagonal of a concentrated family
-sec-CH23-n-the-mersenne-transform-and-chinese-overshoot	section	CH23	CH23	3953	N · The Mersenne transform and Chinese overshoot
-sec-CH23-o-what-forces-an-arithmetic-volume-to-mix	section	CH23	CH23	4495	O · What forces an arithmetic volume to mix?
-sec-CH23-p-chinese-overshoot-under-transport	section	CH23	CH23	5011	P · Chinese overshoot under transport
-sec-CH23-future-programme-accumulated-negentropy-across-scales	section	CH23	CH23	5556	Future programme · Accumulated negentropy across scales
+sec-CH23-m-the-godel-diagonal-of-a-concentrated-family	section	CH23	CH23	3610	M · The Gödel diagonal of a concentrated family
+sec-CH23-n-the-mersenne-transform-and-chinese-overshoot	section	CH23	CH23	3986	N · The Mersenne transform and Chinese overshoot
+sec-CH23-o-what-forces-an-arithmetic-volume-to-mix	section	CH23	CH23	4528	O · What forces an arithmetic volume to mix?
+sec-CH23-p-chinese-overshoot-under-transport	section	CH23	CH23	5044	P · Chinese overshoot under transport
+sec-CH23-future-programme-accumulated-negentropy-across-scales	section	CH23	CH23	5589	Future programme · Accumulated negentropy across scales
 general-primorial-haarness	alias	CH23	CH23.COR008	1600	general-primorial-haarness
 de-finetti-angle	alias	CH23	sec-CH23-i-the-de-finetti-angle	1782	de-finetti-angle
 entropy-and-stirring	alias	CH23	sec-CH23-j-non-random-randomness-entropy-and-arithmetic-stirring	2447	entropy-and-stirring
 public-prime-clocks	alias	CH23	sec-CH23-k-the-arithmetic-principle-of-optimal-stirring	2835	public-prime-clocks
 maxwells-demon	alias	CH23	sec-CH23-l-maxwell-s-demon-and-the-cost-of-concentrating-spectra	3254	maxwells-demon
-goedel-diagonal	alias	CH23	sec-CH23-m-the-godel-diagonal-of-a-concentrated-family	3600	goedel-diagonal
-mersenne-transform	alias	CH23	sec-CH23-n-the-mersenne-transform-and-chinese-overshoot	3951	mersenne-transform
-mixing-audit	alias	CH23	sec-CH23-o-what-forces-an-arithmetic-volume-to-mix	4493	mixing-audit
-chinese-overshoot	alias	CH23	sec-CH23-p-chinese-overshoot-under-transport	5009	chinese-overshoot
+goedel-diagonal	alias	CH23	sec-CH23-m-the-godel-diagonal-of-a-concentrated-family	3608	goedel-diagonal
+mersenne-transform	alias	CH23	sec-CH23-n-the-mersenne-transform-and-chinese-overshoot	3984	mersenne-transform
+mixing-audit	alias	CH23	sec-CH23-o-what-forces-an-arithmetic-volume-to-mix	4526	mixing-audit
+chinese-overshoot	alias	CH23	sec-CH23-p-chinese-overshoot-under-transport	5042	chinese-overshoot
 CH24	chapter	CH24	book-VIII	36	Applications, exact limits and research frontier
 intro-CH24	intro	CH24	CH24	37	Chapter 24 opening
 bridge-CH24	bridge	CH24	CH24	1768	Chapter 24 transition
@@ -5869,16 +5869,16 @@ fig-1.8	figure	CH01	CH01.LEM005	841	The first legal AC launch occurs at time 7
 fig-1.9	figure	CH01	CH01.PROP003	900	Four legal words among nine input cells
 fig-2.1	figure	CH02	CH02.LEM003	41	A perfect local mirror loses six visits
 fig-2.2	figure	CH02	CH02.LEM001	72	How the divisor cube nests
-fig-2.3	figure	CH02	CH02.THM001	170	One successor, three independent ticks
-fig-2.4	figure	CH02	CH02.THM002	283	The geometry of a surviving pair
-fig-2.5	figure	CH02	CH02.THM003	387	How many visits leave the interval?
-fig-2.6	figure	CH02	CH02.COR002	494	Which mirrors separate the whole window?
-fig-2.7	figure	CH02	CH02.LEM004	599	Which signs account for the six losses?
-fig-2.8	figure	CH02	CH02.THM005	711	A full period shares energy equally
-fig-2.9	figure	CH02	CH02.PROP002	793	Four word choices, four launch times
-fig-2.10	figure	CH02	CH02.LEM005	842	The polar pincer at 121
-fig-2.11	figure	CH02	CH02.THM006	904	Adjacent survivors in three successive blocks
-fig-2.12	figure	CH02	CH02.PROP003	971	Matching the waits of complementary words
+fig-2.3	figure	CH02	CH02.THM001	178	One successor, three independent ticks
+fig-2.4	figure	CH02	CH02.THM002	302	The geometry of a surviving pair
+fig-2.5	figure	CH02	CH02.THM003	406	How many visits leave the interval?
+fig-2.6	figure	CH02	CH02.COR002	513	Which mirrors separate the whole window?
+fig-2.7	figure	CH02	CH02.LEM004	618	Which signs account for the six losses?
+fig-2.8	figure	CH02	CH02.THM005	730	A full period shares energy equally
+fig-2.9	figure	CH02	CH02.PROP002	812	Four word choices, four launch times
+fig-2.10	figure	CH02	CH02.LEM005	861	The polar pincer at 121
+fig-2.11	figure	CH02	CH02.THM006	923	Adjacent survivors in three successive blocks
+fig-2.12	figure	CH02	CH02.PROP003	990	Matching the waits of complementary words
 fig-3.1	figure	CH03	CH03.LEM002	50	One window, two rankings
 fig-3.2	figure	CH03	CH03.LEM001	156	When two constructions agree
 fig-3.3	figure	CH03	CH03.PROP001	225	One run or a switch at every gap
@@ -6271,29 +6271,29 @@ fig-23.27	figure	CH23	CH23.LEM012	2954	Choose a clock before disclosing the inte
 fig-23.28	figure	CH23	CH23.THM015	3035	Twelve public clocks, one concealed integer
 fig-23.29	figure	CH23	CH23.THM016	3128	The same five primes across 32 windows
 fig-23.30	figure	CH23	CH23.THM017	3237	What does the word 11100 reveal?
-fig-23.31	figure	CH23	CH23.LEM013	3354	The cost of putting six rows together
-fig-23.32	figure	CH23	CH23.THM018	3426	How much concentration can missing digits allow?
-fig-23.33	figure	CH23	CH23.COR015	3532	How much location information does exclusion need?
-fig-23.34	figure	CH23	CH23.THM020	3585	Every prefix sees the whole phase wheel
-fig-23.35	figure	CH23	CH23.LEM014	3640	The empty interval survives in the code
-fig-23.35a	figure	CH23	CH23.LEM014	3657	How many tables fit inside a moving window?
-fig-23.36	figure	CH23	CH23.THM021	3715	Which numbers can execute their own word?
-fig-23.37	figure	CH23	CH23.THM022	3771	When the two requirements reinforce each other
-fig-23.38	figure	CH23	CH23.THM023	3892	Read the same six sites on the code’s own primes
-fig-23.39	figure	CH23	CH23.THM024	4001	Four clocks before and after the transform
-fig-23.40	figure	CH23	CH23.THM026	4195	A small modulus detects cofactor overshoot
-fig-23.41	figure	CH23	CH23.THM027	4250	One factor pair gives eight mirror leaves
-fig-23.42	figure	CH23	CH23.THM028	4300	The same prime index gives two different errors
-fig-23.43	figure	CH23	CH23.THM030	4478	When do both factors lie in the image?
-fig-23.44	figure	CH23	CH23.THM031	4570	A fair first split can hide a biased second split
-fig-23.45	figure	CH23	CH23.THM033	4714	The sloping edge preserves the residue
-fig-23.46	figure	CH23	CH23.THM034	4768	Nine phase pairs in every complete tile
-fig-23.47	figure	CH23	CH23.THM036	4996	An early leaf costs three bits, paid once
-fig-23.48	figure	CH23	CH23.THM037	5088	One wheel and a moving set of primes
-fig-23.49	figure	CH23	CH23.PROP018	5125	29 maps to the middle, 25 to the top of the image
-fig-23.50	figure	CH23	CH23.THM039	5167	The same peg changes sides on different faces
-fig-23.51	figure	CH23	CH23.THM040	5214	One prime list, two local scales
-fig-23.52	figure	CH23	CH23.THM042	5346	Two complete orbits on the same decile grid
+fig-23.31	figure	CH23	CH23.LEM013	3362	The cost of putting six rows together
+fig-23.32	figure	CH23	CH23.THM018	3434	How much concentration can missing digits allow?
+fig-23.33	figure	CH23	CH23.COR015	3540	How much location information does exclusion need?
+fig-23.34	figure	CH23	CH23.THM020	3593	Every prefix sees the whole phase wheel
+fig-23.35	figure	CH23	CH23.LEM014	3648	The empty interval survives in the code
+fig-23.35a	figure	CH23	CH23.LEM014	3665	How many tables fit inside a moving window?
+fig-23.36	figure	CH23	CH23.THM021	3748	Which numbers can execute their own word?
+fig-23.37	figure	CH23	CH23.THM022	3804	When the two requirements reinforce each other
+fig-23.38	figure	CH23	CH23.THM023	3925	Read the same six sites on the code’s own primes
+fig-23.39	figure	CH23	CH23.THM024	4034	Four clocks before and after the transform
+fig-23.40	figure	CH23	CH23.THM026	4228	A small modulus detects cofactor overshoot
+fig-23.41	figure	CH23	CH23.THM027	4283	One factor pair gives eight mirror leaves
+fig-23.42	figure	CH23	CH23.THM028	4333	The same prime index gives two different errors
+fig-23.43	figure	CH23	CH23.THM030	4511	When do both factors lie in the image?
+fig-23.44	figure	CH23	CH23.THM031	4603	A fair first split can hide a biased second split
+fig-23.45	figure	CH23	CH23.THM033	4747	The sloping edge preserves the residue
+fig-23.46	figure	CH23	CH23.THM034	4801	Nine phase pairs in every complete tile
+fig-23.47	figure	CH23	CH23.THM036	5029	An early leaf costs three bits, paid once
+fig-23.48	figure	CH23	CH23.THM037	5121	One wheel and a moving set of primes
+fig-23.49	figure	CH23	CH23.PROP018	5158	29 maps to the middle, 25 to the top of the image
+fig-23.50	figure	CH23	CH23.THM039	5200	The same peg changes sides on different faces
+fig-23.51	figure	CH23	CH23.THM040	5247	One prime list, two local scales
+fig-23.52	figure	CH23	CH23.THM042	5379	Two complete orbits on the same decile grid
 fig-24.1	figure	CH24	CH24.LEM001	148	Eight sites hidden from all two-clock readings
 fig-24.2	figure	CH24	CH24.PROP001	228	Saving 22 positions by using more sites
 fig-24.3	figure	CH24	CH24.LEM002	315	When two primes mark the same integer
@@ -6738,23 +6738,24 @@ lean-CH01.LEM005-1	check	CH01	CH01.LEM005	850	Primorial.Clock.launch_times
 lean-CH01.PROP003-1	check	CH01	CH01.PROP003	909	Primorial.Cylinders.decode_13
 lean-CH02.LEM001-1	check	CH02	CH02.LEM001	81	Primorial.Symmetry.complemented
 lean-CH02.LEM002-1	check	CH02	CH02.LEM002	114	Primorial.Symmetry.mirror_two
-lean-CH02.THM001-1	check	CH02	CH02.THM001	177	Primorial.Symmetry.peano_difference
-lean-CH02.LEM003-1	check	CH02	CH02.LEM003	230	Primorial.Refinement.defect_sum
-lean-CH02.THM002-1	check	CH02	CH02.THM002	290	Primorial.MirrorWindow.legendre_30
-lean-CH02.COR001-1	check	CH02	CH02.COR001	334	Primorial.MirrorWindow.short_census
-lean-CH02.THM003-1	check	CH02	CH02.THM003	396	Primorial.Diamond.no_pair_iff
-lean-CH02.PROP001-1	check	CH02	CH02.PROP001	457	Primorial.MirrorWindow.short_pair
-lean-CH02.COR002-1	check	CH02	CH02.COR002	501	Primorial.Diamond.legendre_disjoint
-lean-CH02.THM004-1	check	CH02	CH02.THM004	562	Primorial.MirrorWindow.total_loss_30
-lean-CH02.LEM004-1	check	CH02	CH02.LEM004	606	Primorial.Parity.legendre_parities
-lean-CH02.THM005-1	check	CH02	CH02.THM005	718	equipartition
-lean-CH02.PROP002-1	check	CH02	CH02.PROP002	800	Primorial.PhaseCube.launch_lift
-lean-CH02.LEM005-1	check	CH02	CH02.LEM005	851	Primorial.PhysicalMirrors.physicalIdentities
-lean-CH02.THM006-1	check	CH02	CH02.THM006	913	Primorial.PhysicalMirrors.pairedStep
-lean-CH02.THM006-2	check	CH02	CH02.THM006	919	Primorial.PhysicalMirrors.pairedSeats
-lean-CH02.THM006-3	check	CH02	CH02.THM006	934	Primorial.PhysicalMirrors.alternatingDigits
-lean-CH02.PROP003-1	check	CH02	CH02.PROP003	980	Primorial.PhysicalMirrors.translatedWait
-lean-CH02.PROP003-2	check	CH02	CH02.PROP003	990	Primorial.PhysicalMirrors.mirrorCost
+lean-CH02.THM001-1	check	CH02	CH02.THM001	185	Primorial.Symmetry.peano_difference
+lean-CH02.THM001-2	check	CH02	CH02.THM001	195	Primorial.Symmetry.peano_rigidity
+lean-CH02.LEM003-1	check	CH02	CH02.LEM003	249	Primorial.Refinement.defect_sum
+lean-CH02.THM002-1	check	CH02	CH02.THM002	309	Primorial.MirrorWindow.legendre_30
+lean-CH02.COR001-1	check	CH02	CH02.COR001	353	Primorial.MirrorWindow.short_census
+lean-CH02.THM003-1	check	CH02	CH02.THM003	415	Primorial.Diamond.no_pair_iff
+lean-CH02.PROP001-1	check	CH02	CH02.PROP001	476	Primorial.MirrorWindow.short_pair
+lean-CH02.COR002-1	check	CH02	CH02.COR002	520	Primorial.Diamond.legendre_disjoint
+lean-CH02.THM004-1	check	CH02	CH02.THM004	581	Primorial.MirrorWindow.total_loss_30
+lean-CH02.LEM004-1	check	CH02	CH02.LEM004	625	Primorial.Parity.legendre_parities
+lean-CH02.THM005-1	check	CH02	CH02.THM005	737	equipartition
+lean-CH02.PROP002-1	check	CH02	CH02.PROP002	819	Primorial.PhaseCube.launch_lift
+lean-CH02.LEM005-1	check	CH02	CH02.LEM005	870	Primorial.PhysicalMirrors.physicalIdentities
+lean-CH02.THM006-1	check	CH02	CH02.THM006	932	Primorial.PhysicalMirrors.pairedStep
+lean-CH02.THM006-2	check	CH02	CH02.THM006	938	Primorial.PhysicalMirrors.pairedSeats
+lean-CH02.THM006-3	check	CH02	CH02.THM006	953	Primorial.PhysicalMirrors.alternatingDigits
+lean-CH02.PROP003-1	check	CH02	CH02.PROP003	999	Primorial.PhysicalMirrors.translatedWait
+lean-CH02.PROP003-2	check	CH02	CH02.PROP003	1009	Primorial.PhysicalMirrors.mirrorCost
 lean-CH03.LEM001-1	check	CH03	CH03.LEM001	112	hidden_half
 lean-CH03.THM001-1	check	CH03	CH03.THM001	165	same_endpoint
 lean-CH03.PROP001-1	check	CH03	CH03.PROP001	202	Primorial.Runs.count_runs
@@ -7466,51 +7467,52 @@ lean-CH23.COR013-1	check	CH23	CH23.COR013	3087	Primorial.PublicClocks.odd_imbala
 lean-CH23.THM016-1	check	CH23	CH23.THM016	3137	Primorial.PublicClocks.tile_cost
 lean-CH23.COR014-1	check	CH23	CH23.COR014	3183	Primorial.PublicClocks.stake
 lean-CH23.THM017-1	check	CH23	CH23.THM017	3246	Primorial.PublicClocks.interval_bracket
-lean-CH23.LEM013-1	check	CH23	CH23.LEM013	3313	Primorial.Parking.escape
-lean-CH23.PROP013-1	check	CH23	CH23.PROP013	3363	Primorial.Parking.min_variance
-lean-CH23.THM018-1	check	CH23	CH23.THM018	3435	Primorial.Parking.interval_energy
-lean-CH23.THM019-1	check	CH23	CH23.THM019	3494	Primorial.Parking.overlap
-lean-CH23.COR015-1	check	CH23	CH23.COR015	3541	Primorial.Parking.between_tiles
-lean-CH23.THM020-1	check	CH23	CH23.THM020	3594	Primorial.Parking.missing
-lean-CH23.LEM014-1	check	CH23	CH23.LEM014	3664	Primorial.TransportReadings.two_gaps
-lean-CH23.LEM014-2	check	CH23	CH23.LEM014	3671	Primorial.DiagonalRead.c_digit
-lean-CH23.THM021-1	check	CH23	CH23.THM021	3724	Primorial.DiagonalRead.forward
-lean-CH23.THM022-1	check	CH23	CH23.THM022	3780	Primorial.DiagonalRead.compare_interaction
-lean-CH23.PROP014-1	check	CH23	CH23.PROP014	3825	Primorial.DiagonalRead.reuse
-lean-CH23.THM023-1	check	CH23	CH23.THM023	3901	Primorial.DiagonalRead.exponent
-lean-CH23.COR016-1	check	CH23	CH23.COR016	3945	Primorial.DiagonalRead.product_step
-lean-CH23.THM024-1	check	CH23	CH23.THM024	4010	Primorial.MersenneTransport.compose
-lean-CH23.THM025-1	check	CH23	CH23.THM025	4080	Primorial.TransportReadings.lift_threshold
-lean-CH23.THM025-2	check	CH23	CH23.THM025	4087	Primorial.MersenneTransport.affine_lift
-lean-CH23.PROP015-1	check	CH23	CH23.PROP015	4127	Primorial.MersenneTransport.fib_counter
-lean-CH23.THM026-1	check	CH23	CH23.THM026	4167	Primorial.MersenneTransport.ap_product
-lean-CH23.COR017-1	check	CH23	CH23.COR017	4204	Primorial.MersenneTransport.no_small_factor
-lean-CH23.THM027-1	check	CH23	CH23.THM027	4259	Primorial.MersenneTransport.cofactor_invariant
-lean-CH23.THM028-1	check	CH23	CH23.THM028	4309	Primorial.MersenneTransport.tv_ceiling
-lean-CH23.THM029-1	check	CH23	CH23.THM029	4378	Primorial.MersenneTransport.separated
-lean-CH23.PROP016-1	check	CH23	CH23.PROP016	4425	Primorial.MersenneTransport.one_visit
-lean-CH23.THM030-1	check	CH23	CH23.THM030	4487	Primorial.MersenneTransport.two_ticks
-lean-CH23.THM031-1	check	CH23	CH23.THM031	4579	Primorial.VolumeSynergy.split_energy
-lean-CH23.THM032-1	check	CH23	CH23.THM032	4621	Primorial.VolumeSynergy.hellinger_gap
-lean-CH23.THM033-1	check	CH23	CH23.THM033	4670	Primorial.VolumeSynergy.diagonal_cost
-lean-CH23.PROP017-1	check	CH23	CH23.PROP017	4723	Primorial.VolumeSynergy.first_two
-lean-CH23.THM034-1	check	CH23	CH23.THM034	4777	Primorial.VolumeSynergy.tile_bound
-lean-CH23.THM035-1	check	CH23	CH23.THM035	4841	Primorial.VolumeSynergy.phase_graph
-lean-CH23.COR018-1	check	CH23	CH23.COR018	4889	Primorial.VolumeSynergy.repeat_cost
-lean-CH23.THM036-1	check	CH23	CH23.THM036	4952	Primorial.VolumeSynergy.tilt_balance
-lean-CH23.COR019-1	check	CH23	CH23.COR019	5005	Primorial.VolumeSynergy.orientation
-lean-CH23.THM037-1	check	CH23	CH23.THM037	5053	Primorial.ChineseOvershoot.clip
-lean-CH23.THM038-1	check	CH23	CH23.THM038	5097	Primorial.ChineseOvershoot.boundary
-lean-CH23.PROP018-1	check	CH23	CH23.PROP018	5134	Primorial.ChineseOvershoot.thirty
-lean-CH23.THM039-1	check	CH23	CH23.THM039	5176	Primorial.ChineseOvershoot.mirror
-lean-CH23.THM040-1	check	CH23	CH23.THM040	5223	Primorial.ChineseOvershoot.reverse_weight
-lean-CH23.THM041-1	check	CH23	CH23.THM041	5269	Primorial.ChineseOvershoot.primitive
-lean-CH23.PROP019-1	check	CH23	CH23.PROP019	5312	Primorial.ChineseOvershoot.area
-lean-CH23.THM042-1	check	CH23	CH23.THM042	5355	Primorial.ChineseOvershoot.doubling
-lean-CH23.THM043-1	check	CH23	CH23.THM043	5427	Primorial.TransportReadings.three_frequency_cut
-lean-CH23.THM043-2	check	CH23	CH23.THM043	5435	Primorial.ChineseOvershoot.hybrid_gap
-lean-CH23.THM044-1	check	CH23	CH23.THM044	5497	Primorial.ChineseOvershoot.fibre_difference
-lean-CH23.THM045-1	check	CH23	CH23.THM045	5551	Primorial.ChineseOvershoot.information
+lean-CH23.LEM013-1	check	CH23	CH23.LEM013	3321	Primorial.Parking.escape
+lean-CH23.PROP013-1	check	CH23	CH23.PROP013	3371	Primorial.Parking.min_variance
+lean-CH23.THM018-1	check	CH23	CH23.THM018	3443	Primorial.Parking.interval_energy
+lean-CH23.THM019-1	check	CH23	CH23.THM019	3502	Primorial.Parking.overlap
+lean-CH23.COR015-1	check	CH23	CH23.COR015	3549	Primorial.Parking.between_tiles
+lean-CH23.THM020-1	check	CH23	CH23.THM020	3602	Primorial.Parking.missing
+lean-CH23.LEM014-1	check	CH23	CH23.LEM014	3672	Primorial.TransportReadings.two_gaps
+lean-CH23.LEM014-2	check	CH23	CH23.LEM014	3679	Primorial.DiagonalRead.c_digit
+lean-CH23.LEM014-3	check	CH23	CH23.LEM014	3703	Primorial.DiagonalRead.parking_bits_30
+lean-CH23.THM021-1	check	CH23	CH23.THM021	3757	Primorial.DiagonalRead.forward
+lean-CH23.THM022-1	check	CH23	CH23.THM022	3813	Primorial.DiagonalRead.compare_interaction
+lean-CH23.PROP014-1	check	CH23	CH23.PROP014	3858	Primorial.DiagonalRead.reuse
+lean-CH23.THM023-1	check	CH23	CH23.THM023	3934	Primorial.DiagonalRead.exponent
+lean-CH23.COR016-1	check	CH23	CH23.COR016	3978	Primorial.DiagonalRead.product_step
+lean-CH23.THM024-1	check	CH23	CH23.THM024	4043	Primorial.MersenneTransport.compose
+lean-CH23.THM025-1	check	CH23	CH23.THM025	4113	Primorial.TransportReadings.lift_threshold
+lean-CH23.THM025-2	check	CH23	CH23.THM025	4120	Primorial.MersenneTransport.affine_lift
+lean-CH23.PROP015-1	check	CH23	CH23.PROP015	4160	Primorial.MersenneTransport.fib_counter
+lean-CH23.THM026-1	check	CH23	CH23.THM026	4200	Primorial.MersenneTransport.ap_product
+lean-CH23.COR017-1	check	CH23	CH23.COR017	4237	Primorial.MersenneTransport.no_small_factor
+lean-CH23.THM027-1	check	CH23	CH23.THM027	4292	Primorial.MersenneTransport.cofactor_invariant
+lean-CH23.THM028-1	check	CH23	CH23.THM028	4342	Primorial.MersenneTransport.tv_ceiling
+lean-CH23.THM029-1	check	CH23	CH23.THM029	4411	Primorial.MersenneTransport.separated
+lean-CH23.PROP016-1	check	CH23	CH23.PROP016	4458	Primorial.MersenneTransport.one_visit
+lean-CH23.THM030-1	check	CH23	CH23.THM030	4520	Primorial.MersenneTransport.two_ticks
+lean-CH23.THM031-1	check	CH23	CH23.THM031	4612	Primorial.VolumeSynergy.split_energy
+lean-CH23.THM032-1	check	CH23	CH23.THM032	4654	Primorial.VolumeSynergy.hellinger_gap
+lean-CH23.THM033-1	check	CH23	CH23.THM033	4703	Primorial.VolumeSynergy.diagonal_cost
+lean-CH23.PROP017-1	check	CH23	CH23.PROP017	4756	Primorial.VolumeSynergy.first_two
+lean-CH23.THM034-1	check	CH23	CH23.THM034	4810	Primorial.VolumeSynergy.tile_bound
+lean-CH23.THM035-1	check	CH23	CH23.THM035	4874	Primorial.VolumeSynergy.phase_graph
+lean-CH23.COR018-1	check	CH23	CH23.COR018	4922	Primorial.VolumeSynergy.repeat_cost
+lean-CH23.THM036-1	check	CH23	CH23.THM036	4985	Primorial.VolumeSynergy.tilt_balance
+lean-CH23.COR019-1	check	CH23	CH23.COR019	5038	Primorial.VolumeSynergy.orientation
+lean-CH23.THM037-1	check	CH23	CH23.THM037	5086	Primorial.ChineseOvershoot.clip
+lean-CH23.THM038-1	check	CH23	CH23.THM038	5130	Primorial.ChineseOvershoot.boundary
+lean-CH23.PROP018-1	check	CH23	CH23.PROP018	5167	Primorial.ChineseOvershoot.thirty
+lean-CH23.THM039-1	check	CH23	CH23.THM039	5209	Primorial.ChineseOvershoot.mirror
+lean-CH23.THM040-1	check	CH23	CH23.THM040	5256	Primorial.ChineseOvershoot.reverse_weight
+lean-CH23.THM041-1	check	CH23	CH23.THM041	5302	Primorial.ChineseOvershoot.primitive
+lean-CH23.PROP019-1	check	CH23	CH23.PROP019	5345	Primorial.ChineseOvershoot.area
+lean-CH23.THM042-1	check	CH23	CH23.THM042	5388	Primorial.ChineseOvershoot.doubling
+lean-CH23.THM043-1	check	CH23	CH23.THM043	5460	Primorial.TransportReadings.three_frequency_cut
+lean-CH23.THM043-2	check	CH23	CH23.THM043	5468	Primorial.ChineseOvershoot.hybrid_gap
+lean-CH23.THM044-1	check	CH23	CH23.THM044	5530	Primorial.ChineseOvershoot.fibre_difference
+lean-CH23.THM045-1	check	CH23	CH23.THM045	5584	Primorial.ChineseOvershoot.information
 lean-CH24.LEM001-1	check	CH24	CH24.LEM001	104	Primorial.FrontierRecovery.peel
 lean-CH24.THM001-1	check	CH24	CH24.THM001	143	Primorial.FrontierRecovery.square
 lean-CH24.PROP001-1	check	CH24	CH24.PROP001	184	Primorial.FrontierRecovery.short_lift
@@ -7983,6 +7985,7 @@ def-haarness	definition				Haarness
 def-height-physical	definition				Height, physical
 def-hurwitz-mass	definition				Hurwitz mass
 def-integrated-cct	definition				Integrated CCT
+def-kolmogorov-layer	definition				Kolmogorov layer
 def-least-action	definition				Least action
 def-legendre-window	definition				Legendre window
 def-maxwells-demon	definition				Maxwell’s demon
@@ -7997,12 +8000,14 @@ def-odd-map	definition				Odd map
 def-opposite-pairs	definition				Opposite pairs
 def-packet-packing	definition				Packet packing
 def-parking	definition				Parking
+def-parking-tariff	definition				Parking tariff
 def-partition-sum	definition				Partition sum
 def-pascal-bridge	definition				Pascal bridge
 def-pascal-section	definition				Pascal section
 def-pascalmuhammad-equation	definition				Pascal–Muhammad equation
 def-path-integral	definition				Path integral
 def-peano-integral	definition				Peano integral
+def-peano-rigidity	definition				Peano rigidity
 def-peano-successor	definition				Peano successor
 def-physical-abscissa	definition				Physical abscissa
 def-price	definition				Price

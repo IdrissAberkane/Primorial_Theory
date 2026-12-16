@@ -127,7 +127,7 @@ def experiment(static):
 
 def contexts(reg,selected,static):
     paths={c['unit'] for i in selected for c in reg.clips[i]}
-    assert len(paths)==static.count('id="unit-')==18
+    assert len(paths)==static.count('id="unit-')==19
     for path in paths:
         element=static.split('id="'+unit_key(path)+'"',1)[1].split('</section>',1)[0]
         code,=re.findall(r'<pre\b[^>]*><code>(.*?)</code></pre>',element,re.S)
@@ -144,13 +144,15 @@ def test(path):
     from proof_reader import CUTS, introductions
     reg=Records()
     selected={i for i,n in reg.scope}
-    assert len(selected)==23 and len(reg.scope)==34
+    assert len(selected)==26 and len(reg.scope)==39
     raw=Path(path).read_text()
     script,=re.findall(r'<script>(.*?)</script>',raw,re.S)
     assert script.strip()==(ROOT/'Tools/primorial_tensor.js').read_text().strip()
     static=raw.replace('<script>'+script+'</script>','')
     assert not re.search(r'@import\b|url\(\s*[^#]|[\ue000-\ue003]',static,re.I)
     experiment(static)
+    from test_foreword import parking
+    parking(static)
     contexts(reg,selected,static)
     parser=Static()
     parser.feed(static)
@@ -174,7 +176,7 @@ def test(path):
         tally['expressions']+=arithmetic(article,source,i[:4])
         tally['excerpts']+=check_lean(reg,i,article)
         tally[state]+=1
-    assert tally['excerpts']==34
+    assert tally['excerpts']==39
     for i,source in introductions(reg).items():
         block=static.split('id="setup-'+i+'">',1)[1].split('<article ',1)[0]
         tally['intro expressions']+=arithmetic(block,source,i[:4])
@@ -204,7 +206,7 @@ def test(path):
         for i in targets.split(', '):
             assert i in destinations(reading) and section in destinations(body[i]),(section,i)
             tally['routes']+=1
-    assert tally['routes']==16
+    assert tally['routes']==19
     for key,chapter in [('fig-F.1','CH01'),('fig-F.2','CH10')]:
         for i in [i for i in selected if i.startswith(chapter+'.')]:
             assert i in destinations(figures[key]) and key in destinations(body[i]),(key,i)

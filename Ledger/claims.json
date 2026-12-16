@@ -457,7 +457,7 @@
   {
     "id": "CH02.THM001",
     "title": "The Primorial symmetry algebra and the Peano successor",
-    "hypotheses": "Complete prime-power factors of N. Translations and independent sign changes. Complex span for the matrix algebra.",
+    "hypotheses": "Complete prime-power factors of N. Translations and independent sign changes. Complex span for the matrix algebra. The directed successor is held fixed for the rotations-only conclusion.",
     "status": "proved",
     "sources": [
       "ARC.S03.03",
@@ -486,7 +486,7 @@
       "Certificates/ch02_algebra.py",
       "Certificates/ch02_structure.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM001 · Session 046 · 15 December 2026 · Book I proof review",
+    "review": "PROOF_AUDIT.md · Session 002 · 12 December 2026 · CH02.THM001 · Session 046 · 15 December 2026 · Book I proof review · Session 066.1 · 16 December 2026 · Peano rigidity and parking tariffs",
     "supersedes": null
   },
   {
@@ -21772,7 +21772,7 @@
   {
     "id": "CH23.LEM013",
     "title": "The price of moving within a divisor class",
-    "hypotheses": "Complete wheel, nonempty family, all cyclic intervals and all divisors.",
+    "hypotheses": "Complete wheel, nonempty family, all cyclic intervals and all divisors. The complementary count identity uses the same fixed family on the entire wheel.",
     "status": "proved",
     "sources": [
       "ARC.S03.02",
@@ -21795,7 +21795,7 @@
       "Certificates/ch23_parking.py",
       "Certificates/ch23_review_lm.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.LEM013 · Session 060 · Average over a uniform selected start and a uniform class shift. The resampled law can only lose mass on selected points, so (112a) identifies its exact variation with the escape fraction.",
+    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.LEM013 · Session 060 · Average over a uniform selected start and a uniform class shift. The resampled law can only lose mass on selected points, so (112a) identifies its exact variation with the escape fraction. · Session 066.1 · 16 December 2026 · Peano rigidity and parking tariffs",
     "supersedes": null
   },
   {
@@ -21862,7 +21862,7 @@
   {
     "id": "CH23.THM019",
     "title": "What de Finetti charges once and what he charges repeatedly",
-    "hypotheses": "Uniform law restricted to the family, uniform reference lifts and conditional betting in bits.",
+    "hypotheses": "Uniform law restricted to the family, uniform reference lifts and conditional betting in bits. The information price is per sampled row, with the family specified.",
     "status": "proved",
     "sources": [
       "ARC.S05.07",
@@ -21888,7 +21888,7 @@
       "Certificates/ch23_parking.py",
       "Certificates/ch23_review_lm.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.THM019 · Session 060 · Compute lift prices on occupied classes. Jensen gives (118a), with equality precisely for equal occupied counts.",
+    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.THM019 · Session 060 · Compute lift prices on occupied classes. Jensen gives (118a), with equality precisely for equal occupied counts. · Session 066.1 · 16 December 2026 · Peano rigidity and parking tariffs",
     "supersedes": null
   },
   {
@@ -21961,7 +21961,7 @@
   {
     "id": "CH23.LEM014",
     "title": "The cost of a table and the length of a recipe",
-    "hypotheses": "Complete wheel in its given order, one vote per table, V for selected sites and C for empty sites. The moving window counts distinct size-m subsets, with the original origin recorded and one vote per family.",
+    "hypotheses": "Complete wheel in its given order, one vote per table, V for selected sites and C for empty sites. The moving window counts distinct size-m subsets, with the original origin recorded and one vote per family. The reversible interpretation of (124a) allows any injective encoding of all size-m inputs into a covered pattern and a fixed-width record, with a common decoder. Tensor traversal costs are conditional on the specified addresses or traversal rule.",
     "status": "proved",
     "sources": [
       "ARC.S05.03",
@@ -21988,7 +21988,7 @@
       "Certificates/ch23_readings.py",
       "Certificates/ch23_review_lm.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.LEM014 · Session 060 · Decode the unchanged origin and the marker before reading the empty suffix. Count descriptions for one fixed decoder with the same external information for every table. · Equation (124a) counts marked gaps and divides by the exact multiplicity m. The cyclic event can have positive information cost even when the union bound equals one.",
+    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.LEM014 · Session 060 · Decode the unchanged origin and the marker before reading the empty suffix. Count descriptions for one fixed decoder with the same external information for every table. · Equation (124a) counts marked gaps and divides by the exact multiplicity m. The cyclic event can have positive information cost even when the union bound equals one. · Session 066.1 · 16 December 2026 · Peano rigidity and parking tariffs",
     "supersedes": null
   },
   {

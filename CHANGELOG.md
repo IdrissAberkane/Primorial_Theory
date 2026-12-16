@@ -2,6 +2,8 @@
 
 ## v.0.1 · In preparation
 
+**16 December 2026 · [Peano rigidity and the two parking problems](Sessions/066.1.md).** The foreword now explains how Euclid’s aim of finding a prime outside any finite list leads to the tensor. An interactive table follows six marks around thirty spectra. CH02.THM001 identifies rotations as the relabellings preserving the directed successor. Chapter 23 L identifies the complementary count and links its two tariffs. CH23.LEM014 reads (124a) as a reversible storage problem and explains the conditional description length of a tensor reading. All previous identifiers and proof statuses remain in force.
+
 **16 December 2026 · [Proofs, colour and Lean](Sessions/066.md).** The foreword links to sixteen results. The Chapter 24 example now lets a reader change the modulus and see which entries match. Three shared figures link back to each result that uses them in the selection. The proof reader states which step each displayed Lean excerpt checks. Numbering, hypotheses and mathematical conclusions are unchanged.
 
 **16 December 2026 · [Mathematics pilot](Sessions/065.md).** The foreword now distinguishes a forward carry from a backward borrow. The HTML preserves original mathematical annotations, keeps chapter labels outside the formula and sets the Chapter 19 ratio as a fraction. The historical bracketed sum and the current congruence in Chapter 8 give two regression cases. These changes concern presentation and leave the results and proofs intact.

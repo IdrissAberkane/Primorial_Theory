@@ -81,3 +81,9 @@ pre{margin:.5em 0;box-sizing:border-box;padding:.85rem 1rem;overflow:auto;backgr
  .pt-result .pt-inputs{font-size:.88rem}
  .pt-foreword .pt-tools{gap:.4em .8em}
 }
+
+@media(max-width:550px){
+ .pt-title{display:block;text-align:center;padding:1rem 0 .65rem}
+ .pt-title strong{display:block;font-size:1.35rem}
+ .pt-title span{display:block;font-size:.86rem;line-height:1.8}
+}

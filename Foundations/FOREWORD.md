@@ -1,22 +1,30 @@
 # Before Euclid added one
 
-Euclid added one. I want to linger over the number to which he added it.
+Euclid wanted to prove that there are infinitely many primes. Why did he begin by multiplying primes together?
 
-Take the first three primes. Their product is thirty. A step to the right gives thirty-one, a step to the left twenty-nine. Write the three neighbours in the languages of the three primes that made the product.
+Give him any finite list of distinct primes. Their product is the smallest positive integer divisible by **every prime on the list**. Now add one. Division by any prime on the list leaves the same remainder, one. The new number is greater than one, so it has a prime divisor. The remainder tells us that this divisor is missing from the list. However long a list we give him, Euclid can show it is incomplete.
+
+This is the argument of Book IX, Proposition 20 of the *Elements*. Give Euclid all the primes through $p$ and the product he uses is what we now call the **primorial** $P=p\#=\prod_{q\le p,\ q\ \mathrm{prime}}q$. His proof needs only one new prime divisor. The number $P+1$ itself can be composite. For example, $30\,031=59\cdot509$.
+
+Euclid could stop as soon as he had found a prime missing from the list. I want to go back to the moment before he added one. What else had he built?
+
+Take $2\cdot3\cdot5=30$. Write thirty and its two neighbours in each of the three bases. Look first at the coloured digit at the end of each numeral.
 
 <!-- fig-F.1 -->
 
-In the middle column, every numeral ends in zero. Look one place further to the left. The three preceding digits happen to be $1,1,1$. Take the next primorial, $210$, and they become $1,1,2,2$ in bases $2,3,5,7$. The pattern in the units place, though, survives every extension. Just before the product, each counter shows its largest units digit. Just after it, every counter shows one.
+The three zeros in the middle are the reason Euclid chose the product. One step to the right turns all three zeros into ones. One step to the left gives the largest possible final digit in each base. The same argument works with $P-1$ whenever $P>2$.
 
-In Book IX of the *Elements*, Proposition 20, Euclid takes a common multiple of the primes given to him and adds a unit. Any prime divisor of the result escapes his list. Give him all primes through $p$ and take their least common multiple. The number in his hands is then the **primorial** $P=p\#=\prod_{q\le p,\ q\ \mathrm{prime}}q$. Subtracting a unit gives a companion construction whenever $P>2$. Either neighbour can have several prime factors. For instance, $30\,031=59\cdot509$.
+Now look one digit further to the left in the middle column. We find $1,1,1$. Will the next primorial give four ones? At $210$ the answer is $1,1,2,2$ in bases $2,3,5,7$. We have barely moved our eyes and already there is a question that Euclid’s proof had no need to ask.
 
-The proof can end as soon as one new prime has been found. The curiosity that gave rise to this book begins a step earlier. What have we built in order to find it?
+**The subject of this book is the whole anatomy of that construction.** Keep every digit. Write out every integer in the block, each in every prime base used to form it. The resulting array is the **primorial tensor**. Its last digits give the **primorial matrix**. Euclid needed just two neighbouring columns of that matrix. What can we discover in the rest of the tensor?
+
+All thirty possible combinations of final digits occur exactly once in the thirty columns from zero to twenty-nine. Their order is rigid. Their higher digits record the carries. Adjoin seven and each old combination returns seven times, once with each possible new final digit. Out of this one construction come questions about symmetry, information, prime pairs and even the difference between being almost certain and having a proof.
 
 ## A name for the inquiry
 
 I call an object of thought a *noema*. Its plural is *noemata*. I call the systematic exploration of such objects **noematics**. Primorial Theory is one fruit of that undertaking. The distance between these two projects is worth keeping in mind. All nine books grew from a neighbourhood of a single object.
 
-Imagine a reader who has just understood Euclid. Give that reader a blank sheet with thirty columns. What might suggest writing the whole product down in every one of its constituent bases? What might suggest filling in the twenty-nine preceding integers, turning the sheet over to look for mirrors, or stacking a second sheet beneath it with seven times as many columns? Each operation asks for very little ingenuity once somebody has thought to ask for it.
+Imagine a reader who has just understood Euclid. Give that reader a blank sheet with thirty columns. The proof has ended. What instruction would lead the reader to fill in that sheet, turn it over to look for mirrors, or stack a second sheet beneath it with seven times as many columns? Each operation is elementary once somebody has thought to ask for it.
 
 Here is what troubles me about the two millennia separating us from Euclid. A construction may be taught to generations, worked on by gifted people and used in a great many proofs, while the habit of exploring its whole neighbourhood remains optional. I wish we had made that habit systematic from the outset. How many other objects do we carry past the same turning every day?
 
@@ -63,15 +71,35 @@ In the second plate, thirteen copies of the old spectrum become one complete spe
 
 These are the two principles behind the thermodynamic metaphor I call *arithmodynamics*. Their hypotheses give the metaphor its usefulness. Keep a sample fixed and the gain is the conditional entropy of the new digit given the old spectrum. It can be zero. In the first thirty integers, for instance, the old spectrum through five already identifies the integer. Reading seven adds no information about which integer we chose.
 
-## Several ways into the same column
+## What can Maxwell’s demon move?
 
-**Peano and the mirrors.** Place a mirror at zero and another halfway between zero and one. Their actions on a residue circle are $R_0(x)=-x$ and $R_1(x)=1-x$. Apply either mirror twice and you return. Apply them in succession and you obtain the Peano step.
+Imagine asking Maxwell’s demon to bring a scattered family of spectra together in one corner of a primorial block. I want to know what freedom the demon has, where the displaced spectra go and how much information the operation requires.
+
+**The Peano layer.** Place a mirror at zero and another halfway between zero and one. Their actions on a residue circle are $R_0(x)=-x$ and $R_1(x)=1-x$. Apply either mirror twice and you return. Apply them in succession and you obtain the Peano step.
 
 $$
 R_1R_0(x)=x+1,\qquad R_0R_1(x)=x-1 .
 $$
 
-One pair of involutions gives both of Euclid’s neighbouring columns. Their order chooses the direction. A step forward sends a carry into the next place wherever the units digit was maximal. A step back borrows wherever the units digit was zero.
+The mirrors are involutions. Their composition in the first order gives the successor. A forward step carries into the next place when the units digit is already maximal. A backward step borrows when the units digit is zero.
+
+On the circle of thirty residue spectra, let the demon put the spectrum of zero at position seven. Where can it put the spectrum of one? If it respects the successor, the answer is eight. Two must go to nine, and so on around the circle. Once the demon has chosen the first position, **every other position is forced**. This is Peano rigidity. At any finite resolution the only rearrangements preserving every directed step are rotations. A rotation carries all the gaps along with it. Six equally spaced marks stay equally spaced.
+
+**The parking bill.** The demon cannot delete a spectrum from a complete block. It must park it somewhere. Mark six spectra among thirty. At that density we expect two marks in ten places. If ten places contain none, the other twenty contain six where we expected four. The two missing marks can be accounted for exactly. That is what I mean by *parking*.
+
+Consider the extreme case in which the six marks are already consecutive. Arrange the thirty places in rows of six. Each vertical column now consists of the five integers with the same remainder on division by six. Rotate the marks and watch what happens in each column.
+
+<!-- parking-table -->
+
+Exactly one mark survives in every column. For example, the five places in the column headed two are $2,8,14,20,26$. Start at the marked one and choose uniformly among the five moves $0,6,12,18,24$ around the wheel. Four moves take you outside the family. The **symmetry tariff** is $4/5$. If you know the run and are told the remainder of a hidden marked integer, you can pick it out of five candidates with certainty. The **information tariff** for that reading is $\log_2 5$ bits. Chapter 23 computes both prices for general families.
+
+**The Kolmogorov layer.** How large a book would it take to store the primorial tensor? Give me an integer, a prime base and a digit position. I can print the digit by division. Give me a starting point, a direction and a length, and I can print the entire line. Printing a billion consecutive digits can take fewer instructions than describing a route through a hundred hand-picked ones. This is the sense in which the tensor is compressible anywhere, in any direction. For a more intricate path I need its rule. If the path was chosen point by point, the list of choices may be the largest part of the description.
+
+Now give the demon a power that Peano rigidity forbids. Let it gather **any** six marks into one run. Ask it to undo the operation tomorrow. What must it remember?
+
+There are $593\,775$ ways to mark six of thirty places. Once the demon has gathered the marks, the visible run has only thirty possible starts. Even if it chooses the start to help it remember, a record of fourteen bits would distinguish only $30\cdot2^{14}=491\,520$ inputs. **Fifteen extra bits suffice.** Number the original patterns from zero, divide the number by thirty, use the remainder as the start of the run and keep the quotient. Multiply the quotient by thirty and add the start to recover the original number.
+
+Here is the second parking problem. The demon can draw six consecutive marks with a very short instruction. To reverse the sorting, it must also retain which of the original patterns it received. It can put that information in a lookup table, in labels travelling with the marks or in its own memory. If it always parks the run at zero, the record alone must distinguish all $593\,775$ inputs and needs twenty bits at fixed width. We can now ask the question for a single arrangement. Once I have seen the run, how hard is it to describe the marks as they were? Whatever I still need to learn must be recoverable from the demon’s record. A simple original pattern may need only a few words.
 
 **The Noetherian question.** What does this motion conserve? Shift the thirty columns from $0,\ldots,29$ to $1,\ldots,30$. Everything in the interior cancels when we subtract the counts. Only the arrival of thirty and the departure of zero survive. The matrix through five sees no change. Seven sees a loss at zero and a gain at two. A broken symmetry has left a record at the boundary, and we know exactly where to read it.
 
@@ -79,7 +107,7 @@ One pair of involutions gives both of Euclid’s neighbouring columns. Their ord
 
 **The Gödel question.** Suppose a rule picks out a family of columns. Encode its instructions as an integer, using prime exponents. The description now has a column of its own. Does the rule accept that column? In Chapter 23 a selection of rows becomes a word of arithmetic instructions, and we can ask whether its own code can carry them out.
 
-These are four ways into the same calculation. Move a column and the mirrors tell us which way it went. Measure the boundary and we know what the move has disclosed. Hide the column and the same digits become evidence. Encode the rule for reading the evidence and we have a column again. The tensor lets us take the answer to one question as the material of the next.
+Put these questions together. Peano fixes the order of the columns. The Noetherian calculation tells us where to look for a change. De Finetti asks what we can infer about a hidden column. Kolmogorov asks how briefly we can describe our choice of columns. Gödel lets us put the description back into the tensor as a new integer. We can now ask all the questions again about that integer.
 
 ## What would a counterexample cost?
 
@@ -129,6 +157,6 @@ Popper taught us to ask what could refute an assertion. I would go further than 
 
 I offer this as a philosophical programme. I do not have a measure of the universe of thought. I do have an instance in which changing one’s way of looking at an object creates whole new regions to explore. That is why this book bears the number **v.0.1**. It can and must be enriched. Each edition will keep a history of its changes in Git. A correction should leave the earlier reading recoverable. A new proof should tell us which earlier arguments it strengthens. A new angle should be able to change the map of the book.
 
-I began with the image of an ocean we might have crossed long ago. Its peculiar beauty is that our own habits of thought determined so much of its width. Each time we let a familiar use harden into the only imaginable use, the opposite shore receded. On the page, the distance from Euclid’s construction to the object of this book is the space it takes to write out a single row.
+I think of the distance from Euclid’s proof to the sustained study of this tensor as an ocean we might have crossed long ago. Its peculiar beauty is that our own habits of thought determined so much of its width. Each time we let a familiar use harden into the only imaginable use, the opposite shore receded. On the page, the distance from Euclid’s construction to the object of this book is the space it takes to write out a single row.
 
 Let us write it out.

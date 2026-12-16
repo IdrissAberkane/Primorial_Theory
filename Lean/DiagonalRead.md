@@ -1,8 +1,8 @@
 # Chapter 23 · DiagonalRead
 
-**14 December 2026.** The [Lean unit](Checked/DiagonalRead.lean) checks 19 finite components of [Part M](../Chapters/CH23.md#goedel-diagonal) in Lean 4.36.0 with Std.
+**Updated 16 December 2026.** The [Lean unit](Checked/DiagonalRead.lean) checks 20 finite components of [Part M](../Chapters/CH23.md#goedel-diagonal) in Lean 4.36.0 with Std.
 
-- CH23.LEM014 covers the binary marker, sampling ratio and the C identity.
+- CH23.LEM014 covers the binary marker, sampling ratio, C identity and the two finite capacity thresholds for 593,775 inputs. Counting the subsets and proving that the decoder is reversible are written arguments.
 - CH23.THM021 covers the forward law, ancestry, division, overshoot and the ninth power.
 - CH23.THM022 and CH23.PROP014 cover the interaction factors, layer sums, lifts and congruence compatibility.
 - CH23.THM023 and CH23.COR016 cover cell discrepancies, exponents, the two-row identity and product bounds.
@@ -11,7 +11,7 @@ The full CRT reading argument, analytic CCT input, asymptotic bounds and stochas
 
 Run `lean -DwarningAsError=true Checked/DiagonalRead.lean` here.
 
-**SHA-256** `9c7b1672d759baae27eee198491295754a609d3ec7845b9d25ebbcfd3a07c85a`
+**SHA-256** `06b1a411e343dbbb116a36572f2ea6e19b2d9e655f1cbd72783e0c12e6fc0906`
 
 ## Compiler report
 
@@ -35,4 +35,5 @@ Run `lean -DwarningAsError=true Checked/DiagonalRead.lean` here.
 'Primorial.DiagonalRead.exponent' does not depend on any axioms
 'Primorial.DiagonalRead.two_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Primorial.DiagonalRead.product_step' does not depend on any axioms
+'Primorial.DiagonalRead.parking_bits_30' does not depend on any axioms
 ```

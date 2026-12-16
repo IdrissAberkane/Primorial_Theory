@@ -3,7 +3,7 @@ from collections import defaultdict
 from html import escape
 from pathlib import Path
 import re
-import sys
+import argparse
 
 from corpus import ROOT, require
 from edition_math import TAG, MATH
@@ -12,7 +12,7 @@ from proof_records import (Records, Render, anchor, chapter_math, raw_section,
                            clip_key, unit_key, load_unit, FOLD)
 
 TOOLS=ROOT/'Tools'
-CUTS={'CH02.THM001':182,'CH25.COR001':550,'CH25.THM004':978,'CH26.THM005':974,
+CUTS={'CH02.THM001':201,'CH25.COR001':550,'CH25.THM004':978,'CH26.THM005':974,
       'CH27.PROP009':3029,'CH24.COR001':230}
 GROUPS=[
  ('wheel','How eight sites disappear',
@@ -21,9 +21,12 @@ GROUPS=[
  ('cells','From digits to probability',
   'Read one more digit. Each old class splits into equally many daughter classes. Which quantities survive the split?',
   'CH01.LEM001 CH01.THM001 CH10.THM001 CH10.THM002'),
- ('lenses','Four readings of one address',
-  'Add one, follow a conserved current, price a bet or describe a set of rows. Each operation asks a different question about the same integer.',
-  'CH02.THM001 CH13.THM001 CH23.LEM009 CH23.LEM014'),
+ ('lenses','What the demon must remember',
+  'A single step determines the whole orbit. Then six marks on a wheel of thirty let us compare a broken symmetry, a gain of information and a record that lets us undo a sort.',
+  'CH02.THM001 CH23.LEM013 CH23.THM019 CH23.COR015 CH23.LEM014'),
+ ('currents','Conservation and hidden information',
+  'Which changes can we measure at the boundary? What do repeated answers reveal about an integer that stays hidden?',
+  'CH13.THM001 CH23.LEM009'),
  ('paths','What one colour can tell us',
   'Count legal paths first. Then weigh the distinct odd integers reached from 1. The last theorem gives a test for full coverage and identifies the recurrence it would take to pass it.',
   'CH08.THM001 CH24.LEM007 CH24.THM007'),
@@ -74,8 +77,7 @@ def cover():
     panels=''.join(map(diagram,WHEELS))
     links=''.join(f'<a href="#{key}"><span>{j:02}</span>{name}</a>'
                   for j,(key,name,_,_) in enumerate(GROUPS,1))
-    return f'''<div class="fw-mast"><strong>Primorial Theory</strong><span>v.0.1 · Selected proofs</span></div>
-<header class="pt-cover">
+    return f'''<header class="pt-cover" id="experiment">
 <p>Chapter 24 &nbsp; / &nbsp; An experiment with 5, 7 and 11</p>
 <h1>Two lists, the same answers</h1>
 <div class="pt-intro">The lists share no integers. Divide by the product of any two of the three primes and compare the remainders. Can you tell the lists apart?</div>
@@ -85,26 +87,46 @@ def cover():
 <nav class="pt-links" id="contents" aria-label="Contents"><a href="#foreword"><span>Foreword</span>Before Euclid added one</a>
 <div>{links}</div><div><a href="#notes"><span>Index</span>Related results</a><a href="#sources"><span>Lean</span>Checked sources</a></div>
 </nav>
-<div class="pt-guide">This selection keeps the book’s numbering. Follow a result number to its proof or to a short account in the index. Each Lean excerpt checks the step described beside it. Open the declaration for the code or follow the file link for its full context. <a href="#start">Return to the experiment ↑</a></div>'''
+<div class="pt-guide">This selection keeps the book’s numbering. Follow a result number to its proof or to a short account in the index. Each Lean excerpt checks the step described beside it. Open the declaration for the code or follow the file link for its full context. <a href="#experiment">Return to the experiment ↑</a></div>'''
 
 
 def routes():
     plan=(ROOT/'Foundations/ASSEMBLY.md').read_text()
     out={k:v.split(', ') for k,v in re.findall(r'^\| (fw-[a-z]+) \| (CH.*?) \|$',plan,re.M)}
-    require(len(out)==5 and sum(map(len,out.values()))==16,'foreword routes')
+    require(len(out)==5 and sum(map(len,out.values()))==19,'foreword routes')
     out['fig-F.1']=out['fw-tensor']
     out['fig-F.2']=out['fw-principles']
     return out
+
+
+READ_AS={
+ 'CH01.LEM001':'Residue addresses','CH01.THM001':'Refining a class',
+ 'CH10.THM001':'Conservation','CH10.THM002':'The cost of a new digit',
+ 'CH02.THM001':'Why only rotations?', 'CH23.LEM013':'The parking bill',
+ 'CH23.THM019':'Tariffs in bits', 'CH23.COR015':'When parking is impossible',
+ 'CH23.LEM014':'Short recipes and reversible sorting','CH13.THM001':'Boundary currents',
+ 'CH23.LEM009':'The hidden integer','CH08.THM001':'Pascal and Muhammad',
+ 'CH25.LEM001':'Whole windows','CH25.COR001':'Twin primes','CH25.COR002':'Goldbach',
+ 'CH25.THM004':'Polignac','CH26.THM005':'Robin and Riemann',
+ 'CH27.PROP009':'Certainty','CH27.THM017':'Waiting for a certificate'}
 
 
 def connect(plan):
     fw=fragment()
     back=defaultdict(list)
     for k,ids in plan.items():
-        name='Figure '+k[4:] if k.startswith('fig-') else 'Foreword · '+k[3:]
+        name='Figure '+k[4:] if k.startswith('fig-') else 'Foreword · '+('Maxwell’s demon' if k=='fw-perspectives' else k[3:])
         for i in ids:
             back[i].append(anchor(k,name))
-        links=' '.join(anchor(i,i) for i in ids)
+        if k=='fw-perspectives':
+            for start,subset in [('On the circle of thirty',ids[:1]),('Exactly one mark survives',ids[1:4]),
+                                 ('Here is the second parking',ids[4:5]),('Put these questions together.',ids[5:])]:
+                label=' '.join(anchor(i,READ_AS[i]) for i in subset)
+                local=f'<nav class="pt-tools pt-forward" aria-label="Proofs for {READ_AS[subset[0]]}">{label}</nav>'
+                fw,n=re.subn(r'(<p>'+re.escape(start)+r'.*?</p>)',lambda m:m[1]+local,fw,flags=re.S)
+                require(n==1,start)
+            continue
+        links=' '.join(anchor(i,READ_AS[i]) for i in ids)
         nav=f'<nav class="pt-tools pt-forward" aria-label="From {name}"><span>Read the proofs</span> {links}</nav>'
         pattern=(rf'(<figure id="{re.escape(k)}".*?)(</figure>)' if k.startswith('fig-') else
                  rf'(<h2 id="{k}">.*?</h2>)()')
@@ -125,6 +147,8 @@ In the opening experiment $d=3$ and $t=2$. Give each list mass $1/4$ at each of 
      'CH01.THM001':take('01',164,183),
      'CH10.THM001':r"""A complete block visits each residue once. Its entropy is the largest the resolution permits. The next theorem asks how much of the new capacity a fixed population actually uses. Here $G_Q$ is the residue group modulo $Q$, $U_Q$ its uniform law and logarithms are natural.""",
      'CH02.THM001':r"""Write $N=\prod_{q\in F}m_q$ with $m_q$ the full power of prime $q$ in $N$. A shift on one axis changes just that prime-power residue. Their sum recovers the successor.""",
+     'CH23.LEM013':take('23',3258,3272),
+     'CH23.COR015':r'''A public reading at an odd prime $q$ asks whether $2[n]_q<q$. The answer word $Y$ is the list of replies for one hidden integer $n$. Use the list from CH23.THM016 for a sufficiently large integer $u$ and fixed integer $A\ge1$. Write $N_*=4u^2$, $T=\lceil\log_2 N_*\rceil$ and split the integers from one to $N_*$ into $b=T^{A+1}$ consecutive tiles as evenly as possible. The tile label is $Z(n)=\lfloor(n-1)b/N_*\rfloor$. On intervals of length at least $\lambda N_*$ for fixed $0<\lambda\le1$, CH23.THM017 gives $I_2(Y;Z)\ll_{\lambda,A}T^{-A}$. The restriction to families selected using the published replies is essential.''',
      'CH08.THM001':take('08',61,69).removeprefix('**Statement.** ').split(' With $')[0],
      'CH24.LEM007':r"""On odd integers the inverse operations are $A(x)=(2x-1)/3$ and $C(x)=(4x-1)/3$ when integral, and $V(x)=4x+1$."""+'\n\n'+take('24',1171,1171).split(' The VX stages')[0],
      'CH25.COR001':r"""For a twin pair, let $S_z(u)$ count the translated starts $n+u$ whose two endpoints avoid all prime divisors through $z$. The physical window has $u=0$."""+'\n\n'+take('25',464,480).removeprefix('**Statement.** '),
@@ -179,13 +203,13 @@ def sources(r,contexts):
     return '\n'.join(out)+'</section>'
 
 
-def build():
+def build(foreword_first=False):
     r=Records()
     plan=routes()
     fw,back=connect(plan)
     order=[i for *_,items in GROUPS for i in items.split()]
     active=set(order)
-    require(len(order)==len(active)==23 and set(back)<active,'selection')
+    require(len(order)==len(active)==26 and set(back)<active,'selection')
     require(set(r.scope)=={(i,c['ordinal']) for i in order for c in r.clips[i]},'scope of checks')
     intro=introductions(r)
     pieces={i:r.section(i,CUTS.get(i)) for i in order}
@@ -223,7 +247,7 @@ def build():
                              obj.blocks(intro[i])+'</div>')
             links=list(back[i])
             if key=='wheel':
-                links.append(anchor('start','The two lists'))
+                links.append(anchor('experiment','The two lists'))
             links.append(anchor('contents','Contents ↑'))
             if k+1<len(ids):
                 links.append(anchor(ids[k+1],'Next · '+ids[k+1]+' ↓'))
@@ -231,10 +255,20 @@ def build():
                 links.append(anchor(GROUPS[j+1][0],GROUPS[j+1][1]+' ↓'))
             footer='<footer class="pt-tools">'+' '.join(links)+'</footer>'
             setting=i if i in intro else {'CH24.THM007':'CH24.LEM007','CH27.THM017':'CH27.PROP009',
-                                         'CH10.THM002':'CH10.THM001'}.get(i)
+                                         'CH10.THM002':'CH10.THM001','CH23.THM019':'CH23.LEM013'}.get(i)
             if key=='wheel':
                 setting='CH24.LEM001'
-            parts.append(obj.article(i,pieces[i],footer,'setup-'+setting if setting else None))
+            article=obj.article(i,pieces[i],footer,'setup-'+setting if setting else None)
+            landmarks={'CH02.THM001':('Peano rigidity','peano-rigidity'),
+                       'CH23.LEM014':('The Kolmogorov layer','kolmogorov-layer'),
+                       'CH23.THM019':('Comparing bits with escaping moves','lift-price')}
+            if i in landmarks:
+                label,target=landmarks[i]
+                mark='<p><strong>'+label+'.</strong>'
+                require(article.count(mark)==1,i+' heading')
+                article=article.replace(mark,f'<p id="{target}"><strong>{label}.</strong>')
+                article=article.replace('</nav></header>',' '+anchor(target,label)+'</nav></header>')
+            parts.append(article)
             for cap in rest[i]:
                 parts.append(obj.blocks(cap))
             for u in sorted(obj.external):
@@ -243,15 +277,21 @@ def build():
     require(sorted(p for obj in engines.values() for p in obj.pics)==sorted(paths),'plate coverage')
     css='\n'.join((TOOLS/f).read_text() for f in ('foreword.css','math_reader.css','proof_reader.css'))
     js=(TOOLS/'primorial_tensor.js').read_text()
-    content='\n'.join([cover(),fw,'<div class="pt-turn"><a href="#contents">Contents ↑</a>'
-                      '<a href="#wheel">First proof ↓</a></div>',*sections,notes(r,refs),sources(r,contexts)])
+    line=('<a href="#fw-perspectives">Maxwell’s demon</a> · <a href="#contents">Contents</a>'
+          if foreword_first else 'Selected proofs')
+    mast=f'<div class="fw-mast pt-title"><strong>Primorial Theory</strong><span>v.0.1 · {line}</span></div>'
+    front=[fw,cover()] if foreword_first else [cover(),fw]
+    turn=('<div class="pt-turn"><a href="#foreword">Foreword ↑</a>' if foreword_first else
+          '<div class="pt-turn"><a href="#contents">Contents ↑</a>')
+    content='\n'.join([mast,*front,turn+'<a href="#wheel">First proof ↓</a></div>',
+                       *sections,notes(r,refs),sources(r,contexts)])
     print(len(order),'results,',len(paths),'plates,',len(refs),'notes,',len(contexts),'Lean files,',
           len(r.scope),'checks,',content.count('<math '),'math nodes')
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
-<title>Primorial Theory · Selected proofs</title><style>{css}</style></head>
+<title>Primorial Theory · Foreword and selected proofs</title><style>{css}</style></head>
 <body><main id="start">{content}
 <footer class="fw-mast"><span>Primorial Theory · v.0.1</span><a href="#contents">Contents ↑</a></footer>
 </main><script>{js}</script></body></html>
@@ -259,6 +299,10 @@ def build():
 
 
 if __name__=='__main__':
-    dest=Path(sys.argv[1]).resolve()
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('output',type=Path)
+    parser.add_argument('--foreword-first',action='store_true')
+    args=parser.parse_args()
+    dest=args.output.resolve()
     require(ROOT not in dest.parents and dest.suffix=='.html','Write an HTML selection outside the source tree')
-    dest.write_text(build(),encoding='utf-8')
+    dest.write_text(build(args.foreword_first),encoding='utf-8')

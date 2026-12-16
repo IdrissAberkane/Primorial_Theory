@@ -118,6 +118,14 @@ if live {
           overflow:spill.filter(e=>!local(e)).map(e=>[name(e),e.scrollWidth,e.clientWidth]),
           scrolling:spill.filter(local).map(name)
         };
+        data.runs=[0,7,28,0].map(a=>{
+          document.querySelector('label[for="fw-at-'+a+'"]').click();
+          const cases=list('.fw-case').filter(e=>!hidden(e));
+          if(cases.length!==1) return false;
+          const marks=Array.from(cases[0].querySelectorAll('strong')).map(e=>Number(e.textContent));
+          return marks.length===6 && marks.every(n=>(n+30-a)%30<6) &&
+                 new Set(marks.map(n=>n%6)).size===6 && document.documentElement.scrollWidth===data.width;
+        });
         data.projections=[35,55,77,385,35].map(m=>{
           document.querySelector('label[for="mod'+m+'"]').click();
           const panels=list('.pt-panel').filter(e=>!hidden(e));
@@ -150,6 +158,7 @@ if live {
     if save {try metrics.write(to:root.appendingPathComponent(stem+".json"),atomically:true,encoding:.utf8)}
     let result = try JSONSerialization.jsonObject(with:Data(metrics.utf8)) as! [String:Any]
     require(result["width"] as? Int == width, "Expanded page overflow")
+    require(result["runs"] as? [Bool] == Array(repeating:true,count:4),"Rotation table failed")
     require(result["projections"] as? [Bool] == Array(repeating:true,count:5) &&
             result["enlargements"] as? Bool == true, "Projection or enlargement controls")
     require(result["images"] as? Int == count("img"), "Missing image elements")

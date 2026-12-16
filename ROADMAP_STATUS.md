@@ -2,6 +2,8 @@
 
 **16 December 2026 · [Planned continuation](ROADMAP.md#planned-continuation) · [Closing inventory of Book VIII](Chapters/CH24.md#inventory)**
 
+**Foreword revision after prompt 37 · [Session 066.1](Sessions/066.1.md).** The revised reading copy connects the foreword to 19 results. The glossary has 88 entries. The two new formal checks bring the chapter count to 1,229 excerpts. Step 38 retains its place.
+
 **Prompt 37 complete · [Proofs, colour and Lean](Sessions/066.md).** The offline selection and all 16 foreword routes passed verification. The full source pass covers 969 entries and 1,227 partial Lean excerpts. [Prompt 38](GRAND_ROADMAP.md#09--prompts-3540--one-offline-html) is the author-directed assembly of the nine-book candidate.
 
 **Prompt 36 complete · [Mathematics pilot](Sessions/065.md).** The six readings and foreword passed static checks and eight WebKit widths. Prompt 37 covers proofs, coloured figures and the scope of formal evidence.

@@ -1,9 +1,9 @@
 {
   "totals": {
-    "inline": 49399,
-    "display": 3674,
+    "inline": 49431,
+    "display": 3678,
     "figures": 604,
-    "excerpts": 1227,
+    "excerpts": 1229,
     "equations": 2569,
     "results": 969,
     "status": {
@@ -12,7 +12,7 @@
     },
     "uses": 3384,
     "forward": 4,
-    "glossary": 85,
+    "glossary": 88,
     "notation": 42,
     "questions": 30,
     "classical": 23
@@ -63,7 +63,7 @@
       "book_name": "The universal geometry of Primorial Theory",
       "path": "Chapters/CH02.md",
       "first_line": 36,
-      "sha256": "40de6006f62b5acbb6fd3acf10529ca99feacc75d0234f16539263763ab5513b",
+      "sha256": "31bd470bc3319b7776ed65b929289128fe258a56f6c14ad793076f1d00bfccff",
       "results": [
         "CH02.LEM001",
         "CH02.LEM002",
@@ -82,8 +82,8 @@
         "CH02.THM006",
         "CH02.PROP003"
       ],
-      "inline": 807,
-      "display": 52,
+      "inline": 813,
+      "display": 53,
       "tags": [
         "1",
         "2",
@@ -105,7 +105,7 @@
         "18"
       ],
       "figures": 12,
-      "excerpts": 19
+      "excerpts": 20
     },
     {
       "id": "CH03",
@@ -2496,7 +2496,7 @@
       "book_name": "Synthesis and the master theorem",
       "path": "Chapters/CH23.md",
       "first_line": 42,
-      "sha256": "d8aae3b673e45e1b05e6dbcb31edee6743ddfe0a70b50362b2be79c0c430b43f",
+      "sha256": "79db6fd5431bb48c8c9bd74bfd8bb0279441b3a3c27c07d1ed455aae2de4cddb",
       "results": [
         "CH23.LEM001",
         "CH23.THM001",
@@ -2596,8 +2596,8 @@
         "CH23.THM044",
         "CH23.THM045"
       ],
-      "inline": 5774,
-      "display": 424,
+      "inline": 5800,
+      "display": 427,
       "tags": [
         "1",
         "2",
@@ -2887,7 +2887,7 @@
         "194a"
       ],
       "figures": 57,
-      "excerpts": 107
+      "excerpts": 108
     },
     {
       "id": "CH24",

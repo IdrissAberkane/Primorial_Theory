@@ -11378,6 +11378,8 @@ CH02.LEM002	lean-CH02.LEM002-1	check
 lean-CH02.LEM002-1	unit-Symmetry	unit
 CH02.THM001	lean-CH02.THM001-1	check
 lean-CH02.THM001-1	unit-Symmetry	unit
+CH02.THM001	lean-CH02.THM001-2	check
+lean-CH02.THM001-2	unit-Symmetry	unit
 CH02.LEM003	lean-CH02.LEM003-1	check
 lean-CH02.LEM003-1	unit-Refinement	unit
 CH02.THM002	lean-CH02.THM002-1	check
@@ -12848,6 +12850,8 @@ CH23.LEM014	lean-CH23.LEM014-1	check
 lean-CH23.LEM014-1	unit-TransportReadings	unit
 CH23.LEM014	lean-CH23.LEM014-2	check
 lean-CH23.LEM014-2	unit-DiagonalRead	unit
+CH23.LEM014	lean-CH23.LEM014-3	check
+lean-CH23.LEM014-3	unit-DiagonalRead	unit
 CH23.THM021	lean-CH23.THM021-1	check
 lean-CH23.THM021-1	unit-DiagonalRead	unit
 CH23.THM022	lean-CH23.THM022-1	check
@@ -13886,14 +13890,18 @@ def-hurwitz-mass	CH24.COR008	definition
 def-hurwitz-mass	CH24.CONJ002	definition
 def-integrated-cct	CH18.THM001	definition
 def-integrated-cct	CH18.THM002	definition
+def-kolmogorov-layer	CH23.LEM014	definition
 def-least-action	CH12.LEM002	definition
 def-least-action	CH12.THM002	definition
 def-least-action	CH12.LEM004	definition
 def-legendre-window	CH20.LEM001	definition
 def-legendre-window	CH20.LEM006	definition
 def-legendre-window	CH20.THM006	definition
+def-maxwells-demon	CH02.THM001	definition
+def-maxwells-demon	CH23.LEM013	definition
 def-maxwells-demon	CH23.THM018	definition
 def-maxwells-demon	CH23.COR015	definition
+def-maxwells-demon	CH23.LEM014	definition
 def-mersenne-primorial	CH23.THM024	definition
 def-mersenne-primorial	CH23.THM026	definition
 def-mersenne-primorial	CH23.THM040	definition
@@ -13918,7 +13926,11 @@ def-opposite-pairs	CH04.THM002	definition
 def-packet-packing	CH19.LEM001	definition
 def-packet-packing	CH19.THM001	definition
 def-packet-packing	CH19.COR008	definition
+def-parking	CH23.LEM013	definition
 def-parking	CH23.COR015	definition
+def-parking-tariff	CH23.LEM013	definition
+def-parking-tariff	CH23.THM019	definition
+def-parking-tariff	CH23.LEM014	definition
 def-partition-sum	CH11.LEM001	definition
 def-partition-sum	CH11.THM001	definition
 def-pascal-bridge	CH12.LEM001	definition
@@ -13932,6 +13944,7 @@ def-path-integral	CH12.THM001	definition
 def-path-integral	CH12.THM006	definition
 def-peano-integral	CH23.THM037	definition
 def-peano-integral	CH23.THM038	definition
+def-peano-rigidity	CH02.THM001	definition
 def-peano-successor	CH01.THM001	definition
 def-peano-successor	CH02.THM001	definition
 def-physical-abscissa	CH11.COR008	definition

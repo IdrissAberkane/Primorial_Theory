@@ -1,6 +1,6 @@
 # CH02 · Signed coordinate symmetries and the Peano difference
 
-**12 December 2026.** [Symmetry.lean](Checked/Symmetry.lean) contains 27 checked declarations in `Primorial.Symmetry`. The [chapter](../Chapters/CH02.md) takes up [ARC §03](../Archive/S03.md), especially ARC.S03.03, ARC.S03.04 and ARC.S03.06, and the exponent lattice of [ARC §05](../Archive/S05.md), ARC.S05.01.
+**Updated 16 December 2026.** [Symmetry.lean](Checked/Symmetry.lean) contains 28 checked declarations in `Primorial.Symmetry`. The [chapter](../Chapters/CH02.md) takes up [ARC §03](../Archive/S03.md), especially ARC.S03.03, ARC.S03.04 and ARC.S03.06, and the exponent lattice of [ARC §05](../Archive/S05.md), ARC.S05.01.
 
 ## Formal scope
 
@@ -37,6 +37,7 @@ All rows below identify the checked declaration and its reported axioms. **P** d
 | `successor_30` | For every $x$, adding each idempotent increments its own axis and fixes the complementary residue. The compound step gives $x+1$ modulo 30. | P, C, Q |
 | `expansion_30` | The seven mixed terms for steps $15,10,6$ give the successor difference for any 30-periodic integer-valued function. | P, Q |
 | `r3_30` | For all $c,x$, the map $x\mapsto 11x+10c$ modulo 30 reverses the 3-axis about $c/2$, fixes the residue modulo 10, squares to the identity and conjugates the successor to addition by 11. | P, C, Q |
+| `peano_rigidity` | A directed successor recurrence modulo $M$ with $f(0)<M$ forces $f(n)=[f(0)+n]_M$ at every natural index. | P |
 
 The list recursion retains the identity of positions, even if step values repeat. The integer-valued difference expansion uses no coprimality assumption. Its specialization to a modulus uses only the congruence of the sum of steps. General CRT reconstruction, the factorization of divisor lattices into exponent chains and the extension to real or complex observables are in the written argument. The finite examples apply the resulting algebra at modulus 30.
 
@@ -49,4 +50,4 @@ cd Lean
 lean -DwarningAsError=true Checked/Symmetry.lean
 ```
 
-SHA-256 of `Checked/Symmetry.lean` is `e9ef7796a46a77f538dfb8ae8e3eb980bf38bbb3fa4ba537414e482357aa51be`.
+SHA-256 of `Checked/Symmetry.lean` is `57c88402b91c1c4e5ebff7bbd13985840f892754c5cd2854c6eea6af3da352a7`.

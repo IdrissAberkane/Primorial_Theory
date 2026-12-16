@@ -59,11 +59,11 @@ The complete mathematical proofs are in the chapter. The formal units cover sele
 
 ## Chapter 2 · 12 December 2026
 
-Lean 4.36.0 checked **129 additional declarations** with warnings treated as errors. Each of the six records identifies the compiled statement, SHA-256 digest, axiom report and limits of formalization. Six inline excerpts in [Chapter 2](../Chapters/CH02.md) are matched against the checked units.
+Lean 4.36.0 checked **129 additional declarations** with warnings treated as errors. Each of the six records identifies the compiled statement, SHA-256 digest, axiom report and limits of formalization. [Session 066.1](../Sessions/066.1.md) adds the induction for directed successor rigidity, bringing the six units here to 130 declarations. [Chapter 2](../Chapters/CH02.md) now includes 20 excerpts across all its units.
 
 | Record | Declarations | Main coverage |
 |---|---:|---|
-| [Symmetry](Symmetry.md) | 27 | Exponent reversal and complements, signed affine operations, Peano decomposition, conjugate steps and mixed differences |
+| [Symmetry](Symmetry.md) | 28 | Exponent reversal and complements, signed affine operations, Peano rigidity and decomposition, conjugate steps and mixed differences |
 | [MirrorWindow](MirrorWindow.md) | 22 | Complementary partners, short counts including even factors, period cancellation and losses modulo 30 |
 | [Diamond](Diamond.md) | 22 | Integer pair maps, absence of matches and the general criterion for an empty Legendre-window overlap |
 | [Parity](Parity.md) | 19 | Commuting involutions on invariant finite lists, reconstruction, orthogonality and the squared mirror defect |
@@ -484,7 +484,7 @@ The written arguments establish the general results. The [finite checks](../Sess
 | [EntropyStirring](Checked/EntropyStirring.lean) | 17 | Rounding, prime products, kernel bounds, second moments and tilted prices in [Part J](../Chapters/CH23.md#entropy-and-stirring) | [Report](EntropyStirring.md) |
 | [PublicClocks](Checked/PublicClocks.lean) | 19 | Finite calculations for selection, changes of scale, boundary tiles and staking in [Part K](../Chapters/CH23.md#public-prime-clocks) | [Report](PublicClocks.md) |
 | [Parking](Checked/Parking.lean) | 19 | Fibre counts, digit factors, information overlaps and phase deletions in [Part L](../Chapters/CH23.md#maxwells-demon) | [Report](Parking.md) |
-| [DiagonalRead](Checked/DiagonalRead.lean) | 19 | Marker digits, forward and reverse defects, lift counts and matrix estimates in [Part M](../Chapters/CH23.md#goedel-diagonal) | [Report](DiagonalRead.md) |
+| [DiagonalRead](Checked/DiagonalRead.lean) | 20 | Marker digits, reversible record capacities, forward and reverse defects, lift counts and matrix estimates in [Part M](../Chapters/CH23.md#goedel-diagonal) | [Report](DiagonalRead.md) |
 | [MersenneTransport](Checked/MersenneTransport.lean) | 26 | Exponent transport, affine lifts, mirror identities, cofactor tests and variation in [Part N](../Chapters/CH23.md#mersenne-transform) | [Report](MersenneTransport.md) |
 | [VolumeSynergy](Checked/VolumeSynergy.lean) | 25 | Tree losses, mixed boundaries, diagonal phase constraints and orbit prices in [Part O](../Chapters/CH23.md#mixing-audit) | [Report](VolumeSynergy.md) |
 | [ChineseOvershoot](Checked/ChineseOvershoot.lean) | 22 | Peano boundary, exponential prefix, face parity, coefficient inequalities and resonance in [Part P](../Chapters/CH23.md#chinese-overshoot) | [Report](ChineseOvershoot.md) |

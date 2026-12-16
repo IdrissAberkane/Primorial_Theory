@@ -34,11 +34,42 @@ class Static(HTMLParser):
         self.text.append(data)
 
 
+def parking(html):
+    from math import comb
+    assert 'Euclid wanted to prove that there are infinitely many primes.' in html
+    for term in ('Peano rigidity','parking bill','Kolmogorov layer','lookup table'):
+        assert term in html
+    block=html.split('<fieldset class="fw-parking"',1)[1].split('</fieldset>',1)[0]
+    assert block.count('<table')==3 and block.count(' checked')==1
+    for a in (0,7,28):
+        tag='fw-at-'+str(a)
+        assert f'#{tag}:checked~.{tag}' in html and f'for="{tag}"' in block
+        table=block.split('class="fw-case '+tag+'">',1)[1].split('</table>',1)[0]
+        cells=re.findall(r'<td>(.*?)</td>',table)
+        assert [int(re.sub('<.*?>','',x)) for x in cells]==list(range(30))
+        marks=[i for i,x in enumerate(cells) if x.startswith('<strong ')]
+        assert marks==sorted((a+j)%30 for j in range(6))
+        assert sorted(n%6 for n in marks)==list(range(6))
+        for n in marks:
+            assert sum((n+j)%30 not in marks for j in range(0,30,6))==4
+    n=comb(30,6)
+    assert 30*2**14==491520<n==593775<=30*2**15 and 2**19<n<=2**20
+    # All rotations and all cyclic intervals, including empty and full intervals.
+    for a in range(30):
+        marks={(a+j)%30 for j in range(6)}
+        for left in range(30):
+            hits=0
+            for length in range(31):
+                assert 6*length-30*hits==30*(6-hits)-6*(30-length)
+                hits+=((left+length)%30 in marks)
+
+
 def check(path):
     raw = path.read_text()
     assert raw.count('<script>') == 1 and 'default-src \'none\'' in raw
     html = re.sub(r'<script>.*?</script>', '', raw, flags=re.S)
     assert '@import' not in html and not re.search(r'url\((?!#)',html)
+    parking(html)
     parser = Static()
     parser.feed(html)
     parser.close()

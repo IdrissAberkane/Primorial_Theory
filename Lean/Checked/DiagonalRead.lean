@@ -98,6 +98,12 @@ theorem two_rows (a b x y : Int) :
 theorem product_step (u v x y : Nat) (h : u ≤ v) (g : x ≤ y) :
     u*x ≤ v*y := Nat.mul_le_mul h g
 
+/-- CH23.LEM014. Fixed-width capacity for six selections on thirty rows,
+    with thirty possible displayed runs and with one prescribed run. -/
+theorem parking_bits_30 :
+    30 * 2^14 < 593775 ∧ 593775 ≤ 30 * 2^15 ∧
+    2^19 < 593775 ∧ 593775 ≤ (2:Nat)^20 := by decide
+
 end Primorial.DiagonalRead
 
 #print axioms Primorial.DiagonalRead.marker
@@ -119,3 +125,4 @@ end Primorial.DiagonalRead
 #print axioms Primorial.DiagonalRead.exponent
 #print axioms Primorial.DiagonalRead.two_rows
 #print axioms Primorial.DiagonalRead.product_step
+#print axioms Primorial.DiagonalRead.parking_bits_30

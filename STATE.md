@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 066.1 · 16 December 2026 · [Peano rigidity and the two parking problems](Sessions/066.1.md) · Foreword revision after prompt 37**
+
+[Before Euclid added one](Foundations/FOREWORD.md) now opens with the reason for the product in the proof of infinitely many primes. [Chapter 2](Chapters/CH02.md) makes the rotation argument explicit. [Chapter 23](Chapters/CH23.md#maxwells-demon) distinguishes conservation, symmetry and information prices. Its [Kolmogorov discussion](Chapters/CH23.md#goedel-diagonal) gives the exact fixed-width record for reversible sorting and a separate bound for one input. The [assembly plan](Foundations/ASSEMBLY.md) has 19 foreword routes. The updated chapter census gives 969 entries, 53,109 mathematical occurrences and 1,229 Lean excerpts.
+
+**Next means prompt 38, session 067.** Retain the author-directed full assembly step in the [grand roadmap](GRAND_ROADMAP.md). Use the revised foreword and abstract followed by the wheel problem and all nine books. The proof selection and its separate Chapter 24 experiment are development previews.
+
 **Session 066 · 16 December 2026 · [Two lists, the same answers](Sessions/066.md) · Prompt 37 of 40 complete**
 
 The [offline selection](Tools/proof_reader.py) connects the foreword to 16 results. Seven further entries in Chapter 24 show shared illustrations, a proved implication with an open recurrence premise, and the precise reach of the partial proof for CH24.CONJ001. The [full record pass](Tools/proof_records.py) processed all 969 entries one at a time. The [verification record](Sessions/066.md) separates the checks of the selection, the complete source inventory and the Lean files. No theorem status changed.

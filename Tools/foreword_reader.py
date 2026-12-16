@@ -180,6 +180,32 @@ def second_plate():
 PARTS = ('noematics','tensor','principles','perspectives','volumes','logic','integral')
 
 
+def parking_table():
+    """Three rotations of one six-site interval. The columns are residue classes."""
+    options=[]
+    tables=[]
+    for a in (0,7,28):
+        first=' checked' if a==0 else ''
+        options.append(f'<input type="radio" name="fw-start" id="fw-at-{a}" value="{a}"{first}/>'
+                       f'<label for="fw-at-{a}">{a}</label>')
+        marked=[(a+j)%30 for j in range(6)]
+        rows=[]
+        for j in range(5):
+            cells=[]
+            for n in range(6*j,6*j+6):
+                value=f'<strong aria-label="{n}, marked">{n}</strong>' if n in marked else str(n)
+                cells.append('<td>'+value+'</td>')
+            rows.append('<tr>'+''.join(cells)+'</tr>')
+        line=', '.join(map(str,marked))
+        cols=''.join(f'<th scope="col">{n}</th>' for n in range(6))
+        tables.append(f'<div class="fw-case fw-at-{a}"><table aria-label="Run starting at {a}">'
+                      f'<caption>Remainder on division by 6</caption><thead><tr>{cols}</tr></thead>'
+                      f'<tbody>{"".join(rows)}</tbody></table><div class="fw-summary">'
+                      f'<b>Six marked places</b> &nbsp; {line}</div></div>')
+    return ('<fieldset class="fw-parking" id="fw-parking"><legend>Start the run at</legend>'+
+            ''.join(options)+''.join(tables)+'</fieldset>')
+
+
 def fragment():
     """Render the whole section, with separately embeddable CSS and script."""
     source = SOURCE.read_text(encoding='utf-8').strip()
@@ -214,6 +240,8 @@ def fragment():
             pieces.append(first_plate())
         elif block == '<!-- fig-F.2 -->':
             pieces.append(second_plate())
+        elif block == '<!-- parking-table -->':
+            pieces.append(parking_table())
         elif block.startswith('$$'):
             pieces.append('<div class="eq"><div class="scroll" tabindex="0" role="group" '
                           'aria-label="Displayed formula">'+formulas[block]+'</div></div>')

@@ -196,8 +196,43 @@ def diagonal_tests():
     return tests
 
 
+def reversible_parking():
+    """Check (124a) as a reversible code, for each input at several sizes."""
+    from itertools import combinations
+    from math import comb
+    total=0
+    for M in range(1,11):
+        for m in range(1,M+1):
+            inputs=list(combinations(range(M),m))
+            for H in range(m,M+1):
+                outputs=[a for a in inputs if any(all((j-i)%M<H for j in a) for i in a)]
+                count=len(outputs)
+                bits=((len(inputs)-1)//count).bit_length()
+                assert count*(1<<bits)>=len(inputs)
+                assert bits==0 or count*(1<<(bits-1))<len(inputs)
+                for rank,mask in enumerate(inputs):
+                    record,visible=divmod(rank,count)
+                    assert record<1<<bits
+                    observed=outputs[visible]
+                    assert inputs[record*count+outputs.index(observed)]==mask
+                    total+=1
+    runs=sorted(tuple(sorted((start+j)%30 for j in range(6))) for start in range(30))
+    assert len(set(runs))==30
+    indices={run:j for j,run in enumerate(runs)}
+    assert comb(30,6)==593775 and 30*2**14<593775<=30*2**15 and 2**19<593775<=2**20
+    # Every six-subset once in lexicographic order, including all wraparound arcs.
+    seen=0
+    for i,mask in enumerate(combinations(range(30),6)):
+        q,r=divmod(i,30)
+        assert q<2**15 and q*30+indices[runs[r]]==i
+        seen+=mask in indices
+    assert seen==30 and i+1==593775
+    return total,i+1
+
+
 if __name__ == '__main__':
     print("Nonempty masks, conductor splits, tile tests", *wheel_tests())
     print("Revealed ternary histories and targets", phase_tests())
     print("Weighted parking and execution tests", code_tests())
     print("Nonconstant marked tables with enough primes", diagonal_tests())
+    print("Reversible parking, small inputs and six on thirty", *reversible_parking())

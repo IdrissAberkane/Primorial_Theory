@@ -2,28 +2,33 @@ claim	ordinal	scope
 CH01.LEM001	1	For two coprime moduli, each pair of residues has exactly one representative in the first full period starting at zero.
 CH01.THM001	1	After clearing denominators, the sum of squared deviations of the daughter counts splits into a parent term and a term measuring variation within that parent.
 CH02.THM001	1	When the shifts add to one modulo the modulus, summing the mixed differences over all nonempty selections gives the change in an integer-valued test under one successor step.
+CH02.THM001	2	If one tick advances the image by one modulo the wheel size, induction forces the image after any number of ticks to be the initial image plus that number, reduced modulo the wheel size.
 CH08.THM001	1	Cutting a word at every marked letter and executing the resulting blocks in order gives exactly the same outcome, including any failure, as executing the original word.
 CH10.THM001	1	For integer scores with nonnegative integer weights, the weighted sums of two scores that add pointwise to a constant add to that constant times the total weight.
 CH10.THM002	1	For integer data, expanding the two cross-products and cancelling their common term gives the equivalent strict inequality between the two remaining products.
 CH13.THM001	1	The sum of changes of an integer-valued function along any finite walk is its final value minus its initial value.
+CH23.COR015	1	Two bounds obtained by enclosing an interval between two unions of tiles give a two-sided error bound by addition.
 CH23.LEM009	1	For any two integer inputs, the two displayed weighted sums of squares agree, with weights one and two in each sum.
 CH23.LEM009	2	With weights one and two, the first sum of cubes minus the second equals twelve times the cube of the difference between the two integer inputs.
 CH23.LEM009	3	The middle-square rule sends 6100 to 2100, then to 4100, then to 8100 and back to 6100.
+CH23.LEM013	1	For integer counts, if a total is covered by hits and a remainder, and the remainder is bounded above, the excess over that bound is at most the allowed number of hits.
 CH23.LEM014	1	If a span is shorter than twice a given minimum gap, the sum of two gaps each at least that large exceeds the span.
 CH23.LEM014	2	For an integral C step in half-coordinates, subtracting one from both coordinates gives the identity that three times the shifted output equals four times the shifted input.
-CH24.LEM001	1	When the next contribution is at most the accumulated loss plus the error allowance, adding it at most doubles the current bound on that combined amount.
-CH24.THM001	1	If the two diagonals of a square of zeros and ones have equal sums, either its rows are identical or its columns are identical.
-CH24.PROP001	1	Two integers in the same closed interval centred at zero must coincide if they are congruent modulo a number greater than the interval’s length.
-CH24.COR001	1	For three nonnegative integers, increasing each by one and multiplying gives the sum of all eight subset products, including the empty product.
-CH24.LEM007	1	For integer quantities satisfying the balance equation, the signed term equals the coefficient difference times the missing amount, less the weighted decrease and the correction.
-CH24.THM007	1	For integer data, subtracting a nonnegative correction bounded by a fixed multiple of the missing amount places the corrected product between the two stated bounds.
+CH23.LEM014	3	The four integer comparisons verify the thresholds of 15 and 20 bits for 593,775 inputs with thirty or one possible visible outputs. The counting and decoding arguments are given in the text.
+CH23.THM019	1	After the information identity is supplied in common integer units, subtracting each deficit from the same full value gives the stated cancellation.
 CH24.CONJ001	1	Along one cube edge, the absolute weight at one end is bounded by the sum of the bounds on the other weight and on the edge sum.
 CH24.CONJ001	2	If the number removed does not exceed the initial count, adding it back to the remaining count restores the initial count.
+CH24.COR001	1	For three nonnegative integers, increasing each by one and multiplying gives the sum of all eight subset products, including the empty product.
+CH24.LEM001	1	When the next contribution is at most the accumulated loss plus the error allowance, adding it at most doubles the current bound on that combined amount.
+CH24.LEM007	1	For integer quantities satisfying the balance equation, the signed term equals the coefficient difference times the missing amount, less the weighted decrease and the correction.
+CH24.PROP001	1	Two integers in the same closed interval centred at zero must coincide if they are congruent modulo a number greater than the interval’s length.
+CH24.THM001	1	If the two diagonals of a square of zeros and ones have equal sums, either its rows are identical or its columns are identical.
+CH24.THM007	1	For integer data, subtracting a nonnegative correction bounded by a fixed multiple of the missing amount places the corrected product between the two stated bounds.
+CH25.COR001	1	Among the integers from 6 through 23, only 11 and 17 are coprime to 30 along with the integer two places ahead.
+CH25.COR002	1	For nonnegative integer counts, a bound on the total bounds its core, and the total vanishes exactly when both core and edge vanish.
 CH25.LEM001	1	Given 210 windows, 450 visits and 36 windows with one visit, the two count equations force 108 windows with two visits and 66 with three.
 CH25.LEM001	2	For rational quantities, multiplying the inner fraction by the outer fraction cancels the common nonzero intermediate mass.
 CH25.LEM001	3	Of 450 marked visits, the groups contribute 36, 216 and 198, or respectively 2, 12 and 11 parts out of 25.
-CH25.COR001	1	Among the integers from 6 through 23, only 11 and 17 are coprime to 30 along with the integer two places ahead.
-CH25.COR002	1	For nonnegative integer counts, a bound on the total bounds its core, and the total vanishes exactly when both core and edge vanish.
 CH25.THM004	1	With positive integer spacing, the difference of the two integer floor quotients times the spacing differs from the endpoint difference by strictly less than one spacing.
 CH26.THM005	1	For positive rational sizes, the chart share multiplied by its reciprocal equals one.
 CH26.THM005	2	For positive rational sizes, scaling the uniform ambient mass by the ratio of ambient size to chart size yields the uniform mass of one chart position.

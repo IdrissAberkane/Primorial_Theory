@@ -31,7 +31,8 @@ view.layoutSubtreeIfNeeded()
 func evalText(_ expression:String)->String {
   return web.stringByEvaluatingJavaScript(from:expression) ?? ""
 }
-precondition(doc.getElementsByTagName("math").length == 524)
+let mathCount = source.components(separatedBy:"<math ").count-1
+precondition(mathCount>0 && doc.getElementsByTagName("math").length == mathCount)
 precondition(Int(view.bounds.width)==width)
 let stem = "\(width)-\(a[4])"
 print(stem,"document",view.bounds,"formulas",doc.getElementsByTagName("math").length)
