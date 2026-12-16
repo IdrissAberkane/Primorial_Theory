@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 058 · 16 December 2026 · [Chapter 22 proof review](PROOF_AUDIT.md#session-058--16-december-2026--book-vii-proof-pass-for-chapter-22) · [Verification](Sessions/058.md) · Prompt 29 of 40 complete**
+
+The complete [Book VII HTML reading copy](Tools/book7_reader.py) has 96 results in Chapters 20–22, 52 chapter figures, 107 Lean excerpts and an [analytic index](Foundations/Review/Book_VII_Analytic.md). The [seven comparisons](Foundations/Review/Book_VII_22.tsv) cover joint survival, translated variances and the order of limits. At cutoff thirteen equation (56a) gives the first lengths guaranteeing relative tolerances at every later length. At one quarter this is 120.
+
+**Next means prompt 30 of the [grand roadmap](GRAND_ROADMAP.md), Book VIII, [Chapter 23, sections A–H](Chapters/CH23.md).** Use session 059. Trace each hypothesis of the master theorem to a proved estimate and check failure outside its resolution range. Review GEN.P05 at its destinations in the [queue](Ledger/proof-queue.tsv). Begin the Book VIII offline HTML reading copy. Defer the full nine-book assembly until requested.
+
 **Session 057 · 16 December 2026 · [Chapters 20 and 21 proof review](PROOF_AUDIT.md#session-057--16-december-2026--book-vii-proof-pass-for-chapters-20-and-21) · [Verification](Sessions/057.md) · Prompt 28 of 40 complete**
 
 The [Book VII reading copy](Tools/book7_reader.py) contains the 64 results of Chapters 20–21, 34 chapter figures, 70 Lean excerpts and an [analytic index](Foundations/Review/Book_VII_Analytic.md). The [ten comparisons](Foundations/Review/Book_VII_20_21.tsv) cover the Legendre interval, projections, strides, labelled populations and numerical slices. At cutoff thirteen only one translation gives equal fixed and moving survivor counts. Chapter 21 gives a necessary and sufficient test for the independence of two nonconstant finite clocks.

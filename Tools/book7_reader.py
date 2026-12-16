@@ -1,6 +1,6 @@
-"""Make one standalone Book VII, Chapters 20–21 reading copy, using Pandoc only at build time.
+"""Make one standalone Book VII, Chapters 20–22 reading copy, using Pandoc only at build time.
 
-python3 -B Tools/book7_reader.py /tmp/Primorial_Theory_Book_VII_Chapters_20_21.html
+python3 -B Tools/book7_reader.py /tmp/Primorial_Theory_Book_VII.html
 """
 import argparse
 from html import escape
@@ -12,7 +12,8 @@ from corpus import ROOT, require, sha
 from physical_mirror_reader import convert_math
 from register_notation import html_text
 
-CH = {'CH20': 'The Legendre window', 'CH21': 'The general short-window theorem'}
+CH = {'CH20': 'The Legendre window', 'CH21': 'The general short-window theorem',
+      'CH22': 'Taboo spectra and collective arithmetic observables'}
 
 
 def addresses():
@@ -48,11 +49,11 @@ def front():
     @media(max-width:620px){h1{font-size:clamp(1.9rem,10vw,2.5rem)}.device{display:block;margin:1.3rem auto 0}.device svg{max-width:235px}}
     </style></head>
 <body id="top"><a href="#CH20" class="skip">Skip to Chapter 20</a><div class="wrap">
-<header><div class="top"><a href="#contents">Primorial Theory</a><span>Book VII &nbsp; / &nbsp; Chapters 20–21</span></div>
+<header><div class="top"><a href="#contents">Primorial Theory</a><span>Book VII &nbsp; / &nbsp; Chapters 20–22</span></div>
 <div class="mast"><div><div class="label">Book VII &nbsp; · &nbsp; Reading copy &nbsp; · &nbsp; 16 December 2026</div>
 <h1>The Legendre window and general short-window arithmetic</h1>
 <p>Take the integers from 14 to 169. Test each for divisibility by every prime through 13, then test only the primes up to its square root. Both lists leave 33 survivors. What happens when we shift the integers and keep each row’s tests in place?</p>
-<div class="jump"><a href="#CH20">20 · The Legendre window ↓</a><a href="#CH21">21 · Short windows ↓</a><a href="#fig-CH20-10a">All 30,030 shifts</a><a href="#CH21-eq-2a">Independent clocks</a><a href="#fig-CH21-11a">Numerical slices</a><a href="#analytic">Analytic inputs</a></div>
+<div class="jump"><a href="#CH20">20 · The Legendre window ↓</a><a href="#CH21">21 · Short windows ↓</a><a href="#CH22">22 · Taboo spectra ↓</a><a href="#fig-CH20-10a">All 30,030 shifts</a><a href="#CH21-eq-2a">Independent clocks</a><a href="#fig-CH21-11a">Numerical slices</a><a href="#fig-CH22-02a">Variance by prime</a><a href="#fig-CH22-14a">Last failures</a><a href="#analytic">Analytic inputs</a></div>
 </div><div class="device">"""+addresses()+"""156 rows &nbsp; · &nbsp; 2 prime lists</div></div></header>
 <div class="shelf"><nav id="contents" aria-label="Contents"><div class="eyebrow">Book VII &nbsp; / &nbsp; Contents</div>"""
 
@@ -65,7 +66,7 @@ def analytic():
         tag = 'h2' if block.startswith('# ') else 'h3' if block.startswith('## ') else 'p'
         parts = re.split(r'(\$[^$]+\$)', block.lstrip('# '))
         html = ''.join(maths[s] if s.startswith('$') else re.sub(
-            r'CH2[01]\.[A-Z]{3,4}\d{3}', lambda m: jump(m[0],m[0]), escape(s,quote=False)) for s in parts)
+            r'CH2[012]\.[A-Z]{3,4}\d{3}', lambda m: jump(m[0],m[0]), escape(s,quote=False)) for s in parts)
         out.append(f'<{tag}>{html}</{tag}>')
     return ''.join(out)+'</section>'
 
@@ -76,6 +77,8 @@ def notation():
 For an arithmetic progression $a+dt$, count indices $0\le t<L$. Its period at a divisor $Q$ of $P$ is $R=Q/\gcd(Q,d)$. The accessible cells form one coset. A consecutive run of $R$ indices visits it once.
 
 For probability laws on the same finite set, total variation is $\tfrac12\sum_x|\mu(x)-\nu(x)|$. It equals the largest excess on an event. Angular discrepancy restricts the events to arcs. Clock averages and interval averages have different reference measures.
+
+In a taboo menu $T_q$ exclude $\nu_q$ residues at prime $q$. Write $F$ for the surviving indicator, $\rho$ for its complete-period mean and $S_L(a,d)$ for its sum on the progression. After fixing the frozen tests, $V$ is the passing fraction of the active coordinates. A relative error divides by the positive reference count for that experiment.
 
 Write $\mathrm e(t)=\exp(2\pi i t)$. Fourier energy sums squared coefficient magnitudes. A root mean square divides by the number of characters before taking the square root. Entropies use natural logarithms.
 
@@ -88,6 +91,7 @@ def appendix(db, back, files, texts, refs, cites):
     aliases={}
     texts['CH20']=texts['CH20'].replace('<a id="legendre-mixing"></a>','')
     texts['CH21']=texts['CH21'].replace('<a id="short-window"></a>','')
+    texts['CH22']=texts['CH22'].replace('<a id="collective-rigidity"></a>','')
     # The opening also cites earlier results as examples.
     for ch,src in texts.items():
         key=ch
@@ -131,9 +135,9 @@ def appendix(db, back, files, texts, refs, cites):
 
 
 def render():
-    page=render_book('Book VII',CH,(64,34,70),front(),appendix)
+    page=render_book('Book VII',CH,(96,52,107),front(),appendix)
     require(not re.search(r'<object|<script| (?:href|src)="(?!#)',page),'External dependency')
-    require(page.count('class="eqmark"')==192,'Equation inventory')
+    require(page.count('class="eqmark"')==288,'Equation inventory')
     return page
 
 

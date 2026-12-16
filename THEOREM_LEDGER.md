@@ -596,13 +596,13 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH22.LEM001](Chapters/CH22.md) | Which translates can survive together? | proved | CH01.LEM001, CH21.LEM001 | partial |
 | [CH22.THM001](Chapters/CH22.md) | The joint law of translated windows | proved | CH22.LEM001, CH01.PROP001 | partial |
 | [CH22.PROP001](Chapters/CH22.md) | Recovering the spans between survivors | proved | CH22.THM001, CH01.PROP001 | partial |
-| [CH22.COR001](Chapters/CH22.md) | The three lengths with the Legendre range at thirteen | proved | CH22.LEM001, CH22.THM001, CH22.PROP001, CH20.LEM006 | partial |
+| [CH22.COR001](Chapters/CH22.md) | The three lengths with the Legendre range at thirteen | proved | CH22.LEM001, CH22.THM001, CH22.PROP001, CH20.LEM006, CH07.THM004, CH08.COR001 | partial |
 | [CH22.LEM002](Chapters/CH22.md) | No missing frequencies on the active product | proved | CH01.LEM001, CH01.LEM003, CH22.LEM001 | partial |
 | [CH22.THM002](Chapters/CH22.md) | One complex third-order measurement per prime | proved | CH22.LEM002, CH22.LEM001, CH01.LEM001, CH01.LEM003 | partial |
 | [CH22.PROP002](Chapters/CH22.md) | Pair counts can agree beyond reflection | proved | CH22.LEM001, CH22.THM001, CH22.THM002, CH01.LEM001 | partial |
 | [CH22.COR002](Chapters/CH22.md) | The sample cost of the compressed observation | proved | CH22.THM002, CH22.PROP002 | partial |
 | [CH22.LEM003](Chapters/CH22.md) | A positive mixture of projection errors | proved | CH22.LEM001, CH01.PROP001, CH01.LEM003, CH21.LEM002 | partial |
-| [CH22.THM003](Chapters/CH22.md) | The variance profile at all lengths | proved | CH22.LEM003, CH20.COR002, CH05.PROP001 | partial |
+| [CH22.THM003](Chapters/CH22.md) | The variance profile at all lengths | proved | CH22.LEM003, CH20.COR002, CH05.PROP001, CH22.LEM001 | partial |
 | [CH22.PROP003](Chapters/CH22.md) | When the variance is smaller than the approximation error | proved | CH22.LEM003, CH22.THM003, CH21.COR005 | partial |
 | [CH22.COR003](Chapters/CH22.md) | Where the Legendre interval sits among all translations | proved | CH22.LEM003, CH22.THM003, CH20.COR002, CH20.LEM006 | partial |
 | [CH22.LEM004](Chapters/CH22.md) | Alternating bounds for several blocks at once | proved | CH22.LEM001, CH21.LEM005, CH21.THM005 | partial |
@@ -610,12 +610,12 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH22.PROP004](Chapters/CH22.md) | Simultaneous survival and the price of an extra shift | proved | CH22.LEM001, CH22.THM004 | partial |
 | [CH22.COR004](Chapters/CH22.md) | Every allowed address after survival | proved | CH22.THM004, CH22.PROP004, CH21.LEM005 | partial |
 | [CH22.LEM005](Chapters/CH22.md) | A harmonic count for the smaller product | proved | CH20.LEM006, CH05.PROP001 | partial |
-| [CH22.THM005](Chapters/CH22.md) | The zero-taboo law throughout a polynomial window | proved | CH22.LEM005, CH20.LEM006, CH21.LEM001 | partial |
+| [CH22.THM005](Chapters/CH22.md) | The zero-taboo law throughout a polynomial window | proved | CH22.LEM005, CH20.LEM006, CH21.LEM001, CH08.THM009, CH15.THM005 | partial |
 | [CH22.PROP005](Chapters/CH22.md) | Both signs of the bias occur in every unit interval | proved | CH22.LEM005, CH22.THM005 | partial |
 | [CH22.COR005](Chapters/CH22.md) | How small can the two extremes become? | proved | CH22.PROP005, CH22.THM005 | partial |
 | [CH22.LEM006](Chapters/CH22.md) | When a clock can delete only one site | proved | CH01.LEM001, CH22.LEM001 | partial |
 | [CH22.THM006](Chapters/CH22.md) | Independent Poisson counts on disjoint intervals | proved | CH22.LEM006, CH22.LEM003, CH20.LEM006 | partial |
-| [CH22.PROP006](Chapters/CH22.md) | The view from a uniformly chosen survivor | proved | CH22.LEM001, CH22.THM006, CH20.LEM006 | partial |
+| [CH22.PROP006](Chapters/CH22.md) | The view from a uniformly chosen survivor | proved | CH22.LEM001, CH22.THM006, CH20.LEM006, CH22.LEM003, CH22.LEM006 | partial |
 | [CH22.COR006](Chapters/CH22.md) | The local point process and successive gaps | proved | CH22.THM006, CH22.PROP006, CH22.LEM001 | partial |
 | [CH22.LEM007](Chapters/CH22.md) | Turning missing intersections into a single sieve event | proved | CH01.LEM001, CH21.LEM005, CH21.COR005, CH22.LEM001 | partial |
 | [CH22.THM007](Chapters/CH22.md) | A uniform lower bound including the second logarithm | proved | CH22.LEM007, CH21.COR005, CH05.PROP001 | partial |

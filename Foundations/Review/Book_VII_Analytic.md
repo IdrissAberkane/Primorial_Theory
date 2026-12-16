@@ -60,6 +60,26 @@ The upper bound in CH20.LEM008 uses uniform approximation of a continuous period
 
 CH20.PROP004 develops the fixed-cutoff exponential sum bound using the earlier convolution and reciprocal phase estimates. CH21.COR003 and CH21.THM004 apply the pointwise Chinese Central Theorem to the relative list with its own normalization. CH21.LEM004 and CH21.PROP004 use the divisor estimates from CH20.LEM008. The translation-uniform conclusions in CH21.COR008 specify whether the reference is the whole product, the accessible coset or the moving row. The length and the reference law enter separately.
 
+## Finite and limiting inputs in the taboo sieve
+
+CH22.LEM001 through CH22.COR001 count translated intersections exactly. CH22.LEM002, CH22.THM002 and CH22.PROP002 use finite Fourier inversion and the prime cyclotomic polynomial. The latter is irreducible since shifting its variable by one gives Eisenstein's criterion at that prime. For CH22.COR002 the second moment tests are finite. Its Gaussian transition uses Lévy's continuity theorem above after bounding the sum of the Taylor remainders for the normalized independent scores. The family of candidates consists only of the specified dilates.
+
+CH22.LEM003, CH22.PROP003 and the inverse formula in CH22.THM003 are finite identities. For the limiting profile CH22.THM003 uses the logarithmic product of CH20.COR002, the Chebyshev bound of CH05.PROP001, Mertens' product asymptotic and uniqueness of Laplace transforms of finite measures. For uniqueness, push the measures to $[0,1]$ by $x\mapsto e^{-x}$. Agreement at the nonnegative integers gives equal polynomial integrals. Uniform polynomial approximation gives equality on continuous functions, hence equality of measures. The proof compares with a multiple of the limiting distribution before fixing its normalization. This yields the uniform $O(1/\log p)$ error without assuming that rate for the product. The constant in (20a) uses Stirling's formula $\log(n!)=(n+1/2)\log n-n+\tfrac12\log(2\pi)+O(1/n)$.
+
+CH22.LEM004 and CH22.THM004 separate the finite truncation cost from its limiting estimates. For the latter, Chebyshev's bound and Mertens' estimates control the products and tilted sums. The condition $\kappa=o(u)$ in the growing-cap result uses $u=\log L/\log p$. For a fixed tolerance below one, the factorial tail in (26) gives a separate choice of depth. Frozen coordinates must pass first. Conditioning in CH22.PROP004 and CH22.COR004 uses the density and length on the new progression.
+
+## Two different experiments with survivors
+
+CH22.LEM005 and CH22.THM005 apply the prime number theorem by partial summation for a bounded logarithmic range, then use Mertens' product for normalization. The identity theorem for holomorphic functions in CH22.PROP005 extends a transform first computed at positive real arguments. The factorial decay gives convergence on every compact set. In CH22.COR005 the averaging kernel is integrated against an absolutely integrable function. Fubini's theorem applies to the two finite frequency integrals and that function. The large-exponent estimate concerns the limiting function after the prime cutoff has gone to infinity.
+
+CH22.THM006, CH22.PROP006 and CH22.COR006 concern a uniformly translated interval or conditioning on a surviving origin. Mertens' product gives its mean spacing. The finite deletion law in CH22.LEM006, the short sieve for potential origins and the variance in CH22.LEM003 control the approximation. The natural starting integer in CH22.THM005 is a specified point. A law under translations alone gives no error bound at that point.
+
+## Worst errors and recovery
+
+CH22.THM007 uses the prime number theorem, including partial summation in a band of large primes. CH22.COR007 uses the labelled estimate of CH21.PROP005 on shorter periods, Chebyshev's bound and the reciprocal sum of Mertens for its upper bound. Its last-failure formula at finite cutoff uses only differences of integer prefix sums. The inverse asymptotic for tolerance $e^{-t}$ uses $t/\log t=o(\log P/\log p)$ to keep the tested lengths below a full turn.
+
+The spectral estimates of CH22.LEM008, CH22.THM008 and CH22.PROP008 use finite character sums. CH22.COR008 uses Bertrand's postulate for two finite prime intervals, the prime number theorem for a marginal estimate and uniqueness of transforms for its limiting law. Bertrand's postulate states that each integer $n\ge2$ has a prime strictly between $n$ and $2n$. The integer parts are taken before applying it.
+
 ## References
 
 Harold Davenport, Multiplicative Number Theory, third edition, revised by Hugh L. Montgomery, Springer, 2000.

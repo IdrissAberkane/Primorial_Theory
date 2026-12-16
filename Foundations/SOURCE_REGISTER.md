@@ -24,6 +24,8 @@ The counts below preserve the provisional comparisons of session 045. [Session 0
 
 [Session 056](../Sessions/056.md) records [seven comparisons](Review/Book_VI_18_19.tsv) for Chapters 18 and 19. ARC.S08.00 has a sharp common-row example. GEN.P04, GEN.P30, ISO.R34, ISO.R43, PFM.L18 and DIA.L39 have in-chapter applications. The original locations remain listed. Direct assignment coverage is 576 of 622 and discussion coverage is 70 of 84.
 
+[Session 058](../Sessions/058.md) records [seven comparisons](Review/Book_VII_22.tsv) for Chapter 22. GEN.P08 and ISO.R40 give the joint count. GEN.P09 and ISO.R41 use the same positions once the offset is converted to the first sampled integer. The three supplements preserve their original destinations and their scope. Direct assignment coverage is 583 of 622. The [analytic index](Review/Book_VII_Analytic.md) now covers all of Book VII.
+
 [Session 057](../Sessions/057.md) records [ten comparisons](Review/Book_VII_20_21.tsv) for Chapters 20 and 21. GEN.P07, GEN.P10 and ISO.R42 retain their exact endpoints and menu restrictions. The seven assignments have in-chapter applications. Original destinations remain listed. Direct assignment coverage is 583 of 622 and discussion coverage is 70 of 84. The [analytic index](Review/Book_VII_Analytic.md) distinguishes the classical inputs from the local arguments.
 
 ## What the entries mean

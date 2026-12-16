@@ -526,6 +526,7 @@ Each [chapter figure](../Chapters/CH22.md) is a self-contained SVG. Run its gene
 |---|---|---|
 | [22.1](Original/CH22-01.svg) | [Part A](../Tools/ch22_moments.py) | Can three positions survive together? |
 | [22.2](Original/CH22-02.svg) | [Part A](../Tools/ch22_moments.py) | Which lengths give exactly 26 through 33? |
+| [22.2a](Original/CH22-02a.svg) | [Prime lifts](../Tools/ch22_threshold.py) | Contributions to the variance in increasing prime order, at the four archived lengths |
 | [22.3](Original/CH22-03.svg) | [Part B](../Tools/ch22_phases.py) | Translation cancels in a second difference |
 | [22.4](Original/CH22-04.svg) | [Part B](../Tools/ch22_phases.py) | Identical pair counts, two different triple profiles |
 | [22.5](Original/CH22-05.svg) | [Part C](../Tools/ch22_variance.py) | Variance divided by the expected count |
@@ -538,6 +539,7 @@ Each [chapter figure](../Chapters/CH22.md) is a self-contained SVG. Run its gene
 | [22.12](Original/CH22-12.svg) | [Part F](../Tools/ch22_poisson.py) | Counting gaps by empty windows |
 | [22.13](Original/CH22-13.svg) | [Part G](../Tools/ch22_extremes.py) | A missing double hit changes the curvature |
 | [22.14](Original/CH22-14.svg) | [Part G](../Tools/ch22_extremes.py) | The same count error in two complementary runs |
+| [22.14a](Original/CH22-14a.svg) | [Thresholds](../Tools/ch22_threshold.py) | Final violations of four relative tolerances over all 30,030 starts |
 | [22.15](Original/CH22-15.svg) | [Part H](../Tools/ch22_rigidity.py) | A missing cell seen through thirty translations |
 | [22.16](Original/CH22-16.svg) | [Part H](../Tools/ch22_rigidity.py) | How two directions share 209 visits |
 

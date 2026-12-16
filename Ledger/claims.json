@@ -17402,7 +17402,7 @@
   {
     "id": "CH22.LEM001",
     "title": "Which translates can survive together?",
-    "hypotheses": "Arbitrary menus and shifts with one translation conditioned on a divisor of the primorial.",
+    "hypotheses": "Arbitrary menus and shifts with one translation conditioned on a divisor of the primorial. The local placement law uses independent uniform shifts with replacement, or a zero first shift and the same sampling for the remaining shifts.",
     "status": "proved",
     "sources": [
       "GEN.P05",
@@ -17423,15 +17423,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_moments.py"
+      "Certificates/ch22_moments.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM001",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM001 · Session 058 · Condition on the fixed CRT coordinates, then count admissible starts for a whole list. Randomizing the shifts gives the local generating functions in (2a).",
     "supersedes": null
   },
   {
     "id": "CH22.THM001",
     "title": "The joint law of translated windows",
-    "hypotheses": "Any finite list of windows with integer steps, repetitions allowed. A single random start is shared.",
+    "hypotheses": "Any finite list of windows with integer steps, repetitions allowed. A single random start is shared. The variance and covariance formulas use the unconditioned uniform start. The covariance table keeps the menu and step fixed.",
     "status": "proved",
     "sources": [
       "GEN.P07",
@@ -17453,13 +17454,13 @@
     "certificates": [
       "Certificates/ch22_moments.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM001",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM001 · Session 058 · Retain position labels through the factorial expansion. Separate the frozen contribution and recover every covariance of intervals along one progression by differencing four variances.",
     "supersedes": null
   },
   {
     "id": "CH22.PROP001",
     "title": "Recovering the spans between survivors",
-    "hypotheses": "One fixed orbit with its cyclic list of surviving time indices. Lengths may exceed the period.",
+    "hypotheses": "One fixed orbit with its cyclic list of surviving time indices. Lengths may exceed the period. The period need not be minimal. One uniform start in the fixed class supplies every law, including length zero.",
     "status": "proved",
     "sources": [
       "GEN.P08",
@@ -17479,45 +17480,52 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_moments.py"
+      "Certificates/ch22_moments.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP001",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP001 · Session 058 · Count window and list pairs modulo simultaneous period shifts. Invert the span sums and derive the joint law of the two exterior bits and the interior count by polynomial differences.",
     "supersedes": null
   },
   {
     "id": "CH22.COR001",
     "title": "The three lengths with the Legendre range at thirteen",
-    "hypotheses": "Zero forbidden at each prime through thirteen. Unit step and every positive integer length.",
+    "hypotheses": "Zero forbidden at each prime through thirteen. Unit step and every positive integer length. Window starts run through a whole period, with cyclic wraparound. The distinguished initial integer is fourteen at length 156. One taboo per prime for the variance split. The numerical census uses the zero menu, step one and first integer 14.",
     "status": "proved",
     "sources": [
       "GEN.P08",
       "GEN.P09",
       "ISO.R40",
-      "ISO.R41"
+      "ISO.R41",
+      "ISO.R05"
     ],
     "uses": [
       "CH22.LEM001",
       "CH22.THM001",
       "CH22.PROP001",
-      "CH20.LEM006"
+      "CH20.LEM006",
+      "CH07.THM004",
+      "CH08.COR001"
     ],
     "figures": [
-      "Figures/Original/CH22-02.svg"
+      "Figures/Original/CH22-02.svg",
+      "Figures/Original/CH22-02a.svg"
     ],
     "lean": [
-      "Lean/Checked/TabooMoments.lean"
+      "Lean/Checked/TabooMoments.lean",
+      "Lean/Checked/TabooWindows.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_moments.py"
+      "Certificates/ch22_moments.py",
+      "Certificates/ch22_threshold.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR001",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR001 · Session 058 · Separate inclusive and strict span thresholds for the lower and upper extremes. Check the Legendre count and all four cyclic censuses by independent counting. · GEN.U03 and ISO.U05 give the same four rational variances. Prime lifts give a sum of nonnegative contributions. The two X costs in ISO.R05 need one extra bit.",
     "supersedes": null
   },
   {
     "id": "CH22.LEM002",
     "title": "No missing frequencies on the active product",
-    "hypotheses": "Positive density and nonconstant local menus on the active product.",
+    "hypotheses": "Positive density and nonconstant local menus on the active product. The determinant bound uses nonzero frequencies at an active prime. The energy refinement in (10a) assumes a prime of at least five.",
     "status": "proved",
     "sources": [
       "GEN.P06",
@@ -17540,13 +17548,13 @@
     "certificates": [
       "Certificates/ch22_phases.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM002",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM002 · Session 058 · Use prime cyclotomic irreducibility for full local support and the norm determinant for nonvanishing estimates. Constrain the remaining conjugate pairs by their exact total energy.",
     "supersedes": null
   },
   {
     "id": "CH22.THM002",
     "title": "One complex third-order measurement per prime",
-    "hypotheses": "Three independent uniform survivors and one exact complex moment per prime. Translation ambiguity is allowed.",
+    "hypotheses": "Three independent uniform survivors and one exact complex moment per prime. Translation ambiguity is allowed. More generally the independent draws in (12a) have one common survivor law and any integer multiplicity at least two.",
     "status": "proved",
     "sources": [
       "GEN.P06",
@@ -17567,15 +17575,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_phases.py"
+      "Certificates/ch22_phases.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM002",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM002 · Session 058 · Use the exact phase ratio and its conjugates to force a root of unity. Evaluation and differentiation at one leave only translations, including the extension to arbitrary multiplicity.",
     "supersedes": null
   },
   {
     "id": "CH22.PROP002",
     "title": "Pair counts can agree beyond reflection",
-    "hypotheses": "All pair correlations with positive density. Different allowed sets can have the same directed differences.",
+    "hypotheses": "All pair correlations with positive density. Different allowed sets can have the same directed differences. The cutoff concerns existence at a single prime, allowing arbitrary cardinalities and comparing sets under all invertible affine maps.",
     "status": "proved",
     "sources": [
       "GEN.P07",
@@ -17596,15 +17605,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_phases.py"
+      "Certificates/ch22_phases.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP002",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP002 · Session 058 · Recover each local difference list and classify the primes admitting affine ambiguity. Enumerate the small sizes by reflection and translation, then distinguish explicit six-element sets by third moments.",
     "supersedes": null
   },
   {
     "id": "CH22.COR002",
     "title": "The sample cost of the compressed observation",
-    "hypotheses": "Known local cardinality. Independent compressed triple samples, worst case over menus at a prime.",
+    "hypotheses": "Known local cardinality. Independent compressed triple samples, worst case over menus at a prime. The sharp transition in (16a) concerns only the known family of nonzero dilates of the three forbidden residues, with sample size varying along primes.",
     "status": "proved",
     "sources": [
       "GEN.P06",
@@ -17623,15 +17633,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_phases.py"
+      "Certificates/ch22_phases.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR002",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR002 · Session 058 · Bound the cost of bin rounding and the converse by second moments. On the dilates remove the common zero bin and prove the exact transition by controlling competing likelihoods.",
     "supersedes": null
   },
   {
     "id": "CH22.LEM003",
     "title": "A positive mixture of projection errors",
-    "hypotheses": "One forbidden residue per prime, arbitrary integer multiset and a common uniform translation.",
+    "hypotheses": "One forbidden residue per prime, arbitrary integer multiset and a common uniform translation. The stride classification includes zero and uses the full translation law.",
     "status": "proved",
     "sources": [
       "GEN.P06",
@@ -17653,15 +17664,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_variance.py"
+      "Certificates/ch22_variance.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM003",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM003 · Session 058 · 16 December 2026 · Balance all even divisors simultaneously. A stride visits D/gcd(D,d) cells, which isolates the variance of the frozen coordinates and classifies equality even at lengths one and two.",
     "supersedes": null
   },
   {
     "id": "CH22.THM003",
     "title": "The variance profile at all lengths",
-    "hypotheses": "Unit progression and singleton menus. All positive lengths and a uniform start.",
+    "hypotheses": "Unit progression and singleton menus. All positive lengths and a uniform start. The short-length expansion is uniform for integers from one through twice the cutoff and uses Stirling’s formula. The inverse uses all integer lengths through a period and its first wrap, with the zero menu and unit stride.",
     "status": "proved",
     "sources": [
       "GEN.P08",
@@ -17672,25 +17684,29 @@
     "uses": [
       "CH22.LEM003",
       "CH20.COR002",
-      "CH05.PROP001"
+      "CH05.PROP001",
+      "CH22.LEM001"
     ],
     "figures": [
       "Figures/Original/CH22-05.svg"
     ],
     "lean": [
-      "Lean/Checked/TabooVariance.lean"
+      "Lean/Checked/TabooVariance.lean",
+      "Lean/Checked/TabooWindows.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_variance.py"
+      "Certificates/ch22_variance.py",
+      "Certificates/ch22_threshold.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM003",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM003 · Session 058 · 16 December 2026 · Control the initial interval by convolution, propagate the integral comparison at fixed finite horizons and then remove its scale factor. Summing even lags isolates the exact short-length correction and its constant. · Centred second differences determine divisibility probabilities. Inversion recovers the 64 masses at thirteen. Flooring a real cut costs at most a constant over log p uniformly down to zero.",
     "supersedes": null
   },
   {
     "id": "CH22.PROP003",
     "title": "When the variance is smaller than the approximation error",
-    "hypotheses": "Increasing exponent with length at most half the primorial. Refined estimate when log u is little-oh of log p.",
+    "hypotheses": "Increasing exponent with length at most half the primorial. Refined estimate when log u is little-oh of log p. The finite identities for the length times the normalized variance hold at every cutoff, with periodic extension at length zero.",
     "status": "proved",
     "sources": [
       "GEN.P08",
@@ -17710,15 +17726,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_variance.py"
+      "Certificates/ch22_variance.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP003",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP003 · Session 058 · 16 December 2026 · Check the prime band after deleting any required selections, the terminal product when the band is too short and the error on reversing the exponential tilt. Completing the square yields the exact peak and the even-length maximizers.",
     "supersedes": null
   },
   {
     "id": "CH22.COR003",
     "title": "Where the Legendre interval sits among all translations",
-    "hypotheses": "Singleton menus, unit step, uniform translation. The distinguished Legendre interval uses the zero menu.",
+    "hypotheses": "Singleton menus, unit step, uniform translation. The distinguished Legendre interval uses the zero menu. The nonunit extension keeps the full uniform translation, without conditioning frozen coordinates to pass.",
     "status": "proved",
     "sources": [
       "GEN.P08",
@@ -17743,13 +17760,13 @@
     "certificates": [
       "Certificates/ch22_variance.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR003",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR003 · Session 058 · 16 December 2026 · Use the unit-step minimum to force a growing mean. For arbitrary steps the exact additional condition is decay of the reciprocal sum on the frozen primes. The distinguished interval is a separate deterministic count.",
     "supersedes": null
   },
   {
     "id": "CH22.LEM004",
     "title": "Alternating bounds for several blocks at once",
-    "hypotheses": "Odd truncations on blocks of moving primes with positive reference mass. Frozen obstructions are treated first.",
+    "hypotheses": "Odd truncations on blocks of moving primes with positive reference mass. Frozen obstructions are treated first. The separate finite endpoints require only the same odd depths and active menus.",
     "status": "proved",
     "sources": [
       "GEN.P07",
@@ -17769,15 +17786,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_blocks.py"
+      "Certificates/ch22_blocks.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM004",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM004 · Session 058 · 16 December 2026 · Use nonnegative even truncations and subtract one block correction at a time. Count the distinct supports in each bounding polynomial separately and retain their signed expectations.",
     "supersedes": null
   },
   {
     "id": "CH22.THM004",
     "title": "The uniform relative sieve estimate",
-    "hypotheses": "Positive mass on the accessible coset, $1\\le L<P$, $\\nu_q\\le\\kappa$ on moving primes and $1\\le\\kappa=o(u)$.",
+    "hypotheses": "Positive mass on the accessible coset, $1\\le L<P$, $\\nu_q\\le\\kappa$ on moving primes and $1\\le\\kappa=o(u)$. The asymptotic bound uses absolute constants and permits omission of any primes. For (28a) the relative tolerance is strictly between zero and one and the block error is smaller.",
     "status": "proved",
     "sources": [
       "GEN.P07",
@@ -17794,19 +17812,20 @@
       "Figures/Original/CH22-07.svg"
     ],
     "lean": [
-      "Lean/Checked/TabooBlocks.lean"
+      "Lean/Checked/TabooBlocks.lean",
+      "Lean/Checked/TabooWindows.lean"
     ],
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch22_blocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM004",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM004 · Session 058 · 16 December 2026 · Subtract the two smallest-hit recursions before taking absolute values. Check the shorter class at every stop. Split open nodes and stops by remaining logarithmic length and choose the stopping constant after the prime-product estimates. · The finite length threshold gives a positive lower bound. The dyadic blocks give an exponent uniform in the cutoff for a fixed cap and prescribed tolerance.",
     "supersedes": null
   },
   {
     "id": "CH22.PROP004",
     "title": "Simultaneous survival and the price of an extra shift",
-    "hypotheses": "Fixed shifts or growing families with the combined bound of the relative sieve estimate.",
+    "hypotheses": "Fixed shifts or growing families with the combined bound of the relative sieve estimate. The direct loss estimate assumes a positive final reference and assigns the loss to the least new failing prime.",
     "status": "proved",
     "sources": [
       "GEN.P07",
@@ -17826,15 +17845,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_blocks.py"
+      "Certificates/ch22_blocks.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP004",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP004 · Session 058 · 16 December 2026 · Divide the positive counts for conditional success. For conditional failure, partition lost survivors by the least new rejection and fix its residue before applying the relative sieve estimate on the other primes.",
     "supersedes": null
   },
   {
     "id": "CH22.COR004",
     "title": "Every allowed address after survival",
-    "hypotheses": "Allowed moving addresses modulo Q. Positive combined density with effective exponent log(L/Q)/log p dominating the combined cap.",
+    "hypotheses": "Allowed moving addresses modulo Q. Positive combined density with effective exponent log(L/Q)/log p dominating the combined cap. The finite interval uses nonnegative bounds and a positive mean. Sharpness over count vectors assumes integer bounds and integer total.",
     "status": "proved",
     "sources": [
       "GEN.P05",
@@ -17856,13 +17876,13 @@
     "certificates": [
       "Certificates/ch22_blocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR004",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR004 · Session 058 · 16 December 2026 · Condition on one address and control the logarithm of the sieve error after rounding. Bound the centered mass of an event and of its complement to locate both sharp endpoints at a fixed mean.",
     "supersedes": null
   },
   {
     "id": "CH22.LEM005",
     "title": "A harmonic count for the smaller product",
-    "hypotheses": "Fixed number of prime factors counted with multiplicity above the cutoff and bounded logarithmic range.",
+    "hypotheses": "Fixed number of prime factors counted with multiplicity above the cutoff and bounded logarithmic range. The occurrence law fixes u greater than j at least two, with marking probabilities proportional to the logarithm of each occurrence.",
     "status": "proved",
     "sources": [
       "GEN.P10",
@@ -17880,45 +17900,50 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_rough.py"
+      "Certificates/ch22_rough.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM005",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM005 · Session 058 · Retained the lower endpoint at one factor and controlled multiplicities, the cost of changing weights and the moving upper endpoint in (34a).",
     "supersedes": null
   },
   {
     "id": "CH22.THM005",
     "title": "The zero-taboo law throughout a polynomial window",
-    "hypotheses": "Zero menu on the initial interval with real endpoint from p to a fixed power of p.",
+    "hypotheses": "Zero menu on the initial interval with real endpoint from p to a fixed power of p. The factor proportions condition on a survivor above p with fixed exponent greater than one. Fix the origin two in (36a). Compare ternary bands at fixed positive X depth with equal endpoint counts under a half-coordinate ceiling.",
     "status": "proved",
     "sources": [
       "GEN.P09",
       "GEN.P10",
       "ISO.R38",
       "ISO.R41",
-      "ISO.R42"
+      "ISO.R42",
+      "GEN.P32"
     ],
     "uses": [
       "CH22.LEM005",
       "CH20.LEM006",
-      "CH21.LEM001"
+      "CH21.LEM001",
+      "CH08.THM009",
+      "CH15.THM005"
     ],
     "figures": [
       "Figures/Original/CH22-09.svg"
     ],
     "lean": [
-      "Lean/Checked/TabooRough.lean"
+      "Lean/Checked/TabooRough.lean",
+      "Lean/Checked/TabooWindows.lean"
     ],
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch22_rough.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM005",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM005 · Session 058 · Separated the boundary ratio from the fixed-exponent limit, including the two-factor proportions at exponent three. Checked the exact Legendre numerator and the input marginal estimate. · GEN.U02 distinguishes the two orders of limits. The prefix starting at two gives one, zero and the Buchstab value in the three regimes. The binary observation uses a separate counting law.",
     "supersedes": null
   },
   {
     "id": "CH22.PROP005",
     "title": "Both signs of the bias occur in every unit interval",
-    "hypotheses": "Buchstab profile on every real open interval of length one beginning at or above one.",
+    "hypotheses": "Buchstab profile on every real open interval of length one beginning at or above one. The crossing sequence starts with the auxiliary endpoint one and lists all positive zeros of the centred profile on its domain.",
     "status": "proved",
     "sources": [
       "GEN.P10",
@@ -17939,13 +17964,13 @@
     "certificates": [
       "Certificates/ch22_rough.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP005",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP005 · Session 058 · Checked contraction on translated intervals, analytic continuation by factorial decay and the simple crossing recurrence (38a), including the derivative change at two.",
     "supersedes": null
   },
   {
     "id": "CH22.COR005",
     "title": "How small can the two extremes become?",
-    "hypotheses": "Extrema on unit intervals of the limiting centred Buchstab profile. The fixed-exponent limit precedes the large-exponent limit.",
+    "hypotheses": "Extrema on unit intervals of the limiting centred Buchstab profile. The fixed-exponent limit precedes the large-exponent limit. The refined envelope estimate uses the centred transform on the entire complex plane.",
     "status": "proved",
     "sources": [
       "GEN.P10",
@@ -17966,13 +17991,13 @@
     "certificates": [
       "Certificates/ch22_rough.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR005",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR005 · Session 058 · Recovered the absolute moment by averaging at bounded frequencies, bounded its maximum uniformly at the relevant scale and narrowed the two signed mass intervals to identify the linear term in (40a).",
     "supersedes": null
   },
   {
     "id": "CH22.LEM006",
     "title": "When a clock can delete only one site",
-    "hypotheses": "Singleton menus and a uniformly translated unit step on a finite set of diameter at most the split point.",
+    "hypotheses": "Singleton menus and a uniformly translated unit step on a finite set of diameter at most the split point. The split satisfies two at most z at most p. The candidate count can be zero.",
     "status": "proved",
     "sources": [
       "GEN.P07",
@@ -17991,15 +18016,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_poisson.py"
+      "Certificates/ch22_poisson.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM006",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM006 · Session 058 · Derived the exact conditional law by inclusion and exclusion and checked that exchangeability preserves TV under passage to counts in (42a).",
     "supersedes": null
   },
   {
     "id": "CH22.THM006",
     "title": "Independent Poisson counts on disjoint intervals",
-    "hypotheses": "Disjoint integer intervals under the same translation within the specified diameter. Joint total variation.",
+    "hypotheses": "Disjoint integer intervals under the same translation within the specified diameter. Joint total variation. The finite bound permits arbitrary positive m. The convergence statements keep m fixed.",
     "status": "proved",
     "sources": [
       "GEN.P08",
@@ -18020,15 +18046,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_poisson.py"
+      "Certificates/ch22_poisson.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM006",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM006 · Session 058 · Retained the factorial moment of the candidate count, bounded the event coefficients of the Poisson difference and integrated the mixture error even at zero endpoint means in (44a).",
     "supersedes": null
   },
   {
     "id": "CH22.PROP006",
     "title": "The view from a uniformly chosen survivor",
-    "hypotheses": "Condition on a uniformly chosen survivor at the origin. Local windows on the mean spacing scale.",
+    "hypotheses": "Condition on a uniformly chosen survivor at the origin. Local windows on the mean spacing scale. Disjoint test intervals for joint counts exclude the origin. The pair sum omits the origin even if the test interval contains it.",
     "status": "proved",
     "sources": [
       "ISO.R40",
@@ -18038,7 +18065,9 @@
     "uses": [
       "CH22.LEM001",
       "CH22.THM006",
-      "CH20.LEM006"
+      "CH20.LEM006",
+      "CH22.LEM003",
+      "CH22.LEM006"
     ],
     "figures": [
       "Figures/Original/CH22-12.svg"
@@ -18050,13 +18079,13 @@
     "certificates": [
       "Certificates/ch22_poisson.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP006",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP006 · Session 058 · Averaged the anchor with the conditioning probability retained and evaluated the full divisor sum in (46a), including its rounding and truncation errors. Used a square-free divisor sieve to control conditional variances and recover the ordinary TV rate, including single intervals through twice the mean spacing times its logarithm.",
     "supersedes": null
   },
   {
     "id": "CH22.COR006",
     "title": "The local point process and successive gaps",
-    "hypotheses": "Unit steps and singleton menus at growing cutoff. Point processes tested on bounded disjoint intervals.",
+    "hypotheses": "Unit steps and singleton menus at growing cutoff. Point processes tested on bounded disjoint intervals. The ordinary age includes the origin, while the next survivor lies strictly to the right. The uniform tail bounds cover every nonnegative integer threshold.",
     "status": "proved",
     "sources": [
       "GEN.P08",
@@ -18076,15 +18105,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_poisson.py"
+      "Certificates/ch22_poisson.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR006",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR006 · Session 058 · Checked endpoint choices, the finite gap identity and the ordinary size bias in (48a). Obtained both uniform error rates by the ordinary and conditional Poisson bounds followed by monotonicity.",
     "supersedes": null
   },
   {
     "id": "CH22.LEM007",
     "title": "Turning missing intersections into a single sieve event",
-    "hypotheses": "A block in which every product of k distinct primes exceeds the length. Use the interval from one through L.",
+    "hypotheses": "A block in which every product of k distinct primes exceeds the length. Use the interval from one through L. The endpoint refinement uses all real retention probabilities between zero and one.",
     "status": "proved",
     "sources": [
       "GEN.P07",
@@ -18107,13 +18137,13 @@
     "certificates": [
       "Certificates/ch22_extremes.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM007",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM007 · Session 058 · 16 December 2026 · Randomly retain prohibitions and complete the remaining singleton menus by CRT. For (50a) use the common endpoint at one and a monic Chebyshev polynomial. Divided differences of higher powers increase by a nonnegative amount.",
     "supersedes": null
   },
   {
     "id": "CH22.THM007",
     "title": "A uniform lower bound including the second logarithm",
-    "hypotheses": "Lengths below the primorial, separating bounded exponents from exponents tending to infinity.",
+    "hypotheses": "Lengths below the primorial, separating bounded exponents from exponents tending to infinity. The prime number theorem suffices. For the linear refinements take subsequential limits of log L divided by p.",
     "status": "proved",
     "sources": [
       "GEN.P07",
@@ -18135,13 +18165,13 @@
     "certificates": [
       "Certificates/ch22_extremes.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM007",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM007 · Session 058 · 16 December 2026 · Split according to the limit of $\\log L/p$. Count ordered hits in the thin band at limit zero. At a positive limit use a crossing product or the top half of the primes by size. Permuting the prime order in (52a) counts disjoint exact-hit records.",
     "supersedes": null
   },
   {
     "id": "CH22.PROP007",
     "title": "Stopping at a product instead of a fixed number of hits",
-    "hypotheses": "Labelled records with a low prime block and an ordered high block. Stop at a product threshold.",
+    "hypotheses": "Labelled records with a low prime block and an ordered high block. Stop at a product threshold. The lower error must be uniform on every induced progression. The improved cost counts the hit classes receiving one extra observation.",
     "status": "proved",
     "sources": [
       "ISO.R38",
@@ -18162,15 +18192,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_extremes.py"
+      "Certificates/ch22_extremes.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP007",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP007 · Session 058 · 16 December 2026 · Keep the suffix of each stopped term intact. For each unstopped assignment charge the absolute mass difference and replace the conditional law at the smaller mass. Decreasing prime order leaves precisely the minimal crossing sets in (54a).",
     "supersedes": null
   },
   {
     "id": "CH22.COR007",
     "title": "The sharp logarithmic scale for individual events and labelled records",
-    "hypotheses": "Fixed positive integer cap, all lengths below P. Relative counts use positive reference mass.",
+    "hypotheses": "Fixed positive integer cap, all lengths below P. Relative counts use positive reference mass. The complete zero menu is tested over every start. The divisibility record uses the specified interval beginning at one. The last failure formula includes every positive integer length for the unit-step zero menu. The asymptotic inverse stays below a complete period.",
     "status": "proved",
     "sources": [
       "GEN.P07",
@@ -18186,22 +18217,25 @@
       "CH21.COR005"
     ],
     "figures": [
-      "Figures/Original/CH22-14.svg"
+      "Figures/Original/CH22-14.svg",
+      "Figures/Original/CH22-14a.svg"
     ],
     "lean": [
-      "Lean/Checked/TabooExtremes.lean"
+      "Lean/Checked/TabooExtremes.lean",
+      "Lean/Checked/TabooWindows.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_extremes.py"
+      "Certificates/ch22_extremes.py",
+      "Certificates/ch22_threshold.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR007",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR007 · Session 058 · 16 December 2026 · Pair complementary lengths exactly. Separate complete lower periods from a remainder and apply the uniform labelled estimate only when the remainder is large. Partial summation bounds the logarithm of the tilted product by $O_\\kappa(u)$. · The last failures at thirteen are 39, 119, 233 and 520. Inverting the two logarithms cancels the second logarithm in the denominator. A scan of successive minima finds the final failure in linear time in the period, including the example at length 352389.",
     "supersedes": null
   },
   {
     "id": "CH22.LEM008",
     "title": "The information in one translated test",
-    "hypotheses": "Positive density and translations across the active product. Projection onto any factor.",
+    "hypotheses": "Positive density and translations across the active product. Projection onto any factor. The sharp empty-cell threshold allows arbitrary nonnegative real weights summing to one on a nontrivial projected product.",
     "status": "proved",
     "sources": [
       "GEN.P06",
@@ -18222,15 +18256,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_rigidity.py"
+      "Certificates/ch22_rigidity.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM008",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.LEM008 · Session 058 · 16 December 2026 · Keep precisely the frequencies of orders dividing the projection. Fourier inversion and Cauchy–Schwarz give (58a). Negative inverse squared moduli normalized to total magnitude one produce a nonnegative density with the specified zero.",
     "supersedes": null
   },
   {
     "id": "CH22.THM008",
     "title": "The sharp cost of undoing the zero sieve",
-    "hypotheses": "Singleton zero menu on a nontrivial projected product. Inverse norm restricted to mean-zero functions.",
+    "hypotheses": "Singleton zero menu on a nontrivial projected product. Inverse norm restricted to mean-zero functions. The median formula and the sharp threshold extend to every positive-density menu on its active product. The interval formula requires consecutive allowed residues.",
     "status": "proved",
     "sources": [
       "GEN.P06",
@@ -18249,15 +18284,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_rigidity.py"
+      "Certificates/ch22_rigidity.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM008",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.THM008 · Session 058 · 16 December 2026 · Invert each prime average and subtract a median from the tensor row. For (60a) reverse the sign of a median optimizer, then divide by the inverse norm to force a zero while keeping the whole density nonnegative.",
     "supersedes": null
   },
   {
     "id": "CH22.PROP008",
     "title": "How several directions reduce the translated variance",
-    "hypotheses": "Independent uniform box indices counted with multiplicity. Random directions are independent units chosen once per box.",
+    "hypotheses": "Independent uniform box indices counted with multiplicity. Random directions are independent units chosen once per box. For prescribed directions the frequency weights are proportional to the modulus of the menu multiplier. Each prime has total assigned exponent at most one.",
     "status": "proved",
     "sources": [
       "GEN.P06",
@@ -18281,15 +18317,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_rigidity.py"
+      "Certificates/ch22_rigidity.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP008",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.PROP008 · Session 058 · 16 December 2026 · Average the direction factors independently for (61). For (62a) weight exact-order frequencies by the menu, then apply Hölder one prime at a time. Disjoint effective prime supports give the exact sum of absolute coefficients at that order.",
     "supersedes": null
   },
   {
     "id": "CH22.COR008",
     "title": "The collective spectral rigidity theorem",
-    "hypotheses": "Positive-density menus for recovery, singleton menus for integer rounding and the stated asymptotic comparisons.",
+    "hypotheses": "Positive-density menus for recovery, singleton menus for integer rounding and the stated asymptotic comparisons. The defect identity uses equal votes with multiplicity and translations uniform over a full period. For integral mean the adjacent pair includes the next higher integer.",
     "status": "proved",
     "sources": [
       "GEN.P05",
@@ -18333,9 +18370,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch22_rigidity.py"
+      "Certificates/ch22_rigidity.py",
+      "Certificates/ch22_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR008",
+    "review": "PROOF_AUDIT.md · Session 023 · 13 December 2026 · CH22.COR008 · Session 058 · 16 December 2026 · Recover every active Fourier coefficient. For integer rounding separate the minimal variance defect from every excess projection cost in (64a). Verify the five remainders by concavity, induction on the cutoff and Bertrand’s postulate.",
     "supersedes": null
   },
   {

@@ -8,6 +8,10 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Book VII · Chapter 22 and complete reading copy
+
+[Session 058](Sessions/058.md) completes prompt 29. The [32 reviews](PROOF_AUDIT.md#session-058--16-december-2026--book-vii-proof-pass-for-chapter-22) and [seven comparisons](Foundations/Review/Book_VII_22.tsv) include the sieve tolerances in Chapter 25 and the uniform Dickman comparison in Chapter 26. The [Book VII reader](Tools/book7_reader.py) now contains all three chapters.
+
 ## Book VII · Chapters 20 and 21
 
 [Session 057](Sessions/057.md) completes prompt 28. The [64 reviews](PROOF_AUDIT.md#session-057--16-december-2026--book-vii-proof-pass-for-chapters-20-and-21), [ten comparisons](Foundations/Review/Book_VII_20_21.tsv) and [analytic index](Foundations/Review/Book_VII_Analytic.md) cover the Legendre window and the uniform short-window theorem. The [reading copy](Tools/book7_reader.py) includes both chapters. Prompt 29 covers Chapter 22.

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt22-2a-title pt22-2a-desc">
+<title id="pt22-2a-title">How the six prime tests divide the variance</title>
+<desc id="pt22-2a-desc">Shares of variance from the successive tests. The last share increases from 38% to 53%.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 22      ·      FIG. 22.2a</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How the six prime tests divide the variance</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each bar shows one complete period of starts. Reveal the primes in increasing order.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="45" y="176" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">PRIME</text>
+<rect x="155" y="158" width="22" height="22" rx="4" fill="#8C5D24"/>
+<text x="188" y="176" font-size="19" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">2</text>
+<rect x="281" y="158" width="22" height="22" rx="4" fill="#733960"/>
+<text x="314" y="176" font-size="19" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">3</text>
+<rect x="407" y="158" width="22" height="22" rx="4" fill="#6B4E9B"/>
+<text x="440" y="176" font-size="19" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">5</text>
+<rect x="533" y="158" width="22" height="22" rx="4" fill="#215EA6"/>
+<text x="566" y="176" font-size="19" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">7</text>
+<rect x="659" y="158" width="22" height="22" rx="4" fill="#006E66"/>
+<text x="692" y="176" font-size="19" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">11</text>
+<rect x="785" y="158" width="22" height="22" rx="4" fill="#B14520"/>
+<text x="818" y="176" font-size="19" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">13</text>
+<text x="45" y="224" font-size="14" fill="#516779" font-weight="700" text-anchor="start" letter-spacing="1">LENGTH</text>
+<text x="947" y="224" font-size="14" fill="#516779" font-weight="700" text-anchor="end" letter-spacing="1">FROM 13</text>
+<text x="109" y="266" font-size="20" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">156</text>
+<rect x="155.0" y="237" width="58.302" height="41" rx="0" fill="#6B4E9B"/>
+<text x="184.151" y="264" font-size="16" fill="white" font-weight="600" text-anchor="middle" letter-spacing="0">8%</text>
+<rect x="213.302" y="237" width="129.56" height="41" rx="0" fill="#215EA6"/>
+<text x="278.082" y="264" font-size="16" fill="white" font-weight="600" text-anchor="middle" letter-spacing="0">19%</text>
+<rect x="342.862" y="237" width="238.381" height="41" rx="0" fill="#006E66"/>
+<text x="462.053" y="264" font-size="16" fill="white" font-weight="600" text-anchor="middle" letter-spacing="0">35%</text>
+<rect x="581.243" y="237" width="260.757" height="41" rx="0" fill="#B14520"/>
+<text x="711.622" y="264" font-size="16" fill="white" font-weight="600" text-anchor="middle" letter-spacing="0">38%</text>
+<text x="946" y="266" font-size="19" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">37.96%</text>
+<text x="109" y="327" font-size="20" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">169</text>
+<rect x="155" y="298" width="15.814" height="41" rx="0" fill="#8C5D24"/>
+<rect x="170.814" y="298" width="15.814" height="41" rx="0" fill="#733960"/>
+<rect x="186.628" y="298" width="56.338" height="41" rx="0" fill="#6B4E9B"/>
+<text x="214.797" y="325" font-size="16" fill="white" font-weight="600" text-anchor="middle" letter-spacing="0">8%</text>
+<rect x="242.966" y="298" width="77.835" height="41" rx="0" fill="#215EA6"/>
+<text x="281.884" y="325" font-size="16" fill="white" font-weight="600" text-anchor="middle" letter-spacing="0">11%</text>
+<rect x="320.801" y="298" width="238.579" height="41" rx="0" fill="#006E66"/>
+<text x="440.091" y="325" font-size="16" fill="white" font-weight="600" text-anchor="middle" letter-spacing="0">35%</text>
+<rect x="559.381" y="298" width="282.619" height="41" rx="0" fill="#B14520"/>
+<text x="700.69" y="325" font-size="16" fill="white" font-weight="600" text-anchor="middle" letter-spacing="0">41%</text>
+<text x="946" y="327" font-size="19" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">41.14%</text>
+<text x="109" y="388" font-size="20" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">390</text>
+<rect x="155.0" y="359" width="124.787" height="41" rx="0" fill="#215EA6"/>
+<text x="217.393" y="386" font-size="16" fill="white" font-weight="600" text-anchor="middle" letter-spacing="0">18%</text>
+<rect x="279.787" y="359" width="248.848" height="41" rx="0" fill="#006E66"/>
+<text x="404.211" y="386" font-size="16" fill="white" font-weight="600" text-anchor="middle" letter-spacing="0">36%</text>
+<rect x="528.635" y="359" width="313.365" height="41" rx="0" fill="#B14520"/>
+<text x="685.317" y="386" font-size="16" fill="white" font-weight="600" text-anchor="middle" letter-spacing="0">46%</text>
+<text x="946" y="388" font-size="19" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">45.61%</text>
+<text x="109" y="449" font-size="20" fill="#102D47" font-weight="600" text-anchor="end" letter-spacing="0">1000</text>
+<rect x="155.0" y="420" width="25.348" height="41" rx="0" fill="#733960"/>
+<rect x="180.348" y="420" width="38.022" height="41" rx="0" fill="#6B4E9B"/>
+<rect x="218.37" y="420" width="93.074" height="41" rx="0" fill="#215EA6"/>
+<text x="264.907" y="447" font-size="16" fill="white" font-weight="600" text-anchor="middle" letter-spacing="0">14%</text>
+<rect x="311.444" y="420" width="168.379" height="41" rx="0" fill="#006E66"/>
+<text x="395.634" y="447" font-size="16" fill="white" font-weight="600" text-anchor="middle" letter-spacing="0">25%</text>
+<rect x="479.823" y="420" width="362.177" height="41" rx="0" fill="#B14520"/>
+<text x="660.912" y="447" font-size="16" fill="white" font-weight="600" text-anchor="middle" letter-spacing="0">53%</text>
+<text x="946" y="449" font-size="19" fill="#A74024" font-weight="600" text-anchor="end" letter-spacing="0">52.72%</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Each contribution includes the survival factors of all later primes, squared. Labels are rounded.</text>
+</g>
+</svg>
