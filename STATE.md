@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 065 · 16 December 2026 · [Mathematics in the HTML edition](Sessions/065.md) · Prompt 36 of 40 complete**
+
+The [offline selection](Tools/math_reader.py) joins the revised foreword to six chapter passages. The [math reader](Tools/edition_math.py) passed the census of 53,073 occurrences, including 2,569 equations with external labels. The [structural checks](Tools/test_math_reader.py) compare source annotations with visible mathematics, including the two forms of Chapter 8 (25) and the original Chapter 19 ratio. WebKit rendered the pilot at eight widths, with and without scripts. The [assembly notes](Foundations/ASSEMBLY.md) record the scope.
+
+**Next means prompt 37, session 066.** Build the complete reader-facing proofs, colour and Lean pilot from the [grand roadmap](GRAND_ROADMAP.md). Preserve hypotheses, full proofs, examples, plain English, shared figures and the scope of each formal check. Include a conditional result and an open conjecture. Check the treatment across the ledger. Connect the two foreword figures and the planned chapter routes. Keep all work in the existing Primorial Theory edition. Assembly of the entire book awaits the author’s instruction.
+
 **Session 064.2 · 16 December 2026 · [Before Euclid added one](Foundations/FOREWORD.md) · [Verification](Sessions/064.2.md) · Foreword insert 35a**
 
 The [grand roadmap](GRAND_ROADMAP.md) and [assembly instructions](Foundations/ASSEMBLY.md) now place the grand foreword after the title and before the existing abstract. The [HTML prototype](Tools/foreword_reader.py) contains the essay, the tensor and matrix and a folded block with a linked inspector. The [edition history](CHANGELOG.md) reserves v.0.1 for the verified single-file release. Chapter scope stays at the restored session 064 baseline.

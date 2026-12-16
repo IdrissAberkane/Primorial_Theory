@@ -10,7 +10,8 @@ from math import gcd
 from xml.etree import ElementTree as ET
 
 from math_probe import MATH
-from physical_mirror_reader import convert_math
+from edition_math import prepare, spans
+from math_breaks import reflow, join_suffix
 
 TOOLS = Path(__file__).resolve().parent
 ROOT = TOOLS.parent
@@ -182,7 +183,9 @@ PARTS = ('noematics','tensor','principles','perspectives','volumes','logic','int
 def fragment():
     """Render the whole section, with separately embeddable CSS and script."""
     source = SOURCE.read_text(encoding='utf-8').strip()
-    formulas, count = convert_math(source)
+    formulas = prepare('Foreword',source)
+    reflow('Foreword',formulas)
+    count = len(spans(source))
 
     def inline(s):
         def prose(x):
@@ -192,7 +195,7 @@ def fragment():
         for match in MATH.finditer(s):
             out.extend((prose(s[i:match.start()]),formulas[match[0]]))
             i = match.end()
-        return ''.join(out)+prose(s[i:])
+        return join_suffix(''.join(out)+prose(s[i:]))
 
     pieces = ['<article id="foreword" class="pt-foreword" aria-labelledby="fw-title">']
     titles = []
@@ -212,7 +215,8 @@ def fragment():
         elif block == '<!-- fig-F.2 -->':
             pieces.append(second_plate())
         elif block.startswith('$$'):
-            pieces.append(formulas[block])
+            pieces.append('<div class="eq"><div class="scroll" tabindex="0" role="group" '
+                          'aria-label="Displayed formula">'+formulas[block]+'</div></div>')
         elif block.startswith('> '):
             pieces.append('<blockquote>'+inline(block[2:])+'</blockquote>')
         else:

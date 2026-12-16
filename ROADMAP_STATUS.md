@@ -2,6 +2,8 @@
 
 **16 December 2026 · [Planned continuation](ROADMAP.md#planned-continuation) · [Closing inventory of Book VIII](Chapters/CH24.md#inventory)**
 
+**Prompt 36 complete · [Mathematics pilot](Sessions/065.md).** The six readings and foreword passed static checks and eight WebKit widths. Prompt 37 covers proofs, coloured figures and the scope of formal evidence.
+
 **Foreword · 35a completed after prompt 35.** [Session 064.2](Sessions/064.2.md) adds the opening essay on noematics and the two tensor figures. The [single-file roadmap](GRAND_ROADMAP.md) continues with prompt 36. [The edition history](CHANGELOG.md) tracks v.0.1 in preparation.
 
 **The original 24 chapters have manuscript text.** [The master theorem of arithmetic Haarness](Chapters/CH23.md) and [Applications, exact limits and research frontier](Chapters/CH24.md) complete Book VIII. [Session 025](Sessions/025.md) records the close of the original sequence on 13 December 2026.

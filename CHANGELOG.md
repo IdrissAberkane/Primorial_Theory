@@ -2,6 +2,8 @@
 
 ## v.0.1 · In preparation
 
+**16 December 2026 · [Mathematics pilot](Sessions/065.md).** The foreword now distinguishes a forward carry from a backward borrow. The HTML preserves original mathematical annotations, keeps chapter labels outside the formula and sets the Chapter 19 ratio as a fraction. The historical bracketed sum and the current congruence in Chapter 8 give two regression cases. These changes concern presentation and leave the results and proofs intact.
+
 **16 December 2026.** [The grand foreword](Foundations/FOREWORD.md) presents noematics through Euclid’s construction and introduces the primorial tensor. Its first plate projects complete numerals to their units. Its second follows 30,030 integers through primes eleven and thirteen. [Session 064.2](Sessions/064.2.md) records the first reading copy. The ordered nine books and the existing [opening problem](Foundations/FRONT_MATTER.md) retain their places after the foreword.
 
 ## How to revise this edition

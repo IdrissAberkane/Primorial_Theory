@@ -71,7 +71,7 @@ $$
 R_1R_0(x)=x+1,\qquad R_0R_1(x)=x-1 .
 $$
 
-One pair of involutions gives both of Euclid’s neighbouring columns. Their order chooses the direction. Each step turns every prime dial by one and sends a carry into precisely those cells whose final digit was maximal.
+One pair of involutions gives both of Euclid’s neighbouring columns. Their order chooses the direction. A step forward sends a carry into the next place wherever the units digit was maximal. A step back borrows wherever the units digit was zero.
 
 **The Noetherian question.** What does this motion conserve? Shift the thirty columns from $0,\ldots,29$ to $1,\ldots,30$. Everything in the interior cancels when we subtract the counts. Only the arrival of thirty and the departure of zero survive. The matrix through five sees no change. Seven sees a loss at zero and a gain at two. A broken symmetry has left a record at the boundary, and we know exactly where to read it.
 

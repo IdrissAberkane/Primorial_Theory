@@ -3292,3 +3292,17 @@ The [essay](Foundations/FOREWORD.md) draws on existing results. Its two new fron
 For F.2 write $n=210j+a$ with $0\le a<210$ and $0\le j<143$. A column is empty unless $a$ is a unit modulo 210. For each of the 48 units, multiplication by 210 is invertible modulo 143. Hence every residue pair modulo 11 and 13 occurs once. Exactly $10\cdot13=130$ positions survive through eleven and $10\cdot12=120$ through thirteen. Totals are 6,240 and 5,760. Direct enumeration gives row extrema 36 and 44 through thirteen. The midpoint survives only the test at two. The 30,030 endpoint sits outside the count.
 
 The foreword’s other finite examples use the first three primes or the existing twin wheel. The de Finetti example conditions on the one hidden integer, with fresh independent draws of bases, so the two-yes probability is $((2/3)^2+0)/2=2/9$. The time to certify membership in CH27.PROP009 concerns finite coordinates on the product over odd primes. A fully disclosed numeral would identify an integer. The [session record](Sessions/064.2.md) gives the build and scope.
+
+## Session 065 · 16 December 2026 · Mathematics in the HTML edition
+
+The [six readings](Tools/math_reader.py) preserve the chapter mathematics. The [foreword](Foundations/FOREWORD.md) now mentions the borrow when subtracting one from a positive integer ending in zero. The residue table uses a column per integer at the opening and a row per integer in Chapter 1. The reading note identifies the transpose.
+
+The [operator tests](Tools/check_glyphs.py) check the visible inner sum in Chapter 8 (25), both original and revised. The bracketed residue $[\sum_i t_i]_P=r$ and the congruence $\sum_i t_i\equiv r\pmod P$ test the same row for $0\le r<P$. Check both indices of the binomial as well. In Chapter 19 the ratio is preserved because
+$$
+\frac{\binom{g+c+1}{t-c-1}}{\binom{g+c}{t-c}}
+=\frac{(g+c+1)(t-c)}{(g+2c-t+1)(g+2c-t+2)}
+\qquad (0\le c<t\le g).
+$$
+Cancelling the factorials gives the expression directly. At $c=t$ the next binomial is zero by convention. The decreasing-ratio argument in the proof is used for $t\ge\lfloor m/2\rfloor$ on successive indices strictly before that endpoint.
+
+The [tests](Tools/test_math_reader.py) distinguish the two chapter-local (66a) labels. They verify the rank-one expression and both modular divisions of Chapter 11 and the integral and opposite exponents of Chapter 23. The two hidden price tables in Chapter 23 agree at one and two readings. The third yes moments are $11/32$ and $9/32$. Four histories of each parity give total variation $1/4$. The last chapter uses all infinite product addresses and retains the integer exceptions. Neither the conversion census nor the rendering tests assign any new theorem status. [Verification record](Sessions/065.md).

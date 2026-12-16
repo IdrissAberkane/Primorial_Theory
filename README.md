@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Six readings in arithmetic](Sessions/065.md) joins the foreword and selections from Chapters 1, 8, 11, 19, 23 and 27 in one offline HTML file. The [typesetting pass](Tools/edition_math.py) checks the source of every mathematical expression. The [reader](Tools/math_reader.py) brings the worked examples and diagrams together.
+
 [Before Euclid added one](Foundations/FOREWORD.md) opens the planned v.0.1 edition. [Session 064.2](Sessions/064.2.md) gives the build and tests for the standalone foreword, its tensor and matrix, and the block of 30,030 integers. The [edition history](CHANGELOG.md) records changes across releases.
 
 [Session 064](Sessions/064.md) adds a standalone [navigation atlas](Tools/navigation_reader.py) with a worked route through Books VII–IX, introductions, result summaries, definitions, dependencies, equations, figures and formal checks. The [anchor register](Ledger/navigation.tsv) and [round trips](Ledger/navigation-links.tsv) are generated from the edition. The full chapter proofs remain in their editable files.

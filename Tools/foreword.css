@@ -132,3 +132,5 @@ footer.fw-mast {border-top:1px solid var(--ink);border-bottom:0;margin:4rem auto
  .pt-foreword .scroll math {font-size:10pt}
  .pt-foreword .fw-desc,.pt-foreword thead th {font-size:8pt}
 }
+
+.pt-joined{white-space:nowrap;display:inline-block}
