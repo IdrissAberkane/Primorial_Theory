@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Complete Book IX, Chapters 25–27](Sessions/062.md) brings arithmetic counterexamples, Robin’s inequality and Primorial Logic together in an [offline HTML reading copy](Tools/book9_reader.py). In [the closing example](Chapters/CH27.md#stable-answers) the fifteen twin starts of Chapter 25 recover the same waiting probability and signed margin as the divisor calculation in Chapter 26. The [guide to the proofs](Foundations/Review/Book_IX_Inputs.md) identifies the conditions in each comparison.
+
 [Complete Book VIII, Chapters 23–24](Sessions/061.md) brings 129 proved results and two open conjectures together in the [offline HTML reading copy](Tools/book8_reader.py). [Chapter 24](Chapters/CH24.md) includes the sharp [binary cube example](Figures/Original/CH24-17.svg), a [bound on late arrivals](Figures/Original/CH24-18.svg) and [four conditional applications](Chapters/CH24.md#conditional-applications).
 
 [Book VIII, complete Chapter 23](Sessions/060.md) extends the [offline HTML reading copy](Tools/book8_reader.py) through [Chinese overshoot](Chapters/CH23.md#chinese-overshoot). The 97 results include [two indistinguishable pairs of readings](Figures/Original/CH23-17a.svg) and [the exact count for a moving window](Figures/Original/CH23-35a.svg). The [hypothesis guide](Foundations/Review/Book_VIII_Inputs.md) explains how the arithmetic reference changes with the question.

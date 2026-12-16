@@ -639,3 +639,13 @@ Each [chapter figure](../Chapters/CH24.md) is a self-contained SVG. Run its gene
 | [24.16](Original/CH24-16.svg) | [Part H](../Tools/ch24_detection.py) | What it costs to miss a seed |
 | [24.17](Original/CH24-17.svg) | [Binary stability](../Tools/ch24_frontier.py) | Sharp loss on the cube with one missing corner |
 | [24.18](Original/CH24-18.svg) | [Late weight](../Tools/ch24_frontier.py) | Lower bounds from tests with one through eleven trits |
+
+## Book IX · Proof comparisons
+
+The original plates are indexed with the [arithmetic volumes](../Chapters/CH25.md), [Robin layers](../Chapters/CH26.md) and [Primorial Logic](../Chapters/CH27.md) that use them. The [Book IX reader](../Tools/book9_reader.py) lists the 148 chapter figures in reading order. Three additional calculations have been drawn for the review.
+
+| Figure | Generator | Calculation |
+|---|---|---|
+| [25.4a](Original/CH25-04a.svg) | [Variance](../Tools/book9_plates.py) | The same clipping threshold retains 28 or 55 parts in 64 |
+| [26.51a](Original/CH26-51a.svg) | [Logarithmic scales](../Tools/book9_plates.py) | Weights 8, 20 and 8 cancel both immediate neighbours |
+| [27.31a](Original/CH27-31a.svg) | [Orbit weights](../Tools/book9_plates.py) | The first bit through seven lies between three sevenths and four sevenths |

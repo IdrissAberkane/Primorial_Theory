@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="542" viewBox="0 0 1000 542" role="img" aria-labelledby="pt25-04a-title pt25-04a-desc">
+<title id="pt25-04a-title">How much variance can a single jump cost?</title>
+<desc id="pt25-04a-desc">Two bars in sixty-four units. The earlier estimate keeps 28. Removing the mean of each jump keeps 55.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="542" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK IX</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 25      ·      FIG. 25.4a</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">How much variance can a single jump cost?</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Two forbidden residues per prime at most. Take the clipping threshold equal to 10/3.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="51" y="190" font-size="21" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Charge the full squared jump</text>
+<text x="945" y="190" font-size="21" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">7/16 guaranteed</text>
+<rect x="51" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="65" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="79" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="93" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="107" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="121" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="135" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="149" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="163" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="177" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="191" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="205" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="219" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="233" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="247" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="261" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="275" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="289" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="303" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="317" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="331" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="345" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="359" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="373" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="387" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="401" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="415" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="429" y="210" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="443" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="457" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="471" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="485" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="499" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="513" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="527" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="541" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="555" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="569" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="583" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="597" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="611" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="625" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="639" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="653" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="667" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="681" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="695" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="709" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="723" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="737" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="751" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="765" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="779" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="793" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="807" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="821" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="835" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="849" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="863" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="877" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="891" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="905" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="919" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="933" y="210" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<text x="51" y="280" font-size="17" fill="#006E66" font-weight="550" text-anchor="start" letter-spacing="0">28 of 64 parts</text>
+<text x="945" y="280" font-size="17" fill="#A74024" font-weight="550" text-anchor="end" letter-spacing="0">loss at most 36/64</text>
+<text x="51" y="338" font-size="21" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Charge only its variance</text>
+<text x="945" y="338" font-size="21" fill="#006E66" font-weight="650" text-anchor="end" letter-spacing="0">55/64 guaranteed</text>
+<rect x="51" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="65" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="79" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="93" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="107" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="121" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="135" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="149" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="163" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="177" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="191" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="205" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="219" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="233" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="247" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="261" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="275" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="289" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="303" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="317" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="331" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="345" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="359" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="373" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="387" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="401" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="415" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="429" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="443" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="457" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="471" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="485" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="499" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="513" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="527" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="541" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="555" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="569" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="583" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="597" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="611" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="625" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="639" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="653" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="667" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="681" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="695" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="709" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="723" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="737" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="751" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="765" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="779" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="793" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="807" y="358" width="12" height="43" rx="2" fill="#006E66"/>
+<rect x="821" y="358" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="835" y="358" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="849" y="358" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="863" y="358" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="877" y="358" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="891" y="358" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="905" y="358" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="919" y="358" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<rect x="933" y="358" width="12" height="43" rx="2" fill="#FCE5D5"/>
+<text x="51" y="428" font-size="17" fill="#006E66" font-weight="550" text-anchor="start" letter-spacing="0">55 of 64 parts</text>
+<text x="945" y="428" font-size="17" fill="#A74024" font-weight="550" text-anchor="end" letter-spacing="0">loss at most 9/64</text>
+<line x1="40" y1="479" x2="960" y2="479" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="515" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Both bars show lower bounds relative to the reference count, up to a vanishing error.</text>
+</g>
+</svg>

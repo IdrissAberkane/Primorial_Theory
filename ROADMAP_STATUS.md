@@ -8,6 +8,10 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Book IX · Chapters 25–27 and complete reading copy
+
+[Session 062](Sessions/062.md) completes prompt 33 of 40. The [review](PROOF_AUDIT.md#session-062--16-december-2026--book-ix-proof-pass-for-chapters-2527) records 201 proved results and one open conjecture. The [Book IX reader](Tools/book9_reader.py) gives 720 labelled equations, 148 chapter figures, 398 Lean excerpts and a dependency index spanning all 24 earlier chapters. Prompt 34 reconciles the nine books before assembly.
+
 ## Book VIII · Chapter 24 and complete reading copy
 
 [Session 061](Sessions/061.md) completes prompt 32 of 40. The [review](PROOF_AUDIT.md#session-061--16-december-2026--book-viii-proof-pass-for-chapter-24) checks 32 proved results, two open conjectures, four conditional applications and [36 source passages](Foundations/Review/Book_VIII_24.tsv). The [Book VIII reader](Tools/book8_reader.py) includes 131 entries, 386 labelled equations and 75 chapter figures. Prompt 33 reviews Chapters 25–27 in Book IX.

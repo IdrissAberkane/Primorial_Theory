@@ -235,7 +235,7 @@ def build_ledger(items,jobs,discussions,assets,out):
             require(ROOT in p.parents and p.is_file(),i+' missing or invalid '+a)
         if ch in live or ch in {'CH01','CH02','CH03','CH04','CH05','CH06','CH07','CH08','CH09','CH10','CH11','CH12','CH13','CH14','CH15','CH16','CH17','CH18','CH19','CH20','CH21','CH22','CH23','CH24'}:
             excerpts=re.findall(r'^```lean\n(.*?)\n```$',part,re.S|re.M)
-            if c['status'] in ('proved','conditional') or (ch=='CH24' and c['status']=='open'):
+            if c['status'] in ('proved','conditional','open'):
                 require(excerpts,i+' missing inline Lean excerpt')
             units=[(ROOT/a).read_text(encoding='utf-8') for a in c['lean'] if a.startswith('Lean/Checked/') and a.endswith('.lean')]
             require(all(code.strip() and any(code in u for u in units) for code in excerpts),

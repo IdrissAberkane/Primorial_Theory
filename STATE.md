@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 062 · 16 December 2026 · [Book IX proof review](PROOF_AUDIT.md#session-062--16-december-2026--book-ix-proof-pass-for-chapters-2527) · [Verification](Sessions/062.md) · Prompt 33 of 40 complete**
+
+The [offline Book IX reading copy](Tools/book9_reader.py) contains Chapters 25–27 with 201 proved results and the open strong Primorial Conjecture. The [proof guide](Foundations/Review/Book_IX_Inputs.md) follows the translation bounds, the sign of Robin’s gap and the ordered logical limits. The finite twin wheel now gives an exact second expression for the gap in Chapter 27 (172b).
+
+**Next means prompt 34 of the [grand roadmap](GRAND_ROADMAP.md), all nine books.** Use session 063. Reconcile every source disposition, theorem, figure, excerpt and computation. Standardize notation, the glossary, front matter and the index of open questions. Recheck forward dependencies and classical inputs. Defer the full nine-book assembly until explicitly requested.
+
 **Session 061 · 16 December 2026 · [Chapter 24 proof review](PROOF_AUDIT.md#session-061--16-december-2026--book-viii-proof-pass-for-chapter-24) · [Verification](Sessions/061.md) · Prompt 32 of 40 complete**
 
 The [Book VIII reading copy](Tools/book8_reader.py) now contains Chapters 23 and 24 together, with 129 proved results and two open conjectures. [Chapter 24](Chapters/CH24.md) adds a sharp binary stability estimate, a finite one-colour test, and a lower bound on late Hurwitz mass across all future depths. The [four applications](Chapters/CH24.md#conditional-applications) specify their separate premises. All [36 source comparisons](Foundations/Review/Book_VIII_24.tsv) are recorded.

@@ -712,3 +712,13 @@ In [Section XI](../Chapters/CH27.md#symmetry-and-certainty), $S_k$ contains the 
 In [Section XII](../Chapters/CH27.md#certificate-cost), $A^{(0)}$ asks for a zero and $A^{(1)}$ for a nonzero. In increasing order $\tau_0=Z$ and $\tau_1=D$. A query of $q$ misses with probability $f_i(q)$. The minimum retained exact residue price is $K_i$, and $S_i(b)$ with a bit argument is the least search miss probability under a total inspection budget $b$. For $B=2^b$, $k(B)$ counts the affordable initial primes and $d(B)$ is the largest affordable odd squarefree product.
 
 In [Section XIII](../Chapters/CH27.md#stable-answers) a predicate of mass one leaves $N_k$ cells containing exceptional points among $M_k$ prefix cells. The limiting unresolved mass is $\theta$. The identity (171) uses different bit budgets for the retained certificate and for the search.
+
+## Book IX · Quantities compared across chapters
+
+In [Chapter 25](../Chapters/CH25.md#translated-windows), $B_q'$ in (13a) is the decrease in the clipped weight when $q$ is inserted into the auxiliary divisor. Its variance is taken over all other primes. The weight $\sqrt{(t-\log d/\log w)_+}$ gives the guaranteed fraction $c_{1/2}(t)$ in (76a) under the root law (64).
+
+In [Chapter 26](../Chapters/CH26.md#dickman-window), $\gamma_1=\lim_{m\to\infty}(\sum_{j\le m}(\log j)/j-(\log m)^2/2)$ is the first Stieltjes constant in the convention of (116b). The limiting height $a$ is $\gamma^2/2+\gamma_1$. In (265a)–(265c), $\ell=\log4$, $H_j=Y(u+j\ell)-1/2$ and $c_j$ are the observations and their weights at integer radius $N$. The symbol $R=2^{N+1}$ is local to this inversion.
+
+In [Chapter 27](../Chapters/CH27.md#order-of-limits), $\rho$ in (123a) is the limiting second-list share $b/(a+b)$. In (133a), $C_{k,n}$ is the set of laws projected to level $k$ from compatible invariant trials through level $n$. The width $w_{k,n}(A)$ is the largest possible difference on an event $A$.
+
+The Chapter 26 score is denoted by $F_{26}(n)$ in Chapter 27 to distinguish it from the continuity map $F$. The factor $B_p(n)$ in (81) includes the prime two and primes absent from the integer. The quantity $T_p(n)$ in (172b) is the right side of (172). With $V_2(p)$ and $C_2(p)$ as in [Chapter 25](../Chapters/CH25.md#translated-windows), the full twin fraction gives $2V_2(p)/C_2(p)=U(\tau_0>k)^2$ at $p=q_k$. The signed gap is positive exactly when the waiting probability exceeds $T_p(n)$.

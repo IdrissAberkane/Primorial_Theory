@@ -105,7 +105,12 @@ def tokenize(src, chapter):
                    lambda z:z[1]+escape(raw.strip(),quote=False)+z[2],out,flags=re.S)
         if TAG.search(raw):
             num,=TAG.findall(raw)
-            if num.isdecimal():
+            if chapter in ('CH25','CH26','CH27') and re.fullmatch(r'[1-9]\d*[a-z]',num):
+                # The review follows the original derivation, sometimes after several displays.
+                n, suffix = num[:-1], num[-1]
+                predecessor = n if suffix=='a' else n+chr(ord(suffix)-1)
+                require(predecessor in eqs,chapter+' secondary equation '+num)
+            elif num.isdecimal():
                 require(int(num)==1+sum(label.isdecimal() for label in eqs),chapter+' equation '+num)
             else:
                 # A proof can sharpen the first of a pair of displayed statements.
@@ -252,7 +257,7 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
             alt,path=re.fullmatch(r'!\[(.*?)\]\(\.\./(Figures/Original/CH\d\d-\d+[a-z]?\.svg|Tools/Graft/fork\.svg)\)',b).groups()
             caption=blocks[j].strip()
             j+=1
-            require(caption.startswith('*Figure '),path+' caption')
+            require(caption.startswith(('*Figure ','**Figure ')),path+' caption')
             svg=(ROOT/path).read_text().strip()
             xml=ET.fromstring(svg)
             require(all(xml.find(SVG_NS+t) is not None for t in ('title','desc')),path+' SVG description')
@@ -326,7 +331,7 @@ def render_book(book, chapters, counts, front, addon=None, *, forward=(), select
     published={}
     art_paths={}
     for s in texts.values():
-        for path,label in re.findall(r'^!\[.*?\]\(\.\./(Figures/Original/[^)]+\.svg|Tools/Graft/fork\.svg)\)\s+\*Figure (\d+\.\d+[a-z]?)\.',s,re.M):
+        for path,label in re.findall(r'^!\[.*?\]\(\.\./(Figures/Original/[^)]+\.svg|Tools/Graft/fork\.svg)\)\s+\*{1,2}Figure (\d+\.\d+[a-z]?)\.',s,re.M):
             published[label]=art_id(path)
             art_paths[label]=path
     require(len(published)==plates,book+' plates')
@@ -377,6 +382,7 @@ def render_book(book, chapters, counts, front, addon=None, *, forward=(), select
         out.append('<li><span>Figure '+name+'</span>'+jump(key,root.find(SVG_NS+'title').text)+'</li>')
     conjectures=sum(row['status']=='open' for row in data.values())
     counts_text=(f'All {results} results have written proofs.' if not conjectures else
+                 f'{results-1} results have written proofs. The open conjecture includes a proof of its restricted cases. Its Lean excerpts check only the indicated steps.' if conjectures==1 else
                  f'{results-conjectures} results have written proofs. The {conjectures} open conjectures include partial results and finite tests. Their Lean excerpts do not prove the conjectures.')
     out+=['</ul></section>'+aside+f'''<section id="evidence"><div class="label">{book} · Verification</div>
 <h2>Lean and numerical checks</h2>
@@ -412,7 +418,8 @@ def render_book(book, chapters, counts, front, addon=None, *, forward=(), select
     print(len(expected),'expressions,',len(cites),'source references,',len(ids),'unique identifiers')
     for article in page.split('<article ')[1:]:
         content=article.split('</article>')[0]
-        headings=('Open conjecture','Status','Evidence and limit') if '.CONJ' in content.split('>')[0] else ('Statement','Proof')
+        headings=(('Open conjecture','Statement','Proved scope') if content.startswith('id="CH27.CONJ001"') else
+                  ('Open conjecture','Status','Evidence and limit') if '.CONJ' in content.split('>')[0] else ('Statement','Proof'))
         require(all(tag in content for tag in headings+('class="plain"','class="snippet"','View figure')),'Article incomplete')
     return page
 

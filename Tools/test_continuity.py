@@ -57,7 +57,7 @@ def test(where):
     check('check','approved brief changed')
     chapter.write_bytes(text_before)
     # A whole chapter can still have many excerpts after a single claim loses its own.
-    for row in edition[:24]:
+    for row in edition:
         page=root/row['path']
         original=page.read_bytes()
         block=original.split(b'```lean\n',1)[1].split(b'\n```',1)[0]
@@ -88,7 +88,7 @@ def test(where):
     p.chmod(0o644)
     p.write_bytes(p.read_bytes()+b' ')
     check('check','VX integrity')
-    print('PASS  Two updates retained. Preserved archive and edition order. Rejected cycles, unsupported promotion, changed briefs, missing and altered Lean excerpts, incomplete reviews through Chapter 24 and source corruption.')
+    print('PASS  Two updates retained. Preserved archive and edition order. Rejected cycles, unsupported promotion, changed briefs, missing and altered Lean excerpts in all 27 chapters, incomplete source reviews through Chapter 24 and source corruption.')
 
 if __name__=='__main__':
     with tempfile.TemporaryDirectory() as where:

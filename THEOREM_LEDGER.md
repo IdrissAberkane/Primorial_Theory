@@ -890,7 +890,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH26.THM010](Chapters/CH26.md) | The largest discrepancy and its location | proved | CH26.LEM008, CH26.THM009, CH26.LEM009, CH26.LEM010 | partial |
 | [CH26.COR006](Chapters/CH26.md) | Three different signs from the same distribution | proved | CH26.PROP005, CH26.THM007, CH26.THM009, CH26.LEM009, CH26.LEM010, CH26.THM010 | partial |
 | [CH26.PROP007](Chapters/CH26.md) | Limits on either side of the half-window | proved | CH26.LEM008, CH26.THM010, CH26.COR006 | partial |
-| [CH26.COR007](Chapters/CH26.md) | The sign that would decide Robin’s criterion | proved | CH26.THM001, CH26.THM007, CH26.COR004, CH26.COR006, CH26.PROP007 | partial |
+| [CH26.COR007](Chapters/CH26.md) | The sign that would decide Robin’s criterion | proved | CH26.THM001, CH26.THM005, CH26.PROP005, CH26.THM007, CH26.COR004, CH26.COR006, CH26.PROP007 | partial |
 | [CH26.LEM011](Chapters/CH26.md) | Two charges against the same primorial | proved | CH26.LEM001, CH26.LEM003, CH26.THM003, CH26.LEM009 | partial |
 | [CH26.PROP008](Chapters/CH26.md) | A finite upper bound on the search | proved | CH26.LEM011, CH26.PROP001, CH26.THM002 | partial |
 | [CH26.THM011](Chapters/CH26.md) | The strict tangent test | proved | CH26.LEM003, CH26.LEM011, CH26.PROP008 | partial |
@@ -909,7 +909,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH26.PROP011](Chapters/CH26.md) | The continuous radius and the two smooth costs | proved | CH26.LEM009, CH26.LEM014, CH26.LEM015, CH26.THM013, CH26.THM014 | partial |
 | [CH26.COR010](Chapters/CH26.md) | The first two corrections to the price | proved | CH26.PROP011 | partial |
 | [CH26.THM015](Chapters/CH26.md) | The sum of the digit prices and the correction for curvature | proved | CH26.LEM003, CH26.LEM011, CH26.THM011, CH26.LEM014, CH26.THM013, CH26.THM014 | partial |
-| [CH26.COR011](Chapters/CH26.md) | At most one undecided prime in each layer | proved | CH26.LEM012, CH26.THM013, CH26.THM014, CH26.THM015 | partial |
+| [CH26.COR011](Chapters/CH26.md) | At most one undecided prime in each layer | proved | CH26.LEM012, CH26.THM013, CH26.THM014, CH26.THM015, CH26.PROP011 | partial |
 | [CH26.LEM017](Chapters/CH26.md) | The five small supports | proved | CH26.THM001, CH26.PROP001, CH26.THM002, CH26.LEM013 | partial |
 | [CH26.THM016](Chapters/CH26.md) | The exact margin on a primorial | proved | CH26.THM001, CH26.THM002, CH26.LEM011, CH26.PROP008, CH26.LEM017 | partial |
 | [CH26.THM017](Chapters/CH26.md) | Every optimizer sees the harmonic half-window | proved | CH26.LEM005, CH26.PROP005, CH26.THM007, CH26.PROP008, CH26.THM011, CH26.THM013, CH26.THM014, CH26.THM016 | partial |
@@ -949,7 +949,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH27.THM007](Chapters/CH27.md) | The unresolved variation equals the proportion of units | proved | CH27.LEM003, CH27.THM006, CH27.LEM004 | partial |
 | [CH27.PROP005](Chapters/CH27.md) | An exact formula at every radius | proved | CH27.LEM003, CH27.THM006, CH27.THM007 | partial |
 | [CH27.COR006](Chapters/CH27.md) | The rate of logical continuity | proved | CH27.LEM001, CH27.LEM003, CH27.THM007, CH20.THM002, CH20.COR002 | partial |
-| [CH27.THM008](Chapters/CH27.md) | The divisor sum from the modulus | proved | CH27.THM007, CH26.LEM003, CH26.LEM001 | partial |
+| [CH27.THM008](Chapters/CH27.md) | The divisor sum from the modulus | proved | CH27.THM007, CH26.LEM003, CH26.LEM001, CH26.THM016 | partial |
 | [CH27.COR007](Chapters/CH27.md) | Independence of the endpoint and the case 10080 | proved | CH27.THM007, CH27.THM008, CH26.LEM002 | partial |
 | [CH27.LEM005](Chapters/CH27.md) | A witness and a counterexample | proved | CH27.LEM001, CH27.COR001, CH27.LEM003 | partial |
 | [CH27.PROP006](Chapters/CH27.md) | One integer supplies all the lists | proved | CH01.LEM001, CH01.THM001, CH27.PROP001, CH27.LEM003 | partial |
@@ -963,7 +963,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH27.THM012](Chapters/CH27.md) | The sharp price of independent repetition | proved | CH27.LEM001, CH27.COR001, CH27.LEM007 | partial |
 | [CH27.PROP007](Chapters/CH27.md) | Which permutations can change the names cheaply? | proved | CH27.LEM003, CH27.COR008, CH27.LEM007 | partial |
 | [CH27.COR010](Chapters/CH27.md) | Joint observations and the two prime readings | proved | CH27.COR003, CH27.LEM003, CH27.COR006, CH27.LEM007, CH27.THM012 | partial |
-| [CH27.CONJ001](Chapters/CH27.md) | The strong Primorial Conjecture | open | CH27.PROP001, CH27.THM009, CH27.COR008, CH27.LEM007, CH27.THM012, CH27.COR010 | partial |
+| [CH27.CONJ001](Chapters/CH27.md) | The strong Primorial Conjecture | open | CH27.PROP001, CH27.THM009, CH27.COR008, CH27.LEM007, CH27.THM012, CH27.COR010, CH25.LEM001, CH27.LEM003 | partial |
 | [CH27.LEM008](Chapters/CH27.md) | The score forced by a cell | proved | CH01.LEM001, CH01.THM001, CH27.LEM001, CH27.THM001, CH23.THM036 | partial |
 | [CH27.PROP008](Chapters/CH27.md) | Exactly how much disagreement a projection hides | proved | CH27.LEM002, CH27.LEM008 | partial |
 | [CH27.THM013](Chapters/CH27.md) | The parent score is the average of its children | proved | CH01.THM001, CH10.THM002, CH27.PROP001, CH27.LEM008 | partial |
@@ -976,7 +976,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH27.THM016](Chapters/CH27.md) | The cheapest exact residue certificate | proved | CH27.LEM001, CH27.LEM003, CH27.LEM009, CH27.THM015, CH27.PROP010, CH20.THM002, CH20.COR002, CH27.COR006 | partial |
 | [CH27.COR012](Chapters/CH27.md) | The best search with a fixed budget in bits | proved | CH27.PROP010, CH27.THM016, CH20.THM002, CH20.COR002, CH27.COR006 | partial |
 | [CH27.THM017](Chapters/CH27.md) | Every possible waiting law at constant score one | proved | CH01.LEM001, CH27.LEM008, CH27.LEM009, CH27.PROP009 | partial |
-| [CH27.COR013](Chapters/CH27.md) | The proportion of units measures continuity and the wait for certainty | proved | CH27.THM007, CH27.THM008, CH27.COR007, CH27.THM015, CH27.THM016, CH27.COR012 | partial |
+| [CH27.COR013](Chapters/CH27.md) | The proportion of units measures continuity and the wait for certainty | proved | CH27.THM007, CH27.THM008, CH27.COR007, CH27.THM015, CH27.THM016, CH27.COR012, CH26.LEM001, CH26.LEM011, CH25.PROP002 | partial |
 
 ## Approved objectives
 
