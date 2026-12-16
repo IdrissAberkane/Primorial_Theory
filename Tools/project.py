@@ -262,6 +262,7 @@ def main():
                        'Certificates/ch09_potential.py','Certificates/ch09_radius.py',
                        'Certificates/ch09_rowphases.py','Tools/ch09_rowphases.py',
                        'Certificates/ch08_joint.py','Certificates/ch09_fold.py','Tools/ch09_fold.py','Tools/ch09_steering.py',
+                       'Certificates/ch09_mirror_laps.py','Tools/ch09_mirror_laps.py',
                        'Certificates/ch09_roll.py','Certificates/ch09_signed.py',
                        'Certificates/ch09_moments.py','Tools/ch09_roll.py',
                        'Certificates/ch09_runway.py','Certificates/ch09_flight.py','Tools/ch09_flight.py',

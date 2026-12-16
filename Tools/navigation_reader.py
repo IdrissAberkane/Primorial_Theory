@@ -494,7 +494,7 @@ def build(dest):
     require(len(ids)==len(set(ids)) and set(atlas.reg)<=set(ids),'IDs repeated or missing')
     missing=set(re.findall(r'href="#([^"]+)"',page))-set(ids)
     require(not missing,'Unresolved '+str(sorted(missing)[:10]))
-    require(page.count('<img ')==604 and page.count('class="clip"')==len(atlas.clips),'Atlas counts')
+    require(page.count('<img ')==len(atlas.plates) and page.count('class="clip"')==len(atlas.clips),'Atlas counts')
     dest.write_text(page,encoding='utf-8')
     print(len(ids),'anchors,',page.count('<math '),'formulas,',page.count(' data-find='),'search entries')
     print(dest,dest.stat().st_size,sha(dest.read_bytes()))

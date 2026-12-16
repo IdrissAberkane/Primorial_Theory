@@ -50,13 +50,16 @@ def indexes(db):
 
 def proof_passes():
     by_id=defaultdict(list)
-    session=0
+    session=''
+    review=False
     for line, text in enumerate((ROOT/'PROOF_AUDIT.md').read_text().splitlines(),1):
-        m=re.match(r'^## Session (\d+)',text)
+        m=re.match(r'^## Session (\d+)(\.\d+)?',text)
         if m:
-            session=int(m[1])
+            session=m[1].zfill(3)+(m[2] or '')
+            # The book reviews are followed by separately identified research passes.
+            review=46<=int(m[1])<=62 or ' · Research proof pass · ' in text
         row=re.match(r'^\| (CH\d\d\.\w+) \|',text)
-        if row and 46<=session<=62:
+        if row and review:
             by_id[row[1]].append((session,line))
     return by_id
 
@@ -128,7 +131,7 @@ def derive(out):
                 declared=block.split('**Inputs.**',1)[1].split('**Source passages.**')[0].split('\n')[0]
                 require(set(ID.findall(declared))==set(c['uses']), i+' Inputs differ from declared uses')
                 require(all(db[j]['status']=='proved' for j in c['uses']),i+' unproved input')
-            rows.append([i,c['status'],path,line,*loc,scope,' '.join(f'{n:03}' for n in sorted(set(s for s,_ in audits[i]))),
+            rows.append([i,c['status'],path,line,*loc,scope,' '.join(sorted(set(s for s,_ in audits[i]))),
                          ' '.join(str(n) for _,n in audits[i]),' '.join(c['uses']),'','',
                          sha(body[m.start():end].encode())])
     require(order.keys()==db.keys(),'Edition result set differs')

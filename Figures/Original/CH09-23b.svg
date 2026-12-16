@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt9-23b-title pt9-23b-desc">
+<title id="pt9-23b-title">A later CA launch completes the lap</title>
+<desc id="pt9-23b-desc">The CA launch at 66 Vs starts at tick 1. It leaves 57 positions uncovered. At 309 Vs it starts at tick 541. AC now supplies 548 positions and CA supplies 181. The AC piece includes the six-A position at tick 364. The paths cost 617 and 489 Vs.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK III</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 09      ·      FIG. 9.23b</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">A later CA launch completes the lap</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Keep AC fixed at 70 initial Vs. Each strip reads 729 phases from tick 722, wrapping past zero.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="166" font-size="21" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">CA after 66 Vs starts at tick 1</text>
+<text x="960" y="166" font-size="17" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">721 needed  /  664 available</text>
+<rect x="40.0" y="190" width="10.096" height="41" rx="0" fill="#006E66"/>
+<rect x="50.096" y="190" width="837.97" height="41" rx="0" fill="#215EA6"/>
+<rect x="888.066" y="190" width="71.934" height="41" rx="0" fill="#FCE5D5"/>
+<text x="469.081" y="217" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">CA   ·   664 positions</text>
+<text x="924.033" y="217" font-size="19" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">57</text>
+<line x1="45.048" y1="234" x2="45.048" y2="246" stroke="#006E66" stroke-width="2"/>
+<text x="40" y="268" font-size="17" fill="#006E66" font-weight="600" text-anchor="start" letter-spacing="0">AC covers 8 positions before the join.</text>
+<text x="960" y="268" font-size="17" fill="#A74024" font-weight="700" text-anchor="end" letter-spacing="0">57 positions short</text>
+<line x1="40" y1="289" x2="960" y2="289" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="324" font-size="21" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">CA after 309 Vs starts at tick 541</text>
+<text x="960" y="324" font-size="17" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="0">243 extra Vs shift the join by 540 ticks</text>
+<rect x="40.0" y="351" width="691.578" height="41" rx="0" fill="#006E66"/>
+<rect x="731.578" y="351" width="228.422" height="41" rx="0" fill="#215EA6"/>
+<line x1="731.578" y1="351" x2="731.578" y2="392" stroke="#FCFCF8" stroke-width="2"/>
+<text x="385.789" y="378" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">AC   ·   548 positions</text>
+<text x="845.789" y="378" font-size="18" fill="#FCFCF8" font-weight="700" text-anchor="middle" letter-spacing="0">CA   ·   181 positions</text>
+<line x1="508.834" y1="351" x2="508.834" y2="394" stroke="#FCFCF8" stroke-width="2"/>
+<circle cx="508.834" cy="392" r="6" fill="#FCFCF8"/>
+<circle cx="508.834" cy="392" r="4.5" fill="#A74024"/>
+<line x1="508.834" y1="395" x2="508.834" y2="408" stroke="#A74024" stroke-width="1.8"/>
+<text x="508.834" y="429" font-size="17" fill="#A74024" font-weight="700" text-anchor="middle" letter-spacing="0">A⁶ at tick 364</text>
+<text x="40" y="468" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">AC    70 + 547 = 617 Vs</text>
+<text x="960" y="468" font-size="19" fill="#215EA6" font-weight="700" text-anchor="end" letter-spacing="0">CA    309 + 180 = 489 Vs</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">The launch cost counts Vs from 1. The phase tells us where the new ray starts on the clock.</text>
+</g>
+</svg>

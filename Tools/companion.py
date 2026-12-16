@@ -110,7 +110,8 @@ def build():
     docs=[(ROOT/'Foundations'/(s+'.md')).read_text().strip() for s in ('FRONT_MATTER','OPEN_QUESTIONS','CLASSICAL_INPUTS')]
     clips=Counter(r['claim'] for r in ledger('edition-excerpts'))
     require(catalog.keys()==db.keys() and set(clips)==db.keys(),'Stale claim data')
-    require([len(db),len(sources),len(chapters)]==[969,276,27],'Review companion introduction')
+    require([len(db),len(sources),len(chapters)]==[stats['results'],276,27]
+            and stats['status']=={'proved':len(db)-3,'open':3},'Review companion introduction')
     strings=docs[:]
     for rows in (db.values(),sources.values(),terms,notation,quest,classic,forward,chapters):
         for row in rows:
@@ -237,8 +238,8 @@ def build():
         close()
         require(next(entries,None) is None,key+' unfinished')
         out.append('</div></section>')
-    out.append(top('results','Results and dependencies','06 · 969 entries'))
-    out.append('<p>Of the 969 entries, 966 are proved under the stated assumptions. Three are open conjectures. The formal checks cover specific steps. A source number leads to its treatment in the manuscript. A result number leads to its place in the argument.</p>')
+    out.append(top('results','Results and dependencies',f'06 · {len(db)} entries'))
+    out.append(f'<p>Of the {len(db)} entries, {len(db)-3} are proved under the stated assumptions. Three are open conjectures. The formal checks cover specific steps. A source number leads to its treatment in the manuscript. A result number leads to its place in the argument.</p>')
     out.append(refs([i for i in catalog if db[i]['status']=='open'],'Open conjectures'))
     out.append('<h3>When an argument looks ahead</h3>')
     for r in forward:

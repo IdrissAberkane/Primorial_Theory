@@ -54,7 +54,7 @@ def front():
     </style></head>
 <body id="top"><a href="#CH07" class="skip">Skip to Chapter 7</a><div class="wrap">
 <header><div class="top"><a href="#contents">Primorial Theory</a><span>Book III &nbsp; / &nbsp; Chapters 7–9</span></div>
-<div class="mast"><div><div class="label">Book III &nbsp; · &nbsp; Reading copy &nbsp; · &nbsp; 15 December 2026</div>
+<div class="mast"><div><div class="label">Book III &nbsp; · &nbsp; Reading copy &nbsp; · &nbsp; 16 December 2026</div>
 <h1>The dynamics of coprime arithmetic exploration</h1>
 <p>Start at 1. One vertical move takes us to 5. From there we can turn to 3 or climb to 21. How much of that journey can we recover from the last few digits of the endpoint?</p>
 <div class="jump"><a href="#CH07">Start reading ↓</a><a href="#CH08">Pascal and Muhammad</a><a href="#CH09">Fibonacci–Muhammad</a><a href="#CH09.COR003">The 29-V count</a></div>
@@ -108,7 +108,7 @@ def appendix(db, back, files, texts, refs, cites):
 
 def render():
     permitted={(v[0],k) for k,v in LATER.items()}
-    page=render_book('Book III',CH,(108,75,113),front(),appendix,forward=permitted)
+    page=render_book('Book III',CH,(110,77,115),front(),appendix,forward=permitted)
     for target,(reader,num,_) in LATER.items():
         before=page.split(f'<article id="{reader}">')[1].split('</article>')[0]
         after=page.split(f'<article id="{target}">')[1].split('</article>')[0]

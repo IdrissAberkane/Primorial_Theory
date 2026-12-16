@@ -117,7 +117,8 @@ def tokenize(src, chapter):
                 previous = eqs[-1] if eqs else ''
                 require(previous and (num==previous+'a' or
                         (chapter=='CH23' and len(eqs)>1 and num==eqs[-2]+'a' and previous.isdecimal()) or
-                        (previous.endswith('a') and num==previous[:-1]+'b')),
+                        (re.fullmatch(r'[1-9]\d*[a-y]',previous) and
+                         num==previous[:-1]+chr(ord(previous[-1])+1))),
                         chapter+' secondary equation '+num)
             eqs.append(num)
             target=f'{chapter}-eq-{num}'

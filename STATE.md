@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Session 064.1 · 16 December 2026 · [Two daughter rays](Chapters/CH09.md#reading-one-parent-period-from-two-daughter-rays) · [Verification](Sessions/064.1.md) · Research follow-up**
+
+CH09.THM025 gives a full turn at a V ceiling asymptotic to half the period, with an explicit cut for the earlier square and cube hits. CH09.THM026 supplies a pair of initial pieces for every complementary pair of mixed X words at depth $m$ when $k\ge2m+1$, plus the simultaneous count (83e). Use zero waits when recording a direct change of letter. The [interactive note](Tools/mirror_laps_reader.py) contains the proofs and 125 examples. The edition now has 971 results, 606 figures and 1,229 excerpts. The next editorial assignment and session number remain as recorded in session 064.
+
 **Session 064 · 16 December 2026 · [Structure and navigation](PROOF_AUDIT.md#session-064--16-december-2026--structure-and-navigation) · [Verification](Sessions/064.md) · Prompt 35 of 40 complete**
 
 The [offline reader’s atlas](Tools/navigation_reader.py) uses the [ordered edition](Ledger/edition-manifest.json) and the [8,130 registered anchors](Ledger/navigation.tsv). The [14,177 routes](Ledger/navigation-links.tsv) have been checked both ways, with and without the lookup script present. All 27 chapter openings and the Book IX transition are represented. The new Chapter 25 (4c) follows the window law from CH22.THM001 through CH23.THM036 to CH25.LEM001. The edition now has 2,569 numbered equations and 1,227 Lean excerpts. The atlas leaves full chapter prose and proofs in the editable manuscript.
