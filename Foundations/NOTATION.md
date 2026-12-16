@@ -206,10 +206,15 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 |---|---|
 | $D_Q,E_Q,C_Q$ | Density minus one, TV from uniform and centred density energy at divisor $Q$ of $P$. The density uses normalized Haar measure. $C_Q$ equals $\mathcal F_Q$ of Chapter 1. |
 | $F_d,H_d$ | Exact-order component of the signed density and its squared norm. $H_1=0$. At square-free $d=Q_S>1$, $H_d$ agrees with the full interaction energy on $S$. |
+| $q_J$ in (4a) | Common gcd of the faces indexed by $J$ inside the given resolution. The empty intersection uses the whole resolution. |
 | $\Psi_Q(B)$ | Best upper bound for TV under energy budget $B$ over all probability laws. Equation (8) treats an integer number of votes. |
 | $G_Q,G_d^\circ$ | Gram matrices in count units of the centred rail densities and of their order-$d$ projections. Divide quadratic forms by squared total mass. |
+| $c_r,F_r,W$ in (26a) | Signed prefix coefficient of a retained ternary mask, selected complete cancelling axes at that corner, and actual retained mass. The set $F_r$ is local to this formula. |
+| $I_{Q_j},B_j,\Delta_j$ in (48a) | Invariant orbit energy, moving energy and its increment at level $j$ of a nested spiral. |
 | $v,k,q$ in §G | Free V count, exact X count and ternary modulus. In the reduced tree from 1, total V count is $v+1$. The last gap belongs to the free count. |
+| $p_m,h_m,T$ in (56a) | Least total of $m$ free forward waits before the Xs, least excess over one inverse wait in each of the $m$ reverse gaps, and the common multiple $\ell\,3^Kq$. |
 | $L_{a,b},V_{a,b}$ in §H | New energy from $a$ to $b$ with $a\mid b$, and the sum of those increments for individual packets weighted by squared shares. Internal positions of a translated packet stay fixed. |
+| $K_*(n),\Phi_i$ in (60a) | Simultaneous factor for $n$ active pairs of resolutions and sum of hyperbolic cosine scores after choosing the first $i$ packet lifts. |
 
 ### Arithmetic volumes in [Chapter 16](../Chapters/CH16.md)
 

@@ -1,6 +1,6 @@
-"""Make one standalone Book VI, Chapter 16 reading copy, using Pandoc only at build time.
+"""Make one standalone Book VI, Chapters 16–17 reading copy, using Pandoc only at build time.
 
-python3 -B Tools/book6_reader.py /tmp/Primorial_Theory_Book_VI_Chapter_16.html
+python3 -B Tools/book6_reader.py /tmp/Primorial_Theory_Book_VI_Chapters_16_17.html
 """
 import argparse
 from html import escape
@@ -12,7 +12,8 @@ from corpus import ROOT, require, sha
 from physical_mirror_reader import convert_math
 from register_notation import html_text
 
-CH = {'CH16':'The geometry of arithmetic volumes'}
+CH = {'CH16':'The geometry of arithmetic volumes',
+      'CH17':'The multiscale boundary tensor'}
 
 
 def addresses():
@@ -40,11 +41,11 @@ def front():
     @media(max-width:620px){h1{font-size:clamp(1.9rem,10vw,2.5rem)}.device{display:block;margin:1.3rem auto 0}.device svg{max-width:195px}}
     </style></head>
 <body id="top"><a href="#CH16" class="skip">Skip to Chapter 16</a><div class="wrap">
-<header><div class="top"><a href="#contents">Primorial Theory</a><span>Book VI &nbsp; / &nbsp; Chapter 16</span></div>
+<header><div class="top"><a href="#contents">Primorial Theory</a><span>Book VI &nbsp; / &nbsp; Chapters 16–17</span></div>
 <div class="mast"><div><div class="label">Book VI &nbsp; · &nbsp; Reading copy &nbsp; · &nbsp; 16 December 2026</div>
-<h1>The geometry of arithmetic volumes</h1>
-<p>Choose one of the nine squares with equal probability. Now choose one of the seven different numbers with equal probability. Which residues become more likely when you change the experiment?</p>
-<div class="jump"><a href="#CH16">Start reading ↓</a><a href="#CH16.THM003">Exact balance</a><a href="#CH16.THM004">Gaps</a><a href="#CH16-eq-36a">Conditional error</a><a href="#fig-CH16-09a">The ninth unit</a><a href="#CH16.COR006">Divisor sets</a><a href="#CH16.COR007">ACV exchanges</a><a href="#CH16-eq-64a">Surviving phases</a></div>
+<h1>Arithmetic volumes and their boundaries</h1>
+<p>Choose one of the nine squares with equal probability. Now choose one of the seven different numbers with equal probability. How do the frequencies change modulo five? Which differences disappear when we group the same votes on a smaller clock?</p>
+<div class="jump"><a href="#CH16">16 · Arithmetic volumes ↓</a><a href="#CH17">17 · Boundary tensor ↓</a><a href="#CH16-eq-36a">Conditional error</a><a href="#fig-CH17-06a">Counting corners</a><a href="#fig-CH17-14a">Six balanced layers</a><a href="#CH17.THM008">Compounded energy</a></div>
 </div><div class="device">"""+addresses()+"""9 addresses &nbsp; · &nbsp; 7 integers &nbsp; · &nbsp; 5 residues</div></div></header>
 <div class="shelf"><nav id="contents" aria-label="Contents"><div class="eyebrow">Book VI &nbsp; / &nbsp; Contents</div>"""
 
@@ -56,6 +57,8 @@ An address specifies a choice of all digits. A fibre collects the addresses of o
 
 For two probability laws on a finite set, total variation is $\tfrac12\sum_x|\mu(x)-\nu(x)|$. It equals the largest excess on an event, obtained by collecting the cells where $\mu(x)>\nu(x)$. The Haar law on a finite group gives every element the same mass.
 
+At resolution $Q$, let $\mu_Q$ be the law obtained by grouping the votes modulo $Q$. Write $D_Q=Q\mu_Q-1$ for the signed density difference. Average its absolute value and divide by two to get the discrepancy $E_Q$. Average its square to get the energy $C_Q$. Both averages give each residue one vote.
+
 Read ACV words in chronological order on odd integers. A vertical move $V(x)=4x+1$ is always legal. The horizontal moves $A(x)=(2x-1)/3$ and $C(x)=(4x-1)/3$ require residues two and one modulo three respectively. The half-coordinate is $u=(x+1)/2$."""
     maths,_=convert_math(text)
     return ''.join('<p>'+re.sub(r'\$[^$]+\$',lambda m:maths[m[0]],p)+'</p>' for p in text.split('\n\n'))
@@ -64,6 +67,7 @@ Read ACV words in chronological order on odd integers. A vertical move $V(x)=4x+
 def appendix(db, back, files, texts, refs, cites):
     aliases={}
     texts['CH16']=texts['CH16'].replace('<a id="volume-theorem"></a>','')
+    texts['CH17']=texts['CH17'].replace('<a id="compounded-energy"></a>','')
     # The opening also cites earlier results as examples.
     for ch,src in texts.items():
         key=ch
@@ -107,9 +111,9 @@ def appendix(db, back, files, texts, refs, cites):
 
 
 def render():
-    page=render_book('Book VI',CH,(32,17,35),front(),appendix)
+    page=render_book('Book VI',CH,(64,35,71),front(),appendix)
     require(not re.search(r'<object|<script| (?:href|src)="(?!#)',page),'External dependency')
-    require(page.count('class="eqmark"')==82,'Equation inventory')
+    require(page.count('class="eqmark"')==175,'Equation inventory')
     return page
 
 

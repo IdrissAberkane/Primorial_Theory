@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 055 · 16 December 2026 · [Chapter 17 proof review](PROOF_AUDIT.md#session-055--16-december-2026--book-vi-proof-pass-for-chapter-17) · [Verification](Sessions/055.md) · Prompt 26 of 40 complete**
+
+The [Book VI reading copy](Tools/book6_reader.py) now contains the 64 results of Chapters 16–17, 35 chapter figures and 71 Lean excerpts. The [three comparisons](Foundations/Review/Book_VI_17.tsv) cover physical cancellation at a cut, balanced submass and the binary cube. Equation (56a) gives six consecutive balanced layers at depth three. Equation (60a) gives a deterministic logarithmic bound for the compounded boundary energy.
+
+**Next means prompt 27 of the [grand roadmap](GRAND_ROADMAP.md), Book VI, [Chapter 18](Chapters/CH18.md) and [Chapter 19](Chapters/CH19.md).** Use session 056. Review all 64 results against the discussion and six assignments in the [queue](Ledger/proof-queue.tsv). Verify CCT integration and the cooperation of symmetries. Check intersections and conditional information before adding costs. Extend the offline HTML reading copy to the whole of Book VI. Defer the full nine-book assembly until requested.
+
 **Session 054 · 16 December 2026 · [Chapter 16 proof review](PROOF_AUDIT.md#session-054--16-december-2026--book-vi-proof-pass-for-chapter-16) · [Verification](Sessions/054.md) · Prompt 25 of 40 complete**
 
 The [Book VI reading copy](Tools/book6_reader.py) opens with the 32 results of [Chapter 16](Chapters/CH16.md), 17 chapter figures and 35 Lean excerpts. The [ISO.R39 comparison](Foundations/Review/Book_VI_16.tsv) covers Haar pushforward, positive cosets and both discrepancy signs. Equation (36a) computes the complete conditional error interval with allowed addresses and real weights. Equation (56a) saves 40 bits in the specified ACV family. Equation (64a) gives the surviving phase fraction after local cuts.

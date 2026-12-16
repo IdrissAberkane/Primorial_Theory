@@ -285,9 +285,9 @@ prompt	kind	id	destination	action	cited_here	check
 25	pass	VI · Chapter 16		verify		Check each volume, its counting law, image measure, conditioning and support. Validate degenerate dimensions.
 25	numbered	ISO.R39	CH16.THM005 CH23.LEM004 CH23.THM004	partial		Use translation invariance for the pushforward and split by the sign of μ(S)−α, taking complements within S for negative discrepancy
 26	pass	VI · Chapter 17		verify		Recount boundary terms and corners at several scales. Check which estimates are uniform as resolution grows.
-26	assignment	CH17 ISO.R12	CH06.THM003	relocated	NONE	The independent alphabet proof supplies mixed cancellation. Check that signed averaging survives the boundary restriction used in Chapter 17.
-26	assignment	CH17 DIA.L30	CH15.COR001	scope	NONE	A bound on deleted packet mass is an event inequality. The energy of a boundary tensor alone does not give the colour cap.
-26	assignment	CH17 DIA.L41	CH06.THM004	relocated	NONE	Compare the common submass against the exact cube profile before charging the uncovered part to the boundary.
+26	assignment	CH17 ISO.R12	CH06.THM003	relocated	CH17.LEM004	The independent alphabet proof supplies mixed cancellation. Check that signed averaging survives the boundary restriction used in Chapter 17.
+26	assignment	CH17 DIA.L30	CH15.COR001	scope	CH17.LEM003	A bound on deleted packet mass is an event inequality. The energy of a boundary tensor alone does not give the colour cap.
+26	assignment	CH17 DIA.L41	CH06.THM004	relocated	CH17.LEM004	Compare the common submass against the exact cube profile before charging the uncovered part to the boundary.
 27	pass	VI · Chapters 18–19		verify		Verify CCT integration and the cooperation of symmetries. Check intersections and conditional information before adding costs.
 27	discussion	ARC.S08.00	CH12.THM006 CH14.THM002 CH18.PROP008	partial		For a proposed family compute the minimum required row constant. Only unbounded growth contradicts a uniform estimate with unspecified constant.
 27	assignment	CH18 GEN.P04	CH16.LEM002	relocated	NONE	Remove frozen coordinates and determine the effective image of the projection before integrating the discrepancy.

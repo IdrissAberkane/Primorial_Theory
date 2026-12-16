@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Book VI, Chapters 16–17](Sessions/055.md) includes the reviewed [multiscale boundary tensor](Chapters/CH17.md). [The offline HTML reader](Tools/book6_reader.py) now covers 64 results. It shows which cancellations survive a cut, how six Pascal–Muhammad layers balance, and how to select one packet placement across resolutions.
+
 [Book VI, Chapter 16](Sessions/054.md) reviews the counting law and support of each arithmetic volume. With a fixed row mass and an allowed set of addresses, equation (36a) in [the chapter](Chapters/CH16.md) gives the sharp interval of conditional errors for freely chosen weights. [The offline HTML reader](Tools/book6_reader.py) includes the proofs, figures and checks.
 
 [Book V, Chapters 13–15](Sessions/053.md) has all 97 reviews in one [offline HTML reading copy](Tools/book5_reader.py). [Chapter 15](Chapters/CH15.md) combines the physical weights of two mirror rails with the nesting of the missing seeds. For each reduced cumulative X budget from 395 onward, all three shares are within 0.39 percentage points of the full odd law at exponent $9/8$. The [audit](PROOF_AUDIT.md#session-053--15-december-2026--book-v-proof-pass-for-chapter-15) gives the scope and corrections.

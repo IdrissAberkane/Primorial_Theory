@@ -8,6 +8,10 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Book VI · Chapter 17 and combined reading copy
+
+[Session 055](Sessions/055.md) completes prompt 26. The [32 reviews](PROOF_AUDIT.md#session-055--16-december-2026--book-vi-proof-pass-for-chapter-17) and [three source comparisons](Foundations/Review/Book_VI_17.tsv) check signed corners, resolution dependence, legality and simultaneous placement. The [reader](Tools/book6_reader.py) covers Chapters 16 and 17. Prompt 27 continues with CCT integration and the cooperation of symmetries.
+
 ## Book VI · Chapter 16
 
 [Session 054](Sessions/054.md) completes prompt 25. The [32 reviews](PROOF_AUDIT.md#session-054--16-december-2026--book-vi-proof-pass-for-chapter-16) and [ISO.R39 comparison](Foundations/Review/Book_VI_16.tsv) cover counting laws, Haar transport, conditioning and degenerate cases. The [reader](Tools/book6_reader.py) builds the opening chapter of Book VI. Prompt 26 continues with the multiscale boundary tensor.

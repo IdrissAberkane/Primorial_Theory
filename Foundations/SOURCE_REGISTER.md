@@ -20,6 +20,8 @@ The counts below preserve the provisional comparisons of session 045. [Session 0
 
 [Session 054](../Sessions/054.md) records the [ISO.R39 finding](Review/Book_VI_16.tsv) for Chapter 16. The [audit](../PROOF_AUDIT.md#session-054--16-december-2026--book-vi-proof-pass-for-chapter-16) gives the sign split, equality cases and the scope of CH23.LEM004 and CH23.THM004. The initial register remains the baseline.
 
+[Session 055](../Sessions/055.md) records [three Chapter 17 findings](Review/Book_VI_17.tsv). ISO.R12 is qualified by the complete directions of each signed prefix. DIA.L30 is checked by events. DIA.L41 is translated into a sharp weight-ratio comparison. The [audit](../PROOF_AUDIT.md#session-055--16-december-2026--book-vi-proof-pass-for-chapter-17) records both the earlier proofs and their use in this chapter.
+
 ## What the entries mean
 
 Each source argument has a location and a specific test. For a chapter pass, start with the rows for its prompt in the proof checks. Read the corresponding source range and the chapter proof together. Apply the test under the stated domain. Record the result in the proof audit, including any correction, its downstream uses and any work still required before the book can be signed off. A reference records where a source was used. The destination column identifies where to examine the argument, even when no citation exists there.

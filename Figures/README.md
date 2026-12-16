@@ -405,6 +405,7 @@ The [shared layout](../Tools/ch17_plate.py) checks numerical coordinates. Each g
 | [17.4](Original/CH17-04.svg) | [Part B](../Tools/ch17_transport.py) | The first new surplus on the nine-cell clock |
 | [17.5](Original/CH17-05.svg) | [Part C](../Tools/ch17_gram.py) | What a common cell costs |
 | [17.6](Original/CH17-06.svg) | [Part C](../Tools/ch17_gram.py) | A start cancels an exit at the same tick |
+| [17.6a](Original/CH17-06a.svg) | [Clipped boxes](../Tools/ch17_corner_figure.py) | Three cuts of a ternary square leave charge magnitudes zero, one and three. |
 | [17.7](Original/CH17-07.svg) | [Part D](../Tools/ch17_cube.py) | Four copies of the same two-point rail |
 | [17.8](Original/CH17-08.svg) | [Part D](../Tools/ch17_cube.py) | A packet that resists every pair of switches |
 | [17.9](Original/CH17-09.svg) | [Part E](../Tools/ch17_mirror.py) | One mirror, three resolutions |
@@ -413,6 +414,7 @@ The [shared layout](../Tools/ch17_plate.py) checks numerical coordinates. Each g
 | [17.12](Original/CH17-12.svg) | [Part F](../Tools/ch17_spiral.py) | One stride serves two levels |
 | [17.13](Original/CH17-13.svg) | [Part G](../Tools/ch17_pascal.py) | Three launches cancel one trit |
 | [17.14](Original/CH17-14.svg) | [Part G](../Tools/ch17_pascal.py) | Four exact layers share a uniform histogram |
+| [17.14a](Original/CH17-14a.svg) | [Six layers](../Tools/ch17_six_layers.py) | After the compulsory V, all eight depth-three patterns balance at free budgets 76 through 81. |
 | [17.15](Original/CH17-15.svg) | [Part H](../Tools/ch17_placement.py) | Two nested choices, one conflict |
 | [17.16](Original/CH17-16.svg) | [Part H](../Tools/ch17_placement.py) | Sixteen rails can fill both halves evenly |
 
