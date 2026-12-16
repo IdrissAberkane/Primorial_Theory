@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Session 068 · 16 December 2026 · [Primorial Theory v0.1](https://github.com/IdrissAberkane/Primorial_Theory/releases/tag/v0.1)**
+
+[Download the complete HTML](https://github.com/IdrissAberkane/Primorial_Theory/releases/download/v0.1/Primorial_Theory.html) or consult the [verification record](Sessions/068.md). The author requested publication of the dated manuscript. The release preserves the existing statements, proof qualifications and open questions. Future revisions receive their own version tags.
+
 **Session 067.2 · 16 December 2026 · [Dated manuscript](Sessions/067.2.md)**
 
 The dated candidate is the input to prompt 39, session 068. Check against the [new digest](Sessions/067.2.md). The [reader tests](GRAND_ROADMAP.md#09--prompts-3540--one-offline-html) precede the formal v0.1 release.

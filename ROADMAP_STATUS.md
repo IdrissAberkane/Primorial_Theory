@@ -2,6 +2,8 @@
 
 **16 December 2026 · [Planned continuation](ROADMAP.md#planned-continuation) · [Closing inventory of Book VIII](Chapters/CH24.md#inventory)**
 
+**[Edition v0.1](https://github.com/IdrissAberkane/Primorial_Theory/releases/tag/v0.1) · [Session 068](Sessions/068.md).** The reader checks and publication are recorded together. The complete HTML matches the dated manuscript byte for byte.
+
 **Prompt 38 complete · [Single-file edition](Sessions/067.md).** All nine books have been assembled and checked against the text, source and evidence registers. Prompt 39 tests the reader and prompt 40 covers the verified release.
 
 **Foreword revision after prompt 37 · [Session 066.1](Sessions/066.1.md).** The revised reading copy connects the foreword to 19 results. The glossary has 88 entries. The two new formal checks bring the chapter count to 1,229 excerpts. Step 38 retains its place.

@@ -1,6 +1,12 @@
 # Primorial Theory · Edition history
 
-## v.0.1 · In preparation
+## [v.0.1 · 16 December 2026](https://github.com/IdrissAberkane/Primorial_Theory/releases/tag/v0.1)
+
+**[Primorial_Theory.html](https://github.com/IdrissAberkane/Primorial_Theory/releases/download/v0.1/Primorial_Theory.html)** · 40,679,824 bytes · Git tag `v0.1`
+
+SHA-256 `13579f653579382f0c578a5cad6a8ac284a35f3f520ffc955f5c10e659af0544`
+
+The [release checks](Sessions/068.md) cover the nine books, all 27 chapters, the offline reader and the scope of the print tests. The text matches the dated manuscript.
 
 **16 December 2026 · [Dated manuscript](Sessions/067.2.md).** The HTML title page, metadata and repository overview now give the edition date. The date comes from the manuscript and stays fixed when the same edition is rebuilt.
 
@@ -20,4 +26,4 @@
 
 - Add an entry for each reader-visible change. Give the date, stable location, the reason for the change and any affected conclusions. Link the session that verifies it.
 - Preserve the earlier proof and identifier in history. Trace dependents when changing a hypothesis or conclusion. Keep new research, corrected results and changes to presentation distinguishable in the record.
-- A session tag identifies a working checkpoint. Reserve the annotated Git tag v0.1 for the source commit of the verified, complete edition. Record the reader filename, SHA-256 digest and verification scope with that release. Later editions receive fresh tags, keeping earlier releases reproducible.
+- A session tag identifies a working checkpoint. The annotated Git tag v0.1 identifies the source commit of the first edition. Record the reader filename, SHA-256 digest and verification scope with that release. Later editions receive fresh tags, keeping earlier releases reproducible.

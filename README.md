@@ -4,6 +4,10 @@
 
 By **Idriss J. Aberkane, Ph.D** · 16 December 2026
 
+**[Download the complete book (HTML, 40.7 MB)](https://github.com/IdrissAberkane/Primorial_Theory/releases/download/v0.1/Primorial_Theory.html)** · [Release v0.1](https://github.com/IdrissAberkane/Primorial_Theory/releases/tag/v0.1)
+
+Save `Primorial_Theory.html` and open it in a current browser. All nine books, including the mathematical figures and searchable index, work offline.
+
 [Read the foreword](Foundations/FOREWORD.md) · [Try the opening problem](Foundations/FRONT_MATTER.md) · [Start Chapter 1](Chapters/CH01.md#manuscript) · [Build the offline book](#delivery)
 
 [Current state](STATE.md) · [Roadmap status](ROADMAP_STATUS.md) · [Master roadmap](ROADMAP.md) · [Recovery report](RECOVERY.md) · [Theorem ledger](THEOREM_LEDGER.md) · [Proof audit](PROOF_AUDIT.md)
@@ -16,7 +20,7 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
-[The complete HTML candidate](Sessions/067.md) brings together the foreword, introduction and 27 chapters, including all 969 numbered entries. The [builder](Tools/edition_reader.py) places a searchable, self-contained book outside this repository. Open a result to follow links to its proof, examples, diagrams, cited results and partial Lean checks.
+[The first edition](Sessions/068.md) brings together the foreword, introduction and 27 chapters, including all 969 numbered entries. The [builder](Tools/edition_reader.py) places a searchable, self-contained book outside this repository. Open a result to follow links to its proof, examples, diagrams, cited results and partial Lean checks.
 
 [Peano rigidity and the two parking problems](Sessions/066.1.md) connects the revised foreword to the proofs in Chapters 2 and 23. The [offline reader](Tools/proof_reader.py) accepts the flag `--foreword-first` to open with Euclid’s argument. Choose any of the three starts in the table to follow six consecutive marks around the wheel of thirty.
 
@@ -24,7 +28,7 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Six readings in arithmetic](Sessions/065.md) joins the foreword and selections from Chapters 1, 8, 11, 19, 23 and 27 in one offline HTML file. The [typesetting pass](Tools/edition_math.py) checks the source of every mathematical expression. The [reader](Tools/math_reader.py) brings the worked examples and diagrams together.
 
-[Before Euclid added one](Foundations/FOREWORD.md) opens the planned v.0.1 edition. [Session 064.2](Sessions/064.2.md) gives the build and tests for the standalone foreword, its tensor and matrix, and the block of 30,030 integers. The [edition history](CHANGELOG.md) records changes across releases.
+[Before Euclid added one](Foundations/FOREWORD.md) opens the v.0.1 edition. [Session 064.2](Sessions/064.2.md) gives the build and tests for the standalone foreword, its tensor and matrix, and the block of 30,030 integers. The [edition history](CHANGELOG.md) records changes across releases.
 
 [Session 064](Sessions/064.md) adds a standalone [navigation atlas](Tools/navigation_reader.py) with a worked route through Books VII–IX, introductions, result summaries, definitions, dependencies, equations, figures and formal checks. The [anchor register](Ledger/navigation.tsv) and [round trips](Ledger/navigation-links.tsv) are generated from the edition. The full chapter proofs remain in their editable files.
 
@@ -225,7 +229,7 @@ The check compares each derived file against a fresh reconstruction in memory. I
 
 The [grand roadmap](GRAND_ROADMAP.md) records the source coverage audit, proposed ninth book, numbered work sequence and release checks. The [session record](Sessions/029.md) gives the reproducible inventory and verification scope.
 
-The [assembly specification](Foundations/ASSEMBLY.md) calls for **one self-contained offline HTML file**. Build a verified candidate with Python and Pandoc from the manuscript root. Node is used for the two optional event tests. The reader needs only a browser with native MathML.
+The [assembly specification](Foundations/ASSEMBLY.md) calls for **one self-contained offline HTML file**. Rebuild the book with Python and Pandoc from the manuscript root. Node is used for the two optional event tests. The reader needs only a browser with native MathML.
 
 ~~~sh
 python3 -B Tools/edition_reader.py /tmp/Primorial_Theory.html
