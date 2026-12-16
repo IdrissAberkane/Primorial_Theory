@@ -2,7 +2,9 @@
 
 **Coprime arithmetics, hereditary symmetries and the quantitative Haarness of arithmetic volumes**
 
-By **Idriss J. Aberkane, Ph.D**
+By **Idriss J. Aberkane, Ph.D** · 16 December 2026
+
+[Read the foreword](Foundations/FOREWORD.md) · [Try the opening problem](Foundations/FRONT_MATTER.md) · [Start Chapter 1](Chapters/CH01.md#manuscript) · [Build the offline book](#delivery)
 
 [Current state](STATE.md) · [Roadmap status](ROADMAP_STATUS.md) · [Master roadmap](ROADMAP.md) · [Recovery report](RECOVERY.md) · [Theorem ledger](THEOREM_LEDGER.md) · [Proof audit](PROOF_AUDIT.md)
 

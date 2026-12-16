@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Session 067.2 · 16 December 2026 · [Dated manuscript](Sessions/067.2.md)**
+
+The dated candidate is the input to prompt 39, session 068. Check against the [new digest](Sessions/067.2.md). The [reader tests](GRAND_ROADMAP.md#09--prompts-3540--one-offline-html) precede the formal v0.1 release.
+
 **Session 067.1 · 16 December 2026 · [Author credit](Sessions/067.1.md)**
 
 The corrected HTML candidate credits Idriss J. Aberkane, Ph.D on its title page and in the document metadata. Use the [updated digest](Sessions/067.1.md) for prompt 39, session 068. The [reader tests](GRAND_ROADMAP.md#09--prompts-3540--one-offline-html) are next.

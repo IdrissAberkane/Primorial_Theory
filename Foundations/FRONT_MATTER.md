@@ -4,6 +4,8 @@
 
 **Idriss J. Aberkane, Ph.D**
 
+16 December 2026
+
 ## Abstract
 
 An integer leaves a residue at every prime. How much of this address can we read before a short interval becomes distinguishable from a complete period? Over a primorial period the Chinese remainder theorem gives every possible address once. A shorter interval can still give each prime almost equal counts while missing most of the joint addresses. This book studies how the answer changes as we vary the population, the observation and the scale.

@@ -5,6 +5,7 @@ The source comments delimit reading text. Navigation, image data and Lean eviden
 have separate audits. Figure captions and the non-Lean algorithm are reading text.
 """
 from collections import Counter, defaultdict
+from datetime import date
 import csv
 from html import unescape
 from html.parser import HTMLParser
@@ -266,6 +267,11 @@ def apparatus(book, chapters):
             re.findall(r'<meta name="author" content="([^"]*)">',front.split('</head>',1)[0])==[author]
             and re.findall(r'<p class="ed-author">([^<]+)</p>',cover)==[author],
             'Author credit must match the title page and HTML metadata')
+    stamp=source.split('\n\n',4)[3]
+    dates=re.findall(r'<meta name="date" content="([^"]+)">',front.split('</head>',1)[0])
+    require(len(dates)==1 and date.fromisoformat(dates[0]).strftime('%d %B %Y').lstrip('0')==stamp
+            and re.findall(r'<time class="ed-date" datetime="([^"]+)">([^<]+)</time>',cover)==[(dates[0],stamp)],
+            'Edition date must match source, title page and HTML metadata')
     baseline=prepare('Front',source)
     parts=re.split(r'^## (.+)$',source,flags=re.M)
     for k,title,part in zip(('abstract','wheel','guide'),parts[1::2],parts[2::2]):

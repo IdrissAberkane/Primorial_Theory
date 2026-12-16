@@ -2,6 +2,8 @@
 
 ## v.0.1 · In preparation
 
+**16 December 2026 · [Dated manuscript](Sessions/067.2.md).** The HTML title page, metadata and repository overview now give the edition date. The date comes from the manuscript and stays fixed when the same edition is rebuilt.
+
 **16 December 2026 · [Author credit](Sessions/067.1.md).** Added Idriss J. Aberkane, Ph.D beneath the subtitle and in the HTML author metadata. The companion and repository overview carry the same credit.
 
 **16 December 2026 · [Complete HTML candidate](Sessions/067.md).** The nine books now share one contents page and one searchable index. The foreword leads directly into the manuscript. Each numbered result links to its sources and related arguments. Equations retain their chapter numbers, including in cross-chapter citations. The full Lean files follow the reference sections. The reader preserves the existing statements, proof scopes and open questions.

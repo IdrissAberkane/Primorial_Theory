@@ -4,6 +4,7 @@ Only the part after the Manuscript marker contributes to each chapter digest.
 The manifest is data for the publisher. There is no full-book rendering here.
 """
 from collections import Counter, defaultdict
+from datetime import datetime
 import csv
 import io
 import json
@@ -14,6 +15,15 @@ from publication_audit import MARKERS
 
 ED = ROOT/'Foundations/Edition'
 ID = re.compile(r'\bCH\d\d\.[A-Z]+\d{3}\b')
+
+
+def title_fields(front):
+    """Keep the saved edition date stable when rebuilding the book later."""
+    title,subtitle,byline,stamp,opening=front.split('\n\n',4)
+    author=byline.strip('*')
+    require(author and opening.startswith('## Abstract\n'),'Missing author, date or abstract')
+    iso=datetime.strptime(stamp,'%d %B %Y').date().isoformat()
+    return title[2:],subtitle.strip('*'),author,stamp,iso,opening
 
 
 def read(name):
