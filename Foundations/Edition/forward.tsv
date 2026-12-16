@@ -1,0 +1,6 @@
+user	uses	equation	resolution
+CH06.PROP003	CH06.THM003	17	Retired in the revised proof. Read the mixed-drop argument after (14) in CH06.PROP003. The Laplace integral in the proof of (17) gives a later comparison only. Return to (14) without assuming (17).
+CH08.THM015	CH09.THM011	49	Read (49) for a fresh start $u>1$, exactly eight horizontal steps and a free C count. Return to CH08.THM015 with ten as the least common exact $V$ budget for all phases modulo $27$.
+CH08.THM016	CH09.PROP002	20	Read (20) for the cut at the marked $V$ and its unique splitting rule. Return to CH08.THM016 and apply the cut after the compulsory root $V$.
+CH08.THM016	CH09.THM008	38	Read (38) for the potential on $3^{14}$ residues and the nineteen choices $X^j V$, $0\le j\le18$. Return to CH08.THM016 with the factor $29/10$ per block.
+CH08.THM016	CH09.THM012	54	Read (54) for the exact row label $t$, including empty horizontal runs. Return to CH08.THM016 and keep the finite sample separate from the entire row.

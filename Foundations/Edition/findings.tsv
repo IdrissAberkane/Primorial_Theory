@@ -1,0 +1,13 @@
+user	uses	equation	action	reason
+CH15.THM005	CH09.LEM007	39	retain	The conditional rail calculation divides the count in (33) by both simplex bounds for N. The denominator is already named in the proof and declared directly.
+CH21.PROP006	CH21.LEM001	1	add	At (46a), after determining the period K, the two-count identity gives both total variation distances. This uses the count over a cycle regardless of the order of its cells.
+CH25.LEM006	CH25.PROP002	19	add	After (39) only finitely many local factors differ from 1−2/q. The product asymptotic comes from (19).
+CH26.THM008	CH26.THM007	64	add	The second part of (80) uses the exact half-window formula for superabundant records.
+CH26.LEM010	CH26.THM009	86	add	The identification of the inclusion-exclusion density in (97) uses the delay equation and the bounds on rho.
+CH26.COR011	CH26.COR010	179	add	The final asymptotic and the sign of its first correction use the expansion in (179).
+CH23.COR013	CH05.PROP001	5	qualify chapter	The note about (101) refers to the prime-count estimates, already used in CH23.THM015. Local (5) instead tests constancy on fibres.
+CH23.THM023	CH05.PROP001	5	qualify chapter	The exceptional-code count uses the prime-count estimates already declared directly.
+CH26.LEM009	CH21.PROP007	54	classical input	The estimate is the classical prime number theorem with a logarithmic error at modulus one. Its formulation in Chapter 21 is the input there as well.
+CH26.PROP011	CH26.LEM009	94	retain	This application takes (94) directly from CH26.LEM009. The parenthetical reference to Chapter 21 (54) gives its classical origin.
+CH26.THM015	CH26.PROP011	174	comparison	The proof derives the new version with D_0 from the strict inequality (169). The ordinary prime number theorem suffices. The stronger error in CH26.PROP011 is not needed.
+CH27.COR013	CH27.CONJ001	133b	interpretation	The proof is the finite product identity (172a). Only the notation for uncertainty width is borrowed from the open problem.

@@ -15,6 +15,9 @@ from corpus import ROOT, META, NS, SOURCES, archive, load, import_assets, source
 from registry import plans, backlog, build_ledger, read_table
 from plate import render
 import source_register
+import source_resolution
+import edition_evidence
+import edition_register
 
 def derived():
     out={}
@@ -27,7 +30,10 @@ def derived():
     discussions=backlog(turns,out)
     edges,claims=build_ledger(items,edition,discussions,assets,out)
     source_register.derive(src,items,discussions,plan,assets,out)
+    source_resolution.derive(out)
     out['Figures/Original/CRT-progression.svg']=render()
+    edition_evidence.derive(out)
+    edition_register.derive(out)
     # Independent byte checks including the canonical VX copy, SVGs and code fragments.
     raw={k:v.encode() for k,v in src.items()}
     for key,text in out.items():
@@ -83,7 +89,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',13),('CH02',19),('CH03',19),('CH04',28),('CH05',17),('CH06',20),('CH07',28),('CH08',36),('CH09',49),('CH10',31),('CH11',37),('CH12',35),('CH13',33),('CH14',33),('CH15',36),('CH16',35),('CH17',36),('CH18',34),('CH19',35),('CH20',34),('CH21',36),('CH22',37),('CH23',107),('CH24',39),('CH25',138),('CH26',155),('CH27',105)):
+    for ch,minimum in (('CH01',13),('CH02',19),('CH03',19),('CH04',28),('CH05',17),('CH06',20),('CH07',28),('CH08',36),('CH09',49),('CH10',31),('CH11',37),('CH12',35),('CH13',33),('CH14',33),('CH15',36),('CH16',35),('CH17',36),('CH18',34),('CH19',35),('CH20',34),('CH21',36),('CH22',37),('CH23',107),('CH24',39),('CH25',139),('CH26',155),('CH27',105)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -423,6 +429,7 @@ def main():
                        'Certificates/ch24_review_cd.py',
                        'Certificates/ch24_review_ef.py',
                        'Certificates/ch24_review_gh.py',
+                       'Certificates/wheel30.py','Tools/wheel30.py',
                        'Certificates/ch25_window.py','Tools/ch25_window.py',
                        'Certificates/ch25_pairs.py','Tools/ch25_pairs.py',
                        'Certificates/ch25_landau.py','Tools/ch25_landau.py',

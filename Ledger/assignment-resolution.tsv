@@ -1,0 +1,623 @@
+chapter	id	initial_action	current	cited_here	source_disposition	assignment_prompt	assignment_review	assignment_disposition	assignment_destination	finding	source_review
+CH01	GEN.P01	cited	direct	CH01.PROP001	checked						Foundations/Review/Book_I.tsv
+CH01	GEN.P02	cited	direct	CH01.PROP001	translated						Foundations/Review/Book_I.tsv
+CH01	GEN.P03	cited	direct	CH01.LEM001	translated						Foundations/Review/Book_I.tsv
+CH01	GEN.P04	cited	direct	CH01.PROP002 CH01.COR001	translated						Foundations/Review/Book_I.tsv
+CH01	GEN.P05	slice	direct	CH01.PROP001	translated	17	Foundations/Review/Book_I.tsv	checked	CH01.PROP001 CH16.THM005	In $a+di\equiv b\bmod m$, put $g=\gcd(d,m)$. There is no slice unless $g\mid b-a$. Otherwise one residue of $i\bmod(m/g)$ survives before clipping, with numerical step $dm/g$. Test nonemptiness after clipping too. The conditional TV proof keeps the reference mass in the denominator.	Foundations/Review/Book_VIII_23_A_H.tsv
+CH01	GEN.P06	cited	direct	CH01.LEM001 CH01.LEM003	translated						Foundations/Review/Book_I.tsv
+CH01	GEN.P11	cited	direct	CH01.THM004	qualified						Foundations/Review/Book_I.tsv
+CH01	ISO.R01	cited	direct	CH01.LEM005	checked						Foundations/Review/Book_I.tsv
+CH01	ISO.R15	cited	direct	CH01.THM004	checked						Foundations/Review/Book_I.tsv
+CH01	ISO.R32	cited	direct	CH01.THM004	checked						Foundations/Review/Book_I.tsv
+CH01	ISO.R37	cited	direct	CH01.LEM001	checked						Foundations/Review/Book_I.tsv
+CH01	ISO.R38	cited	direct	CH01.PROP001	checked						Foundations/Review/Book_I.tsv
+CH01	ISO.R39	slice	direct	CH01.PROP001	checked	17	Foundations/Review/Book_I.tsv	qualified	CH01.PROP001 CH16.LEM005	If $\nu(S)=\alpha>\varepsilon$, then $\mu(S)\ge\alpha-\varepsilon>0$. For $A\subseteq S$, split by the sign of $\alpha-\mu(S)$ and use the complement inside $S$ to bound each signed error by $\varepsilon/\alpha$. A null fibre has no such normalization. Pass 25 treats the compact setting.	Foundations/Review/Book_VI_16.tsv
+CH01	ISO.R43	scope	direct	CH01.PROP001	qualified	17	Foundations/Review/Book_I.tsv	qualified	CH01.PROP001 CH21.COR008	At fixed $k$, any product of at most $k$ distinct observed primes is at most $p^k$. For unit steps the bound $p^k/(4L)$ is uniform in the product. The twenty observations at $p=5$ already have full-product TV $1/3$. Pass 28 checks growing windows.	Foundations/Review/Book_I.tsv
+CH01	DIA.L02	cited	direct	CH01.THM004 CH01.PROP003	translated						Foundations/Review/Book_I.tsv
+CH01	DIA.L06	cited	direct	CH01.LEM005	checked						Foundations/Review/Book_I.tsv
+CH01	PFM.L16	cited	direct	CH01.THM004	checked						Foundations/Review/Book_III_7_8.tsv
+CH01	PFM.L17	cited	direct	CH01.LEM003	checked						Foundations/Review/Book_V_13_14.tsv
+CH01	PFM.L23	cited	direct	CH01.THM004 CH01.PROP003	translated						Foundations/Review/Book_I.tsv
+CH01	VX.L08	cited	direct	CH01.THM004	checked						Foundations/Review/Book_III_7_8.tsv
+CH02	GEN.P02	cited	direct	CH02.LEM003 CH02.THM003 CH02.COR002	translated						Foundations/Review/Book_I.tsv
+CH02	GEN.P03	cited	direct	CH02.LEM001 CH02.LEM002 CH02.THM001	translated						Foundations/Review/Book_I.tsv
+CH02	GEN.P04	cited	direct	CH02.PROP001	translated						Foundations/Review/Book_I.tsv
+CH02	ISO.R08	cited	direct	CH02.PROP002 CH02.PROP003	checked						Foundations/Review/Book_II.tsv
+CH02	ISO.R30	cited	direct	CH02.THM001 CH02.PROP001 CH02.LEM004	translated						Foundations/Review/Book_I.tsv
+CH02	ISO.R37	cited	direct	CH02.LEM001 CH02.LEM004 CH02.THM005	checked						Foundations/Review/Book_I.tsv
+CH02	DIA.L06	cited	direct	CH02.PROP002 CH02.THM006	checked						Foundations/Review/Book_I.tsv
+CH02	DIA.L07	cited	direct	CH02.PROP002	translated						Foundations/Review/Book_I.tsv
+CH02	DIA.L08	cited	direct	CH02.PROP002	checked						Foundations/Review/Book_V_13_14.tsv
+CH02	DIA.L09	restored	direct	CH02.LEM005 CH02.THM006	checked	17	Foundations/Review/Book_I.tsv	checked	CH02.LEM005	The domains for $AS=SA$, $CG=GC$ and $A(Vx)=S(Cx)$ in function composition are respectively $x\equiv2,1,1\bmod3$. For $x=13$ the first cut gives $17,35$ of type AA. Only the third cut gives the terminal pair $7,15$.	Foundations/Review/Book_I.tsv
+CH02	DIA.L10	cited	direct	CH02.PROP002 CH02.THM006	checked						Foundations/Review/Book_I.tsv
+CH02	DIA.L11	cited	direct	CH02.PROP002	checked						Foundations/Review/Book_I.tsv
+CH02	DIA.L39	cited	direct	CH02.PROP002	translated						Foundations/Review/Book_I.tsv
+CH03	GEN.P03	cited	direct	CH03.THM001 CH03.PROP001	translated						Foundations/Review/Book_I.tsv
+CH03	GEN.P14	scope	cross-reference	NONE	checked	17	Foundations/Review/Book_I.tsv	translated	CH03.PROP001 CH07.THM004	For the other alphabet the parent of $y$ with label $j$ is $\lceil D_jy/B\rceil$. With $B=16$ the representatives $16,8,15$ at denominators $3,5,1$ have parents $3,3,1$. Strict descent at $y\ge2$ follows when $2D_j\le B$. ACV has a different parent rule. Pass 19 proves the general criterion.	Foundations/Review/Book_III_7_8.tsv
+CH03	GEN.P16	relocated	cross-reference	NONE	checked	17	Foundations/Review/Book_I.tsv	translated	CH03.THM002 CH07.COR001	Deleting the sole incoming loop at 1 forces the first V. A failed prefix has an open cylinder, and every valid prefix has two distinct infinite extensions after a finite wait for X. This separates the closed space of legal paths from the set of its finite integer endpoints. Pass 19 reviews the full correspondence.	Foundations/Review/Book_III_7_8.tsv
+CH03	GEN.P17	cited	direct	CH03.THM002 CH03.THM004	translated						Foundations/Review/Book_III_7_8.tsv
+CH03	GEN.P18	cited	direct	CH03.LEM001 CH03.COR001 CH03.LEM004 CH03.PROP004	translated						Foundations/Review/Book_III_7_8.tsv
+CH03	ISO.R13	cited	direct	CH03.THM002 CH03.PROP003 CH03.LEM003	qualified						Foundations/Review/Book_I.tsv
+CH03	ISO.R14	relocated	cross-reference	NONE	translated	17	Foundations/Review/Book_I.tsv	translated	CH03.THM002 CH07.COR001	An output $U$ is even, $1\bmod4$ or $3\bmod4$. Its inverse is $3U/2$, $(3U+1)/4$ or $(U+1)/4$ respectively. Evenness costs one binary digit, the odd split two. The loop deletion is a restriction on pointed paths. Pass 19 retains the product space.	Foundations/Review/Book_III_7_8.tsv
+CH03	ISO.R15	cited	direct	CH03.THM001 CH03.COR001	checked						Foundations/Review/Book_I.tsv
+CH03	ISO.R16	cited	direct	CH03.THM002	checked						Foundations/Review/Book_I.tsv
+CH03	ISO.R31	cited	direct	CH03.PROP001 CH03.THM005	translated						Foundations/Review/Book_I.tsv
+CH03	ISO.R35	scope	cross-reference	NONE	translated	17	Foundations/Review/Book_I.tsv	translated	CH03.PROP001 CH07.THM004	For a width-$B$ code the parent fixes $1$, takes $B$ to $D_0$ and, at the reserved label $B-1$, sends $B-1$ to $1$. For $2\le j<B$ strict descent at $j$ is equivalent to $(B-D_j)j\ge B$. This test applies to the new code only. Pass 19 covers general tables.	Foundations/Review/Book_III_7_8.tsv
+CH03	PFM.L05	cited	direct	CH03.COR001 CH03.PROP003 CH03.LEM004	checked						Foundations/Review/Book_III_9.tsv
+CH03	PFM.L06	cited	direct	CH03.PROP002 CH03.PROP003	checked						Foundations/Review/Book_I.tsv
+CH03	PFM.L07	cited	direct	CH03.PROP003	translated						Foundations/Review/Book_III_7_8.tsv
+CH03	PFM.L13	cited	direct	CH03.THM002 CH03.LEM003	checked						Foundations/Review/Book_III_9.tsv
+CH03	PFM.L14	cited	direct	CH03.PROP002	checked						Foundations/Review/Book_III_9.tsv
+CH03	PFM.L15	cited	direct	CH03.PROP002	checked						Foundations/Review/Book_III_9.tsv
+CH03	PFM.L20	cited	direct	CH03.THM003	checked						Foundations/Review/Book_III_7_8.tsv
+CH03	PFM.L21	inspect	direct	CH03.THM006	checked	17	Foundations/Review/Book_I.tsv	checked	CH03.THM006 CH08.PROP004	From $c_0=1$ the rule $c_{j+1}=64c_j+49$ increases the residue by one. The pairs are CB, AA, BC. The pair $113,227$ continues to $75,151$. In the reduced count omit the first lower launch. Chapter 8 uses the same identities with a positive-tick convention.	Foundations/Review/Book_III_7_8.tsv
+CH03	PFM.L22	cited	direct	CH03.LEM004	checked						Foundations/Review/Book_III_7_8.tsv
+CH03	PFM.L23	cited	direct	CH03.THM002 CH03.COR001	translated						Foundations/Review/Book_I.tsv
+CH03	DIA.L01	cited	direct	CH03.THM002 CH03.THM006	checked						Foundations/Review/Book_I.tsv
+CH03	DIA.L02	cited	direct	CH03.LEM001 CH03.THM002 CH03.PROP004	translated						Foundations/Review/Book_I.tsv
+CH03	DIA.L03	cited	direct	CH03.LEM002 CH03.THM003	translated						Foundations/Review/Book_I.tsv
+CH03	DIA.L04	cited	direct	CH03.COR001	translated						Foundations/Review/Book_III_7_8.tsv
+CH03	DIA.L05	relocated	direct	CH03.THM006	checked	17	Foundations/Review/Book_I.tsv	checked	CH03.THM006 CH02.THM006 CH08.LEM002	At each trit, delete $3a$ and replace $3a+1,3a+2$ by $4a+1,2a+1$. Each target has two lifts at the previous resolution. This gives $2^d$ occurrences per phase before deleting the one $C^d$ at tick zero for $d>0$. A full positive block also adds its new right endpoint.	Foundations/Review/Book_III_7_8.tsv
+CH03	DIA.L09	restored	direct	CH03.PROP005 CH03.THM006	checked	17	Foundations/Review/Book_I.tsv	checked	CH03.PROP005	At the lower landing $z+1=(2/3)^j(2x+1)$, equality in the launch ceiling is allowed. At $j=n=5$ the boundary $x=121$ reaches $31$ while the other rail reaches $63$. Count the complete residue packet at the suffix entrance.	Foundations/Review/Book_I.tsv
+CH03	DIA.L21	cited	direct	CH03.PROP005 CH03.LEM003 CH03.THM003 CH03.THM005	checked						Foundations/Review/Book_I.tsv
+CH03	DIA.L22	cited	direct	CH03.PROP005 CH03.PROP002 CH03.LEM003	checked						Foundations/Review/Book_I.tsv
+CH03	DIA.L23	restored	direct	CH03.THM006	checked	17	Foundations/Review/Book_I.tsv	checked	CH03.THM006	Strip terminal V steps. For seed $v$, the odd part of $v+1$ and its binary valuation determine the side. The upper option at valuation one would give $v\equiv5\bmod8$, contrary to stopping. Only the root family splits at budget zero. Both rails occur by budget one.	Foundations/Review/Book_I.tsv
+CH03	DIA.L24	relocated	cross-reference	NONE	translated	17	Foundations/Review/Book_I.tsv	translated	CH03.THM006 CH07.PROP006	Reversing the decoded labels concatenates the suffix blocks. At $(g,K,E)=(3,6,13)$ the positive cut lengths have $\binom52$ choices and the three nonnegative offsets of total four have $\binom62$ choices, hence 150 histories. Pass 19 checks the cylinders of relative density $2^{-13}$.	Foundations/Review/Book_III_7_8.tsv
+CH03	DIA.L36	cited	direct	CH03.COR001	checked						Foundations/Review/Book_V_15.tsv
+CH03	DIA.L37	relocated	cross-reference	NONE	checked	17	Foundations/Review/Book_I.tsv	translated	CH03.THM002 CH14.LEM008	With $L=2^{n-2}$ the half-coordinate band is $L<u\le2L$. At $n=3$ the odd targets are $5,7$ with parents $1,11$. For $n\ge4$ put $h=\lfloor L/3\rfloor$. The lower and upper counts are $L/4+\lfloor(h+3)/4\rfloor$ and $L/2-\lfloor h/2\rfloor$, both $\lceil L/3\rceil$ since $L\equiv4,8\bmod12$. These are ambient counts.	Foundations/Review/Book_V_13_14.tsv
+CH03	DIA.L38	relocated	cross-reference	NONE	translated	17	Foundations/Review/Book_I.tsv	translated	CH03.THM002 CH13.PROP007 CH14.THM008	The output classes in $1\le U\le N$ have sizes $A=\lfloor N/2\rfloor$, $C=\lfloor(N+3)/4\rfloor$, $V=\lfloor(N+1)/4\rfloor$, summing to $N$. The odd parents run through $6i-1$, $6i-5$, $2i-1$ respectively for $i$ starting at one. Use budget $k-1$ for the first two and $k$ for the third. The root contributes zero to every missing count. Pass 23 centres these exact sums.	Foundations/Review/Book_V_13_14.tsv
+CH03	VX.L01	cited	direct	CH03.THM002 CH03.PROP003	checked						Foundations/Review/Book_I.tsv
+CH03	VX.L02	cited	direct	CH03.LEM002 CH03.LEM003 CH03.THM003	checked						Foundations/Review/Book_II.tsv
+CH03	VX.L03	cited	direct	CH03.THM003	checked						Foundations/Review/Book_II.tsv
+CH04	GEN.P04	cited	direct	CH04.LEM003	translated						Foundations/Review/Book_I.tsv
+CH04	GEN.P06	cited	direct	CH04.COR001 CH04.THM004 CH04.COR002 CH04.THM007	translated						Foundations/Review/Book_I.tsv
+CH04	GEN.P12	cited	direct	CH04.THM001 CH04.PROP001	checked						Foundations/Review/Book_I.tsv
+CH04	GEN.P13	cited	direct	CH04.PROP001 CH04.THM003	qualified						Foundations/Review/Book_I.tsv
+CH04	GEN.P28	cited	direct	CH04.THM003	translated						Foundations/Review/Book_II.tsv
+CH04	ISO.R08	cited	direct	CH04.LEM001 CH04.THM002 CH04.LEM004 CH04.PROP004	checked						Foundations/Review/Book_II.tsv
+CH04	ISO.R09	cited	direct	CH04.LEM001	translated						Foundations/Review/Book_III_7_8.tsv
+CH04	ISO.R10	cited	direct	CH04.THM004 CH04.PROP002	translated						Foundations/Review/Book_II.tsv
+CH04	ISO.R11	cited	direct	CH04.COR001 CH04.THM004 CH04.COR003	checked						Foundations/Review/Book_III_7_8.tsv
+CH04	ISO.R30	cited	direct	CH04.LEM003 CH04.THM005	translated						Foundations/Review/Book_I.tsv
+CH04	ISO.R33	cited	direct	CH04.THM001	checked						Foundations/Review/Book_I.tsv
+CH04	ISO.R34	cited	direct	CH04.PROP001	checked						Foundations/Review/Book_I.tsv
+CH04	DIA.L03	cited	direct	CH04.THM001 CH04.PROP001 CH04.PROP003 CH04.PROP004 CH04.PROP005 CH04.THM008 CH04.EX001 CH04.PROP007	translated						Foundations/Review/Book_I.tsv
+CH04	DIA.L07	cited	direct	CH04.PROP001 CH04.THM003	translated						Foundations/Review/Book_I.tsv
+CH04	DIA.L08	cited	direct	CH04.THM003	checked						Foundations/Review/Book_V_13_14.tsv
+CH04	DIA.L09	relocated	direct	CH04.COR005	checked	18	Foundations/Review/Book_II.tsv	checked	CH04.COR005 CH02.LEM005	In odd coordinates $z=C(y)$ at a C site. Its neighbour is $A(Vy)=2z+1$ by substitution. Equality of their labels modulo $q=3^k$ therefore requires $z\equiv-1\bmod q$, reached at the unique tick $(q-1)/2$, with one-based label $(q+1)/2$. The integers themselves differ.	Foundations/Review/Book_I.tsv
+CH04	DIA.L10	relocated	direct	CH04.COR005	checked	18	Foundations/Review/Book_II.tsv	checked	CH04.COR005 CH02.THM006	Test adjacency on the original V line. Simultaneous survival through depth $d$ requires $3^d\mid2t+3$, so the first seat is $(3^d-3)/2$. This gives the pair $CA^{d-1},A^d$. The first lower residue is 1 for odd $d$ and 0 for even $d$, and its next-block step is $(-1)^{d-1}$. In the source digits the pairs are $13,22,31$ or their reversal. At $d=1$ deleting the root loop loses the first pair.	Foundations/Review/Book_I.tsv
+CH04	DIA.L12	relocated	direct	CH04.PROP004	checked	18	Foundations/Review/Book_II.tsv	translated	CH04.PROP004 CH02.PROP003	The translation $p\mapsto p+t_{\bar w}-t_w$ preserves the unpruned waiting distance to the complementary word. At depth two the reversal $p\mapsto4-p$ sends tick 7 to 6 modulo 9. Complementing $AC$ to $CA$ instead takes the launch from 7 to 3. The pure poles are exchanged by the reversal.	Foundations/Review/Book_I.tsv
+CH04	DIA.L13	relocated	direct	CH04.PROP001	translated	18	Foundations/Review/Book_II.tsv	translated	CH04.PROP001 CH07.LEM002	For $d\ge1$ write the word in $Z$ as $aZ+B$. The first subtraction has valuation $-d$, so $B<0$ and $v_3(B)=-d$. Redistributing $T$ V ticks gives $a4^TZ(x)+B4^{T-j3^d}$ for $0\le j3^d\le T$. Its growth is strict and division of a difference by 3 gives valuation $v_3(i-j)$ in odd coordinates. With no X the offset vanishes. The growing-launch calculation does not need this offset.	Foundations/Review/Book_III_7_8.tsv
+CH04	DIA.L14	cited	direct	CH04.PROP001	checked						Foundations/Review/Book_II.tsv
+CH04	VX.L04	cited	direct	CH04.PROP001 CH04.EX002 CH04.PROP006 CH04.THM009 CH04.PROP007 CH04.COR005	checked						Foundations/Review/Book_I.tsv
+CH04	VX.L05	cited	direct	CH04.PROP001 CH04.EX002 CH04.PROP006 CH04.THM009 CH04.PROP007 CH04.COR005	checked						Foundations/Review/Book_II.tsv
+CH04	VX.L06	cited	direct	CH04.PROP001 CH04.THM003 CH04.EX002 CH04.PROP006 CH04.THM009	checked						Foundations/Review/Book_III_7_8.tsv
+CH04	VX.C01	inspect	direct	CH04.PROP005	checked	18	Foundations/Review/Book_II.tsv	checked	CH04.PROP005 CH07.COR002	At the midpoint daughter $A^j(x_k)$ the first extra A beyond the $h=k-j$ available steps requires a wait $3^h$ for even $j$ and $2\cdot3^h$ for odd $j$. For $k=j=1$, $A(5)=3$ waits two ticks to 53. On the C side $C(85)=113$ also waits two ticks for C. A prescribed pure-word wait differs from the radius maximizing over binary and ternary targets.	Foundations/Review/Book_II.tsv
+CH05	GEN.P01	cited	direct	CH05.PROP001 CH05.COR003	checked						Foundations/Review/Book_I.tsv
+CH05	GEN.P06	cited	direct	CH05.LEM002	translated						Foundations/Review/Book_I.tsv
+CH05	ISO.R37	cited	direct	CH05.LEM002	checked						Foundations/Review/Book_I.tsv
+CH05	ISO.R38	cited	direct	CH05.PROP001 CH05.COR003	checked						Foundations/Review/Book_I.tsv
+CH06	DIA.L06	cited	direct	CH06.THM005	checked						Foundations/Review/Book_I.tsv
+CH06	DIA.L07	cited	direct	CH06.THM005	translated						Foundations/Review/Book_I.tsv
+CH06	DIA.L08	cited	direct	CH06.THM005	checked						Foundations/Review/Book_V_13_14.tsv
+CH06	DIA.L09	relocated	direct	CH06.THM005	checked	18	Foundations/Review/Book_II.tsv	translated	CH06.THM005 CH02.LEM005	Direct substitution gives $A(Sy)=S(Ay)$ on A inputs and $C(Gy)=G(Cy)$ on C inputs. On a C input $y$, $A(Vy)=S(Cy)$. For $2y+1=3^\ell M$ the resulting rails give $2^\ell M-1$ and $2^{\ell+1}M-1$. The last step is maximal when $3\nmid M$. A generic additive timing displacement has no such prescribed relation.	Foundations/Review/Book_I.tsv
+CH06	DIA.L10	scope	direct	CH06.THM005	checked	18	Foundations/Review/Book_II.tsv	qualified	CH06.THM005 CH02.THM006	For $3^{d+r}$ unpruned original ticks exactly $3^r$ adjacent pairs survive among $2^d3^r$ labels. Their share is $2^{1-d}$. On the word cube the two orientations instead have $2^{d-1}$ labels each for $d\ge1$, giving $4^{d-1}$ possible opposite-sign pairs. Half of the signs in each direction does not make all these pairs physical neighbours.	Foundations/Review/Book_I.tsv
+CH06	DIA.L11	cited	direct	CH06.THM002	checked						Foundations/Review/Book_I.tsv
+CH06	DIA.L12	scope	direct	CH06.THM005	checked	18	Foundations/Review/Book_II.tsv	qualified	CH06.THM005 CH02.PROP003	For complementary words with matched starts and common wait $t$, the two heights sum to $4t+3d-2d\log_2 3$. For $AA,CC$ at depth two with matched wait 2, the numerator costs are 6 and 8 bits. An inner timing switch keeps the pattern and the entire V budget fixed, which establishes equal height directly.	Foundations/Review/Book_I.tsv
+CH06	DIA.L13	cited	direct	CH06.LEM002	translated						Foundations/Review/Book_III_7_8.tsv
+CH06	DIA.L14	cited	direct	CH06.LEM002 CH06.PROP002	checked						Foundations/Review/Book_II.tsv
+CH06	DIA.L15	cited	direct	CH06.THM001 CH06.COR001	qualified						Foundations/Review/Book_II.tsv
+CH06	DIA.L16	cited	direct	CH06.COR001	translated						Foundations/Review/Book_II.tsv
+CH06	DIA.L17	cited	direct	CH06.COR001 CH06.THM007 CH06.COR003	checked						Foundations/Review/Book_II.tsv
+CH06	DIA.L18	cited	direct	CH06.THM002	translated						Foundations/Review/Book_III_9.tsv
+CH06	DIA.L19	cited	direct	CH06.THM002	translated						Foundations/Review/Book_III_9.tsv
+CH06	DIA.L25	cited	direct	CH06.LEM004 CH06.THM005	checked						Foundations/Review/Book_V_15.tsv
+CH06	DIA.L26	cited	direct	CH06.THM002 CH06.THM005	checked						Foundations/Review/Book_III_7_8.tsv
+CH06	DIA.L27	inspect	direct	CH06.THM002	checked	18	Foundations/Review/Book_II.tsv	translated	CH06.THM002 CH08.THM004	Sum every V gap after each X, including the terminal gap, for the unpruned reference kernel. Each gap contributes $1/(1-4^{-s})$. Among the three root lifts one permits A and one C after a fixed prefix, giving $Q_s=((3/2)^s+(3/4)^s)/(3(1-4^{-s}))$. This is about $0.971370$ at $9/8$ and $0.947290$ at $3/2$. Only after this summation does $K_g/Q_s^g$ have the stated conditional mean under uniform refinement.	Foundations/Review/Book_III_7_8.tsv
+CH06	DIA.L28	cited	direct	CH06.LEM004	translated						Foundations/Review/Book_IV_10_11.tsv
+CH06	DIA.L29	cited	direct	CH06.LEM003 CH06.COR004	checked						Foundations/Review/Book_II.tsv
+CH06	DIA.L30	cited	direct	CH06.THM004 CH06.COR004	checked						Foundations/Review/Book_II.tsv
+CH06	DIA.L39	cited	direct	CH06.THM005	translated						Foundations/Review/Book_I.tsv
+CH06	DIA.L40	cited	direct	CH06.LEM001 CH06.THM001 CH06.COR001 CH06.THM004 CH06.THM007	checked						Foundations/Review/Book_II.tsv
+CH06	DIA.L41	cited	direct	CH06.THM004 CH06.COR004	translated						Foundations/Review/Book_II.tsv
+CH06	DIA.L42	cited	direct	CH06.THM003 CH06.THM004 CH06.THM006	qualified						Foundations/Review/Book_II.tsv
+CH06	DIA.L43	cited	direct	CH06.LEM004 CH06.THM004 CH06.COR002	translated						Foundations/Review/Book_II.tsv
+CH06	DIA.L44	cited	direct	CH06.THM001 CH06.COR001 CH06.COR002 CH06.THM007	checked						Foundations/Review/Book_II.tsv
+CH06	DIA.L45	cited	direct	CH06.COR002 CH06.THM007 CH06.COR003	translated						Foundations/Review/Book_II.tsv
+CH06	GEN.P23	cited	direct	CH06.THM002 CH06.COR004	checked						Foundations/Review/Book_II.tsv
+CH06	GEN.P29	cited	direct	CH06.LEM002	checked						Foundations/Review/Book_II.tsv
+CH06	GEN.P31	cited	direct	CH06.LEM001 CH06.LEM003 CH06.PROP003 CH06.THM003 CH06.THM006	qualified						Foundations/Review/Book_II.tsv
+CH06	ISO.R09	cited	direct	CH06.PROP001	translated						Foundations/Review/Book_III_7_8.tsv
+CH06	ISO.R10	cited	direct	CH06.LEM002 CH06.PROP002	translated						Foundations/Review/Book_II.tsv
+CH06	ISO.R11	cited	direct	CH06.PROP002	checked						Foundations/Review/Book_III_7_8.tsv
+CH06	ISO.R12	cited	direct	CH06.PROP003 CH06.THM003 CH06.THM006	translated						Foundations/Review/Book_III_7_8.tsv
+CH06	ISO.R22	cited	direct	CH06.THM002	qualified						Foundations/Review/Book_V_13_14.tsv
+CH06	PFM.L12	relocated	direct	CH06.THM005	translated	18	Foundations/Review/Book_II.tsv	translated	CH06.THM005 CH09.PROP004	At a launch in the half-coordinate write $4u-1=3^d m$, $3\nmid m$. For $d\ge1$ rail $\epsilon=0,1$ ends at $2^{d-1+\epsilon}m$ and the next depth is $v_3(2^{d+1+\epsilon}m-1)$. At $u=61$ the outputs are 16 and 32, hence odd endpoints 31 and 63. The lower multiplier guarantees descent for $d\ge2$ and the upper for $d\ge4$. The preceding V cost is additional.	Foundations/Review/Book_III_9.tsv
+CH06	PFM.L18	cited	direct	CH06.PROP001	checked						Foundations/Review/Book_II.tsv
+CH06	PFM.L19	cited	direct	CH06.PROP001	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	GEN.P11	cited	direct	CH07.LEM001 CH07.THM001 CH07.PROP001 CH07.THM008 CH07.COR005 CH07.COR006	qualified						Foundations/Review/Book_I.tsv
+CH07	GEN.P12	cited	direct	CH07.LEM002 CH07.THM008 CH07.THM010	checked						Foundations/Review/Book_I.tsv
+CH07	GEN.P13	cited	direct	CH07.LEM002 CH07.THM002	qualified						Foundations/Review/Book_I.tsv
+CH07	GEN.P14	cited	direct	CH07.THM004 CH07.COR003	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	GEN.P15	cited	direct	CH07.LEM003 CH07.THM005 CH07.LEM004 CH07.THM006 CH07.PROP003	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	GEN.P16	cited	direct	CH07.COR001 CH07.PROP004 CH07.PROP005 CH07.COR006	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	GEN.P17	cited	direct	CH07.COR001 CH07.COR003 CH07.PROP004 CH07.COR006	translated						Foundations/Review/Book_III_7_8.tsv
+CH07	GEN.P18	cited	direct	CH07.LEM001 CH07.THM001 CH07.THM009 CH07.COR005 CH07.PROP005	translated						Foundations/Review/Book_III_7_8.tsv
+CH07	GEN.P19	cited	direct	CH07.THM003 CH07.COR002 CH07.PROP002 CH07.COR003	qualified						Foundations/Review/Book_III_7_8.tsv
+CH07	GEN.P20	cited	direct	CH07.THM005 CH07.THM006	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	GEN.P21	cited	direct	CH07.LEM005 CH07.THM007 CH07.COR004	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	GEN.P22	cited	direct	CH07.LEM005 CH07.THM007 CH07.COR004	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	GEN.P28	cited	direct	CH07.LEM002	translated						Foundations/Review/Book_II.tsv
+CH07	ISO.R01	cited	direct	CH07.LEM002	checked						Foundations/Review/Book_I.tsv
+CH07	ISO.R08	cited	direct	CH07.LEM002 CH07.COR002	checked						Foundations/Review/Book_II.tsv
+CH07	ISO.R10	cited	direct	CH07.LEM002	translated						Foundations/Review/Book_II.tsv
+CH07	ISO.R14	cited	direct	CH07.COR001 CH07.LEM003	translated						Foundations/Review/Book_III_7_8.tsv
+CH07	ISO.R15	cited	direct	CH07.LEM001	checked						Foundations/Review/Book_I.tsv
+CH07	ISO.R16	cited	direct	CH07.COR001	checked						Foundations/Review/Book_I.tsv
+CH07	ISO.R18	cited	direct	CH07.THM003 CH07.COR002 CH07.PROP002 CH07.COR003	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	ISO.R19	cited	direct	CH07.THM005 CH07.PROP003	qualified						Foundations/Review/Book_I.tsv
+CH07	ISO.R20	cited	direct	CH07.LEM005 CH07.THM007 CH07.COR004	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	ISO.R26	cited	direct	CH07.THM005 CH07.THM006 CH07.PROP003 CH07.COR004	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	ISO.R28	cited	direct	CH07.THM002 CH07.THM005	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	ISO.R31	cited	direct	CH07.THM004	translated						Foundations/Review/Book_I.tsv
+CH07	ISO.R32	cited	direct	CH07.LEM001 CH07.PROP001	checked						Foundations/Review/Book_I.tsv
+CH07	ISO.R33	cited	direct	CH07.LEM002 CH07.THM007	checked						Foundations/Review/Book_I.tsv
+CH07	ISO.R34	cited	direct	CH07.LEM002	checked						Foundations/Review/Book_I.tsv
+CH07	ISO.R35	cited	direct	CH07.THM004 CH07.COR003	translated						Foundations/Review/Book_III_7_8.tsv
+CH07	ISO.R36	cited	direct	CH07.THM005 CH07.LEM004	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	PFM.L11	cited	direct	CH07.COR001	checked						Foundations/Review/Book_III_9.tsv
+CH07	PFM.L12	cited	direct	CH07.COR001 CH07.PROP002	translated						Foundations/Review/Book_III_9.tsv
+CH07	PFM.L13	cited	direct	CH07.COR001 CH07.LEM003 CH07.PROP002	checked						Foundations/Review/Book_III_9.tsv
+CH07	PFM.L16	cited	direct	CH07.LEM001 CH07.PROP001 CH07.THM008 CH07.THM009	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	PFM.L19	cited	direct	CH07.COR001	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	DIA.L01	cited	direct	CH07.COR001	checked						Foundations/Review/Book_I.tsv
+CH07	DIA.L02	cited	direct	CH07.LEM001 CH07.THM002	translated						Foundations/Review/Book_I.tsv
+CH07	DIA.L03	cited	direct	CH07.LEM002	translated						Foundations/Review/Book_I.tsv
+CH07	DIA.L04	cited	direct	CH07.COR001 CH07.PROP006 CH07.LEM003	translated						Foundations/Review/Book_III_7_8.tsv
+CH07	DIA.L13	cited	direct	CH07.LEM002	translated						Foundations/Review/Book_III_7_8.tsv
+CH07	DIA.L14	cited	direct	CH07.THM001 CH07.THM002	checked						Foundations/Review/Book_II.tsv
+CH07	VX.L04	cited	direct	CH07.LEM002	checked						Foundations/Review/Book_I.tsv
+CH07	VX.L05	cited	direct	CH07.LEM002	checked						Foundations/Review/Book_II.tsv
+CH07	VX.L06	cited	direct	CH07.LEM002 CH07.THM003	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	VX.L08	cited	direct	CH07.LEM001	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	VX.L09	cited	direct	CH07.THM002	checked						Foundations/Review/Book_III_7_8.tsv
+CH07	VX.C01	cited	direct	CH07.COR002	checked						Foundations/Review/Book_II.tsv
+CH08	GEN.P25	cited	direct	CH08.THM006 CH08.THM008	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	GEN.P26	cited	direct	CH08.LEM003 CH08.PROP003 CH08.THM008 CH08.THM009	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	GEN.P29	cited	direct	CH08.LEM002 CH08.COR004	checked						Foundations/Review/Book_II.tsv
+CH08	GEN.P30	cited	direct	CH08.LEM001 CH08.THM001 CH08.PROP001 CH08.THM002 CH08.COR001 CH08.LEM004 CH08.COR003	qualified						Foundations/Review/Book_III_7_8.tsv
+CH08	ISO.R02	cited	direct	CH08.THM002 CH08.COR001	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	ISO.R03	cited	direct	CH08.THM002 CH08.LEM004 CH08.THM005	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	ISO.R04	cited	direct	CH08.PROP001 CH08.THM002 CH08.COR001 CH08.THM004 CH08.PROP003 CH08.PROP004 CH08.THM008 CH08.PROP005 CH08.THM012 CH08.THM013	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	ISO.R05	cited	direct	CH08.COR001 CH08.COR003	qualified						Foundations/Review/Book_III_7_8.tsv
+CH08	ISO.R06	cited	direct	CH08.LEM002 CH08.THM003	checked						Foundations/Review/Book_I.tsv
+CH08	ISO.R07	cited	direct	CH08.LEM002 CH08.THM003 CH08.PROP002 CH08.COR003 CH08.THM015 CH08.THM016	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	ISO.R11	cited	direct	CH08.LEM005 CH08.THM007	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	ISO.R17	cited	direct	CH08.LEM001 CH08.THM001 CH08.PROP001 CH08.LEM004	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	ISO.R23	cited	direct	CH08.THM006 CH08.THM008	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	ISO.R24	cited	direct	CH08.LEM003 CH08.PROP003 CH08.THM008 CH08.THM009 CH08.THM010	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	PFM.L01	cited	direct	CH08.LEM001 CH08.THM001 CH08.THM002 CH08.THM003 CH08.LEM004 CH08.THM005 CH08.PROP005 CH08.THM012 CH08.COR005 CH08.THM013 CH08.THM014 CH08.COR006 CH08.LEM007	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	PFM.L02	cited	direct	CH08.THM001 CH08.THM002 CH08.THM003 CH08.THM005 CH08.THM012 CH08.THM014 CH08.THM015	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	PFM.L03	cited	direct	CH08.THM006 CH08.COR003 CH08.THM014 CH08.COR006 CH08.THM015 CH08.THM016 CH08.THM017	checked						Foundations/Review/Book_III_9.tsv
+CH08	PFM.L07	cited	direct	CH08.PROP001 CH08.LEM003 CH08.PROP003 CH08.THM008 CH08.THM009 CH08.LEM006	translated						Foundations/Review/Book_III_7_8.tsv
+CH08	PFM.L08	cited	direct	CH08.PROP001 CH08.LEM002 CH08.THM003 CH08.PROP002 CH08.THM004 CH08.THM016	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	PFM.L09	cited	direct	CH08.PROP002	qualified						Foundations/Review/Book_III_7_8.tsv
+CH08	PFM.L10	cited	direct	CH08.THM004	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	PFM.L16	cited	direct	CH08.COR002 CH08.LEM005 CH08.THM007 CH08.COR004 CH08.LEM007	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	PFM.L17	cited	direct	CH08.LEM005 CH08.COR004	checked						Foundations/Review/Book_V_13_14.tsv
+CH08	PFM.L18	cited	direct	CH08.COR002 CH08.THM007 CH08.COR004 CH08.THM008	checked						Foundations/Review/Book_II.tsv
+CH08	PFM.L19	cited	direct	CH08.COR004 CH08.THM010	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	PFM.L20	cited	direct	CH08.LEM002 CH08.PROP004	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	PFM.L21	cited	direct	CH08.PROP004	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	PFM.L22	cited	direct	CH08.PROP003 CH08.PROP004 CH08.THM008 CH08.THM009 CH08.PROP005 CH08.THM013	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	PFM.L23	cited	direct	CH08.COR004 CH08.THM010	translated						Foundations/Review/Book_I.tsv
+CH08	DIA.L05	cited	direct	CH08.LEM002 CH08.PROP004	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	DIA.L11	cited	direct	CH08.LEM002 CH08.PROP004	checked						Foundations/Review/Book_I.tsv
+CH08	DIA.L15	cited	direct	CH08.THM005 CH08.COR002 CH08.COR003 CH08.THM008 CH08.THM011 CH08.PROP005	qualified						Foundations/Review/Book_II.tsv
+CH08	DIA.L16	cited	direct	CH08.PROP001 CH08.THM005 CH08.THM006 CH08.COR003 CH08.THM014 CH08.COR006 CH08.THM017	translated						Foundations/Review/Book_II.tsv
+CH08	DIA.L17	cited	direct	CH08.COR003	checked						Foundations/Review/Book_II.tsv
+CH08	DIA.L26	cited	direct	CH08.THM004	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	DIA.L27	cited	direct	CH08.THM004	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	DIA.L28	cited	direct	CH08.LEM003 CH08.THM009 CH08.LEM006 CH08.THM010	translated						Foundations/Review/Book_IV_10_11.tsv
+CH08	DIA.L33	cited	direct	CH08.THM010	qualified						Foundations/Review/Book_III_7_8.tsv
+CH08	VX.L08	cited	direct	CH08.LEM003 CH08.COR002 CH08.LEM005 CH08.THM009 CH08.LEM006	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	VX.L09	cited	direct	CH08.LEM004 CH08.THM005 CH08.THM006 CH08.LEM006	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	VX.L10	cited	direct	CH08.PROP003 CH08.THM010	checked						Foundations/Review/Book_III_7_8.tsv
+CH08	VX.T01	cited	direct	CH08.LEM006	checked						Foundations/Review/Book_III_7_8.tsv
+CH09	GEN.P19	cited	direct	CH09.COR001 CH09.PROP001 CH09.THM005 CH09.COR002	qualified						Foundations/Review/Book_III_7_8.tsv
+CH09	GEN.P27	cited	direct	CH09.LEM007 CH09.THM009	checked						Foundations/Review/Book_III_9.tsv
+CH09	GEN.P30	cited	direct	CH09.LEM002 CH09.THM002 CH09.LEM003 CH09.LEM006	qualified						Foundations/Review/Book_III_7_8.tsv
+CH09	ISO.R05	cited	direct	CH09.LEM003	qualified						Foundations/Review/Book_III_7_8.tsv
+CH09	ISO.R07	cited	direct	CH09.LEM001 CH09.THM001 CH09.THM003 CH09.PROP002 CH09.LEM006 CH09.THM008 CH09.THM010 CH09.THM011 CH09.COR003	checked						Foundations/Review/Book_III_7_8.tsv
+CH09	ISO.R18	cited	direct	CH09.COR001 CH09.PROP001 CH09.THM005 CH09.COR002 CH09.THM011	checked						Foundations/Review/Book_III_7_8.tsv
+CH09	ISO.R25	cited	direct	CH09.LEM007 CH09.THM009	checked						Foundations/Review/Book_III_9.tsv
+CH09	PFM.L03	cited	direct	CH09.LEM001 CH09.LEM002 CH09.COR001 CH09.LEM003 CH09.THM003 CH09.PROP001 CH09.THM004 CH09.THM005 CH09.THM008 CH09.COR002 CH09.PROP005 CH09.THM011 CH09.COR003 CH09.COR004 CH09.THM015 CH09.COR006 CH09.THM019 CH09.THM020 CH09.THM022 CH09.THM023 CH09.COR007 CH09.THM024	checked						Foundations/Review/Book_III_9.tsv
+CH09	PFM.L04	cited	direct	CH09.THM001 CH09.LEM002 CH09.THM002 CH09.COR001 CH09.THM003 CH09.PROP002 CH09.LEM006 CH09.THM008 CH09.THM010 CH09.COR002 CH09.PROP005 CH09.THM011 CH09.COR003 CH09.THM012 CH09.PROP007 CH09.COR005 CH09.THM015 CH09.COR006 CH09.THM020 CH09.THM023 CH09.COR007 CH09.THM024	checked						Foundations/Review/Book_III_9.tsv
+CH09	PFM.L05	cited	direct	CH09.LEM005 CH09.THM007 CH09.THM021 CH09.THM022	checked						Foundations/Review/Book_III_9.tsv
+CH09	PFM.L06	cited	direct	CH09.THM007 CH09.THM011 CH09.THM018 CH09.PROP008 CH09.THM021 CH09.THM023	checked						Foundations/Review/Book_I.tsv
+CH09	PFM.L08	cited	direct	CH09.THM001 CH09.PROP002 CH09.LEM006 CH09.THM010 CH09.COR002 CH09.PROP005 CH09.THM022 CH09.THM023 CH09.COR007 CH09.THM024	checked						Foundations/Review/Book_III_7_8.tsv
+CH09	PFM.L09	cited	direct	CH09.THM001 CH09.THM010 CH09.THM023 CH09.THM024	qualified						Foundations/Review/Book_III_7_8.tsv
+CH09	PFM.L11	cited	direct	CH09.PROP004	checked						Foundations/Review/Book_III_9.tsv
+CH09	PFM.L12	cited	direct	CH09.PROP004	translated						Foundations/Review/Book_III_9.tsv
+CH09	PFM.L13	cited	direct	CH09.LEM005 CH09.PROP004 CH09.THM021	checked						Foundations/Review/Book_III_9.tsv
+CH09	PFM.L14	cited	direct	CH09.PROP004 CH09.THM018 CH09.THM021	checked						Foundations/Review/Book_III_9.tsv
+CH09	PFM.L15	cited	direct	CH09.THM007 CH09.PROP004 CH09.THM018 CH09.THM021	checked						Foundations/Review/Book_III_9.tsv
+CH09	DIA.L16	cited	direct	CH09.THM004 CH09.THM005 CH09.LEM004 CH09.THM006 CH09.PROP005 CH09.THM011 CH09.THM020	translated						Foundations/Review/Book_II.tsv
+CH09	DIA.L17	cited	direct	CH09.THM004 CH09.THM005 CH09.LEM004 CH09.THM006 CH09.PROP005 CH09.THM020	checked						Foundations/Review/Book_II.tsv
+CH09	DIA.L18	cited	direct	CH09.LEM004 CH09.THM006 CH09.PROP003	translated						Foundations/Review/Book_III_9.tsv
+CH09	DIA.L19	cited	direct	CH09.THM006 CH09.PROP003	translated						Foundations/Review/Book_III_9.tsv
+CH09	DIA.L20	cited	direct	CH09.LEM007 CH09.THM009	translated						Foundations/Review/Book_III_9.tsv
+CH10	GEN.P02	cited	direct	CH10.PROP001 CH10.PROP002 CH10.LEM002 CH10.COR001 CH10.COR002	translated						Foundations/Review/Book_I.tsv
+CH10	GEN.P06	cited	direct	CH10.THM001 CH10.PROP002 CH10.LEM003 CH10.PROP004 CH10.THM008 CH10.COR007 CH10.THM010	translated						Foundations/Review/Book_I.tsv
+CH10	GEN.P15	cited	direct	CH10.LEM006 CH10.THM007 CH10.PROP006 CH10.COR005	checked						Foundations/Review/Book_III_7_8.tsv
+CH10	GEN.P23	cited	direct	CH10.LEM005 CH10.COR004 CH10.LEM006 CH10.COR005	checked						Foundations/Review/Book_II.tsv
+CH10	GEN.P24	cited	direct	CH10.THM006 CH10.PROP005	checked						Foundations/Review/Book_V_15.tsv
+CH10	ISO.R21	cited	direct	CH10.LEM005 CH10.THM006 CH10.PROP005	checked						Foundations/Review/Book_III_7_8.tsv
+CH10	ISO.R22	cited	direct	CH10.COR004 CH10.LEM006 CH10.PROP006	qualified						Foundations/Review/Book_V_13_14.tsv
+CH10	ISO.R26	cited	direct	CH10.LEM006 CH10.THM007 CH10.PROP006 CH10.COR005	checked						Foundations/Review/Book_III_7_8.tsv
+CH10	ISO.R37	cited	direct	CH10.THM001 CH10.THM002 CH10.PROP002 CH10.THM003	checked						Foundations/Review/Book_I.tsv
+CH10	PFM.L09	cited	direct	CH10.PROP007 CH10.COR006	qualified						Foundations/Review/Book_III_7_8.tsv
+CH11	GEN.P18	cited	direct	CH11.LEM001 CH11.THM001 CH11.COR001 CH11.LEM002 CH11.PROP004 CH11.LEM005 CH11.PROP005 CH11.LEM007 CH11.COR007 CH11.LEM008 CH11.THM008 CH11.COR008	translated						Foundations/Review/Book_III_7_8.tsv
+CH11	GEN.P25	cited	direct	CH11.LEM004 CH11.THM004 CH11.PROP008	checked						Foundations/Review/Book_III_7_8.tsv
+CH11	GEN.P26	cited	direct	CH11.THM004 CH11.COR004 CH11.PROP008	checked						Foundations/Review/Book_III_7_8.tsv
+CH11	GEN.P27	cited	direct	CH11.THM004 CH11.PROP008	checked						Foundations/Review/Book_III_9.tsv
+CH11	GEN.P30	cited	direct	CH11.LEM001 CH11.LEM006 CH11.LEM007 CH11.THM007 CH11.PROP007 CH11.LEM008	qualified						Foundations/Review/Book_III_7_8.tsv
+CH11	ISO.R03	cited	direct	CH11.LEM001 CH11.LEM003 CH11.PROP003 CH11.LEM004 CH11.PROP004 CH11.THM007 CH11.THM008	checked						Foundations/Review/Book_III_7_8.tsv
+CH11	ISO.R04	cited	direct	CH11.LEM001 CH11.COR001 CH11.PROP004 CH11.PROP007 CH11.THM008 CH11.COR008	checked						Foundations/Review/Book_III_7_8.tsv
+CH11	ISO.R05	cited	direct	CH11.LEM002 CH11.LEM004 CH11.LEM006	qualified						Foundations/Review/Book_III_7_8.tsv
+CH11	ISO.R17	cited	direct	CH11.LEM001 CH11.THM006	checked						Foundations/Review/Book_III_7_8.tsv
+CH11	ISO.R23	cited	direct	CH11.LEM004 CH11.THM004 CH11.PROP008	checked						Foundations/Review/Book_III_7_8.tsv
+CH11	ISO.R24	cited	direct	CH11.THM004 CH11.COR004 CH11.PROP008	checked						Foundations/Review/Book_III_7_8.tsv
+CH11	ISO.R25	cited	direct	CH11.THM004 CH11.PROP008	checked						Foundations/Review/Book_III_9.tsv
+CH11	PFM.L01	cited	direct	CH11.LEM001 CH11.PROP006 CH11.LEM007 CH11.THM007 CH11.COR007 CH11.LEM008 CH11.THM008 CH11.THM009 CH11.PROP009 CH11.THM010	checked						Foundations/Review/Book_III_7_8.tsv
+CH11	PFM.L02	cited	direct	CH11.LEM001 CH11.LEM006 CH11.THM006 CH11.PROP006 CH11.THM007 CH11.LEM008	checked						Foundations/Review/Book_III_7_8.tsv
+CH11	PFM.L07	cited	direct	CH11.LEM001 CH11.THM001 CH11.COR001 CH11.LEM004 CH11.COR004 CH11.LEM006 CH11.THM006 CH11.COR006 CH11.LEM007 CH11.PROP007 CH11.COR007 CH11.THM008 CH11.COR008 CH11.THM010	translated						Foundations/Review/Book_III_7_8.tsv
+CH11	PFM.L08	cited	direct	CH11.LEM003 CH11.THM003 CH11.PROP003 CH11.LEM006 CH11.THM009 CH11.THM010	checked						Foundations/Review/Book_III_7_8.tsv
+CH11	PFM.L09	cited	direct	CH11.THM003 CH11.COR003 CH11.THM006	qualified						Foundations/Review/Book_III_7_8.tsv
+CH11	PFM.L10	cited	direct	CH11.LEM003 CH11.THM003 CH11.PROP003 CH11.COR003	checked						Foundations/Review/Book_III_7_8.tsv
+CH11	PFM.L22	cited	direct	CH11.LEM002 CH11.PROP008 CH11.THM010	checked						Foundations/Review/Book_III_7_8.tsv
+CH11	DIA.L25	cited	direct	CH11.THM002 CH11.COR002 CH11.COR004 CH11.LEM005 CH11.THM005 CH11.COR005 CH11.COR006 CH11.COR008	checked						Foundations/Review/Book_V_15.tsv
+CH11	DIA.L26	cited	direct	CH11.LEM003 CH11.PROP003	checked						Foundations/Review/Book_III_7_8.tsv
+CH11	DIA.L27	cited	direct	CH11.LEM003 CH11.PROP003 CH11.COR003	checked						Foundations/Review/Book_III_7_8.tsv
+CH11	DIA.L28	cited	direct	CH11.LEM002 CH11.THM002 CH11.PROP002 CH11.COR002 CH11.COR004 CH11.LEM005	translated						Foundations/Review/Book_IV_10_11.tsv
+CH11	DIA.L29	cited	direct	CH11.THM002 CH11.PROP002	checked						Foundations/Review/Book_II.tsv
+CH11	VX.L07	cited	direct	CH11.LEM005 CH11.PROP005 CH11.COR005	translated						Foundations/Review/Book_III_7_8.tsv
+CH11	VX.T01	cited	direct	CH11.LEM005 CH11.THM005 CH11.PROP005 CH11.COR005 CH11.COR008	checked						Foundations/Review/Book_III_7_8.tsv
+CH12	GEN.P30	cited	direct	CH12.LEM003 CH12.PROP003 CH12.COR003	qualified						Foundations/Review/Book_III_7_8.tsv
+CH12	ISO.R03	cited	direct	CH12.LEM003 CH12.LEM005 CH12.COR005	checked						Foundations/Review/Book_III_7_8.tsv
+CH12	ISO.R04	cited	direct	CH12.THM003 CH12.PROP004 CH12.COR004 CH12.PROP007 CH12.LEM008	checked						Foundations/Review/Book_III_7_8.tsv
+CH12	ISO.R17	cited	direct	CH12.LEM003 CH12.LEM004	checked						Foundations/Review/Book_III_7_8.tsv
+CH12	PFM.L01	cited	direct	CH12.LEM003 CH12.PROP003 CH12.LEM005 CH12.PROP005 CH12.THM007 CH12.PROP007 CH12.PROP008	checked						Foundations/Review/Book_III_7_8.tsv
+CH12	PFM.L02	cited	direct	CH12.LEM003	checked						Foundations/Review/Book_III_7_8.tsv
+CH12	PFM.L03	cited	direct	CH12.PROP003 CH12.COR003	checked						Foundations/Review/Book_III_9.tsv
+CH12	PFM.L04	cited	direct	CH12.COR003	checked						Foundations/Review/Book_III_9.tsv
+CH12	PFM.L08	cited	direct	CH12.THM003 CH12.LEM005 CH12.THM005 CH12.COR007 CH12.THM008	checked						Foundations/Review/Book_III_7_8.tsv
+CH12	PFM.L09	cited	direct	CH12.LEM002 CH12.THM003	qualified						Foundations/Review/Book_III_7_8.tsv
+CH12	PFM.L10	cited	direct	CH12.THM003 CH12.PROP004 CH12.COR004 CH12.THM005	checked						Foundations/Review/Book_III_7_8.tsv
+CH12	DIA.L15	cited	direct	CH12.COR003 CH12.PROP004 CH12.LEM005 CH12.LEM008	qualified						Foundations/Review/Book_II.tsv
+CH12	DIA.L16	cited	direct	CH12.PROP003 CH12.COR003	translated						Foundations/Review/Book_II.tsv
+CH12	DIA.L26	cited	direct	CH12.THM003 CH12.THM005 CH12.COR005	checked						Foundations/Review/Book_III_7_8.tsv
+CH13	GEN.P06	cited	direct	CH13.LEM002 CH13.COR002 CH13.THM003 CH13.LEM004 CH13.THM004 CH13.THM007 CH13.THM008 CH13.COR008	translated						Foundations/Review/Book_I.tsv
+CH13	GEN.P11	cited	direct	CH13.LEM005 CH13.THM005	qualified						Foundations/Review/Book_I.tsv
+CH13	GEN.P23	cited	direct	CH13.PROP005 CH13.COR005	checked						Foundations/Review/Book_II.tsv
+CH13	GEN.P29	cited	direct	CH13.COR006	checked						Foundations/Review/Book_II.tsv
+CH13	GEN.P31	cited	direct	CH13.PROP007 CH13.COR007	qualified						Foundations/Review/Book_II.tsv
+CH13	ISO.R09	cited	direct	CH13.COR003 CH13.THM006 CH13.PROP006 CH13.LEM008 CH13.PROP008	translated						Foundations/Review/Book_III_7_8.tsv
+CH13	ISO.R11	cited	direct	CH13.LEM006 CH13.THM007	checked						Foundations/Review/Book_III_7_8.tsv
+CH13	ISO.R12	cited	direct	CH13.PROP007 CH13.COR007	translated						Foundations/Review/Book_III_7_8.tsv
+CH13	ISO.R15	cited	direct	CH13.LEM005 CH13.THM005	checked						Foundations/Review/Book_I.tsv
+CH13	ISO.R22	cited	direct	CH13.PROP005 CH13.COR005	qualified						Foundations/Review/Book_V_13_14.tsv
+CH13	DIA.L07	cited	direct	CH13.PROP004 CH13.COR004	translated						Foundations/Review/Book_I.tsv
+CH13	DIA.L08	cited	direct	CH13.PROP004 CH13.COR004	checked						Foundations/Review/Book_V_13_14.tsv
+CH13	DIA.L13	cited	direct	CH13.COR006	translated						Foundations/Review/Book_III_7_8.tsv
+CH13	DIA.L14	cited	direct	CH13.COR006	checked						Foundations/Review/Book_II.tsv
+CH13	DIA.L35	cited	direct	CH13.LEM007 CH13.THM007	checked						Foundations/Review/Book_V_13_14.tsv
+CH13	DIA.L38	cited	direct	CH13.PROP007 CH13.COR007	translated						Foundations/Review/Book_V_13_14.tsv
+CH13	PFM.L16	cited	direct	CH13.LEM006 CH13.THM006 CH13.PROP006	checked						Foundations/Review/Book_III_7_8.tsv
+CH13	PFM.L17	cited	direct	CH13.LEM006	checked						Foundations/Review/Book_V_13_14.tsv
+CH13	PFM.L18	cited	direct	CH13.COR003 CH13.THM006 CH13.PROP006 CH13.LEM008 CH13.THM008 CH13.PROP008	checked						Foundations/Review/Book_II.tsv
+CH13	PFM.L19	cited	direct	CH13.THM006 CH13.PROP006 CH13.COR006	checked						Foundations/Review/Book_III_7_8.tsv
+CH14	GEN.P01	cited	direct	CH14.LEM001 CH14.LEM002 CH14.PROP002 CH14.LEM004 CH14.THM004 CH14.THM005 CH14.PROP005 CH14.COR005	checked						Foundations/Review/Book_I.tsv
+CH14	GEN.P26	cited	direct	CH14.LEM007 CH14.THM007 CH14.THM008 CH14.PROP008 CH14.COR008	checked						Foundations/Review/Book_III_7_8.tsv
+CH14	GEN.P31	cited	direct	CH14.LEM006 CH14.THM006 CH14.PROP006 CH14.COR006	qualified						Foundations/Review/Book_II.tsv
+CH14	ISO.R10	cited	direct	CH14.COR005 CH14.LEM007 CH14.PROP007	translated						Foundations/Review/Book_II.tsv
+CH14	ISO.R12	cited	direct	CH14.LEM006 CH14.THM006 CH14.LEM008 CH14.THM008 CH14.COR008	translated						Foundations/Review/Book_III_7_8.tsv
+CH14	ISO.R19	cited	direct	CH14.THM004 CH14.COR004 CH14.LEM007 CH14.THM007	qualified						Foundations/Review/Book_I.tsv
+CH14	ISO.R30	cited	direct	CH14.THM005 CH14.COR005 CH14.THM006 CH14.PROP006 CH14.COR006	translated						Foundations/Review/Book_I.tsv
+CH14	ISO.R38	cited	direct	CH14.LEM002 CH14.LEM004 CH14.PROP004 CH14.THM005 CH14.PROP005 CH14.COR005	checked						Foundations/Review/Book_I.tsv
+CH14	DIA.L29	cited	direct	CH14.THM006 CH14.LEM007 CH14.THM007 CH14.COR007	checked						Foundations/Review/Book_II.tsv
+CH14	DIA.L34	cited	direct	CH14.PROP007 CH14.COR007	translated						Foundations/Review/Book_V_13_14.tsv
+CH14	DIA.L35	cited	direct	CH14.PROP007	checked						Foundations/Review/Book_V_13_14.tsv
+CH14	DIA.L37	cited	direct	CH14.LEM008 CH14.PROP008	checked						Foundations/Review/Book_V_13_14.tsv
+CH14	DIA.L38	cited	direct	CH14.THM008	translated						Foundations/Review/Book_V_13_14.tsv
+CH14	PFM.L17	cited	direct	CH14.PROP007 CH14.COR007	checked						Foundations/Review/Book_V_13_14.tsv
+CH15	GEN.P15	cited	direct	CH15.LEM003 CH15.THM003 CH15.PROP003 CH15.COR003	checked						Foundations/Review/Book_III_7_8.tsv
+CH15	GEN.P20	cited	direct	CH15.LEM003 CH15.COR003 CH15.THM004 CH15.COR004	checked						Foundations/Review/Book_III_7_8.tsv
+CH15	GEN.P21	cited	direct	CH15.THM002 CH15.PROP002 CH15.COR002	checked						Foundations/Review/Book_III_7_8.tsv
+CH15	GEN.P22	cited	direct	CH15.LEM002 CH15.THM002 CH15.COR002	checked						Foundations/Review/Book_III_7_8.tsv
+CH15	GEN.P23	cited	direct	CH15.LEM001 CH15.THM001 CH15.THM003	checked						Foundations/Review/Book_II.tsv
+CH15	GEN.P24	cited	direct	CH15.THM001 CH15.PROP001 CH15.COR001 CH15.COR008	checked						Foundations/Review/Book_V_15.tsv
+CH15	GEN.P27	cited	direct	CH15.LEM005 CH15.THM005 CH15.COR005	checked						Foundations/Review/Book_III_9.tsv
+CH15	GEN.P32	cited	direct	CH15.THM005 CH15.PROP005 CH15.COR005	checked						Foundations/Review/Book_V_15.tsv
+CH15	ISO.R19	cited	direct	CH15.LEM003 CH15.THM004 CH15.PROP007	qualified						Foundations/Review/Book_I.tsv
+CH15	ISO.R20	cited	direct	CH15.LEM002 CH15.THM002 CH15.PROP002 CH15.COR002	checked						Foundations/Review/Book_III_7_8.tsv
+CH15	ISO.R21	cited	direct	CH15.LEM001 CH15.PROP001 CH15.LEM002 CH15.THM006 CH15.PROP006 CH15.COR006 CH15.THM008	checked						Foundations/Review/Book_III_7_8.tsv
+CH15	ISO.R22	cited	direct	CH15.THM003 CH15.PROP003 CH15.COR006 CH15.THM007	qualified						Foundations/Review/Book_V_13_14.tsv
+CH15	ISO.R23	cited	direct	CH15.LEM005	checked						Foundations/Review/Book_III_7_8.tsv
+CH15	ISO.R24	cited	direct	CH15.LEM005 CH15.THM005 CH15.PROP005 CH15.PROP006	checked						Foundations/Review/Book_III_7_8.tsv
+CH15	ISO.R25	cited	direct	CH15.LEM005 CH15.THM005 CH15.COR005	checked						Foundations/Review/Book_III_9.tsv
+CH15	ISO.R26	cited	direct	CH15.LEM003 CH15.THM003 CH15.COR003	checked						Foundations/Review/Book_III_7_8.tsv
+CH15	ISO.R27	cited	direct	CH15.THM001 CH15.PROP001 CH15.COR001 CH15.LEM008 CH15.PROP008 CH15.COR008	checked						Foundations/Review/Book_V_15.tsv
+CH15	ISO.R28	cited	direct	CH15.LEM003 CH15.PROP003 CH15.COR003	checked						Foundations/Review/Book_III_7_8.tsv
+CH15	PFM.L05	cited	direct	CH15.PROP001 CH15.LEM006 CH15.PROP006 CH15.LEM008 CH15.THM008	checked						Foundations/Review/Book_III_9.tsv
+CH15	PFM.L19	cited	direct	CH15.LEM006 CH15.THM006 CH15.PROP006 CH15.COR006 CH15.THM008	checked						Foundations/Review/Book_III_7_8.tsv
+CH15	PFM.L24	cited	direct	CH15.LEM007 CH15.THM007 CH15.COR007 CH15.LEM008	translated						Foundations/Review/Book_VIII_24.tsv
+CH15	PFM.L25	cited	direct	CH15.COR007 CH15.PROP008 CH15.COR008	checked						Foundations/Review/Book_VIII_24.tsv
+CH15	PFM.L26	cited	direct	CH15.LEM007 CH15.THM007 CH15.PROP007 CH15.COR007	checked						Foundations/Review/Book_V_15.tsv
+CH15	DIA.L14	cited	direct	CH15.LEM003 CH15.PROP003	checked						Foundations/Review/Book_II.tsv
+CH15	DIA.L18	cited	direct	CH15.THM003	translated						Foundations/Review/Book_III_9.tsv
+CH15	DIA.L19	cited	direct	CH15.LEM003	translated						Foundations/Review/Book_III_9.tsv
+CH15	DIA.L20	cited	direct	CH15.THM005 CH15.PROP005	translated						Foundations/Review/Book_III_9.tsv
+CH15	DIA.L30	cited	direct	CH15.LEM001 CH15.COR001 CH15.COR008	checked						Foundations/Review/Book_II.tsv
+CH15	DIA.L32	cited	direct	CH15.LEM007 CH15.COR008	checked						Foundations/Review/Book_V_15.tsv
+CH15	DIA.L33	cited	direct	CH15.COR001 CH15.LEM007 CH15.PROP007 CH15.COR007 CH15.PROP008 CH15.COR008	qualified						Foundations/Review/Book_III_7_8.tsv
+CH15	DIA.L36	cited	direct	CH15.LEM006 CH15.THM006 CH15.COR006 CH15.THM008	checked						Foundations/Review/Book_V_15.tsv
+CH16	GEN.P01	cited	direct	CH16.PROP001 CH16.COR001 CH16.PROP002 CH16.COR003 CH16.LEM004 CH16.PROP004 CH16.COR005 CH16.PROP008 CH16.COR008	checked						Foundations/Review/Book_I.tsv
+CH16	GEN.P02	cited	direct	CH16.PROP001 CH16.COR002	translated						Foundations/Review/Book_I.tsv
+CH16	GEN.P03	cited	direct	CH16.THM003 CH16.LEM006 CH16.COR006 CH16.THM008 CH16.PROP008 CH16.COR008	translated						Foundations/Review/Book_I.tsv
+CH16	GEN.P04	cited	direct	CH16.LEM001 CH16.LEM002 CH16.COR002 CH16.LEM003 CH16.THM003 CH16.COR003 CH16.LEM004 CH16.THM004 CH16.COR004 CH16.LEM005 CH16.THM005 CH16.THM006	translated						Foundations/Review/Book_I.tsv
+CH16	GEN.P05	cited	direct	CH16.LEM005 CH16.THM005 CH16.PROP005 CH16.COR005	translated						Foundations/Review/Book_VIII_23_A_H.tsv
+CH16	GEN.P11	cited	direct	CH16.LEM007 CH16.LEM008	qualified						Foundations/Review/Book_I.tsv
+CH16	GEN.P13	cited	direct	CH16.COR007	qualified						Foundations/Review/Book_I.tsv
+CH16	GEN.P28	cited	direct	CH16.LEM007	translated						Foundations/Review/Book_II.tsv
+CH16	GEN.P29	cited	direct	CH16.THM004 CH16.LEM007 CH16.THM007 CH16.PROP007	checked						Foundations/Review/Book_II.tsv
+CH16	ISO.R10	cited	direct	CH16.LEM007	translated						Foundations/Review/Book_II.tsv
+CH16	ISO.R28	cited	direct	CH16.LEM007	checked						Foundations/Review/Book_III_7_8.tsv
+CH16	ISO.R29	cited	direct	CH16.LEM007	checked						Foundations/Review/Book_II.tsv
+CH16	ISO.R30	cited	direct	CH16.LEM001 CH16.LEM002 CH16.THM002 CH16.COR002 CH16.LEM003 CH16.THM003 CH16.PROP003 CH16.COR003 CH16.LEM004 CH16.THM004 CH16.COR004 CH16.LEM005 CH16.THM005 CH16.PROP005 CH16.LEM006 CH16.PROP006	translated						Foundations/Review/Book_I.tsv
+CH16	ISO.R34	cited	direct	CH16.COR007	checked						Foundations/Review/Book_I.tsv
+CH16	ISO.R38	cited	direct	CH16.PROP001 CH16.PROP002 CH16.LEM003 CH16.PROP004 CH16.COR004 CH16.COR005 CH16.PROP007 CH16.PROP008	checked						Foundations/Review/Book_I.tsv
+CH16	ISO.R39	cited	direct	CH16.LEM005 CH16.THM005 CH16.PROP005 CH16.THM006	checked						Foundations/Review/Book_VI_16.tsv
+CH16	PFM.L18	cited	direct	CH16.LEM007 CH16.THM007 CH16.COR007	checked						Foundations/Review/Book_II.tsv
+CH16	PFM.L19	cited	direct	CH16.LEM007 CH16.THM007 CH16.COR007	checked						Foundations/Review/Book_III_7_8.tsv
+CH16	DIA.L13	cited	direct	CH16.COR007	translated						Foundations/Review/Book_III_7_8.tsv
+CH16	DIA.L15	cited	direct	CH16.THM001	qualified						Foundations/Review/Book_II.tsv
+CH16	DIA.L40	cited	direct	CH16.THM001	checked						Foundations/Review/Book_II.tsv
+CH16	DIA.L44	cited	direct	CH16.THM001	checked						Foundations/Review/Book_II.tsv
+CH17	GEN.P01	cited	direct	CH17.COR001 CH17.LEM003 CH17.COR005 CH17.PROP006 CH17.COR008	checked						Foundations/Review/Book_I.tsv
+CH17	GEN.P02	cited	direct	CH17.THM005 CH17.THM008 CH17.COR008	translated						Foundations/Review/Book_I.tsv
+CH17	GEN.P03	cited	direct	CH17.COR006	translated						Foundations/Review/Book_I.tsv
+CH17	GEN.P04	cited	direct	CH17.PROP003 CH17.LEM004 CH17.PROP004	translated						Foundations/Review/Book_I.tsv
+CH17	GEN.P05	cited	direct	CH17.LEM001	translated						Foundations/Review/Book_VIII_23_A_H.tsv
+CH17	GEN.P06	cited	direct	CH17.THM001 CH17.LEM002 CH17.THM002 CH17.THM004 CH17.COR004 CH17.LEM005 CH17.PROP005 CH17.LEM006 CH17.THM006 CH17.LEM008 CH17.PROP008	translated						Foundations/Review/Book_I.tsv
+CH17	GEN.P23	cited	direct	CH17.THM002 CH17.PROP002 CH17.COR002	checked						Foundations/Review/Book_II.tsv
+CH17	GEN.P26	cited	direct	CH17.THM003 CH17.COR003 CH17.LEM007 CH17.THM007 CH17.PROP007 CH17.THM008 CH17.COR008	checked						Foundations/Review/Book_III_7_8.tsv
+CH17	GEN.P27	cited	direct	CH17.THM007 CH17.COR007	checked						Foundations/Review/Book_III_9.tsv
+CH17	GEN.P29	cited	direct	CH17.COR002	checked						Foundations/Review/Book_II.tsv
+CH17	GEN.P31	cited	direct	CH17.LEM003	qualified						Foundations/Review/Book_II.tsv
+CH17	ISO.R12	relocated	direct	CH17.LEM004	translated	26	Foundations/Review/Book_VI_17.tsv	qualified	CH06.THM003 CH17.LEM004	On a complete ternary packet with additive positive physical coordinate and a primitive colour character on each of $d$ axes, successive character differences give the source bound $(s)_d Z_{\min}^{-s-d}\prod_i 2|a_i|$. At a shared Laplace parameter $t$, an oriented full axis has factor $(1-u)(1-\omega^2u)$ for $u=e^{-t|a_i|}$ and a primitive third root $\omega$. Its modulus is at most $\sqrt{3}t|a_i|$. Expand a cut by its signed prefix corners before taking absolute values. A truncated direction need not cancel. Removing one vertex at constant weight leaves exactly one unit of charge per unit vertex weight.	Foundations/Review/Book_III_7_8.tsv
+CH17	ISO.R19	cited	direct	CH17.COR001 CH17.THM003 CH17.PROP004 CH17.LEM007	qualified						Foundations/Review/Book_I.tsv
+CH17	ISO.R22	cited	direct	CH17.LEM002 CH17.PROP002 CH17.COR002	qualified						Foundations/Review/Book_V_13_14.tsv
+CH17	ISO.R25	cited	direct	CH17.THM007 CH17.COR007	checked						Foundations/Review/Book_III_9.tsv
+CH17	ISO.R30	cited	direct	CH17.THM001 CH17.LEM004 CH17.THM004 CH17.COR004	translated						Foundations/Review/Book_I.tsv
+CH17	ISO.R37	cited	direct	CH17.THM001 CH17.THM005 CH17.PROP005	checked						Foundations/Review/Book_I.tsv
+CH17	ISO.R38	cited	direct	CH17.THM003 CH17.PROP004 CH17.COR005 CH17.PROP006 CH17.COR008	checked						Foundations/Review/Book_I.tsv
+CH17	ISO.R39	cited	direct	CH17.LEM001	checked						Foundations/Review/Book_VI_16.tsv
+CH17	ISO.R43	cited	direct	CH17.PROP001 CH17.THM004 CH17.COR004 CH17.THM008	qualified						Foundations/Review/Book_I.tsv
+CH17	DIA.L29	cited	direct	CH17.LEM003	checked						Foundations/Review/Book_II.tsv
+CH17	DIA.L30	scope	direct	CH17.LEM003	checked	26	Foundations/Review/Book_VI_17.tsv	checked	CH15.COR001 CH17.LEM003	Require pointwise domination, summing all proposed reserves at overlaps. A balanced mass fraction $b$ bounds every share between $b/3$ and $1-2b/3$, giving the source threshold $b\ge39/40$. Test each deletion on its actual event profile and divide by the surviving mass as in CH15.COR001. Removing a fraction $\alpha<1$ of the original mass gives the worst possible upper share $\min(1,(1-2b/3)/(1-\alpha))$ for unrestricted divisible mass. The equal energies $C_3=1/200$ for $(21,21,18)/60$ and $(22,19,19)/60$ give opposite answers to the cap.	Foundations/Review/Book_II.tsv
+CH17	DIA.L35	cited	direct	CH17.COR003 CH17.LEM007 CH17.THM007 CH17.PROP007	checked						Foundations/Review/Book_V_13_14.tsv
+CH17	DIA.L38	cited	direct	CH17.LEM003	translated						Foundations/Review/Book_V_13_14.tsv
+CH17	DIA.L41	relocated	direct	CH17.LEM004	translated	26	Foundations/Review/Book_VI_17.tsv	translated	CH06.THM004 CH17.LEM004	The minimum vertex weight retains a fraction at least $1/D$ with the equal-count profile. The source's sufficient threshold is $(1-2^{-6})/(39/40)=105/104$ for six switches. For a complete primitive binary cube of size $M=2^m$, the largest colour count is $K=(M+2)/3$ for even $m$ and $(M+1)/3$ for odd $m$. Under arbitrary positive weights of ratio at most $D$, the exact worst share is $DK/(DK+M-K)$, achieved by weighting one largest colour at the maximum and the complement at the minimum. At five and six switches this gives the sharp cutoff $D\le147/143$. The complete legal physical cube in CH06.THM004 uses additional structure.	Foundations/Review/Book_II.tsv
+CH17	DIA.L42	cited	direct	CH17.LEM004	qualified						Foundations/Review/Book_II.tsv
+CH18	GEN.P01	cited	direct	CH18.THM001 CH18.LEM004 CH18.THM005 CH18.LEM007	checked						Foundations/Review/Book_I.tsv
+CH18	GEN.P04	relocated	direct	CH18.THM001	translated	27	Foundations/Review/Book_VI_18_19.tsv	translated	CH16.LEM002 CH18.THM001	Delete frozen coordinates and count addresses with their multiplicities. With $g=\gcd(Q,h_1,\ldots,h_r)$ the generated coset has $Q/g$ cells. A full product of coordinate periods pushes to uniform counting measure there by equal kernel fibres. Its ambient TV is $1-1/g$. On the full $6$ by $6$ square, $2i+3j$ gives six votes per cell modulo six. Freezing $j$ leaves three cells with two votes apiece. For clipped or weighted populations insert the actual signed prefix discrepancies and retain the grid term.	Foundations/Review/Book_I.tsv
+CH18	GEN.P05	cited	direct	CH18.PROP001 CH18.PROP004 CH18.COR005	translated						Foundations/Review/Book_VIII_23_A_H.tsv
+CH18	GEN.P06	cited	direct	CH18.COR005 CH18.COR006 CH18.PROP007	translated						Foundations/Review/Book_I.tsv
+CH18	GEN.P31	cited	direct	CH18.LEM001 CH18.LEM002 CH18.COR002 CH18.LEM006 CH18.THM006 CH18.PROP006 CH18.PROP007 CH18.THM008	qualified						Foundations/Review/Book_II.tsv
+CH18	ISO.R30	cited	direct	CH18.LEM005 CH18.PROP006 CH18.PROP007	translated						Foundations/Review/Book_I.tsv
+CH18	ISO.R37	cited	direct	CH18.THM005 CH18.COR006	checked						Foundations/Review/Book_I.tsv
+CH18	ISO.R38	cited	direct	CH18.THM001 CH18.LEM004 CH18.COR006 CH18.LEM007 CH18.LEM008	checked						Foundations/Review/Book_I.tsv
+CH18	ISO.R39	cited	direct	CH18.COR001 CH18.PROP004	checked						Foundations/Review/Book_VI_16.tsv
+CH18	ISO.R43	cited	direct	CH18.THM004 CH18.THM005 CH18.PROP005 CH18.THM007 CH18.COR007	qualified						Foundations/Review/Book_I.tsv
+CH18	DIA.L35	cited	direct	CH18.THM001	checked						Foundations/Review/Book_V_13_14.tsv
+CH18	DIA.L38	cited	direct	CH18.THM002	translated						Foundations/Review/Book_V_13_14.tsv
+CH19	GEN.P13	cited	direct	CH19.LEM002	qualified						Foundations/Review/Book_I.tsv
+CH19	GEN.P15	cited	direct	CH19.LEM006 CH19.THM006 CH19.PROP006 CH19.LEM007	checked						Foundations/Review/Book_III_7_8.tsv
+CH19	GEN.P23	cited	direct	CH19.THM001 CH19.COR001 CH19.THM002 CH19.PROP002 CH19.COR006 CH19.COR007	checked						Foundations/Review/Book_II.tsv
+CH19	GEN.P24	cited	direct	CH19.PROP002 CH19.COR004	checked						Foundations/Review/Book_V_15.tsv
+CH19	GEN.P25	cited	direct	CH19.LEM008 CH19.COR008	checked						Foundations/Review/Book_III_7_8.tsv
+CH19	GEN.P26	cited	direct	CH19.PROP003	checked						Foundations/Review/Book_III_7_8.tsv
+CH19	GEN.P27	cited	direct	CH19.THM008	checked						Foundations/Review/Book_III_9.tsv
+CH19	GEN.P28	cited	direct	CH19.LEM002 CH19.THM002 CH19.COR002	translated						Foundations/Review/Book_II.tsv
+CH19	GEN.P29	cited	direct	CH19.THM001 CH19.PROP001 CH19.THM002 CH19.PROP005 CH19.COR005 CH19.COR008	checked						Foundations/Review/Book_II.tsv
+CH19	GEN.P30	relocated	direct	CH19.LEM003	qualified	27	Foundations/Review/Book_VI_18_19.tsv	translated	CH08.THM001 CH19.LEM003	Both $(R_V X)^k R_V$ and $(R_X Y)^v R_X$ retain the chronological legal tests, the terminal run and the endpoint indicator exactly once in the common coefficient. After leaving the reduced root, each prescribed X needs at most two preceding Vs. A saving of $d$ gives the multiplier bound $-d+4m+c-m\lambda$, with $\lambda=\log_2(3/2)$. At root one the compulsory V is charged separately. When C is the first X, its least total wait is three Vs. Intersect the actual gap boxes with the numerical cut before counting usable exchanges.	Foundations/Review/Book_III_7_8.tsv
+CH19	GEN.P31	cited	direct	CH19.COR002 CH19.LEM004 CH19.THM004 CH19.LEM005 CH19.THM005 CH19.PROP008 CH19.COR008	qualified						Foundations/Review/Book_II.tsv
+CH19	GEN.P32	cited	direct	CH19.COR001 CH19.PROP002	checked						Foundations/Review/Book_V_15.tsv
+CH19	ISO.R12	cited	direct	CH19.LEM004 CH19.THM004 CH19.PROP004	translated						Foundations/Review/Book_III_7_8.tsv
+CH19	ISO.R18	cited	direct	CH19.LEM006	checked						Foundations/Review/Book_III_7_8.tsv
+CH19	ISO.R19	cited	direct	CH19.PROP001	qualified						Foundations/Review/Book_I.tsv
+CH19	ISO.R22	cited	direct	CH19.LEM007 CH19.PROP007 CH19.THM008	qualified						Foundations/Review/Book_V_13_14.tsv
+CH19	ISO.R25	cited	direct	CH19.PROP003	checked						Foundations/Review/Book_III_9.tsv
+CH19	ISO.R26	cited	direct	CH19.THM006 CH19.PROP006 CH19.THM007 CH19.COR007 CH19.THM008	checked						Foundations/Review/Book_III_7_8.tsv
+CH19	ISO.R27	cited	direct	CH19.LEM008	checked						Foundations/Review/Book_V_15.tsv
+CH19	ISO.R28	cited	direct	CH19.THM007 CH19.THM008	checked						Foundations/Review/Book_III_7_8.tsv
+CH19	ISO.R29	cited	direct	CH19.PROP001	checked						Foundations/Review/Book_II.tsv
+CH19	ISO.R30	cited	direct	CH19.COR001 CH19.THM004 CH19.THM005	translated						Foundations/Review/Book_I.tsv
+CH19	ISO.R34	relocated	direct	CH19.LEM006	checked	27	Foundations/Review/Book_VI_18_19.tsv	qualified	CH07.LEM002 CH19.LEM006	For a clock satisfying CH07.LEM002, the spacing $Dj$ cancels the transfer denominator $D$. A stride $a$ in $j$ must be a unit at every observed prime for complete coverage. Moving waits within a fixed budget introduces the extra factor $c=M-D-(B-1)d$. In half-coordinates A and C give $c=-1,-2$, both ternary units. For $B=16$, $u=D=3$, $T=42$ and $w(u)=Mu/3$, both $M=2,8$ give full moving cycles modulo fifteen. The fifteen fixed-budget settings for $M=8$ give $11,6,1$ five times.	Foundations/Review/Book_I.tsv
+CH19	ISO.R36	cited	direct	CH19.PROP006	checked						Foundations/Review/Book_III_7_8.tsv
+CH19	ISO.R43	scope	direct	CH19.COR008	qualified	27	Foundations/Review/Book_VI_18_19.tsv	qualified	CH21.COR008 CH19.COR008 CH18.THM004 CH18.THM005 CH18.PROP005 CH18.THM007 CH18.COR007	A unit clock on $H$ addresses has TV $j(Q-j)/(HQ)$ with $j=[H]_Q$. For at most $d$ distinct primes through $p$ this is at most $p^d/(4H)$. Prime powers require the actual modulus. At $H=60$, $p=11$, the worst single-prime TV is $1/22$ while the full TV is $75/77$. CH21.COR008 specifies the short-window assumptions for necessity. A growing family in the cooperation estimate must control its quotient-dependent terms, label restrictions and cuts.	Foundations/Review/Book_I.tsv
+CH19	PFM.L01	cited	direct	CH19.THM003 CH19.THM006 CH19.LEM007	checked						Foundations/Review/Book_III_7_8.tsv
+CH19	PFM.L02	cited	direct	CH19.LEM003	checked						Foundations/Review/Book_III_7_8.tsv
+CH19	PFM.L03	cited	direct	CH19.THM006 CH19.COR006	checked						Foundations/Review/Book_III_9.tsv
+CH19	PFM.L04	cited	direct	CH19.THM003 CH19.COR006 CH19.COR008	checked						Foundations/Review/Book_III_9.tsv
+CH19	PFM.L05	cited	direct	CH19.LEM001 CH19.PROP003 CH19.PROP007	checked						Foundations/Review/Book_III_9.tsv
+CH19	PFM.L18	inspect	direct	CH19.LEM001	checked	27	Foundations/Review/Book_VI_18_19.tsv	checked	CH13.THM006 CH19.LEM001	Checked all twenty words at roots $7,31,133,3845$, their unique odd legal classes modulo $2\cdot3^k$, common layer within each row and consecutive outputs of widths $2,3,4,11$. In layer $(e,k)=(6,2)$ the parent $7+18t$ gives $49+128t,51+128t$ via CVC and VAVA. The pairs are disjoint. For unit votes and $t=0,1,2$ their ternary counts are $(2,2,2)$. Removing $307$ leaves two pairs and the unmatched $305$, with counts $(2,1,2)$ and TV $2/15$. Charge each endpoint once. Preserving gaps under a simultaneous exchange gives no coverage of missing endpoints.	Foundations/Review/Book_II.tsv
+CH19	PFM.L19	cited	direct	CH19.LEM002 CH19.LEM007 CH19.PROP007 CH19.THM008	checked						Foundations/Review/Book_III_7_8.tsv
+CH19	PFM.L26	cited	direct	CH19.COR003	checked						Foundations/Review/Book_V_15.tsv
+CH19	DIA.L14	cited	direct	CH19.COR005 CH19.LEM006 CH19.THM007 CH19.LEM008	checked						Foundations/Review/Book_II.tsv
+CH19	DIA.L15	cited	direct	CH19.LEM003 CH19.LEM004	qualified						Foundations/Review/Book_II.tsv
+CH19	DIA.L16	cited	direct	CH19.THM003 CH19.LEM006	translated						Foundations/Review/Book_II.tsv
+CH19	DIA.L17	cited	direct	CH19.THM003 CH19.LEM006 CH19.THM006	checked						Foundations/Review/Book_II.tsv
+CH19	DIA.L18	cited	direct	CH19.PROP006	translated						Foundations/Review/Book_III_9.tsv
+CH19	DIA.L19	cited	direct	CH19.LEM008	translated						Foundations/Review/Book_III_9.tsv
+CH19	DIA.L29	cited	direct	CH19.LEM001 CH19.THM001 CH19.PROP001 CH19.THM002 CH19.COR002 CH19.PROP003 CH19.COR004 CH19.LEM005 CH19.COR007	checked						Foundations/Review/Book_II.tsv
+CH19	DIA.L30	cited	direct	CH19.LEM001 CH19.THM001 CH19.COR001 CH19.PROP003 CH19.COR004 CH19.COR007	checked						Foundations/Review/Book_II.tsv
+CH19	DIA.L39	relocated	direct	CH19.LEM004	translated	27	Foundations/Review/Book_VI_18_19.tsv	translated	CH06.THM005 CH19.LEM004	With $a$ fixed As and $f$ free A/C choices, the reference signed mean is $(-1)^a((1-2^s)/(1+2^s))^f$. The source specialization uses $s=3/2$. Physical weights at $9/8$ have their own bounds in CH06.THM005. Since $e=\#A+2\#C+2\#V$, every exact expenditure fibre has $\sigma=(-1)^e$. Conditioning on unordered exponent pairs even preserves the number of As. Their order switches leave orientation fixed when the observed residue changes.	Foundations/Review/Book_I.tsv
+CH19	DIA.L40	cited	direct	CH19.LEM003 CH19.LEM004 CH19.PROP004	checked						Foundations/Review/Book_II.tsv
+CH19	DIA.L41	cited	direct	CH19.LEM001 CH19.COR002 CH19.THM003 CH19.COR006	translated						Foundations/Review/Book_II.tsv
+CH19	DIA.L42	cited	direct	CH19.COR003 CH19.THM004 CH19.PROP004	qualified						Foundations/Review/Book_II.tsv
+CH19	DIA.L43	cited	direct	CH19.COR006	translated						Foundations/Review/Book_II.tsv
+CH19	DIA.L44	cited	direct	CH19.COR003 CH19.PROP004	checked						Foundations/Review/Book_II.tsv
+CH19	DIA.L45	cited	direct	CH19.COR003 CH19.COR008	translated						Foundations/Review/Book_II.tsv
+CH20	GEN.P01	cited	direct	CH20.LEM001 CH20.PROP005 CH20.COR007 CH20.LEM008 CH20.THM008 CH20.PROP008	checked						Foundations/Review/Book_I.tsv
+CH20	GEN.P02	cited	direct	CH20.THM001 CH20.PROP001 CH20.COR001 CH20.LEM003 CH20.THM005 CH20.PROP005 CH20.COR005 CH20.PROP006 CH20.COR008	translated						Foundations/Review/Book_I.tsv
+CH20	GEN.P03	relocated	direct	CH20.LEM001	translated	28	Foundations/Review/Book_VII_20_21.tsv	translated	CH01.LEM001 CH20.LEM001	The finite product of the projected prime axes has exactly $Q=\prod_{q\in S}q$ addresses. CRT makes a unit step one cycle of length $Q$. The $p(p-1)$ consecutive integers occupy $\min(L,Q)$ addresses, with one additional visit to each of $[L]_Q$ cells above the common quotient. The full support $P$ has TV $1-L/P$ when $L\le P$. At integer cutoff four there are two full turns of six cells. At thirteen the 156 addresses out of 30,030 give TV $383/385$.	Foundations/Review/Book_I.tsv
+CH20	GEN.P04	cited	direct	CH20.COR005	translated						Foundations/Review/Book_I.tsv
+CH20	GEN.P05	cited	direct	CH20.LEM001 CH20.THM001	translated						Foundations/Review/Book_VIII_23_A_H.tsv
+CH20	GEN.P06	cited	direct	CH20.PROP001 CH20.COR001 CH20.LEM002 CH20.THM002 CH20.COR002 CH20.PROP003 CH20.COR003 CH20.LEM005 CH20.THM005 CH20.COR005 CH20.LEM008	translated						Foundations/Review/Book_I.tsv
+CH20	GEN.P07	cited	direct	CH20.LEM006 CH20.THM006 CH20.PROP006 CH20.COR006	checked						Foundations/Review/Book_VII_20_21.tsv
+CH20	GEN.P08	scope	direct	CH20.LEM006	checked	28	Foundations/Review/Book_VII_20_21.tsv	qualified	CH22.THM001 CH20.LEM006	For a uniform translation of one fixed menu, the two positions at lag $h$ exclude $2\nu_q-|T_q\cap(T_q-dh)|$ starting residues at $q$. Multiply the allowed fractions and count the $2(L-h)$ ordered pairs. At $p=13$, $d=1$, $L=156$, the variance is $338320/231231$. The scores 26 through 33 occur with multiplicities 28, 420, 3032, 7744, 9208, 6704, 2546 and 348. The designated interval attains the largest score. Neither the variance alone nor an assumption of independent rows gives its value.	Foundations/Review/Book_VII_22.tsv
+CH20	GEN.P09	cited	direct	CH20.LEM006	checked						Foundations/Review/Book_VII_22.tsv
+CH20	GEN.P10	cited	direct	CH20.COR002 CH20.THM003 CH20.COR003 CH20.LEM006 CH20.THM006 CH20.COR006 CH20.COR008	checked						Foundations/Review/Book_VII_20_21.tsv
+CH20	GEN.P31	cited	direct	CH20.LEM007 CH20.COR007	qualified						Foundations/Review/Book_II.tsv
+CH20	ISO.R37	cited	direct	CH20.PROP001 CH20.COR001 CH20.PROP002 CH20.PROP003 CH20.LEM005	checked						Foundations/Review/Book_I.tsv
+CH20	ISO.R38	cited	direct	CH20.LEM001 CH20.THM001 CH20.PROP001 CH20.THM002 CH20.LEM003 CH20.PROP005 CH20.PROP006 CH20.LEM008 CH20.THM008 CH20.PROP008	checked						Foundations/Review/Book_I.tsv
+CH20	ISO.R39	cited	direct	CH20.LEM001 CH20.COR003 CH20.PROP005	checked						Foundations/Review/Book_VI_16.tsv
+CH20	ISO.R40	cited	direct	CH20.THM006 CH20.PROP006 CH20.COR006	checked						Foundations/Review/Book_VII_22.tsv
+CH20	ISO.R41	cited	direct	CH20.LEM006	translated						Foundations/Review/Book_VII_22.tsv
+CH20	ISO.R42	cited	direct	CH20.COR002 CH20.THM003 CH20.LEM006 CH20.THM006 CH20.COR008	checked						Foundations/Review/Book_VII_20_21.tsv
+CH20	ISO.R43	cited	direct	CH20.THM001 CH20.COR001 CH20.THM005 CH20.COR005 CH20.COR006 CH20.THM007 CH20.PROP008 CH20.COR008	qualified						Foundations/Review/Book_I.tsv
+CH20	PFM.L17	cited	direct	CH20.LEM002 CH20.LEM005	checked						Foundations/Review/Book_V_13_14.tsv
+CH21	GEN.P01	cited	direct	CH21.LEM001 CH21.THM001 CH21.COR001 CH21.LEM003 CH21.THM003 CH21.PROP003 CH21.COR003 CH21.LEM005 CH21.LEM006 CH21.COR006 CH21.LEM007 CH21.THM007 CH21.PROP007 CH21.COR007 CH21.LEM008 CH21.PROP008	checked						Foundations/Review/Book_I.tsv
+CH21	GEN.P02	cited	direct	CH21.THM001 CH21.PROP001 CH21.COR001 CH21.PROP002 CH21.THM007 CH21.COR008	translated						Foundations/Review/Book_I.tsv
+CH21	GEN.P03	relocated	direct	CH21.LEM001	translated	28	Foundations/Review/Book_VII_20_21.tsv	translated	CH02.THM001 CH21.LEM001	On each observed squarefree product $Q$, let $g=\gcd(Q,d)$ and $R=Q/g$. Two samples have the same address exactly when their indices agree modulo $R$. In the accessible coset, subtract $a$, divide by $g$ and multiply by the inverse of $d/g$ modulo $R$ to obtain the successor cycle. For $R=1$ use the one-cell law. This argument holds separately for every support, even when the observed prime set varies with $L$.	Foundations/Review/Book_I.tsv
+CH21	GEN.P04	cited	direct	CH21.LEM001 CH21.THM006 CH21.PROP008 CH21.COR008	translated						Foundations/Review/Book_I.tsv
+CH21	GEN.P05	cited	direct	CH21.LEM001	translated						Foundations/Review/Book_VIII_23_A_H.tsv
+CH21	GEN.P06	cited	direct	CH21.PROP001 CH21.LEM002 CH21.THM002 CH21.PROP002 CH21.COR002 CH21.LEM004 CH21.PROP004 CH21.COR004 CH21.THM006 CH21.COR006 CH21.COR008	translated						Foundations/Review/Book_I.tsv
+CH21	GEN.P07	cited	direct	CH21.LEM005 CH21.THM005 CH21.PROP005 CH21.COR005 CH21.COR008	checked						Foundations/Review/Book_VII_20_21.tsv
+CH21	GEN.P08	cited	direct	CH21.THM005 CH21.LEM008 CH21.THM008	checked						Foundations/Review/Book_VII_22.tsv
+CH21	GEN.P10	cited	direct	CH21.PROP005 CH21.COR005	checked						Foundations/Review/Book_VII_20_21.tsv
+CH21	GEN.P13	relocated	direct	CH21.LEM001	qualified	28	Foundations/Review/Book_VII_20_21.tsv	translated	CH07.LEM002 CH21.LEM001	Legal launch times $t_0+Dj$ remove exactly the input valuation of $D$ in the affine slope. On supported clocks the daughter difference for a stride $d$ has valuation $v_q(d)+v_q(i-j)$. Modulo $Q$ the period is $R=Q/\gcd(Q,d)$ and a turn fills precisely one coset. The optimum $E_R(L)$ concerns that coset. A full ambient cycle requires a unit stride. These are moving daughter indices, with no compensation from a terminal reserve.	Foundations/Review/Book_I.tsv
+CH21	GEN.P28	relocated	direct	CH21.PROP006	translated	28	Foundations/Review/Book_VII_20_21.tsv	checked	CH04.THM003 CH21.PROP006	For one fixed legal word of X-depth $k$ at root $x$, take $M_*=M/\gcd(M,3x+1)$ for $M$ coprime to six. Putting $\tau=\operatorname{ord}_{M_*}(4)$, with order one at modulus one, the occupied numerical slice is one class modulo $T=\tau/\gcd(\tau,3^k)$. At 109 the powers $4^9$ and $4^6$ are $-1$ and 63, so the order is 18. At root 1 the periods for depths zero through two are 18, 6 and 2. At root 145 the factor $3x+1=436$ cancels 109. The slice clock describes the launch index. The starting index for a prescribed accelerated itinerary has its own binary precision.	Foundations/Review/Book_II.tsv
+CH21	GEN.P29	cited	direct	CH21.LEM006 CH21.PROP006 CH21.COR008	checked						Foundations/Review/Book_II.tsv
+CH21	GEN.P31	cited	direct	CH21.THM006 CH21.PROP006 CH21.COR006 CH21.COR008	qualified						Foundations/Review/Book_II.tsv
+CH21	ISO.R19	scope	direct	CH21.COR006	qualified	28	Foundations/Review/Book_VII_20_21.tsv	qualified	CH07.THM005 CH21.COR006	With $N=bQ+j$ equally weighted consecutive samples in a permutation cycle, $j$ cells have $b+1$ votes and the others have $b$. The optimal TV is $j(Q-j)/(NQ)$, giving $10/99$ at $N=22,Q=9$. For prepared ACV leaves give leaf $w$ mass $2^{-e_w}$ and divide it equally among its launches. The labelled TV is the weighted mean of the leaf defects. Grouping cannot increase it. A common numerical ceiling need not produce those weights. In CH21.COR006 it is the fair switch law and the two modular power conditions that prove rounding for the offsets.	Foundations/Review/Book_I.tsv
+CH21	ISO.R29	relocated	direct	CH21.COR006	checked	28	Foundations/Review/Book_VII_20_21.tsv	translated	CH16.LEM007 CH21.COR006	For the integral affine test $w(u)=(Mu-d)/D$ in lowest slope terms, legality and output modulo $q$ have least joint period $Dq/\gcd(M,q)$ on the full integer carrier. Thus $k$ ACV divisions and $r$ output trits require $k+r$ input trits before extra restrictions. On a legal launch fibre a prescribed stride $h$ retains exactly $3^r/\gcd(3^r,h)$ ternary cells in a full turn. At root 1 the empty word restricted to outputs equal to one modulo seven has index step three and a fixed first trit. The unit condition concerns the actual index direction after selection.	Foundations/Review/Book_II.tsv
+CH21	ISO.R30	cited	direct	CH21.THM006 CH21.PROP006 CH21.COR008	translated						Foundations/Review/Book_I.tsv
+CH21	ISO.R38	cited	direct	CH21.LEM001 CH21.THM001 CH21.PROP001 CH21.COR001 CH21.LEM002 CH21.LEM003 CH21.THM003 CH21.PROP003 CH21.LEM006 CH21.THM007 CH21.COR007 CH21.LEM008 CH21.PROP008 CH21.COR008	checked						Foundations/Review/Book_I.tsv
+CH21	ISO.R39	cited	direct	CH21.LEM001 CH21.COR008	checked						Foundations/Review/Book_VI_16.tsv
+CH21	ISO.R40	cited	direct	CH21.LEM005 CH21.THM005	checked						Foundations/Review/Book_VII_22.tsv
+CH21	ISO.R43	cited	direct	CH21.THM001 CH21.PROP001 CH21.COR001 CH21.THM002 CH21.PROP002 CH21.THM003 CH21.THM004 CH21.COR004 CH21.PROP005 CH21.COR005 CH21.COR008	qualified						Foundations/Review/Book_I.tsv
+CH22	GEN.P05	cited	direct	CH22.LEM001 CH22.COR004 CH22.PROP006 CH22.COR008	translated						Foundations/Review/Book_VIII_23_A_H.tsv
+CH22	GEN.P06	cited	direct	CH22.LEM002 CH22.THM002 CH22.COR002 CH22.LEM003 CH22.LEM008 CH22.THM008 CH22.PROP008 CH22.COR008	translated						Foundations/Review/Book_I.tsv
+CH22	GEN.P07	cited	direct	CH22.LEM001 CH22.THM001 CH22.LEM002 CH22.PROP002 CH22.LEM004 CH22.THM004 CH22.PROP004 CH22.COR004 CH22.LEM006 CH22.LEM007 CH22.THM007 CH22.PROP007 CH22.COR007 CH22.LEM008 CH22.THM008 CH22.COR008	checked						Foundations/Review/Book_VII_20_21.tsv
+CH22	GEN.P08	cited	direct	CH22.LEM001 CH22.THM001 CH22.PROP001 CH22.COR001 CH22.THM002 CH22.PROP002 CH22.COR002 CH22.LEM003 CH22.THM003 CH22.PROP003 CH22.COR003 CH22.PROP004 CH22.LEM006 CH22.THM006 CH22.PROP006 CH22.COR006 CH22.PROP008 CH22.COR008	checked						Foundations/Review/Book_VII_22.tsv
+CH22	GEN.P09	cited	direct	CH22.PROP001 CH22.COR001 CH22.COR003 CH22.THM005 CH22.THM006 CH22.COR006	checked						Foundations/Review/Book_VII_22.tsv
+CH22	GEN.P10	cited	direct	CH22.THM003 CH22.COR003 CH22.THM004 CH22.LEM005 CH22.THM005 CH22.PROP005 CH22.COR005 CH22.THM006 CH22.THM007 CH22.COR007 CH22.COR008	checked						Foundations/Review/Book_VII_20_21.tsv
+CH22	ISO.R37	cited	direct	CH22.LEM002 CH22.LEM008	checked						Foundations/Review/Book_I.tsv
+CH22	ISO.R38	cited	direct	CH22.THM001 CH22.LEM003 CH22.LEM004 CH22.THM004 CH22.THM005 CH22.PROP007 CH22.PROP008 CH22.COR008	checked						Foundations/Review/Book_I.tsv
+CH22	ISO.R39	cited	direct	CH22.LEM001 CH22.COR004 CH22.COR008	checked						Foundations/Review/Book_VI_16.tsv
+CH22	ISO.R40	cited	direct	CH22.LEM001 CH22.THM001 CH22.PROP001 CH22.COR001 CH22.LEM002 CH22.THM002 CH22.PROP002 CH22.COR002 CH22.LEM003 CH22.THM003 CH22.PROP003 CH22.LEM004 CH22.PROP004 CH22.LEM006 CH22.PROP006 CH22.LEM007 CH22.COR007 CH22.LEM008 CH22.THM008 CH22.COR008	checked						Foundations/Review/Book_VII_22.tsv
+CH22	ISO.R41	cited	direct	CH22.PROP001 CH22.COR001 CH22.COR003 CH22.THM005 CH22.THM006 CH22.COR006	translated						Foundations/Review/Book_VII_22.tsv
+CH22	ISO.R42	cited	direct	CH22.THM003 CH22.COR003 CH22.LEM005 CH22.THM005 CH22.PROP005 CH22.COR005 CH22.LEM007 CH22.THM007 CH22.COR008	checked						Foundations/Review/Book_VII_20_21.tsv
+CH22	ISO.R43	cited	direct	CH22.PROP003 CH22.THM004 CH22.PROP004 CH22.PROP005 CH22.COR005 CH22.PROP007 CH22.COR007 CH22.PROP008 CH22.COR008	qualified						Foundations/Review/Book_I.tsv
+CH23	GEN.P01	cited	direct	CH23.LEM002 CH23.THM002 CH23.COR002 CH23.PROP005 CH23.PROP008 CH23.COR008 CH23.THM012 CH23.PROP012 CH23.THM017 CH23.PROP014 CH23.THM024 CH23.PROP015 CH23.THM026 CH23.COR017 CH23.THM027 CH23.THM028 CH23.THM030 CH23.THM033 CH23.COR019 CH23.THM037 CH23.PROP018 CH23.THM039	checked						Foundations/Review/Book_I.tsv
+CH23	GEN.P02	cited	direct	CH23.COR002 CH23.COR008 CH23.THM012 CH23.COR012	translated						Foundations/Review/Book_I.tsv
+CH23	GEN.P03	cited	direct	CH23.COR004 CH23.COR008	translated						Foundations/Review/Book_I.tsv
+CH23	GEN.P04	cited	direct	CH23.THM002 CH23.LEM003 CH23.THM003 CH23.PROP003 CH23.COR003 CH23.LEM004 CH23.COR004 CH23.COR008	translated						Foundations/Review/Book_I.tsv
+CH23	GEN.P05	cited	direct	CH23.LEM001 CH23.THM001 CH23.LEM002 CH23.PROP002 CH23.LEM004 CH23.THM004 CH23.PROP004 CH23.COR004 CH23.LEM007 CH23.PROP007 CH23.LEM008 CH23.COR008 CH23.THM031 CH23.THM036	translated						Foundations/Review/Book_VIII_23_A_H.tsv
+CH23	GEN.P06	cited	direct	CH23.THM001 CH23.PROP001 CH23.LEM003 CH23.PROP003 CH23.COR003 CH23.THM005 CH23.COR007 CH23.LEM008 CH23.COR008 CH23.LEM010 CH23.THM011 CH23.LEM011 CH23.LEM012 CH23.PROP012 CH23.THM015 CH23.COR013 CH23.THM016 CH23.PROP013 CH23.THM018 CH23.COR015 CH23.THM024 CH23.THM028 CH23.THM029 CH23.PROP016 CH23.THM030 CH23.THM031 CH23.THM040 CH23.THM041 CH23.THM042 CH23.THM043	translated						Foundations/Review/Book_I.tsv
+CH23	GEN.P10	cited	direct	CH23.LEM007 CH23.THM007 CH23.PROP007 CH23.COR008 CH23.LEM010 CH23.THM011 CH23.COR010	checked						Foundations/Review/Book_VII_20_21.tsv
+CH23	GEN.P15	cited	direct	CH23.PROP001 CH23.LEM006 CH23.THM006 CH23.PROP006 CH23.COR006 CH23.COR008	checked						Foundations/Review/Book_III_7_8.tsv
+CH23	GEN.P23	cited	direct	CH23.LEM001 CH23.THM006 CH23.THM008 CH23.COR008	checked						Foundations/Review/Book_II.tsv
+CH23	GEN.P24	cited	direct	CH23.COR001 CH23.PROP002 CH23.THM008 CH23.COR008	checked						Foundations/Review/Book_V_15.tsv
+CH23	GEN.P28	cited	direct	CH23.COR008	translated						Foundations/Review/Book_II.tsv
+CH23	GEN.P29	cited	direct	CH23.COR005 CH23.LEM006 CH23.COR006 CH23.THM008 CH23.COR008	checked						Foundations/Review/Book_II.tsv
+CH23	GEN.P30	cited	direct	CH23.PROP006 CH23.THM008 CH23.PROP008 CH23.COR008	qualified						Foundations/Review/Book_III_7_8.tsv
+CH23	GEN.P31	cited	direct	CH23.THM003 CH23.LEM005 CH23.THM005 CH23.PROP005 CH23.COR005 CH23.COR008 CH23.COR009 CH23.THM032 CH23.THM033 CH23.PROP017	qualified						Foundations/Review/Book_II.tsv
+CH23	GEN.P32	cited	direct	CH23.LEM001 CH23.COR001 CH23.COR008 CH23.THM032 CH23.PROP017	checked						Foundations/Review/Book_V_15.tsv
+CH23	ISO.R22	cited	direct	CH23.LEM001 CH23.THM006 CH23.THM008 CH23.COR008	qualified						Foundations/Review/Book_V_13_14.tsv
+CH23	ISO.R26	cited	direct	CH23.PROP001 CH23.LEM006 CH23.THM006 CH23.PROP006 CH23.COR006 CH23.COR008	checked						Foundations/Review/Book_III_7_8.tsv
+CH23	ISO.R27	cited	direct	CH23.LEM001 CH23.COR001 CH23.PROP002 CH23.THM008 CH23.COR008	checked						Foundations/Review/Book_V_15.tsv
+CH23	ISO.R28	cited	direct	CH23.THM006 CH23.COR006 CH23.COR008 CH23.THM035	checked						Foundations/Review/Book_III_7_8.tsv
+CH23	ISO.R29	cited	direct	CH23.COR006 CH23.COR008	checked						Foundations/Review/Book_II.tsv
+CH23	ISO.R30	cited	direct	CH23.LEM003 CH23.THM003 CH23.PROP003 CH23.COR003 CH23.THM005 CH23.COR008	translated						Foundations/Review/Book_I.tsv
+CH23	ISO.R37	cited	direct	CH23.PROP001 CH23.LEM004 CH23.COR004 CH23.COR007 CH23.COR008	checked						Foundations/Review/Book_I.tsv
+CH23	ISO.R38	cited	direct	CH23.LEM002 CH23.THM002 CH23.COR002 CH23.PROP008 CH23.COR008 CH23.THM028 CH23.THM029 CH23.THM033	checked						Foundations/Review/Book_I.tsv
+CH23	ISO.R39	cited	direct	CH23.THM001 CH23.THM002 CH23.PROP002 CH23.LEM004 CH23.THM004 CH23.PROP004 CH23.COR004 CH23.LEM008 CH23.COR008	checked						Foundations/Review/Book_VI_16.tsv
+CH23	ISO.R40	cited	direct	CH23.LEM007 CH23.COR008	checked						Foundations/Review/Book_VII_22.tsv
+CH23	ISO.R41	cited	direct	CH23.LEM007 CH23.COR008	translated						Foundations/Review/Book_VII_22.tsv
+CH23	ISO.R42	cited	direct	CH23.THM007 CH23.PROP007 CH23.COR008	checked						Foundations/Review/Book_VII_20_21.tsv
+CH23	ISO.R43	cited	direct	CH23.COR002 CH23.THM004 CH23.THM007 CH23.PROP007 CH23.COR007 CH23.LEM008 CH23.THM008 CH23.PROP008 CH23.COR008 CH23.LEM009 CH23.THM009 CH23.THM010 CH23.LEM010 CH23.COR010 CH23.COR011 CH23.COR012 CH23.THM013 CH23.THM014 CH23.LEM012 CH23.THM015 CH23.THM016 CH23.THM017	qualified						Foundations/Review/Book_I.tsv
+CH23	DIA.L41	cited	direct	CH23.LEM005 CH23.PROP005 CH23.COR008	translated						Foundations/Review/Book_II.tsv
+CH23	DIA.L42	cited	direct	CH23.LEM005 CH23.THM005 CH23.COR005 CH23.COR008	qualified						Foundations/Review/Book_II.tsv
+CH23	DIA.L43	cited	direct	CH23.COR005 CH23.COR008	translated						Foundations/Review/Book_II.tsv
+CH23	DIA.L44	cited	direct	CH23.COR005 CH23.COR008	checked						Foundations/Review/Book_II.tsv
+CH23	DIA.L45	cited	direct	CH23.COR005 CH23.COR008	translated						Foundations/Review/Book_II.tsv
+CH24	GEN.P10	cited	direct	CH24.PROP001 CH24.COR001 CH24.LEM002 CH24.THM002 CH24.PROP002 CH24.COR002 CH24.LEM003 CH24.THM003 CH24.PROP003 CH24.COR003	checked						Foundations/Review/Book_VII_20_21.tsv
+CH24	GEN.P14	cited	direct	CH24.LEM005 CH24.THM005 CH24.COR005	checked						Foundations/Review/Book_III_7_8.tsv
+CH24	GEN.P17	cited	direct	CH24.THM005 CH24.COR005 CH24.THM008	translated						Foundations/Review/Book_III_7_8.tsv
+CH24	GEN.P21	cited	direct	CH24.LEM005 CH24.PROP005 CH24.COR005	checked						Foundations/Review/Book_III_7_8.tsv
+CH24	GEN.P22	cited	direct	CH24.LEM005 CH24.PROP005	checked						Foundations/Review/Book_III_7_8.tsv
+CH24	GEN.P23	cited	direct	CH24.LEM006 CH24.PROP006 CH24.COR006	checked						Foundations/Review/Book_II.tsv
+CH24	GEN.P24	cited	direct	CH24.COR003 CH24.THM007	checked						Foundations/Review/Book_V_15.tsv
+CH24	GEN.P27	cited	direct	CH24.PROP004 CH24.COR004	checked						Foundations/Review/Book_III_9.tsv
+CH24	GEN.P32	cited	direct	CH24.LEM001 CH24.THM006 CH24.COR006	checked						Foundations/Review/Book_V_15.tsv
+CH24	ISO.R13	inspect	cross-reference	NONE	qualified	32	Foundations/Review/Book_VIII_24.tsv	qualified	CH03.LEM003 CH03.THM002 CH24.THM008	For $u=(x+1)/2$, legality of $A^r$ requires $3^r\mid u$ and legality of $C^r$ requires $3^r\mid u-1$. These tests suffice by the successive ratios $2/3$ and $4/3$ in the shifted coordinates. The smallest launches away from the C loop are $3^r$ and $1+3^r$. Nonpositive affine offsets give the ceiling $u2^h$. At the two stated costs the integer ceilings are 27 and 24, selecting 16 and 14 in their respective classes modulo 27. Prefixing realizes all continuations of a reached root. A proper descendant cannot return to 1, whose sole parent uses the C loop. Universality of that embedding requires numerical coverage.	Foundations/Review/Book_I.tsv
+CH24	ISO.R20	cited	direct	CH24.PROP005 CH24.COR005	checked						Foundations/Review/Book_III_7_8.tsv
+CH24	ISO.R21	cited	direct	CH24.PROP006	checked						Foundations/Review/Book_III_7_8.tsv
+CH24	ISO.R22	cited	direct	CH24.COR006	qualified						Foundations/Review/Book_V_13_14.tsv
+CH24	ISO.R27	cited	direct	CH24.COR003 CH24.THM007 CH24.COR007	checked						Foundations/Review/Book_V_15.tsv
+CH24	ISO.R35	cited	direct	CH24.LEM005 CH24.THM005 CH24.PROP005 CH24.COR005	translated						Foundations/Review/Book_III_7_8.tsv
+CH24	ISO.R42	cited	direct	CH24.PROP001 CH24.LEM002 CH24.THM002 CH24.PROP002 CH24.COR002 CH24.LEM003 CH24.THM003	checked						Foundations/Review/Book_VII_20_21.tsv
+CH24	ISO.R43	cited	direct	CH24.LEM001 CH24.THM001 CH24.COR001 CH24.LEM002 CH24.THM002 CH24.COR002 CH24.LEM003 CH24.THM003 CH24.PROP003 CH24.CONJ001	qualified						Foundations/Review/Book_I.tsv
+CH24	PFM.L05	cited	direct	CH24.LEM004 CH24.LEM006 CH24.THM006 CH24.PROP006 CH24.PROP008 CH24.COR008 CH24.CONJ002	checked						Foundations/Review/Book_III_9.tsv
+CH24	PFM.L06	cited	direct	CH24.THM006 CH24.COR008 CH24.CONJ002	checked						Foundations/Review/Book_I.tsv
+CH24	PFM.L14	relocated	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	checked	CH09.PROP004 CH03.PROP002	The path $VAV^2A^3VC$ passes through $5,3,13,53,35,23,15,61$ and reaches $81$ with $(k,v,e)=(5,4,14)$. The half-coordinate 41 is the sole representative of its class modulo 81 below the ceiling 67. Applying V to $3^n$ and then $j\le n$ Cs gives $1+4^{j+1}3^{n-j}$. At $j=n-1$ the next V value plus one is $6(1+2^{2n+1})$, giving A-depth $2+v_3(2n+1)$. For $n=4$ the penultimate value 769 therefore prepares exactly four As.	Foundations/Review/Book_III_9.tsv
+CH24	PFM.L15	relocated	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	checked	CH09.PROP004 CH09.THM007 CH03.PROP002	From the half-coordinate 385 the successive values are $304,160,142,56,223,88,52,46,61,16,14$. The first two upper rails use $4\cdot385-1=3^4\cdot19$ and $4\cdot304-1=3^5\cdot5$. At 61 the lower rail gives 16, hence the odd descent $121\to31$, followed by $CA$ to 27. Add the prefix costs $(8,5,22)$ to $(32,3,46)$ for $(40,8,68)$ in X,V,exponent order. The route proves attainability. Unique reduced decoding forces its costs, while the separate maximum calculation at eight Vs controls competing endpoints.	Foundations/Review/Book_III_9.tsv
+CH24	PFM.L22	cited	direct	CH24.LEM004 CH24.THM004 CH24.PROP004 CH24.COR004	checked						Foundations/Review/Book_III_7_8.tsv
+CH24	PFM.L23	cited	direct	CH24.LEM004 CH24.THM004 CH24.LEM006 CH24.THM006 CH24.COR006	translated						Foundations/Review/Book_I.tsv
+CH24	PFM.L24	cited	direct	CH24.LEM007 CH24.THM007 CH24.COR007 CH24.THM008	translated						Foundations/Review/Book_VIII_24.tsv
+CH24	PFM.L25	cited	direct	CH24.LEM007 CH24.THM007 CH24.PROP007 CH24.COR007 CH24.LEM008 CH24.PROP008	checked						Foundations/Review/Book_VIII_24.tsv
+CH24	PFM.L26	cited	direct	CH24.THM007 CH24.PROP007	checked						Foundations/Review/Book_V_15.tsv
+CH24	DIA.L20	cited	direct	CH24.THM004 CH24.PROP004 CH24.COR004	translated						Foundations/Review/Book_III_9.tsv
+CH24	DIA.L21	inspect	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	checked	CH03.LEM003 CH24.LEM004	Reversing $j$ As multiplies $y+1$ by $(3/2)^j$ and reversing $j$ Cs multiplies $y-1$ by $(3/4)^j$. Oddness therefore requires $-1\bmod2^{j+1}$ and $1\bmod2^{2j+1}$ respectively. The unpruned $A^{2j}$ and $C^j$ cylinders each occupy fraction $4^{-j}$ of the odds. On any suffix from $z$ to $y$ with $a$ As, C and V never decrease the coordinate plus one. Thus $z+1\le(3/2)^a(y+1)\le(3/2)^k(y+1)$ for every earlier state on a path of at most $k$ Xs.	Foundations/Review/Book_I.tsv
+CH24	DIA.L22	relocated	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	qualified	CH03.PROP005 CH09.PROP004	A prefix $(2^ex+b)/3^d$ followed by $A^j$ selects $x\equiv-2^{-e}(b+3^d)\bmod3^{d+j}$. On consecutive legal prefix indices the outputs advance by $2^{e+1}$, a unit modulo $3^j$. The lower bound $\lfloor N/3^j\rfloor$ counts returns only on a consecutive segment satisfying the size condition. For $CA^{j-1}$ the landing plus one is $(2/3)^j(2x+1)$. At $x=121$ and $j=n=5$, $2x+1=243=(3/2)^5\cdot2^5$ reaches the allowed boundary, giving 31.	Foundations/Review/Book_I.tsv
+CH24	DIA.L23	relocated	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	checked	CH03.THM006 CH24.PROP007	Strip all terminal Vs to a seed $z$ and write $z+1=2^aM$ with $M$ odd. If $3^aM\equiv3\bmod4$, the lower rail has $\ell=a$. Otherwise the upper rail has $\ell=a-1$, positive since $a=1$ here would imply $z\equiv5\bmod8$. This partitions the odds with no coprimality test on $M$. The two seeds share the depth of $(3^\ell M-1)/2$ plus $\ell$, except for the root family with depths zero and one. For every budget at least one, in particular on the permanent complement, each missing family contributes both complete disjoint rays.	Foundations/Review/Book_I.tsv
+CH24	DIA.L24	scope	cross-reference	NONE	translated	32	Foundations/Review/Book_VIII_24.tsv	qualified	CH07.PROP006 CH03.THM006 CH24.COR006	At a label $(\ell,j)$ put $b=\ell+j+1$. The physical output step $2^{b+1}$ selects one odd cylinder. The ancestor step $2\cdot3^\ell$ has odd half-step, so the next binary restriction multiplies the index modulus by exactly its own power of two. For $g$ labels of totals $s,E$ the mass is $2^{-E}$ per history, and independent positive compositions of $s$ and $E-s$ give $\binom{s-1}{g-1}\binom{E-s-1}{g-1}$ when both totals being composed are at least $g$. This uniform ambient census retains the parent loop and imposes no numerical occupation rate on the reduced root component.	Foundations/Review/Book_III_7_8.tsv
+CH24	DIA.L25	cited	direct	CH24.LEM008	checked						Foundations/Review/Book_V_15.tsv
+CH24	DIA.L26	scope	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	translated	CH08.THM004 CH08.LEM003 CH24.LEM007	Each length-$h$ suffix occurs once per terminal trit class among the $3^{h+r}$ labelled refinements of its prefix. Assigning common input weight $m_u$ within each prefix gives output $m_u(a_s+c_s)^h$ per class. Summing the $3^r$ classes and dividing by total input gives $((a_s+c_s)/3)^h$ for positive input mass. Prefix weights can differ. The physical calculation in (49) also needs the factors $(1-1/Z_i)^{-s}$ and disjoint endpoints.	Foundations/Review/Book_III_7_8.tsv
+CH24	DIA.L27	inspect	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	translated	CH11.PROP003 CH08.THM004 CH15.LEM007	For words beginning with X and allowing every subsequent V gap, one new uniform starting trit gives the factor $Q_s=(a_s+c_s)/(3(1-4^{-s}))$. Each legal prefix has one refinement enabling A and one enabling C. Allowing an additional initial wait changes the mean from $Q_s^k$ to $Q_s^k/(1-z^2)$ with $z=2^{-s}$. Hence $(1-z^2)T_{k,s}/Q_s^k$ is the density of the required starting class under multiplier-weighted word selection, relative to uniform trits. The conditional averaging in the martingale uses uniform refinements. A fixed root or a missing seed law need not sample those refinements uniformly.	Foundations/Review/Book_III_7_8.tsv
+CH24	DIA.L28	relocated	cross-reference	NONE	translated	32	Foundations/Review/Book_VIII_24.tsv	checked	CH08.LEM003 CH24.LEM007	Use chronological $V^tXV^{T-t}$. The one X sees $4^tZ(z)$, so the physical weight divided by the common multiplier weight is $(1-4^{-t}/Z(z))^{-s}$. At $z=5$, $T=6$, legal A positions $0,3,6$ give three distinct ratios. For $d$ X launches with $Z_i\ge Z_*>1$ the product in (19) bounds the equal-height weight ratio by $(1-1/Z_*)^{-sd}$. This is precisely the direction of the positive correction in (49).	Foundations/Review/Book_IV_10_11.tsv
+CH24	DIA.L29	relocated	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	translated	CH06.COR004 CH24.PROP007 CH03.THM006	For a residue in an ordered complete-cycle packet, partial signed counts are bounded by $1-1/q$. Abel summation against decreasing weights gives the first weight times this bound, or the weight range times it if the final count cancels. Overlaps contribute their full incidence $b(y)$. The normalized error against a balanced incidence law is at most $\tfrac12\sum_y\lvert w(y)/W-b(y)/B\rvert$ by grouping differences within each residue. The renewal sum (53) counts seeds once because stripping the V tail and X parent is unique.	Foundations/Review/Book_II.tsv
+CH24	DIA.L30	scope	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	qualified	CH08.THM010 CH06.COR004 CH24.THM007	A pointwise balanced submeasure of mass $39W/40$ gives $13W/40$ in each colour. Concentrating the remainder on one colour attains $7W/20$. This cap remains valid for any weights meeting the premise. The limiting one-step coefficient $0.35(a_s+c_s)/(1-4^{-s})$ is about $0.994655$ at the historical $s=3/2$ and $1.019938$ at $s=9/8$. Thus it cannot certify contraction at the working exponent. The test in (52) uses the reached error scaled by $W_k/U_k$.	Foundations/Review/Book_II.tsv
+CH24	DIA.L31	cited	direct	CH24.PROP007	checked						Foundations/Review/Book_V_15.tsv
+CH24	DIA.L32	inspect	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	checked	CH15.LEM007 CH03.THM002 CH24.LEM007	For $t>0$ the pure-X word from $V^t(1)$ is reduced. Unique ancestry makes the nonroot endpoints disjoint across depths. At $t=0$ only $C^d(1)=1$ occurs. Thus $\sum_{d\ge0}(W_d-w(1))\le H-w(1)$ for these diagonal masses, so $W_d\to w(1)$ and the unpruned C share tends to one. The repeated atom is counted only once as a numerical birth. After deletion the masses tend to zero without determining their normalized shares.	Foundations/Review/Book_V_15.tsv
+CH24	DIA.L33	cited	direct	CH24.LEM007 CH24.PROP007 CH24.COR007 CH24.PROP008	qualified						Foundations/Review/Book_III_7_8.tsv
+CH24	DIA.L34	relocated	cross-reference	NONE	translated	32	Foundations/Review/Book_VIII_24.tsv	translated	CH14.PROP007 CH24.COR007	At modulus three the two slopes $2^e\bmod3=(-1)^{\#A}$ separate the six slope and residue classes. For $\zeta=e^{2\pi i/3}$ the mixed term in $\lvert\zeta^tZ_++\zeta^{-t}Z_-\rvert^2$ averages to zero over the three lifts. The inclusive V tail multiplies both coefficients by $(1-\rho)/(1-\rho\zeta)$, of modulus $(1-\rho)/\sqrt{1+\rho+\rho^2}$. The actual normalized ray has shares $1,\rho,\rho^2$ in cyclic order divided by $1+\rho+\rho^2$, giving exactly this coefficient in the seed mixture. Later X actions can expose new trits, so this single damping factor controls no indefinite renewal by itself.	Foundations/Review/Book_V_13_14.tsv
+CH24	DIA.L35	relocated	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	translated	CH17.COR003 CH13.LEM007	A prefix with $R$ V steps left contributes $L=R+1$ possible last placements including both endpoints. In the common trit direction the histogram difference is $\delta_s-\delta_{s+L}$, so full turns cancel. A remainder of one adds $+1$ at $s$. Two give a common unit minus one at $s+2$. Centre after summing these charges. Thus $3(\bar N-\min N_t)\le2\#\{\text{prefixes}\}$. At one X take the empty prefix and $R=v$. This is an unpruned shell. Divide by the mean only when positive.	Foundations/Review/Book_V_13_14.tsv
+CH24	DIA.L36	inspect	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	checked	CH15.LEM006 CH06.THM001	At output precision $3^r$ put $P_i=3^{k-i+1+r}$. Starting at $t_0=0$ take $t_i=t_{i-1}+[s_i-t_{i-1}]_{P_i}$, with the first timing positive for a reduced nonempty pattern from 1. Every feasible successor qualifies in the next minimization by induction. Hence $t_k\le T$ and the residual $T-t_k$ is terminal. Moving the seats left in index order preserves legality and the output trits by (5) of Chapter 6, with a strictly smaller endpoint whenever a seat moves. For $AC$ from 5 at $T=37,r=1$ the timings $(27,37)$ reduce to $(0,1)$, yielding $V^{36}(17)$ instead of $89550060712194753371249$, both 2 modulo three. This minimum is local to the timing class.	Foundations/Review/Book_V_15.tsv
+CH24	DIA.L37	scope	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	qualified	CH14.LEM008 CH24.THM006	Write $L=2^{n-2}$ and $u=(y+1)/2=L+i$ with $1\le i\le L$. At $n=3$ the odd endpoints $5,7$ have parents $1,11$. For $4\mid L$ and $h=\lfloor L/3\rfloor$ the two counts are $L/4+\lfloor(h+3)/4\rfloor$ below and $L/2-\lfloor h/2\rfloor$ above. The two residues $L=4,8\bmod12$ give $\lceil L/3\rceil$ on both sides. The end sites enter from below and above respectively. A restriction on the V cost can select just one of these entrances, as at $n=3$ where $5=V(1)$ but 7 needs two Vs along the reduced address $VAVCAA$.	Foundations/Review/Book_V_13_14.tsv
+CH24	DIA.L38	relocated	cross-reference	NONE	translated	32	Foundations/Review/Book_VIII_24.tsv	translated	CH14.THM008 CH13.PROP007 CH24.LEM007	In the first $N$ odd slots let $A=\lfloor N/2\rfloor,C=\lfloor(N+3)/4\rfloor,V=\lfloor(N+1)/4\rfloor$. The three classes partition the window. Their missing counts at $k\ge1$ come from colour 2 at $3A$ and colour 1 at $3C$ at depth $k-1$, and all colours at $V$ at depth $k$. The C loop carries no defect. Keep the parent window $3A$ even when it extends above $N$, and the floor and roof edges in (59) of Chapter 14. For (49) of Chapter 24 take the increasing endpoint windows at fixed depth first. The positive sums are dominated by the full odd mass for $s>1$, and each parent ray has the full geometric factor $1/(1-4^{-s})$ in the limit.	Foundations/Review/Book_V_13_14.tsv
+CH24	DIA.L39	cited	direct	CH24.THM001	translated						Foundations/Review/Book_I.tsv
+CH24	DIA.L40	relocated	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	checked	CH06.THM001 CH06.COR001 CH24.COR006	With $R=3,g_i=b_i$ and $D_i=3^{d-i+1}$, the displacement satisfies $v_3(\Delta Y_i)=v_3(P_i)-(d-i+1)$. At equality of these two input valuations, $\Delta Z_i/3$ is the nonzero trit change. Ordered simultaneous settings at fixed total V cost give an additive box. Distinct addresses give distinct endpoints at the same ordinary length by unique last-letter decoding. The normalized modulus is $2^{-m}\prod_i|1+\xi^{\pm1}|=2^{-m}$ even at $m=0$. A selected set of distinct endpoints need have no positive limiting density.	Foundations/Review/Book_II.tsv
+CH24	DIA.L41	cited	direct	CH24.LEM008	translated						Foundations/Review/Book_II.tsv
+CH24	DIA.L42	relocated	cross-reference	NONE	qualified	32	Foundations/Review/Book_VIII_24.tsv	translated	CH06.THM003 CH06.THM004	For $\xi=e^{2\pi i/3}$ and $u=e^{-t\delta_i}$, $|1+\xi^{\pm1}u|^2=1-u+u^2\le1$. In the positive integral for $Z^{-s}$ the product therefore bounds the absolute numerator by $Z_0^{-s}$. Convexity on the full cube gives denominator at least $2^m(Z_0+\sum_i\delta_i/2)^{-s}$. Divide first, then invert via $p_r-1/3=(2/3)\Re(\xi^{-r}f_s)$. The reverse implication fails since $(7/20,7/20,3/10)$ has modulus $1/20$.	Foundations/Review/Book_II.tsv
+CH24	DIA.L43	scope	cross-reference	NONE	translated	32	Foundations/Review/Book_VIII_24.tsv	qualified	CH06.LEM004 CH06.THM004 CH08.THM010 CH24.THM007	On a reduced path from 1 the distinct X launches are odd, coprime to 3 and greater than 1. Their increasing order begins at least at $5,7,11,13,\ldots$, so $z_{(i)}\ge3i$. The sum of $\log(1+1/(3z_i))$ is at most $H_d/9$. For six switches the sufficient coordinate ratio is $2(8/5)^{1/s}-1$, about $1.73596$ at historical $3/2$ and $2.03718$ at $9/8$. The corresponding weight ratios are $2.28723$ and $2.22668$. This controls a whole cube only. In (47) of Chapter 8 a uniform $7/20$ cap on both active missing shares would itself give a factor above one at $9/8$.	Foundations/Review/Book_II.tsv
+CH24	DIA.L44	relocated	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	checked	CH06.COR001 CH06.COR002	Fix an outer A,C pattern. On the last $m$ seats reserve $P_i=3^{d-i+1}$ and elsewhere zero. Each least wait costs at most two, so $t_i+P_i\le t_{i+1}$ and $t_d+P_d\le T=2d+(3^{m+1}-3)/2$. Equality allows adjacent X letters. Each inner setting has the same total including the terminal tail. There are $2^m\binom dc$ addresses with $c$ Cs at height $2T+d+c-d\log_2 3$. For the full weighted union average the normalized pattern coefficients with their actual positive masses. Starting at 1 charge one additional V to reach 5.	Foundations/Review/Book_II.tsv
+CH24	DIA.L45	scope	cross-reference	NONE	translated	32	Foundations/Review/Book_VIII_24.tsv	qualified	CH06.THM007 CH06.COR002 CH24.COR006	The historical binary settings with $m=\lceil(\log_2 d)/3\rceil$ give $2^{-m}\le d^{-1/3}$ and harmonic loss $e^{s/9}d^{s/9}$, recovering $e^{1/6}d^{-1/6}$ at $3/2$ and $e^{1/8}d^{-5/24}$ at $9/8$. At $d=1$ take $m=0$. Start from 5 after one V from 1, or 13 after the compulsory V from 3. Only the excess over $2d$ costs $O(d^{(\log_2 3)/3})$. At precision $Q=3^r$ the separate full-rotation construction in (27) of Chapter 6 spends $(Q-1)(3^{m+1}-3)/2$ extra steps. Equation (48) of Chapter 24 shows why phase coverage of selected packets cannot certify numerical occupation.	Foundations/Review/Book_II.tsv
+CH24	VX.L01	cited	direct	CH24.THM008 CH24.COR008 CH24.CONJ002	checked						Foundations/Review/Book_I.tsv
+CH24	VX.L02	relocated	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	checked	CH04.THM009 CH04.PROP004 CH24.LEM007	For $x_t=(4^{t+1}-1)/3$ the identities $x_t+1=2(2^{2t+1}+1)/3$ and $x_t-1=4(4^t-1)/3$ give pure depths $v_3(2t+1)$ and $v_3(t)$ by cubing. For $j\ge1$ put $Q=3^j$. The first A launch is $(Q-1)/2$ and the first reduced C launch is $Q$, with period $Q$ in both cases. The preceding ticks have $2t+1=Q-2$ and $t=Q-1$ respectively. At zero the formally infinite C depth consists of discarded root loops.	Foundations/Review/Book_II.tsv
+CH24	VX.L03	inspect	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	checked	CH04.EX002 CH04.THM009 CH07.LEM002	Over $1\le t\le q=3^k$ each direction has $3^{k-j}$ prefixes of length $1\le j\le k$. Subtract the next layer for exact maximal depth, giving $2\cdot3^{k-j-1}$ for $j<k$ and one at $k$. The first possible A and C ticks of depth $k+1$ both exceed $q$. Thus $q-1$ births occur. For $1\le r\le k$ the layers $j\le k-r$ account for $q-3^r$ equally spread births by the daughter permutation. The two deepest births have colours A and either B at odd $k$ or C at even $k$. Direct counts in A,B,C order at $k=1,2,3$ give $(1,1,0),(3,2,3),(9,9,8)$. Ray ticks add $q/3$ per colour. Root 1 fills the deficit only at odd $k$.	Foundations/Review/Book_II.tsv
+CH24	VX.L04	cited	direct	CH24.LEM004 CH24.THM004 CH24.PROP004	checked						Foundations/Review/Book_I.tsv
+CH24	VX.L05	relocated	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	checked	CH07.LEM002 CH04.PROP001	For a run $X^j$ use the legal positions $t_0+3^jn$. A displacement by $3^h$ in the index changes the odd output by $b_X^j3^h$ modulo $3^{h+1}$ since $(4^{3^{j+h}}-1)/3^{j+h+1}\equiv1\bmod3$. This is $(-1)^j$ for A and $+1$ for C in the leading digit. The half-coordinate in Chapter 4 has the opposite sign. Every block of $3^r$ indices permutes the residues. For the first nine A daughters of 1, solving $V^t(y)=-1\bmod9$ gives the waits $2,6,4,5,0,7,8,3,1$.	Foundations/Review/Book_II.tsv
+CH24	VX.L06	scope	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	qualified	CH04.PROP001 CH07.LEM002	If $x\equiv V^p(1)\bmod3^{j+r}$ and $t_0$ is its first permitted tick for $X^j$, both $p+t_0$ and the canonical $\nu$ hit the required residue modulo $3^j$. Hence $b=(p+t_0-\nu)/3^j$ is integral and changes by a multiple of $3^r$ on changing the phase representative. Dividing through the run leaves the canonical daughter at $n+b\bmod3^r$. For example the first A wait is one at 1 and zero at 5. A cyclic reindexing at a finite precision need not preserve physical masses for arbitrary roots.	Foundations/Review/Book_III_7_8.tsv
+CH24	VX.L07	inspect	cross-reference	NONE	translated	32	Foundations/Review/Book_VIII_24.tsv	translated	CH11.LEM005 CH08.LEM006 CH08.THM010 CH24.LEM007	At $Q=3^j$ and first permitted wait $t_0$ take $L=a4^{t_0}Z(x)$ and affine subtraction $D$. Positivity of the first birth gives $0\le D/L<1$. For $n=b+3h$ use $\Lambda=L4^{Qb},\eta_1=D/\Lambda,P_1=3Q$ in (34) of Chapter 11 and restore $\Lambda^{-s}$. The geometric denominator at degree $\ell$ is $1-4^{-3Q(s+\ell)}$. At root 1 the colours for $b=0,1,2$ are B,A,C for odd A lengths, C,A,B for even A lengths and A,B,C for C. These are birth masses. A strictly positive terminal tail adds $\sum_{t\ge1}4^{-st}$ times the scalar mass and rotates colour by $t\bmod3$ term by term.	Foundations/Review/Book_III_7_8.tsv
+CH24	VX.L08	relocated	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	translated	CH07.LEM001 CH08.LEM006 CH24.LEM007	Compose $Z_i=a_i4^{t_i}Z_{i-1}-d_i$. Each subtraction is multiplied by the factors strictly after its own run. For A followed by $C^2$ the total subtracted is $(2/3)(16/9)4^{t_2}+28/9$. For $C^2$ followed by A it is $(28/9)(2/3)4^{t_2}+2/3$. The terminal subtraction has coefficient one. This is the ordered offset in the affine strip composition. The single-step correction in (49) of Chapter 24 likewise uses $f_x=(1+1/(3x))^s$.	Foundations/Review/Book_III_7_8.tsv
+CH24	VX.L09	relocated	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	checked	CH08.LEM006 CH24.LEM007	For $J_i=\sum_{h\ge i}j_h$ take $P_i=3^{J_i+1}$ and divide $t_i-\lambda_i$ by $P_i$. The minimum $\lambda_i$ is one initially and between successive runs of the same direction, zero otherwise. At 1 an initial A is already illegal without a V. Each horizontal division loses one trit, leaving the colour intact after all $J_i$ letters. For A then C with waits $(1,1)$ the periods are $(27,9)$ for colour, and only $(9,3)$ for legality. At the base the birth is 17. A zero separator between two A runs would count a single longer run twice.	Foundations/Review/Book_III_7_8.tsv
+CH24	VX.L10	cited	direct	CH24.PROP007 CH24.PROP008	checked						Foundations/Review/Book_III_7_8.tsv
+CH24	VX.L11	cited	direct	CH24.LEM007 CH24.COR007 CH24.LEM008 CH24.COR008	qualified						Foundations/Review/Book_III_7_8.tsv
+CH24	VX.C01	inspect	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	qualified	CH07.COR002 CH04.PROP004 CH07.LEM002	At the extremal root-1 A and C launches of depth $k$, the shifted leading trits after division by $3^k$ are 2 and 1. After $j$ actions with $h=k-j$ the trits are $2^{j+1}$ and $4^j$ modulo three. A pure run of length $h+1$ requires cancelling this digit. The wait is a multiple of $3^h$ and each such unit advances it by one. Hence the least A wait for $A^{h+1}$ is $3^h$ at even $j$ and $2\cdot3^h$ at odd $j$, while the C wait is $2\cdot3^h$, including $h=0$. The worst simultaneous binary and ternary radius alone does not determine the first tick of a specified word.	Foundations/Review/Book_II.tsv
+CH24	VX.T01	inspect	cross-reference	NONE	checked	32	Foundations/Review/Book_VIII_24.tsv	translated	CH08.LEM006 CH08.THM010 CH11.LEM005 CH24.LEM007	Each wait lift $n_i$ contributes to the terms indexed by $j\ge i$. The positive series therefore has numerator $(s)_{\sum\ell_j}\prod_j(\eta_j^{\ell_j}/\ell_j!)$ and geometric factors $(1-4^{-P_i(s+\sum_{j\ge i}\ell_j)})^{-1}$ times $\Lambda^{-s}$. Sum over legal cells, directions and all positive lengths at fixed run count $m$ to obtain the birth vector $B_m$. At VX order $k\ge1$ add the initial V ray, all births through $k$ and positive V tails through $k-1$. Under Chapter 24 the individual-X cost is $\sum_i j_i$ with every tail already included. Thus $VAV$ has costs 2 and 1, $V^4AA$ costs 1 and 2. Both exhaustions have the same limit for $s>1$ by summability over distinct odds.	Foundations/Review/Book_III_7_8.tsv
+CH24	VX.T02	cited	direct	CH24.LEM007 CH24.THM008	qualified						Foundations/Review/Book_III_7_8.tsv

@@ -7194,7 +7194,8 @@
       "CH09.THM007"
     ],
     "figures": [
-      "Figures/Original/CH11-12.svg"
+      "Figures/Original/CH11-12.svg",
+      "Figures/Original/CH11-11.svg"
     ],
     "lean": [
       "Lean/Checked/MuhammadResponse.lean"
@@ -8864,7 +8865,8 @@
     ],
     "figures": [
       "Figures/Original/CH13-06.svg",
-      "Figures/Original/CH13-5a.svg"
+      "Figures/Original/CH13-5a.svg",
+      "Figures/Original/CH13-05.svg"
     ],
     "lean": [
       "Lean/Checked/PhaseChange.lean",
@@ -14373,7 +14375,8 @@
       "CH18.THM008"
     ],
     "figures": [
-      "Figures/Original/CH19-01.svg"
+      "Figures/Original/CH19-01.svg",
+      "Figures/Original/CH19-01a.svg"
     ],
     "lean": [
       "Lean/Checked/PacketCover.lean"
@@ -17093,7 +17096,8 @@
       "CH19.LEM002",
       "CH19.LEM008",
       "CH01.LEM003",
-      "CH04.THM003"
+      "CH04.THM003",
+      "CH21.LEM001"
     ],
     "figures": [
       "Figures/Original/CH21-12.svg",
@@ -20729,7 +20733,7 @@
   {
     "id": "CH24.CONJ002",
     "title": "Exponential decay of the late Hurwitz mass",
-    "hypotheses": "Open. Late mass relative to the actual reached population at exponent 9/8. The lower comparison in (66) concerns arrivals after depth k on the reached set, with s=9/8 and no bound on terminal waits.",
+    "hypotheses": "Open. At $s=9/8$ count only reached odds arriving after depth $k$. Divide their weight by the weight $H$ of all positive odds, as in (63). The lower comparison (66) permits all terminal waits.",
     "status": "open",
     "sources": [
       "PFM.L05",
@@ -20754,7 +20758,7 @@
       "Certificates/ch24_detection.py",
       "Certificates/ch24_frontier.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.CONJ002 · Session 061 · A positive test on eleven trits gives a factor 17/20 on every step, verified on all twelve-trit starting classes. It excludes exponents above log(20/17). The series in (68) still needs a point of convergence above one.",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.CONJ002 · Session 061 · A positive test on eleven trits gives a factor 17/20 on every step, verified on all twelve-trit starting classes. It excludes exponents above log(20/17). The series in (68) still needs a point of convergence above one. · Session 063 · The index spells out the denominator H in (63). The numerator excludes permanent omissions.",
     "supersedes": null
   },
   {
@@ -23174,17 +23178,20 @@
       "CH23.THM036"
     ],
     "figures": [
-      "Figures/Original/CH25-01.svg"
+      "Figures/Original/CH25-01.svg",
+      "Figures/Original/CH25-01a.svg"
     ],
     "lean": [
-      "Lean/Checked/TranslatedWindow.lean"
+      "Lean/Checked/TranslatedWindow.lean",
+      "Lean/Checked/ThirtyPlaces.lean"
     ],
     "lean_status": "partial",
     "certificates": [
       "Certificates/ch25_window.py",
-      "Certificates/ch25_review_early.py"
+      "Certificates/ch25_review_early.py",
+      "Certificates/wheel30.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 030 · 14 December 2026 · CH25.LEM001 · Session 062 · Fix one phase per active prime after testing frozen coordinates. Expand the void indicator, then split relative entropy at the conditioned law. The positive circular spacings in (4a) give the same answer across 421 lengths on the wheel of 210, including several wraps.",
+    "review": "PROOF_AUDIT.md · Session 030 · 14 December 2026 · CH25.LEM001 · Session 062 · Fix one phase per active prime after testing frozen coordinates. Expand the void indicator, then split relative entropy at the conditioned law. The positive circular spacings in (4a) give the same answer across 421 lengths on the wheel of 210, including several wraps. · Session 063 · At length 30 two rejected classes modulo seven cannot cover three distinct residues. Count the length-12 pairs for the full distribution (4b).",
     "supersedes": null
   },
   {
@@ -23568,7 +23575,8 @@
       "CH01.LEM001",
       "CH01.PROP001",
       "CH25.LEM001",
-      "CH25.THM002"
+      "CH25.THM002",
+      "CH25.PROP002"
     ],
     "figures": [
       "Figures/Original/CH25-10.svg"
@@ -26203,7 +26211,8 @@
       "CH26.PROP006",
       "CH26.LEM008",
       "CH26.COR004",
-      "CH22.THM003"
+      "CH22.THM003",
+      "CH26.THM007"
     ],
     "figures": [
       "Figures/Original/CH26-17.svg"
@@ -26319,7 +26328,8 @@
     "uses": [
       "CH26.LEM005",
       "CH26.LEM009",
-      "CH22.THM003"
+      "CH22.THM003",
+      "CH26.THM009"
     ],
     "figures": [
       "Figures/Original/CH26-20.svg"
@@ -26974,7 +26984,8 @@
       "CH26.THM013",
       "CH26.THM014",
       "CH26.THM015",
-      "CH26.PROP011"
+      "CH26.PROP011",
+      "CH26.COR010"
     ],
     "figures": [
       "Figures/Original/CH26-38.svg"

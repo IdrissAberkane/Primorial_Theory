@@ -3226,3 +3226,39 @@ For an eligible prime endpoint the first-zero tail is exactly the numerator on t
 - For [Chapter 26 I–V](Certificates/ch26_review_early.py) the checks include 582 ordered profiles, 39 records, 482 projections from 204,745 eligible CRT addresses and 76,967 near-peak positions. Directed rounding gives $0.093773116419<a<0.093773116423$ in (116b). [Parts VI–IX](Certificates/ch26_review_late.py) independently test the tangent searches, two band formulas and 4,355 inverse coefficients through radius 64.
 - For [Chapter 27 I–VII](Certificates/ch27_review_early.py) the checks include 221,788 interior choices, 29,523 radii, 384 shared-list comparisons and the opposite signs at 5040 and 10080. [Parts VIII–XIII](Certificates/ch27_review_late.py) check 8,064 split comparisons, 8,128 prime pairs, all 32,768 predicates modulo fifteen and 1,280 moment transitions. The [bit calculation](Certificates/ch27_orbits.py) compares every lower point against projections from both terminal orbits, with every subset of switching primes through thirteen. The [formal checks](Lean/BookIXReview.md) are local.
 - The 202 traces include 249 links within Chapter 25, 221 within Chapter 26 and 129 within Chapter 27. The cross-chapter uses within Book IX are two from Chapter 25 to 26, three from Chapter 25 to 27 and six from Chapter 26 to 27. None uses an open conjecture. [Session 062](Sessions/062.md) records the release checks and the reproducible HTML inventory.
+
+## Session 063 · 16 December 2026 · All nine books
+
+**Review by Codex.** [Session 063](Sessions/063.md) reconciles the proof passes of sessions 046–062 against the text of the 27 chapters. All 969 entries have a prior review, a statement or status, an argument with stated scope, an example, a plain-English account and a verbatim Lean excerpt. The [row index](Ledger/edition-claims.tsv) records all matching review lines. A review of an open conjecture covers the restrictions, examples and deductions actually proved. The inventory comprises 311 theorems, 231 lemmas, 222 propositions, 200 corollaries, two examples and three open conjectures. All 966 entries with proved status retain their existing assumptions. No proof uses an open entry as a proved input.
+
+### A last miss and a complete distribution
+
+In [Chapter 25](Chapters/CH25.md#translated-windows), CH25.LEM001 (4b) follows from the same translation law as (1)–(4a). For two taboos through seven exactly three positions per thirty survive through five. Their possible separations are $6,12,18,24$, all nonzero modulo seven. Only $12$ has residue $\pm2$ modulo seven. The earlier point of the two removals must be zero modulo seven and either $17$ or $29$ modulo thirty. The resulting two pairs each occur in eighteen placements. The number of single-hit windows is $36$. Counting windows and visits now gives $108$ two-hit and $66$ three-hit windows. The two empty windows at length $29$ start at $72$ and $108$ modulo $210$. The jump from a finite price $\log_2 105$ to infinite price at length $30$ is a statement about one finite sieve.
+
+[The enumeration](Certificates/wheel30.py) checks all 210 starts and the spacing identity through length 211. [The Lean report](Lean/ThirtyPlaces.md) covers the filtered list, modular tests and solution of the two linear equations. The placement count is proved in prose. The new example does not change the lemma or any of its 94 direct and indirect users.
+
+### Direction and scope of dependencies
+
+The [equation review](Foundations/Edition/findings.tsv) restores five direct inputs that were used only by equation number.
+
+| Result | Input | Use |
+|---|---|---|
+| CH21.PROP006 | CH21.LEM001 | (1) gives the two possible counts on the accessible cycle in (46a). |
+| CH25.LEM006 | CH25.PROP002 | (19) gives the normalized product after the finitely many exceptional factors. |
+| CH26.THM008 | CH26.THM007 | (64) gives the exact half-window value on records for (80). |
+| CH26.LEM010 | CH26.THM009 | (86) supplies the delay equation and bounds used to identify (97). |
+| CH26.COR011 | CH26.COR010 | (179) fixes the first correction and its sign. |
+
+The five restored links increase the direct count from 3,379 to 3,384. The transitive closure gains 19 ordered pairs, from 98,181 to 98,200. Only the five listed results, CH21.COR006 and CH26.THM009 gain ancestors. The corresponding downstream arguments use the same estimates as before. CH23.COR013 and CH23.THM023 now say explicitly that their prime bounds refer to Chapter 5 (5). CH15.THM005 already declares CH09.LEM007 for the two bounds on the denominator of its conditional ratio after (33). CH27.COR013 takes the definition of width from (133b) and proves its own identity without assuming the strong conjecture.
+
+Of the original five [forward references](Foundations/Edition/forward.tsv), CH06.PROP003 no longer assumes CH06.THM003. The computation after (14) was made independent in session 047. CH08.THM015 still uses Chapter 9 (49), and CH08.THM016 uses (20), (38) and (54). The companion gives the hypotheses for each crossing and links from each target back to its user.
+
+### Comparisons, figures and formal scope
+
+The [source resolutions](Ledger/source-resolution.tsv) cover 160 numbered passages, 84 discussion headings and 32 supplements. Of 276 dispositions, 148 are checked, 60 translated, 40 qualified and 28 historical. All thirteen prior corrections retain qualifications. Of the 28 earlier partial comparisons, eleven are checked, four translated and thirteen qualified. The 299 byte ranges and 433 evidence records retain both VX locators where applicable. The 366 imported links remain separate from the manuscript graph.
+
+The [assignment index](Ledger/assignment-resolution.tsv) records 583 direct and 39 cross-referenced assignments. Of 73 differences in session 029, 34 now have direct citations, seven are cross-references in Chapter 3 and 32 in Chapter 24. Of fourteen discussion headings without a direct citation, eleven are historical. ARC.S02.00, ARC.S03.17 and ARC.S09.00 have explicit treatments. The [nine final comparisons](Foundations/Review/Book_IX_All.tsv) preserve the status of the historical passages.
+
+[Figure 8.18](Figures/Original/CH08-18.svg) had three increments labelled 24 bits. The heights $35,61,87,113$ and the thirteen vertical moves per block give $26$ bits. Only the labels change. The embedded illustrations at CH11.PROP006, CH13.PROP003 and CH19.THM001 now also list those results as users. The [file inventory](Ledger/edition-evidence.tsv) accounts for 603 numbered claim illustrations, one Graft supplement in Chapter 7, one orientation plate outside the chapters, 261 Lean units, 281 assigned computation files and four separate preparatory scripts. The [excerpt index](Ledger/edition-excerpts.tsv) traces 1,226 excerpts into 259 of the 261 units. Boundary and RankOne are assigned supporting units. All 261 compile and report 4,267 axiom checks. Lean coverage is partial throughout.
+
+The separate C11 census at $v=19$ gives 634,638,931 visits, with maximum $u=575448180110681$ and maximum horizontal length 52. This is a finite census. The [question index](Foundations/OPEN_QUESTIONS.md) gives the distinct hypotheses behind late arrivals, missing mass and the limiting A share. The revised CH24.CONJ002 ledger text makes $H$ the denominator in (63), preserving the original definition. The [classical input index](Foundations/CLASSICAL_INPUTS.md) identifies precisely where stronger estimates enter. No external literature search was used.

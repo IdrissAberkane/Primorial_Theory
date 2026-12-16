@@ -36,6 +36,8 @@ The counts below preserve the provisional comparisons of session 045. [Session 0
 
 [Session 062](../Sessions/062.md) checks the Book IX [proof pass](../PROOF_AUDIT.md#session-062--16-december-2026--book-ix-proof-pass-for-chapters-2527). The continuation cites 33 original locations across its 202 entries. The [guide](Review/Book_IX_Inputs.md) locates the classical inputs for Robin’s criterion and the signed prime product. The proof queue has no separate passage assignments for prompt 33.
 
+[Session 063](../Sessions/063.md) completes the [final nine comparisons](Review/Book_IX_All.tsv). The [resolution table](../Ledger/source-resolution.tsv) preserves the initial and reviewed dispositions side by side. The [assignment table](../Ledger/assignment-resolution.tsv) records 583 direct citations and 39 documented cross-references across the 622 original assignments. For an assignment that already had a local citation in session 029, the separate assignment fields are empty. Its source review still applies. [The checker](../Tools/source_resolution.py) can compare the historical list to session-029 with the baseline option.
+
 ## What the entries mean
 
 Each source argument has a location and a specific test. For a chapter pass, start with the rows for its prompt in the proof checks. Read the corresponding source range and the chapter proof together. Apply the test under the stated domain. Record the result in the proof audit, including any correction, its downstream uses and any work still required before the book can be signed off. A reference records where a source was used. The destination column identifies where to examine the argument, even when no citation exists there.

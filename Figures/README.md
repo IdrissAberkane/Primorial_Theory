@@ -649,3 +649,7 @@ The original plates are indexed with the [arithmetic volumes](../Chapters/CH25.m
 | [25.4a](Original/CH25-04a.svg) | [Variance](../Tools/book9_plates.py) | The same clipping threshold retains 28 or 55 parts in 64 |
 | [26.51a](Original/CH26-51a.svg) | [Logarithmic scales](../Tools/book9_plates.py) | Weights 8, 20 and 8 cancel both immediate neighbours |
 | [27.31a](Original/CH27-31a.svg) | [Orbit weights](../Tools/book9_plates.py) | The first bit through seven lies between three sevenths and four sevenths |
+
+## Reconciliation across the nine books
+
+[Figure 25.1a](Original/CH25-01a.svg) shows the two last empty windows extended by one site and the distribution over all 210 starts. [The count](../Certificates/wheel30.py) and [renderer](../Tools/wheel30.py) test the three possible frequencies. [Figure 8.18](Original/CH08-18.svg) shows height increments of 26 bits, consistent with thirteen V moves. The [file inventory](../Ledger/edition-evidence.tsv) records the exact chapter position, caption, alternative text and digest of each illustration. The [runner map](../Foundations/Edition/figure-runners.tsv) gives 601 file checks. [The evidence checker](../Tools/edition_evidence.py) verifies the two manually drawn Chapter 8 examples and the Chapter 7 Graft illustration directly. The cover wheel in the [companion](../Tools/companion.py) is generated from the divisibility test at build time.

@@ -262,12 +262,16 @@ def derive(src,items,discussion,plan,assets,out):
         here=' '.join(t for t in cited[key] if t.startswith(ch+'.'))
         task(PASSES[int(ch[2:])],'assignment',ch+' '+key,a['destination'],a['review'],a['reason'],here or 'NONE')
     tasks.sort(key=lambda t:int(t['prompt']))
-    for numeral,prompt in [('I','17'),('II','18'),('III_7_8','19'),('III_9','20'),('IV_10_11','21'),('IV_12','22'),('V_13_14','23'),('V_15','24'),('VI_16','25'),('VI_17','26'),('VI_18_19','27'),('VII_20_21','28'),('VII_22','29'),('VIII_23_A_H','30'),('VIII_24','32')]:
+    for numeral,prompt in [('I','17'),('II','18'),('III_7_8','19'),('III_9','20'),('IV_10_11','21'),('IV_12','22'),('V_13_14','23'),('V_15','24'),('VI_16','25'),('VI_17','26'),('VI_18_19','27'),('VII_20_21','28'),('VII_22','29'),('VIII_23_A_H','30'),('VIII_24','32'),('IX_All','34')]:
         with (ROOT/f'Foundations/Review/Book_{numeral}.tsv').open(encoding='utf-8',newline='') as fp:
             review=index(list(csv.DictReader(fp,delimiter='\t',quoting=csv.QUOTE_NONE)))
         checks={t['id']:t for t in tasks if t['prompt']==prompt and t['kind']!='pass'}
         require(review.keys()==checks.keys(),f'Book {numeral} review differs from the prompt {prompt} queue')
         for key,row in review.items():
+            if prompt=='34':
+                require(checks[key]['destination']==row['destination']=='NONE' and
+                        row['disposition']=='historical' and row['finding'].strip(),key+' historical review')
+                continue
             dest=row['destination'].split()
             require(bool(dest) and set(dest)<=claims.keys() and row['finding'].strip() and
                     row['disposition'] in {'checked','qualified','translated','historical'},key+' review')

@@ -70,7 +70,7 @@ def test(where):
         page.write_bytes(original.replace(block,b'-- altered excerpt\n'+block,1))
         check('check','excerpt differs from assigned Lean source')
         page.write_bytes(original)
-    for numeral,prompt in [('I',17),('II',18),('III_7_8',19),('III_9',20),('IV_10_11',21),('IV_12',22),('V_13_14',23),('V_15',24),('VI_16',25),('VI_17',26),('VI_18_19',27),('VII_20_21',28),('VII_22',29),('VIII_23_A_H',30),('VIII_24',32)]:
+    for numeral,prompt in [('I',17),('II',18),('III_7_8',19),('III_9',20),('IV_10_11',21),('IV_12',22),('V_13_14',23),('V_15',24),('VI_16',25),('VI_17',26),('VI_18_19',27),('VII_20_21',28),('VII_22',29),('VIII_23_A_H',30),('VIII_24',32),('IX_All',34)]:
         register=root/f'Foundations/Review/Book_{numeral}.tsv'
         original=register.read_bytes()
         register.write_bytes(b'\n'.join(original.splitlines()[:-1])+b'\n')
@@ -88,7 +88,7 @@ def test(where):
     p.chmod(0o644)
     p.write_bytes(p.read_bytes()+b' ')
     check('check','VX integrity')
-    print('PASS  Two updates retained. Preserved archive and edition order. Rejected cycles, unsupported promotion, changed briefs, missing and altered Lean excerpts in all 27 chapters, incomplete source reviews through Chapter 24 and source corruption.')
+    print('PASS  Two updates retained. Preserved archive and edition order. Rejected cycles, unsupported promotion, changed briefs, missing and altered Lean excerpts in all 27 chapters, incomplete source reviews through prompt 34 and source corruption.')
 
 if __name__=='__main__':
     with tempfile.TemporaryDirectory() as where:

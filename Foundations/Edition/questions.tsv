@@ -1,0 +1,31 @@
+key	kind	question	uses
+Q01	conjecture	Can small residue errors control the whole population at polynomial cost?	CH24.CONJ001 CH24.LEM001 CH24.THM001
+Q02	conjecture	How much weight arrives late in the inverse tree?	CH24.CONJ002 CH24.COR008
+Q03	conjecture	Can a logical problem determine its arithmetic trials?	CH27.CONJ001 CH27.LEM007 CH27.THM012 CH27.COR010
+Q04	classical	Does every positive odd integer reach 1?	CH03.THM002 CH24.COR007
+Q05	premise	Does the one-colour test succeed infinitely often?	CH24.THM007 CH24.COR007
+Q06	premise	Can both active colour shares be kept small on the outstanding set?	CH08.THM010
+Q07	premise	Can one show that the weighted reading at the root tends to zero?	CH24.THM008
+Q08	direction	How fast does the reached population grow?	CH11.THM008 CH11.COR008
+Q09	direction	How regular are the two stationary laws on the ternary integers?	CH15.PROP002 CH15.COR002
+Q10	direction	How small can a prime band be while retaining angular control?	CH05.THM002
+Q11	direction	When do rigid packets admit simultaneous balance without logarithmic loss?	CH17.THM008 CH17.PROP008
+Q12	direction	Do short terminal samples of the assembled Mersenne angle fill the circle?	CH23.THM042 CH23.THM039
+Q13	direction	How much dependence accumulates across successive observations?	CH23.THM045
+Q14	classical	Which prime pairs recur infinitely often?	CH25.COR001 CH25.PROP004 CH25.THM004 CH25.COR008
+Q15	classical	Does the prime tuple asymptotic hold for every fixed admissible pattern?	CH25.COR004 CH25.THM011
+Q16	classical	Is every even integer at least four a sum of two primes?	CH25.LEM004 CH25.COR002 CH25.THM003
+Q17	classical	Is there a prime between every pair of consecutive positive squares?	CH25.LEM007 CH25.THM007 CH25.COR003
+Q18	classical	Does the first column contain infinitely many primes?	CH25.PROP008 CH25.THM006
+Q19	classical	Are there infinitely many Proth primes?	CH25.THM008 CH25.LEM013 CH25.PROP011
+Q20	classical	Are there infinitely many interior Pierpont primes?	CH25.THM009 CH25.THM010
+Q21	classical	Do the Erdős–Straus and Sierpiński unit fraction identities hold for every input?	CH25.LEM018 CH25.THM013 CH25.COR005
+Q22	classical	Which integers are sums of three signed cubes?	CH25.COR006 CH25.THM017 CH25.THM018
+Q23	classical	Are there infinitely many Mersenne primes and infinitely many Fibonacci primes?	CH25.COR007 CH25.THM024
+Q24	classical	Is the Robin margin always strictly positive beyond 5040?	CH26.THM001 CH26.THM016 CH26.THM020 CH26.COR014
+Q25	counterexample	Does one height threshold give exact ternary launch balance for all roots?	CH08.COR005
+Q26	counterexample	Must a long interval behave like a typical translation?	CH20.LEM006 CH22.COR003
+Q27	counterexample	Does an exceptional set of Haar measure zero exclude ordinary integers?	CH25.THM005
+Q28	counterexample	Do strong divisibility and Mersenne growth force a prime pattern?	CH25.THM025
+Q29	counterexample	Can finite truth tables determine the order of the logical limits?	CH27.THM009 CH27.THM010
+Q30	counterexample	Does score one on every finite cell guarantee a finite certificate?	CH27.THM017

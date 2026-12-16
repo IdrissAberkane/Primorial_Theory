@@ -4,7 +4,7 @@
 
 ## Manuscript claims
 
-The live claim register is [claims.json](Ledger/claims.json). Each dependency points from the result to the earlier claim it uses. Imported references identify provenance. Only an explicit manuscript review can change the proof status.
+The live claim register is [claims.json](Ledger/claims.json). Each dependency points from the result to the claim it uses. The [forward references](Foundations/Edition/forward.tsv) give the outward and return routes, including the retired comparison. Imported references identify provenance. Only an explicit manuscript review can change the proof status.
 
 | ID | Claim | Status | Uses | Lean |
 |---|---|---|---|---|
@@ -583,7 +583,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH21.COR005](Chapters/CH21.md) | The sharp threshold already occurs for divisibility | proved | CH21.PROP005, CH01.LEM001 | partial |
 | [CH21.LEM006](Chapters/CH21.md) | The expenditure threshold at every start | proved | CH19.LEM002, CH19.THM002 | partial |
 | [CH21.THM006](Chapters/CH21.md) | Joint residues with the expenditure of each pair disclosed | proved | CH21.LEM006, CH19.LEM002, CH19.LEM008, CH19.COR007 | partial |
-| [CH21.PROP006](Chapters/CH21.md) | The cost of isolating a prescribed set of switches | proved | CH21.THM006, CH19.LEM002, CH19.LEM008, CH01.LEM003, CH04.THM003 | partial |
+| [CH21.PROP006](Chapters/CH21.md) | The cost of isolating a prescribed set of switches | proved | CH21.THM006, CH19.LEM002, CH19.LEM008, CH01.LEM003, CH04.THM003, CH21.LEM001 | partial |
 | [CH21.COR006](Chapters/CH21.md) | Equal expenditure can attain the indivisible optimum | proved | CH21.PROP006, CH21.THM006, CH19.LEM008, CH01.LEM003, CH07.THM005, CH16.LEM007, CH07.LEM002 | partial |
 | [CH21.LEM007](Chapters/CH21.md) | The shape of the unfinished turns | proved | CH21.PROP003, CH20.COR004, CH05.PROP003 | partial |
 | [CH21.THM007](Chapters/CH21.md) | Every possible limiting profile of the grid error | proved | CH21.PROP003, CH21.LEM007, CH01.LEM001 | partial |
@@ -789,7 +789,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH25.THM003](Chapters/CH25.md) | The square of the Legendre ratio | proved | CH22.COR003, CH25.LEM004, CH25.PROP003 | partial |
 | [CH25.PROP004](Chapters/CH25.md) | A prime and twice that prime plus one | proved | CH25.LEM001, CH25.PROP001, CH25.THM002, CH25.PROP002 | partial |
 | [CH25.LEM005](Chapters/CH25.md) | Equal density, different prices | proved | CH01.LEM001, CH22.LEM001, CH22.THM001, CH25.LEM001, CH25.PROP002, CH25.PROP004 | partial |
-| [CH25.LEM006](Chapters/CH25.md) | A progression reserved for consecutive gaps | proved | CH01.LEM001, CH01.PROP001, CH25.LEM001, CH25.THM002 | partial |
+| [CH25.LEM006](Chapters/CH25.md) | A progression reserved for consecutive gaps | proved | CH01.LEM001, CH01.PROP001, CH25.LEM001, CH25.THM002, CH25.PROP002 | partial |
 | [CH25.PROP005](Chapters/CH25.md) | How much does consecutiveness cost? | proved | CH22.LEM001, CH25.LEM001, CH25.PROP002, CH25.LEM006 | partial |
 | [CH25.THM004](Chapters/CH25.md) | A price for the full Polignac window | proved | CH25.LEM001, CH25.PROP001, CH25.THM002, CH25.LEM006, CH25.PROP005 | partial |
 | [CH25.THM005](Chapters/CH25.md) | A dense exceptional set of Haar measure zero | proved | CH01.LEM001, CH25.LEM002, CH25.THM002, CH25.LEM004, CH25.PROP003, CH25.COR002, CH25.THM003, CH25.PROP004, CH25.THM004 | partial |
@@ -882,11 +882,11 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH26.COR004](Chapters/CH26.md) | How far does the straight line extend? | proved | CH26.PROP005, CH26.LEM006, CH26.LEM007 | partial |
 | [CH26.PROP006](Chapters/CH26.md) | Coupling the two prime products | proved | CH26.LEM004, CH26.THM003, CH22.LEM003 | partial |
 | [CH26.LEM008](Chapters/CH26.md) | From logarithms to harmonic length | proved | CH26.LEM005, CH26.COR004, CH26.PROP006, CH20.COR002, CH22.LEM003, CH22.THM003 | partial |
-| [CH26.THM008](Chapters/CH26.md) | A uniform comparison by switching one prime at a time | proved | CH26.PROP006, CH26.LEM008, CH26.COR004, CH22.THM003 | partial |
+| [CH26.THM008](Chapters/CH26.md) | A uniform comparison by switching one prime at a time | proved | CH26.PROP006, CH26.LEM008, CH26.COR004, CH22.THM003, CH26.THM007 | partial |
 | [CH26.COR005](Chapters/CH26.md) | A complementary observation in the primorial block | proved | CH26.THM008, CH26.THM007, CH22.LEM003, CH22.THM003 | partial |
 | [CH26.THM009](Chapters/CH26.md) | A positive limiting distance at the scale of cells | proved | CH26.LEM005, CH26.LEM008, CH26.THM008, CH22.THM003 | partial |
 | [CH26.LEM009](Chapters/CH26.md) | Removing the upper limits on the exponents | proved | CH26.LEM003, CH26.LEM006, CH26.LEM007, CH26.THM007, CH26.LEM008 | partial |
-| [CH26.LEM010](Chapters/CH26.md) | The centered cut and the primes above the support | proved | CH26.LEM005, CH26.LEM009, CH22.THM003 | partial |
+| [CH26.LEM010](Chapters/CH26.md) | The centered cut and the primes above the support | proved | CH26.LEM005, CH26.LEM009, CH22.THM003, CH26.THM009 | partial |
 | [CH26.THM010](Chapters/CH26.md) | The largest discrepancy and its location | proved | CH26.LEM008, CH26.THM009, CH26.LEM009, CH26.LEM010 | partial |
 | [CH26.COR006](Chapters/CH26.md) | Three different signs from the same distribution | proved | CH26.PROP005, CH26.THM007, CH26.THM009, CH26.LEM009, CH26.LEM010, CH26.THM010 | partial |
 | [CH26.PROP007](Chapters/CH26.md) | Limits on either side of the half-window | proved | CH26.LEM008, CH26.THM010, CH26.COR006 | partial |
@@ -909,7 +909,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH26.PROP011](Chapters/CH26.md) | The continuous radius and the two smooth costs | proved | CH26.LEM009, CH26.LEM014, CH26.LEM015, CH26.THM013, CH26.THM014 | partial |
 | [CH26.COR010](Chapters/CH26.md) | The first two corrections to the price | proved | CH26.PROP011 | partial |
 | [CH26.THM015](Chapters/CH26.md) | The sum of the digit prices and the correction for curvature | proved | CH26.LEM003, CH26.LEM011, CH26.THM011, CH26.LEM014, CH26.THM013, CH26.THM014 | partial |
-| [CH26.COR011](Chapters/CH26.md) | At most one undecided prime in each layer | proved | CH26.LEM012, CH26.THM013, CH26.THM014, CH26.THM015, CH26.PROP011 | partial |
+| [CH26.COR011](Chapters/CH26.md) | At most one undecided prime in each layer | proved | CH26.LEM012, CH26.THM013, CH26.THM014, CH26.THM015, CH26.PROP011, CH26.COR010 | partial |
 | [CH26.LEM017](Chapters/CH26.md) | The five small supports | proved | CH26.THM001, CH26.PROP001, CH26.THM002, CH26.LEM013 | partial |
 | [CH26.THM016](Chapters/CH26.md) | The exact margin on a primorial | proved | CH26.THM001, CH26.THM002, CH26.LEM011, CH26.PROP008, CH26.LEM017 | partial |
 | [CH26.THM017](Chapters/CH26.md) | Every optimizer sees the harmonic half-window | proved | CH26.LEM005, CH26.PROP005, CH26.THM007, CH26.PROP008, CH26.THM011, CH26.THM013, CH26.THM014, CH26.THM016 | partial |

@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 063 · 16 December 2026 · [All nine books](PROOF_AUDIT.md#session-063--16-december-2026--all-nine-books) · [Verification](Sessions/063.md) · Prompt 34 of 40 complete**
+
+The [edition manifest](Ledger/edition-manifest.json) and [result index](Ledger/edition-claims.tsv) account for 27 chapters, 969 numbered entries, 3,384 direct dependencies, 604 embedded figures, 2,568 numbered equations and 1,226 excerpts. The [offline reader’s companion](Tools/companion.py) contains the [front matter](Foundations/FRONT_MATTER.md), 85 terms, 42 symbol groups, [30 questions](Foundations/OPEN_QUESTIONS.md), [23 classical inputs](Foundations/CLASSICAL_INPUTS.md) and linked indexes of all results and source findings. Chapter 25 (4b) gives the full distribution at the first impossible void length on the twin wheel through seven. The complete manuscript is still in its editable chapters.
+
+**Next means prompt 35 of the [grand roadmap](GRAND_ROADMAP.md), structure and navigation.** Use session 064. Start from the ordered manifest, [assembly specification](Foundations/ASSEMBLY.md), [forward references](Foundations/Edition/forward.tsv) and the companion. Generate stable anchors, contents and return links for Manuscript material only, retaining the introductions and bridge to Book IX. Exercise the structure before rendering the complete book. Defer the full nine-book assembly until explicitly requested.
+
 **Session 062 · 16 December 2026 · [Book IX proof review](PROOF_AUDIT.md#session-062--16-december-2026--book-ix-proof-pass-for-chapters-2527) · [Verification](Sessions/062.md) · Prompt 33 of 40 complete**
 
 The [offline Book IX reading copy](Tools/book9_reader.py) contains Chapters 25–27 with 201 proved results and the open strong Primorial Conjecture. The [proof guide](Foundations/Review/Book_IX_Inputs.md) follows the translation bounds, the sign of Robin’s gap and the ordered logical limits. The finite twin wheel now gives an exact second expression for the gap in Chapter 27 (172b).

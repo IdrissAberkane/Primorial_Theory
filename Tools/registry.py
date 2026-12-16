@@ -254,7 +254,7 @@ def build_ledger(items,jobs,discussions,assets,out):
     led=['# Primorial Theory · Theorem dependency ledger','',
          '[Proof audit](PROOF_AUDIT.md) · [Shared notation](Foundations/NOTATION.md) · [Master roadmap](ROADMAP.md) · [Record format](Templates/README.md)','',
          '## Manuscript claims','',
-         'The live claim register is [claims.json](Ledger/claims.json). Each dependency points from the result to the earlier claim it uses. Imported references identify provenance. Only an explicit manuscript review can change the proof status.','']
+         'The live claim register is [claims.json](Ledger/claims.json). Each dependency points from the result to the claim it uses. The [forward references](Foundations/Edition/forward.tsv) give the outward and return routes, including the retired comparison. Imported references identify provenance. Only an explicit manuscript review can change the proof status.','']
     if not claims:
         led+=['Initialization only. No research claim has been signed off. [Three compiled checks](Lean/README.md) cover specific steps of GEN.P01 and a finite example.','']
     else:

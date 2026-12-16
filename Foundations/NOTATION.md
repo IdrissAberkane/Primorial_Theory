@@ -722,3 +722,9 @@ In [Chapter 26](../Chapters/CH26.md#dickman-window), $\gamma_1=\lim_{m\to\infty}
 In [Chapter 27](../Chapters/CH27.md#order-of-limits), $\rho$ in (123a) is the limiting second-list share $b/(a+b)$. In (133a), $C_{k,n}$ is the set of laws projected to level $k$ from compatible invariant trials through level $n$. The width $w_{k,n}(A)$ is the largest possible difference on an event $A$.
 
 The Chapter 26 score is denoted by $F_{26}(n)$ in Chapter 27 to distinguish it from the continuity map $F$. The factor $B_p(n)$ in (81) includes the prime two and primes absent from the integer. The quantity $T_p(n)$ in (172b) is the right side of (172). With $V_2(p)$ and $C_2(p)$ as in [Chapter 25](../Chapters/CH25.md#translated-windows), the full twin fraction gives $2V_2(p)/C_2(p)=U(\tau_0>k)^2$ at $p=q_k$. The signed gap is positive exactly when the waiting probability exceeds $T_p(n)$.
+
+## Cross-book notation and terminology
+
+The reader’s [symbol index](Edition/notation.tsv) identifies 42 groups of symbols by the population they describe. The [glossary](Edition/glossary.tsv) links 85 terms to their precise use in the chapters. Local definitions govern each calculation. In particular $H$ can denote the number of sites in a translated window or the total Hurwitz weight of the positive odds. In Chapter 24 (63) the late fraction uses the latter. It excludes permanent omissions from the numerator.
+
+For the twin wheel in Chapter 25 (4b), $N_j=\#\{u\bmod 210:S(u)=j\}$ at $H=30$. The index $j$ counts passing positions in a single window. The number of passing positions on the entire wheel is fifteen. The count of windows is 210. Thus $\sum_jN_j=210$ and $\sum_jjN_j=30\cdot15$.
