@@ -1,16 +1,16 @@
 {
   "totals": {
-    "inline": 49683,
-    "display": 3691,
-    "figures": 606,
-    "excerpts": 1229,
-    "equations": 2578,
-    "results": 971,
+    "inline": 49399,
+    "display": 3674,
+    "figures": 604,
+    "excerpts": 1227,
+    "equations": 2569,
+    "results": 969,
     "status": {
-      "proved": 968,
+      "proved": 966,
       "open": 3
     },
-    "uses": 3395,
+    "uses": 3384,
     "forward": 4,
     "glossary": 85,
     "notation": 42,
@@ -603,7 +603,7 @@
       "book_name": "The dynamics of coprime arithmetic exploration",
       "path": "Chapters/CH09.md",
       "first_line": 43,
-      "sha256": "7ebe76fe2d965d8dd31a25cdc602d986367b5b0f51e045b6307768fe0e34dbdb",
+      "sha256": "c2b7af62418749f8c4afdf8771671363a71b3866b9f44409355686b7c0003ae4",
       "results": [
         "CH09.LEM001",
         "CH09.THM001",
@@ -640,8 +640,6 @@
         "CH09.COR005",
         "CH09.THM015",
         "CH09.THM016",
-        "CH09.THM025",
-        "CH09.THM026",
         "CH09.THM017",
         "CH09.COR006",
         "CH09.THM018",
@@ -654,8 +652,8 @@
         "CH09.COR007",
         "CH09.THM024"
       ],
-      "inline": 2851,
-      "display": 216,
+      "inline": 2567,
+      "display": 199,
       "tags": [
         "1",
         "2",
@@ -740,15 +738,6 @@
         "81",
         "82",
         "83",
-        "83a",
-        "83b",
-        "83c",
-        "83d",
-        "83e",
-        "83f",
-        "83g",
-        "83h",
-        "83i",
         "84",
         "85",
         "86",
@@ -796,8 +785,8 @@
         "128",
         "129"
       ],
-      "figures": 38,
-      "excerpts": 51
+      "figures": 36,
+      "excerpts": 49
     },
     {
       "id": "CH10",

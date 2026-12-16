@@ -951,43 +951,37 @@ dep-CH09.THM015	dependencies	CH09	CH09.THM015		CH09.THM015
 CH09.THM016	result	CH09	CH09	1768	The exact A and C fold
 item-CH09.THM016	index	CH09	CH09.THM016		CH09.THM016
 dep-CH09.THM016	dependencies	CH09	CH09.THM016		CH09.THM016
-CH09.THM025	result	CH09	CH09	1846	A complete lap from adjacent exits near a shorter A run
-item-CH09.THM025	index	CH09	CH09.THM025		CH09.THM025
-dep-CH09.THM025	dependencies	CH09	CH09.THM025		CH09.THM025
-CH09.THM026	result	CH09	CH09	1925	Disjoint complete laps from complementary X words
-item-CH09.THM026	index	CH09	CH09.THM026		CH09.THM026
-dep-CH09.THM026	dependencies	CH09	CH09.THM026		CH09.THM026
-CH09.THM017	result	CH09	CH09	2027	The cost of reaching a matching pair
+CH09.THM017	result	CH09	CH09	1844	The cost of reaching a matching pair
 item-CH09.THM017	index	CH09	CH09.THM017		CH09.THM017
 dep-CH09.THM017	dependencies	CH09	CH09.THM017		CH09.THM017
-CH09.COR006	result	CH09	CH09	2106	From a folded wheel to Fibonacci–Muhammad births
+CH09.COR006	result	CH09	CH09	1923	From a folded wheel to Fibonacci–Muhammad births
 item-CH09.COR006	index	CH09	CH09.COR006		CH09.COR006
 dep-CH09.COR006	dependencies	CH09	CH09.COR006		CH09.COR006
-CH09.THM018	result	CH09	CH09	2212	Three lifts on the path through 31 to 27
+CH09.THM018	result	CH09	CH09	2029	Three lifts on the path through 31 to 27
 item-CH09.THM018	index	CH09	CH09.THM018		CH09.THM018
 dep-CH09.THM018	dependencies	CH09	CH09.THM018		CH09.THM018
-CH09.PROP008	result	CH09	CH09	2276	The price of testing five trits
+CH09.PROP008	result	CH09	CH09	2093	The price of testing five trits
 item-CH09.PROP008	index	CH09	CH09.PROP008		CH09.PROP008
 dep-CH09.PROP008	dependencies	CH09	CH09.PROP008		CH09.PROP008
-CH09.THM019	result	CH09	CH09	2324	Iterated folds with any prescribed A and C pattern
+CH09.THM019	result	CH09	CH09	2141	Iterated folds with any prescribed A and C pattern
 item-CH09.THM019	index	CH09	CH09.THM019		CH09.THM019
 dep-CH09.THM019	dependencies	CH09	CH09.THM019		CH09.THM019
-CH09.THM020	result	CH09	CH09	2375	Complete phase coverage at one subpower V budget
+CH09.THM020	result	CH09	CH09	2192	Complete phase coverage at one subpower V budget
 item-CH09.THM020	index	CH09	CH09.THM020		CH09.THM020
 dep-CH09.THM020	dependencies	CH09	CH09.THM020		CH09.THM020
-CH09.THM021	result	CH09	CH09	2510	A bounded phase forces the exact Mersenne target
+CH09.THM021	result	CH09	CH09	2327	A bounded phase forces the exact Mersenne target
 item-CH09.THM021	index	CH09	CH09.THM021		CH09.THM021
 dep-CH09.THM021	dependencies	CH09	CH09.THM021		CH09.THM021
-CH09.THM022	result	CH09	CH09	2572	What a complete V period embeds
+CH09.THM022	result	CH09	CH09	2389	What a complete V period embeds
 item-CH09.THM022	index	CH09	CH09.THM022		CH09.THM022
 dep-CH09.THM022	dependencies	CH09	CH09.THM022		CH09.THM022
-CH09.THM023	result	CH09	CH09	2614	Exponentially many long flights at exact V expenditure
+CH09.THM023	result	CH09	CH09	2431	Exponentially many long flights at exact V expenditure
 item-CH09.THM023	index	CH09	CH09.THM023		CH09.THM023
 dep-CH09.THM023	dependencies	CH09	CH09.THM023		CH09.THM023
-CH09.COR007	result	CH09	CH09	2692	Complete phase periods inside long flights
+CH09.COR007	result	CH09	CH09	2509	Complete phase periods inside long flights
 item-CH09.COR007	index	CH09	CH09.COR007		CH09.COR007
 dep-CH09.COR007	dependencies	CH09	CH09.COR007		CH09.COR007
-CH09.THM024	result	CH09	CH09	2733	Short flights form an exponentially small share
+CH09.THM024	result	CH09	CH09	2550	Short flights form an exponentially small share
 item-CH09.THM024	index	CH09	CH09.THM024		CH09.THM024
 dep-CH09.THM024	dependencies	CH09	CH09.THM024		CH09.THM024
 CH09-eq-1	equation	CH09	CH09.LEM001	57	1
@@ -1073,61 +1067,52 @@ CH09-eq-80	equation	CH09	CH09.THM016	1780	80
 CH09-eq-81	equation	CH09	CH09.THM016	1787	81
 CH09-eq-82	equation	CH09	CH09.THM016	1796	82
 CH09-eq-83	equation	CH09	CH09.THM016	1806	83
-CH09-eq-83a	equation	CH09	CH09.THM025	1859	83a
-CH09-eq-83b	equation	CH09	CH09.THM025	1866	83b
-CH09-eq-83c	equation	CH09	CH09.THM025	1874	83c
-CH09-eq-83d	equation	CH09	CH09.THM025	1885	83d
-CH09-eq-83e	equation	CH09	CH09.THM026	1932	83e
-CH09-eq-83f	equation	CH09	CH09.THM026	1944	83f
-CH09-eq-83g	equation	CH09	CH09.THM026	1955	83g
-CH09-eq-83h	equation	CH09	CH09.THM026	1969	83h
-CH09-eq-83i	equation	CH09	CH09.THM026	1979	83i
-CH09-eq-84	equation	CH09	CH09.THM017	2037	84
-CH09-eq-85	equation	CH09	CH09.THM017	2041	85
-CH09-eq-86	equation	CH09	CH09.THM017	2048	86
-CH09-eq-87	equation	CH09	CH09.THM017	2054	87
-CH09-eq-88	equation	CH09	CH09.THM017	2064	88
-CH09-eq-89	equation	CH09	CH09.COR006	2111	89
-CH09-eq-90	equation	CH09	CH09.COR006	2121	90
-CH09-eq-91	equation	CH09	CH09.COR006	2131	91
-CH09-eq-92	equation	CH09	CH09.COR006	2142	92
-CH09-eq-93	equation	CH09	CH09.COR006	2157	93
-CH09-eq-94	equation	CH09	CH09.THM018	2227	94
-CH09-eq-95	equation	CH09	CH09.THM018	2234	95
-CH09-eq-96	equation	CH09	CH09.THM018	2238	96
-CH09-eq-97	equation	CH09	CH09.THM018	2254	97
-CH09-eq-98	equation	CH09	CH09.PROP008	2281	98
-CH09-eq-99	equation	CH09	CH09.PROP008	2288	99
-CH09-eq-100	equation	CH09	CH09.THM019	2329	100
-CH09-eq-101	equation	CH09	CH09.THM019	2340	101
-CH09-eq-102	equation	CH09	CH09.THM019	2346	102
-CH09-eq-103	equation	CH09	CH09.THM020	2380	103
-CH09-eq-104	equation	CH09	CH09.THM020	2391	104
-CH09-eq-105	equation	CH09	CH09.THM020	2398	105
-CH09-eq-106	equation	CH09	CH09.THM020	2413	106
-CH09-eq-107	equation	CH09	CH09.THM020	2418	107
-CH09-eq-108	equation	CH09	CH09.THM020	2429	108
-CH09-eq-109	equation	CH09	CH09.THM020	2439	109
-CH09-eq-110	equation	CH09	CH09.THM020	2450	110
-CH09-eq-111	equation	CH09	CH09.THM020	2455	111
-CH09-eq-112	equation	CH09	CH09.THM020	2475	112
-CH09-eq-113	equation	CH09	CH09.THM020	2481	113
-CH09-eq-114	equation	CH09	CH09.THM021	2515	114
-CH09-eq-115	equation	CH09	CH09.THM021	2520	115
-CH09-eq-116	equation	CH09	CH09.THM021	2526	116
-CH09-eq-117	equation	CH09	CH09.THM021	2536	117
-CH09-eq-118	equation	CH09	CH09.THM022	2579	118
-CH09-eq-119	equation	CH09	CH09.THM022	2584	119
-CH09-eq-120	equation	CH09	CH09.THM023	2619	120
-CH09-eq-121	equation	CH09	CH09.THM023	2625	121
-CH09-eq-122	equation	CH09	CH09.THM023	2632	122
-CH09-eq-123	equation	CH09	CH09.THM023	2640	123
-CH09-eq-124	equation	CH09	CH09.THM023	2669	124
-CH09-eq-125	equation	CH09	CH09.COR007	2697	125
-CH09-eq-126	equation	CH09	CH09.COR007	2702	126
-CH09-eq-127	equation	CH09	CH09.THM024	2738	127
-CH09-eq-128	equation	CH09	CH09.THM024	2744	128
-CH09-eq-129	equation	CH09	CH09.THM024	2757	129
+CH09-eq-84	equation	CH09	CH09.THM017	1854	84
+CH09-eq-85	equation	CH09	CH09.THM017	1858	85
+CH09-eq-86	equation	CH09	CH09.THM017	1865	86
+CH09-eq-87	equation	CH09	CH09.THM017	1871	87
+CH09-eq-88	equation	CH09	CH09.THM017	1881	88
+CH09-eq-89	equation	CH09	CH09.COR006	1928	89
+CH09-eq-90	equation	CH09	CH09.COR006	1938	90
+CH09-eq-91	equation	CH09	CH09.COR006	1948	91
+CH09-eq-92	equation	CH09	CH09.COR006	1959	92
+CH09-eq-93	equation	CH09	CH09.COR006	1974	93
+CH09-eq-94	equation	CH09	CH09.THM018	2044	94
+CH09-eq-95	equation	CH09	CH09.THM018	2051	95
+CH09-eq-96	equation	CH09	CH09.THM018	2055	96
+CH09-eq-97	equation	CH09	CH09.THM018	2071	97
+CH09-eq-98	equation	CH09	CH09.PROP008	2098	98
+CH09-eq-99	equation	CH09	CH09.PROP008	2105	99
+CH09-eq-100	equation	CH09	CH09.THM019	2146	100
+CH09-eq-101	equation	CH09	CH09.THM019	2157	101
+CH09-eq-102	equation	CH09	CH09.THM019	2163	102
+CH09-eq-103	equation	CH09	CH09.THM020	2197	103
+CH09-eq-104	equation	CH09	CH09.THM020	2208	104
+CH09-eq-105	equation	CH09	CH09.THM020	2215	105
+CH09-eq-106	equation	CH09	CH09.THM020	2230	106
+CH09-eq-107	equation	CH09	CH09.THM020	2235	107
+CH09-eq-108	equation	CH09	CH09.THM020	2246	108
+CH09-eq-109	equation	CH09	CH09.THM020	2256	109
+CH09-eq-110	equation	CH09	CH09.THM020	2267	110
+CH09-eq-111	equation	CH09	CH09.THM020	2272	111
+CH09-eq-112	equation	CH09	CH09.THM020	2292	112
+CH09-eq-113	equation	CH09	CH09.THM020	2298	113
+CH09-eq-114	equation	CH09	CH09.THM021	2332	114
+CH09-eq-115	equation	CH09	CH09.THM021	2337	115
+CH09-eq-116	equation	CH09	CH09.THM021	2343	116
+CH09-eq-117	equation	CH09	CH09.THM021	2353	117
+CH09-eq-118	equation	CH09	CH09.THM022	2396	118
+CH09-eq-119	equation	CH09	CH09.THM022	2401	119
+CH09-eq-120	equation	CH09	CH09.THM023	2436	120
+CH09-eq-121	equation	CH09	CH09.THM023	2442	121
+CH09-eq-122	equation	CH09	CH09.THM023	2449	122
+CH09-eq-123	equation	CH09	CH09.THM023	2457	123
+CH09-eq-124	equation	CH09	CH09.THM023	2486	124
+CH09-eq-125	equation	CH09	CH09.COR007	2514	125
+CH09-eq-126	equation	CH09	CH09.COR007	2519	126
+CH09-eq-127	equation	CH09	CH09.THM024	2555	127
+CH09-eq-128	equation	CH09	CH09.THM024	2561	128
+CH09-eq-129	equation	CH09	CH09.THM024	2574	129
 sec-CH09-the-original-acv-construction	section	CH09	CH09	50	The original ACV construction
 sec-CH09-from-one-waiting-period-to-several	section	CH09	CH09	147	From one waiting period to several
 sec-CH09-what-does-it-cost-to-offer-both-choices	section	CH09	CH09	330	What does it cost to offer both choices?
@@ -1143,9 +1128,8 @@ sec-CH09-conic-sections-of-the-two-budgets	section	CH09	CH09	1408	Conic sections
 sec-CH09-reading-the-diagonal-from-the-side	section	CH09	CH09	1503	Reading the diagonal from the side
 sec-CH09-where-does-the-fibonacci-count-lose-births	section	CH09	CH09	1665	Where does the Fibonacci count lose births?
 sec-CH09-chaining-the-two-halves-of-a-v-closure	section	CH09	CH09	1766	Chaining the two halves of a V closure
-sec-CH09-reading-one-parent-period-from-two-daughter-rays	section	CH09	CH09	1844	Reading one parent period from two daughter rays
-sec-CH09-iterating-the-fold	section	CH09	CH09	2210	Iterating the fold
-sec-CH09-v-headroom-numerical-coverage-and-time-of-flight	section	CH09	CH09	2506	V headroom, numerical coverage and time of flight
+sec-CH09-iterating-the-fold	section	CH09	CH09	2027	Iterating the fold
+sec-CH09-v-headroom-numerical-coverage-and-time-of-flight	section	CH09	CH09	2323	V headroom, numerical coverage and time of flight
 book-IV	book				Arithmodynamics
 CH10	chapter	CH10	book-IV	46	The first and second principles
 intro-CH10	intro	CH10	CH10	47	Chapter 10 opening
@@ -6015,20 +5999,18 @@ fig-9.20	figure	CH09	CH09.THM014	1595	A new horizontal direction for every V
 fig-9.21	figure	CH09	CH09.COR005	1650	Three blocks of three Vs
 fig-9.22	figure	CH09	CH09.THM015	1712	Two births per phase from each starting point
 fig-9.23	figure	CH09	CH09.THM016	1829	Two daughter rays complete one lap
-fig-9.23a	figure	CH09	CH09.THM025	1910	Adjacent exits cover all 27 phases
-fig-9.23b	figure	CH09	CH09.THM026	2008	A later CA launch completes the lap
-fig-9.24	figure	CH09	CH09.THM017	2087	Two launches join all 6,561 phases
-fig-9.25	figure	CH09	CH09.COR006	2176	A full wheel in less than half a turn
-fig-9.26	figure	CH09	CH09.COR006	2191	One full turn in 13 Vs
-fig-9.27	figure	CH09	CH09.THM018	2262	One path tests all three values of the next trit
-fig-9.28	figure	CH09	CH09.PROP008	2311	How fast the 243 phases fill
-fig-9.29	figure	CH09	CH09.THM019	2359	Two horizontal letters and a signed base-four count
-fig-9.30	figure	CH09	CH09.THM020	2490	Three controls for fifteen trits
-fig-9.31	figure	CH09	CH09.THM021	2559	When the phase forces 31
-fig-9.32	figure	CH09	CH09.THM022	2598	One ternary address, two different arrivals
-fig-9.33	figure	CH09	CH09.THM023	2678	Every nine more Vs buy another doubling
-fig-9.34	figure	CH09	CH09.COR007	2718	Fix the flight time and keep every phase
-fig-9.35	figure	CH09	CH09.THM024	2789	How far does a V budget take you?
+fig-9.24	figure	CH09	CH09.THM017	1904	Two launches join all 6,561 phases
+fig-9.25	figure	CH09	CH09.COR006	1993	A full wheel in less than half a turn
+fig-9.26	figure	CH09	CH09.COR006	2008	One full turn in 13 Vs
+fig-9.27	figure	CH09	CH09.THM018	2079	One path tests all three values of the next trit
+fig-9.28	figure	CH09	CH09.PROP008	2128	How fast the 243 phases fill
+fig-9.29	figure	CH09	CH09.THM019	2176	Two horizontal letters and a signed base-four count
+fig-9.30	figure	CH09	CH09.THM020	2307	Three controls for fifteen trits
+fig-9.31	figure	CH09	CH09.THM021	2376	When the phase forces 31
+fig-9.32	figure	CH09	CH09.THM022	2415	One ternary address, two different arrivals
+fig-9.33	figure	CH09	CH09.THM023	2495	Every nine more Vs buy another doubling
+fig-9.34	figure	CH09	CH09.COR007	2535	Fix the flight time and keep every phase
+fig-9.35	figure	CH09	CH09.THM024	2606	How far does a V budget take you?
 fig-10.1	figure	CH10	CH10.LEM001	88	Which observation carries the entropy?
 fig-10.2	figure	CH10	CH10.PROP001	184	Uniform margins can conceal a joint defect
 fig-10.3	figure	CH10	CH10.THM002	223	One refinement, two directions for Haarness
@@ -6601,7 +6583,6 @@ unit-MersenneTransport	unit				MersenneTransport
 unit-Midpoint	unit				Midpoint
 unit-MirrorBalance	unit				MirrorBalance
 unit-MirrorChoice	unit				MirrorChoice
-unit-MirrorLaps	unit				MirrorLaps
 unit-MirrorWindow	unit				MirrorWindow
 unit-MirrorsCubes	unit				MirrorsCubes
 unit-MixedBudget	unit				MixedBudget
@@ -6960,19 +6941,17 @@ lean-CH09.THM014-1	check	CH09	CH09.THM014	1604	v_step
 lean-CH09.COR005-1	check	CH09	CH09.COR005	1659	ternary
 lean-CH09.THM015-1	check	CH09	CH09.THM015	1750	recover
 lean-CH09.THM016-1	check	CH09	CH09.THM016	1838	Primorial.PhaseFold.half
-lean-CH09.THM025-1	check	CH09	CH09.THM025	1919	poles
-lean-CH09.THM026-1	check	CH09	CH09.THM026	2017	retry
-lean-CH09.THM017-1	check	CH09	CH09.THM017	2096	Primorial.PhaseFold.lift_target
-lean-CH09.COR006-1	check	CH09	CH09.COR006	2200	Primorial.PhaseFold.final_phase
-lean-CH09.THM018-1	check	CH09	CH09.THM018	2271	Primorial.RollPhase.three_lifts
-lean-CH09.PROP008-1	check	CH09	CH09.PROP008	2320	Primorial.RollPhase.five_v_exclusion
-lean-CH09.THM019-1	check	CH09	CH09.THM019	2368	Primorial.RollBound.flip
-lean-CH09.THM020-1	check	CH09	CH09.THM020	2499	Primorial.RollBound.double_moment
-lean-CH09.THM021-1	check	CH09	CH09.THM021	2568	flight
-lean-CH09.THM022-1	check	CH09	CH09.THM022	2607	Primorial.FlightDepth.layer
-lean-CH09.THM023-1	check	CH09	CH09.THM023	2687	Primorial.FlightDepth.fixed_run
-lean-CH09.COR007-1	check	CH09	CH09.COR007	2727	Primorial.FlightDepth.packed
-lean-CH09.THM024-1	check	CH09	CH09.THM024	2798	Primorial.FlightDepth.short_rate
+lean-CH09.THM017-1	check	CH09	CH09.THM017	1913	Primorial.PhaseFold.lift_target
+lean-CH09.COR006-1	check	CH09	CH09.COR006	2017	Primorial.PhaseFold.final_phase
+lean-CH09.THM018-1	check	CH09	CH09.THM018	2088	Primorial.RollPhase.three_lifts
+lean-CH09.PROP008-1	check	CH09	CH09.PROP008	2137	Primorial.RollPhase.five_v_exclusion
+lean-CH09.THM019-1	check	CH09	CH09.THM019	2185	Primorial.RollBound.flip
+lean-CH09.THM020-1	check	CH09	CH09.THM020	2316	Primorial.RollBound.double_moment
+lean-CH09.THM021-1	check	CH09	CH09.THM021	2385	flight
+lean-CH09.THM022-1	check	CH09	CH09.THM022	2424	Primorial.FlightDepth.layer
+lean-CH09.THM023-1	check	CH09	CH09.THM023	2504	Primorial.FlightDepth.fixed_run
+lean-CH09.COR007-1	check	CH09	CH09.COR007	2544	Primorial.FlightDepth.packed
+lean-CH09.THM024-1	check	CH09	CH09.THM024	2615	Primorial.FlightDepth.short_rate
 lean-CH10.LEM001-1	check	CH10	CH10.LEM001	97	Primorial.CRTEntropy.chain_kl
 lean-CH10.THM001-1	check	CH10	CH10.THM001	152	Primorial.CRTEntropy.capacity
 lean-CH10.PROP001-1	check	CH10	CH10.PROP001	193	Primorial.CRTEntropy.minority

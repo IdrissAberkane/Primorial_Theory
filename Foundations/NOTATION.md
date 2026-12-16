@@ -558,8 +558,6 @@ Endpoint colours in **A, B, C** order are blue, red, green. Their $x$ residues a
 | $u_i,Y,H_t$ in (70)–(72) | Horizontal slot for the $i$th V, vertical X count and the hull at exactly $t$ Vs. An unused slot is zero. Each used slot is the preceding run length plus one. |
 | $\mathcal R,T_k$ in (73) | One V with full subsequent X closure, and its $3^k$-fold iterate. The index $k$ here is a scale. |
 | $p_q(z), d, h$ in (79)–(83) | Zero-based V tick of an odd value, forward separation from C to A, and $(q-1)/2$. Here $q=3^r$. |
-| $T_j,n,t,L_C,L_A$ in (83a)–(83d) | $T_j=(3^j-1)/2$ is the A tick. The adjacent launches start at $t=T_j-1$ and $t+1$ with $n=3^{j-1}$. Each piece includes the birth and costs one fewer tail V than its length. |
-| $M,H,D_a,J_m(q)$ in (83e)–(83i) | For $m$ consecutive X actions put $M=3^m$, $H=q/(3M)$. Delaying the parent launch by $q/3$ advances the daughter by $HD_a$ ticks modulo $q$. $J_m(q)$ counts selected laps per unordered complementary pair. |
 | $F_q(z), U(q), U_{\rm split}(q)$ in (84)–(93) | Least cap for two matched segments from a given start, and least universal cap using all placements of one X with a variable V tail. The split cap adds a contiguous C half followed by a contiguous A half. The birth modulus in (91) is $p=q/3$. |
 | $q_s,x_j$ in (94)–(99) | Odd coordinates throughout. After $s$ As the three visits to tick 40 agree modulo $q_s=3^{6-s}$ and occupy its three lifts. |
 | $D,K,Q,\sigma_i$ in (100)–(102) | Radix for the signed expansion, two factors of the wheel and the orientation of letter $i$. A is negative and C positive. |

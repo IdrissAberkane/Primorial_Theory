@@ -977,8 +977,6 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH27.COR012](Chapters/CH27.md) | The best search with a fixed budget in bits | proved | CH27.PROP010, CH27.THM016, CH20.THM002, CH20.COR002, CH27.COR006 | partial |
 | [CH27.THM017](Chapters/CH27.md) | Every possible waiting law at constant score one | proved | CH01.LEM001, CH27.LEM008, CH27.LEM009, CH27.PROP009 | partial |
 | [CH27.COR013](Chapters/CH27.md) | The proportion of units measures continuity and the wait for certainty | proved | CH27.THM007, CH27.THM008, CH27.COR007, CH27.THM015, CH27.THM016, CH27.COR012, CH26.LEM001, CH26.LEM011, CH25.PROP002 | partial |
-| [CH09.THM025](Chapters/CH09.md) | A complete lap from adjacent exits near a shorter A run | proved | CH01.LEM005, CH04.PROP004, CH04.COR005, CH09.THM016 | partial |
-| [CH09.THM026](Chapters/CH09.md) | Disjoint complete laps from complementary X words | proved | CH01.LEM005, CH02.PROP002, CH02.PROP003, CH03.THM002, CH04.PROP001, CH09.THM016, CH09.THM025 | partial |
 
 ## Approved objectives
 
@@ -994,7 +992,7 @@ The proposed reading order below is editorial. A chapter link carries no proof s
 | [CH06](Chapters/CH06.md) | compounded arithmetic cancellation through independent symmetries | CH01, CH02, CH04, CH05 | 20 |
 | [CH07](Chapters/CH07.md) | hereditary coprime Baker theorem | CH01, CH03, CH04 | 27 |
 | [CH08](Chapters/CH08.md) | multidimensional Pascal–Muhammad equation | CH03, CH06, CH07 | 35 |
-| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 48 |
+| [CH09](Chapters/CH09.md) | exponential reproduction of arithmetic mixing opportunities | CH07, CH08 | 46 |
 | [CH10](Chapters/CH10.md) | fundamental laws of arithmodynamics | CH01, CH04 | 31 |
 | [CH11](Chapters/CH11.md) | arithmodynamic equations of state | CH08, CH10 | 35 |
 | [CH12](Chapters/CH12.md) | Pascal–CCT path-integral theorem | CH05, CH08, CH10, CH11 | 32 |
