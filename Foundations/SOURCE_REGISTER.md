@@ -28,6 +28,8 @@ The counts below preserve the provisional comparisons of session 045. [Session 0
 
 [Session 057](../Sessions/057.md) records [ten comparisons](Review/Book_VII_20_21.tsv) for Chapters 20 and 21. GEN.P07, GEN.P10 and ISO.R42 retain their exact endpoints and menu restrictions. The seven assignments have in-chapter applications. Original destinations remain listed. Direct assignment coverage is 583 of 622 and discussion coverage is 70 of 84. The [analytic index](Review/Book_VII_Analytic.md) distinguishes the classical inputs from the local arguments.
 
+[Session 059](../Sessions/059.md) verifies [GEN.P05](Review/Book_VIII_23_A_H.tsv) at CH23.LEM001 and CH23.LEM004. Each sign of the signed difference has mass equal to total variation, bounded by the stated allowance. The positive-slice result holds. The [hypothesis guide](Review/Book_VIII_Inputs.md) gives the choices needed to apply the master theorem. Direct coverage stays at 583 of 622 assignments.
+
 ## What the entries mean
 
 Each source argument has a location and a specific test. For a chapter pass, start with the rows for its prompt in the proof checks. Read the corresponding source range and the chapter proof together. Apply the test under the stated domain. Record the result in the proof audit, including any correction, its downstream uses and any work still required before the book can be signed off. A reference records where a source was used. The destination column identifies where to examine the argument, even when no citation exists there.

@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 059 · 16 December 2026 · [Chapter 23 A–H proof review](PROOF_AUDIT.md#session-059--16-december-2026--book-viii-proof-pass-for-chapter-23-ah) · [Verification](Sessions/059.md) · Prompt 30 of 40 complete**
+
+The [Book VIII reading copy](Tools/book8_reader.py) opens with the first 32 results of [Chapter 23](Chapters/CH23.md), 19 chapter figures and 37 Lean excerpts. It includes a [guide to the hypotheses](Foundations/Review/Book_VIII_Inputs.md) and a linked index tracing the master theorem to 334 distinct inputs. The [GEN.P05 review](Foundations/Review/Book_VIII_23_A_H.tsv) keeps both original destinations.
+
+**Next means prompt 31 of the [grand roadmap](GRAND_ROADMAP.md), [Chapter 23 I–P](Chapters/CH23.md#de-finetti-angle).** Use session 060. Check exchangeability and the de Finetti reading, coding costs, divisor overlap, Mersenne covariance, overshoot and all normalizations. Extend the Book VIII offline HTML reading copy to the full chapter. Defer the full nine-book assembly until requested.
+
 **Session 058 · 16 December 2026 · [Chapter 22 proof review](PROOF_AUDIT.md#session-058--16-december-2026--book-vii-proof-pass-for-chapter-22) · [Verification](Sessions/058.md) · Prompt 29 of 40 complete**
 
 The complete [Book VII HTML reading copy](Tools/book7_reader.py) has 96 results in Chapters 20–22, 52 chapter figures, 107 Lean excerpts and an [analytic index](Foundations/Review/Book_VII_Analytic.md). The [seven comparisons](Foundations/Review/Book_VII_22.tsv) cover joint survival, translated variances and the order of limits. At cutoff thirteen equation (56a) gives the first lengths guaranteeing relative tolerances at every later length. At one quarter this is 120.

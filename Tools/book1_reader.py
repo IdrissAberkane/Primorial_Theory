@@ -294,13 +294,16 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
     return '\n'.join(parts)
 
 
-def render_book(book, chapters, counts, front, addon=None, *, forward=()):
+def render_book(book, chapters, counts, front, addon=None, *, forward=(), select=None):
     """Render a reading copy of one book. Verify chapter objects before writing."""
     results, plates, snippets = counts
 
     db=json.loads((ROOT/'Ledger/claims.json').read_text())
     data={c['id']:c for c in db if c['id'][:4] in chapters}
     texts={ch:(ROOT/'Chapters'/f'{ch}.md').read_text().split('## Manuscript\n',1)[1].strip() for ch in chapters}
+    if select is not None:
+        # A reading copy can end at a named section within a chapter.
+        texts, data = select(texts, data)
     order=[k for s in texts.values() for k in re.findall(r'^### (CH\d\d\.\w+) · ',s,re.M)]
     require(len(order)==len(data)==results and set(order)==data.keys(),book+' result inventory')
     published={}

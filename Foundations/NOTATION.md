@@ -68,15 +68,19 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 |---|---|
 | $x_i,m_i,c_i,P_i$ in A and H | Realized column of masses, its total, a reference probability and the centring operator $P_i z=z-c_i\sum z$. Require $m_n>0$ at the final observation. |
 | $K_i,b_i,s_i,g_i$ in (1) | Nonnegative transfer, signed correction, newly generated signed discrepancy in mass units, and terminal test transported backwards. |
+| $a,\alpha,\delta$ in (2a) | Actual and reference slice masses and TV of the two conditional laws. Both masses must be positive. |
 | $a,b,\pi,D_\epsilon$ in (3)–(8) | Numerator and yield per launch, available input reading and the largest change in the normalized answer for reported laws within TV $\epsilon$. In (6) $Q_*$ is the least sufficient modulus. |
 | $W,D,x,R$ in B | Weight, cap on half the variation with zero exterior values, effective length $W/D$, and accessible period $Q/\gcd(Q,d)$. |
 | $C_D,p_i$ in C and H | Sides whose uniform geometric sum vanishes at order $D$, and independent probabilities of replacing the corresponding digit laws. |
 | $a_i,s_i,b_i,m_i$ in D | Reference and observed row probabilities, reference child mass and number of accessible children. Conditioning requires positive row mass. |
+| $D_m(\epsilon)$ in (26a) | Greatest conditional TV on a fixed row with $m$ uniform reference children and a joint distance budget. |
 | $H,s,r$ in E | Physical baseline $3y_0+1$, fixed positive weight exponent and first degree with unequal moments across residue cells of the fixed offsets. Here $Q$ is odd. |
 | $M,Q,K_i,B$ in F | Total number of requested bits, final ternary modulus, cumulative X ceilings and cap on the output mean X count. Here $H$ counts launch ticks. |
 | $p,K,J,k,B$ in G | Cutoff, numbers of fixed and moving odd prime columns, number of draws on one hidden survivor and maximum number of arcs per draw. |
 | $z,C,y_j,s_j(f),R_f$ in (59) | Input packet shares, joint constraints $Cz\le0$, output yield, centred and scaled test score per packet, and largest achievable ratio of total score to total yield. |
 | $\mathcal F,d_f,L_i,\eta_i$ in (63)–(64) | Signed family of terminal observations, positive test scale, composite centred transfer and optimal TV coefficient on signed errors of sum zero. Use the specified reference probability as the scale for relative event error. |
+| $R_i,\delta_i,G_i,d_i$ after (64) | Ratio of extreme positive yields, TV diameter of the normalized columns, product $G_i=R_i\delta_i$ and worst propagated distance with the same transfers and no additions. |
+| $h,t,z,w_i,A_k$ in (64a) | Coprime step, digit replacement rate, scaled span $6hQ/H$, scaled physical weights and the sum of the first $k$ weights divided by $Q$. |
 | $\pi_r,\nu_r,L_r(h)$ in (65)–(66) | Initial price of a hidden row, empirical fractions of its answers and conditional price of a history on it. Each slot has a fresh anonymous address with replacement. |
 | $\theta,\delta,z,V$ in (67)–(68) | Row price of a yes, its deviation from one half, the deviation times $\sqrt k$ clipped to the interval $[-1,1]$, and its clipped second moment. |
 | $\alpha,D,a,B$ in (69)–(70) | Angle between square roots of price vectors, largest row arc discrepancy, minimum permitted arc length and maximum number of cells. |

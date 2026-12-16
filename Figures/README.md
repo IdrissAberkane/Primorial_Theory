@@ -555,6 +555,7 @@ Each [chapter figure](../Chapters/CH23.md) is a self-contained SVG. Run its gene
 | [23.4](Original/CH23-04.svg) | [Part B](../Tools/ch23_windows.py) | Which eight votes should survive the cut? |
 | [23.5](Original/CH23-05.svg) | [Part C](../Tools/ch23_boxes.py) | How many sides must change to reveal a wave? |
 | [23.6](Original/CH23-06.svg) | [Part C](../Tools/ch23_boxes.py) | Two cancellations at every order |
+| [23.6a](Original/CH23-06a.svg) | [Conditional TV](../Tools/ch23_resolution.py) | The same row at four and eight accessible children |
 | [23.7](Original/CH23-07.svg) | [Part D](../Tools/ch23_fibres.py) | How many votes must cross the uniform quota? |
 | [23.8](Original/CH23-08.svg) | [Part D](../Tools/ch23_fibres.py) | Which digits still carry a divisibility bias? |
 | [23.9](Original/CH23-09.svg) | [Part E](../Tools/ch23_weights.py) | Which moment exposes the imbalance? |
@@ -565,6 +566,8 @@ Each [chapter figure](../Chapters/CH23.md) is a self-contained SVG. Run its gene
 | [23.14](Original/CH23-14.svg) | [Part G](../Tools/ch23_observers.py) | One reading at seven levels of precision |
 | [23.15](Original/CH23-15.svg) | [Part H](../Tools/ch23_envelopes.py) | How much can a mean budget change the even share? |
 | [23.16](Original/CH23-16.svg) | [Part H](../Tools/ch23_envelopes.py) | Two averages that erase all memory together |
+| [23.16a](Original/CH23-16a.svg) | [Exact descendants](../Tools/ch23_resolution.py) | The future discrepancy from one omitted vote |
+| [23.16b](Original/CH23-16b.svg) | [Physical mass](../Tools/ch23_resolution.py) | One complete turn at resolution one above the baseline |
 | [23.17](Original/CH23-17.svg) | [Prices](../Tools/ch23_prices.py) | A four-state clock at two spacings |
 | [23.18](Original/CH23-18.svg) | [Prices](../Tools/ch23_prices.py) | Agreement of majorities on one hidden row |
 | [23.19](Original/CH23-19.svg) | [Ordered readings](../Tools/ch23_ordered.py) | Gains from switching sides along rows and columns |

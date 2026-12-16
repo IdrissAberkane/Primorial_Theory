@@ -638,7 +638,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH23.THM003](Chapters/CH23.md) | The exact order of loss under independent perturbations | proved | CH23.LEM003, CH01.PROP002 | partial |
 | [CH23.PROP003](Chapters/CH23.md) | Exact worst discrepancy when each side makes complete turns | proved | CH23.THM003, CH01.LEM003, CH17.THM001 | partial |
 | [CH23.COR003](Chapters/CH23.md) | Minimum volume for a prescribed order of protection | proved | CH23.LEM003, CH23.THM003, CH16.THM003, CH16.COR003 | partial |
-| [CH23.LEM004](Chapters/CH23.md) | The excess on an affine fibre | proved | CH01.LEM001, CH16.THM005 | partial |
+| [CH23.LEM004](Chapters/CH23.md) | The excess on an affine fibre | proved | CH01.LEM001, CH16.THM005, CH23.LEM001 | partial |
 | [CH23.THM004](Chapters/CH23.md) | The sharp joint budget for all conditional errors | proved | CH23.LEM004 | partial |
 | [CH23.PROP004](Chapters/CH23.md) | When votes are indivisible | proved | CH23.LEM004, CH23.THM004, CH17.COR001 | partial |
 | [CH23.COR004](Chapters/CH23.md) | One divisor population optimal at every nested reading | proved | CH01.LEM001, CH16.LEM006, CH16.COR006, CH23.LEM004 | partial |
@@ -652,12 +652,12 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH23.COR006](Chapters/CH23.md) | Finite waiting on the actual ray from one | proved | CH23.LEM006, CH23.THM006, CH07.LEM002, CH07.THM003, CH07.COR001, CH07.PROP003 | partial |
 | [CH23.LEM007](Chapters/CH23.md) | The largest reported prime is sufficient | proved | CH20.LEM006, CH20.COR008, CH22.THM005 | partial |
 | [CH23.THM007](Chapters/CH23.md) | Exact separation from repeated readings of one survivor | proved | CH23.LEM007, CH20.LEM006, CH22.THM005 | partial |
-| [CH23.PROP007](Chapters/CH23.md) | Sector readings after the sieve | proved | CH23.LEM007, CH21.THM004, CH22.THM005 | partial |
+| [CH23.PROP007](Chapters/CH23.md) | Sector readings after the sieve | proved | CH23.LEM007, CH23.THM007, CH21.THM004, CH22.THM005 | partial |
 | [CH23.COR007](Chapters/CH23.md) | The sharp sector budget after unit multiplication | proved | CH23.LEM007, CH23.THM007, CH23.PROP007, CH01.LEM001, CH21.LEM001 | partial |
 | [CH23.LEM008](Chapters/CH23.md) | The least bound certified by a list of observations | proved | CH18.THM008, CH18.PROP008, CH23.LEM001 | partial |
 | [CH23.THM008](Chapters/CH23.md) | Sharp envelopes with a common expenditure budget | proved | CH23.LEM008, CH23.THM001, CH15.THM001, CH18.PROP008, CH19.THM001 | partial |
 | [CH23.PROP008](Chapters/CH23.md) | The exact eventual correction for whole packets | proved | CH23.THM008, CH17.COR001, CH23.PROP004 | partial |
-| [CH23.COR008](Chapters/CH23.md) | The general Primorial Haarness theorem | proved | CH01.LEM003, CH01.THM001, CH10.LEM001, CH15.COR007, CH15.COR008, CH17.THM002, CH19.COR008, CH21.LEM001, CH21.COR001, CH21.PROP002, CH22.COR008, CH23.LEM001, CH23.THM001, CH23.PROP001, CH23.COR001, CH23.THM002, CH23.PROP002, CH23.COR002, CH23.LEM003, CH23.THM003, CH23.COR003, CH23.THM004, CH23.PROP004, CH23.COR004, CH23.LEM005, CH23.THM005, CH23.COR005, CH23.THM006, CH23.PROP006, CH23.COR006, CH23.THM007, CH23.PROP007, CH23.COR007, CH23.LEM008, CH23.THM008, CH23.PROP008 | partial |
+| [CH23.COR008](Chapters/CH23.md) | The general Primorial Haarness theorem | proved | CH01.LEM003, CH01.THM001, CH10.LEM001, CH15.COR007, CH15.COR008, CH17.THM002, CH19.COR008, CH21.LEM001, CH21.COR001, CH21.PROP002, CH22.COR008, CH23.LEM001, CH23.THM001, CH23.PROP001, CH23.COR001, CH23.THM002, CH23.PROP002, CH23.COR002, CH23.LEM003, CH23.THM003, CH23.COR003, CH23.LEM004, CH23.THM004, CH23.PROP004, CH23.COR004, CH23.LEM005, CH23.THM005, CH23.PROP005, CH23.COR005, CH23.THM006, CH23.PROP006, CH23.COR006, CH23.LEM007, CH23.THM007, CH23.PROP007, CH23.COR007, CH23.LEM008, CH23.THM008, CH23.PROP008 | partial |
 | [CH08.THM014](Chapters/CH08.md) | Every phase vector at one physical height | proved | CH07.LEM002, CH07.COR001, CH08.THM001 | partial |
 | [CH08.COR006](Chapters/CH08.md) | Uniform control when the number of observations grows | proved | CH08.THM014, CH07.COR001 | partial |
 | [CH08.LEM007](Chapters/CH08.md) | The exact quotient of a legal ACV word | proved | CH07.LEM001, CH08.THM002 | partial |

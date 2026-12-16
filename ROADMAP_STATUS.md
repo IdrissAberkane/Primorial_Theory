@@ -8,6 +8,10 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Book VIII · Chapter 23 A–H
+
+[Session 059](Sessions/059.md) completes prompt 30. The [32 reviews](PROOF_AUDIT.md#session-059--16-december-2026--book-viii-proof-pass-for-chapter-23-ah), [source comparison](Foundations/Review/Book_VIII_23_A_H.tsv) and [guide to the master theorem](Foundations/Review/Book_VIII_Inputs.md) trace its hypotheses and test their limits. The [reader](Tools/book8_reader.py) includes the scopes of the earlier inputs.
+
 ## Book VII · Chapter 22 and complete reading copy
 
 [Session 058](Sessions/058.md) completes prompt 29. The [32 reviews](PROOF_AUDIT.md#session-058--16-december-2026--book-vii-proof-pass-for-chapter-22) and [seven comparisons](Foundations/Review/Book_VII_22.tsv) include the sieve tolerances in Chapter 25 and the uniform Dickman comparison in Chapter 26. The [Book VII reader](Tools/book7_reader.py) now contains all three chapters.

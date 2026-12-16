@@ -18419,7 +18419,7 @@
   {
     "id": "CH23.LEM001",
     "title": "Carrying a signed error through changing totals",
-    "hypotheses": "Fixed nonnegative transfers on finite sets with signed additions, nonnegative realized masses and positive final total.",
+    "hypotheses": "Fixed nonnegative transfers on finite sets with signed additions, nonnegative realized masses and positive final total. Reference probabilities may have zero entries. Intermediate mass may vanish. For (2a) require two positive slice masses. The sharp minimum allows the conditional reference to vary.",
     "status": "proved",
     "sources": [
       "GEN.P05",
@@ -18437,19 +18437,21 @@
       "Figures/Original/CH23-01.svg"
     ],
     "lean": [
-      "Lean/Checked/MasterPrecision.lean"
+      "Lean/Checked/MasterPrecision.lean",
+      "Lean/Checked/MasterResolution.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_precision.py"
+      "Certificates/ch23_precision.py",
+      "Certificates/ch23_resolution.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM001",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM001 · Session 059 · Centre the realized masses before reversing the test. The sharp bound permits independent signed placements, while only the identity is asserted for correlated sources. · The three-cell signed test recovers the conditioning theorem with the larger denominator. The vanishing-slice example attains equality.",
     "supersedes": null
   },
   {
     "id": "CH23.THM001",
     "title": "Two pairs suffice to witness missing precision",
-    "hypotheses": "Unrestricted launch laws of positive yield, a fixed finite transfer and at most the specified TV between reported laws.",
+    "hypotheses": "Unrestricted launch laws of positive yield, a fixed finite transfer and at most the specified TV between reported laws. Formula (4a) allows zero columns and treats strictly positive tolerances.",
     "status": "proved",
     "sources": [
       "GEN.P05",
@@ -18469,15 +18471,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_precision.py"
+      "Certificates/ch23_precision.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM001",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM001 · Session 059 · Hold the yield ratio fixed during support reduction. Matching at input precision gives a sharp noise bound after yield weighting.",
     "supersedes": null
   },
   {
     "id": "CH23.PROP001",
     "title": "The least sufficient input modulus",
-    "hypotheses": "One test on a cyclic source with a fixed transfer. Sufficiency means knowing the answer whenever the yield is positive.",
+    "hypotheses": "One test on a cyclic source with a fixed transfer. Sufficiency means knowing the answer whenever the yield is positive. Only positive columns carry scores. A cell containing both zero and positive yields is allowed.",
     "status": "proved",
     "sources": [
       "GEN.P06",
@@ -18500,13 +18503,13 @@
     "certificates": [
       "Certificates/ch23_precision.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP001",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP001 · Session 059 · Test a hidden pair against two different background scores and use Fourier inversion for the least modulus. Balance the background mass to quantify the obstruction in (6a).",
     "supersedes": null
   },
   {
     "id": "CH23.COR001",
     "title": "The exact price of a hidden change of weight",
-    "hypotheses": "Positive yields and constant individual normalized scores within each reported cell.",
+    "hypotheses": "Positive yields and constant individual normalized scores within each reported cell. A fixed report may have any number of occupied cells with arbitrary positive shares.",
     "status": "proved",
     "sources": [
       "GEN.P24",
@@ -18526,15 +18529,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_precision.py"
+      "Certificates/ch23_precision.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR001",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR001 · Session 059 · Reduce the unrestricted maximum to two matched pairs. At a fixed report, order the scores and optimize the sign of the centred numerator cell by cell.",
     "supersedes": null
   },
   {
     "id": "CH23.LEM002",
     "title": "Two intervals suffice for any prescribed score",
-    "hypotheses": "Nonnegative real weights on a finite progression, positive total, prescribed cap on half the variation including both endpoints. Arbitrary real score.",
+    "hypotheses": "Nonnegative real weights on a finite progression, positive total, prescribed cap on half the variation including both endpoints. Arbitrary real score. The cap and total are fixed with a nonempty feasible set. Include the empty layer when the cap is slack.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -18554,13 +18558,13 @@
     "certificates": [
       "Certificates/ch23_windows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM002",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM002 · Session 059 · Decompose by height, interpolate optimal interval lengths and sum the exact slacks against the layer thicknesses.",
     "supersedes": null
   },
   {
     "id": "CH23.THM002",
     "title": "The sharp weighted progression envelope",
-    "hypotheses": "Any integer step and positive modulus. Total variation against uniform on the accessible coset or on all cells.",
+    "hypotheses": "Any integer step and positive modulus. Total variation against uniform on the accessible coset or on all cells. The convex comparison uses one finite convex function of the shares, common to all cells.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -18581,15 +18585,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_windows.py"
+      "Certificates/ch23_windows.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM002",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM002 · Session 059 · Align each interval with its prefix, increasing the ordered partial sums. Reduce the length distribution at fixed mean to two support points by convexity.",
     "supersedes": null
   },
   {
     "id": "CH23.PROP002",
     "title": "Best and worst cuts at fixed retained mass",
-    "hypotheses": "Fixed capacities and retained mass. Allow fractional retention or individually removable unit votes, without a new boundary constraint.",
+    "hypotheses": "Fixed capacities and retained mass. Allow fractional retention or individually removable unit votes, without a new boundary constraint. Comparison of ordered sums is within each retention model separately.",
     "status": "proved",
     "sources": [
       "GEN.P05",
@@ -18610,15 +18615,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_windows.py"
+      "Certificates/ch23_windows.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP002",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP002 · Session 059 · Compute overlap by marginal vote values. Comparing positive parts at all admissible levels proves that the same two cuts extremize every common convex sum.",
     "supersedes": null
   },
   {
     "id": "CH23.COR002",
     "title": "Effective length at a growing resolution",
-    "hypotheses": "Coset reference and the maximum over weights. The transition uses a unit step, the full prime list and length little-oh of the primorial.",
+    "hypotheses": "Coset reference and the maximum over weights. The transition uses a unit step, the full prime list and length little-oh of the primorial. Formula (16a) also covers arbitrary nonempty finite families of moduli and all integer steps without a prime limit.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -18639,15 +18645,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_windows.py"
+      "Certificates/ch23_windows.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR002",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR002 · Session 059 · Use the final available peak to bound concentration from below and overlap with flat weights from above. Combine with CH21.COR001 only for the prime-family transition.",
     "supersedes": null
   },
   {
     "id": "CH23.LEM003",
     "title": "The smallest set of sides visible through an error",
-    "hypotheses": "Finite cyclic quotient, a fixed input law and every translate of finitely many tests. Replaced digits can be jointly distributed independently of the rest.",
+    "hypotheses": "Finite cyclic quotient, a fixed input law and every translate of finitely many tests. Replaced digits can be jointly distributed independently of the rest. The quantitative bounds use normalized Fourier coefficients for tests and unnormalized sums for measures.",
     "status": "proved",
     "sources": [
       "GEN.P04",
@@ -18672,13 +18679,13 @@
     "certificates": [
       "Certificates/ch23_boxes.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM003",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM003 · Session 059 · 16 December 2026 · Each allowed replacement is a mixture of translates of the zero replacement. Parseval detects the surviving orders and gives a lower bound. Copying an untouched bit defeats the argument.",
     "supersedes": null
   },
   {
     "id": "CH23.THM003",
     "title": "The exact order of loss under independent perturbations",
-    "hypotheses": "Independent digit laws with specified replacement rates. Positive integral exponents and fixed data for the expansion.",
+    "hypotheses": "Independent digit laws with specified replacement rates. Positive integral exponents and fixed data for the expansion. The second-moment bound holds at all rates. The leading exponent alone is insufficient if the number of tested orders grows.",
     "status": "proved",
     "sources": [
       "GEN.P04",
@@ -18699,13 +18706,13 @@
     "certificates": [
       "Certificates/ch23_boxes.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM003",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM003 · Session 059 · 16 December 2026 · Preselect the address before averaging the switches. Only the exact cancelling set contributes at a least-weight witness frequency. The mean square over random addresses gives a finite lower bound without phase choices.",
     "supersedes": null
   },
   {
     "id": "CH23.PROP003",
     "title": "Exact worst discrepancy when each side makes complete turns",
-    "hypotheses": "Complete turns on each side. Point input and all events for the TV formula.",
+    "hypotheses": "Complete turns on each side. Point input and all events for the TV formula. The subgroup maximum is exact for prime powers with point input and TV. At other moduli it gives a lower bound.",
     "status": "proved",
     "sources": [
       "GEN.P04",
@@ -18725,15 +18732,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_boxes.py"
+      "Certificates/ch23_boxes.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP003",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP003 · Session 059 · 16 December 2026 · Absorb every replacement address into a single common translation. At prime powers all surviving subgroups form a chain, so a subgroup itself witnesses the full positive excess.",
     "supersedes": null
   },
   {
     "id": "CH23.COR003",
     "title": "Minimum volume for a prescribed order of protection",
-    "hypotheses": "Prescribed steps with freely selectable lengths, point input and equal rates. Optional caps and nondecreasing costs in the finite minimum.",
+    "hypotheses": "Prescribed steps with freely selectable lengths, point input and equal rates. Optional caps and nondecreasing costs in the finite minimum. The varying demands are nonnegative integers nonincreasing under divisibility, with no length caps in the volume formula.",
     "status": "proved",
     "sources": [
       "GEN.P04",
@@ -18754,15 +18762,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_boxes.py"
+      "Certificates/ch23_boxes.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR003",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR003 · Session 059 · 16 December 2026 · Charge a factor for each required prime level. A common priority order pays for every mixed order when demands decrease under divisibility. A larger demand at six can force both sides to pay six.",
     "supersedes": null
   },
   {
     "id": "CH23.LEM004",
     "title": "The excess on an affine fibre",
-    "hypotheses": "Finite affine records under uniform counting. Later questions may depend on the answers already received.",
+    "hypotheses": "Finite affine records under uniform counting. Later questions may depend on the answers already received. The record retains all answers used to choose a reading, with the same deterministic rule for the actual and reference laws. In (26a) fix a positive observed row mass, a uniform child law as reference, a feasible TV allowance and freely divisible weights.",
     "status": "proved",
     "sources": [
       "GEN.P04",
@@ -18772,25 +18781,29 @@
     ],
     "uses": [
       "CH01.LEM001",
-      "CH16.THM005"
+      "CH16.THM005",
+      "CH23.LEM001"
     ],
     "figures": [
-      "Figures/Original/CH23-07.svg"
+      "Figures/Original/CH23-07.svg",
+      "Figures/Original/CH23-06a.svg"
     ],
     "lean": [
-      "Lean/Checked/MasterFibres.lean"
+      "Lean/Checked/MasterFibres.lean",
+      "Lean/Checked/MasterResolution.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_fibres.py"
+      "Certificates/ch23_fibres.py",
+      "Certificates/ch23_resolution.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM004",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM004 · Session 059 · 16 December 2026 · Intersect kernels on the specified path and count each accessible child by its equal fibre. Maximizing row excess over subsets includes the empty and complete subsets. Merged paths need not be affine. · One row reduces to three merged cells. At a fixed allowance of five sixteenths the conditional envelope increases from one half at four children to five eighths at eight.",
     "supersedes": null
   },
   {
     "id": "CH23.THM004",
     "title": "The sharp joint budget for all conditional errors",
-    "hypotheses": "Fixed actual row masses and free nonnegative weights. Conditional distances concern occupied rows only.",
+    "hypotheses": "Fixed actual row masses and free nonnegative weights. Conditional distances concern occupied rows only. The upper endpoint and all intermediate values concern exact conditional distances, with arbitrary real weights inside each row.",
     "status": "proved",
     "sources": [
       "GEN.P05",
@@ -18808,15 +18821,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_fibres.py"
+      "Certificates/ch23_fibres.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM004",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM004 · Session 059 · 16 December 2026 · Use a two-level law for the least cost and exhaust the last children first for the greatest cost. Both endpoints share the same witnessing prefix, so interpolation preserves each conditional distance exactly.",
     "supersedes": null
   },
   {
     "id": "CH23.PROP004",
     "title": "When votes are indivisible",
-    "hypotheses": "Fixed integer row counts, equal votes with repetitions and lower bounds on conditional TV.",
+    "hypotheses": "Fixed integer row counts, equal votes with repetitions and lower bounds on conditional TV. The rounding estimate keeps the same integer-compatible row masses and lower thresholds in the real and count models.",
     "status": "proved",
     "sources": [
       "GEN.P05",
@@ -18835,15 +18849,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_fibres.py"
+      "Certificates/ch23_fibres.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP004",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP004 · Session 059 · 16 December 2026 · Balance each witness and its complement after transferring surplus votes. To compare with the real optimum, round the witnessing total upward and bound both groups’ positive changes by completing squares.",
     "supersedes": null
   },
   {
     "id": "CH23.COR004",
     "title": "One divisor population optimal at every nested reading",
-    "hypotheses": "Full divisor intervals covering the whole modulus with coprime base. Every nested pair of divisors, worst conditioning residue.",
+    "hypotheses": "Full divisor intervals covering the whole modulus with coprime base. Every nested pair of divisors, worst conditioning residue. The zero and one-sixth classifications concern the optimized worst branch, including equal successive moduli.",
     "status": "proved",
     "sources": [
       "GEN.P03",
@@ -18866,15 +18881,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_fibres.py"
+      "Certificates/ch23_fibres.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR004",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR004 · Session 059 · 16 December 2026 · Compare the zero branch by monotone valuation likelihoods and realize all nested minima by independent uniform unit cycles. Projecting onto positive valuations gives a gap above zero, with the two exceptional prime powers checked jointly.",
     "supersedes": null
   },
   {
     "id": "CH23.LEM005",
     "title": "The first unequal moment",
-    "hypotheses": "Fixed finite nonnegative offset masses at positive odd baselines, odd modulus and fixed positive physical exponent.",
+    "hypotheses": "Fixed finite nonnegative offset masses at positive odd baselines, odd modulus and fixed positive physical exponent. The moving family in (34a) takes exactly one vote at each offset from zero through Q minus one.",
     "status": "proved",
     "sources": [
       "GEN.P31",
@@ -18895,13 +18911,13 @@
     "certificates": [
       "Certificates/ch23_weights.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM005",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM005 · Session 059 · Checked the finite Taylor remainder and both sides of the moving resolution test, including an odd modulus one larger than the height.",
     "supersedes": null
   },
   {
     "id": "CH23.THM005",
     "title": "The divisibility price of physical cancellation",
-    "hypotheses": "Integer address multiplicities and fixed odd modulus. The order concerns a common translation and TV against the entire quotient.",
+    "hypotheses": "Integer address multiplicities and fixed odd modulus. The order concerns a common translation and TV against the entire quotient. The simultaneous criterion concerns a finite nonempty family of odd moduli with prescribed nonnegative integer lower bounds on the orders.",
     "status": "proved",
     "sources": [
       "GEN.P06",
@@ -18922,15 +18938,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_weights.py"
+      "Certificates/ch23_weights.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM005",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM005 · Session 059 · Evaluated the disjoint prime-power root factors at one and constructed the required common digits to attain the product in (36a).",
     "supersedes": null
   },
   {
     "id": "CH23.PROP005",
     "title": "The least possible first-order coefficient",
-    "hypotheses": "Volume QC with C positive and not divisible by the odd modulus Q. Minimize over fixed offsets without a span cap.",
+    "hypotheses": "Volume QC with C positive and not divisible by the odd modulus Q. Minimize over fixed offsets without a span cap. The endpoint test in (38a) further requires distinct offsets from zero through R.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -18949,15 +18966,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_weights.py"
+      "Certificates/ch23_weights.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP005",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP005 · Session 059 · Identified the least common lift and proved that sums of distinct indices fill the interval between the extremal sums. The least endpoint at modulus nine and count three is 32.",
     "supersedes": null
   },
   {
     "id": "CH23.COR005",
     "title": "The best cut at a fixed legal expenditure",
-    "hypotheses": "A fixed padded legal horizontal pattern, full final timing axes and whole votes. The root varies in the stated progression.",
+    "hypotheses": "A fixed padded legal horizontal pattern, full final timing axes and whole votes. The root varies in the stated progression. For simultaneous ternary resolutions each requested order is at most the number of moving seats.",
     "status": "proved",
     "sources": [
       "DIA.L42",
@@ -18984,13 +19002,13 @@
     "certificates": [
       "Certificates/ch23_weights.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR005",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR005 · Session 059 · Applied (36a) to the same legal schedules and partitioned the available settings into blocks complete at every requested lower precision.",
     "supersedes": null
   },
   {
     "id": "CH23.LEM006",
     "title": "The least trit cost of each recorded history",
-    "hypotheses": "Positive half-coordinates and full ACV integrality cylinders. Restart the carrier decoder at each checkpoint.",
+    "hypotheses": "Positive half-coordinates and full ACV integrality cylinders. Restart the carrier decoder at each checkpoint. The extra bit count is measured separately at each prescribed checkpoint.",
     "status": "proved",
     "sources": [
       "GEN.P15",
@@ -19010,15 +19028,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_legal.py"
+      "Certificates/ch23_legal.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM006",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM006 · Session 059 · Verified the bijection for simultaneous checkpoints and derived the unfinished prefix recurrence in (42a) with one extra bit per incomplete symbol.",
     "supersedes": null
   },
   {
     "id": "CH23.THM006",
     "title": "The exact error under cumulative trit ceilings",
-    "hypotheses": "Source uniform at the final X ceiling plus the retained trits. Cumulative caps, word multipliers and address multiplicities. Positive density bounds for robustness.",
+    "hypotheses": "Source uniform at the final X ceiling plus the retained trits. Cumulative caps, word multipliers and address multiplicities. Positive density bounds for robustness. For exact worst distortion under shared launch classes the input class probabilities vary freely within the normalized bounds.",
     "status": "proved",
     "sources": [
       "GEN.P15",
@@ -19040,15 +19059,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_legal.py"
+      "Certificates/ch23_legal.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM006",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM006 · Session 059 · Checked the full cylinder precision and a three-launch failure below it. Minimized each normalized event over the source density vertices in (44a).",
     "supersedes": null
   },
   {
     "id": "CH23.PROP006",
     "title": "The additional price of an average expenditure constraint",
-    "hypotheses": "The same prepared law and hard ceilings with a mean X cost constraint under the normalized output law.",
+    "hypotheses": "The same prepared law and hard ceilings with a mean X cost constraint under the normalized output law. The uniform growing-length estimate keeps the zero-cost record available and uses only the cumulative ceilings in (43).",
     "status": "proved",
     "sources": [
       "GEN.P15",
@@ -19069,13 +19089,13 @@
     "certificates": [
       "Certificates/ch23_legal.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP006",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP006 · Session 059 · Bounded the missing cost by a one-sided binomial deviation and used the injection flipping a zero to prove the matching upper bound in (46a).",
     "supersedes": null
   },
   {
     "id": "CH23.COR006",
     "title": "Finite waiting on the actual ray from one",
-    "hypotheses": "Positive initial waits on the actual ray from one. Select distinct endpoints under a single suffix cap. Averaged bound uses a uniform shift over a full ternary period.",
+    "hypotheses": "Positive initial waits on the actual ray from one. Select distinct endpoints under a single suffix cap. Averaged bound uses a uniform shift over a full ternary period. In (48a) collect successful launches as a set of residues, merging multiple words hitting the same record at a given residue.",
     "status": "proved",
     "sources": [
       "GEN.P15",
@@ -19100,15 +19120,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_legal.py"
+      "Certificates/ch23_legal.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR006",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR006 · Session 059 · Counted missed starts across cyclic gaps and proved the exact uniform wait threshold using the uniquely completed layer at the suffix cap.",
     "supersedes": null
   },
   {
     "id": "CH23.LEM007",
     "title": "The largest reported prime is sufficient",
-    "hypotheses": "One hidden row uniformly chosen among the zero-menu survivors. Draw odd prime labels independently with replacement on that row.",
+    "hypotheses": "One hidden row uniformly chosen among the zero-menu survivors. Draw odd prime labels independently with replacement on that row. The finite saturation formula separates the rows reaching the full prime list.",
     "status": "proved",
     "sources": [
       "GEN.P05",
@@ -19129,15 +19150,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_observers.py"
+      "Certificates/ch23_observers.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM007",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM007 · Session 059 · 16 December 2026 · The likelihood ratio decreases with the largest index. Split off the full-length rows and examine the sign at the largest shorter row in (50a).",
     "supersedes": null
   },
   {
     "id": "CH23.THM007",
     "title": "Exact separation from repeated readings of one survivor",
-    "hypotheses": "Cutoff tending to infinity. Uniform additive estimate for all positive draw counts. The relative tail estimate concerns the limiting curve.",
+    "hypotheses": "Cutoff tending to infinity. Uniform additive estimate for all positive draw counts. The relative tail estimate concerns the limiting curve. The finite error is the supremum distance between the row-length distribution function and the square function.",
     "status": "proved",
     "sources": [
       "GEN.P10",
@@ -19157,15 +19179,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_observers.py"
+      "Certificates/ch23_observers.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM007",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM007 · Session 059 · 16 December 2026 · Integrate the row-length distribution function against the power kernel. Between grid points the gap is affine in the kth power of the threshold. This proves (52a) with one finite error for every draw count.",
     "supersedes": null
   },
   {
     "id": "CH23.PROP007",
     "title": "Sector readings after the sieve",
-    "hypotheses": "Each new original angle is classified in at most B arcs chosen from previous answers. The row stays hidden and the observer is common to both rules.",
+    "hypotheses": "Each new original angle is classified in at most B arcs chosen from previous answers. The row stays hidden and the observer is common to both rules. For the square-root dependence on the draw count every available arc must have length at least c divided by B, with c positive.",
     "status": "proved",
     "sources": [
       "GEN.P05",
@@ -19175,6 +19198,7 @@
     ],
     "uses": [
       "CH23.LEM007",
+      "CH23.THM007",
       "CH21.THM004",
       "CH22.THM005"
     ],
@@ -19188,13 +19212,13 @@
     "certificates": [
       "Certificates/ch23_observers.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP007",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP007 · Session 059 · 16 December 2026 · Normalize the supremum over bands by the full prime count before conditioning. Charge either the first mismatch or the cumulative loss of affinity. Formula (54a) needs a lower bound on cell widths.",
     "supersedes": null
   },
   {
     "id": "CH23.COR007",
     "title": "The sharp sector budget after unit multiplication",
-    "hypotheses": "Fixed positive number of draws with fresh independent hidden unit multipliers. Sector budgets little-oh of pK or growing faster than pK.",
+    "hypotheses": "Fixed positive number of draws with fresh independent hidden unit multipliers, a common observer and at most B half-open arcs per reading. At comparable budgets the new lower bound permits freely placed sector boundaries.",
     "status": "proved",
     "sources": [
       "GEN.P06",
@@ -19216,15 +19240,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_observers.py"
+      "Certificates/ch23_observers.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR007",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR007 · Session 059 · 16 December 2026 · Control smoothed grid mixtures by least common multiples. For (56a) distinguish membership in a prime prefix by isolating fractions on its cheaper side. Pass to nearby thresholds at a boundary value.",
     "supersedes": null
   },
   {
     "id": "CH23.LEM008",
     "title": "The least bound certified by a list of observations",
-    "hypotheses": "A finite list of two-sided linear observations of one probability relative to a fixed reference. Real weights are allowed.",
+    "hypotheses": "A finite list of two-sided linear observations of one probability relative to a fixed reference. Real weights are allowed. The concentration conclusions use an optimal price vector and positive residual or price gaps.",
     "status": "proved",
     "sources": [
       "GEN.P05",
@@ -19245,15 +19270,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_envelopes.py"
+      "Certificates/ch23_envelopes.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM008",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.LEM008 · Session 059 · 16 December 2026 · Apply finite cone separation to the centred test list. Subtraction identifies each nonnegative term in (58a), including the exact cost of mass outside the maximizing residual cells.",
     "supersedes": null
   },
   {
     "id": "CH23.THM008",
     "title": "Sharp envelopes with a common expenditure budget",
-    "hypotheses": "Finite admissible packet lists with linear joint restrictions, positive feasible output mass and a fixed terminal score and scale.",
+    "hypotheses": "Finite admissible packet lists with linear joint restrictions, positive feasible output mass and a fixed terminal score and scale. A near-optimal plan is measured in units of its own output mass. Separate legal lists retain any common discrete decisions.",
     "status": "proved",
     "sources": [
       "GEN.P23",
@@ -19279,15 +19305,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_envelopes.py"
+      "Certificates/ch23_envelopes.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM008",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.THM008 · Session 059 · 16 December 2026 · Decompose the feasible polytope into vertices, retaining the yield in each weight. Apply CH23.LEM008 to the zero-yield faces as well. Split the exact defect into unused allowances and column slacks in (60a).",
     "supersedes": null
   },
   {
     "id": "CH23.PROP008",
     "title": "The exact eventual correction for whole packets",
-    "hypotheses": "Fixed finite list with rational constraints on whole packet counts. The score and the yields may be real.",
+    "hypotheses": "Fixed finite list with rational constraints on whole packet counts. The score and the yields may be real. A finite graph on size residues uses additive deficits and yield offsets with lexicographic comparison.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -19308,15 +19335,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_envelopes.py"
+      "Certificates/ch23_envelopes.py",
+      "Certificates/ch23_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP008",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.PROP008 · Session 059 · 16 December 2026 · Clear denominators and split integral solutions into minimal batches. A zero-deficit cycle cannot improve the chosen yield rate. Remove cycles for the eventual correction (62a).",
     "supersedes": null
   },
   {
     "id": "CH23.COR008",
     "title": "The general Primorial Haarness theorem",
-    "hypotheses": "Realized finite histories or families with specified legal operations, observations, scales and positive final mass. Exact prices use divisible packet weights with the stated constraints.",
+    "hypotheses": "Realized finite histories or families with specified legal operations, observations, scales and positive final mass. Exact prices use divisible packet weights with the stated constraints. History and packet suprema require nonempty positive-yield choices. The two-sided mixed estimate fixes the box, modulus and exponent and permits all independent digit replacements. For the two-state recursion transport both laws, with no additions and positive column yields. For (64a) take one complete turn with unit step modulo Q, physical weighting and an arbitrary replacement on the same digits.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -19375,15 +19403,18 @@
       "CH23.LEM003",
       "CH23.THM003",
       "CH23.COR003",
+      "CH23.LEM004",
       "CH23.THM004",
       "CH23.PROP004",
       "CH23.COR004",
       "CH23.LEM005",
       "CH23.THM005",
+      "CH23.PROP005",
       "CH23.COR005",
       "CH23.THM006",
       "CH23.PROP006",
       "CH23.COR006",
+      "CH23.LEM007",
       "CH23.THM007",
       "CH23.PROP007",
       "CH23.COR007",
@@ -19392,16 +19423,20 @@
       "CH23.PROP008"
     ],
     "figures": [
-      "Figures/Original/CH23-16.svg"
+      "Figures/Original/CH23-16.svg",
+      "Figures/Original/CH23-16a.svg",
+      "Figures/Original/CH23-16b.svg"
     ],
     "lean": [
-      "Lean/Checked/MasterEnvelopes.lean"
+      "Lean/Checked/MasterEnvelopes.lean",
+      "Lean/Checked/MasterResolution.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_envelopes.py"
+      "Certificates/ch23_envelopes.py",
+      "Certificates/ch23_resolution.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR008",
+    "review": "PROOF_AUDIT.md · Session 024 · 13 December 2026 · CH23.COR008 · Session 059 · 16 December 2026 · Transport each source with its sign and divide by the actual final mass. Check the two-point coefficient, the scale of a measured local law and the distinction between divisible prices and whole packets. Alternate unnormalized box readings for the lower bound. · The inverse odds give an attained bound for each sequence of yield ratios and column diameters. For a single turn (64a) requires both vanishing replacement rate and vanishing weighted span relative to the baseline.",
     "supersedes": null
   },
   {

@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Book VIII, Chapter 23 A–H](Sessions/059.md) opens the [HTML reading copy](Tools/book8_reader.py) with the [master theorem of arithmetic Haarness](Chapters/CH23.md#general-primorial-haarness). The [hypothesis guide](Foundations/Review/Book_VIII_Inputs.md) and linked dependency index distinguish the sharp finite tests from their limiting versions.
+
 [Complete Book VII, Chapters 20–22](Sessions/058.md) adds [taboo spectra](Chapters/CH22.md) to the [offline HTML reader](Tools/book7_reader.py). The review covers 96 results. The [prime contributions](Figures/Original/CH22-02a.svg) explain the variance and the [last failures](Figures/Original/CH22-14a.svg) locate permanent accuracy thresholds.
 
 [Book VII, Chapters 20–21](Sessions/057.md) opens the [offline HTML reading copy](Tools/book7_reader.py) with 64 reviewed results and an [analytic index](Foundations/Review/Book_VII_Analytic.md). [Chapter 20](Chapters/CH20.md) counts the translations preserving the same survivor total at two cutoffs. [Chapter 21](Chapters/CH21.md) finds when two clocks are independent on an interval and how restrictions change the reachable residues.
