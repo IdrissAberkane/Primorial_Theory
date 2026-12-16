@@ -13409,7 +13409,7 @@
   {
     "id": "CH18.LEM001",
     "title": "The exact cost of a circular test",
-    "hypotheses": "Finite signed measure of total mass zero. Circular variation includes the actual values at jumps.",
+    "hypotheses": "Finite signed measure of total mass zero. Circular variation includes the actual values at jumps. The restricted formula uses a prescribed nonempty finite support.",
     "status": "proved",
     "sources": [
       "ARC.S07.05",
@@ -13429,44 +13429,48 @@
     "certificates": [
       "Certificates/ch18_masks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM001",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM001 · Session 056 · 16 December 2026 · Restrict the circular variation to the available ticks to get the optimal finite constant.",
     "supersedes": null
   },
   {
     "id": "CH18.THM001",
     "title": "Weighted integration with the grid bias kept signed",
-    "hypotheses": "Finite real weights on relative odd cells, either square convention. Grid comparison uses signed column totals.",
+    "hypotheses": "Finite real weights on relative odd cells, either square convention. Grid comparison uses signed column totals. Use the full ambient prime order when measuring row costs. For (4a) count addresses with nonnegative weights of positive total and omit frozen steps from the gcd.",
     "status": "proved",
     "sources": [
       "ARC.S08.05",
       "GEN.P01",
       "ISO.R38",
-      "DIA.L35"
+      "DIA.L35",
+      "GEN.P04"
     ],
     "uses": [
       "CH18.LEM001",
       "CH14.PROP002",
       "CH05.THM002",
       "CH16.PROP001",
-      "CH17.LEM001"
+      "CH17.LEM001",
+      "CH16.LEM002"
     ],
     "figures": [
       "Figures/Original/CH18-01.svg"
     ],
     "lean": [
-      "Lean/Checked/MaskPrice.lean"
+      "Lean/Checked/MaskPrice.lean",
+      "Lean/Checked/VolumeCooperation.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch18_masks.py"
+      "Certificates/ch18_masks.py",
+      "Certificates/book6_windows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM001",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM001 · Session 056 · 16 December 2026 · Distinguish a signed total from the centred mass and price a whole column on its own grid. · The shortest run through k coset ticks gives both constants in (4a), including clipped images.",
     "supersedes": null
   },
   {
     "id": "CH18.PROP001",
     "title": "Filling holes at the exact cost of row information",
-    "hypotheses": "Binary mask on whole ambient rows with unit cell bounds and nonnegative real band charges.",
+    "hypotheses": "Binary mask on whole ambient rows with unit cell bounds and nonnegative real band charges. Each row has one band budget common to all its intervals.",
     "status": "proved",
     "sources": [
       "ARC.S08.01",
@@ -13485,15 +13489,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch18_masks.py"
+      "Certificates/ch18_masks.py",
+      "Certificates/book6_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP001",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP001 · Session 056 · 16 December 2026 · A clipped prefix walk attains the exact scalar band optimum, also for fractional prices.",
     "supersedes": null
   },
   {
     "id": "CH18.COR001",
     "title": "A geometric criterion and a row witness",
-    "hypotheses": "Sequences of binary masks. All bands in every ambient row obey the same row-dependent upper bound.",
+    "hypotheses": "Sequences of binary masks. All bands in every ambient row obey the same row-dependent upper bound. The inverse uses a real test of positive variation and a target between zero and the total cell cap.",
     "status": "proved",
     "sources": [
       "ARC.S07.03",
@@ -13516,13 +13521,13 @@
     "certificates": [
       "Certificates/ch18_masks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR001",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR001 · Session 056 · 16 December 2026 · Invert the mask minimum to find the least scalar multiplier compatible with a given score.",
     "supersedes": null
   },
   {
     "id": "CH18.LEM002",
     "title": "From a staircase to one common primitive",
-    "hypotheses": "Circle test of bounded variation on an odd grid, including isolated endpoint values.",
+    "hypotheses": "Circle test of bounded variation on an odd grid, including isolated endpoint values. The sharp norm uses variation at most one.",
     "status": "proved",
     "sources": [
       "ARC.S03.07",
@@ -13543,13 +13548,13 @@
     "certificates": [
       "Certificates/ch18_endpoints.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM002",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM002 · Session 056 · 16 December 2026 · The staircase error has sharp norm one at each nonzero tick, and vanishes at zero.",
     "supersedes": null
   },
   {
     "id": "CH18.THM002",
     "title": "Bidirectional arithmetic volume rigidity",
-    "hypotheses": "Finitely supported signed weights and an arbitrary split of the integer differences inside the relative domain.",
+    "hypotheses": "Finitely supported signed weights and an arbitrary split of the integer differences inside the relative domain. The cut decomposition is supported on allowed cells.",
     "status": "proved",
     "sources": [
       "ARC.S08.04",
@@ -13574,13 +13579,13 @@
     "certificates": [
       "Certificates/ch18_endpoints.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM002",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM002 · Session 056 · 16 December 2026 · Keep the explicit cuts separate from the row bound and account for cancellation before taking weighted variation.",
     "supersedes": null
   },
   {
     "id": "CH18.PROP002",
     "title": "Product saving on rectangles and a test at two integers",
-    "hypotheses": "Common consecutive band allowed throughout a rectangle. The product rate assumes a positive proportion of the prime horizon.",
+    "hypotheses": "Common consecutive band allowed throughout a rectangle. The product rate assumes a positive proportion of the prime horizon. Shared-band superpositions are finite. The inverse estimate needs positive primitive variation.",
     "status": "proved",
     "sources": [
       "ARC.S07.05",
@@ -13602,13 +13607,13 @@
     "certificates": [
       "Certificates/ch18_endpoints.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP002",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP002 · Session 056 · 16 December 2026 · Combine signed strips with a common prime band before bounding their cuts.",
     "supersedes": null
   },
   {
     "id": "CH18.COR002",
     "title": "A quantitative condition on a ragged edge",
-    "hypotheses": "Binary region in a doubling window and a signed expansion of each cut into consecutive prime bands.",
+    "hypotheses": "Binary region in a doubling window and a signed expansion of each cut into consecutive prime bands. For the minima each cut is ternary and the expansions use signed unit bands.",
     "status": "proved",
     "sources": [
       "ARC.S03.07",
@@ -13631,13 +13636,13 @@
     "certificates": [
       "Certificates/ch18_endpoints.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR002",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR002 · Session 056 · 16 December 2026 · Maximal constant-sign runs simultaneously minimize band count and the sum of terminal primes.",
     "supersedes": null
   },
   {
     "id": "CH18.LEM003",
     "title": "An exact primitive for both square conventions",
-    "hypotheses": "Full moving window of odd primes with one fixed cutoff convention.",
+    "hypotheses": "Full moving window of odd primes with one fixed cutoff convention. Admission at the initial row belongs to the old set. Admission at the terminal cut contributes no cell.",
     "status": "proved",
     "sources": [
       "ARC.S08.06",
@@ -13658,13 +13663,13 @@
     "certificates": [
       "Certificates/ch18_birth.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM003",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM003 · Session 056 · 16 December 2026 · Check the entrance, exit and initial cuts separately for both conventions.",
     "supersedes": null
   },
   {
     "id": "CH18.THM003",
     "title": "A single signed profile for every test of bounded variation",
-    "hypotheses": "Same window, any bounded variation test, positive length at most the initial integer.",
+    "hypotheses": "Same window, any bounded variation test, positive length at most the initial integer. For the signed extension use finite real row weights extended by zero.",
     "status": "proved",
     "sources": [
       "ARC.S07.05",
@@ -13688,13 +13693,13 @@
     "certificates": [
       "Certificates/ch18_birth.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM003",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM003 · Session 056 · 16 December 2026 · Extend the moving-window law to signed row weights by separating each entrance from the older prefix.",
     "supersedes": null
   },
   {
     "id": "CH18.PROP003",
     "title": "Enough primes enter in a doubling window",
-    "hypotheses": "Doubling window at either square convention, with the size parameter tending to infinity.",
+    "hypotheses": "Doubling window at either square convention, with the size parameter tending to infinity. The partial-window version assumes the length ratio exceeds eleven twenty-fifths by a fixed positive margin.",
     "status": "proved",
     "sources": [
       "ARC.S07.04",
@@ -13713,13 +13718,13 @@
     "certificates": [
       "Certificates/ch18_birth.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP003",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP003 · Session 056 · 16 December 2026 · Keep the positive gap from six fifths in the elementary prime estimate for shorter windows.",
     "supersedes": null
   },
   {
     "id": "CH18.COR003",
     "title": "Positive mean spin and the limiting signed law",
-    "hypotheses": "Full doubling window, normalized by cell count. Equation (24) also invokes the classical prime number theorem.",
+    "hypotheses": "Full doubling window, normalized by cell count. Equation (24) also invokes the classical prime number theorem. The additional prime number theorem estimate is uniform for length ratios bounded below by a fixed positive constant.",
     "status": "proved",
     "sources": [
       "ARC.S08.08",
@@ -13741,13 +13746,13 @@
     "certificates": [
       "Certificates/ch18_birth.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR003",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR003 · Session 056 · 16 December 2026 · Evaluate both prime integrals with a variable upper endpoint to obtain the partial-window constant.",
     "supersedes": null
   },
   {
     "id": "CH18.LEM004",
     "title": "The loss incurred by a sector of positive length",
-    "hypotheses": "Complete moving window, N at least 26, largest active prime exceeding 15. The rate is for large N.",
+    "hypotheses": "Complete moving window, N at least 26, largest active prime exceeding 15. The rate is for large N. The proportional inequality uses only old clocks 3 and 5 and proper positive lengths.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -13768,13 +13773,13 @@
     "certificates": [
       "Certificates/ch18_zero.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM004",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM004 · Session 056 · 16 December 2026 · Complement the uniform old-prime margin with a loss of at least one sixtieth of arc length.",
     "supersedes": null
   },
   {
     "id": "CH18.THM004",
     "title": "Exact sector discrepancy of a long moving window",
-    "hypotheses": "All relative odd cells, length at most N and at least the threshold in (27), or the finite test (28).",
+    "hypotheses": "All relative odd cells, length at most N and at least the threshold in (27), or the finite test (28). The finite criterion retains the size conditions of the sector-loss lemma.",
     "status": "proved",
     "sources": [
       "ARC.S08.04",
@@ -13799,13 +13804,13 @@
     "certificates": [
       "Certificates/ch18_zero.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM004",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM004 · Session 056 · 16 December 2026 · Check the short-arc separation and the two large-window margins with the stated square convention.",
     "supersedes": null
   },
   {
     "id": "CH18.PROP004",
     "title": "A finite certificate and stability under deletions",
-    "hypotheses": "Finite test (28) and fewer than half the margin in arbitrary deletions. The retained set is nonempty.",
+    "hypotheses": "Finite test (28) and fewer than half the margin in arbitrary deletions. The retained set is nonempty. The exact criterion applies to every finite nonempty angle multiset without a margin assumption.",
     "status": "proved",
     "sources": [
       "ISO.R39",
@@ -13825,15 +13830,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch18_zero.py"
+      "Certificates/ch18_zero.py",
+      "Certificates/book6_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP004",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP004 · Session 056 · 16 December 2026 · Find the exact deletion threshold by taking cumulative counts of positive angles from both ends.",
     "supersedes": null
   },
   {
     "id": "CH18.COR004",
     "title": "Two different angular scales in the same volume",
-    "hypotheses": "Full doubling window for the two expansions. Small deletions apply only to the zero identity.",
+    "hypotheses": "Full doubling window for the two expansions. Small deletions apply only to the zero identity. The stronger deletion guarantee holds on the long windows of the theorem after enlarging its absolute constant.",
     "status": "proved",
     "sources": [
       "ARC.S08.08",
@@ -13844,7 +13850,8 @@
       "CH18.PROP004",
       "CH18.COR003",
       "CH18.THM003",
-      "CH14.COR002"
+      "CH14.COR002",
+      "CH18.LEM004"
     ],
     "figures": [
       "Figures/Original/CH18-08.svg"
@@ -13856,13 +13863,13 @@
     "certificates": [
       "Certificates/ch18_zero.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR004",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR004 · Session 056 · 16 December 2026 · Use the proportional sector loss at the two arcs joining zero to a positive tick to protect one deletion per 120 rows.",
     "supersedes": null
   },
   {
     "id": "CH18.LEM005",
     "title": "Removing the repeated prime coordinates",
-    "hypotheses": "Ordered distinct draws on one finite set, bounded factors and a common bound on singleton sums.",
+    "hypotheses": "Ordered distinct draws on one finite set, bounded factors and a common bound on singleton sums. The permutation majorant extends formally beyond the number of labels. Distinct sampling requires $1\\le k\\le b$.",
     "status": "proved",
     "sources": [
       "ARC.S03.11",
@@ -13882,13 +13889,13 @@
     "certificates": [
       "Certificates/ch18_tuples.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM005",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM005 · Session 056 · 16 December 2026 · Pair opposite signs by a repeated-label transposition. Inserting a position into a singleton cycle changes its charge from d to b. The formal generating series solves the resulting first-order equation.",
     "supersedes": null
   },
   {
     "id": "CH18.THM005",
     "title": "Two boundaries for a volume of prime tuples",
-    "hypotheses": "Disjoint lists of complete ordered distinct tuples from consecutive bands at each integer. Bounded normalized product tests.",
+    "hypotheses": "Disjoint lists of complete ordered distinct tuples from consecutive bands at each integer. Bounded normalized product tests. For overlapping complete lists use inclusion and exclusion over their intersection bands and count actual union cells once. Every tuple uses a single product test throughout.",
     "status": "proved",
     "sources": [
       "ARC.S07.05",
@@ -13917,13 +13924,13 @@
     "certificates": [
       "Certificates/ch18_tuples.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM005",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM005 · Session 056 · 16 December 2026 · Subtuple completion gives the horizontal charge. CRT gives the exact grid mean. Combining the signed residual counts over separated runs bounds their effect by positive mass times oscillation.",
     "supersedes": null
   },
   {
     "id": "CH18.PROP005",
     "title": "How many centred factors can cooperate?",
-    "hypotheses": "Fully centred factors in the complete tuple model, with the normalized singleton charge small uniformly.",
+    "hypotheses": "Fully centred factors in the complete tuple model, with the normalized singleton charge small uniformly. The additional second-moment bound holds for every $2\\le b$ and $1\\le k\\le b$. Vanishing requires the number of undrawn labels to diverge uniformly for this argument.",
     "status": "proved",
     "sources": [
       "ARC.S03.11",
@@ -13943,15 +13950,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch18_tuples.py"
+      "Certificates/ch18_tuples.py",
+      "Certificates/book6_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP005",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP005 · Session 056 · 16 December 2026 · The recurrence controls small orders. Conditional on the first draws the last mean is a uniform subset mean. Its second moment gives (38a), allowing every order with a growing complement.",
     "supersedes": null
   },
   {
     "id": "CH18.COR005",
     "title": "Preserving both marginals while forcing agreement",
-    "hypotheses": "Ordered pairs within the two sorted halves of an even initial prime band.",
+    "hypotheses": "Ordered pairs within the two sorted halves of an even initial prime band. The exact degree optimum treats balanced signs without zeros, no loops and the same positive in-degree and out-degree at every label.",
     "status": "proved",
     "sources": [
       "ARC.S08.05",
@@ -13972,15 +13980,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch18_tuples.py"
+      "Certificates/ch18_tuples.py",
+      "Certificates/book6_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR005",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR005 · Session 056 · 16 December 2026 · Compare the two sorted halves with constant reference signs. For balanced signs at most m minus one same-sign partners are available per label. Cyclic shifts within and across halves attain the resulting cap.",
     "supersedes": null
   },
   {
     "id": "CH18.LEM006",
     "title": "Variation of the inverse difference on a band",
-    "hypotheses": "Finite integer weight on a common prime band with the square cutoff respected. Nonzero integral frequency.",
+    "hypotheses": "Finite integer weight on a common prime band with the square cutoff respected. Nonzero integral frequency. The variation bound uses a nonempty subband strictly between consecutive turns. Remove every prime dividing the frequency first.",
     "status": "proved",
     "sources": [
       "GEN.P31",
@@ -14000,13 +14009,13 @@
     "certificates": [
       "Certificates/ch18_waves.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM006",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM006 · Session 056 · 16 December 2026 · Shift the zero-extended weight to obtain the Fourier multiplier. On one open turn the inverse multiplier moves monotonically on a vertical line. Factoring the difference of powers preserves explicit order dependence.",
     "supersedes": null
   },
   {
     "id": "CH18.THM006",
     "title": "Multiplication of the wave savings",
-    "hypotheses": "Same band between consecutive whole turns, any positive difference order.",
+    "hypotheses": "Same band between consecutive whole turns, any positive difference order. The weight has finite support above the common square cutoff. Each open turn can use its own order or the direct estimate.",
     "status": "proved",
     "sources": [
       "ARC.S07.05",
@@ -14028,13 +14037,13 @@
     "certificates": [
       "Certificates/ch18_waves.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM006",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM006 · Session 056 · 16 December 2026 · Sector integration bounds all prefix wave sums. Summation by parts pays the variation and the final coefficient exactly once. Rightward differences preserve the common cutoff.",
     "supersedes": null
   },
   {
     "id": "CH18.PROP006",
     "title": "A binomial boundary for repeated boxes",
-    "hypotheses": "Independent equal boxes at a fixed allowed starting row with address multiplicities retained.",
+    "hypotheses": "Independent equal boxes at a fixed allowed starting row with address multiplicities retained. For (46a) widths may be unequal positive integers. Recompute the maximum over subset sums and use the geometric mean width.",
     "status": "proved",
     "sources": [
       "GEN.P31",
@@ -14055,13 +14064,13 @@
     "certificates": [
       "Certificates/ch18_waves.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP006",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP006 · Session 056 · 16 December 2026 · Difference once per box, then convolve. Grouping by equal subset sums gives the exact norm. Equality in the triangle bound requires parity agreement within each group.",
     "supersedes": null
   },
   {
     "id": "CH18.COR006",
     "title": "Exponential approach to the mixture of prime clocks",
-    "hypotheses": "Uniform prime from the common band, independent box addresses. Sector supremum against the mixed grids.",
+    "hypotheses": "Uniform prime from the common band, independent box addresses. Sector supremum against the mixed grids. The sharp root limit fixes a nonempty prime band and equal width while letting the number of independent boxes grow.",
     "status": "proved",
     "sources": [
       "GEN.P06",
@@ -14085,13 +14094,13 @@
     "certificates": [
       "Certificates/ch18_waves.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR006",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR006 · Session 056 · 16 December 2026 · Round both angular endpoints under finite inversion. For a fixed band the largest nonconstant multiplier gives an upper estimate by inversion and a lower estimate by isolating one nonzero prime tick.",
     "supersedes": null
   },
   {
     "id": "CH18.LEM007",
     "title": "The exact box error on a digit clock",
-    "hypotheses": "An odd prime, any positive digit depth, ordinary nonwrapping half-open boxes on one consecutive integer run.",
+    "hypotheses": "An odd prime, any positive digit depth, ordinary nonwrapping half-open boxes on one consecutive integer run. Allow empty and full tick sets. The axis containing tick zero has forced left endpoint zero.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -14111,13 +14120,13 @@
     "certificates": [
       "Certificates/ch18_digits.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM007",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM007 · Session 056 · 16 December 2026 · Bound the residual by the overlap of two subsets of a period. Slide endpoints independently at fixed tick sets. Coupling axis comparisons gives the sharp complete-grid error.",
     "supersedes": null
   },
   {
     "id": "CH18.THM007",
     "title": "A simultaneous extremum on the zero faces",
-    "hypotheses": "Finite equal-weight cells, fixed digit depth. Horizontal part requires the exponent gap and both polynomial cutoff inequalities of (52).",
+    "hypotheses": "Finite equal-weight cells, fixed digit depth. Horizontal part requires the exponent gap and both polynomial cutoff inequalities of (52). For arbitrary separated runs the vertical bound can use total variation after combining residue counts within each prime.",
     "status": "proved",
     "sources": [
       "ARC.S07.05",
@@ -14139,13 +14148,13 @@
     "certificates": [
       "Certificates/ch18_digits.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM007",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM007 · Session 056 · 16 December 2026 · The same box just missing every zero face gives the lower bound simultaneously at every prime. Combine signed residual counts before taking positive mass to refine both vertical estimates.",
     "supersedes": null
   },
   {
     "id": "CH18.PROP007",
     "title": "Sharp run maximum for a digit character",
-    "hypotheses": "Nonzero integral digit frequency, arbitrary starting position and length. Inactive clocks are constant.",
+    "hypotheses": "Nonzero integral digit frequency, arbitrary starting position and length. Inactive clocks are constant. With a prescribed integral length and an active digit it suffices to test starts with at least one endpoint aligned to a constant group.",
     "status": "proved",
     "sources": [
       "GEN.P06",
@@ -14164,15 +14173,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch18_digits.py"
+      "Certificates/ch18_digits.py",
+      "Certificates/book6_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP007",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP007 · Session 056 · 16 December 2026 · The prefix polygon consists of scaled chords. Higher active digits realize the two opposite longest chords. At fixed length the sliding difference is affine up to a breakpoint, where convexity locates a maximum.",
     "supersedes": null
   },
   {
     "id": "CH18.COR007",
     "title": "Two length scales under a moving cutoff",
-    "hypotheses": "Complete rows under a power cutoff strictly below the critical exponent, fixed digit depth and fixed frequency.",
+    "hypotheses": "Complete rows under a power cutoff strictly below the critical exponent, fixed digit depth and fixed frequency. The moving cutoff uses one run per prime and $1\\le L\\le N$. Exactly the odd primes dividing every coordinate contribute the constant main term.",
     "status": "proved",
     "sources": [
       "ARC.S07.05",
@@ -14195,13 +14205,13 @@
     "certificates": [
       "Certificates/ch18_digits.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR007",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR007 · Session 056 · 16 December 2026 · Sum single-run residuals for boxes and first-active-digit bounds for waves. Exceptional primes dividing the first nonzero coefficient have bounded cost whenever a later digit is active.",
     "supersedes": null
   },
   {
     "id": "CH18.LEM008",
     "title": "A finite list for all angular sectors",
-    "hypotheses": "Finite full rows with a single distribution of shifts per prime shared across all observations.",
+    "hypotheses": "Finite full rows with a single distribution of shifts per prime shared across all observations. Both readings at each possible tick are retained. The final zero reading duplicates the initial left reading.",
     "status": "proved",
     "sources": [
       "ARC.S07.05",
@@ -14223,13 +14233,13 @@
     "certificates": [
       "Certificates/ch18_phase.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM008",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.LEM008 · Session 056 · 16 December 2026 · Linear interpolation between successive jumps reduces the supremum to a range. Column total mass makes the centring term linear. Distinct nonzero ticks have distinct reduced prime denominators across clocks.",
     "supersedes": null
   },
   {
     "id": "CH18.THM008",
     "title": "Sharp bidirectional rigidity with a shared phase in each column",
-    "hypotheses": "Linear score and feasible expected row constraints on the product of column simplices.",
+    "hypotheses": "Linear score and feasible expected row constraints on the product of column simplices. For sparsity take a norm-maximizing optimum and restrict the tight row tests to directions preserving the column sums.",
     "status": "proved",
     "sources": [
       "ARC.S08.04",
@@ -14250,40 +14260,44 @@
     "certificates": [
       "Certificates/ch18_phase.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM008",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM008 · Session 056 · 16 December 2026 · Active normals give prices attaining equality with the column maxima. A two-sided feasible perturbation on the positive entries proves the rank bound on the number of extra shifts.",
     "supersedes": null
   },
   {
     "id": "CH18.PROP008",
     "title": "The least pointwise constant forced by a volume score",
-    "hypotheses": "Positive row scales and a required signed score. Infeasibility from columns alone is treated separately.",
+    "hypotheses": "Positive row scales and a required signed score. Infeasibility from columns alone is treated separately. A one-prime band with all jump tests at common scale d forces a baseline independent of the requested score. Equation (62a) uses a common positive scale, every row test and full turns ending in one common last row.",
     "status": "proved",
     "sources": [
       "ARC.S07.03",
       "ARC.S08.05",
-      "ARC.S08.08"
+      "ARC.S08.08",
+      "ARC.S08.00"
     ],
     "uses": [
       "CH18.THM008",
       "CH05.THM002"
     ],
     "figures": [
-      "Figures/Original/CH18-16.svg"
+      "Figures/Original/CH18-16.svg",
+      "Figures/Original/CH18-15a.svg"
     ],
     "lean": [
-      "Lean/Checked/PhaseRigidity.lean"
+      "Lean/Checked/PhaseRigidity.lean",
+      "Lean/Checked/VolumeCooperation.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch18_phase.py"
+      "Certificates/ch18_phase.py",
+      "Certificates/book6_windows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP008",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP008 · Session 056 · 16 December 2026 · Apply the active-normal argument to the negative scale objective. Elimination gives the piecewise linear lower boundary. A largest tick in a one-prime band gives the preliminary lower bound. · The final singleton gives the dual obstruction. A mixture of aligned and uniform shifts attains it.",
     "supersedes": null
   },
   {
     "id": "CH18.COR008",
     "title": "An unmeasured row improves both bounds",
-    "hypotheses": "Three actual ambient rows, two odd primes, measured spin on three cells, specified common cap.",
+    "hypotheses": "Three actual ambient rows, two odd primes, measured spin on three cells, specified common cap. The expected formula assumes $26/15\\le H\\le2$. The deterministic thresholds cover every nonnegative cap.",
     "status": "proved",
     "sources": [
       "ARC.S08.01",
@@ -14306,41 +14320,46 @@
     "certificates": [
       "Certificates/ch18_phase.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR008",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR008 · Session 056 · 16 December 2026 · Price the two row-39 tests separately and interpolate feasible mixtures. For deterministic phases evaluate all fifteen starts by the shortest circular distance at each row.",
     "supersedes": null
   },
   {
     "id": "CH19.LEM001",
     "title": "Counting each available vote once",
-    "hypotheses": "Finite nonnegative capacities and probability columns on identified atoms with Q at least two.",
+    "hypotheses": "Finite nonnegative capacities and probability columns on identified atoms with Q at least two. For the middle bound only the total of the residual is fixed. The signed vector of the used packets is given. Equation (2a) counts the two specified progressions on consecutive positive odd slots.",
     "status": "proved",
     "sources": [
       "DIA.L29",
       "DIA.L30",
       "DIA.L41",
-      "PFM.L05"
+      "PFM.L05",
+      "PFM.L18"
     ],
     "uses": [
       "CH16.LEM001",
-      "CH01.THM001"
+      "CH01.THM001",
+      "CH13.THM006"
     ],
     "figures": [
-      "Figures/Original/CH19-01.svg"
+      "Figures/Original/CH19-01.svg",
+      "Figures/Original/CH19-01a.svg"
     ],
     "lean": [
-      "Lean/Checked/PacketCover.lean"
+      "Lean/Checked/PacketCover.lean",
+      "Lean/Checked/VolumeCooperation.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch19_cover.py"
+      "Certificates/ch19_cover.py",
+      "Certificates/book6_windows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM001",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM001 · Session 056 · 16 December 2026 · Resolved the residual excess separately on each event and checked equality with zero unused mass. · The first tiling pair gives a floor count with two possible unmatched ends.",
     "supersedes": null
   },
   {
     "id": "CH19.THM001",
     "title": "The best certificate from a prescribed packet list",
-    "hypotheses": "Finite prescribed column list and certified TV costs between zero and one minus the uniform point mass.",
+    "hypotheses": "Finite prescribed column list and certified TV costs between zero and one minus the uniform point mass. Signed optimization permits all nonempty label events and an unrestricted residual of the specified total.",
     "status": "proved",
     "sources": [
       "DIA.L29",
@@ -14363,13 +14382,13 @@
     "certificates": [
       "Certificates/ch19_cover.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM001",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM001 · Session 056 · 16 December 2026 · Added the exact event and atom price dual for signed costs in (4a).",
     "supersedes": null
   },
   {
     "id": "CH19.PROP001",
     "title": "A strict gain from combining two families of progressions",
-    "hypotheses": "Arithmetic triples in the indicated six-point sets, with equal capacities and observations modulo three.",
+    "hypotheses": "Arithmetic triples in the indicated six-point sets, with equal capacities and observations modulo three. For repeated votes on the same six points, whole multiplicities are integers and capacity is the same positive integer at every point.",
     "status": "proved",
     "sources": [
       "ISO.R19",
@@ -14389,15 +14408,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch19_cover.py"
+      "Certificates/ch19_cover.py",
+      "Certificates/book6_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP001",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP001 · Session 056 · 16 December 2026 · Separated repeated votes from disjoint copies and obtained the parity formula (6a).",
     "supersedes": null
   },
   {
     "id": "CH19.COR001",
     "title": "The exact cost when all transversals are available",
-    "hypotheses": "All full transversals, or all partial transversals with the stated charge, on finite weighted cells.",
+    "hypotheses": "All full transversals, or all partial transversals with the stated charge, on finite weighted cells. For whole packets each individual unit vote must be freely selectable.",
     "status": "proved",
     "sources": [
       "GEN.P23",
@@ -14420,13 +14440,13 @@
     "certificates": [
       "Certificates/ch19_cover.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR001",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR001 · Session 056 · 16 December 2026 · Computed both equality tests and the exact within-group cost in (8a).",
     "supersedes": null
   },
   {
     "id": "CH19.LEM002",
     "title": "The exact location of a sibling fibre",
-    "hypotheses": "Positive odds with the accelerated map retaining its loop at one. Fixed positive depth and valuation list.",
+    "hypotheses": "Positive odds with the accelerated map retaining its loop at one. Fixed positive depth and valuation list. Align odd slots from one, indexing the first by zero. The successor representative is positive and odd.",
     "status": "proved",
     "sources": [
       "PFM.L19",
@@ -14447,13 +14467,13 @@
     "certificates": [
       "Certificates/ch19_siblings.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM002",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM002 · Session 056 · 16 December 2026 · Checked inverse positivity and exhaustion of all possible successors including the least one.",
     "supersedes": null
   },
   {
     "id": "CH19.THM002",
     "title": "Packing the odds with an arbitrary inherited label",
-    "hypotheses": "Odd modulus and a run of consecutive positive odds. Label between zero and one fixed by the ancestor at the stated depth.",
+    "hypotheses": "Odd modulus and a run of consecutive positive odds. Label between zero and one fixed by the ancestor at the stated depth. The run is nonempty. The exact supremum in (12a) pools all inputs reaching each actual successor.",
     "status": "proved",
     "sources": [
       "DIA.L29",
@@ -14475,13 +14495,13 @@
     "certificates": [
       "Certificates/ch19_siblings.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM002",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM002 · Session 056 · 16 December 2026 · Proved the finite worst-label formula including a strict gain from using one event.",
     "supersedes": null
   },
   {
     "id": "CH19.PROP002",
     "title": "Every deeper merger preserves the acquired balance",
-    "hypotheses": "Independent geometric expenditures. A cutoff increase by a positive integer in the truncated comparison.",
+    "hypotheses": "Independent geometric expenditures. A cutoff increase by a positive integer in the truncated comparison. The multi-step extension uses independent appended waits with total at most the cutoff increment.",
     "status": "proved",
     "sources": [
       "GEN.P23",
@@ -14502,13 +14522,13 @@
     "certificates": [
       "Certificates/ch19_siblings.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP002",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP002 · Session 056 · 16 December 2026 · Identified the exact merger gain and equality criterion in (14a), then extended the cutoff estimate to a block of steps.",
     "supersedes": null
   },
   {
     "id": "CH19.COR002",
     "title": "A Pascal boundary for physical weights",
-    "hypotheses": "Finite nonnegative weights on the odds with positive total and zero extension. Same inherited label.",
+    "hypotheses": "Finite nonnegative weights on the odds with positive total and zero extension. Same inherited label. The cutoff is integral and at least the depth. For (16a) the dyadic block minima include zeros outside the support.",
     "status": "proved",
     "sources": [
       "DIA.L29",
@@ -14531,24 +14551,26 @@
     "certificates": [
       "Certificates/ch19_siblings.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR002",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR002 · Session 056 · 16 December 2026 · Replaced the estimated cut cost by the exact pre-matching discarded mass in (16a).",
     "supersedes": null
   },
   {
     "id": "CH19.LEM003",
     "title": "Disjoint exchanges and the order of the integers",
-    "hypotheses": "Reduced paths through 5 with a fixed horizontal pattern and fixed further V count. Disjoint selected gap pairs.",
+    "hypotheses": "Reduced paths through 5 with a fixed horizontal pattern and fixed further V count. Disjoint selected gap pairs. Integer gaps are nonnegative. Read the selected seats chronologically when comparing distinct settings. Equation (18a) fixes the chronological actions starting at 5 and includes the terminal wait.",
     "status": "proved",
     "sources": [
       "DIA.L15",
       "DIA.L40",
       "PFM.L02",
-      "ARC.S03.13"
+      "ARC.S03.13",
+      "GEN.P30"
     ],
     "uses": [
       "CH03.THM002",
       "CH06.THM001",
-      "CH06.COR001"
+      "CH06.COR001",
+      "CH08.THM001"
     ],
     "figures": [
       "Figures/Original/CH19-05.svg"
@@ -14558,15 +14580,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch19_exchange.py"
+      "Certificates/ch19_exchange.py",
+      "Certificates/book6_windows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM003",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM003 · Session 056 · 16 December 2026 · Checked singleton sides, all simultaneous exchanges and the strict comparison of endpoint order. · Each gap sequence contributes once with actual legality and the endpoint cut.",
     "supersedes": null
   },
   {
     "id": "CH19.THM003",
     "title": "An explicit packet boundary for every numerical cut",
-    "hypotheses": "All placements of one pattern at fixed expenditure, any numerical interval and a common power of three at least three.",
+    "hypotheses": "All placements of one pattern at fixed expenditure, any numerical interval and a common power of three at least three. In (20a) every residue transversal of actual votes inside each product piece is permitted.",
     "status": "proved",
     "sources": [
       "PFM.L01",
@@ -14588,15 +14611,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch19_exchange.py"
+      "Certificates/ch19_exchange.py",
+      "Certificates/book6_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM003",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM003 · Session 056 · 16 December 2026 · Added the parity bound (20a) by complementing long residual sides, with at most two losses per product at three colours.",
     "supersedes": null
   },
   {
     "id": "CH19.PROP003",
     "title": "The physical annulus with every legal placement included",
-    "hypotheses": "Entire physical annulus in one pattern, nonnegative exponent and first shell above twice the lower threshold with at least three Vs per X.",
+    "hypotheses": "Entire physical annulus in one pattern, nonnegative exponent and first shell above twice the lower threshold with at least three Vs per X. The annulus has positive lower endpoint. Partners may depend on the weight threshold.",
     "status": "proved",
     "sources": [
       "DIA.L29",
@@ -14621,13 +14645,13 @@
     "certificates": [
       "Certificates/ch19_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP003",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP003 · Session 056 · 16 December 2026 · Passed the sharper ternary product bound through the layer integral and retained the exact residual TV factor.",
     "supersedes": null
   },
   {
     "id": "CH19.COR003",
     "title": "Growing depth and growing ternary precision together",
-    "hypotheses": "Any nonempty union of distinct patterns in the depth range (23), with common ternary modulus and fixed exponent.",
+    "hypotheses": "Any nonempty union of distinct patterns in the depth range (23), with common ternary modulus and fixed exponent. The wider range (24a) has positive precision and depth margin, with the depth exponent at most one half.",
     "status": "proved",
     "sources": [
       "DIA.L42",
@@ -14649,42 +14673,46 @@
     "certificates": [
       "Certificates/ch19_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR003",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR003 · Session 056 · 16 December 2026 · Derived the full exponent for the two growth rates in (24a).",
     "supersedes": null
   },
   {
     "id": "CH19.LEM004",
     "title": "Complementing the long sides of a prefix box",
-    "hypotheses": "Independent legal cumulative timings at fixed pattern and V count, all q settings per moving seat, positive exponent.",
+    "hypotheses": "Independent legal cumulative timings at fixed pattern and V count, all q settings per moving seat, positive exponent. In the abstract version, use additive permutation labels and increasing positive-coordinate increments, counting settings with multiplicity. For (26a) use the reference face at common timing and divisible mass for sharpness.",
     "status": "proved",
     "sources": [
       "DIA.L15",
       "DIA.L40",
       "GEN.P31",
-      "ISO.R12"
+      "ISO.R12",
+      "DIA.L39"
     ],
     "uses": [
       "CH06.COR001",
       "CH06.PROP003",
-      "CH14.LEM006"
+      "CH14.LEM006",
+      "CH06.THM005"
     ],
     "figures": [
       "Figures/Original/CH19-07.svg"
     ],
     "lean": [
-      "Lean/Checked/PhysicalBoxes.lean"
+      "Lean/Checked/PhysicalBoxes.lean",
+      "Lean/Checked/VolumeCooperation.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch19_physical.py"
+      "Certificates/ch19_physical.py",
+      "Certificates/book6_windows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM004",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM004 · Session 056 · 16 December 2026 · Made the multidimensional telescoping explicit and separated address multiplicities from actual ACV endpoints. · Expenditure fixes orientation. A switch of waits cannot replace a free choice of letter.",
     "supersedes": null
   },
   {
     "id": "CH19.THM004",
     "title": "A physical bound using only the shorter sides",
-    "hypotheses": "Same complete physical box and the shorter side lengths of its proper prefix products.",
+    "hypotheses": "Same complete physical box and the shorter side lengths of its proper prefix products. The exact closed form (28a) requires the geometric increments in (25).",
     "status": "proved",
     "sources": [
       "DIA.L42",
@@ -14706,13 +14734,13 @@
     "certificates": [
       "Certificates/ch19_physical.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM004",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM004 · Session 056 · 16 December 2026 · Evaluated the shorter-side sum as a product of two finite geometric sums.",
     "supersedes": null
   },
   {
     "id": "CH19.PROP004",
     "title": "The sharp physical constant on three colours",
-    "hypotheses": "A legal box as in (25) with three settings per moving seat, physical exponent strictly positive.",
+    "hypotheses": "A legal box as in (25) with three settings per moving seat, physical exponent strictly positive. Geometric steps at distinct positive ternary valuations give the dominant colour.",
     "status": "proved",
     "sources": [
       "DIA.L40",
@@ -14735,13 +14763,13 @@
     "certificates": [
       "Certificates/ch19_physical.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP004",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP004 · Session 056 · 16 December 2026 · Checked the extremal sequence and showed why arbitrary increasing heights can yield two surplus colours.",
     "supersedes": null
   },
   {
     "id": "CH19.COR004",
     "title": "How much of a physical box can be removed?",
-    "hypotheses": "Arbitrary discrete probability law and fractional deletion of strictly less than its total mass.",
+    "hypotheses": "Arbitrary discrete probability law and fractional deletion of strictly less than its total mass. The sharp endpoints use arbitrary fractional retention at each vertex and a positive retained fraction.",
     "status": "proved",
     "sources": [
       "DIA.L29",
@@ -14760,15 +14788,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch19_physical.py"
+      "Certificates/ch19_physical.py",
+      "Certificates/book6_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR004",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR004 · Session 056 · 16 December 2026 · Proved the minimum, feasibility of exact balance and the entire attainable interval in (32a).",
     "supersedes": null
   },
   {
     "id": "CH19.LEM005",
     "title": "The exact price of a repeated pattern at one clock",
-    "hypotheses": "Nonnegative pattern of positive mass repeated for a whole number of periods on an integer strip. One odd prime.",
+    "hypotheses": "A nonnegative pattern of positive mass, repeated L positive integral times on an integer strip. The one-clock calculation holds for every q ≥ 2.",
     "status": "proved",
     "sources": [
       "DIA.L29",
@@ -14787,15 +14816,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch19_cuts.py"
+      "Certificates/ch19_cuts.py",
+      "Certificates/book6_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM005",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM005 · Session 056 · 16 December 2026 · Cyclic differencing gives the exact sector cost. Splitting the strip into complete joint periods gives bounded cost precisely for equal pattern masses modulo the gcd.",
     "supersedes": null
   },
   {
     "id": "CH19.THM005",
     "title": "A cost independent of the number of repeated blocks",
-    "hypotheses": "Repeated pattern and odd primes up to the stated bound coprime to its period.",
+    "hypotheses": "Odd primes up to Q coprime to d for (35). The divisor terms in (36) use the same repeated pattern.",
     "status": "proved",
     "sources": [
       "ISO.R30",
@@ -14816,13 +14846,13 @@
     "certificates": [
       "Certificates/ch19_cuts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM005",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM005 · Session 056 · 16 December 2026 · Expand the periodic prefix, sum reciprocal distances by reduced denominator and separate the divisors. A divisor contributes zero exactly for equal masses on its ticks.",
     "supersedes": null
   },
   {
     "id": "CH19.PROP005",
     "title": "The product saving survives gaps",
-    "hypotheses": "Nonempty consecutive allowed band throughout the strip. The product rate uses the broad band and size conditions of (38).",
+    "hypotheses": "Consecutive nonempty odd-prime band valid throughout the strip, with the strict cutoff when required. For (38) take T ≤ N, d ≤ √N and the stated broad band.",
     "status": "proved",
     "sources": [
       "GEN.P29",
@@ -14846,13 +14876,13 @@
     "certificates": [
       "Certificates/ch19_cuts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP005",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP005 · Session 056 · 16 December 2026 · Keep the signed exceptional columns before applying the rectangle estimate. Their normalized sector charges are bounded by the TV of the folded weights divided by the band size.",
     "supersedes": null
   },
   {
     "id": "CH19.COR005",
     "title": "Uniform angular control inside each ancestry and trit class",
-    "hypotheses": "Complete ACV stopping leaves in a positive integer strip with period as in (39). Angular estimate under (40).",
+    "hypotheses": "All odd targets in the strip with unpruned ACV leaves and P a power of three. For (40) use (38) with dP ≤ X, excluding three and conditioning only on occupied pairs.",
     "status": "proved",
     "sources": [
       "GEN.P29",
@@ -14864,7 +14894,8 @@
       "CH19.PROP005",
       "CH07.COR001",
       "CH07.LEM003",
-      "CH18.THM001"
+      "CH18.THM001",
+      "CH01.PROP001"
     ],
     "figures": [
       "Figures/Original/CH19-10.svg"
@@ -14876,20 +14907,21 @@
     "certificates": [
       "Certificates/ch19_cuts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR005",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR005 · Session 056 · 16 December 2026 · One progression per leaf gives optimal packet capacity and exact residual TV. Removing a final incomplete period extends the angular estimate to all positive L.",
     "supersedes": null
   },
   {
     "id": "CH19.LEM006",
     "title": "Equalizing the costs of unequal suffixes",
-    "hypotheses": "Reduced parent ending in V. Prescribed binary and ternary precisions and the extra budgets in (41).",
+    "hypotheses": "Reached reduced parent ending in V, binary precision m ≥ 1 and ternary precision r as in Part F. Integer budgets g ≥ 1, 0 ≤ t ≤ g, L ≥ 0. The mixed-clock comparison assumes the carrier congruences and unit numerator of CH07.LEM002.",
     "status": "proved",
     "sources": [
       "DIA.L14",
       "DIA.L16",
       "DIA.L17",
       "ISO.R18",
-      "GEN.P15"
+      "GEN.P15",
+      "ISO.R34"
     ],
     "uses": [
       "CH07.LEM001",
@@ -14906,15 +14938,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch19_fertile.py"
+      "Certificates/ch19_fertile.py",
+      "Certificates/book6_windows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM006",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM006 · Session 056 · 16 December 2026 · Check both launch endpoints, the empty preceding list and impossible lower indices. Unique decoding recovers the parent and the horizontal pattern even after an overshoot. · At fixed budget the exchange visits one coset determined by the gcd of the exchange constant and the modulus.",
     "supersedes": null
   },
   {
     "id": "CH19.THM006",
     "title": "The exact number of complete packets",
-    "hypotheses": "The finite menu in (42), unlabelled binary cells at common expenditure and ordinary integer votes.",
+    "hypotheses": "One parent and the menu (42). Packets have one vote in each joint cell. Only (44a) allows mixing t across expenditures.",
     "status": "proved",
     "sources": [
       "PFM.L01",
@@ -14936,15 +14969,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch19_fertile.py"
+      "Certificates/ch19_fertile.py",
+      "Certificates/book6_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM006",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM006 · Session 056 · 16 December 2026 · Minimize the exact-leaf counts at their endpoints and dominate overshoots by the V choice. After pooling, Pascal differences divided by the last coefficient change sign at most once.",
     "supersedes": null
   },
   {
     "id": "CH19.PROP006",
     "title": "Exact Baker proportions with indivisible endpoints",
-    "hypotheses": "Same menu with exact labelled Baker proportions and indivisible endpoints.",
+    "hypotheses": "Indivisible votes with exact Baker proportions per leaf and trit. Fix t for (45), take g ≥ 16m for (46), pool only for (46a).",
     "status": "proved",
     "sources": [
       "GEN.P15",
@@ -14967,13 +15001,13 @@
     "certificates": [
       "Certificates/ch19_fertile.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP006",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP006 · Session 056 · 16 December 2026 · Each overshoot forces even packet count. Alternate the two labels and minimize C capacities, including the shifted Pascal sums after pooling. The central range loses at most one to parity.",
     "supersedes": null
   },
   {
     "id": "CH19.COR006",
     "title": "Reproduction from 1 with a physical mass guarantee",
-    "hypotheses": "Parents from the strengthened Fibonacci construction at fixed V count. Selected disjoint descendant packets at common added budgets.",
+    "hypotheses": "Disjoint descendants of selected Fibonacci parents, separately balanced at each parent and t. Positive power s and nonzero selected weight for TV.",
     "status": "proved",
     "sources": [
       "PFM.L03",
@@ -15001,13 +15035,13 @@
     "certificates": [
       "Certificates/ch19_fertile.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR006",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR006 · Session 056 · 16 December 2026 · Bound the affine loss uniformly, trim each group at its own minimum, then optimize weighted excess over a finite set of cell shares. Group weights in the mixture are actual totals.",
     "supersedes": null
   },
   {
     "id": "CH19.LEM007",
     "title": "The information in a block of new trits",
-    "hypotheses": "Independent geometric step costs. First trit block beyond the retained precision with a coprime side observation.",
+    "hypotheses": "Independent positive geometric exponents of parameter one half, k ≥ 1, r ≥ 1 and m ≥ 1 coprime to six.",
     "status": "proved",
     "sources": [
       "PFM.L01",
@@ -15030,13 +15064,13 @@
     "certificates": [
       "Certificates/ch19_entropy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM007",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM007 · Session 056 · 16 December 2026 · Reflect within a fixed ancestor fibre and use data processing. The extra deficit is exactly the conditional information about the next trits revealed by the side residue.",
     "supersedes": null
   },
   {
     "id": "CH19.THM007",
     "title": "Several disjoint blocks pay for the same final error",
-    "hypotheses": "A suffix of positive depth n and b spare steps covering at least one requested trit block.",
+    "hypotheses": "Independent prefix and suffix with k = n + b, n ≥ 1 and b ≥ r ≥ 1. Nonnegative block weights and unit digit coverage for the optimal coefficient.",
     "status": "proved",
     "sources": [
       "DIA.L14",
@@ -15056,13 +15090,13 @@
     "certificates": [
       "Certificates/ch19_entropy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM007",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM007 · Session 056 · 16 December 2026 · Condition on each added prefix. Nonnegative single-trit deficits permit overlaps, but each length-r block covers exactly one multiple of r. This proves the disjoint coefficient is optimal under unit coverage.",
     "supersedes": null
   },
   {
     "id": "CH19.PROP007",
     "title": "An explicit entropy bound from binary separation",
-    "hypotheses": "Positive depth and arbitrary integer modulus in the entropy estimate. The uniform rate assumes the stated split and precision.",
+    "hypotheses": "Positive n and integer M ≥ 1 for (53). Use the split of (52) with m coprime to six. The improved uniform rate requires log m ≤ γk, n = ceil(12k/13).",
     "status": "proved",
     "sources": [
       "PFM.L05",
@@ -15071,7 +15105,8 @@
     ],
     "uses": [
       "CH19.THM007",
-      "CH19.LEM007"
+      "CH19.LEM007",
+      "CH01.LEM001"
     ],
     "figures": [
       "Figures/Original/CH19-14.svg"
@@ -15083,13 +15118,13 @@
     "certificates": [
       "Certificates/ch19_entropy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP007",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP007 · Session 056 · 16 December 2026 · Recover the exponents, control the integer quotient by a square-root moment and count candidates. Subtract the side deficit after applying CRT to the joint modulus.",
     "supersedes": null
   },
   {
     "id": "CH19.COR007",
     "title": "The sharp loss in extracting balanced siblings",
-    "hypotheses": "Fibres of the conditional trit law with equal votes per exponent list at fixed cost.",
+    "hypotheses": "Equal path weights conditional on expenditure and the recorded residues. Positive-probability fibres only, with sharpness over abstract conditional laws.",
     "status": "proved",
     "sources": [
       "DIA.L29",
@@ -15113,13 +15148,13 @@
     "certificates": [
       "Certificates/ch19_entropy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR007",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR007 · Session 056 · 16 December 2026 · Group by the least occupied cell. Convexity yields the sharp mean inequality, and mixing a threshold law with uniform fibres gives the sharp linear tail.",
     "supersedes": null
   },
   {
     "id": "CH19.LEM008",
     "title": "Equal-cost switches on the other odd clocks",
-    "hypotheses": "Unordered adjacent pairs of geometric exponents and a modulus coprime to six.",
+    "hypotheses": "Unordered consecutive pairs of independent geometric exponents, including any last singleton. Use m > 1 coprime to six for (57), with zero deficit at m = 1.",
     "status": "proved",
     "sources": [
       "DIA.L14",
@@ -15141,13 +15176,13 @@
     "certificates": [
       "Certificates/ch19_cooperation.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM008",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM008 · Session 056 · 16 December 2026 · Separate conditional orientations from the subsequent average over pair sums. At the first large frequency its own pair is still fresh. With fewer than two exponents the offset is known.",
     "supersedes": null
   },
   {
     "id": "CH19.THM008",
     "title": "Joint Haarness inside the actual ancestor fibres",
-    "hypotheses": "Odd joint modulus and a split into an early switch block and an independent later block of positive depth.",
+    "hypotheses": "Odd Q = m times 3^r greater than one, m coprime to six, j ≥ 0 and k ≥ 1 independent early and later blocks. Use (54a) for the stated growing-modulus condition.",
     "status": "proved",
     "sources": [
       "ISO.R22",
@@ -15174,13 +15209,13 @@
     "certificates": [
       "Certificates/ch19_cooperation.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM008",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM008 · Session 056 · 16 December 2026 · Expand the same conditional entropy in two orders to isolate all three losses. The joint-modulus estimate allows the final logarithm in the growth hypothesis to depend only on K.",
     "supersedes": null
   },
   {
     "id": "CH19.PROP008",
     "title": "Spin transported across a packet",
-    "hypotheses": "Complete inclusive odd-prime rows in a doubling interval, groups of bounded diameter and total mass positive.",
+    "hypotheses": "Inclusive odd-prime rows and N ≥ 16 on the doubling interval. Nonnegative mass of positive total with bounded labels. Order distinct sites within each nonempty group.",
     "status": "proved",
     "sources": [
       "ARC.S08.05",
@@ -15205,13 +15240,13 @@
     "certificates": [
       "Certificates/ch19_cooperation.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP008",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP008 · Session 056 · 16 December 2026 · The spin jump counts the three divisor events. Removing the total charge at the anchor and telescoping gives a bound using actual gaps and signed prefixes.",
     "supersedes": null
   },
   {
     "id": "CH19.COR008",
     "title": "The grand cooperation theorem for arithmetic volumes",
-    "hypotheses": "Whole consecutive odd interval with a depth-dependent ancestral label, or the selected common-cost descendants of Part F with physical weights.",
+    "hypotheses": "Consecutive odds with a label fixed by the depth-K ancestor, or selected reached descendants separately balanced per parent at common added expenditure. Positive total weight. Equation (64a) assumes a positive mean inherited label and charges selected losses before renormalization.",
     "status": "proved",
     "sources": [
       "ARC.S03.13",
@@ -15220,7 +15255,8 @@
       "GEN.P29",
       "GEN.P31",
       "PFM.L04",
-      "DIA.L45"
+      "DIA.L45",
+      "ISO.R43"
     ],
     "uses": [
       "CH19.THM002",
@@ -15230,19 +15266,22 @@
       "CH19.COR006",
       "CH19.THM006",
       "CH03.THM002",
-      "CH05.PROP001"
+      "CH05.PROP001",
+      "CH19.PROP006"
     ],
     "figures": [
       "Figures/Original/CH19-16.svg"
     ],
     "lean": [
-      "Lean/Checked/GrandCooperation.lean"
+      "Lean/Checked/GrandCooperation.lean",
+      "Lean/Checked/VolumeCooperation.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch19_cooperation.py"
+      "Certificates/ch19_cooperation.py",
+      "Certificates/book6_windows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR008",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR008 · Session 056 · 16 December 2026 · Retained fibres pay TV for signed charge and least-cell loss for packing. Physical weights are trimmed within each common-cost group. Mixed expenditures need separate diameter control. · Cauchy–Schwarz on the retained selected mass gives a square-root dependence on the reciprocal frequency in the entropy term.",
     "supersedes": null
   },
   {

@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 056 · 16 December 2026 · [Chapters 18 and 19 proof review](PROOF_AUDIT.md#session-056--16-december-2026--book-vi-proof-pass-for-chapters-18-and-19) · [Verification](Sessions/056.md) · Prompt 27 of 40 complete**
+
+The complete [Book VI reading copy](Tools/book6_reader.py) includes the 128 results in Chapters 16–19, 69 chapter figures and 140 Lean excerpts. The [seven comparisons](Foundations/Review/Book_VI_18_19.tsv) cover integrated CCT bounds and the cooperation of symmetries. Chapter 18 gives an exact deletion threshold and the mixture cost for a common last row. Chapter 19 tracks pooled capacity and the information cost of a rare inherited label.
+
+**Next means prompt 28 of the [grand roadmap](GRAND_ROADMAP.md), Book VII, [Chapter 20](Chapters/CH20.md) and [Chapter 21](Chapters/CH21.md).** Use session 057. Review both chapters against the three numbered entries and seven reading assignments in the [queue](Ledger/proof-queue.tsv). Check window lengths, support bounds and uniformity for short intervals and progressions. Index the analytic inputs. Begin the offline HTML reading copy for Book VII. Defer the full nine-book assembly until requested.
+
 **Session 055 · 16 December 2026 · [Chapter 17 proof review](PROOF_AUDIT.md#session-055--16-december-2026--book-vi-proof-pass-for-chapter-17) · [Verification](Sessions/055.md) · Prompt 26 of 40 complete**
 
 The [Book VI reading copy](Tools/book6_reader.py) now contains the 64 results of Chapters 16–17, 35 chapter figures and 71 Lean excerpts. The [three comparisons](Foundations/Review/Book_VI_17.tsv) cover physical cancellation at a cut, balanced submass and the binary cube. Equation (56a) gives six consecutive balanced layers at depth three. Equation (60a) gives a deterministic logarithmic bound for the compounded boundary energy.

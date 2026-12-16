@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt18-15a-title pt18-15a-desc">
+<title id="pt18-15a-title">Where the fifth zero comes from</title>
+<desc id="pt18-15a-desc">The runs start at 94, 95 and 93 for q equal to 3, 5 and 7. The four complete turns give zeros at 96 and 99, at 95 and at 98 respectively. Only the last tick modulo five gives an extra zero.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VI</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 18      ·      FIG. 18.15a</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">Where the fifth zero comes from</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Each digit gives the remainder of n modulo q. The three runs all end at 100.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<text x="81" y="173" font-size="19" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">n</text>
+<text x="182" y="173" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">93</text>
+<text x="269" y="173" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">94</text>
+<text x="356" y="173" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">95</text>
+<text x="443" y="173" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">96</text>
+<text x="530" y="173" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">97</text>
+<text x="617" y="173" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">98</text>
+<text x="704" y="173" font-size="19" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">99</text>
+<text x="791" y="173" font-size="19" fill="#A74024" font-weight="600" text-anchor="middle" letter-spacing="0">100</text>
+<text x="908" y="173" font-size="18" fill="#516779" font-weight="600" text-anchor="middle" letter-spacing="0">Zeros</text>
+<line x1="746" y1="149" x2="746" y2="430" stroke="#A74024" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="81" y="232" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">q = 3</text>
+<line x1="173" y1="225" x2="191" y2="225" stroke="#516779" stroke-width="2"/>
+<rect x="231" y="194" width="250" height="62" rx="8" fill="#E1ECFB"/>
+<line x1="312" y1="210" x2="312" y2="240" stroke="#BCCEE4" stroke-width="1"/>
+<line x1="399" y1="210" x2="399" y2="240" stroke="#BCCEE4" stroke-width="1"/>
+<rect x="492" y="194" width="250" height="62" rx="8" fill="#E1ECFB"/>
+<line x1="573" y1="210" x2="573" y2="240" stroke="#BCCEE4" stroke-width="1"/>
+<line x1="660" y1="210" x2="660" y2="240" stroke="#BCCEE4" stroke-width="1"/>
+<rect x="753" y="194" width="76" height="62" rx="8" fill="#FCE5D5"/>
+<text x="269" y="233" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="356" y="233" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<circle cx="443" cy="225" r="22" fill="#006E66"/>
+<text x="443" y="233" font-size="23" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<text x="530" y="233" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="617" y="233" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<circle cx="704" cy="225" r="22" fill="#006E66"/>
+<text x="704" y="233" font-size="23" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<text x="791" y="233" font-size="23" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="908" y="233" font-size="23" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="81" y="316" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">q = 5</text>
+<line x1="173" y1="309" x2="191" y2="309" stroke="#516779" stroke-width="2"/>
+<line x1="260" y1="309" x2="278" y2="309" stroke="#516779" stroke-width="2"/>
+<rect x="318" y="278" width="424" height="62" rx="8" fill="#E1ECFB"/>
+<line x1="399" y1="294" x2="399" y2="324" stroke="#BCCEE4" stroke-width="1"/>
+<line x1="486" y1="294" x2="486" y2="324" stroke="#BCCEE4" stroke-width="1"/>
+<line x1="573" y1="294" x2="573" y2="324" stroke="#BCCEE4" stroke-width="1"/>
+<line x1="660" y1="294" x2="660" y2="324" stroke="#BCCEE4" stroke-width="1"/>
+<rect x="753" y="278" width="76" height="62" rx="8" fill="#FCE5D5"/>
+<circle cx="356" cy="309" r="22" fill="#006E66"/>
+<text x="356" y="317" font-size="23" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<text x="443" y="317" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="530" y="317" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="617" y="317" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="704" y="317" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<circle cx="791" cy="309" r="22" fill="#A74024"/>
+<text x="791" y="317" font-size="23" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<text x="908" y="317" font-size="23" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">1 + 1</text>
+<text x="81" y="400" font-size="20" fill="#102D47" font-weight="600" text-anchor="middle" letter-spacing="0">q = 7</text>
+<rect x="144" y="362" width="598" height="62" rx="8" fill="#E1ECFB"/>
+<line x1="225" y1="378" x2="225" y2="408" stroke="#BCCEE4" stroke-width="1"/>
+<line x1="312" y1="378" x2="312" y2="408" stroke="#BCCEE4" stroke-width="1"/>
+<line x1="399" y1="378" x2="399" y2="408" stroke="#BCCEE4" stroke-width="1"/>
+<line x1="486" y1="378" x2="486" y2="408" stroke="#BCCEE4" stroke-width="1"/>
+<line x1="573" y1="378" x2="573" y2="408" stroke="#BCCEE4" stroke-width="1"/>
+<line x1="660" y1="378" x2="660" y2="408" stroke="#BCCEE4" stroke-width="1"/>
+<rect x="753" y="362" width="76" height="62" rx="8" fill="#FCE5D5"/>
+<text x="182" y="401" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="269" y="401" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="356" y="401" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">4</text>
+<text x="443" y="401" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">5</text>
+<text x="530" y="401" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">6</text>
+<circle cx="617" cy="393" r="22" fill="#006E66"/>
+<text x="617" y="401" font-size="23" fill="#FCFCF8" font-weight="650" text-anchor="middle" letter-spacing="0">0</text>
+<text x="704" y="401" font-size="23" fill="#215EA6" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="791" y="401" font-size="23" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">2</text>
+<text x="908" y="401" font-size="23" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="50" y1="463" x2="68" y2="463" stroke="#516779" stroke-width="2"/>
+<text x="82" y="469" font-size="17" fill="#516779" font-weight="550" text-anchor="start" letter-spacing="0">Outside the run</text>
+<rect x="269" y="452" width="49" height="22" rx="4" fill="#E1ECFB"/>
+<line x1="293" y1="456" x2="293" y2="470" stroke="#BCCEE4" stroke-width="1"/>
+<text x="330" y="469" font-size="17" fill="#215EA6" font-weight="550" text-anchor="start" letter-spacing="0">Complete turn</text>
+<circle cx="520" cy="463" r="11" fill="#006E66"/>
+<text x="543" y="469" font-size="17" fill="#006E66" font-weight="550" text-anchor="start" letter-spacing="0">Zero in a full turn</text>
+<rect x="747" y="452" width="28" height="22" rx="4" fill="#FCE5D5"/>
+<text x="787" y="469" font-size="17" fill="#A74024" font-weight="550" text-anchor="start" letter-spacing="0">One tick left over</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Each complete turn contributes one zero. Of the three final ticks, only 100 modulo 5 adds another.</text>
+</g>
+</svg>

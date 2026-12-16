@@ -459,7 +459,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH17.PROP008](Chapters/CH17.md) | A logarithmic loss is necessary for rigid packets | proved | CH17.THM008, CH01.LEM003 | partial |
 | [CH17.COR008](Chapters/CH17.md) | From the linear rail estimate to a square-root gain | proved | CH17.THM008, CH17.THM003, CH17.LEM001, CH17.PROP001, CH16.PROP001 | partial |
 | [CH18.LEM001](Chapters/CH18.md) | The exact cost of a circular test | proved | CH05.LEM001 | partial |
-| [CH18.THM001](Chapters/CH18.md) | Weighted integration with the grid bias kept signed | proved | CH18.LEM001, CH14.PROP002, CH05.THM002, CH16.PROP001, CH17.LEM001 | partial |
+| [CH18.THM001](Chapters/CH18.md) | Weighted integration with the grid bias kept signed | proved | CH18.LEM001, CH14.PROP002, CH05.THM002, CH16.PROP001, CH17.LEM001, CH16.LEM002 | partial |
 | [CH18.PROP001](Chapters/CH18.md) | Filling holes at the exact cost of row information | proved | CH14.PROP003, CH18.THM001 | partial |
 | [CH18.COR001](Chapters/CH18.md) | A geometric criterion and a row witness | proved | CH18.PROP001, CH18.LEM001, CH05.COR002, CH05.THM002 | partial |
 | [CH18.LEM002](Chapters/CH18.md) | From a staircase to one common primitive | proved | CH18.LEM001, CH14.THM001 | partial |
@@ -473,7 +473,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH18.LEM004](Chapters/CH18.md) | The loss incurred by a sector of positive length | proved | CH14.LEM002, CH05.PROP001 | partial |
 | [CH18.THM004](Chapters/CH18.md) | Exact sector discrepancy of a long moving window | proved | CH18.LEM004, CH18.THM003, CH18.LEM002, CH05.PROP001, CH05.THM002, CH05.LEM001 | partial |
 | [CH18.PROP004](Chapters/CH18.md) | A finite certificate and stability under deletions | proved | CH18.THM004, CH18.LEM004, CH05.LEM001 | partial |
-| [CH18.COR004](Chapters/CH18.md) | Two different angular scales in the same volume | proved | CH18.THM004, CH18.PROP004, CH18.COR003, CH18.THM003, CH14.COR002 | partial |
+| [CH18.COR004](Chapters/CH18.md) | Two different angular scales in the same volume | proved | CH18.THM004, CH18.PROP004, CH18.COR003, CH18.THM003, CH14.COR002, CH18.LEM004 | partial |
 | [CH18.LEM005](Chapters/CH18.md) | Removing the repeated prime coordinates | proved | CH05.LEM001 | partial |
 | [CH18.THM005](Chapters/CH18.md) | Two boundaries for a volume of prime tuples | proved | CH18.LEM005, CH05.THM002, CH05.LEM001, CH01.LEM001, CH01.PROP001, CH14.LEM002, CH18.LEM001 | partial |
 | [CH18.PROP005](Chapters/CH18.md) | How many centred factors can cooperate? | proved | CH18.LEM005, CH18.THM005, CH05.THM002 | partial |
@@ -490,7 +490,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH18.THM008](Chapters/CH18.md) | Sharp bidirectional rigidity with a shared phase in each column | proved | CH18.LEM008 | partial |
 | [CH18.PROP008](Chapters/CH18.md) | The least pointwise constant forced by a volume score | proved | CH18.THM008, CH05.THM002 | partial |
 | [CH18.COR008](Chapters/CH18.md) | An unmeasured row improves both bounds | proved | CH14.LEM001, CH18.LEM008, CH18.THM008, CH18.PROP008 | partial |
-| [CH19.LEM001](Chapters/CH19.md) | Counting each available vote once | proved | CH16.LEM001, CH01.THM001 | partial |
+| [CH19.LEM001](Chapters/CH19.md) | Counting each available vote once | proved | CH16.LEM001, CH01.THM001, CH13.THM006 | partial |
 | [CH19.THM001](Chapters/CH19.md) | The best certificate from a prescribed packet list | proved | CH19.LEM001, CH18.THM008 | partial |
 | [CH19.PROP001](Chapters/CH19.md) | A strict gain from combining two families of progressions | proved | CH01.PROP001, CH19.THM001 | partial |
 | [CH19.COR001](Chapters/CH19.md) | The exact cost when all transversals are available | proved | CH19.LEM001, CH19.THM001, CH16.LEM001 | partial |
@@ -498,30 +498,30 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH19.THM002](Chapters/CH19.md) | Packing the odds with an arbitrary inherited label | proved | CH19.COR001, CH19.LEM002 | partial |
 | [CH19.PROP002](Chapters/CH19.md) | Every deeper merger preserves the acquired balance | proved | CH19.LEM002, CH19.THM002 | partial |
 | [CH19.COR002](Chapters/CH19.md) | A Pascal boundary for physical weights | proved | CH19.THM002, CH06.LEM003, CH13.LEM001 | partial |
-| [CH19.LEM003](Chapters/CH19.md) | Disjoint exchanges and the order of the integers | proved | CH03.THM002, CH06.THM001, CH06.COR001 | partial |
+| [CH19.LEM003](Chapters/CH19.md) | Disjoint exchanges and the order of the integers | proved | CH03.THM002, CH06.THM001, CH06.COR001, CH08.THM001 | partial |
 | [CH19.THM003](Chapters/CH19.md) | An explicit packet boundary for every numerical cut | proved | CH19.LEM003, CH19.COR001, CH06.COR001 | partial |
 | [CH19.PROP003](Chapters/CH19.md) | The physical annulus with every legal placement included | proved | CH19.THM003, CH19.LEM001, CH12.PROP004, CH03.THM002 | partial |
 | [CH19.COR003](Chapters/CH19.md) | Growing depth and growing ternary precision together | proved | CH19.PROP003, CH03.THM002 | partial |
-| [CH19.LEM004](Chapters/CH19.md) | Complementing the long sides of a prefix box | proved | CH06.COR001, CH06.PROP003, CH14.LEM006 | partial |
+| [CH19.LEM004](Chapters/CH19.md) | Complementing the long sides of a prefix box | proved | CH06.COR001, CH06.PROP003, CH14.LEM006, CH06.THM005 | partial |
 | [CH19.THM004](Chapters/CH19.md) | A physical bound using only the shorter sides | proved | CH19.LEM004, CH06.THM006 | partial |
 | [CH19.PROP004](Chapters/CH19.md) | The sharp physical constant on three colours | proved | CH19.LEM004, CH19.THM004, CH06.COR001 | partial |
 | [CH19.COR004](Chapters/CH19.md) | How much of a physical box can be removed? | proved | CH19.PROP004, CH06.COR004 | partial |
 | [CH19.LEM005](Chapters/CH19.md) | The exact price of a repeated pattern at one clock | proved | CH18.LEM001, CH18.THM001 | partial |
 | [CH19.THM005](Chapters/CH19.md) | A cost independent of the number of repeated blocks | proved | CH19.LEM005, CH01.LEM003 | partial |
 | [CH19.PROP005](Chapters/CH19.md) | The product saving survives gaps | proved | CH19.LEM005, CH19.THM005, CH18.PROP002, CH18.LEM002, CH05.THM002 | partial |
-| [CH19.COR005](Chapters/CH19.md) | Uniform angular control inside each ancestry and trit class | proved | CH19.PROP005, CH07.COR001, CH07.LEM003, CH18.THM001 | partial |
+| [CH19.COR005](Chapters/CH19.md) | Uniform angular control inside each ancestry and trit class | proved | CH19.PROP005, CH07.COR001, CH07.LEM003, CH18.THM001, CH01.PROP001 | partial |
 | [CH19.LEM006](Chapters/CH19.md) | Equalizing the costs of unequal suffixes | proved | CH07.LEM001, CH07.LEM002, CH07.LEM003, CH07.COR001, CH06.COR001 | partial |
 | [CH19.THM006](Chapters/CH19.md) | The exact number of complete packets | proved | CH19.LEM006, CH07.LEM003, CH07.THM006 | partial |
 | [CH19.PROP006](Chapters/CH19.md) | Exact Baker proportions with indivisible endpoints | proved | CH19.LEM006, CH19.THM006, CH07.THM005 | partial |
 | [CH19.COR006](Chapters/CH19.md) | Reproduction from 1 with a physical mass guarantee | proved | CH19.LEM006, CH19.THM006, CH19.PROP006, CH09.THM008, CH09.PROP005, CH06.COR001, CH07.COR001 | partial |
 | [CH19.LEM007](Chapters/CH19.md) | The information in a block of new trits | proved | CH15.LEM002, CH19.LEM002, CH19.THM002 | partial |
 | [CH19.THM007](Chapters/CH19.md) | Several disjoint blocks pay for the same final error | proved | CH19.LEM007 | partial |
-| [CH19.PROP007](Chapters/CH19.md) | An explicit entropy bound from binary separation | proved | CH19.THM007, CH19.LEM007 | partial |
+| [CH19.PROP007](Chapters/CH19.md) | An explicit entropy bound from binary separation | proved | CH19.THM007, CH19.LEM007, CH01.LEM001 | partial |
 | [CH19.COR007](Chapters/CH19.md) | The sharp loss in extracting balanced siblings | proved | CH19.COR001, CH19.THM002, CH19.LEM007, CH19.PROP007 | partial |
 | [CH19.LEM008](Chapters/CH19.md) | Equal-cost switches on the other odd clocks | proved | CH19.LEM007, CH01.LEM003 | partial |
 | [CH19.THM008](Chapters/CH19.md) | Joint Haarness inside the actual ancestor fibres | proved | CH19.LEM002, CH19.THM002, CH19.LEM007, CH19.PROP007, CH19.COR007, CH19.LEM008 | partial |
 | [CH19.PROP008](Chapters/CH19.md) | Spin transported across a packet | proved | CH05.COR002, CH05.THM002, CH05.PROP001, CH13.LEM001, CH19.LEM001 | partial |
-| [CH19.COR008](Chapters/CH19.md) | The grand cooperation theorem for arithmetic volumes | proved | CH19.THM002, CH19.COR002, CH19.THM008, CH19.PROP008, CH19.COR006, CH19.THM006, CH03.THM002, CH05.PROP001 | partial |
+| [CH19.COR008](Chapters/CH19.md) | The grand cooperation theorem for arithmetic volumes | proved | CH19.THM002, CH19.COR002, CH19.THM008, CH19.PROP008, CH19.COR006, CH19.THM006, CH03.THM002, CH05.PROP001, CH19.PROP006 | partial |
 | [CH20.LEM001](Chapters/CH20.md) | The two costs at any resolution | proved | CH01.PROP001, CH10.LEM002 | partial |
 | [CH20.THM001](Chapters/CH20.md) | The limiting law and sharp extremes for a pair of primes | proved | CH20.LEM001, CH10.PROP001, CH10.LEM002 | partial |
 | [CH20.PROP001](Chapters/CH20.md) | Counting every subprimorial below a given error | proved | CH20.LEM001, CH01.LEM001 | partial |

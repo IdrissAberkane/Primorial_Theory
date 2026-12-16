@@ -1,5 +1,6 @@
 """Rehearse updates and intentional failures in an isolated disposable project copy."""
 import json
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -56,16 +57,20 @@ def test(where):
     check('check','approved brief changed')
     chapter.write_bytes(text_before)
     # A whole chapter can still have many excerpts after a single claim loses its own.
-    for row in edition[:17]:
+    for row in edition[:19]:
         page=root/row['path']
         original=page.read_bytes()
         block=original.split(b'```lean\n',1)[1].split(b'\n```',1)[0]
-        page.write_bytes(original.replace(b'```lean\n'+block+b'\n```',b'',1))
+        # A single result may have several excerpts. Remove its entire set.
+        before, sep, after=original.partition(b'```lean\n')
+        claim, end, rest=after.partition(b'\n### ')
+        empty=re.sub(rb'```lean\n.*?\n```',b'',sep+claim,flags=re.S)
+        page.write_bytes(before+empty+end+rest)
         check('check','missing inline Lean excerpt')
         page.write_bytes(original.replace(block,b'-- altered excerpt\n'+block,1))
         check('check','excerpt differs from assigned Lean source')
         page.write_bytes(original)
-    for numeral,prompt in [('I',17),('II',18),('III_7_8',19),('III_9',20),('IV_10_11',21),('IV_12',22),('V_13_14',23),('V_15',24),('VI_16',25),('VI_17',26)]:
+    for numeral,prompt in [('I',17),('II',18),('III_7_8',19),('III_9',20),('IV_10_11',21),('IV_12',22),('V_13_14',23),('V_15',24),('VI_16',25),('VI_17',26),('VI_18_19',27)]:
         register=root/f'Foundations/Review/Book_{numeral}.tsv'
         original=register.read_bytes()
         register.write_bytes(b'\n'.join(original.splitlines()[:-1])+b'\n')
@@ -83,7 +88,7 @@ def test(where):
     p.chmod(0o644)
     p.write_bytes(p.read_bytes()+b' ')
     check('check','VX integrity')
-    print('PASS  Two updates retained. Preserved archive and edition order. Rejected cycles, unsupported promotion, changed briefs, missing and altered Lean excerpts, incomplete reviews through Chapter 17 and source corruption.')
+    print('PASS  Two updates retained. Preserved archive and edition order. Rejected cycles, unsupported promotion, changed briefs, missing and altered Lean excerpts, incomplete reviews through Chapter 19 and source corruption.')
 
 if __name__=='__main__':
     with tempfile.TemporaryDirectory() as where:

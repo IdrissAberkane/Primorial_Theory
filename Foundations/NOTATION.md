@@ -183,10 +183,12 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | Notation | Convention |
 |---|---|
 | $w_i,p_{ij},x_j,R$ | Capacity of atom $i$, packet probability at the atom, assigned packet mass and total unused capacity. Different occurrences share one capacity when the population counts distinct endpoints. |
+| $u,P,U$ in (2a) | Index of the first possible left endpoint modulo 64, complete pairs and unmatched endpoints among the two progressions. |
 | $T^k y,G_i,e_i,B_i$ | Ancestor under the accelerated map on odd integers, successive valuations, cumulative expenditure and offset satisfying $2^{e_i}T^i y=3^i y+B_i$. Include the loop at one in the backward coding experiment. |
 | $F_k,p_F,D_k(Q),R_k(Q)$ | The pair $([B_k]_{3^k},e_k)$, the sibling residue law conditional on this pair, mean total variation and mean fraction left by complete transversals. Average after conditioning with the original binary frequencies. |
 | $v,g_i,P_i,j_i$ | Further Vs after reaching 5, gap counts including both ends, legal step $3^{k-i+1}$ and quotient within a pair of gaps in (17). Parts C and D use $q=3^r$. |
 | $C_{k,m},\Delta_{k,r}^{(m)},A_j(m)$ | Add the observation $[B_k]_m$ to the retained data, measure the entropy deficit in the next $r$ trits, and bound the deficit at the coprime clock using $j$ early costs. All entropies use natural logs. |
+| $\theta,r,\beta$ in (64a) | Selected fraction, selected mass lost in original units and largest possible TV on $Q$ ticks. The local $r$ here denotes mass. |
 | $S(y),P_N,H_N,\Omega_N(d)$ | Inclusive odd-prime spin sum, prime count through $\sqrt N$, largest absolute normalized spin on the doubling interval and a bound for normalized spin variation at distance $d$. |
 | $m,L$ | Part F uses binary precision and spare V count. In (63) the letters refer to the factor of $Q$ coprime to six and the interval length in odd slots. Equation (64) resumes the notation of Part F. |
 
@@ -196,9 +198,11 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 |---|---|
 | $s,x_{nq},H_n$ | $s=0$ includes the prime square and $s=1$ excludes it. The angle is $[n]_q/q$. $H_n$ is the largest unnormalized sector count error on any consecutive band of the full odd row. |
 | $V(f),J(w),S_f,D_f$ | Half circular variation, half line variation with zero extension, signed count relative to continuous length, and the part due to uniform prime grids. Use real projections for complex tests. |
+| $g,m,\Delta_m$ in (4a) | Spacing of the generated coset, its size and its normalized cyclic discrepancy including empty cells. |
 | $P_q,F,m_f$ | Integer primitive after subtracting the clock mean, continuous primitive after subtracting the integral, and mean of the continuous primitive. |
 | $\mathcal O,\mathcal B,T,Z$ | In Parts C–D the interval is $[N,N+L)$. Old primes are active at $N$. The others enter strictly before the upper cut. $T$ sums the newly admitted primes. $Z$ counts divisibilities among all observed cells. |
 | $\mathcal P,C_*(s)$ | In Part H a phase distribution is shared along each column. Here $s$ denotes a proposed score. The minimum scale concerns expected sector constraints. |
+| $L,J,u,d$ in (62a) | Number of complete turns, uniform last-row score, required last-row score and common row scale. |
 
 ### Multiscale boundaries in [Chapter 17](../Chapters/CH17.md)
 

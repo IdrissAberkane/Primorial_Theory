@@ -290,12 +290,12 @@ prompt	kind	id	destination	action	cited_here	check
 26	assignment	CH17 DIA.L41	CH06.THM004	relocated	CH17.LEM004	Compare the common submass against the exact cube profile before charging the uncovered part to the boundary.
 27	pass	VI · Chapters 18–19		verify		Verify CCT integration and the cooperation of symmetries. Check intersections and conditional information before adding costs.
 27	discussion	ARC.S08.00	CH12.THM006 CH14.THM002 CH18.PROP008	partial		For a proposed family compute the minimum required row constant. Only unbounded growth contradicts a uniform estimate with unspecified constant.
-27	assignment	CH18 GEN.P04	CH16.LEM002	relocated	NONE	Remove frozen coordinates and determine the effective image of the projection before integrating the discrepancy.
-27	assignment	CH19 GEN.P30	CH08.THM001	relocated	NONE	Use the chronological transfer and terminal condition to count legal placements before combining symmetries.
-27	assignment	CH19 ISO.R34	CH07.LEM002	relocated	NONE	Each prime must see a unit step after the denominator is removed. Check this before multiplying independent periods.
-27	assignment	CH19 ISO.R43	CH21.COR008	scope	NONE	The cooperation bound applies to the reported observation. Uniformity over a moving family needs its own length estimates.
-27	assignment	CH19 PFM.L18	CH13.THM006	inspect	NONE	Verify the local VAVA tiling including the unmatched edge. Preserving all gaps under exchange does not alone give a complete tiling.
-27	assignment	CH19 DIA.L39	CH06.THM005	relocated	NONE	Balance is over free choices in an orientation face. Keep the actual weighted endpoint law separate.
+27	assignment	CH18 GEN.P04	CH16.LEM002	relocated	CH18.THM001	Remove frozen coordinates and determine the effective image of the projection before integrating the discrepancy.
+27	assignment	CH19 GEN.P30	CH08.THM001	relocated	CH19.LEM003	Use the chronological transfer and terminal condition to count legal placements before combining symmetries.
+27	assignment	CH19 ISO.R34	CH07.LEM002	relocated	CH19.LEM006	Each prime must see a unit step after the denominator is removed. Check this before multiplying independent periods.
+27	assignment	CH19 ISO.R43	CH21.COR008	scope	CH19.COR008	The cooperation bound applies to the reported observation. Uniformity over a moving family needs its own length estimates.
+27	assignment	CH19 PFM.L18	CH13.THM006	inspect	CH19.LEM001	Verify the local VAVA tiling including the unmatched edge. Preserving all gaps under exchange does not alone give a complete tiling.
+27	assignment	CH19 DIA.L39	CH06.THM005	relocated	CH19.LEM004	Balance is over free choices in an orientation face. Keep the actual weighted endpoint law separate.
 28	pass	VII · Chapters 20–21		verify		Check window lengths, support bounds and uniformity for short intervals and progressions. Index the analytic inputs.
 28	numbered	GEN.P07	CH21.LEM005 CH22.LEM001 CH01.PROP001	equivalent		Omit inactive primes and the empty term's zero error. Check ρ = 0 separately and require a fixed menu for the stated relative O(1/H) estimate.
 28	numbered	GEN.P10	CH20.LEM006 CH22.THM005	matched		Check the floor and the excluded multiple p² at u = 2. Keep the cutoff p fixed across each interval when comparing with a moving square-root cutoff.

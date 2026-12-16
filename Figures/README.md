@@ -439,6 +439,7 @@ Each [chapter figure](../Chapters/CH18.md) is a self-contained SVG. Run its gene
 | [18.13](Original/CH18-13.svg) | [Part G](../Tools/ch18_digits.py) | The clocks share their zero faces |
 | [18.14](Original/CH18-14.svg) | [Part G](../Tools/ch18_digits.py) | A higher digit can double the longest chord |
 | [18.15](Original/CH18-15.svg) | [Part H](../Tools/ch18_phase.py) | Five starts for one pair of visits |
+| [18.15a](Original/CH18-15a.svg) | [Common last row](../Tools/book6_figure.py) | Four complete turns guarantee four zeros. At 100 the column for five adds one more. |
 | [18.16](Original/CH18-16.svg) | [Part H](../Tools/ch18_phase.py) | The row that never enters the score |
 
 ## Chapter 19 · The grand cooperation of symmetries
@@ -448,6 +449,7 @@ Each [chapter figure](../Chapters/CH19.md) is a self-contained SVG. Run its gene
 | Plate | Generator | Mathematical content |
 |---|---|---|
 | [19.1](Original/CH19-01.svg) | [Part A](../Tools/ch19_cover.py) | Two triples share the middle votes |
+| [19.1a](Original/CH19-01a.svg) | [Cut pairs](../Tools/book6_figure.py) | Removing 307 leaves 305 unmatched and ternary counts of two, one and two. |
 | [19.2](Original/CH19-02.svg) | [Part A](../Tools/ch19_cover.py) | Keep drawing from the surviving labels |
 | [19.3](Original/CH19-03.svg) | [Part B](../Tools/ch19_siblings.py) | Three odd integers meet at 47 |
 | [19.4](Original/CH19-04.svg) | [Part B](../Tools/ch19_siblings.py) | Where to stop the expenditure count |

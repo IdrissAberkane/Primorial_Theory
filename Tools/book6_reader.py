@@ -1,6 +1,6 @@
-"""Make one standalone Book VI, Chapters 16–17 reading copy, using Pandoc only at build time.
+"""Make one standalone Book VI, Chapters 16–19 reading copy, using Pandoc only at build time.
 
-python3 -B Tools/book6_reader.py /tmp/Primorial_Theory_Book_VI_Chapters_16_17.html
+python3 -B Tools/book6_reader.py /tmp/Primorial_Theory_Book_VI.html
 """
 import argparse
 from html import escape
@@ -13,7 +13,9 @@ from physical_mirror_reader import convert_math
 from register_notation import html_text
 
 CH = {'CH16':'The geometry of arithmetic volumes',
-      'CH17':'The multiscale boundary tensor'}
+      'CH17':'The multiscale boundary tensor',
+      'CH18':'The integrated CCT and arithmetic volume rigidity',
+      'CH19':'The grand cooperation of symmetries'}
 
 
 def addresses():
@@ -41,11 +43,11 @@ def front():
     @media(max-width:620px){h1{font-size:clamp(1.9rem,10vw,2.5rem)}.device{display:block;margin:1.3rem auto 0}.device svg{max-width:195px}}
     </style></head>
 <body id="top"><a href="#CH16" class="skip">Skip to Chapter 16</a><div class="wrap">
-<header><div class="top"><a href="#contents">Primorial Theory</a><span>Book VI &nbsp; / &nbsp; Chapters 16–17</span></div>
+<header><div class="top"><a href="#contents">Primorial Theory</a><span>Book VI &nbsp; / &nbsp; Chapters 16–19</span></div>
 <div class="mast"><div><div class="label">Book VI &nbsp; · &nbsp; Reading copy &nbsp; · &nbsp; 16 December 2026</div>
-<h1>Arithmetic volumes and their boundaries</h1>
-<p>Choose one of the nine squares with equal probability. Now choose one of the seven different numbers with equal probability. How do the frequencies change modulo five? Which differences disappear when we group the same votes on a smaller clock?</p>
-<div class="jump"><a href="#CH16">16 · Arithmetic volumes ↓</a><a href="#CH17">17 · Boundary tensor ↓</a><a href="#CH16-eq-36a">Conditional error</a><a href="#fig-CH17-06a">Counting corners</a><a href="#fig-CH17-14a">Six balanced layers</a><a href="#CH17.THM008">Compounded energy</a></div>
+<h1>Quantitative Haarness of arithmetic volumes</h1>
+<p>Choose one of the nine squares with equal probability. Now choose one of the seven different numbers with equal probability. How do the frequencies change modulo five? Follow the same counting problem from a single clock to a window of primes, then ask which symmetries can share a vote.</p>
+<div class="jump"><a href="#CH16">16 · Arithmetic volumes ↓</a><a href="#CH17">17 · Boundary tensor ↓</a><a href="#CH18">18 · Integrated CCT ↓</a><a href="#CH19">19 · Cooperation ↓</a><a href="#fig-CH18-15a">The fifth zero</a><a href="#CH19-eq-64a">Rare labels</a></div>
 </div><div class="device">"""+addresses()+"""9 addresses &nbsp; · &nbsp; 7 integers &nbsp; · &nbsp; 5 residues</div></div></header>
 <div class="shelf"><nav id="contents" aria-label="Contents"><div class="eyebrow">Book VI &nbsp; / &nbsp; Contents</div>"""
 
@@ -68,6 +70,8 @@ def appendix(db, back, files, texts, refs, cites):
     aliases={}
     texts['CH16']=texts['CH16'].replace('<a id="volume-theorem"></a>','')
     texts['CH17']=texts['CH17'].replace('<a id="compounded-energy"></a>','')
+    texts['CH18']=texts['CH18'].replace('<a id="integrated-rigidity"></a>','')
+    texts['CH19']=texts['CH19'].replace('<a id="grand-cooperation"></a>','')
     # The opening also cites earlier results as examples.
     for ch,src in texts.items():
         key=ch
@@ -111,9 +115,9 @@ def appendix(db, back, files, texts, refs, cites):
 
 
 def render():
-    page=render_book('Book VI',CH,(64,35,71),front(),appendix)
+    page=render_book('Book VI',CH,(128,69,140),front(),appendix)
     require(not re.search(r'<object|<script| (?:href|src)="(?!#)',page),'External dependency')
-    require(page.count('class="eqmark"')==175,'Equation inventory')
+    require(page.count('class="eqmark"')==351,'Equation inventory')
     return page
 
 

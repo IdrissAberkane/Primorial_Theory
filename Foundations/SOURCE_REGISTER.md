@@ -22,6 +22,8 @@ The counts below preserve the provisional comparisons of session 045. [Session 0
 
 [Session 055](../Sessions/055.md) records [three Chapter 17 findings](Review/Book_VI_17.tsv). ISO.R12 is qualified by the complete directions of each signed prefix. DIA.L30 is checked by events. DIA.L41 is translated into a sharp weight-ratio comparison. The [audit](../PROOF_AUDIT.md#session-055--16-december-2026--book-vi-proof-pass-for-chapter-17) records both the earlier proofs and their use in this chapter.
 
+[Session 056](../Sessions/056.md) records [seven comparisons](Review/Book_VI_18_19.tsv) for Chapters 18 and 19. ARC.S08.00 has a sharp common-row example. GEN.P04, GEN.P30, ISO.R34, ISO.R43, PFM.L18 and DIA.L39 have in-chapter applications. The original locations remain listed. Direct assignment coverage is 576 of 622 and discussion coverage is 70 of 84.
+
 ## What the entries mean
 
 Each source argument has a location and a specific test. For a chapter pass, start with the rows for its prompt in the proof checks. Read the corresponding source range and the chapter proof together. Apply the test under the stated domain. Record the result in the proof audit, including any correction, its downstream uses and any work still required before the book can be signed off. A reference records where a source was used. The destination column identifies where to examine the argument, even when no citation exists there.
