@@ -728,3 +728,9 @@ The Chapter 26 score is denoted by $F_{26}(n)$ in Chapter 27 to distinguish it f
 The reader’s [symbol index](Edition/notation.tsv) identifies 42 groups of symbols by the population they describe. The [glossary](Edition/glossary.tsv) links 85 terms to their precise use in the chapters. Local definitions govern each calculation. In particular $H$ can denote the number of sites in a translated window or the total Hurwitz weight of the positive odds. In Chapter 24 (63) the late fraction uses the latter. It excludes permanent omissions from the numerator.
 
 For the twin wheel in Chapter 25 (4b), $N_j=\#\{u\bmod 210:S(u)=j\}$ at $H=30$. The index $j$ counts passing positions in a single window. The number of passing positions on the entire wheel is fifteen. The count of windows is 210. Thus $\sum_jN_j=210$ and $\sum_jjN_j=30\cdot15$.
+
+## Windows and marked visits
+
+In Chapter 25 (4b)–(4c), $U$ is uniform over the 210 starts and $U^\bullet$ is the window law obtained by first choosing a uniform passing site and then a uniform offset. With $G(z)=\mathbb E_U z^S$, the marked law has generating function $zG'(z)/G'(1)$. The exponent counts all passing positions in the window, including the marked one. Removing the mark from that count would instead give $G'(z)/G'(1)$.
+
+The [52 supplementary terms](Edition/definitions.tsv) extend the [glossary](Edition/glossary.tsv). The [symbol names](Edition/symbols.tsv) provide stable links to all 42 notation groups. A local symbol retains the meaning assigned in its own chapter.

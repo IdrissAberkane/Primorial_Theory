@@ -28,6 +28,19 @@ def verify():
     assert pairs == {77:18,119:18}
     assert counts == {1:36,2:108,3:66}
     assert empty == [72,108]
+    # Reverse the order of selection. A window is counted once for each passing site.
+    incidences = Counter((n-offset)%210 for n in survivors for offset in range(30))
+    conditioned = Counter(a for a in range(210) for t in range(30)
+                          if (a+t)%210 in survivors)
+    assert conditioned==incidences and sum(conditioned.values())*14==210*30
+    assert len(incidences)==210 and sum(incidences.values())==450
+    assert all(incidences[a]==len(positions(a,30,210)) for a in range(210))
+    marked = Counter()
+    for j in incidences.values():
+        marked[j] += j
+    assert marked=={1:36,2:216,3:198}
+    assert [25*marked[j] for j in (1,2,3)]==[450*n for n in (2,12,11)]
+    assert sum(marked[j]//j for j in marked)==210
     for h in range(1,212):
         direct = [len(positions(a,h,210)) for a in range(210)]
         assert sum(direct) == h*len(survivors)

@@ -1,10 +1,10 @@
 {
   "totals": {
-    "inline": 49387,
-    "display": 3673,
+    "inline": 49399,
+    "display": 3674,
     "figures": 604,
-    "excerpts": 1226,
-    "equations": 2568,
+    "excerpts": 1227,
+    "equations": 2569,
     "results": 969,
     "status": {
       "proved": 966,
@@ -3047,7 +3047,7 @@
       "book_name": "Arithmetic volumes, counterexamples and truth",
       "path": "Chapters/CH25.md",
       "first_line": 14,
-      "sha256": "c963fb06c257d7b669f9eee03d2b0f5aad91d8baf4b21269de499bbec58bcf21",
+      "sha256": "8d91a970391218f93d91ba9897a0dddd02b6671155355ba10e65fec83ccc0e0a",
       "results": [
         "CH25.LEM001",
         "CH25.PROP001",
@@ -3132,8 +3132,8 @@
         "CH25.THM025",
         "CH25.COR008"
       ],
-      "inline": 3236,
-      "display": 307,
+      "inline": 3248,
+      "display": 308,
       "tags": [
         "1",
         "2",
@@ -3141,6 +3141,7 @@
         "4",
         "4a",
         "4b",
+        "4c",
         "5",
         "6",
         "7",
@@ -3384,7 +3385,7 @@
         "235"
       ],
       "figures": 52,
-      "excerpts": 139
+      "excerpts": 140
     },
     {
       "id": "CH26",

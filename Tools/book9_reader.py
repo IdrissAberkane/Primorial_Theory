@@ -201,9 +201,9 @@ def appendix(db,back,files,texts,refs,cites):
 
 
 def render():
-    page=render_book('Book IX',CH,(202,149,399),front(),appendix)
+    page=render_book('Book IX',CH,(202,149,400),front(),appendix)
     require(not re.search(r'<object|<script| (?:href|src)="(?!#)',page),'External dependency')
-    require(page.count('class="eqmark"')==721,'Equation inventory')
+    require(page.count('class="eqmark"')==722,'Equation inventory')
     return page
 
 

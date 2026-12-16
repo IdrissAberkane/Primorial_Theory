@@ -24,8 +24,16 @@ theorem possibleDifferences :
     [6,12,18,24].filter (fun n : Nat => n % 7 == 2 || n % 7 == 5) = [12] := by
   decide +kernel
 
+theorem markedVisits :
+    (1 * 36 + 2 * 108 + 3 * 66 : Nat) = 450 ∧
+    25 * (1 * 36) = 2 * 450 ∧
+    25 * (2 * 108) = 12 * 450 ∧
+    25 * (3 * 66) = 11 * 450 := by
+  decide +kernel
+
 end Primorial.ThirtyPlaces
 
 #print axioms Primorial.ThirtyPlaces.fifteen
 #print axioms Primorial.ThirtyPlaces.firstMoment
 #print axioms Primorial.ThirtyPlaces.possibleDifferences
+#print axioms Primorial.ThirtyPlaces.markedVisits

@@ -1,0 +1,43 @@
+symbol	name
+$[n]_Q,\ \{t\}$	residue
+$\mathcal P_p,\ P=p\#,\ Q_S$	primorial
+$\Sigma_p(n),\ \Sigma_{p,\mathbf k}(n)$	spectra
+$G_Q,\ U_Q,\ \widehat{\mathbb Z}$	haar
+$e_q,\ T_q,\ \nabla_q$	crt
+$\widehat\mu_Q(h),\ D$	fourier
+$f,\ \mathcal A(S)$	sections
+$S(x),\ G(x),\ z$	binary
+$A(x),\ C(x),\ V(x)$	acv
+$X,\ u,\ Z$	coordinates
+$T(x),\ \kappa(x)$	odd-map
+$\sigma_m(u),\ \epsilon_m(u)$	orientation
+$C_\star(n),\ \mathscr D_\star(n)$	cct
+$w(u)=(Mu-d)/D$	affine
+$k,\ v,\ c,\ e$	word-cost
+$\mathfrak G(w),\ \beta$	graph
+$h,\ R_w$	height
+$\mathcal R,\ \mathcal M_v$	populations
+$\mathcal S_Q,\ \mathcal H_Q,\ \mathcal N_Q$	projections
+$\theta,\ T,\ \mathcal Z$	baker
+$s_c,\ \rho_s$	critical-exponent
+$\mathcal I(u)$	action
+$\mathcal B_g(\mu),\ gh$	balance
+$dF(e),\ \partial j$	flux
+$M_c(x),\ C_i,\ L_i$	overlap
+$\mathcal V,\ \mu_{\mathcal V,Q}$	volume
+$E_Q,\ \operatorname{TV}$	discrepancy
+$A(a,d,L),\ R,\ j$	coset
+$E(B,I),\ H(n)$	angular-error
+$P,\ w,\ \mathcal C(P)$	packet
+$I(a,L),\ I_p$	legendre
+$T_q^{\rm bad},\ \nu_q,\ \rho_p$	taboos
+$B_q,\ M,\ V$	windows
+$H_2,\ D_2,\ \log_2$	entropy
+$M_x,\ M_k$	mersenne
+$H,\ W_k,\ U_k,\ D_k$	hurwitz
+$R(n),\ F(n),\ \gamma$	robin
+$\theta(p),\ \mathcal G_p$	prime-sum
+$q_j,\ V_k,\ W_k$	filtration
+$Z(x),\ D(x)$	first-zero
+$v_q(n),\ B_p(n)$	exponents
+$C_k,\ t_k,\ L_k,\ R_k,\ \tau$	cylinder

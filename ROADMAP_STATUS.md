@@ -8,6 +8,10 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Structure and navigation
+
+[Session 064](Sessions/064.md) completes prompt 35 of 40. The [atlas](Tools/navigation_reader.py) and [independent checks](Tools/test_navigation.py) cover all nine books and their return links. Prompt 36 tests the fidelity of selected mathematical passages. Full assembly awaits the author's request.
+
 ## All nine books · Reconciliation
 
 [Session 063](Sessions/063.md) completes prompt 34 of 40. The [review](PROOF_AUDIT.md#session-063--16-december-2026--all-nine-books) reconciles 276 source findings, 622 assignments, 969 results and their evidence. The [offline companion](Tools/companion.py) provides the opening pages, references and indexes. Prompt 35 addresses structure and navigation using the [manifest](Ledger/edition-manifest.json). Full assembly awaits the author's request.

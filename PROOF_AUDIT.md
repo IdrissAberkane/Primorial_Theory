@@ -3262,3 +3262,25 @@ The [assignment index](Ledger/assignment-resolution.tsv) records 583 direct and 
 [Figure 8.18](Figures/Original/CH08-18.svg) had three increments labelled 24 bits. The heights $35,61,87,113$ and the thirteen vertical moves per block give $26$ bits. Only the labels change. The embedded illustrations at CH11.PROP006, CH13.PROP003 and CH19.THM001 now also list those results as users. The [file inventory](Ledger/edition-evidence.tsv) accounts for 603 numbered claim illustrations, one Graft supplement in Chapter 7, one orientation plate outside the chapters, 261 Lean units, 281 assigned computation files and four separate preparatory scripts. The [excerpt index](Ledger/edition-excerpts.tsv) traces 1,226 excerpts into 259 of the 261 units. Boundary and RankOne are assigned supporting units. All 261 compile and report 4,267 axiom checks. Lean coverage is partial throughout.
 
 The separate C11 census at $v=19$ gives 634,638,931 visits, with maximum $u=575448180110681$ and maximum horizontal length 52. This is a finite census. The [question index](Foundations/OPEN_QUESTIONS.md) gives the distinct hypotheses behind late arrivals, missing mass and the limiting A share. The revised CH24.CONJ002 ledger text makes $H$ the denominator in (63), preserving the original definition. The [classical input index](Foundations/CLASSICAL_INPUTS.md) identifies precisely where stronger estimates enter. No external literature search was used.
+
+## Session 064 · 16 December 2026 · Structure and navigation
+
+**Review by Codex.** [Session 064](Sessions/064.md) adds a worked route from Book VII to Book IX. CH25.LEM001 keeps its hypotheses and its four direct inputs. Its new (4c) is a finite calculation on the same wheel as (4b).
+
+### Two orders of sampling
+
+Let $U$ choose one of the 210 starts uniformly and $S$ count passing positions in the next thirty places including the start. In the notation of CH22.THM001 (3),
+$$
+ G(z)=\mathbb E_U z^S=\frac{36z+108z^2+66z^3}{210}.
+$$
+Choose a uniform independent offset from zero through 29. The resulting pair consists of a window and a marked site. Each passing site belongs to thirty windows, hence $450$ of the $6300$ pairs mark a pass. The conditional law within the passing event is uniform. In CH23.THM036 (170) with one fibre, the binary term is $\log_2 14$ bits and the conditional divergence is zero. This price concerns the pair. Projecting away the mark can change relative entropy.
+
+Fix a window containing $j$ passing sites. Exactly $j$ marks give this window, so the coefficient of $z^j$ in the new law is $j N_j/450$. Equivalently this law has polynomial $zG'(z)/G'(1)=(2z+12z^2+11z^3)/25$. In particular the chance of three passes changes from $11/35$ to $11/25$. Inverse weighting by $1/j$ and renormalization recovers the original law because $N_0=0$ at length thirty. At length 29 the two empty windows have no mark. The mark law alone cannot recover their mass. Equation (4a) supplies it. Every statement concerns the four divisibility tests.
+
+[The certificate](Certificates/wheel30.py) independently enumerates the starts and offsets and compares the multiplicities with the survivor-first construction. [The checked unit](Lean/Checked/ThirtyPlaces.lean) adds markedVisits for the total and the three cross-products. The kernel reports no axioms for this declaration. The conditional-law argument is in prose. There are now 4,268 axiom reports in 261 checked units. Formal coverage remains partial for all entries.
+
+### Reference direction and completeness
+
+The [independent checker](Tools/test_navigation.py) reads the saved HTML, obtains expected result and equation owners directly from the ordered chapters and checks both directions of all registered links. It compares all 3,384 uses with reverse users, including CH08.THM015 to Chapter 9 (49) and CH08.THM016 to (20), (38) and (54). CH06.PROP003 has no edge to CH06.THM003. References from the worked route are reading aids and do not induce proof edges.
+
+The 2,569 equation addresses include three initial displays in Chapters 3, 5 and 26 before any numbered result. The atlas assigns these to their chapter openings. The 604 figures have 1,038 result associations including the Chapter 7 supplement. A shared drawing is embedded once. The 1,227 excerpts have individual addresses and lead back to their results and units. Boundary and RankOne remain supporting units. The 966 proved entries and three open conjectures have unchanged status. This pass checks addressability, counts and source fidelity. It does not certify every mathematical rendering or supply a new proof of any open claim.

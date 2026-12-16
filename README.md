@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Session 064](Sessions/064.md) adds a standalone [navigation atlas](Tools/navigation_reader.py) with a worked route through Books VII–IX, introductions, result summaries, definitions, dependencies, equations, figures and formal checks. The [anchor register](Ledger/navigation.tsv) and [round trips](Ledger/navigation-links.tsv) are generated from the edition. The full chapter proofs remain in their editable files.
+
 [Session 063](Sessions/063.md) reconciles all nine books. The [reader’s companion](Tools/companion.py) brings the [front matter](Foundations/FRONT_MATTER.md), [glossary](Foundations/Edition/glossary.tsv), [notation](Foundations/Edition/notation.tsv), [classical inputs](Foundations/CLASSICAL_INPUTS.md) and [questions](Foundations/OPEN_QUESTIONS.md) together with the linked result and source indexes. The [ordered manifest](Ledger/edition-manifest.json) describes the chapter bodies for the eventual single-file edition.
 
 [Complete Book IX, Chapters 25–27](Sessions/062.md) brings arithmetic counterexamples, Robin’s inequality and Primorial Logic together in an [offline HTML reading copy](Tools/book9_reader.py). In [the closing example](Chapters/CH27.md#stable-answers) the fifteen twin starts of Chapter 25 recover the same waiting probability and signed margin as the divisor calculation in Chapter 26. The [guide to the proofs](Foundations/Review/Book_IX_Inputs.md) identifies the conditions in each comparison.
