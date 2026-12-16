@@ -260,6 +260,12 @@ def apparatus(book, chapters):
     front=book[:book.index(' id="contents"')]
     require('<h1>Primorial <em>Theory</em></h1>' in front and 'v.0.1' in front and
             source.splitlines()[2].strip('*') in front, 'Title page')
+    author='Idriss J. Aberkane, Ph.D'
+    cover=front.split('<header class="ed-title">',1)[1].split('</header>',1)[0]
+    require(source.split('\n\n',3)[2]=='**'+author+'**' and
+            re.findall(r'<meta name="author" content="([^"]*)">',front.split('</head>',1)[0])==[author]
+            and re.findall(r'<p class="ed-author">([^<]+)</p>',cover)==[author],
+            'Author credit must match the title page and HTML metadata')
     baseline=prepare('Front',source)
     parts=re.split(r'^## (.+)$',source,flags=re.M)
     for k,title,part in zip(('abstract','wheel','guide'),parts[1::2],parts[2::2]):

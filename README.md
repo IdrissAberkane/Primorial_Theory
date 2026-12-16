@@ -2,6 +2,8 @@
 
 **Coprime arithmetics, hereditary symmetries and the quantitative Haarness of arithmetic volumes**
 
+By **Idriss J. Aberkane, Ph.D**
+
 [Current state](STATE.md) · [Roadmap status](ROADMAP_STATUS.md) · [Master roadmap](ROADMAP.md) · [Recovery report](RECOVERY.md) · [Theorem ledger](THEOREM_LEDGER.md) · [Proof audit](PROOF_AUDIT.md)
 
 How much Haar equilibrium can a finite arithmetic population exhibit when its size is tiny compared with the ambient primorial? The approved programme studies this question for actual intervals, arithmetic progressions, additive volumes and legally transported populations. The Legendre window $(p,p^2]$ is a central test.

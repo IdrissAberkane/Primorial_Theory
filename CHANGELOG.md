@@ -2,6 +2,8 @@
 
 ## v.0.1 · In preparation
 
+**16 December 2026 · [Author credit](Sessions/067.1.md).** Added Idriss J. Aberkane, Ph.D beneath the subtitle and in the HTML author metadata. The companion and repository overview carry the same credit.
+
 **16 December 2026 · [Complete HTML candidate](Sessions/067.md).** The nine books now share one contents page and one searchable index. The foreword leads directly into the manuscript. Each numbered result links to its sources and related arguments. Equations retain their chapter numbers, including in cross-chapter citations. The full Lean files follow the reference sections. The reader preserves the existing statements, proof scopes and open questions.
 
 **16 December 2026 · [Peano rigidity and the two parking problems](Sessions/066.1.md).** The foreword now explains how Euclid’s aim of finding a prime outside any finite list leads to the tensor. An interactive table follows six marks around thirty spectra. CH02.THM001 identifies rotations as the relabellings preserving the directed successor. Chapter 23 L identifies the complementary count and links its two tariffs. CH23.LEM014 reads (124a) as a reversible storage problem and explains the conditional description length of a tensor reading. All previous identifiers and proof statuses remain in force.

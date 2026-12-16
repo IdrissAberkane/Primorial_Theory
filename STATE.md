@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**Session 067.1 · 16 December 2026 · [Author credit](Sessions/067.1.md)**
+
+The corrected HTML candidate credits Idriss J. Aberkane, Ph.D on its title page and in the document metadata. Use the [updated digest](Sessions/067.1.md) for prompt 39, session 068. The [reader tests](GRAND_ROADMAP.md#09--prompts-3540--one-offline-html) are next.
+
 **Session 067 · 16 December 2026 · [The single-file manuscript](Sessions/067.md) · Prompt 38 of 40 complete**
 
 The author authorized assembly. [The edition builder](Tools/edition_reader.py) produced the v.0.1 candidate outside the tree. The foreword, first problem, contents, Books I–IX, all 27 chapters and the reference sections travel together in one offline HTML file. Two builds matched. The [checks](Sessions/067.md#verification) cover 969 entries, 53,109 chapter formulas, 604 chapter drawings, two opening figures, 1,229 excerpts and 261 Lean contexts. No mathematical claim or status changed.

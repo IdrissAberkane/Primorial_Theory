@@ -237,10 +237,11 @@ class Chapter(Render):
                    anchor(following,(chapter_name(following) if following.startswith('CH') else 'Open questions')+' →')+'</nav>')
         out.append(f'</section><!-- end {c} -->')
         return self.links.searchable('\n'.join(out))
-def title_page():
+
+
+def title_page(subtitle,author):
     # One row of the wheel modulo 30. A tall tick marks a reduced residue.
     marks=''.join('<i'+(' class="ed-unit"' if n%2 and n%3 and n%5 else '')+'></i>' for n in range(30))
-    subtitle=(ROOT/'Foundations/FRONT_MATTER.md').read_text().splitlines()[2].strip('*')
     return f'''<a href="#contents" class="ed-skip">Skip to contents</a>
 <nav class="ed-bar" aria-label="Book navigation"><div>
 <a class="ed-home" href="#top" aria-label="Title page">P<span>T</span></a>
@@ -255,13 +256,13 @@ def title_page():
 <div class="ed-eyebrow">Books I–IX &nbsp; · &nbsp; v.0.1</div>
 <h1>Primorial <em>Theory</em></h1>
 <p>{escape(subtitle)}</p>
+<p class="ed-author">{escape(author)}</p>
 <div class="ed-ticks" role="img" aria-label="A period of thirty, starting at zero. The eight taller marks are the integers coprime to thirty.">{marks}</div>
 <nav aria-label="Begin reading"><a href="#foreword">Foreword</a><a href="#wheel">First problem</a><a href="#contents">The nine books</a></nav>
 </header>'''
 
 
-def preliminary(r):
-    text=(ROOT/'Foundations/FRONT_MATTER.md').read_text()
+def preliminary(r,text):
     sections=re.split(r'^## (.+)$',text,flags=re.M)
     require(len(sections)==7,'Front sections')
     render=Render(r,'Front',chapter_math('Front',text),r.db,r.nav,r.nav,r.units)
@@ -314,17 +315,22 @@ def pages():
     links=Routes(r)
     back=Back(r)
     fw,returns=connect(routes())
+    front=(ROOT/'Foundations/FRONT_MATTER.md').read_text()
+    _,subtitle,byline,opening=front.split('\n\n',3)
+    author=byline.strip('*')
+    require(author and opening.startswith('## Abstract\n'),'Missing author or abstract')
     css='\n'.join((TOOLS/f).read_text() for f in ('foreword.css','math_reader.css','proof_reader.css',
                                                    'edition_back.css','edition_reader.css'))
     yield f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
+<meta name="author" content="{escape(author)}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
 <title>Primorial Theory</title><style>{css}</style></head>
 <body id="top">'''
-    yield title_page()
+    yield title_page(subtitle.strip('*'),author)
     yield fw
-    yield from preliminary(r)
+    yield from preliminary(r,front)
     yield back.contents()
     current=None
     chapters=list(r.chapters)

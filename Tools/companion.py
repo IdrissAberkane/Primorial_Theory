@@ -158,13 +158,16 @@ def build():
                 result.append(prose(part) if part.startswith('$$') else f'<p{cls}>{prose(part)}</p>')
         return ''.join(result)
 
-    title,subtitle,body=docs[0].split('\n\n',2)
+    title,subtitle,byline,body=docs[0].split('\n\n',3)
+    author=escape(byline.strip('*'))
+    require(author and body.startswith('## Abstract\n'),'Missing author or abstract')
     css=(ROOT/'Tools/companion.css').read_text()
     out=['''<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="author" content="'''+author+'''">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Primorial Theory · Reader’s companion</title><style>'''+css+'''</style></head>
 <body id="start"><header><div class="k"><span>Reader’s companion</span><span>Books I–IX &nbsp; / &nbsp; 16 December 2026</span></div>
-<div class="hero"><div><div class="step">A guide to the manuscript</div><h1>'''+escape(title[2:])+'</h1><p>'+escape(subtitle.strip('*'))+'</p></div>'+
+<div class="hero"><div><div class="step">A guide to the manuscript</div><h1>'''+escape(title[2:])+'</h1><p>'+escape(subtitle.strip('*'))+'</p><p><strong>'+author+'</strong></p></div>'+
          '<a href="#wheel" aria-label="Read the example of the fifteen passing positions">'+ring()+'</a></div></header>']
     menu=[('opening','Overview'),('books','Books'),('notation','Notation'),('glossary','Glossary'),
           ('questions','Questions'),('classical','Classical inputs'),('results','Results'),('sources','Sources')]
