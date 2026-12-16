@@ -83,7 +83,7 @@ def check_views(out):
         report=(ROOT/'Lean'/(path.stem+'.md')).read_text(encoding='utf-8')
         require(sha(path.read_bytes()) in report,path.name+' verification record')
     units=[p.read_text(encoding='utf-8') for p in (ROOT/'Lean/Checked').glob('*.lean')]
-    for ch,minimum in (('CH01',13),('CH02',19),('CH03',19),('CH04',28),('CH05',17),('CH06',20),('CH07',28),('CH08',36),('CH09',49),('CH10',31),('CH11',37),('CH12',35),('CH13',33),('CH14',33),('CH15',36),('CH16',35),('CH17',36),('CH18',34),('CH19',35),('CH20',34),('CH21',36),('CH22',37),('CH23',102),('CH24',34)):
+    for ch,minimum in (('CH01',13),('CH02',19),('CH03',19),('CH04',28),('CH05',17),('CH06',20),('CH07',28),('CH08',36),('CH09',49),('CH10',31),('CH11',37),('CH12',35),('CH13',33),('CH14',33),('CH15',36),('CH16',35),('CH17',36),('CH18',34),('CH19',35),('CH20',34),('CH21',36),('CH22',37),('CH23',107),('CH24',34)):
         chapter=(ROOT/'Chapters'/(ch+'.md')).read_text(encoding='utf-8')
         snippets=re.findall(r'^```lean\n(.*?)\n```$',chapter,re.S|re.M)
         require(len(snippets)>=minimum and all(any(code in unit for unit in units) for code in snippets),
@@ -392,6 +392,13 @@ def main():
                        'Tools/ch23_observers.py','Tools/ch23_envelopes.py',
                        'Certificates/ch23_resolution.py','Certificates/ch23_regression.py',
                        'Tools/ch23_resolution.py',
+                       'Certificates/ch23_readings.py','Tools/ch23_readings.py',
+                       'Certificates/ch23_review_i.py',
+                       'Certificates/ch23_review_jk.py',
+                       'Certificates/ch23_review_lm.py',
+                       'Certificates/ch23_review_n.py',
+                       'Certificates/ch23_review_o.py',
+                       'Certificates/ch23_review_p.py',
                        'Certificates/ch23_prices.py','Certificates/ch23_ordered.py',
                        'Certificates/ch23_finite.py','Tools/ch23_prices.py',
                        'Tools/ch23_ordered.py','Tools/ch23_finite.py',

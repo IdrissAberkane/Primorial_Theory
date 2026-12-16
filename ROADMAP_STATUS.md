@@ -8,6 +8,10 @@
 
 **[Grand roadmap for the single-file edition](GRAND_ROADMAP.md)** · [Session 029](Sessions/029.md) records the coverage and proof audit. Prompts 01–14 write Chapters 25–27, 15–34 recover and review the arguments, and 35–40 prepare and test the single HTML file.
 
+## Book VIII · Complete Chapter 23
+
+[Session 060](Sessions/060.md) completes prompt 31. The [65 reviews](PROOF_AUDIT.md#session-060--16-december-2026--book-viii-proof-pass-for-chapter-23-ip) cover the de Finetti Angle, entropy and public readings, Maxwell's demon, Gödel codes, Mersenne transport, diagonal cuts and Chinese overshoot. The [chapter reader](Tools/book8_reader.py) includes the hypotheses of 327 earlier results, distinguishing the 304 used by the master theorem. Prompt 32 covers [Chapter 24](Chapters/CH24.md).
+
 ## Book VIII · Chapter 23 A–H
 
 [Session 059](Sessions/059.md) completes prompt 30. The [32 reviews](PROOF_AUDIT.md#session-059--16-december-2026--book-viii-proof-pass-for-chapter-23-ah), [source comparison](Foundations/Review/Book_VIII_23_A_H.tsv) and [guide to the master theorem](Foundations/Review/Book_VIII_Inputs.md) trace its hypotheses and test their limits. The [reader](Tools/book8_reader.py) includes the scopes of the earlier inputs.

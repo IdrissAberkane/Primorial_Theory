@@ -30,6 +30,8 @@ The counts below preserve the provisional comparisons of session 045. [Session 0
 
 [Session 059](../Sessions/059.md) verifies [GEN.P05](Review/Book_VIII_23_A_H.tsv) at CH23.LEM001 and CH23.LEM004. Each sign of the signed difference has mass equal to total variation, bounded by the stated allowance. The positive-slice result holds. The [hypothesis guide](Review/Book_VIII_Inputs.md) gives the choices needed to apply the master theorem. Direct coverage stays at 583 of 622 assignments.
 
+[Session 060](../Sessions/060.md) reviews the [65 results in Chapter 23 I–P](../PROOF_AUDIT.md#session-060--16-december-2026--book-viii-proof-pass-for-chapter-23-ip). Prompt 31 has no numbered, supplementary or reassigned passage in the queue. The complete reading copy links 77 distinct source locations.
+
 ## What the entries mean
 
 Each source argument has a location and a specific test. For a chapter pass, start with the rows for its prompt in the proof checks. Read the corresponding source range and the chapter proof together. Apply the test under the stated domain. Record the result in the proof audit, including any correction, its downstream uses and any work still required before the book can be signed off. A reference records where a source was used. The destination column identifies where to examine the argument, even when no citation exists there.

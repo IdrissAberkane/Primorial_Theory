@@ -711,7 +711,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH23.PROP009](Chapters/CH23.md) | The price of changing sides along a prime row | proved | CH05.THM002, CH05.COR002 | partial |
 | [CH23.COR009](Chapters/CH23.md) | The switching threshold in a Legendre window | proved | CH23.PROP009, CH14.LEM001, CH18.THM001, CH20.LEM007, CH05.PROP003 | partial |
 | [CH23.PROP010](Chapters/CH23.md) | The price of drawing distinct primes | proved | CH05.THM002 | partial |
-| [CH23.LEM010](Chapters/CH23.md) | A fair history in a nearly absent volume | proved | CH05.PROP001, CH21.LEM001, CH21.LEM004, CH23.LEM009, CH23.THM009 | partial |
+| [CH23.LEM010](Chapters/CH23.md) | A fair history in a nearly absent volume | proved | CH05.PROP001, CH21.LEM001, CH21.LEM004, CH23.LEM009, CH23.THM009, CH23.THM010 | partial |
 | [CH23.THM011](Chapters/CH23.md) | Fixing the clocks once for every Legendre window | proved | CH23.LEM010, CH05.PROP001, CH01.LEM001 | partial |
 | [CH23.COR010](Chapters/CH23.md) | The exact transition from fair prediction to detection | proved | CH23.LEM009, CH23.LEM010, CH23.THM011 | partial |
 | [CH23.COR011](Chapters/CH23.md) | A conservation law for changes of prediction | proved | CH23.LEM009, CH23.THM010, CH23.LEM010 | partial |
@@ -738,12 +738,12 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH23.THM018](Chapters/CH23.md) | A factorial obstruction to concentration on low-order spectra | proved | CH23.PROP013, CH02.LEM004, CH13.COR002 | partial |
 | [CH23.THM019](Chapters/CH23.md) | What de Finetti charges once and what he charges repeatedly | proved | CH23.LEM013, CH01.THM001, CH10.LEM001, CH10.THM002, CH23.COR014 | partial |
 | [CH23.COR015](Chapters/CH23.md) | No parking for families of public answers in the short window | proved | CH23.THM016, CH23.THM017, CH23.PROP010, CH10.LEM001 | partial |
-| [CH23.THM020](Chapters/CH23.md) | A vertical price on the Pascal–Muhammad family of births | proved | CH01.PROP003, CH07.COR001, CH09.LEM001, CH09.THM015, CH23.LEM013, CH23.THM019 | partial |
+| [CH23.THM020](Chapters/CH23.md) | A vertical price on the Pascal–Muhammad family of births | proved | CH01.PROP003, CH07.COR001, CH09.LEM001, CH09.THM015, CH23.LEM013, CH23.THM019, CH01.LEM005 | partial |
 | [CH23.LEM014](Chapters/CH23.md) | The cost of a table and the length of a recipe | proved | CH01.PROP003, CH03.PROP001, CH23.LEM013 | partial |
-| [CH23.THM021](Chapters/CH23.md) | The same integer as output address and future input | proved | CH01.THM004, CH01.PROP003, CH03.LEM001, CH03.COR001, CH23.LEM014 | partial |
+| [CH23.THM021](Chapters/CH23.md) | The same integer as output address and future input | proved | CH01.THM004, CH01.PROP003, CH03.LEM001, CH23.LEM014 | partial |
 | [CH23.THM022](Chapters/CH23.md) | When the parking and diagonal restrictions reinforce one another | proved | CH23.LEM014, CH23.THM021, CH23.THM019, CH23.THM020 | partial |
 | [CH23.PROP014](Chapters/CH23.md) | What a larger code must inherit | proved | CH23.THM021, CH23.THM019, CH03.THM001, CH01.PROP003 | partial |
-| [CH23.THM023](Chapters/CH23.md) | The encoded family tested on its own prime spectrum | proved | CH05.PROP001, CH05.THM002, CH05.COR002, CH23.LEM014, CH10.LEM001, CH23.COR014 | partial |
+| [CH23.THM023](Chapters/CH23.md) | The encoded family tested on its own prime spectrum | proved | CH05.PROP001, CH05.THM002, CH23.LEM014, CH10.LEM001, CH23.COR014 | partial |
 | [CH23.COR016](Chapters/CH23.md) | When the loss of location compounds across scales | proved | CH23.THM023, CH23.THM019, CH23.PROP014 | partial |
 | [CH23.THM024](Chapters/CH23.md) | Exact transport of the exponent clocks | proved | CH01.LEM001, CH02.LEM001, CH03.LEM003, CH05.THM002, CH10.LEM001, CH23.THM023 | partial |
 | [CH23.THM025](Chapters/CH23.md) | Vertical transport and the overlap of prime powers | proved | CH23.THM024, CH01.THM004, CH03.COR001, CH23.PROP014 | partial |
@@ -765,16 +765,16 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH23.THM036](Chapters/CH23.md) | The exact cost of concentrating on surviving lifts | proved | CH10.LEM001, CH10.THM002, CH23.THM019, CH23.PROP014, CH23.THM026, CH23.THM031, CH23.THM032, CH23.THM035, CH23.COR018 | partial |
 | [CH23.COR019](Chapters/CH23.md) | Almost every cofactor mirror is active on every early row | proved | CH05.PROP001, CH05.PROP003, CH23.THM026, CH23.THM027, CH23.THM028, CH23.THM030, CH23.THM036 | partial |
 | [CH23.THM037](Chapters/CH23.md) | The first lift past a cut | proved | CH01.LEM001, CH05.PROP001, CH05.COR001, CH23.PROP014, CH23.THM026 | partial |
-| [CH23.THM038](Chapters/CH23.md) | The relative spectrum as a Peano integral | proved | CH05.LEM001, CH05.THM002, CH05.PROP003, CH14.COR002, CH18.LEM003, CH18.THM003, CH23.THM037 | partial |
+| [CH23.THM038](Chapters/CH23.md) | The relative spectrum as a Peano integral | proved | CH05.LEM001, CH05.PROP001, CH05.THM002, CH05.PROP003, CH14.COR002, CH18.LEM003, CH18.THM003, CH23.THM037 | partial |
 | [CH23.PROP018](Chapters/CH23.md) | Transporting the modulus and sorting the image | proved | CH23.THM024, CH23.PROP015, CH23.THM027, CH23.THM037 | partial |
 | [CH23.THM039](Chapters/CH23.md) | A last tick becomes a midpoint and a face toggle reverses the side | proved | CH23.THM024, CH23.THM027, CH23.PROP018 | partial |
-| [CH23.THM040](Chapters/CH23.md) | Which Mersenne spectrum has centre one half? | proved | CH05.PROP001, CH05.THM002, CH05.PROP003, CH23.THM024, CH23.THM029, CH23.THM038 | partial |
-| [CH23.THM041](Chapters/CH23.md) | The half-law one Peano integral later | proved | CH05.THM002, CH18.THM003, CH23.THM038, CH23.THM040 | partial |
-| [CH23.PROP019](Chapters/CH23.md) | The concentration required to defeat a centre or a sector | proved | CH05.LEM001, CH05.LEM002, CH05.THM002, CH23.THM021, CH23.THM023, CH23.COR018, CH23.THM036, CH23.THM041 | partial |
+| [CH23.THM040](Chapters/CH23.md) | Which Mersenne spectrum has centre one half? | proved | CH05.PROP001, CH05.THM002, CH05.PROP003, CH23.PROP018, CH23.THM024, CH23.THM029, CH23.THM038 | partial |
+| [CH23.THM041](Chapters/CH23.md) | The half-law one Peano integral later | proved | CH05.PROP001, CH05.THM002, CH18.THM003, CH23.THM038, CH23.THM040 | partial |
+| [CH23.PROP019](Chapters/CH23.md) | The concentration required to defeat a centre or a sector | proved | CH05.LEM001, CH05.LEM002, CH05.THM002, CH23.THM021, CH23.THM023, CH23.COR018, CH23.THM036, CH23.THM040, CH23.THM041 | partial |
 | [CH23.THM042](Chapters/CH23.md) | The assembled Mersenne angle fills the circle | proved | CH01.LEM001, CH01.LEM003, CH05.LEM002, CH23.THM024, CH23.PROP018, CH23.THM040 | partial |
-| [CH23.THM043](Chapters/CH23.md) | Covariance of two physical cuts and a recurrence criterion | proved | CH01.LEM003, CH01.PROP001, CH05.PROP003, CH23.PROP015, CH23.THM042 | partial |
-| [CH23.THM044](Chapters/CH23.md) | Vertical lifts and the exact resonance of two clocks | proved | CH01.LEM005, CH07.LEM002, CH23.THM025, CH23.THM034, CH23.THM043 | partial |
-| [CH23.THM045](Chapters/CH23.md) | How much negentropy can cross a change of order? | proved | CH01.THM003, CH23.THM019, CH23.THM036, CH23.PROP019, CH23.THM043, CH23.THM044 | partial |
+| [CH23.THM043](Chapters/CH23.md) | Covariance of two physical cuts and a recurrence criterion | proved | CH01.LEM003, CH01.PROP001, CH05.LEM002, CH05.PROP001, CH05.PROP003, CH23.PROP015, CH23.THM042 | partial |
+| [CH23.THM044](Chapters/CH23.md) | Vertical lifts and the exact resonance of two clocks | proved | CH01.LEM005, CH05.PROP001, CH07.LEM002, CH23.THM025, CH23.THM034, CH23.THM043 | partial |
+| [CH23.THM045](Chapters/CH23.md) | How much negentropy can cross a change of order? | proved | CH01.THM003, CH23.PROP018, CH23.THM019, CH23.THM036, CH23.PROP019, CH23.THM042, CH23.THM043, CH23.THM044 | partial |
 | [CH25.LEM001](Chapters/CH25.md) | The price of a whole window | proved | CH22.LEM001, CH22.THM001, CH23.THM019, CH23.THM036 | partial |
 | [CH25.PROP001](Chapters/CH25.md) | Three sizes of the same deficit | proved | CH25.LEM001, CH22.COR003 | partial |
 | [CH25.THM001](Chapters/CH25.md) | A second-moment bound at every length | proved | CH01.LEM003, CH22.LEM003, CH25.LEM001 | partial |

@@ -108,7 +108,12 @@ def tokenize(src, chapter):
             if num.isdecimal():
                 require(int(num)==1+sum(label.isdecimal() for label in eqs),chapter+' equation '+num)
             else:
-                require(eqs and num==eqs[-1]+'a',chapter+' secondary equation '+num)
+                # A proof can sharpen the first of a pair of displayed statements.
+                previous = eqs[-1] if eqs else ''
+                require(previous and (num==previous+'a' or
+                        (chapter=='CH23' and len(eqs)>1 and num==eqs[-2]+'a' and previous.isdecimal()) or
+                        (previous.endswith('a') and num==previous[:-1]+'b')),
+                        chapter+' secondary equation '+num)
             eqs.append(num)
             target=f'{chapter}-eq-{num}'
             out=out.replace('<div class="eq',f'<div id="{target}" class="eq',1)
@@ -141,7 +146,7 @@ def unit_id(path):
 
 
 def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book I",
-         aliases=None, references=REF, extra_sources=(), forward_eq=None):
+         aliases=None, references=REF, extra_sources=(), forward_eq=None, outside_equations=None):
     """Render a chapter using its own book's contents and internal destinations."""
     aliases = aliases or {}
     forward_eq = forward_eq or {}
@@ -151,7 +156,7 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
     def ref(m):
         val=m[0]
         if val[0]=='(':
-            target=ch+'-eq-'+val[1:-1]
+            target=(outside_equations(m) if outside_equations else None) or ch+'-eq-'+val[1:-1]
         elif val.startswith('Figure '):
             target=published[val.split()[1]]
         elif source_pattern.fullmatch(val) or val in extra_sources:
@@ -164,6 +169,7 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
         # Resolve Markdown links separately to keep IDs out of attributes and code.
         def render(part):
             a=references.sub(ref,escape(part,quote=False))
+            a=re.sub(r'\[([A-Z])\]\(#([a-z-]+)\)',lambda z:jump(z[2],z[1]),a)
             a=re.sub(r'\*\*(.*?)\*\*',r'<strong>\1</strong>',a)
             a=re.sub(r'\*([^*]+?)\*',r'<em>\1</em>',a)
             a=re.sub(chr(96)+r'(.+?)'+chr(96),r'<code>\1</code>',a)
@@ -222,7 +228,7 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
             require(original_titles[key]==record['title'] and record['status']=='proved' and record['lean_status']=='partial',key+' title or status')
             first=art_id(record['figures'][0])
             parts.append(f'<article id="{key}"><div class="byline">{jump(key,key)}{jump(first,"View figure")}</div><h3>{inline(title)}</h3>')
-        elif b.startswith(('## ','#### ')):
+        elif b.startswith(('## ','#### ','##### ')):
             parts.append(close(key))
             key=None
             title=b.split(' ',1)[1]
@@ -230,6 +236,9 @@ def body(ch, src, data, order, files, back, published, *, titles=CH, book="Book 
                 parts.append('<h4 class="bridge">'+inline(title)+'</h4>')
         elif b.startswith('<a id='):
             require(re.fullmatch('<a id="[a-z-]+"></a>',b),'Unexpected anchor')
+            if j<len(blocks) and blocks[j].strip().startswith('#### '):
+                parts.append(close(key))
+                key=None
             parts.append(b)
         elif b.startswith('!['):
             alt,path=re.fullmatch(r'!\[(.*?)\]\(\.\./(Figures/Original/CH\d\d-\d+[a-z]?\.svg|Tools/Graft/fork\.svg)\)',b).groups()

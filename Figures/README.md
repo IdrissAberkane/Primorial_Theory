@@ -569,6 +569,7 @@ Each [chapter figure](../Chapters/CH23.md) is a self-contained SVG. Run its gene
 | [23.16a](Original/CH23-16a.svg) | [Exact descendants](../Tools/ch23_resolution.py) | The future discrepancy from one omitted vote |
 | [23.16b](Original/CH23-16b.svg) | [Physical mass](../Tools/ch23_resolution.py) | One complete turn at resolution one above the baseline |
 | [23.17](Original/CH23-17.svg) | [Prices](../Tools/ch23_prices.py) | A four-state clock at two spacings |
+| [23.17a](Original/CH23-17a.svg) | [Two mixtures](../Tools/ch23_readings.py) | Equal pair laws and maximal separation of the three-draw laws |
 | [23.18](Original/CH23-18.svg) | [Prices](../Tools/ch23_prices.py) | Agreement of majorities on one hidden row |
 | [23.19](Original/CH23-19.svg) | [Ordered readings](../Tools/ch23_ordered.py) | Gains from switching sides along rows and columns |
 | [23.20](Original/CH23-20.svg) | [Distinct primes](../Tools/ch23_finite.py) | Four questions and eight primes at 529 |
@@ -587,6 +588,7 @@ Each [chapter figure](../Chapters/CH23.md) is a self-contained SVG. Run its gene
 | [23.33](Original/CH23-33.svg) | [Concentration](../Tools/ch23_parking.py) | Information cost of avoiding half a window |
 | [23.34](Original/CH23-34.svg) | [Concentration](../Tools/ch23_parking.py) | Thirty-six distinct births and their ternary phases |
 | [23.35](Original/CH23-35.svg) | [Diagonal](../Tools/ch23_diagonal.py) | Twenty-four empty sites force forty-eight low binary places |
+| [23.35a](Original/CH23-35a.svg) | [Moving window](../Tools/ch23_readings.py) | Cyclic coverage of six selected rows among thirty |
 | [23.36](Original/CH23-36.svg) | [Diagonal](../Tools/ch23_diagonal.py) | A marked word executed twice on its own integer |
 | [23.37](Original/CH23-37.svg) | [Diagonal](../Tools/ch23_diagonal.py) | Joint costs under the two assignment conventions |
 | [23.38](Original/CH23-38.svg) | [Diagonal](../Tools/ch23_diagonal.py) | The same six sites on all 73,218,622 primes of the marked integer |

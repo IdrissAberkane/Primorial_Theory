@@ -20855,7 +20855,7 @@
   {
     "id": "CH23.LEM009",
     "title": "The concealed integer is the mixing variable",
-    "hypotheses": "Coherent two-sided prices on finite states. One shared row, independent relabelling of addresses in each draw slot and positive-price histories. Infinite representation assumes consistency at every length.",
+    "hypotheses": "Coherent two-sided prices on finite states. One shared row, independent relabelling of addresses in each draw slot and positive-price histories. Infinite representation assumes consistency at every length. In (66a) fix one binary question and require agreement of the entire previous history law. The finite identification bound assumes at most r distinct prices in each law.",
     "status": "proved",
     "sources": [
       "ARC.S03.02",
@@ -20867,16 +20867,20 @@
       "CH23.LEM007"
     ],
     "figures": [
-      "Figures/Original/CH23-17.svg"
+      "Figures/Original/CH23-17.svg",
+      "Figures/Original/CH23-17a.svg"
     ],
     "lean": [
-      "Lean/Checked/DeFinettiPrices.lean"
+      "Lean/Checked/DeFinettiPrices.lean",
+      "Lean/Checked/TransportReadings.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_prices.py"
+      "Certificates/ch23_prices.py",
+      "Certificates/ch23_readings.py",
+      "Certificates/ch23_review_i.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.LEM009",
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.LEM009 · Session 060 · Price the cancelled conditional trade as an unconditional payoff. Compare independent permutations of the slots with a common permutation on two addresses. · The extremal variation after agreement through n−1 is 2 to the power 1−n. Two r-point laws are distinguished by histories through 2r−1.",
     "supersedes": null
   },
   {
@@ -20899,9 +20903,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_prices.py"
+      "Certificates/ch23_prices.py",
+      "Certificates/ch23_review_i.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.THM009",
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.THM009 · Session 060 · Integrate the majority derivative through the clipping threshold and bound the orthogonal remainder. Equation (68a) supplies uniform numerical constants.",
     "supersedes": null
   },
   {
@@ -20929,9 +20934,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_prices.py"
+      "Certificates/ch23_prices.py",
+      "Certificates/ch23_review_i.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.THM010",
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.THM010 · Session 060 · Iterate the conditional affinity for cells of positive minimum length. For unrestricted binary cuts, (70a) uses the probability of the first disagreement.",
     "supersedes": null
   },
   {
@@ -20956,9 +20962,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_ordered.py"
+      "Certificates/ch23_ordered.py",
+      "Certificates/ch23_review_i.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.PROP009",
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.PROP009 · Session 060 · The two terminal signs in (72a) compute the exact gain with at most the allotted blocks. The switch count includes the initial block.",
     "supersedes": null
   },
   {
@@ -20986,9 +20993,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_ordered.py"
+      "Certificates/ch23_ordered.py",
+      "Certificates/ch23_review_i.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.COR009",
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.COR009 · Session 060 · Check the zero extensions of the stakes and both possible end losses. Evaluate the prime averages explicitly in (74a).",
     "supersedes": null
   },
   {
@@ -21011,9 +21019,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_finite.py"
+      "Certificates/ch23_finite.py",
+      "Certificates/ch23_review_i.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.PROP010",
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.PROP010 · Session 060 · Check the negative variance obstruction and the balanced lower bound. The ratio (76a) locates every gaining count for any nonconstant row.",
     "supersedes": null
   },
   {
@@ -21033,7 +21042,8 @@
       "CH21.LEM001",
       "CH21.LEM004",
       "CH23.LEM009",
-      "CH23.THM009"
+      "CH23.THM009",
+      "CH23.THM010"
     ],
     "figures": [
       "Figures/Original/CH23-21.svg"
@@ -21043,9 +21053,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_prices.py"
+      "Certificates/ch23_prices.py",
+      "Certificates/ch23_review_i.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.LEM010",
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.LEM010 · Session 060 · Apply the frequency separation bound with the actual coefficients. Equation (78a) handles unequal prime prices through their sum of squares.",
     "supersedes": null
   },
   {
@@ -21071,9 +21082,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_prices.py"
+      "Certificates/ch23_prices.py",
+      "Certificates/ch23_review_i.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.THM011",
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.THM011 · Session 060 · Average the signed row overlap before estimating its magnitude. The linear and quadratic terms in (80a) each cost at most a constant times the reciprocal prime count at fixed frequency.",
     "supersedes": null
   },
   {
@@ -21099,9 +21111,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_prices.py"
+      "Certificates/ch23_prices.py",
+      "Certificates/ch23_review_i.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.COR010",
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.COR010 · Session 060 · Transfer the supremum of interval deficits using both finite likelihood convexity and the convex Gaussian likelihood in (82a).",
     "supersedes": null
   },
   {
@@ -21127,9 +21140,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_budget.py"
+      "Certificates/ch23_budget.py",
+      "Certificates/ch23_review_i.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.COR011",
+    "review": "PROOF_AUDIT.md · Session 025.2 · 13 December 2026 · CH23.COR011 · Session 060 · The crossing histories are disjoint. Optimizing a linear prediction gives the sharp uniform residual variance (83a).",
     "supersedes": null
   },
   {
@@ -21334,7 +21348,7 @@
     "certificates": [
       "Certificates/ch23_stirring.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.THM012",
+    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.THM012 · Session 060 · Truncation before the last question and the one-step interpolation bound give the sharp asymptotic upper constant 1/8 in (86a).",
     "supersedes": null
   },
   {
@@ -21361,9 +21375,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_stirring.py"
+      "Certificates/ch23_stirring.py",
+      "Certificates/ch23_review_jk.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.COR012",
+    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.COR012 · Session 060 · Count the rows in short and long branches separately in (88a). Maximize after conditioning to recover the exact adaptive loss.",
     "supersedes": null
   },
   {
@@ -21393,7 +21408,7 @@
     "certificates": [
       "Certificates/ch23_stirring.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.LEM011",
+    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.LEM011 · Session 060 · Average the square of the excluded-prime factor in the two-residue sieve. The discarded energy and retained kernel give relative error of order (log p)^(−1/7) in (90a).",
     "supersedes": null
   },
   {
@@ -21421,9 +21436,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_stirring.py"
+      "Certificates/ch23_stirring.py",
+      "Certificates/ch23_review_jk.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.PROP011",
+    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.PROP011 · Session 060 · Condition on the plus count in (92a). This preserves the divergence and row information, while lossless coding still requires the order.",
     "supersedes": null
   },
   {
@@ -21453,7 +21469,7 @@
     "certificates": [
       "Certificates/ch23_stirring.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.THM013",
+    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.THM013 · Session 060 · Apply the separated kernel on the short initial interval and charge discarded coefficients on the whole window. This gives the relative rate in (94a).",
     "supersedes": null
   },
   {
@@ -21483,9 +21499,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_stirring.py"
+      "Certificates/ch23_stirring.py",
+      "Certificates/ch23_review_jk.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.THM014",
+    "review": "PROOF_AUDIT.md · Session 025.4 · 13 December 2026 · CH23.THM014 · Session 060 · Bound the difference between the finite excess and tilted divergence by a squared moment parameter divided by four times the length in (96a).",
     "supersedes": null
   },
   {
@@ -21510,9 +21527,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_public.py"
+      "Certificates/ch23_public.py",
+      "Certificates/ch23_review_jk.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.LEM012",
+    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.LEM012 · Session 060 · Remove the zero frequency before duality for real row weights in (98a). The squared norm of the weights measures concentration.",
     "supersedes": null
   },
   {
@@ -21539,9 +21557,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_public.py"
+      "Certificates/ch23_public.py",
+      "Certificates/ch23_review_jk.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.PROP012",
+    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.PROP012 · Session 060 · Bound the deficit on both sides by the sum of the realized conditional scores in (100a), even for a prescribed list.",
     "supersedes": null
   },
   {
@@ -21571,7 +21590,7 @@
     "certificates": [
       "Certificates/ch23_public.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.THM015",
+    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.THM015 · Session 060 · Track the floors through the first skipped scale. Summing the logarithms of the stage sizes gives the lower-order loss of this schedule in (102a).",
     "supersedes": null
   },
   {
@@ -21600,7 +21619,7 @@
     "certificates": [
       "Certificates/ch23_public.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.COR013",
+    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.COR013 · Session 060 · Apply the support bound with the actual minimum clock in (104a). At leading length and vanishing loss that minimum diverges more slowly than every positive power of the length.",
     "supersedes": null
   },
   {
@@ -21627,9 +21646,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_public.py"
+      "Certificates/ch23_public.py",
+      "Certificates/ch23_review_jk.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.THM016",
+    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.THM016 · Session 060 · Count the partial tiles of a union of intervals in (106a). Increasing the exponent in advance covers polynomially many components in the logarithmic scale.",
     "supersedes": null
   },
   {
@@ -21658,9 +21678,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_public.py"
+      "Certificates/ch23_public.py",
+      "Certificates/ch23_review_jk.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.COR014",
+    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.COR014 · Session 060 · Decompose full gain into stopped gain and residual conditional deficits in (108a). At a leaf the fair price depends on its depth.",
     "supersedes": null
   },
   {
@@ -21689,9 +21710,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_public.py"
+      "Certificates/ch23_public.py",
+      "Certificates/ch23_review_jk.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.THM017",
+    "review": "PROOF_AUDIT.md · Session 025.5 · 14 December 2026 · CH23.THM017 · Session 060 · Use the nonnegative convex likelihood remainder in (110a) to bound the actual row mass of unusually large fibres by order T^(−A−1) at a fixed power threshold.",
     "supersedes": null
   },
   {
@@ -21717,9 +21739,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_parking.py"
+      "Certificates/ch23_parking.py",
+      "Certificates/ch23_review_lm.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.LEM013",
+    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.LEM013 · Session 060 · Average over a uniform selected start and a uniform class shift. The resampled law can only lose mass on selected points, so (112a) identifies its exact variation with the escape fraction.",
     "supersedes": null
   },
   {
@@ -21747,9 +21770,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_parking.py"
+      "Certificates/ch23_parking.py",
+      "Certificates/ch23_review_lm.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.PROP013",
+    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.PROP013 · Session 060 · The excess of the variance numerator above its balanced minimum is an integer sum of falling factorials in (114a).",
     "supersedes": null
   },
   {
@@ -21776,9 +21800,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_parking.py"
+      "Certificates/ch23_parking.py",
+      "Certificates/ch23_review_lm.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.THM018",
+    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.THM018 · Session 060 · The covering bound counts nonnegative squared coefficients. Subtract lower orders on the interval itself to get exact energies and keep both residual norms in (116a).",
     "supersedes": null
   },
   {
@@ -21807,9 +21832,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_parking.py"
+      "Certificates/ch23_parking.py",
+      "Certificates/ch23_review_lm.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.THM019",
+    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.THM019 · Session 060 · Compute lift prices on occupied classes. Jensen gives (118a), with equality precisely for equal occupied counts.",
     "supersedes": null
   },
   {
@@ -21837,15 +21863,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_parking.py"
+      "Certificates/ch23_parking.py",
+      "Certificates/ch23_review_lm.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.COR015",
+    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.COR015 · Session 060 · Retain both parts of the family split in the information bound. Relative to whole-tile positive variation, each cut tile adds at most its original mass times the unselected share.",
     "supersedes": null
   },
   {
     "id": "CH23.THM020",
     "title": "A vertical price on the Pascal–Muhammad family of births",
-    "hypotheses": "Finite prefix selection in one Muhammad row, every legal last letter in a full block of waits.",
+    "hypotheses": "Nonempty finite prefix selection in one reduced Muhammad row with at least one V. All legal last letters in a full block of waits, integer r ≥ 0. Conditional log gains require nonempty retention.",
     "status": "proved",
     "sources": [
       "ARC.S05.04",
@@ -21861,7 +21888,8 @@
       "CH09.LEM001",
       "CH09.THM015",
       "CH23.LEM013",
-      "CH23.THM019"
+      "CH23.THM019",
+      "CH01.LEM005"
     ],
     "figures": [
       "Figures/Original/CH23-34.svg"
@@ -21871,15 +21899,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_parking.py"
+      "Certificates/ch23_parking.py",
+      "Certificates/ch23_review_lm.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.THM020",
+    "review": "PROOF_AUDIT.md · Session 025.6 · 14 December 2026 · CH23.THM020 · Session 060 · CH01.LEM005 at multiplier four fills the complete ternary launch clock. The common V count recovers the prefix even when the prefix ends in V.",
     "supersedes": null
   },
   {
     "id": "CH23.LEM014",
     "title": "The cost of a table and the length of a recipe",
-    "hypotheses": "Complete wheel in its given order, one vote per table, V for selected sites and C for empty sites.",
+    "hypotheses": "Complete wheel in its given order, one vote per table, V for selected sites and C for empty sites. The moving window counts distinct size-m subsets, with the original origin recorded and one vote per family.",
     "status": "proved",
     "sources": [
       "ARC.S05.03",
@@ -21893,16 +21922,20 @@
       "CH23.LEM013"
     ],
     "figures": [
-      "Figures/Original/CH23-35.svg"
+      "Figures/Original/CH23-35.svg",
+      "Figures/Original/CH23-35a.svg"
     ],
     "lean": [
-      "Lean/Checked/DiagonalRead.lean"
+      "Lean/Checked/DiagonalRead.lean",
+      "Lean/Checked/TransportReadings.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_diagonal.py"
+      "Certificates/ch23_diagonal.py",
+      "Certificates/ch23_readings.py",
+      "Certificates/ch23_review_lm.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.LEM014",
+    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.LEM014 · Session 060 · Decode the unchanged origin and the marker before reading the empty suffix. Count descriptions for one fixed decoder with the same external information for every table. · Equation (124a) counts marked gaps and divides by the exact multiplicity m. The cyclic event can have positive information cost even when the union bound equals one.",
     "supersedes": null
   },
   {
@@ -21921,7 +21954,6 @@
       "CH01.THM004",
       "CH01.PROP003",
       "CH03.LEM001",
-      "CH03.COR001",
       "CH23.LEM014"
     ],
     "figures": [
@@ -21932,15 +21964,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_diagonal.py"
+      "Certificates/ch23_diagonal.py",
+      "Certificates/ch23_review_lm.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.THM021",
+    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.THM021 · Session 060 · Test integrality on the full integer domain using coprime multipliers and denominators. The marked predecessor gives the exact repeat test, including fixed points and division-free words.",
     "supersedes": null
   },
   {
     "id": "CH23.THM022",
     "title": "When the parking and diagonal restrictions reinforce one another",
-    "hypotheses": "Complete lifts at fixed table length, conditional on a recognized binary address.",
+    "hypotheses": "Complete lifts at fixed table length M ≥ 1 and integer repeat count r ≥ 1, conditional on a recognized binary address. In (128a) give each site the same independent selection probability and keep lifts uniform within each address.",
     "status": "proved",
     "sources": [
       "ARC.S05.01",
@@ -21962,9 +21995,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_diagonal.py"
+      "Certificates/ch23_diagonal.py",
+      "Certificates/ch23_review_lm.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.THM022",
+    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.THM022 · Session 060 · One admissible ternary class per binary address proves conditional independence at fixed size under uniform lifts. Reweighting the sites gives the exact interaction in (128a).",
     "supersedes": null
   },
   {
@@ -21992,9 +22026,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_diagonal.py"
+      "Certificates/ch23_diagonal.py",
+      "Certificates/ch23_review_lm.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.PROP014",
+    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.PROP014 · Session 060 · Compare prescriptions at each common prime power. Only increases of the least common multiple are charged over complete turns.",
     "supersedes": null
   },
   {
@@ -22012,7 +22047,6 @@
     "uses": [
       "CH05.PROP001",
       "CH05.THM002",
-      "CH05.COR002",
       "CH23.LEM014",
       "CH10.LEM001",
       "CH23.COR014"
@@ -22025,9 +22059,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_diagonal.py"
+      "Certificates/ch23_diagonal.py",
+      "Certificates/ch23_review_lm.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.THM023",
+    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.THM023 · Session 060 · Apply CH05.THM002 to consecutive bands with the full prime count, including two and a possible prime at the square-root endpoint. Divide by the measured group sizes.",
     "supersedes": null
   },
   {
@@ -22053,15 +22088,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_diagonal.py"
+      "Certificates/ch23_diagonal.py",
+      "Certificates/ch23_review_lm.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.COR016",
+    "review": "PROOF_AUDIT.md · Session 025.7 · 14 December 2026 · CH23.COR016 · Session 060 · Contract the common transfer using the maximum pairwise row distance. For a perturbed protocol, (134a) discounts each discrepancy only by subsequent factors.",
     "supersedes": null
   },
   {
     "id": "CH23.THM024",
     "title": "Exact transport of the exponent clocks",
-    "hypotheses": "Exponents read on the same finite family of indices, with matching weights and observations.",
+    "hypotheses": "Nonnegative integral exponents on the same finite family of indices with matching observations and weights of finite positive total.",
     "status": "proved",
     "sources": [
       "ARC.S03.02",
@@ -22086,15 +22122,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_mersenne.py"
+      "Certificates/ch23_mersenne.py",
+      "Certificates/ch23_review_n.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM024",
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM024 · Session 060 · Invert the transported labels on every matching face. Equation (136a) separates the exact entropy and total variation costs of using the full ring.",
     "supersedes": null
   },
   {
     "id": "CH23.THM025",
     "title": "Vertical transport and the overlap of prime powers",
-    "hypotheses": "One Mersenne axis or the full product at fixed prime cutoff. Mixed bases require the stated local valuations and affine legality.",
+    "hypotheses": "One Mersenne axis or the full product at fixed prime cutoff. Mixed integer bases at least two require the stated local valuations and affine legality over a full set of lift indices for permutations. For (138a) require one common exponent realizing the initial readings, finitely many indices of at least two and nonnegative digit requests.",
     "status": "proved",
     "sources": [
       "ARC.S05.01",
@@ -22114,19 +22151,22 @@
       "Figures/Original/CH23-39.svg"
     ],
     "lean": [
-      "Lean/Checked/MersenneTransport.lean"
+      "Lean/Checked/MersenneTransport.lean",
+      "Lean/Checked/TransportReadings.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_mersenne.py"
+      "Certificates/ch23_mersenne.py",
+      "Certificates/ch23_readings.py",
+      "Certificates/ch23_review_n.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM025",
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM025 · Session 060 · Lift differences prime by prime. On the full product the first lift loses the overlap with the original exponent period. · The period ratio at unequal depths compares the exponent orbit with the compatible output residues. With indices two, four and six all 315 compatible lifts at the first step occur.",
     "supersedes": null
   },
   {
     "id": "CH23.PROP015",
     "title": "What every strong divisibility sequence transports",
-    "hypotheses": "Normalized positive strong divisibility sequence with initial zero. Projective period for Fibonacci with odd modulus or a multiple of four.",
+    "hypotheses": "Normalized positive strong divisibility sequence with initial zero. Projective periods for the Fibonacci matrix at powers of F_m, m at least three, with a separate dyadic formula when F_m is twice an odd integer.",
     "status": "proved",
     "sources": [
       "ARC.S05.01",
@@ -22148,15 +22188,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_mersenne.py"
+      "Certificates/ch23_mersenne.py",
+      "Certificates/ch23_review_n.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.PROP015",
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.PROP015 · Session 060 · Separate equality up to units from the projective matrix period. Restart the dyadic computation at double the index in (140a).",
     "supersedes": null
   },
   {
     "id": "CH23.THM026",
     "title": "Chinese overshoot for a factor and its cofactor",
-    "hypotheses": "Odd prime exponent, progression including both endpoints and a divisor of the master product.",
+    "hypotheses": "Odd prime exponent, progression including both endpoints and a divisor of the master product. Growth beyond every fixed power uses the prime number theorem.",
     "status": "proved",
     "sources": [
       "ARC.S07.02",
@@ -22177,9 +22218,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_mersenne.py"
+      "Certificates/ch23_mersenne.py",
+      "Certificates/ch23_review_n.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM026",
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM026 · Session 060 · Remove the common divisor of the face and step. Count all permissible cofactor indices in (141a) and include equality at both bounds.",
     "supersedes": null
   },
   {
@@ -22204,9 +22246,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_mersenne.py"
+      "Certificates/ch23_mersenne.py",
+      "Certificates/ch23_review_n.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.COR017",
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.COR017 · Session 060 · Exhaust the five trials at exponents 11 and 13. At 53 the separate clocks both pass, but their allowed indices in the window are disjoint.",
     "supersedes": null
   },
   {
@@ -22235,15 +22278,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_mersenne.py"
+      "Certificates/ch23_mersenne.py",
+      "Certificates/ch23_review_n.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM027",
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM027 · Session 060 · Count choices on nonfixed axes and use the two divisibility identities only in the forward direction.",
     "supersedes": null
   },
   {
     "id": "CH23.THM028",
     "title": "The resolution at which the two windows diverge",
-    "hypotheses": "Uniform trials before sieving, prime exponent tending to infinity and a fixed number of distinct axes for the averages.",
+    "hypotheses": "Uniform trials before sieving, prime exponent tending to infinity and a fixed number of distinct axes for the averages. The average limits use the prime number theorem.",
     "status": "proved",
     "sources": [
       "GEN.P01",
@@ -22267,9 +22311,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_mersenne.py"
+      "Certificates/ch23_mersenne.py",
+      "Certificates/ch23_review_n.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM028",
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM028 · Session 060 · Compare uniformity on the accessible coset and on the ring. Equation (147a) resolves the transition by the exact number of turns.",
     "supersedes": null
   },
   {
@@ -22300,15 +22345,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_mersenne.py"
+      "Certificates/ch23_mersenne.py",
+      "Certificates/ch23_review_n.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM029",
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM029 · Session 060 · Normalize the Fourier count by the lower group size and take a root mean square in (149a). The conditional mean improves to order at most log to the power three halves divided by the square root of that size.",
     "supersedes": null
   },
   {
     "id": "CH23.PROP016",
     "title": "What de Finetti can price at the scale of one visit",
-    "hypotheses": "Combined modulus larger than the target to the power three halves. Uniform comparison over the specified group.",
+    "hypotheses": "Combined modulus larger than the target to the power three halves. Uniform comparison over the specified group. The vanishing mean uses the growth comparison in CH23.THM026.",
     "status": "proved",
     "sources": [
       "ARC.S03.02",
@@ -22331,15 +22377,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_mersenne.py"
+      "Certificates/ch23_mersenne.py",
+      "Certificates/ch23_review_n.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.PROP016",
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.PROP016 · Session 060 · Count products under independent interval choices and price targets under uniform group measure. Equation (152a) gives exact variation and variance.",
     "supersedes": null
   },
   {
     "id": "CH23.THM030",
     "title": "A genuine factor pair can share very few transported axes",
-    "hypotheses": "Both ticks in the nonzero exponent image on a prime index, with actual factors required for the simultaneous bound.",
+    "hypotheses": "Both ticks in the nonzero exponent image on a prime index, with actual factors required for the simultaneous bound. The cardinality asymptotic uses the prime number theorem.",
     "status": "proved",
     "sources": [
       "ARC.S03.02",
@@ -22365,9 +22412,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_mersenne.py"
+      "Certificates/ch23_mersenne.py",
+      "Certificates/ch23_review_n.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM030",
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM030 · Session 060 · Check cyclic carries including the wrap to bit zero. A shared modulus must be smaller than the smaller factor, excluding every axis above half the exponent.",
     "supersedes": null
   },
   {
@@ -22401,9 +22449,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_synergies.py"
+      "Certificates/ch23_synergies.py",
+      "Certificates/ch23_review_o.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM031",
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM031 · Session 060 · Telescope affinity at common nodes and absolute mass differences over the whole tree. Formula (156a) gives the TV increment as the smaller child excess of the two signs.",
     "supersedes": null
   },
   {
@@ -22433,15 +22482,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_synergies.py"
+      "Certificates/ch23_synergies.py",
+      "Certificates/ch23_review_o.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM032",
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM032 · Session 060 · Integrate the directed cuts of the level sets and test a uniform maximizing set. For the last two cyclic constants only the integers bracketing the continuous optimizer are needed.",
     "supersedes": null
   },
   {
     "id": "CH23.THM033",
     "title": "From physical boundary to mixing on a lattice or a diagonal",
-    "hypotheses": "Nonzero finite nonnegative lattice weights and an affine reading. The simplex formula counts all addresses on the exact diagonal.",
+    "hypotheses": "Nonzero finite nonnegative lattice weights and an affine reading. The simplex formula counts all addresses on the exact diagonal. Shortest paths allow every unit transfer between two slots, including the slack slot.",
     "status": "proved",
     "sources": [
       "ARC.S03.04",
@@ -22467,9 +22517,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_synergies.py"
+      "Certificates/ch23_synergies.py",
+      "Certificates/ch23_review_o.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM033",
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM033 · Session 060 · Lift each displacement using a shortest sequence of unit transfers on the diagonal. Formula (160a) gives the least mean boundary before pushforward.",
     "supersedes": null
   },
   {
@@ -22501,15 +22552,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_synergies.py"
+      "Certificates/ch23_synergies.py",
+      "Certificates/ch23_review_o.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.PROP017",
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.PROP017 · Session 060 · Pair the low sectors as densities against the projected interval under uniform measure. Group the rest by their first active axes.",
     "supersedes": null
   },
   {
     "id": "CH23.THM034",
     "title": "Joint phase mixing on mixed-radix polytopes",
-    "hypotheses": "Integral affine schedules, unit multipliers, supported input primes and legal clocks. Compensation requires the indicated exchange units.",
+    "hypotheses": "Integral affine schedules, unit multipliers, supported input primes and legal clocks. Compensation requires the indicated exchange units. Count the boxes on the nonnegative lattice before testing legality.",
     "status": "proved",
     "sources": [
       "ARC.S05.02",
@@ -22537,15 +22589,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_synergies.py"
+      "Certificates/ch23_synergies.py",
+      "Certificates/ch23_review_o.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM034",
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM034 · Session 060 · Decode from the earliest wait on each full box. Count intersected and contained simplex tiles from the two sums at opposite corners before removing illegal launches.",
     "supersedes": null
   },
   {
     "id": "CH23.THM035",
     "title": "The exact conservation law on a diagonal with unequal precisions",
-    "hypotheses": "Same legal clocks on a fixed budget with a terminal wait. Arbitrary supported raw and terminal precisions, with no unit condition on exchange coefficients.",
+    "hypotheses": "Same legal clocks on a fixed budget with a terminal wait. Arbitrary supported raw and terminal precisions, with no unit condition on exchange coefficients. The sharp excess bound in (166b) uses only the individual count limits with positive inner tile count.",
     "status": "proved",
     "sources": [
       "ARC.S05.01",
@@ -22571,15 +22624,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_synergies.py"
+      "Certificates/ch23_synergies.py",
+      "Certificates/ch23_review_o.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM035",
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM035 · Session 060 · Compare the correction at two arguments by the clock isometry and count enlarged fibres. Formula (166a) characterizes equality in the support floor and (166b) optimizes the excess from count limits.",
     "supersedes": null
   },
   {
     "id": "CH23.COR018",
     "title": "A Gödel reading after a polytope cut",
-    "hypotheses": "A marked integer per address, CCT range and fresh uniform prime choices within rank groups. Only the prescribed bins and earlier phases are released.",
+    "hypotheses": "A positive integer code per address, at least twice as many primes through its square root as groups, and a fresh uniform sample in the selected group on each draw. Only the bins and earlier phases are released.",
     "status": "proved",
     "sources": [
       "ARC.S05.05",
@@ -22609,15 +22663,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_synergies.py"
+      "Certificates/ch23_synergies.py",
+      "Certificates/ch23_review_o.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.COR018",
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.COR018 · Session 060 · Apply CH05.THM002 to each inclusive band before averaging addresses. The exponent gap is 1/984. Repeated draws use geometric mean weights at each depth.",
     "supersedes": null
   },
   {
     "id": "CH23.THM036",
     "title": "The exact cost of concentrating on surviving lifts",
-    "hypotheses": "Fixed weights of the disclosed fibres and arbitrary reweighting within reference support at finite residual relative entropy.",
+    "hypotheses": "A finite family of disclosed fibres with fixed weights and arbitrary reweighting within reference support at finite residual relative entropy. The joint estimate (170a) assumes a positive full tile count and a relative bin bound below one.",
     "status": "proved",
     "sources": [
       "ARC.S03.02",
@@ -22645,15 +22700,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_synergies.py"
+      "Certificates/ch23_synergies.py",
+      "Certificates/ch23_review_o.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM036",
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.THM036 · Session 060 · Check both deterministic endpoints and uniqueness under an interior budget. Equation (170a) bounds the phase divergence by integrating the variance of log counts and charges the bin losses by a convex chord.",
     "supersedes": null
   },
   {
     "id": "CH23.COR019",
     "title": "Almost every cofactor mirror is active on every early row",
-    "hypotheses": "Odd prime exponent, units on the Mersenne product and the early interval. The orbit price requires the stated product size.",
+    "hypotheses": "Odd prime exponent, units on the Mersenne product and the early interval. The full orbit price in (172) holds at every odd prime exponent except five. The asymptotic invokes the prime number theorem.",
     "status": "proved",
     "sources": [
       "ARC.S03.02",
@@ -22680,15 +22736,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_synergies.py"
+      "Certificates/ch23_synergies.py",
+      "Certificates/ch23_review_o.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.COR019",
+    "review": "PROOF_AUDIT.md · Session 025.9 · 14 December 2026 · CH23.COR019 · Session 060 · Test the orientation polynomial by divisors in (171a) for the small primes. Bound the number of primes using the central binomial coefficient to certify the product size from thirteen onwards.",
     "supersedes": null
   },
   {
     "id": "CH23.THM037",
     "title": "The first lift past a cut",
-    "hypotheses": "A compatible CRT class, arbitrary nonempty integer cut and any new modulus. Peg example on primorials.",
+    "hypotheses": "A compatible CRT class, arbitrary nonempty integer cut and any new modulus. Peg example on primorials. Excess monotonicity fixes both ends. The peg in (174a) is uniform among compatible residues.",
     "status": "proved",
     "sources": [
       "ARC.S03.02",
@@ -22710,9 +22767,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_overshoot.py"
+      "Certificates/ch23_overshoot.py",
+      "Certificates/ch23_review_p.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM037",
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM037 · Session 060 · Each compatible new peg chooses one possible jump. Counting the first occupied jumps gives (174a) even when the new modulus divides the old period.",
     "supersedes": null
   },
   {
@@ -22728,6 +22786,7 @@
     ],
     "uses": [
       "CH05.LEM001",
+      "CH05.PROP001",
       "CH05.THM002",
       "CH05.PROP003",
       "CH14.COR002",
@@ -22745,7 +22804,7 @@
     "certificates": [
       "Certificates/ch23_overshoot.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM038",
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM038 · Session 060 · Activate each prime at its inclusive square. At N use the remainder of N plus one and partial summation over the original prime list for (176a).",
     "supersedes": null
   },
   {
@@ -22775,13 +22834,13 @@
     "certificates": [
       "Certificates/ch23_overshoot.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.PROP018",
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.PROP018 · Session 060 · Sort distinct scalar images by rank. With collisions an event keeps its pairing for every law exactly when it contains every fibre it touches.",
     "supersedes": null
   },
   {
     "id": "CH23.THM039",
     "title": "A last tick becomes a midpoint and a face toggle reverses the side",
-    "hypotheses": "Nonempty divisor faces and a fixed negative offset. For balance retain a sufficiently large face and at least one free prime index at or above the offset.",
+    "hypotheses": "Nonempty divisor faces and a fixed negative offset. For balance retain a sufficiently large face and at least one free prime index at or above the offset. Balance requires offset at least two. Equation (180a) assumes independent toggles.",
     "status": "proved",
     "sources": [
       "ARC.S03.02",
@@ -22802,15 +22861,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_overshoot.py"
+      "Certificates/ch23_overshoot.py",
+      "Certificates/ch23_review_p.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM039",
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM039 · Session 060 · Use the inverse of the odd face product modulo the dyadic denominator. Above the base threshold each free toggle reverses the side, giving the independent sign product (180a).",
     "supersedes": null
   },
   {
     "id": "CH23.THM040",
     "title": "Which Mersenne spectrum has centre one half?",
-    "hypotheses": "Transported square-root index list, physical square-root list or ordinary primes of the output as stated. Critical law uses the prime number theorem.",
+    "hypotheses": "Transported square-root index list, physical square-root list or ordinary primes of the output as stated. Critical law uses the prime number theorem. The normalized index row uses n at least four.",
     "status": "proved",
     "sources": [
       "ARC.S07.02",
@@ -22822,6 +22882,7 @@
       "CH05.PROP001",
       "CH05.THM002",
       "CH05.PROP003",
+      "CH23.PROP018",
       "CH23.THM024",
       "CH23.THM029",
       "CH23.THM038"
@@ -22834,9 +22895,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_overshoot.py"
+      "Certificates/ch23_overshoot.py",
+      "Certificates/ch23_review_p.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM040",
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM040 · Session 060 · Geometric future divisor hits bound the raw sum. Markov’s inequality gives (181a). Apply (178) to decode before averaging.",
     "supersedes": null
   },
   {
@@ -22851,6 +22913,7 @@
       "GEN.P06"
     ],
     "uses": [
+      "CH05.PROP001",
       "CH05.THM002",
       "CH18.THM003",
       "CH23.THM038",
@@ -22864,15 +22927,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_overshoot.py"
+      "Certificates/ch23_overshoot.py",
+      "Certificates/ch23_review_p.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM041",
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM041 · Session 060 · Sum through the tick before the terminal integer. At a square the new prefix has length zero. Subtracting thresholds cancels the shared endpoint.",
     "supersedes": null
   },
   {
     "id": "CH23.PROP019",
     "title": "The concentration required to defeat a centre or a sector",
-    "hypotheses": "Complete prime row or explicit reweighting on its support. Gödel codes diverge and are tested on their own full rows.",
+    "hypotheses": "Complete prime row or explicit reweighting on its support. Gödel codes diverge and are tested on their own full rows. Uniform retention means equal weights on a nonempty selected subset.",
     "status": "proved",
     "sources": [
       "ARC.S07.02",
@@ -22889,6 +22953,7 @@
       "CH23.THM023",
       "CH23.COR018",
       "CH23.THM036",
+      "CH23.THM040",
       "CH23.THM041"
     ],
     "figures": [
@@ -22899,9 +22964,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_overshoot.py"
+      "Certificates/ch23_overshoot.py",
+      "Certificates/ch23_review_p.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.PROP019",
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.PROP019 · Session 060 · Extend the harmonic estimate to arbitrary probability laws by finite approximation. Integrate the retained tail to get (186a) and sort the angles for sharpness.",
     "supersedes": null
   },
   {
@@ -22931,15 +22997,16 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_overshoot.py"
+      "Certificates/ch23_overshoot.py",
+      "Certificates/ch23_review_p.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM042",
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM042 · Session 060 · Pair consecutive phases in a nonconstant doubling orbit and sum the missing factors by divisibility. A dyadic word is a rotated interval giving the relative estimate (188a).",
     "supersedes": null
   },
   {
     "id": "CH23.THM043",
     "title": "Covariance of two physical cuts and a recurrence criterion",
-    "hypotheses": "Physical intervals with actual marginal masses. For other clocks impose the stated cyclic recurrence, prime exclusions and divergence condition.",
+    "hypotheses": "Physical intervals with actual marginal masses. For other clocks impose the stated cyclic recurrence, prime exclusions and divergence condition. The stronger (190a) uses the Mersenne doubling identity at odd prime indices with nonzero source frequency.",
     "status": "proved",
     "sources": [
       "ARC.S03.02",
@@ -22950,6 +23017,8 @@
     "uses": [
       "CH01.LEM003",
       "CH01.PROP001",
+      "CH05.LEM002",
+      "CH05.PROP001",
       "CH05.PROP003",
       "CH23.PROP015",
       "CH23.THM042"
@@ -22958,19 +23027,21 @@
       "Figures/Original/CH23-52.svg"
     ],
     "lean": [
-      "Lean/Checked/ChineseOvershoot.lean"
+      "Lean/Checked/ChineseOvershoot.lean",
+      "Lean/Checked/TransportReadings.lean"
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_overshoot.py"
+      "Certificates/ch23_overshoot.py",
+      "Certificates/ch23_readings.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM043",
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM043 · Session 060 · Separate the zero frequency lines using the true marginals. Pair distinct local coefficients by Bessel and sum the divisibility expansion. · The real part supplies two conjugate modes. Keeping both improves the odd-axis squared bound to 11/15. The general recurrence estimate is unchanged.",
     "supersedes": null
   },
   {
     "id": "CH23.THM044",
     "title": "Vertical lifts and the exact resonance of two clocks",
-    "hypotheses": "Full vertical period with odd-supported output and specified legal clocks. The averaged estimate uses a uniform low address.",
+    "hypotheses": "Full vertical period with odd-supported output and specified legal clocks. The averaged estimate uses a uniform low address. For the separate legal-wait identity (192a) the multiplier is one modulo each supported prime and modulo four at two. The first difference is a unit.",
     "status": "proved",
     "sources": [
       "ARC.S05.01",
@@ -22981,6 +23052,7 @@
     ],
     "uses": [
       "CH01.LEM005",
+      "CH05.PROP001",
       "CH07.LEM002",
       "CH23.THM025",
       "CH23.THM034",
@@ -22994,9 +23066,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_overshoot.py"
+      "Certificates/ch23_overshoot.py",
+      "Certificates/ch23_review_p.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM044",
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM044 · Session 060 · Difference on the complete wait period, restrict the resonant frequencies by their common gcd and count active low-address classes. For legal waits (192a) restores the binary quadratic character.",
     "supersedes": null
   },
   {
@@ -23012,9 +23085,11 @@
     ],
     "uses": [
       "CH01.THM003",
+      "CH23.PROP018",
       "CH23.THM019",
       "CH23.THM036",
       "CH23.PROP019",
+      "CH23.THM042",
       "CH23.THM043",
       "CH23.THM044"
     ],
@@ -23026,9 +23101,10 @@
     ],
     "lean_status": "partial",
     "certificates": [
-      "Certificates/ch23_overshoot.py"
+      "Certificates/ch23_overshoot.py",
+      "Certificates/ch23_review_p.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM045",
+    "review": "PROOF_AUDIT.md · Session 025.10 · 14 December 2026 · CH23.THM045 · Session 060 · Compare the occupied cells to the actual product law. Conditioning on a maximizing cell attains the dependence correction. Restoring source conditionals and applying Jensen gives (194a).",
     "supersedes": null
   },
   {

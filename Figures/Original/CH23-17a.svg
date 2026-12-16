@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="pt23-17a-title pt23-17a-desc">
+<title id="pt23-17a-title">The first difference appears on the third draw</title>
+<desc id="pt23-17a-desc">Each pair has the same total for the two tables. Each three-letter history changes by two units out of 32.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="560" rx="0" fill="#FCFCF8"/>
+<text x="40" y="34" font-size="13" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="1.6">PRIMORIAL THEORY     /     BOOK VIII</text>
+<text x="960" y="34" font-size="13" fill="#516779" font-weight="600" text-anchor="end" letter-spacing="1">CHAPTER 23      ·      FIG. 23.17a</text>
+<text x="38" y="80" font-size="33" fill="#102D47" font-weight="700" text-anchor="start" letter-spacing="0">The first difference appears on the third draw</text>
+<text x="40" y="112" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">A hidden row stays fixed. Each draw samples one of its four columns with replacement.</text>
+<line x1="40" y1="133" x2="960" y2="133" stroke="#CCD9DB" stroke-width="1"/>
+<rect x="40" y="151" width="216" height="40" rx="6" fill="#DBF0E9"/>
+<text x="148" y="177" font-size="18" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">Table A     4, 1, 1</text>
+<rect x="275" y="151" width="216" height="40" rx="6" fill="#FCE5D5"/>
+<text x="383" y="177" font-size="18" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">Table B     0, 3, 3</text>
+<text x="525" y="177" font-size="18" fill="#516779" font-weight="400" text-anchor="start" letter-spacing="0">Yes columns in each of three equally likely rows</text>
+<text x="40" y="232" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">First two</text>
+<text x="40" y="267" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Both totals</text>
+<text x="40" y="321" font-size="17" fill="#516779" font-weight="600" text-anchor="start" letter-spacing="0">Full word</text>
+<text x="40" y="370" font-size="19" fill="#006E66" font-weight="700" text-anchor="start" letter-spacing="0">A   /   32</text>
+<text x="40" y="427" font-size="19" fill="#A74024" font-weight="700" text-anchor="start" letter-spacing="0">B   /   32</text>
+<text x="249" y="232" font-size="19" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">00</text>
+<rect x="154" y="241" width="190" height="36" rx="6" fill="#E1ECFB"/>
+<text x="249" y="267" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">12</text>
+<line x1="200" y1="278" x2="200" y2="296" stroke="#CCD9DB" stroke-width="2"/>
+<text x="200" y="321" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">000</text>
+<rect x="154" y="341" width="92" height="44" rx="5" fill="#DBF0E9"/>
+<rect x="154" y="381" width="69" height="4" rx="2" fill="#006E66"/>
+<text x="200" y="370" font-size="22" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="154" y="398" width="92" height="44" rx="5" fill="#FCE5D5"/>
+<rect x="154" y="438" width="84" height="4" rx="2" fill="#A74024"/>
+<text x="200" y="427" font-size="22" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">11</text>
+<line x1="298" y1="278" x2="298" y2="296" stroke="#CCD9DB" stroke-width="2"/>
+<text x="298" y="321" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">001</text>
+<rect x="252" y="341" width="92" height="44" rx="5" fill="#DBF0E9"/>
+<rect x="252" y="381" width="23" height="4" rx="2" fill="#006E66"/>
+<text x="298" y="370" font-size="22" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="252" y="398" width="92" height="44" rx="5" fill="#FCE5D5"/>
+<rect x="252" y="438" width="8" height="4" rx="2" fill="#A74024"/>
+<text x="298" y="427" font-size="22" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<text x="453" y="232" font-size="19" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">01</text>
+<rect x="358" y="241" width="190" height="36" rx="6" fill="#E1ECFB"/>
+<text x="453" y="267" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="404" y1="278" x2="404" y2="296" stroke="#CCD9DB" stroke-width="2"/>
+<text x="404" y="321" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">010</text>
+<rect x="358" y="341" width="92" height="44" rx="5" fill="#DBF0E9"/>
+<rect x="358" y="381" width="23" height="4" rx="2" fill="#006E66"/>
+<text x="404" y="370" font-size="22" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="358" y="398" width="92" height="44" rx="5" fill="#FCE5D5"/>
+<rect x="358" y="438" width="8" height="4" rx="2" fill="#A74024"/>
+<text x="404" y="427" font-size="22" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="502" y1="278" x2="502" y2="296" stroke="#CCD9DB" stroke-width="2"/>
+<text x="502" y="321" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">011</text>
+<rect x="456" y="341" width="92" height="44" rx="5" fill="#DBF0E9"/>
+<rect x="456" y="381" width="8" height="4" rx="2" fill="#006E66"/>
+<text x="502" y="370" font-size="22" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="456" y="398" width="92" height="44" rx="5" fill="#FCE5D5"/>
+<rect x="456" y="438" width="23" height="4" rx="2" fill="#A74024"/>
+<text x="502" y="427" font-size="22" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="657" y="232" font-size="19" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="562" y="241" width="190" height="36" rx="6" fill="#E1ECFB"/>
+<text x="657" y="267" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="608" y1="278" x2="608" y2="296" stroke="#CCD9DB" stroke-width="2"/>
+<text x="608" y="321" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">100</text>
+<rect x="562" y="341" width="92" height="44" rx="5" fill="#DBF0E9"/>
+<rect x="562" y="381" width="23" height="4" rx="2" fill="#006E66"/>
+<text x="608" y="370" font-size="22" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="562" y="398" width="92" height="44" rx="5" fill="#FCE5D5"/>
+<rect x="562" y="438" width="8" height="4" rx="2" fill="#A74024"/>
+<text x="608" y="427" font-size="22" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="706" y1="278" x2="706" y2="296" stroke="#CCD9DB" stroke-width="2"/>
+<text x="706" y="321" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">101</text>
+<rect x="660" y="341" width="92" height="44" rx="5" fill="#DBF0E9"/>
+<rect x="660" y="381" width="8" height="4" rx="2" fill="#006E66"/>
+<text x="706" y="370" font-size="22" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="660" y="398" width="92" height="44" rx="5" fill="#FCE5D5"/>
+<rect x="660" y="438" width="23" height="4" rx="2" fill="#A74024"/>
+<text x="706" y="427" font-size="22" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<text x="861" y="232" font-size="19" fill="#516779" font-weight="500" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="766" y="241" width="190" height="36" rx="6" fill="#E1ECFB"/>
+<text x="861" y="267" font-size="21" fill="#215EA6" font-weight="700" text-anchor="middle" letter-spacing="0">12</text>
+<line x1="812" y1="278" x2="812" y2="296" stroke="#CCD9DB" stroke-width="2"/>
+<text x="812" y="321" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">110</text>
+<rect x="766" y="341" width="92" height="44" rx="5" fill="#DBF0E9"/>
+<rect x="766" y="381" width="8" height="4" rx="2" fill="#006E66"/>
+<text x="812" y="370" font-size="22" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="766" y="398" width="92" height="44" rx="5" fill="#FCE5D5"/>
+<rect x="766" y="438" width="23" height="4" rx="2" fill="#A74024"/>
+<text x="812" y="427" font-size="22" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="910" y1="278" x2="910" y2="296" stroke="#CCD9DB" stroke-width="2"/>
+<text x="910" y="321" font-size="18" fill="#102D47" font-weight="500" text-anchor="middle" letter-spacing="0">111</text>
+<rect x="864" y="341" width="92" height="44" rx="5" fill="#DBF0E9"/>
+<rect x="864" y="381" width="84" height="4" rx="2" fill="#006E66"/>
+<text x="910" y="370" font-size="22" fill="#006E66" font-weight="650" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="864" y="398" width="92" height="44" rx="5" fill="#FCE5D5"/>
+<rect x="864" y="438" width="69" height="4" rx="2" fill="#A74024"/>
+<text x="910" y="427" font-size="22" fill="#A74024" font-weight="650" text-anchor="middle" letter-spacing="0">9</text>
+<text x="40" y="478" font-size="19" fill="#102D47" font-weight="500" text-anchor="start" letter-spacing="0">For the pair 11, the chance of a third yes is 11 in 12 for A and 9 in 12 for B.</text>
+<line x1="40" y1="498" x2="960" y2="498" stroke="#CCD9DB" stroke-width="1"/>
+<text x="40" y="534" font-size="17" fill="#102D47" font-weight="600" text-anchor="start" letter-spacing="0">Add the four odd-parity words. Table A gives 20 out of 32 and table B gives 12 out of 32.</text>
+</g>
+</svg>

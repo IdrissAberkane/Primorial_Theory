@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 060 · 16 December 2026 · [Chapter 23 I–P proof review](PROOF_AUDIT.md#session-060--16-december-2026--book-viii-proof-pass-for-chapter-23-ip) · [Verification](Sessions/060.md) · Prompt 31 of 40 complete**
+
+The [Book VIII reading copy](Tools/book8_reader.py) now contains all 97 results of [Chapter 23](Chapters/CH23.md), 57 chapter figures, 107 Lean excerpts and the expanded [guide to hypotheses](Foundations/Review/Book_VIII_Inputs.md). The last 65 reviews include sharp identification of mixtures, cyclic table counts, unequal Mersenne lifts, the exceptional prime five in the cofactor test and a stronger covariance estimate.
+
+**Next means prompt 32 of the [grand roadmap](GRAND_ROADMAP.md), [Chapter 24](Chapters/CH24.md).** Use session 061. Reproduce the exact limits and counterexamples. Review the two conjectures and four conditional applications with their precise logical direction. Check PFM.L24, PFM.L25, PFM.U02, VX.U06 and the 32 assignments in the [queue](Ledger/proof-queue.tsv). Extend the Book VIII offline HTML reading copy through Chapter 24. Defer the full nine-book assembly until requested.
+
 **Session 059 · 16 December 2026 · [Chapter 23 A–H proof review](PROOF_AUDIT.md#session-059--16-december-2026--book-viii-proof-pass-for-chapter-23-ah) · [Verification](Sessions/059.md) · Prompt 30 of 40 complete**
 
 The [Book VIII reading copy](Tools/book8_reader.py) opens with the first 32 results of [Chapter 23](Chapters/CH23.md), 19 chapter figures and 37 Lean excerpts. It includes a [guide to the hypotheses](Foundations/Review/Book_VIII_Inputs.md) and a linked index tracing the master theorem to 334 distinct inputs. The [GEN.P05 review](Foundations/Review/Book_VIII_23_A_H.tsv) keeps both original destinations.

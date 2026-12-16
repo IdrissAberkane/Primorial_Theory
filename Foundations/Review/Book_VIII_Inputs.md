@@ -49,3 +49,41 @@ For raw arc readings CH23.PROP007 uses CH21.THM004 on the relative row and a sep
 CH23.LEM008 uses a finite list of observations on the same population. CH23.THM008 requires a feasible combination of positive total yield and a fixed list of compatible choices. The two duality arguments use finite-dimensional separation, with the proof of the required comparison given in the chapter. Hard ceilings remove columns. A cost per input packet and a cost per surviving vote have different coefficients.
 
 CH23.PROP008 treats one fixed test and rational constraints when proving the eventual whole-packet formula. Its irrational example excludes extension of that periodic conclusion to arbitrary real costs. CH23.COR008 takes both signs of every test with equal positive scales. For relative error divide by a positive reference probability. For Fourier RMS choose a nonempty collection of modes. For the entropy formula take a strictly positive reference. Weak convergence on the profinite integers concerns fixed continuous tests. A uniform estimate on changing quotients requires its own bound.
+
+## Which integer is being asked the question?
+
+In CH23.LEM009 one vote chooses a row. Each question then chooses a new column of that row with replacement. Independent permutations of the column names in the separate draw positions imply the product law conditional on the row. A common permutation across all positions can preserve repetitions, so it leaves the sampling rule undetermined. The third reading in (66a) shows exactly how much two mixtures can disagree after giving every pair the same price.
+
+With distinct columns, CH23.PROP010 uses the count of positives still available. Even a perfectly balanced row then gives negative covariance between two draws. CH23.COR011 concerns prediction with replacement. Its bound at a fixed time $T$ is an average over histories. Observing an unlikely individual history can increase uncertainty.
+
+## Which randomness is visible to the reader?
+
+CH23.COR010 compares full distributions of answers. For $K$ prime columns and $k/K\to c>0$ finite, the Gaussian formula uses a normal limit of the standardized row total. Equation (82a) substitutes the actual limiting law when it exists. CH23.THM011 constructs suitable fixed orientations. The mean-square estimate of CH23.LEM011 applies even to the ordinary cut, but second moments alone do not select a limiting law. CH23.THM014 identifies exactly when the extremal entropy value is attained.
+
+For the private clock in CH23.PROP011 each row has $K^k$ address lists. Their names are hidden. The list of public clocks in CH23.THM015 is fixed before sampling the row, so the answers can disclose at most the information in that row. CH23.COR013 shows the loss if the public primes are confined to one scale. In the adaptive comparison (88a) each branch receives a weight proportional to its number of rows.
+
+## When does a restriction cost bits twice?
+
+The escape cost in CH23.LEM013 conditions on the selected family. CH23.PROP013 resolves the same imbalance by the exact conductors of the characters. A component seen on several divisor projections counts once in the full energy. CH23.THM019 prices successive disclosures by their conditional information. CH23.THM020 applies this rule to legal births, keeping every launch column and stating how many trits have already been disclosed.
+
+CH23.LEM014 distinguishes a marked word, an index into a family of tables and a description by a rule. The count in (124a) includes each family once, even if several origins work. For a test on the very integer encoding the family, CH23.THM021 checks the congruence for execution. CH23.THM022 counts the admissible lifts and CH23.PROP014 charges only new prime powers. The prime readings of that integer in CH23.THM023 are measured in rank groups. A price under a uniform law on codes is not a bound for one prescribed code.
+
+## Which prime indices are present?
+
+For the factor problem of CH23.THM026 the exponent $p$ is the candidate and the product uses $q<p$. For Chinese overshoot in CH23.PROP018 the last prime $p$ belongs to the product. At $p=7$ these conventions give $P=30$ and $P=210$ respectively. On either list CH23.THM024 decodes the index exactly. Counting ticks in the exponent image and measuring the ordinary length of an arc in the output wheel are different experiments.
+
+CH23.THM025 compares compatible output digits with the digits reached by one common exponent. In (138a) the count uses a least common multiple even when two requested axes share a factor. CH23.PROP015 states which information a general strong divisibility sequence transports. CH23.THM043 uses an additional recurrence to control the order of the transported points.
+
+## Which mirror labels separate candidates?
+
+CH23.THM029 averages over trial rows. CH23.THM030 instead assumes an actual factorization $1<a\le b$ of $2^p-1$ and proves that a shared transported tick requires $2^q-1<a$. CH23.COR019 asks a third question about all early units. Two such units have the same complete list of unordered cofactor labels only at the exceptional odd prime exponent five, where the orbit is $\{2,5\}$. This statement uses neither a distribution of factors nor an independence hypothesis on the selected rows.
+
+## What does a fixed budget remember?
+
+CH23.THM034 starts from complete tiles of legal waits. On a diagonal, CH23.THM035 retains a conserved residue. When the compatible set occupies a fraction $1/h$ of the ambient cells, its unavoidable variation from the ambient uniform law is $1-1/h$. Equation (166a) computes the excess from the actual cell counts. The floor can therefore be exact even when the occupied cells have unequal counts. CH23.COR018 then uses the pointwise prime-sector estimate on the marked codes. CH23.THM036 keeps the conditional reference probability on each surviving fibre.
+
+## Where is one half measured?
+
+The original fraction of a turn is recovered by the logarithmic reading in CH23.THM040. The raw fraction of the exponentially larger modulus has a different mean. CH23.THM042 varies the exponent over a full period and measures the assembled angle. These three averages have different denominators. In CH23.THM039 the offset one lands at the middle tick on every axis. For an offset $a\ge2$ start from a face with $W_F\ge2^a-1$ and $D_F>2a$. Toggling one or more additional indices $q\ge a$ over every subset with equal weight places exactly half the images on each side.
+
+In CH23.THM043 covariance compares two physical intervals against their actual marginals. For a source fraction $\alpha>0$ divide the bound by $\alpha$ to condition, then use the target marginal estimate once. Equation (190a) improves the Mersenne rate at odd prime indices. At a fixed vertical address CH23.THM044 gives a resonance test instead. For legal waits the binary correction in (192a) shifts the surviving frequencies by half a period when $L/m$ is even. CH23.THM045 measures the second disclosure against the image of its actual reference. A repeatedly observed invertible label retains all the information of the original observation.

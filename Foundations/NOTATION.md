@@ -82,6 +82,7 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | $R_i,\delta_i,G_i,d_i$ after (64) | Ratio of extreme positive yields, TV diameter of the normalized columns, product $G_i=R_i\delta_i$ and worst propagated distance with the same transfers and no additions. |
 | $h,t,z,w_i,A_k$ in (64a) | Coprime step, digit replacement rate, scaled span $6hQ/H$, scaled physical weights and the sum of the first $k$ weights divided by $Q$. |
 | $\pi_r,\nu_r,L_r(h)$ in (65)–(66) | Initial price of a hidden row, empirical fractions of its answers and conditional price of a history on it. Each slot has a fresh anonymous address with replacement. |
+| $P_n,Q_n,\mu,\nu$ in (66a) | Ordered answer laws and the respective distributions of the hidden price of one repeated binary question. |
 | $\theta,\delta,z,V$ in (67)–(68) | Row price of a yes, its deviation from one half, the deviation times $\sqrt k$ clipped to the interval $[-1,1]$, and its clipped second moment. |
 | $\alpha,D,a,B$ in (69)–(70) | Angle between square roots of price vectors, largest row arc discrepancy, minimum permitted arc length and maximum number of cells. |
 | $G_b,T_b$ in (71)–(74) | Best spin gain on one row with at most $b$ constant blocks, and best total with a separate budget of $b$ blocks per column. Exact multiples give zero. |
@@ -109,6 +110,7 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | $\Delta_F,\beta,h$ in (119)–(120) | Largest absolute interval price change for a union of public words, its share of the window and maximum tile length. |
 | $\mathcal W,a,U$ in (121)–(122) | Selected prefixes in one row, their count and the final half-coordinate modulo the ternary resolution. |
 | $M,m,H,w_F,G$ in (123)–(124) | Table size, selected count, target length, literal word in increasing site order and marked binary address. V means selected and C means empty unless explicitly interchanged. |
+| $N(M,m,H),g$ in (124a) | Number of distinct size-$m$ families fitting in some cyclic interval of length $H$, and length $g=M-H$ of its complement. |
 | $A,B,d,D_w,z$ in (125)–(126) | Word multiplier, denominator, offset, affine difference numerator and predecessor of the marked integer. |
 | $P_J,R,b$ in (127)–(128) | Parking inside a specified interval, execution of the decoded word on the input for $r$ copies and $b=3^r$. |
 | $L_i,c_i,T_i$ in (129)–(130) | Required modulus and residue for a test and cumulative least common multiple. |
@@ -116,6 +118,7 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | $\lambda(P),R_j$ in (133)–(134) | Greatest variation between two rows and the common stochastic map applied after reading $j$. |
 | $M_x,N,P,W,h,L$ in Part N | $M_x=2^x-1$ with exponent indexing, $N=M_p$ for an odd prime exponent, ordinary and Mersenne primorials strictly below $p$, step $2p$ and $\operatorname{lcm}(W,2p)$. |
 | $\Gamma_m,\star,\Phi_a,g$ in (135)–(138) | Exponent image modulo $M_m$, its group operation, normalized lift and first overlap $\gcd(P,W)$. |
+| $L,U,R,B$ in (138a) | Index period, lcm of first output moduli, lcm of requested output powers and number of refinements reached per initial address. |
 | $U_n,F_n,Q$ in (139)–(140) | Strong divisibility sequence, Fibonacci sequence and Fibonacci matrix. |
 | $T,K,D,\ell_D,b_D,j$ in (141)–(144) | Target index, last trial index, face modulus, least cofactor index, cofactor and number of full turns in the product. |
 | $w,R,\theta_q,\nu_a$ in (147)–(150) | Sum of prime indices, accessible period, ordinary angle on the transformed axis and the equal-weight law across indices. |
@@ -127,6 +130,7 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | $A_i,P_i,B_k$ in (161) | Axis average, complementary projection and mixed boundary cost over sets of size $k$. |
 | $L_i,c_i,I,O,\Delta$ in (163)–(164) | Wait tile length, exchange coefficient, contained and intersected box counts and maximum within-tile change in budget. |
 | $\tau,Q_0,f_i,h,R_i$ in (165)–(166) | Inverse clock, terminal precision, stage correction, conserved modulus and enlarged intermediate precision. |
+| $n,N_y,\bar N,I,O$ in (166a)–(166b) | Number of compatible cells, their individual and average counts and the lower and upper tile counts. |
 | $G,A_0,a,b,m$ in (167)–(168) | Marked code, multiplier without waits, rank groups, angular bins and number of fresh draws. |
 | $K,u_i,t,s(x),C_q(x)$ in (169)–(172) | Conditional bit allowance, event price, common tilt parameter, active mirrors and unordered cofactor label. |
 | $P,W,\lambda,D$ in (173)–(178) | Source and target products through the last included prime, first possible lift and current CRT period. |
@@ -134,7 +138,9 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | $z_x,\sigma(x),t_F,Z$ in (177)–(180) | Physical image, rank from zero, numerator of the inverse dyadic position and the compatible binary partition product. |
 | $u_q,m_q,R(n),w_q$ in (181)–(184) | Raw exponential angle, its full-lap mean, raw sum and normalized increments of a general sequence. |
 | $\rho_p,\epsilon_p,A_0(E)$ in (187)–(190) | Marginal product bound, joint covariance bound and recurrence on cyclic readings. |
+| $\lambda_q,b,c,d$ in (190a) | Local bound for a nonzero source frequency, mean modulus of the twisted signal and moduli of two opposite coefficients. |
 | $S,L,T,c,F_x(t)$ in (191)–(192) | Vertical step, digit modulus, full time period, first unit and lifted displacement in step units. |
+| $s,m,u,\xi$ in (192a) | Multiplier less one, $\gcd(ks,L)$, quotient $L/m$ and resonance offset, equal to $m/2$ for even quotient and zero otherwise. |
 | $D,D_A,D_B,C_*$ in (193)–(194) | Total divergence in bits, two observed divergences and largest positive reference joint-to-product ratio. |
 
 ### Taboo spectra in [Chapter 22](../Chapters/CH22.md)
