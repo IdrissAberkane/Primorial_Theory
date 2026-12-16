@@ -2,6 +2,8 @@
 
 **16 December 2026 · [Planned continuation](ROADMAP.md#planned-continuation) · [Closing inventory of Book VIII](Chapters/CH24.md#inventory)**
 
+**Prompt 37 complete · [Proofs, colour and Lean](Sessions/066.md).** The offline selection and all 16 foreword routes passed verification. The full source pass covers 969 entries and 1,227 partial Lean excerpts. [Prompt 38](GRAND_ROADMAP.md#09--prompts-3540--one-offline-html) is the author-directed assembly of the nine-book candidate.
+
 **Prompt 36 complete · [Mathematics pilot](Sessions/065.md).** The six readings and foreword passed static checks and eight WebKit widths. Prompt 37 covers proofs, coloured figures and the scope of formal evidence.
 
 **Foreword · 35a completed after prompt 35.** [Session 064.2](Sessions/064.2.md) adds the opening essay on noematics and the two tensor figures. The [single-file roadmap](GRAND_ROADMAP.md) continues with prompt 36. [The edition history](CHANGELOG.md) tracks v.0.1 in preparation.

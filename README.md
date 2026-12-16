@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Two lists, the same answers](Sessions/066.md) explores a pair of disjoint lists with identical residue histograms. Its [offline reader](Tools/proof_reader.py) includes 23 results from ten chapters, the full foreword, three shared chapter figures and the complete source files behind 34 partial Lean checks. The [evidence pass](Tools/proof_records.py) applies the rendering rules to every manuscript entry individually.
+
 [Six readings in arithmetic](Sessions/065.md) joins the foreword and selections from Chapters 1, 8, 11, 19, 23 and 27 in one offline HTML file. The [typesetting pass](Tools/edition_math.py) checks the source of every mathematical expression. The [reader](Tools/math_reader.py) brings the worked examples and diagrams together.
 
 [Before Euclid added one](Foundations/FOREWORD.md) opens the planned v.0.1 edition. [Session 064.2](Sessions/064.2.md) gives the build and tests for the standalone foreword, its tensor and matrix, and the block of 30,030 integers. The [edition history](CHANGELOG.md) records changes across releases.

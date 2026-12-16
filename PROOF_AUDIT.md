@@ -3306,3 +3306,19 @@ $$
 Cancelling the factorials gives the expression directly. At $c=t$ the next binomial is zero by convention. The decreasing-ratio argument in the proof is used for $t\ge\lfloor m/2\rfloor$ on successive indices strictly before that endpoint.
 
 The [tests](Tools/test_math_reader.py) distinguish the two chapter-local (66a) labels. They verify the rank-one expression and both modular divisions of Chapter 11 and the integral and opposite exponents of Chapter 23. The two hidden price tables in Chapter 23 agree at one and two readings. The third yes moments are $11/32$ and $9/32$. Four histories of each parity give total variation $1/4$. The last chapter uses all infinite product addresses and retains the integer exceptions. Neither the conversion census nor the rendering tests assign any new theorem status. [Verification record](Sessions/065.md).
+
+## Session 066 · 16 December 2026 · Evidence in the proof reader
+
+[The selection](Sessions/066.md) tests attribution and presentation. The status of each result comes from its own manuscript and ledger entry. For the opening example, let the three increments be $35,55,77$. The sums over subsets of even cardinality are $0,90,112,132$, and those of odd cardinality are $35,55,77,167$. Toggling any one increment exchanges the classes and preserves the residue modulo that increment. The three resulting common histograms each have four unit counts.
+
+| Modulus | Occupied residues in increasing order |
+|---|---|
+| 35 | 0, 7, 20, 27 |
+| 55 | 0, 2, 22, 35 |
+| 77 | 0, 13, 35, 55 |
+
+The eight sums are distinct in $[0,385)$. The two uniform laws therefore have total variation one on the full wheel. In CH24.LEM001 the support threshold is $2^{2+1}=8$. In CH24.PROP001 the sum $35+55+77=167$ is less than $385/2$, so the minimum span at this support is 167. The unrestricted minimum in CH24.COR001 is $1+4+6+10+24+40+60=145$. Span counts differences between endpoints. The corresponding interval sizes are 168 and 146.
+
+Figure 24.1 serves CH24.LEM001, CH24.THM001 and CH24.CONJ001. The parity construction attains the threshold. It gives no polynomial stability estimate below it. The restricted estimate in (65) and its proof stay under the open conjecture. The two quoted Lean declarations check auxiliary arithmetic. CH24.THM007 proves the limiting criterion and the sufficient recurrent tests in (51)–(52). The recurrence of successes remains a premise. Its example uses hypothetical missing mass, and its Lean check does not establish recurrence.
+
+The [complete record pass](Tools/proof_records.py) checked the 966 proved entries and three open conjectures at their recorded scope. Four proved entries refer to open premises. The 1,227 excerpt occurrences match the manuscript lines and the checked source intervals. The [saved-reader test](Tools/test_proof_reader.py) checked the displayed mathematics against its annotation and visible structure, the partial labels against the 34 selected scopes, and all 18 selected files against their sources. This verification concerns transcription and compilation. It introduces no new formalization or changes of proof status.

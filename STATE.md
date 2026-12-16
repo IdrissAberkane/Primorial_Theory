@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 066 · 16 December 2026 · [Two lists, the same answers](Sessions/066.md) · Prompt 37 of 40 complete**
+
+The [offline selection](Tools/proof_reader.py) connects the foreword to 16 results. Seven further entries in Chapter 24 show shared illustrations, a proved implication with an open recurrence premise, and the precise reach of the partial proof for CH24.CONJ001. The [full record pass](Tools/proof_records.py) processed all 969 entries one at a time. The [verification record](Sessions/066.md) separates the checks of the selection, the complete source inventory and the Lean files. No theorem status changed.
+
+**Next means prompt 38, session 067.** On the author’s assembly instruction, build the nine-book release candidate outside the working manuscript tree. Follow [the grand roadmap](GRAND_ROADMAP.md) and [the assembly specification](Foundations/ASSEMBLY.md). Use the full chapter openings, bridge paragraphs, front matter, navigation and evidence inventories. Exclude the selection’s cover and cuts. Reconcile source, structure, equations, figures, tables, evidence, controls, indexes and links before delivering the candidate. Prompts 39 and 40 cover reader tests and release.
+
 **Session 065 · 16 December 2026 · [Mathematics in the HTML edition](Sessions/065.md) · Prompt 36 of 40 complete**
 
 The [offline selection](Tools/math_reader.py) joins the revised foreword to six chapter passages. The [math reader](Tools/edition_math.py) passed the census of 53,073 occurrences, including 2,569 equations with external labels. The [structural checks](Tools/test_math_reader.py) compare source annotations with visible mathematics, including the two forms of Chapter 8 (25) and the original Chapter 19 ratio. WebKit rendered the pilot at eight widths, with and without scripts. The [assembly notes](Foundations/ASSEMBLY.md) record the scope.

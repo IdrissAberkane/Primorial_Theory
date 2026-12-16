@@ -22,6 +22,23 @@ def lines(ident,raw):
         t = t.replace(r'=\sum',r'\\{}=\sum')
     elif (ident,label)==('CH01','') and t.startswith(r'\widehat{\mathbb Z}'):
         t = t.replace(r'\qquad',r'\\')
+    elif (ident,label)==('CH01','') and t.startswith(r'N_a=\sum_'):
+        t = t.replace(r'\quad'+'\n p_a=',r'\\ p_a=')
+    elif (ident,label)==('CH23','66'):
+        t = t.replace(r'\qquad',r'\\').replace(r'\quad\text',r'\\ \text')
+    elif ident=='CH24' and label in {'2a','51','65'}:
+        t = t[7:-1].strip().removeprefix(r'\quad').removesuffix(r'\quad').strip()
+        if label=='2a':
+            t = t.replace(r'\le n^r',r'\\ \le n^r')
+        else:
+            t = t.replace(r'\qquad',r'\\')
+        return r'\boxed{\begin{gathered}'+t+r'\end{gathered}}'
+    elif ident=='CH24' and label in {'4','6','49','50','52'}:
+        t = t.replace(r'\qquad',r'\\')
+    elif ident=='CH25' and label in {'18','23'}:
+        t = re.sub(r'\\q(?:uad|quad)\s+(?=P\(z\)|C_b\()',lambda _:r'\\ ',t)
+    elif (ident,label)==('CH25','19'):
+        return t.replace(r',\qquad',r',\\ &')
     elif (ident,label)==('CH08','') and t.startswith(r'r=[\textstyle'):
         t = t.replace(r'\qquad',r'\\')
     elif (ident,label)==('CH11','66a'):
