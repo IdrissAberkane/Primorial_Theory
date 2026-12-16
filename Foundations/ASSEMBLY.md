@@ -9,6 +9,24 @@ Full assembly is deferred until the user requests it. A chapter reading copy can
 5. Produce one file named **Primorial_Theory.html**. Embed all styles, artwork, necessary scripts and fonts or rely on system fonts. Use no runtime imports, CDNs, external fetches, external data files or linked local dependencies. Keep mathematics and proofs readable without JavaScript.
 6. Verify all IDs, links and equation references. Test with networking disabled, inspect desktop and small-screen layouts and print output, and reconcile every entry and asset against the delivery inventory. Keep the editable sources and version history intact.
 
+## Title, foreword and living edition
+
+Show the book title, existing subtitle and edition v.0.1 once. Follow with [Before Euclid added one](FOREWORD.md), then the [abstract, wheel problem and reading guide](FRONT_MATTER.md), the contents and the nine books. The closing words of the foreword lead into the first worked problem. Preserve the essay’s first person. Keep noematics and integral tightness in the author’s voice, outside the numbered proofs.
+
+Use [fragment()](../Tools/foreword_reader.py) once in the edition. Reserve the identifiers foreword, fig-F.1, fig-F.2 and fw- for this material. Inline the article styles from [the stylesheet](../Tools/foreword.css) and the [optional inspector](../Tools/primorial_tensor.js) once. Omit the preview wrapper and mastheads. Keep the two front figures in the assembly inventory, with the three SVG panels, their accessible tables and mathematical captions. The static page must already contain the midpoint data. Use the [arithmetic checks](../Tools/test_foreword.py) and [control tests](../Tools/test_foreword.cjs) on its isolated build. Carry their invariants into the complete reader tests.
+
+The contents should point to the foreword. Give the reader paths back to the opening plates from Chapters 1 and 10 and to the final example from Chapter 27. Bind the section links below to existing result anchors, with return routes. These are reading links only.
+
+| Section | Destination in the manuscript |
+|---|---|
+| fw-tensor | CH01.LEM001, CH01.THM001 |
+| fw-principles | CH10.THM001, CH10.THM002 |
+| fw-perspectives | CH02.THM001, CH13.THM001, CH23.LEM009, CH23.LEM014 |
+| fw-volumes | CH08.THM001, CH25.LEM001, CH25.COR001, CH25.COR002, CH25.THM004, CH26.THM005 |
+| fw-logic | CH27.PROP009, CH27.THM017 |
+
+Preserve the [edition history](../CHANGELOG.md) with the sources. The edition file displays the release number. Git history, internal checks and private working records stay out of the reader.
+
 ## Edition inputs after prompt 34
 
 The [manifest](../Ledger/edition-manifest.json) hashes the UTF-8 text after each Manuscript heading, including the first newline following the heading line. Preserve that text in reading order. Its counts include the introductions, displayed mathematics and intervening prose. Numbered formula labels are local to the chapter. The [claim table](../Ledger/edition-claims.tsv) records one-based chapter and proof-review positions. Its digest covers each span up to the next numbered heading or end of file. Retain any bridge or conclusion in such a span even when displaying a result separately.

@@ -2,6 +2,8 @@
 
 14 December 2026 · Session 029 · Baseline `472a0ad` · [Current state](STATE.md) · [Assembly specification](Foundations/ASSEMBLY.md)
 
+**16 December 2026 · Current position.** Prompts 01–35 are complete. [Session 064.2](Sessions/064.2.md) adds the [foreword and frontispiece](Foundations/FOREWORD.md) as 35a. [Step 36](#09--prompts-3540--one-offline-html) is next. Sections 01–04 record the original audit as of 14 December.
+
 ## 01 · The decision
 
 **The original manuscript runs through Chapter 24. Three chapters still need to be written.** The recent work on de Finetti, Maxwell’s demon, Gödel, the Mersenne transform and Chinese overshoot already belongs to Chapter 23. The arithmetic costs of counterexamples, Robin’s criterion and Primorial Logic survive as preparations for Chapters 25–27. An export today would lose all three.
@@ -182,6 +184,16 @@ There are five declared forward dependencies. CH06.PROP003 uses CH06.THM003. CH0
 ## 09 · Prompts 35–40 · One offline HTML
 
 **35 · Structure and navigation.** Build from an ordered edition manifest and the Manuscript sections only. Retain the introductions and bridge to Book IX. Exclude briefs, session logs, private working notes and raw source scripts. Give books, chapters, results, figures, equations and formal checks stable anchors. Generate contents, definitions, theorem and dependency indexes with return links.
+
+**35a · Before Euclid added one.** [The grand foreword](Foundations/FOREWORD.md) introduces noematics through Euclid’s neighbouring integers. Read the full tensor before its units projection. Use the same strip of 30,030 integers to show thirteen old periods and one new period, conservation and entropy growth. Carry this example through the four perspectives, the costs of arithmetic obstructions and the question of finite certainty. Close on integral tightness and the responsibility to revise a living edition. Keep the existing abstract, opening wheel problem and nine books intact. [Reading copy and checks](Sessions/064.2.md).
+
+| Stage | Foreword integration |
+|---|---|
+| 36 | Test the digit expansion, units projection, two mirrors, entropy increment and Robin inequality alongside the chapter pilot. |
+| 37 | Check both plates against the numbers and link the foreword to its chapter arguments. Keep two front figures separate from chapter counts. |
+| 38 | On the author’s assembly instruction, put the foreword between title and abstract. Include the small wheel problem and contents. Embed the two figures and optional controls in the same file. |
+| 39 | Test static and interactive readings, the narrow layout, keyboard access, block boundary, colour contrast and print view. |
+| 40 | Compare the release with the source, record its digest and [edition history](CHANGELOG.md), then tag the verified v.0.1. |
 
 **36 · Mathematics pilot.** Test selected passages from Chapters 1, 8, 11, 19, 23 and 27. Preserve original TeX in native MathML annotations. Keep equation labels outside converted formulas and namespace them by chapter. Validate the special tags 66a and 67a in Chapter 11 and the two silent display errors described below.
 

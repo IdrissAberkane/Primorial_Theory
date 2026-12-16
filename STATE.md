@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 064.2 · 16 December 2026 · [Before Euclid added one](Foundations/FOREWORD.md) · [Verification](Sessions/064.2.md) · Foreword insert 35a**
+
+The [grand roadmap](GRAND_ROADMAP.md) and [assembly instructions](Foundations/ASSEMBLY.md) now place the grand foreword after the title and before the existing abstract. The [HTML prototype](Tools/foreword_reader.py) contains the essay, the tensor and matrix and a folded block with a linked inspector. The [edition history](CHANGELOG.md) reserves v.0.1 for the verified single-file release. Chapter scope stays at the restored session 064 baseline.
+
+**Next means prompt 36, session 065.** Add the five foreword displays to the six-chapter rendering pilot specified below. Keep the 40-step numbering. Full assembly awaits the author’s request.
+
 **Session 064 · 16 December 2026 · [Structure and navigation](PROOF_AUDIT.md#session-064--16-december-2026--structure-and-navigation) · [Verification](Sessions/064.md) · Prompt 35 of 40 complete**
 
 The [offline reader’s atlas](Tools/navigation_reader.py) uses the [ordered edition](Ledger/edition-manifest.json) and the [8,130 registered anchors](Ledger/navigation.tsv). The [14,177 routes](Ledger/navigation-links.tsv) have been checked both ways, with and without the lookup script present. All 27 chapter openings and the Book IX transition are represented. The new Chapter 25 (4c) follows the window law from CH22.THM001 through CH23.THM036 to CH25.LEM001. The edition now has 2,569 numbered equations and 1,227 Lean excerpts. The atlas leaves full chapter prose and proofs in the editable manuscript.

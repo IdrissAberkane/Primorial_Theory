@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[Before Euclid added one](Foundations/FOREWORD.md) opens the planned v.0.1 edition. [Session 064.2](Sessions/064.2.md) gives the build and tests for the standalone foreword, its tensor and matrix, and the block of 30,030 integers. The [edition history](CHANGELOG.md) records changes across releases.
+
 [Session 064](Sessions/064.md) adds a standalone [navigation atlas](Tools/navigation_reader.py) with a worked route through Books VII–IX, introductions, result summaries, definitions, dependencies, equations, figures and formal checks. The [anchor register](Ledger/navigation.tsv) and [round trips](Ledger/navigation-links.tsv) are generated from the edition. The full chapter proofs remain in their editable files.
 
 [Session 063](Sessions/063.md) reconciles all nine books. The [reader’s companion](Tools/companion.py) brings the [front matter](Foundations/FRONT_MATTER.md), [glossary](Foundations/Edition/glossary.tsv), [notation](Foundations/Edition/notation.tsv), [classical inputs](Foundations/CLASSICAL_INPUTS.md) and [questions](Foundations/OPEN_QUESTIONS.md) together with the linked result and source indexes. The [ordered manifest](Ledger/edition-manifest.json) describes the chapter bodies for the eventual single-file edition.

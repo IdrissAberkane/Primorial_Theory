@@ -1,0 +1,134 @@
+/* Only the preview mastheads live outside the article. */
+.pt-foreword,.fw-mast {
+  --ink:#172c3c; --teal:#006c69; --rose:#ac245f; --line:#d7d9d2; --paper:#fdfcf8;
+  --sans:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --digits:Menlo,Consolas,monospace;
+  color:var(--ink); margin-inline:auto; width:min(1136px,92%);
+  font-family:var(--serif); font-size:clamp(18px,1.52vw,21px); line-height:1.6;
+  -webkit-text-size-adjust:100%; text-size-adjust:100%
+}
+.fw-mast {
+  display:flex; align-items:baseline; justify-content:space-between; gap:1em;
+  padding:22px 0 11px; border-bottom:3px double var(--ink);
+  font:500 .92rem/1.5 var(--sans); font-variant-numeric:tabular-nums
+}
+.fw-mast strong {font:600 1.4rem var(--serif);letter-spacing:-.03em}
+.fw-mast a {color:var(--teal)}
+footer.fw-mast {border-top:1px solid var(--ink);border-bottom:0;margin:4rem auto 1rem}
+.pt-foreword * {box-sizing:border-box}
+.pt-foreword [hidden] {display:none!important}
+.pt-foreword header {margin:clamp(2rem,4vw,4.4rem) auto 1.6em;text-align:center}
+.pt-foreword h1 {font:400 clamp(2.5rem,5.25vw,4.7rem)/1.07 var(--serif);letter-spacing:-.052em;
+ margin:14px auto 0;text-wrap:balance}
+.pt-foreword h1 em {color:var(--rose)}
+.pt-foreword h2,.pt-foreword p,.pt-foreword .eq {max-width:35em;margin:1.04em auto}
+.pt-foreword h2 {max-width:19.45em;margin-top:2.1em;font:500 1.8em/1.18 var(--serif);
+ letter-spacing:-.03em;text-wrap:balance;break-after:avoid}
+.pt-foreword h2 span,.pt-foreword .fw-kicker {font:650 .76rem/1.45 var(--sans);
+ letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.pt-foreword h2 span {display:block;border-top:1px solid var(--line);margin-bottom:13px;padding-top:10px}
+.pt-foreword p {text-wrap:pretty}
+.pt-foreword p.fw-lead {font-size:1.2em;line-height:1.38;max-width:29.17em;margin-bottom:.75em}
+.pt-foreword p.fw-lead+p {margin-top:0}
+.pt-foreword blockquote {color:var(--teal);font-size:1.45em;line-height:1.38;font-style:italic;
+ max-width:27em;margin:1.4em auto;padding:0 0 0 1.15em;border-left:3px solid currentColor;text-wrap:pretty}
+.pt-foreword math {font-family:"STIX Two Math","Cambria Math",math;font-size:1.03em}
+.pt-foreword .eq .scroll {overflow-x:auto;overflow-y:hidden;padding:.6em 0;max-width:100%}
+.pt-foreword .scroll math {margin:auto;min-width:max-content}
+.pt-foreword .fw-plate {border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);
+ margin:2em auto;padding:16px 0 18px;font:400 .96rem/1.45 var(--sans);
+ font-variant-numeric:tabular-nums;break-inside:avoid}
+.pt-foreword .fw-opening {max-width:990px}
+.pt-foreword .fw-kicker span {margin-right:1em;color:var(--ink)}
+.pt-foreword .fw-panels {display:grid;grid-template-columns:552fr 5% 350fr;align-items:center;margin:15px 0}
+.pt-foreword .fw-panels span {text-align:center;font-size:1.7rem;color:var(--teal)}
+.pt-foreword svg {display:block;width:100%;height:auto;overflow:hidden}
+.pt-foreword figcaption {color:#394f56;line-height:1.5;max-width:85ch;text-wrap:pretty}
+.pt-foreword .fw-unit {color:var(--rose)}
+.pt-foreword .fw-zero {color:var(--teal)}
+.pt-foreword .fw-legend,.pt-foreword .fw-tools,.pt-foreword .fw-group,.pt-foreword .fw-key,
+.pt-foreword .fw-scale {display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:space-between}
+.pt-foreword .fw-legend {margin:16px 0 12px}
+.pt-foreword .fw-legend>span {font:400 clamp(1.7rem,3vw,2.4rem)/1.15 var(--serif);letter-spacing:-.03em}
+.pt-foreword .fw-key {justify-content:flex-start;gap:6px 25px;margin-bottom:14px;font-size:.92em}
+.pt-foreword .fw-swatch::before {content:"";display:inline-block;width:.78em;height:.78em;
+ background:#dfe4df;margin-right:8px}
+.pt-foreword #fw-total::before {background:var(--rose)}
+.pt-foreword #fw-loss::before {background:var(--teal)}
+.pt-foreword button,.pt-foreword input {appearance:none;border:1px solid #9faeae;border-radius:4px;
+ background:transparent;padding:9px 13px;color:var(--ink);font:500 .95rem/1.25 var(--sans);margin:0;
+ min-height:40px;touch-action:manipulation}
+.pt-foreword button {cursor:pointer}
+.pt-foreword button:hover {background:#e8efeb}
+.pt-foreword button[aria-pressed=true] {color:white;background:var(--ink);border-color:var(--ink)}
+.pt-foreword button:disabled {opacity:.5;cursor:default}
+.pt-foreword input {font:1rem var(--digits);width:6.4em;background:white}
+.pt-foreword :focus-visible {outline:3px solid var(--rose);outline-offset:3px}
+.pt-foreword .fw-layout {display:grid;grid-template-columns:minmax(0,1.9fr) minmax(332px,1fr);
+ gap:clamp(14px,2.4vw,34px);align-items:start}
+.pt-foreword .fw-scale,.pt-foreword .fw-desc {font-size:.875rem;line-height:1.45;color:#455960}
+.pt-foreword .fw-map {margin:.3em 0 .55em}
+.pt-foreword #fw-grid.fw-active {cursor:crosshair}
+.pt-foreword .fw-inspect {border-top:1px solid var(--line);padding-top:12px}
+.pt-foreword #fw-current {font:400 2.25rem/1.2 var(--serif);letter-spacing:-.025em}
+.pt-foreword #fw-gcd {color:var(--teal);font-weight:550}
+.pt-foreword table {width:100%;border-collapse:collapse;font:1rem/1.4 var(--digits);margin:.7rem 0}
+.pt-foreword td,.pt-foreword th {text-align:right;padding:.45em 0;border-bottom:1px solid var(--line)}
+.pt-foreword th:first-child {text-align:left}
+.pt-foreword thead th {font:600 .85rem var(--sans)}
+.pt-foreword code {font:inherit}
+.pt-foreword code b {padding:2px;background:#e5efeb}
+.pt-foreword code b.fw-unit {background:#f9e7ed}
+.pt-foreword .fw-tools {margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.pt-foreword #fw-status {margin:.85em 0 .65em;color:var(--teal);font-weight:550}
+.pt-foreword .fw-band {margin:1em 0;padding:16px 0;border-block:1px solid var(--line)}
+.pt-foreword .fw-band table {table-layout:fixed;border-collapse:collapse;font-size:.95rem;text-align:center}
+.pt-foreword .fw-band :is(td,th) {text-align:center;padding:4px 0;border:1px solid var(--paper)}
+.pt-foreword .fw-band thead th {font-size:clamp(.65rem,1.3vw,.93rem);font-weight:550;padding:6px 0}
+.pt-foreword .fw-band :is(th,td):first-child {width:48px;color:var(--ink);font-weight:600}
+.pt-foreword .fw-band .fw-picked {background:#f1ddba}
+.pt-foreword .fw-band .fw-multiple {background:var(--teal);color:white;font-weight:650}
+.pt-foreword .fw-band .fw-coprime {background:#f6dae6;color:#841046}
+@media (max-width:620px){
+ .pt-foreword .fw-band thead th:not(:first-child) {writing-mode:vertical-rl;transform:rotate(180deg);font-size:.77rem}
+ .pt-foreword .fw-band :is(td,th):first-child {width:33px}
+ .pt-foreword .fw-band td {font-size:.8rem}
+}
+@media (max-width:900px){
+ .pt-foreword .fw-layout {grid-template-columns:1fr}
+ .pt-foreword .fw-inspect {display:grid;grid-template-columns:auto 1fr;gap:0 1em;align-content:start}
+ .pt-foreword .fw-inspect table {grid-area:1/2/5/3;margin:0}
+ .pt-foreword .fw-inspect>*:not(table) {max-width:200px;align-self:start;grid-column:1}
+}
+@media (max-width:700px){
+ .pt-foreword .fw-panels {grid-template-columns:1fr;justify-items:center}
+ .pt-foreword .fw-panels span {transform:rotate(90deg);height:44px;width:44px}
+ .pt-foreword .fw-panels svg:last-child {width:82%;max-width:350px}
+ .pt-foreword .fw-inspect {display:block}
+ .pt-foreword .fw-inspect>*:not(table) {max-width:none}
+ .pt-foreword .fw-inspect table {margin:.7em 0}
+ .pt-foreword .fw-tools,.pt-foreword .fw-group {justify-content:center}
+ .pt-foreword table {font-size:clamp(.79rem,3.8vw,1rem)}
+ .pt-foreword .fw-legend {gap:.9rem}
+ .pt-foreword button {padding:9px 12px;min-height:44px}
+ .pt-foreword blockquote {font-size:1.25em;padding-left:.8em}
+ .pt-foreword .fw-kicker {font-size:.67rem;letter-spacing:.1em}
+ .pt-foreword .fw-kicker span {margin-right:.5em}
+ .pt-foreword .eq math {font-size:.9em}
+}
+@media print {
+ .pt-foreword,.fw-mast {width:100%;font-size:11pt}
+ .pt-foreword .fw-control,.fw-mast a {display:none!important}
+ .pt-foreword .fw-plate {font-size:9pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .pt-foreword .fw-panels {grid-template-columns:552fr 5% 350fr}
+ .pt-foreword .fw-panels span {transform:none;width:auto;height:auto}
+ .pt-foreword .fw-panels svg:last-child {width:100%}
+ .pt-foreword .fw-layout {grid-template-columns:minmax(0,1fr) 17rem}
+ .pt-foreword .fw-inspect {display:block}
+ .pt-foreword .fw-inspect table,.pt-foreword .fw-band table {font-size:8pt}
+ .pt-foreword .fw-band :is(td,th) {padding:2px 0}
+ .pt-foreword .fw-band thead th:not(:first-child) {writing-mode:horizontal-tb;transform:none;font-size:7pt}
+ .pt-foreword .scroll math {font-size:10pt}
+ .pt-foreword .fw-desc,.pt-foreword thead th {font-size:8pt}
+}
