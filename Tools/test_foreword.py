@@ -66,8 +66,16 @@ def parking(html):
 
 def check(path):
     raw = path.read_text()
-    assert raw.count('<script>') == 1 and 'default-src \'none\'' in raw
-    html = re.sub(r'<script>.*?</script>', '', raw, flags=re.S)
+    if '<section class="pt-reading ed-chapter"' in raw:
+        # Audit the embedded plates and prose under the same conditions as
+        # the standalone foreword. The full edition checks the outward links.
+        assert raw.count('<script>') == 2 and 'default-src \'none\'' in raw
+        article = raw[raw.index('<article id="foreword"'):].split('</article>',1)[0]+'</article>'
+        html = raw.split('</head>',1)[0]+'</head><body>'+re.sub(
+            r'<nav class="pt-tools pt-forward".*?</nav>', '', article, flags=re.S)+'</body></html>'
+    else:
+        assert raw.count('<script>') == 1 and 'default-src \'none\'' in raw
+        html = re.sub(r'<script>.*?</script>', '', raw, flags=re.S)
     assert '@import' not in html and not re.search(r'url\((?!#)',html)
     parking(html)
     parser = Static()

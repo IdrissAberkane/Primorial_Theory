@@ -13,6 +13,12 @@ const tools = fs.existsSync(path.join(__dirname, 'navigation.js')) ?
 const source = fs.readFileSync(path.join(tools, 'navigation.js'), 'utf8');
 const page = fs.readFileSync(process.argv[2], 'utf8');
 const blocks = [...page.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)];
+if (page.includes('id="fw-grid"')) {
+  assert.equal(blocks.length,2,'Expected tensor and lookup scripts');
+  const first = blocks.shift();
+  assert.equal(first[1],'');
+  assert(first[2].trim() === fs.readFileSync(path.join(tools,'primorial_tensor.js'),'utf8').trim());
+}
 assert.equal(blocks.length, 1, 'Expected exactly one lookup script');
 assert.equal(blocks[0][1].trim(), '', 'Unexpected script attributes');
 assert(blocks[0][2].trim() === source.trim(), 'Script differs from Tools/navigation.js');

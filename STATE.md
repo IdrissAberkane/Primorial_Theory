@@ -1,5 +1,11 @@
 # Primorial Theory · Current state
 
+**Session 067 · 16 December 2026 · [The single-file manuscript](Sessions/067.md) · Prompt 38 of 40 complete**
+
+The author authorized assembly. [The edition builder](Tools/edition_reader.py) produced the v.0.1 candidate outside the tree. The foreword, first problem, contents, Books I–IX, all 27 chapters and the reference sections travel together in one offline HTML file. Two builds matched. The [checks](Sessions/067.md#verification) cover 969 entries, 53,109 chapter formulas, 604 chapter drawings, two opening figures, 1,229 excerpts and 261 Lean contexts. No mathematical claim or status changed.
+
+**Next means prompt 39, session 068.** Use the [reader tests](GRAND_ROADMAP.md#09--prompts-3540--one-offline-html) on the complete candidate. The builder can reproduce it from the checkpoint. Compare the digest in [session 067](Sessions/067.md). Test opening from disk offline, scripts on and off, keyboard access, narrow and desktop layout, long equations, contrast, controls, block boundaries, book transitions and print. Prompt 40 covers corrections, a verified rebuild and the annotated release tag.
+
 **Session 066.1 · 16 December 2026 · [Peano rigidity and the two parking problems](Sessions/066.1.md) · Foreword revision after prompt 37**
 
 [Before Euclid added one](Foundations/FOREWORD.md) now opens with the reason for the product in the proof of infinitely many primes. [Chapter 2](Chapters/CH02.md) makes the rotation argument explicit. [Chapter 23](Chapters/CH23.md#maxwells-demon) distinguishes conservation, symmetry and information prices. Its [Kolmogorov discussion](Chapters/CH23.md#goedel-diagonal) gives the exact fixed-width record for reversible sorting and a separate bound for one input. The [assembly plan](Foundations/ASSEMBLY.md) has 19 foreword routes. The updated chapter census gives 969 entries, 53,109 mathematical occurrences and 1,229 Lean excerpts.

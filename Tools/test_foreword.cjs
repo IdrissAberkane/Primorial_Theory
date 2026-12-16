@@ -5,9 +5,12 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
 const page = fs.readFileSync(process.argv[2], 'utf8');
 const source = fs.readFileSync(path.join(__dirname,'primorial_tensor.js'), 'utf8');
-const scripts = [...page.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)];
-assert.equal(scripts.length,1);
-assert(scripts[0][1].trim() === source.trim(), 'Different tensor script in preview');
+const scripts = [...page.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
+const edition = page.includes('id="lookup"');
+assert.equal(scripts.length, edition ? 2 : 1);
+for (const block of scripts) assert.equal(block[1], '');
+assert(scripts[0][2].trim() === source.trim(), 'Different tensor script');
+if (edition) assert(scripts[1][2].trim() === fs.readFileSync(path.join(__dirname,'navigation.js'),'utf8').trim());
 
 const nodes = new Map(), primes = [2,3,5,7,11,13];
 for (const [,id,attrs] of page.matchAll(/\bid="fw-([^"]+)"([^>]*)>/g)) {

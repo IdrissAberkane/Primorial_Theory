@@ -12,6 +12,8 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
+[The complete HTML candidate](Sessions/067.md) brings together the foreword, introduction and 27 chapters, including all 969 numbered entries. The [builder](Tools/edition_reader.py) places a searchable, self-contained book outside this repository. Open a result to follow links to its proof, examples, diagrams, cited results and partial Lean checks.
+
 [Peano rigidity and the two parking problems](Sessions/066.1.md) connects the revised foreword to the proofs in Chapters 2 and 23. The [offline reader](Tools/proof_reader.py) accepts the flag `--foreword-first` to open with Euclid’s argument. Choose any of the three starts in the table to follow six consecutive marks around the wheel of thirty.
 
 [Two lists, the same answers](Sessions/066.md) explores a pair of disjoint lists with identical residue histograms. Its [offline reader](Tools/proof_reader.py) includes 23 results from ten chapters, the full foreword, three shared chapter figures and the complete source files behind 34 partial Lean checks. The [evidence pass](Tools/proof_records.py) applies the rendering rules to every manuscript entry individually.
@@ -219,4 +221,10 @@ The check compares each derived file against a fresh reconstruction in memory. I
 
 The [grand roadmap](GRAND_ROADMAP.md) records the source coverage audit, proposed ninth book, numbered work sequence and release checks. The [session record](Sessions/029.md) gives the reproducible inventory and verification scope.
 
-The eventual deliverable is **one self-contained offline HTML**. The [assembly specification](Foundations/ASSEMBLY.md) records its requirements. Only the six original source files are HTML at this stage.
+The [assembly specification](Foundations/ASSEMBLY.md) calls for **one self-contained offline HTML file**. Build a verified candidate with Python and Pandoc from the manuscript root. Node is used for the two optional event tests. The reader needs only a browser with native MathML.
+
+~~~sh
+python3 -B Tools/edition_reader.py /tmp/Primorial_Theory.html
+node Tools/test_foreword.cjs /tmp/Primorial_Theory.html
+node Tools/test_lookup.cjs /tmp/Primorial_Theory.html
+~~~

@@ -2,6 +2,8 @@
 
 **16 December 2026 · [Planned continuation](ROADMAP.md#planned-continuation) · [Closing inventory of Book VIII](Chapters/CH24.md#inventory)**
 
+**Prompt 38 complete · [Single-file edition](Sessions/067.md).** All nine books have been assembled and checked against the text, source and evidence registers. Prompt 39 tests the reader and prompt 40 covers the verified release.
+
 **Foreword revision after prompt 37 · [Session 066.1](Sessions/066.1.md).** The revised reading copy connects the foreword to 19 results. The glossary has 88 entries. The two new formal checks bring the chapter count to 1,229 excerpts. Step 38 retains its place.
 
 **Prompt 37 complete · [Proofs, colour and Lean](Sessions/066.md).** The offline selection and all 16 foreword routes passed verification. The full source pass covers 969 entries and 1,227 partial Lean excerpts. [Prompt 38](GRAND_ROADMAP.md#09--prompts-3540--one-offline-html) is the author-directed assembly of the nine-book candidate.

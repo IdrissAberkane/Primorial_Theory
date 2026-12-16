@@ -2,7 +2,7 @@
 
 14 December 2026 · Session 029 · Baseline `472a0ad` · [Current state](STATE.md) · [Assembly specification](Foundations/ASSEMBLY.md)
 
-**16 December 2026 · Current position.** Prompts 01–37 are complete. [Session 064.2](Sessions/064.2.md) inserted the [foreword and frontispiece](Foundations/FOREWORD.md) as 35a. [Session 065](Sessions/065.md) tested the mathematics. [Session 066](Sessions/066.md) tested complete proofs, shared figures and scoped Lean evidence. [Session 066.1](Sessions/066.1.md) made the connection between Euclid, rotations, parking tariffs and description length explicit. [Step 38](#09--prompts-3540--one-offline-html) is next. Sections 01–04 record the original audit as of 14 December.
+**16 December 2026 · Current position.** Prompts 01–38 are complete. [Session 064.2](Sessions/064.2.md) inserted the [foreword and frontispiece](Foundations/FOREWORD.md) as 35a. [Session 065](Sessions/065.md) tested the mathematics. [Session 066](Sessions/066.md) tested complete proofs, shared figures and scoped Lean evidence. [Session 066.1](Sessions/066.1.md) made the connection between Euclid, rotations, parking tariffs and description length explicit. [Session 067](Sessions/067.md) assembled all nine books into one offline HTML file. [Step 39](#09--prompts-3540--one-offline-html) tests the complete reading experience. Sections 01–04 record the original audit as of 14 December.
 
 ## 01 · The decision
 

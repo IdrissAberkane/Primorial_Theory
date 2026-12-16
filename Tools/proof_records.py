@@ -165,6 +165,16 @@ class Render:
         self.pics=[]
         self.eqids=[]
 
+    def destination(self,path,label):
+        """A selection may lack the chapter, source or context of a full-edition link."""
+        return None
+
+    def mark_sections(self,source,key):
+        return source
+
+    def section_marker(self,block):
+        return None
+
     def reference(self,m):
         text=m[0]
         if text.startswith('Figure '):
@@ -194,7 +204,10 @@ class Render:
             label,path=match.groups()
             parts.append(prose(s[a:match.start()]))
             path=path.removeprefix('../')
-            if path in self.reg.plates and 'fig-'+self.reg.plates[path]['label'] in self.pictures:
+            dest=self.destination(path,label)
+            if dest:
+                parts.append(anchor(dest,label))
+            elif path in self.reg.plates and 'fig-'+self.reg.plates[path]['label'] in self.pictures:
                 parts.append(anchor('fig-'+self.reg.plates[path]['label'],label))
             elif path in self.units:
                 parts.append(anchor(unit_key(path),label))
@@ -259,12 +272,15 @@ class Render:
             for pos,roles in marks.items():
                 lines[pos]='\ue002'+' '.join(roles)+'\ue003'+lines[pos]
             source='\n'.join(lines[1:])
+        source=self.mark_sections(source,key)
         self.slots=[]
         def stash(m):
             self.slots.append(m[0])
             marker='\ue000'+str(len(self.slots)-1)+'\ue001'
             return '\n\n'+marker+'\n\n' if m[0].startswith(('$$',chr(96))) else marker
         safe=MATH.sub(stash,FENCE.sub(stash,source))
+        # A numbered item can resume immediately after the preceding explanation.
+        safe=re.sub(r'(?<=[.!?])\n(?=\d\. )','\n\n',safe)
         require('$' not in safe,self.ch+' unprotected dollar')
         blocks=re.split(r'\n[ \t]*\n',safe.strip())
         out=[]
@@ -273,6 +289,10 @@ class Render:
         for b in blocks:
             b=b.strip()
             if not b:
+                continue
+            mark=self.section_marker(b)
+            if mark is not None:
+                out.append(mark)
                 continue
             if pending:
                 require(b.startswith(('*Figure','**Figure')),pending+' unexpected caption '+b[:80])
@@ -311,7 +331,7 @@ class Render:
                 # Preserve the mathematical inputs. Omit only the archival source identifiers.
                 a,sep,z=b.partition('**Source passages.**')
                 if sep:
-                    keep=re.sub(r'^(?:\s*(?:[A-Z]+\.[A-Z][\d.]+)\s*[,.;]?)+','',z).strip()
+                    keep=re.sub(r'^(?:\s*(?:and\s+)?(?:\[VX §3\]\([^)]*\)|[A-Z]+\.[A-Z][\d.]+(?:–[A-Z]\d+)?)\s*[,.;]?)+','',z).strip()
                     b=a.strip()+(' '+keep if keep else '')
                 out.append('<p class="pt-inputs">'+self.inline(b)+'</p>')
                 continue
@@ -328,6 +348,9 @@ class Render:
                 out.append('<h4>'+self.inline(b.lstrip('# '))+'</h4>')
             elif b.startswith(('- ','* ')):
                 out.append('<ul>'+''.join('<li>'+self.inline(item)+'</li>' for item in re.split(r'\n[-*] ',b[2:]))+'</ul>')
+            elif re.match(r'^[1-9]\. ',b):
+                out.append('<ol start="'+b[0]+'">'+''.join('<li>'+self.inline(item)+'</li>'
+                           for item in re.split(r'\n\d+\. ',b[3:]))+'</ol>')
             else:
                 style=' class="pt-plain"' if b.startswith('**In plain English.') else ''
                 out.append('<p'+style+'>'+self.inline(b)+'</p>')
