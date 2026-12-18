@@ -9,6 +9,10 @@ The author authorized the full build in [session 067](../Sessions/067.md). Gener
 5. Produce one file named **Primorial_Theory.html**. Embed all styles, artwork, necessary scripts and fonts or rely on system fonts. Use no runtime imports, CDNs, external fetches, external data files or linked local dependencies. Keep mathematics and proofs readable without JavaScript.
 6. Verify all IDs, links and equation references. Test with networking disabled, inspect desktop and small-screen layouts and print output, and reconcile every entry and asset against the delivery inventory. Keep the editable sources and version history intact.
 
+## Discrepancy blowout charts in every version after v0.1
+
+Include a discrepancy blowout chart for every problem and conjecture mentioned in the edition. Apply the [contributor checklist](../CONTRIBUTING.md) to the complete text. Verify that every problem links to its chart in the offline book, every chart identifies its supporting argument or open step, and every row is readable on screen and in print. Record any missing chart as a release blocker.
+
 ## Title, foreword and living edition
 
 Show the book title, existing subtitle and edition v.0.1 once. Follow with [Before Euclid added one](FOREWORD.md), then the [abstract, wheel problem and reading guide](FRONT_MATTER.md), the contents and the nine books. The closing words of the foreword lead into the first worked problem. Preserve the essay’s first person. Keep noematics and integral tightness in the author’s voice, outside the numbered proofs.

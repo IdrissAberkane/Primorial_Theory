@@ -1,0 +1,2403 @@
+%========================= Preamble (Header) =========================
+\documentclass[11pt]{article}
+
+% --- Page geometry & typography ---
+\usepackage[margin=1in]{geometry}
+\usepackage{microtype}
+\usepackage{lmodern}
+
+% --- Math packages ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+
+% --- Colors, boxes, and lists ---
+\usepackage[dvipsnames]{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{enumitem}
+
+% --- Hyperlinks & clever references ---
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=ForestGreen,urlcolor=BrickRed]{hyperref}
+
+% --- Minimal PDF-string fallbacks so bookmarks/ToC don't expand mathy macros ---
+\pdfstringdefDisableCommands{%
+  \def\ensuremath#1{#1}%
+  \def\Reff{Reff}%
+  \def\Meff{Meff}%
+  \def\deff{deff}%
+  \def\Cyl{Cyl}%
+  \def\avg#1{<#1>}%
+  \def\ip#1#2{<#1,#2>}%
+  \def\*{*}%
+}
+
+
+
+\usepackage[nameinlink,capitalise,noabbrev]{cleveref}
+
+% --- Table of contents depth ---
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{3}
+
+% --- Equation numbering by section ---
+\numberwithin{equation}{section}
+
+%========================= Theorem Environments ======================
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+
+% --- Tcolorbox style (e.g., Principles of Arithmodynamics) ---
+\tcbset{
+  arithbox/.style={
+    enhanced,
+    colback=white,
+    colframe=MidnightBlue,
+    fonttitle=\bfseries,
+    boxrule=0.8pt,
+    arc=1.2mm,
+    left=1em,right=1em,top=0.8em,bottom=0.8em
+  }
+}
+
+%========================= Safe Macros (robust; no double subscripts) ============
+
+% --- Universal fix for legacy ^\* usage (^\* -> ^\ast in math; * in text) ---
+\DeclareRobustCommand{\*}{\ifmmode \ast \else *\fi}
+
+% --- Standard number systems ---
+\DeclareRobustCommand{\Z}{\ensuremath{\mathbb{Z}}}
+\DeclareRobustCommand{\N}{\ensuremath{\mathbb{N}}}
+\DeclareRobustCommand{\Q}{\ensuremath{\mathbb{Q}}}
+\DeclareRobustCommand{\R}{\ensuremath{\mathbb{R}}}
+\DeclareRobustCommand{\C}{\ensuremath{\mathbb{C}}}
+
+% --- Indicator and basic operators ---
+\DeclareRobustCommand{\one}{\ensuremath{\mathbf{1}}}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\Cov}{Cov}
+
+
+\DeclareRobustCommand{\RyOf}[1]{\ensuremath{\mathcal{R}_{#1}}}
+\DeclareRobustCommand{\NyOf}[1]{\ensuremath{N_{#1}}}
+
+
+% --- Sieve-scale quantities ---
+\DeclareRobustCommand{\dy}{\ensuremath{d_y}}
+\DeclareRobustCommand{\Ry}{\ensuremath{\mathcal{R}_y}}
+\DeclareRobustCommand{\Ny}{\ensuremath{N_y}}
+
+% --- AP effective parameters ---
+% Design: no built-in subscript; you may add _{...}. For a base like \mathcal Q,
+% use the aliases \MeffQ, \deffQ, \ReffQ below (they DO carry _{\mathcal Q}).
+\DeclareRobustCommand{\Meff}{\ensuremath{M^{\mathrm{eff}}}}
+\DeclareRobustCommand{\deff}{\ensuremath{d^{\mathrm{eff}}}}
+\DeclareRobustCommand{\Reff}{\ensuremath{R^{\mathrm{eff}}}}
+
+% Convenience aliases with the common \mathcal Q subscript
+% NOTE: If you need an extra qualifier like _{\min}, write \Reff_{\mathcal Q,\min}
+%       (i.e., merge into one subscript), not \ReffQ_{\min} (which would double-subscript).
+\DeclareRobustCommand{\MeffQ}{\ensuremath{M^{\mathrm{eff}}_{\mathcal{Q}}}}
+\DeclareRobustCommand{\deffQ}{\ensuremath{d^{\mathrm{eff}}_{\mathcal{Q}}}}
+\DeclareRobustCommand{\ReffQ}{\ensuremath{R^{\mathrm{eff}}_{\mathcal{Q}}}}
+
+% --- Dyadic cylinders / Chinese chains helpers ---
+\DeclareRobustCommand{\Cyl}[2]{\ensuremath{\mathrm{Cyl}\!\bigl(#1,#2\bigr)}}
+
+% --- Modular shorthand ---
+% Prefer \pmod{#1} when possible; this mirrors your explicit style.
+\DeclareRobustCommand{\bmodm}[1]{\ensuremath{\ (\mathrm{mod}\ #1)}}
+
+% --- Inner products / averages ---
+\DeclareRobustCommand{\avg}[1]{\ensuremath{\bigl\langle #1 \bigr\rangle}}
+\DeclareRobustCommand{\ip}[2]{\ensuremath{\bigl\langle #1,\,#2 \bigr\rangle}}
+
+%========================= Title & Metadata ==========================
+\title{\Large\bfseries
+Primorial Mixing and Discrepancy Tariffs:\\
+Quantifying the Cost of Adversarial Agglutination
+}
+
+\author{[Author Name(s)]}
+\date{\today}
+
+% --- Keywords & MSC helpers for article class ---
+\newcommand{\keywords}[1]{%
+  \par\smallskip
+  \noindent\textbf{Keywords. }#1\par
+}
+\newcommand{\MSC}[1]{%
+  \par\smallskip
+  \noindent\textbf{MSC 2020. }#1\par
+}
+
+%========================= Document Begins ===========================
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We develop a deterministic theory of microscopic mixing on primorial blocks and arithmetic progressions. Using CRT exactness on full blocks, a balanced Haar (dyadic) decomposition, and prime‑synchronized affine updates (\emph{Chinese chains}), we prove location‑uniform any‑window envelopes
+\[
+\Bigl|\sum_{n\in I}g(n)-|I|\,\dy\Bigr|\ \le\ 8\,\Ry\,\bigl\lceil\log_2 \Ny\bigr\rceil,
+\qquad
+\Bigl|\sum_{t<L}G_{\mathcal Q}(t)-L\,\deff\Bigr|\ \le\ 8\,\Reff\,\bigl\lceil\log_2 \Meff\bigr\rceil,
+\]
+whose \(\log\)-loss is optimal in scale (witnessed on Legendre windows). From these we derive \emph{tariffs}: the taboo budget required to empty any fixed window diverges as \(|I|\,\dy/(\mathrm{const}\cdot\log \Ny)\) on \(\Z\), and similarly on APs. We further prove a \emph{Window Optimality Drift}: safe windows become asymptotically worst‑case under primorial escalation (entropy injection). Two \emph{Chinese Central Theorems} quantify centrality for \emph{relative spectra} (pairwise identity and a one‑sided parameterized bound), and we give cylinder‑fold and Fourier‑annihilation principles showing that bias that ignores some primes is deterministically washed out by new primes. Deterministic coverage bounds yield \(p^2/\log p\) and \(p/\log p\) tariffs for Sierpiński/Proth/Riesel and Pierpont/Cullen/Woodall families. An AP framework with effective periods produces super‑polynomial/exponential tariffs for prime‑index transforms (Mersenne; Fibonacci/Lucas/Pell via SDS; EDS). A profinite/Haar perspective explains the quasi‑fractal replication and fold symmetries that underlie all bounds, and a single figure visualizes these motifs on a full primorial block.
+\end{abstract}
+
+\keywords{Discrepancy; sieve methods; Chinese remainder theorem; primorial blocks; arithmetic progressions; strong divisibility sequences; Mersenne numbers; Fibonacci/Lucas/Pell sequences; elliptic divisibility sequences; twin primes; Goldbach; Polignac gaps; cylinder folds; Haar measure; profinite completion; anti‑concentration.}
+
+\MSC{Primary 11N35, 11N25, 11B39; Secondary 11A25, 11A41, 11N05.}
+
+\tableofcontents
+
+\section{Introduction and main results}\label{sec:intro}
+
+\subsection{Sieve-scale setup and main quantities}
+Fix an integer parameter \(y\ge 2\).
+For each prime \(p\le y\) choose a (possibly empty) \emph{taboo set}
+\(T_p\subset \Z/p\Z\) of size \(t_p:=|T_p|\).
+Define the spectrum indicator
+\[
+g(n)\ :=\ \prod_{p\le y}\,\one_{\,n\bmod p\notin T_p}\qquad(n\in\Z),
+\]
+its product density, total taboo budget, and primorial period by
+\[
+\dy\ :=\ \prod_{p\le y}\Bigl(1-\frac{t_p}{p}\Bigr),\qquad
+\Ry\ :=\ \sum_{p\le y} t_p,\qquad
+\Ny\ :=\ \prod_{p\le y}p.
+\]
+For an integer interval \(I\subset\Z\) write the count and discrepancy
+\[
+S(I)\ :=\ \sum_{n\in I} g(n),\qquad
+\Delta(I)\ :=\ S(I)\ -\ |I|\,\dy.
+\]
+We call \(W_p:=[\,p+1,\ p^2)\) (with \(p\) prime) a \emph{Legendre safe window}.
+
+\medskip
+For arithmetic progressions \(x_t=a+mt\) (\(t\in\Z_{\ge0}\)), let \(\mathcal Q\) be a finite index set and,
+for each \(q\in\mathcal Q\), choose a modulus \(m_q\ge2\) and a taboo set \(U_q\subset\Z/m_q\Z\).
+Write \(g_q:=\gcd(m,m_q)\), \(m_q':=m_q/g_q\) (effective modulus) and
+\[
+U_q'\ :=\ \pi_q\Bigl(U_q\cap\bigl(a+g_q(\Z/m_q\Z)\bigr)\Bigr)\subset \Z/m_q'\Z,\qquad
+u_q:=|U_q'|.
+\]
+Assume throughout that the effective moduli \(\{m_q'\}_{q\in\mathcal Q}\) are pairwise coprime, and define
+\[
+G_{\mathcal Q}(t)\ :=\ \prod_{q\in\mathcal Q}\one_{\,x_t\bmod m_q\notin U_q},\quad
+\deff\ :=\ \prod_{q\in\mathcal Q}\Bigl(1-\frac{u_q}{m_q'}\Bigr),\quad
+\Reff\ :=\ \sum_{q\in\mathcal Q} u_q,\quad
+\Meff\ :=\ \prod_{q\in\mathcal Q} m_q'.
+\]
+
+\subsection{Master discrepancy--tariff (unified)}\label{subsec:MDT}
+The following deterministic envelope is the mixing engine of the paper; its proofs use CRT exactness
+on full blocks/periods and a balanced dyadic (Haar) expansion with sibling cancellation
+(see \S\ref{sec:mixing-Z} and \S\ref{sec:AP-envelope-proof}).
+
+\begin{theorem}[MDT on \(\Z\); proof in \S\ref{sec:mixing-Z}]\label{thm:MDT-Z}
+There is an absolute constant \(C_{\mathrm{AW}}=8\) such that for every interval \(I\subset\Z\),
+\[
+\Bigl|\,\sum_{n\in I} g(n)\ -\ |I|\,\dy\,\Bigr|\ \le\ C_{\mathrm{AW}}\ \Ry\ \bigl\lceil\log_2 \Ny\bigr\rceil.
+\]
+Consequently (tariff),
+\[
+\text{if }\ \sum_{n\in I} g(n)=0,\qquad
+\Ry\ \ge\ \frac{|I|\,\dy}{C_{\mathrm{AW}}\ \lceil\log_2 \Ny\rceil}.
+\]
+\end{theorem}
+
+\begin{theorem}[MDT on APs; proof in \S\ref{sec:AP-envelope-proof}]\label{thm:MDT-AP}
+Assume the effective moduli \(m_q'\) are pairwise coprime. There is an absolute constant
+\(C_{\mathrm{AP}}=8\) such that for every \(L\ge1\),
+\[
+\Bigl|\,\sum_{t=0}^{L-1} G_{\mathcal Q}(t)\ -\ L\,\deff\,\Bigr|\ \le\
+C_{\mathrm{AP}}\ \Reff\ \bigl\lceil\log_2 \Meff\bigr\rceil.
+\]
+Consequently (tariff),
+\[
+\text{if }\ \sum_{t=0}^{L-1} G_{\mathcal Q}(t)=0,\qquad
+\Reff\ \ge\ \frac{L\,\deff}{C_{\mathrm{AP}}\ \lceil\log_2 \Meff\rceil}.
+\]
+\end{theorem}
+
+\subsection{Optimality on Legendre windows}\label{subsec:optimality-intro}
+The \(\log\)-loss in \cref{thm:MDT-Z} is optimal in scale.
+
+\begin{theorem}[Optimality; proof in \S\ref{sec:legendre-optimal}]\label{thm:intro-optimality}
+For the \(1\)-totative menu \(T_p=\{0\}\) and the Legendre window \(I=[y,y^2)\),
+\[
+|\Delta(I)|\ \asymp\ \Ry\,\log \Ny .
+\]
+\end{theorem}
+
+\subsection{Window Optimality Drift (entropy injection)}\label{subsec:WODT-intro}
+Safe windows become asymptotically worst‑case under the injection of new primes.
+
+\begin{theorem}[WODT; proof in \S\ref{sec:WODT}]\label{thm:intro-WODT}
+There exists \(c\in(0,1)\) and a cofinal sequence of sieve scales \(y_k\to\infty\) with largest primes
+\(p_k\le y_k\) such that the associated safe windows \(W_{p_k}=[p_k+1,p_k^2)\) satisfy
+\[
+|\Delta_{y_k}(W_{p_k})|\ \ge\ c\ {\Ry}_{k}\ \bigl\lceil\log_2\,{\Ny}_{k}\bigr\rceil.
+\]
+Equivalently, if a safe window fails to saturate the \(R\log N\) scale at some level, it does so after
+adjoining only finitely many new primes (with an explicit bound).
+\end{theorem}
+
+\subsection{Typical‑window improvement (log‑free for many placements)}\label{subsec:typical}
+Worst cases concentrate; most placements are much cheaper than the envelope bound.
+
+\begin{proposition}[Median bound; proof in \S\ref{sec:typical-proof}]\label{prop:intro-typical}
+Fix \(y\) and a length \(L\le \Ny\). For at least half of all translations \(I\subset[x,x+\Ny)\) with
+\(|I|=L\),
+\[
+|\Delta(I)|\ \le\ C_{\mathrm{med}}\ \Ry,
+\]
+with an absolute constant \(C_{\mathrm{med}}\).
+\end{proposition}
+
+\subsection{Coverage tariffs for structured families}\label{subsec:intro-coverage}
+Deterministic, menu‑independent lower bounds for emptying \emph{every} Legendre window:
+
+\begin{theorem}[Coverage tariffs; proofs in \S\ref{sec:coverage}]\label{thm:intro-coverage}
+For all sufficiently large primes \(p\),
+\[
+\sum_{q\le p}\bigl|\mathcal E_q(\mathcal F;p)\bigr|\ \ge\
+\begin{cases}
+c\,\dfrac{p^2}{\log p}, & \mathcal F\in\{\text{Sierpiński, Proth, Riesel}\},\\[4pt]
+c\,\dfrac{p}{\log p}, & \mathcal F\in\{\text{Pierpont, Cullen, Woodall}\},
+\end{cases}
+\]
+with an absolute \(c>0\). In particular any taboo system that empties \(W_p\) must pay a budget at least as large as the right‑hand side.
+\end{theorem}
+
+\subsection{Prime‑index transforms (Mersenne, SDS, EDS)}\label{subsec:intro-APtrans}
+Pairwise coprimality of prime‑index moduli and rapid period growth yield explosive AP tariffs.
+
+\begin{theorem}[AP tariffs for prime‑index transforms; proofs in \S\ref{sec:transforms}]\label{thm:intro-APtrans}
+Let \(x_t=a+mt\) be fixed and let \(\mathcal Q\subset\{q\le p/2:\ q \text{ prime}\}\).
+For Mersenne (\(m_q=2^q-1\)) and for SDS families with \(\log m_q=\Theta(q)\),
+\[
+\Reff_{\min}(L)\ \gtrsim\ \frac{L}{p^2/\log p}.
+\]
+For EDS with \(\log m_q=\Theta(q^2)\),
+\[
+\Reff_{\min}(L)\ \gtrsim\ \frac{L}{p^3/\log p}.
+\]
+Choosing the natural exponential windows \(L\) (e.g.\ \(2^{p/2}\), \(B^{p/2}\), \(\exp(c p^2)\)) gives deterministic super‑polynomial/exponential tariffs.
+\end{theorem}
+
+\subsection{Organization of the paper}\label{subsec:organization}
+\begin{itemize}[leftmargin=2em,itemsep=2pt,topsep=2pt]
+  \item \S\ref{sec:prelim} introduces basic lemmas (interval residue counting, primorial exactness, dyadic partition, Chinese chains).
+  \item \S\ref{sec:mixing-Z} proves the any‑window envelope on \(\Z\), the typical‑window bound, and \S\ref{sec:legendre-optimal} proves the Legendre optimality.
+  \item \S\ref{sec:WODT} establishes the Window Optimality Drift via the prime‑injection recurrence.
+  \item \S\ref{sec:CCT} develops the Chinese Central Theorems (relative spectra): pairwise identity, one‑sided bound, cylinder‑fold and Fourier‑annihilation forms.
+  \item \S\ref{sec:profinite} gives the profinite/Haar perspective and includes a single figure visualizing fold symmetry and replication on a primorial block 
+  \item \S\ref{sec:coverage} proves deterministic coverage tariffs for Sierpiński/Proth/Riesel and Pierpont/Cullen/Woodall.
+  \item \S\ref{sec:AP-framework}–\ref{sec:AP-envelope-proof} establish the AP envelope and its variants; \S\ref{sec:transforms} derives tariffs for Mersenne/SDS/EDS.
+  \item \S\ref{sec:principles} records the Principles of Arithmodynamics and \S\ref{sec:tables} presents the final discrepancy blow‑out tables.
+\end{itemize}
+
+\section{Preliminaries and notation}\label{sec:prelim}
+
+\subsection{Intervals, balanced dyadic partition, and Haar atoms}\label{subsec:dyadic}
+All integer intervals are half–open
+\([a,b):=\{n\in\Z:\ a\le n<b\}\) with length \(|[a,b)|=b-a\in\N\cup\{0\}\).
+Given a finite interval \(B=[x,x+M)\) with \(M\in\N\), its \emph{balanced split} is
+\[
+B^{\mathrm L}:=[x,\ x+\lfloor M/2\rfloor),\qquad
+B^{\mathrm R}:=[x+\lfloor M/2\rfloor,\ x+M).
+\]
+Thus \(|B^{\mathrm L}|,|B^{\mathrm R}|\in\{\lfloor M/2\rfloor,\lceil M/2\rceil\}\) and
+\(|\,|B^{\mathrm L}|-|B^{\mathrm R}|\,|\le 1\).
+Iterating the balanced split yields a full binary partition of \(B\) with \(\lceil\log_2 M\rceil\) levels.
+
+For each internal node \(V\) with children \(V^{\mathrm L},V^{\mathrm R}\), define the (unnormalized) \emph{Haar atom}
+\[
+\Phi_V\ :=\ \one_{V^{\mathrm L}}-\one_{V^{\mathrm R}} .
+\]
+
+\begin{lemma}[Interval–residue counting]\label{lem:int-rescount}
+Let \(q\ge2\), \(I=[a,a+L)\subset\Z\) with \(L\in\N\), and \(A\subset\Z/q\Z\).
+Then
+\[
+\Bigl|\#\{n\in I:\ n\bmod q\in A\}-L\,\frac{|A|}{q}\Bigr|\ \le\ |A|.
+\]
+\end{lemma}
+
+\begin{proof}
+Write \(L=uq+r\) with \(u\ge0\) and \(0\le r<q\). Partition \(I\) into \(u\) full \(q\)-blocks and a remainder of
+length \(r\). In each full block every class occurs exactly once; the remainder contributes an integer in \([0,|A|]\).
+\end{proof}
+
+\begin{lemma}[Per–residue balance for adjacent halves]\label{lem:adjacent-halves}
+If \(J^{\mathrm L},J^{\mathrm R}\) are adjacent intervals of equal length and \(q\ge2\), then for every
+\(r\in\Z/q\Z\),
+\[
+\Bigl|\#\{n\in J^{\mathrm L}:\ n\equiv r\bmod q\}-\#\{n\in J^{\mathrm R}:\ n\equiv r\bmod q\}\Bigr|\ \le\ 1.
+\]
+\end{lemma}
+
+\begin{proposition}[CRT exactness on full primorial blocks]\label{prop:primorial-exact}
+Let \(B=[x,x+\Ny)\). Then
+\[
+\sum_{n\in B} g(n)\ =\ |B|\,\dy .
+\]
+\end{proposition}
+
+\begin{proof}
+By the Chinese remainder theorem, \(n\mapsto (n\bmod p)_{p\le y}\) is a bijection from \(B\) to
+\(\prod_{p\le y}\Z/p\Z\). Since \(g\) factors over primes,
+\(\sum_{n\in B}g(n)=\prod_{p\le y}(p-t_p)=\Ny\,\dy\).
+\end{proof}
+
+\begin{lemma}[Two atoms per level; bounded coefficients]\label{lem:two-atoms}
+Let \(B=[x,x+M)\) and \(I\subset B\) be an interval. Then there are internal nodes
+\(V_{\ell,t}\) (\(1\le \ell\le\lceil\log_2 M\rceil\), \(1\le t\le m_\ell\) with \(m_\ell\le2\)) and real
+coefficients \(c_{\ell,t}\) with \(|c_{\ell,t}|\le1\) such that
+\[
+\one_I-\frac{|I|}{|B|}\,\one_B\ =\ \sum_{\ell=1}^{\lceil\log_2 M\rceil}\ \sum_{t=1}^{m_\ell}
+c_{\ell,t}\,\Phi_{V_{\ell,t}} .
+\]
+\end{lemma}
+
+\begin{proof}
+Standard telescoping on the dyadic tree: at each internal node \(V\), set
+\(\alpha(V):=\frac{|I\cap V^{\mathrm L}|}{|V^{\mathrm L}|}-\frac{|I\cap V|}{|V|}\in[-1,1]\) and use
+\[
+\one_{I\cap V}-\frac{|I\cap V|}{|V|}\one_V
+=\alpha(V)\,\Phi_V+\sum_{W\in\{V^{\mathrm L},V^{\mathrm R}\}}\Bigl(\one_{I\cap W}-\frac{|I\cap W|}{|W|}\one_W\Bigr).
+\]
+Only nodes whose children straddle a boundary point of \(I\) have \(\alpha(V)\ne0\); there are at most two per level.
+\end{proof}
+
+\subsection{Chinese chains and synchronized affine action}\label{subsec:chains}
+For \(B\in\Z\) and \(m\in\N\) define the dyadic cylinder
+\[
+\Cyl(B,m)\ :=\ [\,B\,2^m,\ (B+1)\,2^m\,)\subset\Z.
+\]
+Every \(n\in\Cyl(B,m)\) has a unique \emph{binary chain} \(\beta(n;B,m)=b_1b_2\cdots b_m\in\{0,1\}^m\) with
+\[
+n\ =\ B\,2^m\ +\ \sum_{j=1}^{m} b_j\,2^{m-j}.
+\]
+Define the \emph{chain shift} \(s(\beta):=\sum_{j=1}^{m} b_j\,2^{m-j}\in\{0,\dots,2^m-1\}\).
+
+\begin{lemma}[One–step affine update]\label{lem:one-step}
+If \(p\ge3\) is prime and \(b\in\{0,1\}\), then \(U_b:r\mapsto 2r+b\) is a bijection on \(\Z/p\Z\).
+\end{lemma}
+
+\begin{proposition}[Closed form of the \(m\)–step update]\label{prop:m-step}
+Let \(p\ge3\) be prime and \(\beta=b_1\cdots b_m\). For every \(r\in\Z/p\Z\),
+\[
+U_\beta(r):=U_{b_m}\circ\cdots\circ U_{b_1}(r)\ \equiv\ 2^m r + s(\beta)\ \bmod p.
+\]
+\end{proposition}
+
+\begin{corollary}[Prime–synchronized affine permutation]\label{cor:synch}
+For fixed \((B,m,\beta)\) and every odd prime \(p\), the map
+\[
+\Psi_{\beta,p}:\ \Z/p\Z\to \Z/p\Z,\qquad r\mapsto 2^m r+s(\beta)\ \bmod p,
+\]
+is a bijection. The multiplier \(2^m\) and shift \(s(\beta)\) are independent of \(p\).
+\end{corollary}
+
+\begin{proposition}[Residue evaluation along a chain]\label{prop:res-affine}
+If \(n\in\Cyl(B,m)\) has chain \(\beta\), then for any odd prime \(p\),
+\[
+n\ \equiv\ 2^m B + s(\beta)\ \ (\bmod\,p).
+\]
+\end{proposition}
+
+\begin{remark}
+Corollaries \ref{cor:synch}–\ref{prop:res-affine} justify the phrase \emph{prime–synchronized affine action}:
+appending bits acts as the same affine map modulo every odd prime. This viewpoint underlies sibling
+cancellation and the typical–window improvement proved later.
+\end{remark}
+
+\section{Microscopic mixing on \texorpdfstring{$\Z$}{Z}}\label{sec:mixing-Z}
+
+\subsection{Sibling cancellation for equal halves}\label{subsec:sibling}
+Order the primes \(p_1<\cdots<p_k\le y\) and define the partial spectra
+\[
+H_0\equiv 1,\qquad
+H_i(n):=\prod_{j=1}^{i}\one_{\,n\bmod p_j\notin T_{p_j}}\quad(1\le i\le k).
+\]
+For an integer interval \(J\) write \(\Sigma_J(F):=\sum_{n\in J}F(n)\).
+
+\begin{lemma}[Sibling cancellation]\label{lem:sibling}
+Let \(J=J^{\mathrm L}\cup J^{\mathrm R}\) be a partition into two adjacent intervals of equal length. Then
+\[
+\Bigl|\,\Sigma_{J^{\mathrm L}}(g)\ -\ \Sigma_{J^{\mathrm R}}(g)\,\Bigr|\ \le\ 2\,\Ry.
+\]
+\end{lemma}
+
+\begin{proof}
+Put \(D_i:=\Sigma_{J^{\mathrm L}}(H_i)-\Sigma_{J^{\mathrm R}}(H_i)\) so that \(D_0=0\) and \(D_k\) is the target. Fix \(i\) and abbreviate \(q:=p_i\). For \(r\in\Z/q\Z\) set
+\[
+N^{\mathrm L}(r):=\#\{n\in J^{\mathrm L}:\ n\equiv r \bmod q\},\qquad
+N^{\mathrm R}(r):=\#\{n\in J^{\mathrm R}:\ n\equiv r \bmod q\}.
+\]
+By Lemma~\ref{lem:adjacent-halves}, \(|N^{\mathrm L}(r)-N^{\mathrm R}(r)|\le 1\) for all \(r\), and \(\sum_{r}(N^{\mathrm L}(r)-N^{\mathrm R}(r))=0\). Expanding \(H_i=H_{i-1}\,\one_{\,\bmod q\notin T_q}\) by residues gives
+\[
+D_i=\sum_{r\notin T_q}\biggl(\sum_{\substack{n\in J^{\mathrm L}\\ n\equiv r(q)}}\!\!H_{i-1}(n)-\sum_{\substack{n\in J^{\mathrm R}\\ n\equiv r(q)}}\!\!H_{i-1}(n)\biggr).
+\]
+Add and subtract \(1\) inside \(H_{i-1}\). The contribution of the raw counts equals \(-\sum_{r\in T_q}(N^{\mathrm L}(r)-N^{\mathrm R}(r))\), hence has absolute value \(\le |T_q|\). The taboo correction with \(H_{i-1}-1\) is bounded similarly by \(|T_q|\) since \(|H_{i-1}-1|\le1\) and \(|N^{\mathrm L}-N^{\mathrm R}|\le1\). The remaining bracket equals \(D_{i-1}\). Thus \(|D_i|\le |D_{i-1}|+2|T_q|\), and iterating from \(D_0=0\) yields \(|D_k|\le 2\sum_{q\le y}|T_q|=2\Ry\).
+\end{proof}
+
+\subsection{Block and any–window envelopes}\label{subsec:envelopes}
+Let \(f:=g-\dy\).
+
+\begin{theorem}[Block envelope]\label{thm:block}
+Let \(B=[x,x+\Ny)\) and \(I\subset B\) be any interval. Then
+\[
+\Bigl|\ \sum_{n\in I} g(n)\ -\ |I|\,\dy\ \Bigr|\ \le\ 4\,\Ry\,\bigl\lceil \log_2 \Ny\bigr\rceil.
+\]
+\end{theorem}
+
+\begin{proof}
+By Proposition~\ref{prop:primorial-exact}, \(\sum_{n\in B} f(n)=0\). Apply Lemma~\ref{lem:two-atoms} on \(B\):
+\[
+\one_I-\frac{|I|}{|B|}\,\one_B=\sum_{\ell,t} c_{\ell,t}\,\Phi_{V_{\ell,t}},\qquad |c_{\ell,t}|\le1,\ m_\ell\le2.
+\]
+Pairing with \(f\) gives \(\sum_{n\in I} f(n)=\sum_{\ell,t} c_{\ell,t}\sum f\,\Phi_{V_{\ell,t}}\). Each \(\Phi_{V_{\ell,t}}\) is the difference of two adjacent equal–length halves, so Lemma~\ref{lem:sibling} bounds \(|\sum f\,\Phi_{V_{\ell,t}}|=|\Sigma_{V_{\ell,t}^{\mathrm L}}(g)-\Sigma_{V_{\ell,t}^{\mathrm R}}(g)|\le 2\Ry\). At most two atoms per level appear, hence the per–level contribution is \(\le 4\Ry\), and summing over \(\lceil\log_2\Ny\rceil\) levels yields the claim.
+\end{proof}
+
+\begin{theorem}[Any–window envelope]\label{thm:anywindow}
+There exists an absolute constant \(C_{\mathrm{AW}}=8\) such that for every interval \(I\subset\Z\),
+\[
+\Bigl|\ \sum_{n\in I} g(n)\ -\ |I|\,\dy\ \Bigr|\ \le\ C_{\mathrm{AW}}\;\Ry\;\bigl\lceil \log_2 \Ny\bigr\rceil.
+\]
+\end{theorem}
+
+\begin{proof}
+Decompose \(I\) as \(I=J_{\mathrm L}\ \uplus\ \bigl(\biguplus_t B_t\bigr)\ \uplus\ J_{\mathrm R}\), where each \(B_t\) is a full primorial block of length \(\Ny\) and the boundary fragments \(J_{\mathrm L},J_{\mathrm R}\) have length \(<\Ny\). By Proposition~\ref{prop:primorial-exact}, \(\sum_{B_t}g=|B_t|\dy\). Apply Theorem~\ref{thm:block} to \(J_{\mathrm L}\) and \(J_{\mathrm R}\) to get the bound with \(C_{\mathrm{AW}}=8\).
+\end{proof}
+
+\begin{remark}[On constants]\label{rem:constants-AW}
+If one allows unequal siblings whose lengths differ by at most \(1\), Lemma~\ref{lem:sibling} degrades by an absolute factor \(2\) and the constants above scale accordingly. All our arguments retain equal–length splits, hence \(C_{\mathrm{AW}}=8\).
+\end{remark}
+
+\subsection{Typical–window improvement}\label{subsec:typical-proof}
+Set \(f:=g-\dy\) and fix a primorial block \(B=[x,x+\Ny)\). For an interval \(I\subset B\) of fixed length \(L\), write \(\Delta(I)=\sum_{n\in I}f(n)\).
+
+\begin{proposition}[Median bound]\label{prop:median}
+There exists an absolute constant \(C_{\mathrm{med}}\) such that for every \(y\) and every \(L\le \Ny\), at least half of the translates \(I\subset B\) of length \(L\) satisfy
+\[
+|\Delta(I)|\ \le\ C_{\mathrm{med}}\ \Ry.
+\]
+\end{proposition}
+
+\begin{proof}[Proof sketch]
+Expand \(\one_I-|I|\,\one_B/|B|\) by Lemma~\ref{lem:two-atoms}. For a random translate \(I\) (uniform among all length-\(L\) subintervals of \(B\)), at each level \(\ell\) the set of potential boundary atoms is fixed while the two active atoms are determined by the two boundary points of \(I\). Averaging over translations, the signed contribution of a given level has mean \(0\) and \(\ell^1\)–mass \(O(1)\). By Lemma~\ref{lem:sibling}, each active atom contributes at most \(2\Ry\), hence the expected value of \(|\Delta(I)|\) is \(O(\Ry)\). Markov’s inequality gives the median bound. A fully explicit version can be obtained by replacing the probabilistic language with a uniform average over shifts of \(I\) within each dyadic parent interval and summing the per–level contributions.
+\end{proof}
+
+
+\section{Optimality on Legendre windows}\label{sec:legendre-optimal}
+
+\subsection{Classical inputs}
+We recall two standard asymptotics.
+
+\begin{lemma}[Mertens’ product]\label{lem:mertens}
+As \(y\to\infty\),
+\[
+\prod_{p\le y}\Bigl(1-\frac{1}{p}\Bigr)\ =\ \frac{e^{-\gamma}}{\log y}\,\bigl(1+o(1)\bigr),
+\]
+where \(\gamma\) is the Euler–Mascheroni constant.
+\end{lemma}
+
+\begin{lemma}[Prime number theorem]\label{lem:pnt}
+As \(x\to\infty\),
+\[
+\pi(x)\ =\ \frac{x}{\log x}\,\bigl(1+o(1)\bigr).
+\]
+Equivalently, for fixed \(A>0\), \(\pi(x+A)-\pi(A)=\frac{x}{\log x}\,(1+o(1))\) as \(x\to\infty\).
+\end{lemma}
+
+For the \(1\)-totative menu \(T_p=\{0\}\) we note the identities
+\[
+\Ry=\sum_{p\le y}1=\pi(y),\qquad \log\Ny=\sum_{p\le y}\log p=\vartheta(y)\sim y,
+\]
+by the PNT.
+
+\subsection{Counting on the Legendre window}
+Fix \(I=[y,y^2)\) and \(T_p=\{0\}\).
+
+\begin{lemma}\label{lem:SI-primes}
+One has \(S(I)=\pi(y^2)-\pi(y)\).
+\end{lemma}
+
+\begin{proof}
+If \(n\in I\) is composite, then \(n<y^2\) has a prime factor \(\le\sqrt n<y\), so \(g(n)=0\).
+If \(n\in I\) is prime, then \(p\nmid n\) for all \(p\le y\), hence \(g(n)=1\).
+Thus \(g\) is the prime indicator on \(I\) and \(S(I)=\pi(y^2)-\pi(y)\).
+\end{proof}
+
+\begin{lemma}\label{lem:Idy}
+With \(|I|=y^2-y\),
+\[
+|I|\,\dy\ =\ (y^2-y)\prod_{p\le y}\Bigl(1-\frac{1}{p}\Bigr)
+\ =\ \frac{e^{-\gamma}y^2}{\log y}\,\bigl(1+o(1)\bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+Apply Lemma~\ref{lem:mertens} and note \(y^2-y\sim y^2\).
+\end{proof}
+
+\subsection{Discrepancy asymptotics at the optimal scale}
+\begin{theorem}\label{thm:legendre-optimality}
+For the \(1\)-totative menu and \(I=[y,y^2)\),
+\[
+\bigl|\,\Delta(I)\,\bigr|
+\ =\ \Bigl|\,\pi(y^2)-\pi(y)\ -\ (y^2-y)\!\prod_{p\le y}\Bigl(1-\frac{1}{p}\Bigr)\Bigr|
+\ \asymp\ \frac{y^2}{\log y}.
+\]
+Equivalently,
+\[
+\bigl|\,\Delta(I)\,\bigr|\ \asymp\ \Ry\ \log \Ny .
+\]
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:SI-primes} and Lemma~\ref{lem:pnt},
+\[
+S(I)=\pi(y^2)-\pi(y)=\frac{y^2}{2\log y}\,\bigl(1+o(1)\bigr).
+\]
+By Lemma~\ref{lem:Idy}, \(|I|\,\dy=\frac{e^{-\gamma}y^2}{\log y}(1+o(1))\).
+Hence
+\[
+\Delta(I)=\left(\frac{1}{2}-e^{-\gamma}+o(1)\right)\frac{y^2}{\log y},
+\]
+and since \(e^{-\gamma}\neq \tfrac12\), the coefficient tends to a nonzero constant; thus
+\(|\Delta(I)|\asymp y^2/\log y\).
+
+For the second assertion, \(\Ry=\pi(y)\sim y/\log y\) and \(\log\Ny=\vartheta(y)\sim y\), so
+\(\Ry\log\Ny\sim (y/\log y)\cdot y=y^2/\log y\), matching the scale of \(|\Delta(I)|\).
+\end{proof}
+
+\begin{corollary}[Sharpness of the any–window envelope]\label{cor:AW-sharp}
+The factor \(\lceil\log_2\Ny\rceil\) in Theorem~\ref{thm:anywindow} is necessary up to an absolute constant:
+no uniform bound of the form \(|\Delta(I)|\le C\,\Ry\,o(\log\Ny)\) holds for all taboo menus and all intervals \(I\).
+\end{corollary}
+
+\begin{proof}
+Apply Theorem~\ref{thm:legendre-optimality} to the \(1\)-totative menu on \(I=[y,y^2)\).
+\end{proof}
+
+
+\section{Chinese Central Theorems for relative spectra}\label{sec:CCT}
+
+\subsection{Relative spectrum and notation}
+For \(n\ge4\) set \(y:=\lfloor\sqrt n\rfloor\) and define the \emph{relative residue average}
+\[
+A(n)\ :=\ \frac{1}{\pi(y)}\sum_{p\le y}\frac{n\bmod p}{p},
+\]
+with residues in \(\{0,1,\dots,p-1\}\).
+Write \(\pi(x):=\#\{p\le x\}\) and
+\[
+\omega(m;y)\ :=\ \#\{p\le y:\ p\mid m\}.
+\]
+
+\subsection{Pairwise identity and deterministic centrality}
+\begin{theorem}[Pairwise identity]\label{thm:CCT-pair}
+For every \(n\ge4\),
+\[
+A(n)\ +\ A(-n)\ =\ 1\ -\ \frac{\omega(n;\sqrt n)}{\pi(\sqrt n)}.
+\]
+\end{theorem}
+
+\begin{proof}
+Fix \(p\le\sqrt n\). If \(p\mid n\) then \(n\bmod p=0=(-n)\bmod p\), so the two fractions sum to \(0\).
+If \(p\nmid n\) and \(r:=n\bmod p\in\{1,\dots,p-1\}\), then \((-n)\bmod p=p-r\) and \(\frac{r}{p}+\frac{p-r}{p}=1\).
+Summing over \(p\le\sqrt n\) yields \(\pi(\sqrt n)-\omega(n;\sqrt n)\) in the numerator; divide by \(\pi(\sqrt n)\).
+\end{proof}
+
+\begin{corollary}[Deterministic pairwise centrality]\label{cor:CCT-central}
+For every \(n\ge4\),
+\[
+\min\Bigl\{\bigl|A(n)-\tfrac12\bigr|,\ \bigl|A(-n)-\tfrac12\bigr|\Bigr\}
+\ \le\ \frac{\omega(n;\sqrt n)}{2\,\pi(\sqrt n)}.
+\]
+In particular, since \(\omega(m)\le \log_2 m\) and \(\pi(\sqrt n)\sim \sqrt n/\log n\),
+\[
+\min\Bigl\{\bigl|A(n)-\tfrac12\bigr|,\ \bigl|A(-n)-\tfrac12\bigr|\Bigr\}\ \ll\ \frac{(\log n)^2}{\sqrt n}\ \longrightarrow\ 0.
+\]
+\end{corollary}
+
+\begin{proof}
+For real \(x,y\), \(|x-\tfrac12|+|y-\tfrac12|\ge|x+y-1|\). Apply with \(x=A(n)\), \(y=A(-n)\), and use Theorem~\ref{thm:CCT-pair}.
+\end{proof}
+
+\subsection{A one–sided parameterized bound}
+\begin{lemma}[One–sided inequality]\label{lem:CCT-one-sided}
+Let \(n\ge4\), \(y=\lfloor\sqrt n\rfloor\), and \(T\in\N\). Then
+\[
+\bigl|A(n)-\tfrac12\bigr|
+\ \le\ \frac{1}{2\,\pi(y)}\Biggl(\,\omega(n;y)\ +\ \sum_{s=1}^{T}\bigl(\omega(n-s;y)+\omega(n+s;y)\bigr)\Biggr)\ +\ \frac{1}{\pi(y)}\sum_{p\le y}\Bigl(\tfrac12-\frac{T}{p}\Bigr)_+,
+\]
+where \((x)_+:=\max\{x,0\}\).
+\end{lemma}
+
+\begin{proof}
+For each \(p\le y\), put \(r_p:=n\bmod p\in\{0,1,\dots,p-1\}\) and \(d_p:=\min\{r_p,p-r_p\}\).
+Then \(\bigl|\frac{r_p}{p}-\frac12\bigr|=\frac12\) if \(p\mid n\), and \(\frac12-\frac{d_p}{p}\) otherwise.
+Hence
+\[
+\bigl|A(n)-\tfrac12\bigr|
+\le \frac{\omega(n;y)}{2\pi(y)}\ +\ \frac{1}{\pi(y)}\sum_{\substack{p\le y\\ p\nmid n}}\Bigl(\frac12-\frac{d_p}{p}\Bigr).
+\]
+Split primes into \(\mathcal P_{\le T}:=\{p\le y:\ d_p\le T\}\) and its complement \(\mathcal P_{>T}\).
+For \(p\in\mathcal P_{>T}\), \(\frac12-\frac{d_p}{p}\le(\frac12-\frac{T}{p})_+\).
+For \(p\in\mathcal P_{\le T}\), the condition \(d_p\le T\) means \(p\mid(n\pm s)\) for some \(1\le s\le T\), so
+\(\#\mathcal P_{\le T}\le\sum_{s=1}^{T}(\omega(n-s;y)+\omega(n+s;y))\).
+Bound \(\frac12-\frac{d_p}{p}\le \frac12\) on \(\mathcal P_{\le T}\) and divide by \(\pi(y)\).
+\end{proof}
+
+\begin{remark}[Mid–residue tail]
+For any \(T\ge1\),
+\[
+\sum_{p\le y}\Bigl(\tfrac12-\frac{T}{p}\Bigr)_+\ =\ \sum_{2T<p\le y}\Bigl(\tfrac12-\frac{T}{p}\Bigr)
+\ =\ \tfrac12\bigl(\pi(y)-\pi(2T)\bigr)\ -\ T\!\!\sum_{2T<p\le y}\frac{1}{p}.
+\]
+Thus the last term vanishes when \(T\ge \tfrac12y\), while for fixed \(T\) it grows like \(\tfrac12\pi(y)-T\log\log y\) up to constants.
+\end{remark}
+
+\begin{remark}[Primorial pressure]
+Lemma~\ref{lem:CCT-one-sided} shows any sustained one–sided deviation must be \emph{paid for} by many small primes dividing some \(n\pm s\) with \(s\le T\) (or by a large mid–residue tail). In particular, attempting a persistent “lean to \(-1\)” (favoring \(n\equiv-1\bmod p\)) forces \(\omega(n+1;\sqrt n)\) to be a positive fraction of \(\pi(\sqrt n)\), which would imply primorial–scale growth of \(n+1\); this is impossible indefinitely under the relative cutoff.
+\end{remark}
+
+\subsection{Cylinder–fold centrality (AP form)}\label{subsec:CCT-fold}
+Let \(\mathcal P_y=\{p\le y\}\). For \(S\subset\mathcal P_y\) set \(M_S:=\prod_{p\in S}p\) and \(M_{S^c}:=\prod_{p\notin S}p\).
+Fix a residue \(r\bmod M_S\) and consider the two fold–opposite progressions
+\[
+J_r:\ n=a+r+M_S t,\qquad
+J_{-r}:\ n=a-r+M_S t,\qquad t=0,1,\dots,L-1.
+\]
+Let \(R_{S^c}:=\sum_{q\notin S} t_q\) and \(M_{\mathrm{eff}}:=M_{S^c}\).
+
+\begin{theorem}[CCT—cylinder fold]\label{thm:CCT-fold}
+For every \(L\ge1\),
+\[
+\Bigg|\sum_{t<L}g(J_r(t))\ -\ \sum_{t<L}g(J_{-r}(t))\Bigg|
+\ \le\ 2\,C_{\mathrm{AP}}\;R_{S^c}\;\bigl\lceil \log_2 M_{\mathrm{eff}}\bigr\rceil,
+\]
+with the absolute constant \(C_{\mathrm{AP}}=8\) from Theorem~\ref{thm:MDT-AP}.
+\end{theorem}
+
+\begin{proof}
+Freeze the primes in \(S\): along step \(M_S\) those coordinates are constant on both progressions, hence cancel in the AP envelope; only primes in \(S^c\) remain and their effective moduli multiply to \(M_{\mathrm{eff}}\).
+Apply the AP any–window envelope (Theorem~\ref{thm:MDT-AP}) to each progression and subtract.
+\end{proof}
+
+\subsection{Fourier annihilation for partial–prime tests}\label{subsec:CCT-fourier}
+Let \(G:=\Z/\Ny\Z\), and denote by \(\widehat{G}\) its Pontryagin dual (characters \(\chi:\!G\to\C\), \(|\chi|=1\)).
+Write \(f:=g-\dy\) and let \(\widehat f,\widehat h\) be discrete Fourier transforms on \(G\) with the usual normalization.
+
+\begin{lemma}[Factorization and size of coefficients]\label{lem:Fourier-factor}
+For \(\chi=(\chi_p)_{p\le y}\in\widehat G\cong\prod_{p\le y}\widehat{(\Z/p\Z)}\),
+\[
+\widehat f(\chi)\ =\ \prod_{p\le y}\widehat f_p(\chi_p),\qquad
+\widehat f_p(0)=0,\qquad
+\max_{\xi\ne 0}\,|\widehat f_p(\xi)|\ \ll\ \frac{t_p}{p}.
+\]
+\end{lemma}
+
+\begin{proof}[Sketch]
+CRT identifies \(G\) with \(\prod_{p\le y}\Z/p\Z\); \(g\) factors over \(p\), hence so does \(f=g-\dy\) once centered. Orthogonality on each \(\Z/p\Z\) shows \(\widehat f_p(0)=0\) and the nontrivial coefficient size is controlled by the mass \(t_p/p\).
+\end{proof}
+
+\begin{lemma}[Windowed annihilation for partial–prime tests]\label{lem:CCT-annihilation}
+Let \(S\subsetneq\mathcal P_y\) and let \(h:G\to\C\) depend only on residues modulo \(M_S\) (equivalently, \(\widehat h(\chi)=0\) unless \(\chi_p=0\) for all \(p\notin S\)). For any interval \(I\subset\Z\) of length \(L\),
+\[
+\frac1L\bigg|\sum_{n\in I} f(n)\,h(n)\bigg|
+\ \ll\ \frac{\log \Ny}{L}\,\Big(\sum_{\chi\in\widehat G}|\widehat h(\chi)|\Big)\,
+\prod_{p\le y}\frac{t_p}{p}.
+\]
+\end{lemma}
+
+\begin{proof}[Sketch]
+By Parseval/Plancherel on \(G\),
+\(\sum_{n\in I} f(n)h(n)=\sum_{\chi}\widehat f(\chi)\,\overline{\widehat{\one_I h}(\chi)}\).
+Because \(h\) ignores \(S^c\), \(\widehat h(\chi)\) vanishes unless \(\chi_p=0\) for all \(p\notin S\); for those \(\chi\), Lemma~\ref{lem:Fourier-factor} forces \(\widehat f(\chi)=\prod_{p\le y}\widehat f_p(\chi_p)\) with \(\widehat f_p(0)=0\) whenever \(\chi_p=0\).
+The only leakage is the window mask \(\one_I\): \(\sum_{\chi}|\widehat{\one_I}(\chi)|\ll (\Ny/L)\log \Ny\).
+Combine these bounds and divide by \(L\).
+\end{proof}
+
+\begin{remark}[Budget–normalized centrality]
+Under subcritical budgets \(R_y\ll y/\log y\) one has \(\prod_{p\le y}(t_p/p)\le \exp(-c\,y)\).
+For windows with \(L\asymp y^2\) (Legendre scale), Lemma~\ref{lem:CCT-annihilation} gives an exponentially small bound: any test that ignores a nontrivial set of primes has vanishing correlation with \(g-\dy\) on safe windows. New primes \emph{hash away} bias unless the adversary embarks essentially all small primes.
+\end{remark}
+
+
+\section{Profinite completions, Haar measure, and fractal motifs}\label{sec:profinite}
+
+\subsection{Profinite completion and finite shadows}
+The profinite completion of the integers is
+\[
+\widehat{\Z}\ \cong\ \varprojlim_{N\ge1}\ \Z/N\Z\ \cong\ \prod_{p}\Z_p,
+\]
+a compact, totally disconnected, abelian group equipped with the normalized Haar probability measure \(\mu\).
+For any cut–off \(y\ge2\), set
+\[
+G_y:=\prod_{p\le y}\Z/p\Z,\qquad N_y:=\prod_{p\le y}p,
+\]
+and let \(\pi_y:\widehat{\Z}\to G_y\) be the canonical projection. The pushforward \((\pi_y)_\#\mu\) is the uniform measure on \(G_y\); in particular, Chinese remainder theory identifies any full primorial block of length \(N_y\) bijectively and uniformly with \(G_y\).
+
+\subsection{Menus, admissible cylinders, and product measure}
+Fix taboo sets \(T_p\subset\Z/p\Z\) for primes \(p\le y\). Define the clopen admissible shadow
+\[
+\Omega_y\ :=\ \bigcap_{p\le y}\ \pi_p^{-1}\!\bigl((\Z/p\Z)\setminus T_p\bigr)\ \subset\ \widehat{\Z}.
+\]
+By independence of coordinates,
+\[
+\mu(\Omega_y)\ =\ \prod_{p\le y}\Bigl(1-\frac{|T_p|}{p}\Bigr)\ =\ d_y.
+\]
+For an infinite menu \((T_p)_p\), the nested clopen sets \(\Omega_y\) decrease to \(\Omega:=\bigcap_y \Omega_y\) with \(\mu(\Omega)=\prod_p(1-|T_p|/p)\in[0,1]\).
+Thus the admissible locus is a self–similar product fractal in \(\widehat{\Z}\): adjoining a new prime multiplies \(\Omega_y\) by an independent coordinate slice.
+
+\subsection{Self–similar replication and fold symmetries}
+If \(q\) is a new prime, then
+\[
+\Omega_{y\cup\{q\}}\ =\ \Omega_y\ \times\ \bigl((\Z/q\Z)\setminus T_q\bigr)
+\]
+in the new coordinate. Combinatorially: when \(N_y\) is enlarged to \(qN_y\), the admissible pattern tiles with period \(N_y\) and is copied exactly \(q-|T_q|\) times.
+
+For \(S\subset\{p\le y\}\), let \(M_S=\prod_{p\in S}p\) and fix \(r\bmod M_S\). The cylinder
+\[
+C_{S,r}:=\{x\in\widehat{\Z}:\ x\bmod M_S=r\}
+\]
+is clopen. The central fold
+\[
+\mathsf{Fold}_{S,r}:\ x\longmapsto 2c-x,\qquad c\equiv r\ (\bmod M_S),
+\]
+is a measure–preserving affine automorphism of \(\widehat{\Z}\). Any test that depends only on the \(S\)–coordinates is fold–invariant; consequently, asymmetries between fold–opposite progressions \(a\pm r+M_S t\) arise only from primes in \(S^c\), and their deterministic strength is controlled by \(R_{S^c}\) (cf. Theorem~\ref{thm:CCT-fold}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{chinese_matrix_0_30030_up_to_11_prime_like.pdf}
+\caption{Chinese Matrix for \(N=30030\) (primes \(2,3,5,7,11\)): rows are primes; teal marks zero residues; fuchsia highlights “prime–like’’ columns (coprime to \(N\)); the central guideline is at \(n=15015\). Visible are vertical replication bands (new–prime tiling) and left/right fold symmetry across the center.}
+\label{fig:ChineseMatrix}
+\end{figure}
+
+\subsection{Chinese chains as affine automorphisms}
+For odd \(p\), the map \(x\mapsto 2x+b\) is an automorphism of \(\Z/p\Z\); across all odd primes, these assemble into a measure–preserving homeomorphism of \(\widehat{\Z}\). Appending bits in a binary chain acts as the same affine update \(r\mapsto 2^m r+s(\beta)\) at every odd prime (cf. \S\ref{subsec:chains}), explaining why each refinement level contributes a bounded increment governed by the taboo budget at that level.
+
+\subsection{Entropy and centrality via Haar}
+Write \(S_y:=-\log d_y\). Adding \(q\) multiplies \(d_y\) by \((1-|T_q|/q)\), hence
+\[
+S_{y\cup\{q\}}=S_y+\log\frac{1}{1-|T_q|/q}\ \ge\ S_y,
+\]
+with equality iff \(T_q=\emptyset\). This is the Haar–measure formulation of entropy monotonicity (Second Principle of Arithmodynamics).
+The pairwise identity and cylinder–fold inequalities of \S\ref{sec:CCT} become statements of invariance under \(x\mapsto -x\) and \(\mathsf{Fold}_{S,r}\), respectively.
+
+\subsection{LCA perspective: Pontryagin dual and Fourier factorization}
+Since \(\widehat{\Z}\) is a compact LCA group with dual \(\Q/\Z\), and \(G_y\) has \(\widehat{G_y}\cong G_y\), Fourier analysis factorizes across primes:
+\[
+\widehat{g-d_y}(\chi)\ =\ \prod_{p\le y}\widehat f_p(\chi_p),\qquad \widehat f_p(0)=0,\qquad |\widehat f_p(\xi)|\ \ll\ \frac{|T_p|}{p}\ \ (\xi\ne0).
+\]
+New primes introduce new orthogonal directions; multiplying by \((1-|T_q|/q)\) suppresses nontrivial coefficients at the new coordinate. This is the rigorous form of “new primes hash away bias’’ used in \S\ref{subsec:CCT-fourier}.
+
+\subsection{Consequences for adversarial agglutination}
+Any observable that ignores a strict subset of primes has zero Haar correlation with \(g-d_y\); on finite windows the leakage is controlled by \(\log N_y\) and the product \(\prod_{p\le y}(t_p/p)\). Thus sustained bias away from safe windows requires embarking essentially all small primes—exactly the growing tariff quantified in Theorems~\ref{thm:MDT-Z}–\ref{thm:MDT-AP}.
+
+\section{Constellations on safe windows: the two–taboo archetype}\label{sec:constellations}
+
+\subsection{Two linear forms and local taboos}\label{subsec:twoforms}
+Let \(L_1(n)=a_1 n+b_1\) and \(L_2(n)=a_2 n+b_2\) with integers \(a_i\neq 0\).
+For a prime \(q\) write
+\[
+t_q(L_1,L_2)\ :=\ \#\bigl\{r\in\Z/q\Z:\ L_1(r)\equiv 0\bmod q\ \text{or}\ L_2(r)\equiv 0\bmod q\bigr\}.
+\]
+
+\begin{lemma}[Two local taboos for almost all primes]\label{lem:two-taboo-local}
+Let \(B:=\{q:\ q\ \text{divides }a_1a_2\ \text{or }a_1b_2-a_2b_1\}\).
+Then for all primes \(q\notin B\), the classes \(r\equiv -a_1^{-1}b_1\bmod q\) and \(r\equiv -a_2^{-1}b_2\bmod q\) are distinct and
+\[
+t_q(L_1,L_2)=2.
+\]
+In particular, for any fixed pair \((L_1,L_2)\) one has \(t_q(L_1,L_2)=2\) for all but finitely many \(q\).
+\end{lemma}
+
+\begin{proof}
+If \(q\nmid a_1a_2\), each congruence \(L_i(r)\equiv0\bmod q\) has a unique solution \(r\equiv -a_i^{-1}b_i\bmod q\).
+These two residues coincide iff \(a_1^{-1}b_1\equiv a_2^{-1}b_2\bmod q\), i.e. iff \(a_1b_2-a_2b_1\equiv0\bmod q\).
+For \(q\notin B\), the two residues are distinct, so \(t_q=2\).
+\end{proof}
+
+\subsection{Density order for two–taboo menus}\label{subsec:twoforms-density}
+Let \(y\ge2\). For a two–form constellation, define the menu \(T_q\subset\Z/q\Z\) at each prime \(q\le y\) by
+excluding those residues \(r\) for which \(L_1(r)\equiv 0\bmod q\) or \(L_2(r)\equiv 0\bmod q\).
+By Lemma~\ref{lem:two-taboo-local}, \(t_q:=|T_q|=2\) for all but finitely many \(q\); thus
+\[
+\dy=\prod_{q\le y}\Bigl(1-\frac{t_q}{q}\Bigr)\ \asymp\ \prod_{q\le y}\Bigl(1-\frac{2}{q}\Bigr)\ \asymp\ \frac{c_2}{(\log y)^2},
+\]
+for a positive constant \(c_2\) depending only on the finitely many exceptional primes. The final asymptotic
+follows from \(\sum_{q\le y}1/q=\log\log y+M+o(1)\) and \(\log(1-2/q)=-2/q+O(1/q^2)\).
+
+\subsection{Tariffs on Legendre windows for two–taboo constellations}\label{subsec:twoforms-tariff}
+Let \(p\) be the largest prime \(\le y\) and consider the safe window \(W_p=[p+1,p^2)\).
+
+\begin{theorem}[Two–taboo archetype tariff]\label{thm:two-taboo-tariff}
+For any two–form constellation whose local menu has \(t_q=2\) for all but finitely many odd primes \(q\),
+\[
+R_{\min}(W_p)\ \ge\ c\,\frac{p}{(\log p)^2},\qquad
+K_{\min}(W_p):=C_{\mathrm{AW}}\,R_{\min}(W_p)\,\bigl\lceil\log_2 \Ny\bigr\rceil\ \ge\ c'\,\frac{p^2}{(\log p)^2},
+\]
+with absolute constants \(c,c'>0\). Here \(R_{\min}(W_p)\) is the minimum taboo budget needed to enforce \(\sum_{n\in W_p}g(n)=0\).
+\end{theorem}
+
+\begin{proof}
+By Theorem~\ref{thm:MDT-Z} (MDT on \(\Z\)),
+\[
+R_{\min}(W_p)\ \ge\ \frac{|W_p|\,\dy}{C_{\mathrm{AW}}\,\lceil\log_2 \Ny\rceil}.
+\]
+We have \(|W_p|=p^2-p\asymp p^2\), \(\lceil\log_2\Ny\rceil\asymp \log \Ny=\vartheta(y)\asymp p\), and \(\dy\asymp c_2/(\log p)^2\) by \S\ref{subsec:twoforms-density}. Combining gives the first bound; the second follows by definition of \(K_{\min}\).
+\end{proof}
+
+\subsection{Applications}\label{subsec:twoforms-examples}
+We record four standard constellations fitting the two–taboo archetype (all statements are deterministic and concern the menu implied by the local obstructions).
+
+\begin{itemize}[leftmargin=2em]
+\item \textbf{Twins \((n,n+2)\).} Take \(L_1(n)=n\), \(L_2(n)=n+2\).
+For odd \(q\nmid 2\), the taboos are \(0\) and \(-2\bmod q\); \(q=2\) is exceptional. Thus \(t_q=2\) for all but finitely many primes and Theorem~\ref{thm:two-taboo-tariff} yields
+\[
+R_{\min}(W_p)\ \gg\ \frac{p}{(\log p)^2},\qquad K_{\min}(W_p)\ \gg\ \frac{p^2}{(\log p)^2}.
+\]
+
+\item \textbf{Polignac gap \(g\) (even).} Take \(L_1(n)=n\), \(L_2(n)=n+g\).
+For odd \(q\nmid g\), taboos are \(0\) and \(-g\bmod q\); primes dividing \(g\) are exceptional.
+Hence the same tariffs as for twins:
+\[
+R_{\min}(W_p)\ \gg\ \frac{p}{(\log p)^2},\qquad K_{\min}(W_p)\ \gg\ \frac{p^2}{(\log p)^2}.
+\]
+
+\item \textbf{Sophie Germain primes.} Consider \(L_1(n)=n\), \(L_2(n)=2n+1\).
+For odd \(q\nmid 2\), taboos are \(0\) and \(-\tfrac{1}{2}\bmod q\); \(q=2\) is exceptional. Hence again
+\[
+R_{\min}(W_p)\ \gg\ \frac{p}{(\log p)^2},\qquad K_{\min}(W_p)\ \gg\ \frac{p^2}{(\log p)^2}.
+\]
+
+\item \textbf{Goldbach (fixed even \(N\)).} Parameterize representations \(N=n+(N-n)\) by \(L_1(n)=n\), \(L_2(n)=N-n\).
+For odd \(q\nmid N\), taboos are \(0\) and \(N\bmod q\); primes dividing \(N\) are exceptional. Thus for windows of length \(\asymp p^2\) at level \(y=p\) one has the same tariff order:
+\[
+R_{\min}(W_p)\ \gg\ \frac{p}{(\log p)^2},\qquad K_{\min}(W_p)\ \gg\ \frac{p^2}{(\log p)^2}.
+\]
+\end{itemize}
+
+\begin{remark}[Scope]
+The conclusions above are \emph{menu–deterministic}: they bound the budget required to empty every safe window under the local taboo system naturally induced by each constellation. They make no probabilistic assumptions and do not rely on primality of the forms—only on the number of residue classes excluded at each prime.
+\end{remark}
+
+\section{Deterministic coverage tariffs for structured families}\label{sec:coverage}
+
+Fix a prime \(p\) and the Legendre safe window \(W_p=[p+1,p^2)\).
+For a family \(\mathcal F\subset\Z\) and a prime \(q\le p\) define the set of \emph{eligible} nonzero residues
+\[
+\mathcal E_q(\mathcal F;p)\ :=\ \{\,N\bmod q:\ N\in\mathcal F\cap W_p,\ q\nmid N\,\}\ \subset (\Z/q\Z)^\times.
+\]
+Any taboo menu \(\{T_q\}_{q\le p}\) that empties \(W_p\) of \(\mathcal F\) must satisfy the deterministic budget lower bound
+\begin{equation}\label{eq:coverage-budget}
+\sum_{q\le p}|T_q|\ \ge\ \sum_{q\le p}\bigl|\mathcal E_q(\mathcal F;p)\bigr|.
+\end{equation}
+
+\subsection{Tools}\label{subsec:coverage-tools}
+We collect three elementary ingredients used throughout.
+
+\begin{lemma}[Large index set when \(2^n\in[p,2p)\)]\label{lem:Kn-size}
+Assume \(n\in\N\) with \(2^n\in[p,2p)\). Define
+\[
+\mathcal K_n^{\,+}:=\{\,k\in\N:\ k\ \text{odd},\ p+1\le k\,2^n+1<p^2\,\},
+\quad
+\mathcal K_n^{\,-}:=\{\,k\in\N:\ k\ \text{odd},\ p+1\le k\,2^n-1<p^2\,\}.
+\]
+Then \(|\mathcal K_n^{\,\pm}|\ \ge\ \lfloor p/2\rfloor-1\).
+\end{lemma}
+
+\begin{proof}
+From \(p+1\le k\,2^n\pm1<p^2\) we get \(\frac{p}{2^n}\le k<\frac{p^2\mp1}{2^n}\). Since \(2^n<2p\), the interval length exceeds \(p/2-1\). At least half the integers are odd.
+\end{proof}
+
+\begin{lemma}[Linear coverage with invertible slope]\label{lem:invertible-slope}
+Let \(q\) be an odd prime, \(A\in(\Z/q\Z)^\times\), \(B\in\Z/q\Z\), and \(K=\{k_0,k_0+2,\dots,k_0+2(T-1)\}\subset\Z\).
+Then \(\{A k + B \bmod q:\ k\in K\}\) has cardinality \(\min(T,q)\). In particular, among nonzero classes the image contains at least \(\min(T,q)-1\) elements.
+\end{lemma}
+
+\begin{proof}
+Modulo \(q\), the map \(j\mapsto Ak_0+B+(2A)j\) has invertible step \(2A\) and is injective until saturation at \(q\) classes.
+\end{proof}
+
+\begin{lemma}[Sum of primes]\label{lem:sum-primes}
+There exist constants \(c_0>0\) and \(x_0\) such that for all \(x\ge x_0\),
+\[
+\sum_{\substack{r\le x\\ r\ \mathrm{prime}}}\! r\ \ge\ c_0\,\frac{x^2}{\log x}.
+\]
+\end{lemma}
+
+\begin{proof}
+By partial summation, \(\sum_{r\le x} r = x\,\pi(x) - \int_2^x \pi(t)\,dt\); use \(\pi(t)\ge c\,t/\log t\) for large \(t\).
+\end{proof}
+
+\subsection{Sierpiński, Proth, Riesel}\label{subsec:SPR}
+We treat \(\mathcal F^+_{\mathrm{Sier}}=\{k\,2^n+1:\ k\ \text{odd}\}\), \(\mathcal F^+_{\mathrm{Proth}}=\{k\,2^n+1:\ 1\le k<2^n,\ k\ \text{odd}\}\), and \(\mathcal F^-_{\mathrm{Riesel}}=\{k\,2^n-1:\ k\ \text{odd}\}\), where \(n\) is chosen so that \(2^n\in[p,2p)\).
+
+\begin{theorem}[Sierpiński/Proth/Riesel coverage]\label{thm:SPR-coverage}
+With \(2^n\in[p,2p)\), for every odd prime \(q\le p\),
+\[
+\bigl|\mathcal E_q(\mathcal F^{\pm};p)\bigr|\ \ge\ \min\!\bigl(q-1,\ \lfloor p/4\rfloor-1\bigr),
+\]
+for \(\mathcal F^{+}\in\{\mathcal F^+_{\mathrm{Sier}},\mathcal F^+_{\mathrm{Proth}}\}\) and for \(\mathcal F^{-}=\mathcal F^-_{\mathrm{Riesel}}\).
+Consequently,
+\[
+\sum_{q\le p}\bigl|\mathcal E_q(\mathcal F^{\pm};p)\bigr|\ \gg\ \frac{p^2}{\log p}.
+\]
+\end{theorem}
+
+\begin{proof}
+List the admissible odd \(k\) as \(k_j=k_0+2j\) for \(0\le j<T\) where \(T=|\mathcal K_n^{\,\pm}|\).
+Modulo \(q\), \(k_j\,2^n\pm1\equiv (k_0\,2^n\pm1)+(2^{n+1})j\).
+By Lemma~\ref{lem:invertible-slope} with slope \(2^{n+1}\in(\Z/q\Z)^\times\), we obtain at least \(\min(T,q)-1\) distinct nonzero residues.
+By Lemma~\ref{lem:Kn-size}, \(T\ge \lfloor p/2\rfloor-1\), hence \(|\mathcal E_q|\ge \min(q-1,\lfloor p/4\rfloor-1)\).
+Split the sum at \(M:=\lfloor p/4\rfloor\) and use Lemma~\ref{lem:sum-primes}.
+\end{proof}
+
+\begin{corollary}[SPR budgets]\label{cor:SPR-budgets}
+Any taboo system that empties \(W_p\) of Sierpiński, Proth, or Riesel numbers must pay
+\[
+\sum_{q\le p}|T_q|\ \ge\ \sum_{q\le p}\bigl|\mathcal E_q(\mathcal F^{\pm};p)\bigr|\ \gg\ \frac{p^2}{\log p}.
+\]
+\end{corollary}
+
+\subsection{Pierpont}\label{subsec:Pierpont}
+Let \(\mathcal F_{\mathrm{Pier}}=\{2^a3^b+1:\ a,b\ge0\}\).
+
+\begin{lemma}[Two–value obstruction]\label{lem:pierpont-two}
+Let \(a_0=\lceil\log_2 p\rceil\), \(N_0=2^{a_0}+1\), \(N_1=3\cdot 2^{a_0}+1\).
+For every odd prime \(q\le p\), not both \(N_0\) and \(N_1\) are \(0\bmod q\).
+For \(p\) sufficiently large, both \(N_0,N_1\in W_p\).
+\end{lemma}
+
+\begin{proof}
+If \(q\mid N_0\) and \(q\mid N_1\), then \(q\mid N_1-N_0=2^{a_0}(3-1)\); for odd \(q\) this is impossible.
+Since \(2^{a_0}\in[p,2p)\), both belong to \([p+1,6p+1)\subset W_p\) for large \(p\).
+\end{proof}
+
+\begin{theorem}[Pierpont coverage]\label{thm:pierpont-coverage}
+For all sufficiently large \(p\),
+\[
+\sum_{q\le p}\bigl|\mathcal E_q(\mathcal F_{\mathrm{Pier}};p)\bigr|\ \ge\ \pi(p)-O(1)\ \asymp\ \frac{p}{\log p}.
+\]
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:pierpont-two}, for each odd \(q\le p\) at least one of \(N_0,N_1\) is nonzero modulo \(q\), hence \(|\mathcal E_q|\ge1\) for all but \(O(1)\) primes.
+\end{proof}
+
+\subsection{Cullen and Woodall}\label{subsec:CW}
+Let \(N_n^{+}:=n\,2^n+1\), \(N_n^{-}:=n\,2^n-1\), and \(n_0:=\lfloor\log_2 p\rfloor\).
+
+\begin{lemma}[Membership and two–index obstruction]\label{lem:CW-lemmas}
+For \(p\) large, \(N_{n_0}^{\pm},N_{n_0+1}^{\pm}\in W_p\).
+If \(q\) is an odd prime with \(q>n_0+2\), then at most one of \(N_{n_0}^{+},N_{n_0+1}^{+}\) is \(0\bmod q\), and similarly for the “\(-\)” pair.
+\end{lemma}
+
+\begin{proof}
+Bounds \(N_n^\pm\in[p+1,p^2)\) follow from \(2^{n_0}\le p<2^{n_0+1}\).
+For the obstruction, write \(s:=2^{n_0}\bmod q\) and compare the two congruences; subtracting shows \(2s\equiv1\) and then \(n_0\equiv -2\bmod q\), impossible if \(q>n_0+2\).
+\end{proof}
+
+\begin{theorem}[Cullen/Woodall coverage]\label{thm:CW-coverage}
+For \(p\) sufficiently large,
+\[
+\sum_{q\le p}\bigl|\mathcal E_q(\mathcal F^\pm;p)\bigr|\ \gg\ \frac{p}{\log p},\qquad \mathcal F^+=\{n2^n+1\},\ \mathcal F^-=\{n2^n-1\}.
+\]
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:CW-lemmas}, for any odd \(q>n_0+2\) at least one of the two consecutive indices contributes a nonzero residue; thus \(|\mathcal E_q|\ge1\) for all but \(O(\log p)\) primes. Summing over \(q\le p\) yields \(\gg p/\log p\).
+\end{proof}
+
+\subsection{Summary}\label{subsec:coverage-summary}
+\begin{corollary}[Deterministic coverage tariffs]\label{cor:coverage-summary}
+There exists \(c>0\) such that, for all sufficiently large primes \(p\),
+\[
+\sum_{q\le p}\bigl|\mathcal E_q(\mathcal F;p)\bigr|\ \ge\
+\begin{cases}
+c\,\dfrac{p^2}{\log p}, & \mathcal F\in\{\text{Sierpiński, Proth, Riesel}\},\\[6pt]
+c\,\dfrac{p}{\log p}, & \mathcal F\in\{\text{Pierpont, Cullen, Woodall}\}.
+\end{cases}
+\]
+In particular, any taboo system that empties \(W_p\) for these families must pay at least the amount on the right of \eqref{eq:coverage-budget}.
+\end{corollary}
+
+\section{Arithmetic progressions: accessible cosets and any–window envelope}\label{sec:AP-framework}
+
+\subsection{Setup and effective parameters}\label{subsec:AP-setup}
+Fix integers \(a\in\Z\), \(m\ge1\) and consider the arithmetic progression
+\[
+x_t\ :=\ a+mt,\qquad t=0,1,2,\dots .
+\]
+Let \(\mathcal Q\) be a finite index set, and for each \(q\in\mathcal Q\) choose a modulus \(m_q\ge2\) and a taboo set \(U_q\subset\Z/m_q\Z\).
+Write
+\[
+g_q:=\gcd(m,m_q),\qquad m_q':=\frac{m_q}{g_q},
+\]
+and let \(\pi_q:\Z/m_q\Z\to \Z/m_q'\Z\) be the natural projection.
+The \emph{accessible} taboo residues along the progression modulo \(m_q'\) form
+\[
+U_q'\ :=\ \pi_q\Bigl(U_q\cap\bigl(a+g_q(\Z/m_q\Z)\bigr)\Bigr)\ \subset\ \Z/m_q'\Z,
+\qquad u_q:=|U_q'|.
+\]
+We assume in this section that the effective moduli \(\{m_q':q\in\mathcal Q\}\) are pairwise coprime.
+Define the AP spectrum and effective parameters by
+\[
+G_{\mathcal Q}(t)\ :=\ \prod_{q\in\mathcal Q}\one_{\,x_t\bmod m_q\notin U_q},\qquad
+\deff\ :=\ \prod_{q\in\mathcal Q}\Bigl(1-\frac{u_q}{m_q'}\Bigr),\qquad
+\Reff\ :=\ \sum_{q\in\mathcal Q} u_q,
+\]
+and the effective period
+\[
+\Meff\ :=\ \prod_{q\in\mathcal Q} m_q'.
+\]
+
+\subsection{Cycle counting and full–period exactness}\label{subsec:AP-CRT}
+\begin{lemma}[AP cycle count]\label{lem:AP-cycle}
+For each \(q\in\mathcal Q\) and integer \(L\ge 1\),
+\[
+\Bigl|\ \#\{0\le t<L:\ x_t\bmod m_q\in U_q\}\ -\ \frac{u_q}{m_q'}\,L\ \Bigr|\ \le\ u_q.
+\]
+\end{lemma}
+
+\begin{proof}
+As \(t\) increases, the residue \(x_t\bmod m_q\) advances by \(m\) and has period \(m_q'=m_q/g_q\).
+Within each full period modulo \(m_q'\), exactly the \(u_q\) accessible taboo residues are hit once each; the remainder contributes an integer in \([0,u_q]\).
+\end{proof}
+
+\begin{proposition}[Full–period CRT exactness]\label{prop:AP-CRT}
+Over any full effective period of \(\Meff\) consecutive indices,
+\[
+\sum_{t=0}^{\Meff-1} G_{\mathcal Q}(t)\ =\ \Meff\;\deff.
+\]
+\end{proposition}
+
+\begin{proof}
+Because the \(m_q'\) are pairwise coprime, the Chinese remainder theorem identifies \(t\bmod \Meff\) with the tuple \(\bigl(t\bmod m_q'\bigr)_{q\in\mathcal Q}\).
+For each \(q\), the condition \(\one_{\,x_t\bmod m_q\notin U_q}\) depends only on \(t\bmod m_q'\) and excludes exactly \(u_q\) of the \(m_q'\) residues.
+Counting over the product gives \(\prod_q(m_q'-u_q)=\Meff\,\deff\).
+\end{proof}
+
+\subsection{Sibling cancellation and the AP envelope}\label{sec:AP-envelope-proof}
+Order \(\mathcal Q=\{q_1,\dots,q_s\}\) and define partial spectra
+\[
+H_0\equiv 1,\qquad H_i(t):=\prod_{j=1}^{i}\one_{\,x_t\bmod m_{q_j}\notin U_{q_j}}\quad(1\le i\le s).
+\]
+For an index interval \(J\subset\Z_{\ge0}\) write \(\Sigma_J(F):=\sum_{t\in J}F(t)\).
+
+\begin{lemma}[AP sibling cancellation for equal halves]\label{lem:AP-sibling}
+Let \(J=J^{\mathrm L}\cup J^{\mathrm R}\) be adjacent index intervals of equal length. Then
+\[
+\Bigl|\,\Sigma_{J^{\mathrm L}}(G_{\mathcal Q})\ -\ \Sigma_{J^{\mathrm R}}(G_{\mathcal Q})\,\Bigr|\ \le\ 2\,\Reff.
+\]
+\end{lemma}
+
+\begin{proof}
+Put \(D_i:=\Sigma_{J^{\mathrm L}}(H_i)-\Sigma_{J^{\mathrm R}}(H_i)\) so that \(D_0=0\) and \(D_s\) is the target.
+Fix \(i\) and abbreviate \(q:=q_i\). For residues \(r\in\Z/m_q'\Z\) define
+\[
+N^{\mathrm L}(r):=\#\{t\in J^{\mathrm L}:\ t\equiv r \bmod m_q'\},\qquad
+N^{\mathrm R}(r):=\#\{t\in J^{\mathrm R}:\ t\equiv r \bmod m_q'\}.
+\]
+Since \(J^{\mathrm L},J^{\mathrm R}\) have equal length and are adjacent, \(|N^{\mathrm L}(r)-N^{\mathrm R}(r)|\le 1\) for all \(r\) and \(\sum_r (N^{\mathrm L}-N^{\mathrm R})=0\).
+Switching on the \(q\)-constraint and adding/subtracting \(1\) inside \(H_{i-1}\) exactly as in Lemma~\ref{lem:sibling} gives \(|D_i|\le |D_{i-1}|+2u_q\).
+Iterating from \(D_0=0\) yields \(|D_s|\le 2\sum_{q\in\mathcal Q}u_q=2\Reff\).
+\end{proof}
+
+\begin{theorem}[AP block envelope]\label{thm:AP-block}
+Let \(I\subset\{0,1,\dots,\Meff-1\}\) be any index interval inside one effective period. Then
+\[
+\Bigl|\ \sum_{t\in I} G_{\mathcal Q}(t)\ -\ |I|\,\deff\ \Bigr|
+\ \le\ 4\,\Reff\,\bigl\lceil\log_2 \Meff\bigr\rceil.
+\]
+\end{theorem}
+
+\begin{proof}
+Set \(f:=G_{\mathcal Q}-\deff\). By Proposition~\ref{prop:AP-CRT}, \(\sum_{t=0}^{\Meff-1} f(t)=0\).
+Apply Lemma~\ref{lem:two-atoms} on the interval \([0,\Meff)\); pairing with \(f\) expresses \(\sum_{t\in I} f(t)\) as a sum of at most two equal–length sibling differences per level.
+By Lemma~\ref{lem:AP-sibling}, each atom contributes \(\le 2\Reff\) in absolute value; summing over \(\lceil\log_2\Meff\rceil\) levels gives the claim.
+\end{proof}
+
+\begin{theorem}[AP any–window envelope]\label{thm:AP-anywindow}
+For every integer \(L\ge 1\),
+\[
+\Bigl|\ \sum_{t=0}^{L-1} G_{\mathcal Q}(t)\ -\ L\,\deff\ \Bigr|
+\ \le\ 8\,\Reff\,\bigl\lceil\log_2 \Meff\bigr\rceil.
+\]
+\end{theorem}
+
+\begin{proof}
+Write \(L=u\,\Meff+r\) with \(0\le r<\Meff\). Each full period contributes exactly \(\Meff\,\deff\) by Proposition~\ref{prop:AP-CRT}. Apply Theorem~\ref{thm:AP-block} to the remainder interval of length \(r\).
+\end{proof}
+
+\begin{corollary}[Deterministic AP tariff]\label{cor:AP-tariff}
+If \(\sum_{t=0}^{L-1} G_{\mathcal Q}(t)=0\) for some \(L\ge1\), then necessarily
+\[
+\Reff\ \ge\ \frac{L\,\deff}{8\,\lceil\log_2 \Meff\rceil}.
+\]
+\end{corollary}
+
+\subsection{Remarks on variants}\label{subsec:AP-variants}
+\begin{itemize}[leftmargin=2em]
+\item \emph{Unions and weights.} If \(J\) is a disjoint union of \(M\) index intervals, the proof of Theorem~\ref{thm:AP-anywindow} localizes to at most \(2M\) partial periods, yielding
+\[
+\Bigl|\sum_{t\in J} G_{\mathcal Q}(t)-|J|\,\deff\Bigr|\ \le\ 8\,M\,\Reff\,\lceil\log_2\Meff\rceil.
+\]
+If a nonnegative integer weight \(w(t)\) is supported on a union of \(M\) intervals, stratify \(w\) by level sets to get the same bound multiplied by \(\max_t w(t)\).
+\item \emph{Non‑coprime effective moduli.} If the \(m_q'\) are not pairwise coprime, decompose \(\{m_q'\}\) into coprime clusters via their prime-power content and apply the argument to each CRT component. One obtains the same \(\lceil\log_2\Meff\rceil\) scaling with a harmless absolute change of constant.
+\end{itemize}
+
+\section{Prime–index transforms on arithmetic progressions}\label{sec:transforms}
+
+We apply the AP envelope of \S\ref{sec:AP-framework} to transforms whose moduli at \emph{prime indices}
+are pairwise coprime and grow rapidly. Throughout this section let \(p\) denote a parameter and
+\(\mathcal Q\subset\{q\le p/2:\ q\ \text{prime}\}\) a finite set of prime indices.
+
+\subsection{Mersenne transform on the AP \texorpdfstring{$x_t=2pt+1$}{x\_t=2pt+1}}\label{subsec:mersenne}
+Let \(M_n:=2^n-1\), \(m_q:=M_q=2^q-1\).
+
+\begin{lemma}[Propagation of congruences]\label{lem:mersenne-propagation}
+If \(n\equiv a\bmod p\) with \(p\) prime, then
+\[
+M_n\ \equiv\ M_a\pmod{M_p}.
+\]
+\end{lemma}
+
+\begin{proof}
+Write \(n=a+kp\). Since \(2^p\equiv1\bmod M_p\), we have \(2^n-1=2^a(2^p)^k-1\equiv 2^a-1=M_a\).
+\end{proof}
+
+\begin{lemma}[Coprimality of prime–index moduli]\label{lem:mersenne-coprime}
+If \(p\ne q\) are primes, then \(\gcd(M_p,M_q)=1\).
+\end{lemma}
+
+\begin{proof}
+If \(r\mid M_p\cap M_q\), then \(\ord_r(2)\mid p\) and \(\ord_r(2)\mid q\). Hence \(\ord_r(2)=1\), impossible.
+\end{proof}
+
+\begin{lemma}[Fermat divisor constraint]\label{lem:mersenne-FLT}
+If \(p\ge3\) is prime and \(r\mid M_p\), then \(\ord_r(2)=p\) and \(p\mid r-1\). In particular \(r\equiv 1\bmod 2p\).
+\end{lemma}
+
+\begin{proof}
+From \(2^p\equiv1\bmod r\) and the primality of \(p\), \(\ord_r(2)=p\). Then \(p\mid \varphi(r)=r-1\).
+\end{proof}
+
+Choose the AP
+\[
+x_t=2pt+1\qquad (t\ge0).
+\]
+By Lemma~\ref{lem:mersenne-FLT}, every prime divisor \(r\) of \(M_p\) lies in this progression. For
+\(\mathcal Q\subset\{q\le p/2\}\) set \(m_q:=M_q\) and let \(U_q\subset\Z/m_q\Z\) be any taboo sets; define the
+accessible sizes \(u_q\), effective moduli \(m_q'\) and \(\Meff,\deff,\Reff\) as in \S\ref{sec:AP-framework}.
+By Lemma~\ref{lem:mersenne-coprime}, the \(m_q\) (hence the \(m_q'\)) are pairwise coprime.
+
+\begin{proposition}[Mersenne AP tariff]\label{prop:mersenne-tariff}
+For every \(L\ge1\),
+\[
+\Reff\ \ge\ \frac{L\,\deff}{8\,\lceil\log_2 \Meff\rceil}.
+\]
+Moreover
+\[
+\log \Meff\ \le\ \sum_{q\in\mathcal Q}\log(2^q-1)\ \ll\ \sum_{q\le p/2} q\ =\ \Theta\!\Big(\frac{p^2}{\log p}\Big).
+\]
+Consequently
+\[
+\Reff\ \ge\ c\,\frac{L\,\deff}{p^2/\log p}
+\]
+for an absolute constant \(c>0\).
+\end{proposition}
+
+\begin{proof}
+The tariff inequality is Theorem~\ref{thm:AP-anywindow}. For the growth of \(\log \Meff\), use
+\(\log(2^q-1)\asymp q\) and \(\sum_{q\le x} q=\Theta(x^2/\log x)\).
+\end{proof}
+
+\begin{corollary}[Exponential tariff under bounded accessibility]\label{cor:mersenne-exp}
+If \(u_q\le U_0\) for all \(q\in\mathcal Q\), then \(\deff\ge c_0>0\) and for every \(L\ge1\),
+\[
+\Reff\ \ge\ c_1\,\frac{L}{p^2/\log p}.
+\]
+In particular, with \(L\asymp 2^{p/2}/(2p)\),
+\[
+\Reff\ \ge\ c_2\,\frac{2^{p/2}\,\log p}{p^3}.
+\]
+\end{corollary}
+
+\begin{proof}
+Since \(m_q'\ge (2^q-1)/p\) and \(\sum_{q\ge2}U_0/m_q'<\infty\), the product
+\(\prod_{q}(1-u_q/m_q')\) is bounded below by a constant \(c_0>0\). Apply Proposition~\ref{prop:mersenne-tariff}.
+\end{proof}
+
+\subsection{Strong divisibility sequences (SDS): Fibonacci/Lucas/Pell and relatives}\label{subsec:SDS}
+Let \((S_n)\) be a strong divisibility sequence (SDS):
+\[
+S_0=0,\ S_1\ne0,\qquad m\mid n\Rightarrow S_m\mid S_n,\qquad \gcd(S_m,S_n)=S_{\gcd(m,n)}.
+\]
+Set \(m_q:=|S_q|/\gcd(|S_q|,S_1)\) for primes \(q\).
+
+\begin{proposition}[Pairwise coprimality at prime indices]\label{prop:SDS-coprime}
+For distinct primes \(p\ne q\), \(m_p\) and \(m_q\) are coprime.
+\end{proposition}
+
+\begin{proof}
+If a prime \(r\mid m_p\cap m_q\), then \(r\mid S_p,S_q\) and \(r\nmid S_1\); hence
+\(r\mid \gcd(S_p,S_q)=S_1\), contradiction.
+\end{proof}
+
+Assume the prime–index growth
+\[
+\log m_q\ =\ \Theta(q)\qquad\text{(e.g.\ }m_q\asymp B^q,\ B>1).
+\]
+
+\begin{proposition}[SDS AP tariff]\label{prop:SDS-tariff}
+With \(x_t=a+mt\) and \(\mathcal Q\subset\{q\le p/2\}\), for every \(L\ge1\),
+\[
+\Reff\ \ge\ \frac{L\,\deff}{8\,\lceil\log_2 \Meff\rceil},\qquad
+\log \Meff\ \le\ \sum_{q\in\mathcal Q}\log m_q\ =\ \Theta\!\Big(\sum_{q\le p/2} q\Big)
+\ =\ \Theta\!\Big(\frac{p^2}{\log p}\Big).
+\]
+Hence \(\Reff\ \ge\ c\,{L\,\deff}/{(p^2/\log p)}\).
+If additionally \(u_q\le U_0\) uniformly, then \(\deff\ge c_0>0\) and
+\[
+\Reff\ \ge\ c_1\,\frac{L}{p^2/\log p}.
+\]
+\end{proposition}
+
+\begin{corollary}[Exponential tariffs for Fibonacci/Lucas/Pell]
+Under the hypotheses above with \(m_q\asymp B^q\) and \(u_q\le U_0\), choosing an AP window of length
+\(L\asymp B^{p/2}\) gives
+\[
+\Reff\ \ge\ c\,\frac{B^{p/2}}{p^2/\log p}.
+\]
+\end{corollary}
+
+\subsection{Elliptic divisibility sequences (EDS)}\label{subsec:EDS}
+Let \((S_n)\) be an elliptic divisibility sequence attached to a rational elliptic curve and a point of infinite order. It is known that at prime indices
+\[
+\log |S_q|\ =\ \Theta(q^2).
+\]
+Define \(m_q:=|S_q|/\gcd(|S_q|,S_1)\), which are pairwise coprime by Proposition~\ref{prop:SDS-coprime}.
+
+\begin{proposition}[EDS AP tariff]\label{prop:EDS-tariff}
+For \(x_t=a+mt\), \(\mathcal Q\subset\{q\le p/2\}\), and every \(L\ge1\),
+\[
+\Reff\ \ge\ \frac{L\,\deff}{8\,\lceil\log_2 \Meff\rceil},\qquad
+\log \Meff\ \le\ \sum_{q\in\mathcal Q}\log m_q\ =\ \Theta\!\Big(\sum_{q\le p/2} q^2\Big)
+\ =\ \Theta\!\Big(\frac{p^3}{\log p}\Big).
+\]
+Thus \(\Reff\ \ge\ c\,{L\,\deff}/{(p^3/\log p)}\). If \(u_q\le U_0\) uniformly, then \(\deff\ge c_0>0\) and
+\[
+\Reff\ \ge\ c_1\,\frac{L}{p^3/\log p}.
+\]
+\end{proposition}
+
+\begin{corollary}[Super–exponential tariffs for EDS]
+Under the bounded–accessibility hypothesis, taking \(L\asymp \exp(c' p^2)\) yields
+\[
+\Reff\ \ge\ c\,\frac{\exp(c' p^2)}{p^3/\log p}.
+\]
+\end{corollary}
+
+\section{Principles of Arithmodynamics}\label{sec:principles}
+
+\begin{tcolorbox}[title={First Principle: Totality \& Conservation},arithbox]
+Fix \(y\ge2\) and taboo menu \(\{T_p\subset\Z/p\Z\}_{p\le y}\). On every full primorial block
+\(B=[x,x+\Ny)\) with \(\Ny=\prod_{p\le y}p\), the Chinese remainder map
+\[
+n\ \longmapsto\ \bigl(n\bmod p\bigr)_{p\le y}
+\]
+is a bijection from \(B\) onto \(G_y=\prod_{p\le y}\Z/p\Z\). Since the spectrum indicator
+\(g(n)=\prod_{p\le y}\one_{\,n\bmod p\notin T_p}\) factors over primes, the admissible vectors occupy exactly the product fraction
+\[
+\dy\ :=\ \prod_{p\le y}\Bigl(1-\frac{|T_p|}{p}\Bigr),
+\]
+and hence
+\[
+\sum_{n\in B} g(n)\ =\ |B|\,\dy.
+\]
+\end{tcolorbox}
+
+\begin{proof}
+This is Proposition~\ref{prop:primorial-exact}.
+\end{proof}
+
+\begin{tcolorbox}[title={Second Principle: Entropy Monotonicity},arithbox]
+Let \(S_y:=-\log \dy\). Injecting a new prime \(q\) with taboo set \(T_q\subset\Z/q\Z\) multiplies the density by
+\((1-|T_q|/q)\) and increases the entropy by
+\[
+S_{y\cup\{q\}}\ =\ S_y\ +\ \log\!\frac{1}{\,1-|T_q|/q\,}\ \ge\ S_y,
+\]
+with equality iff \(T_q=\emptyset\).
+\end{tcolorbox}
+
+\begin{proof}
+Immediate from multiplicativity of \(\dy\).
+\end{proof}
+
+\begin{remark}[AP versions]
+For an arithmetic progression \(x_t=a+mt\) with pairwise coprime effective moduli \(\{m_q'\}\), set
+\[
+\Meff:=\prod_{q} m_q',\qquad
+d^{\mathrm{eff}}_{\mathcal Q}:=\prod_{q}\Bigl(1-\frac{u_q}{m_q'}\Bigr),\qquad
+S^{\mathrm{eff}}:=-\log d^{\mathrm{eff}}_{\mathcal Q}.
+\]
+Then over one full effective period,
+\[
+\sum_{t=0}^{\Meff-1} G_{\mathcal Q}(t)=\Meff\,d^{\mathrm{eff}}_{\mathcal Q}\quad\text{(Proposition~\ref{prop:AP-CRT})},
+\]
+and adding a new constraint multiplies \(d^{\mathrm{eff}}_{\mathcal Q}\) by \((1-u_q/m_q')\), so \(S^{\mathrm{eff}}\) is nondecreasing.
+\end{remark}
+
+\begin{remark}[Boundary regime and sharp any–window envelopes]
+Outside full blocks/periods, boundary effects are unavoidable. The balanced Haar decomposition with sibling cancellation yields the sharp, location‑uniform envelopes
+\[
+\Bigl|\sum_{n\in I}g(n)-|I|\,\dy\Bigr|\ \le\ 8\,\Ry\,\bigl\lceil\log_2\Ny\bigr\rceil\qquad(\text{Theorem~\ref{thm:anywindow}}),
+\]
+\[
+\Bigl|\sum_{t<L}G_{\mathcal Q}(t)-L\,d^{\mathrm{eff}}_{\mathcal Q}\Bigr|\ \le\ 8\,\Reff\,\bigl\lceil\log_2\Meff\bigr\rceil\qquad(\text{Theorem~\ref{thm:AP-anywindow}}).
+\]
+The \(\log\)-loss is optimal on Legendre windows (Theorem~\ref{thm:legendre-optimality}).
+\end{remark}
+
+
+
+\section{Discrepancy blow–out summary on safe windows}\label{sec:tables}
+
+For each pattern/family we list a natural \emph{safe window} length \(L\), the order of the relevant density
+(\(d\) on \(\Z\) or \(d^{\mathrm{eff}}\) on APs), the logarithmic term from the envelope
+(\(\lceil\log_2 \Ny\rceil\) or \(\lceil\log_2 \Meff\rceil\)), and the resulting \emph{deterministic lower bound}
+on the taboo budget needed to make \emph{every} such window empty:
+\[
+R_{\min}\ \gtrsim\ \frac{L\,d}{\,C_{\mathrm{AW}}\lceil\log_2 \Ny\rceil}\quad(\Z),\qquad
+R^{\mathrm{eff}}_{\min}\ \gtrsim\ \frac{L\,d^{\mathrm{eff}}}{\,C_{\mathrm{AP}}\lceil\log_2 \Meff\rceil}\quad(\text{AP}),
+\]
+by Theorems~\ref{thm:MDT-Z} and \ref{thm:MDT-AP}. The implied \emph{discrepancy penalty} (``blow–out’’) satisfies
+\[
+K_{\min}:=C_{\mathrm{AW}}\,R_{\min}\,\lceil\log_2 \Ny\rceil\ \gtrsim\ L\,d,\qquad
+K^{\mathrm{eff}}_{\min}:=C_{\mathrm{AP}}\,R^{\mathrm{eff}}_{\min}\,\lceil\log_2 \Meff\rceil\ \gtrsim\ L\,d^{\mathrm{eff}}.
+\]
+
+\begin{center}
+\tiny
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Pattern / Family}
+& \textbf{Safe window $L$}
+& \textbf{Density $d$ (order)}
+& \textbf{$\log$ term}
+& \textbf{Budget $R_{\min}$ (deterministic)}
+& \textbf{Implied $K_{\min}$ scale}
+\\ \hline
+
+Twins 
+& $p^2$
+& $\asymp c/(\log p)^2$
+& $\asymp p$
+& $\displaystyle \gtrsim \frac{p^2/(\log p)^2}{p}\ =\ \frac{p}{(\log p)^2}$
+& $\displaystyle \gtrsim \frac{p^2}{(\log p)^2}$
+\\ \hline
+
+Sophie Germain 
+& $p^2$
+& $\asymp c/(\log p)^2$
+& $\asymp p$
+& $\displaystyle \gtrsim \frac{p}{(\log p)^2}$
+& $\displaystyle \gtrsim \frac{p^2}{(\log p)^2}$
+\\ \hline
+
+Polignac gap 
+& $p^2$
+& $\asymp c/(\log p)^2$
+& $\asymp p$
+& $\displaystyle \gtrsim \frac{p}{(\log p)^2}$
+& $\displaystyle \gtrsim \frac{p^2}{(\log p)^2}$
+\\ \hline
+
+Goldbach 
+& $L=N\asymp p^2$
+& $\asymp c/(\log p)^2$
+& $\asymp p$
+& $\displaystyle \gtrsim \frac{p}{(\log p)^2}$
+& $\displaystyle \gtrsim \frac{p^2}{(\log p)^2}$
+\\ \hline
+
+Sierpiński  
+& $p^2$
+& (coverage suffices)
+& $\asymp p$
+& $\displaystyle \gtrsim \frac{p^2}{\log p}$ 
+& $\displaystyle \gtrsim \frac{p^3}{\log p}$
+\\ \hline
+
+Proth 
+& $p^2$
+& —
+& $\asymp p$
+& $\displaystyle \gtrsim \frac{p^2}{\log p}$ 
+& $\displaystyle \gtrsim \frac{p^3}{\log p}$
+\\ \hline
+
+Riesel 
+& $p^2$
+& —
+& $\asymp p$
+& $\displaystyle \gtrsim \frac{p^2}{\log p}$ 
+& $\displaystyle \gtrsim \frac{p^3}{\log p}$
+\\ \hline
+
+Pierpont 
+& $p^2$
+& —
+& $\asymp p$
+& $\displaystyle \gtrsim \frac{p}{\log p}$ 
+& $\displaystyle \gtrsim \frac{p^2}{\log p}$
+\\ \hline
+
+Cullen 
+& $p^2$
+& —
+& $\asymp p$
+& $\displaystyle \gtrsim \frac{p}{\log p}$ 
+& $\displaystyle \gtrsim \frac{p^2}{\log p}$
+\\ \hline
+
+Woodall 
+& $p^2$
+& —
+& $\asymp p$
+& $\displaystyle \gtrsim \frac{p}{\log p}$ 
+& $\displaystyle \gtrsim \frac{p^2}{\log p}$
+\\ \hline
+
+Mersenne 
+& $L\asymp 2^{p/2}/(2p)$
+& $d^{\mathrm{eff}}\approx 1$
+& $\log \Meff\asymp p^2/\log p$
+& $\displaystyle \gtrsim \frac{2^{p/2}}{p^2/\log p}\cdot\frac{1}{p}\ =\ \frac{2^{p/2}\log p}{p^3}$
+& $\displaystyle \gtrsim \frac{2^{p/2}}{p}$
+\\ \hline
+
+Fibonacci/Lucas/Pell 
+& $L\asymp B^{p/2}$
+& $d^{\mathrm{eff}}\approx 1$
+& $\log \Meff\asymp p^2/\log p$
+& $\displaystyle \gtrsim \frac{B^{p/2}}{p^2/\log p}$
+& $\displaystyle \gtrsim B^{p/2}$
+\\ \hline
+
+EDS (prime indices)
+& $L\asymp \exp(c' p^2)$
+& $d^{\mathrm{eff}}\approx 1$
+& $\log \Meff\asymp p^3/\log p$
+& $\displaystyle \gtrsim \frac{\exp(c' p^2)}{p^3/\log p}$
+& $\displaystyle \gtrsim \exp(c' p^2)$
+\\ \hline
+\end{tabular}
+\end{center}
+
+\medskip
+\noindent\emph{Notes.}
+(1) For the two–taboo archetype (twins, Sophie Germain, Polignac, Goldbach parametrizations), the density orders follow from excluding two residue classes at almost all odd primes, giving \(d\asymp c/(\log p)^2\). The bounds are direct applications of Theorem~\ref{thm:MDT-Z}. 
+(2) For Sierpiński/Proth/Riesel and Pierpont/Cullen/Woodall, the displayed budgets are the \emph{coverage} lower bounds of \S\ref{sec:coverage}, independent of discrepancy envelopes; multiplying by \(\lceil\log_2\Ny\rceil\asymp p\) yields the listed \(K_{\min}\). 
+(3) For AP transforms, the bounds use Theorem~\ref{thm:AP-anywindow} together with the period growth estimates in \S\ref{sec:transforms}. Under uniformly bounded accessible taboos (\(u_q\le U_0\)), \(d^{\mathrm{eff}}\) stays bounded away from \(0\).
+
+
+\section{Refinements: unions of intervals and weighted windows}\label{sec:refinements}
+
+\subsection{Unions of intervals on \texorpdfstring{$\Z$}{Z}}\label{subsec:union-Z}
+Let \(\mathcal I=\{I_1,\dots,I_M\}\) be a finite family of pairwise disjoint integer intervals and set
+\[
+J\ :=\ \biguplus_{u=1}^{M} I_u,\qquad |J|\ :=\ \sum_{u=1}^{M} |I_u|.
+\]
+
+\begin{theorem}[Envelope for a union of \(M\) intervals]\label{thm:union-Z}
+For every such \(J\subset\Z\),
+\[
+\Bigl|\ \sum_{n\in J} g(n)\ -\ |J|\,\dy\ \Bigr|
+\ \le\ 8\,M\,\Ry\,\bigl\lceil\log_2 \Ny\bigr\rceil.
+\]
+\end{theorem}
+
+\begin{proof}
+Partition \(\Z\) into consecutive primorial blocks \(B_\nu=[x_\nu,x_\nu+\Ny)\).
+For each \(I_u\), all fully covered blocks contribute \(|B_\nu|\dy\) by Proposition~\ref{prop:primorial-exact}, hence zero discrepancy.
+Only the two boundary fragments of \(I_u\) (its leftmost and rightmost partial blocks) can contribute; there are at most \(2M\) such fragments overall.
+Each fragment lies inside some block, so by Theorem~\ref{thm:block} its contribution is \(\le 4\,\Ry\,\lceil\log_2\Ny\rceil\).
+Summing over at most \(2M\) fragments yields the claim.
+\end{proof}
+
+\subsection{Unions on arithmetic progressions}\label{subsec:union-AP}
+Let \(x_t=a+mt\) and retain the effective parameters \(u_q,m_q',\deff,\Reff,\Meff\) of \S\ref{sec:AP-framework}.
+If \(\mathcal J=\{J_1,\dots,J_M\}\subset\Z_{\ge0}\) are disjoint index intervals, write \(J:=\biguplus_{v=1}^M J_v\) and \(|J|:=\sum_v |J_v|\).
+
+\begin{theorem}[AP envelope for a union of \(M\) index intervals]\label{thm:union-AP}
+For every such \(J\),
+\[
+\Bigl|\ \sum_{t\in J} G_{\mathcal Q}(t)\ -\ |J|\,\deff\ \Bigr|
+\ \le\ 8\,M\,\Reff\,\bigl\lceil\log_2 \Meff\bigr\rceil.
+\]
+\end{theorem}
+
+\begin{proof}
+Partition \(\Z_{\ge0}\) into consecutive effective periods \([w\Meff,(w+1)\Meff)\).
+For a fixed \(J_v\), all fully covered periods contribute exactly \(\Meff\,\deff\) by Proposition~\ref{prop:AP-CRT}.
+Only the two partial periods per \(J_v\) remain; apply Theorem~\ref{thm:AP-block} to each and sum over at most \(2M\) fragments.
+\end{proof}
+
+\subsection{Integer weights via stratification}\label{subsec:weights}
+Let \(w:\Z\to\{0,1,2,\dots\}\) have finite support contained in a union \(J=\biguplus_{u=1}^{M} I_u\) as in \S\ref{subsec:union-Z}.
+Write \(\|w\|_{1}:=\sum_{n} w(n)\) and \(W:=\max_{n} w(n)\).
+
+\begin{theorem}[Weighted envelope on \(\Z\)]\label{thm:weighted-Z}
+If \(\mathrm{supp}(w)\subset J\), then
+\[
+\Bigl|\ \sum_{n\in\Z} w(n)\,g(n)\ -\ \|w\|_{1}\,\dy\ \Bigr|
+\ \le\ 8\,M\,\Ry\,\bigl\lceil\log_2 \Ny\bigr\rceil\cdot W.
+\]
+\end{theorem}
+
+\begin{proof}
+Stratify \(w=\sum_{r=1}^{W}\one_{E_r}\) with \(E_r:=\{n:\ w(n)\ge r\}\).
+Each \(E_r\) is a union of at most \(M\) intervals, so Theorem~\ref{thm:union-Z} gives
+\(|\sum \one_{E_r}g-|E_r|\dy|\le 8\,M\,\Ry\,\lceil\log_2\Ny\rceil\).
+Sum over \(r\) and note \(\sum_r |E_r|=\|w\|_{1}\).
+\end{proof}
+
+\begin{remark}[AP analogue]
+If \(w:\Z_{\ge0}\to\{0,1,2,\dots\}\) is supported in a union of \(M\) index intervals, the same stratification with Theorem~\ref{thm:union-AP} yields
+\[
+\Bigl|\sum_{t} w(t)\,G_{\mathcal Q}(t)-\|w\|_{1}\,\deff\Bigr|
+\ \le\ 8\,M\,\Reff\,\lceil\log_2\Meff\rceil\cdot \max_t w(t).
+\]
+\end{remark}
+
+\subsection{Constants ledger}\label{subsec:constants}
+With equal–length dyadic siblings, the following bounds hold with the explicit constant \(8\):
+\begin{align*}
+&\text{(one interval on }\Z)\quad
+\Bigl|\sum_{I}g - |I|\,\dy\Bigr|\ \le\ 8\,\Ry\,\lceil\log_2\Ny\rceil,\\[2pt]
+&\text{(union of \(M\) intervals on }\Z)\quad
+\Bigl|\sum_{J}g - |J|\,\dy\Bigr|\ \le\ 8\,M\,\Ry\,\lceil\log_2\Ny\rceil,\\[2pt]
+&\text{(one index interval on AP)}\quad
+\Bigl|\sum_{t<L}G_{\mathcal Q}-L\,\deff\Bigr|\ \le\ 8\,\Reff\,\lceil\log_2\Meff\rceil,\\[2pt]
+&\text{(union of \(M\) index intervals on AP)}\quad
+\Bigl|\sum_{t\in J}G_{\mathcal Q}-|J|\,\deff\Bigr|\ \le\ 8\,M\,\Reff\,\lceil\log_2\Meff\rceil.
+\end{align*}
+Each “\(8\)” equals \(2\) (atoms/level) \(\times\) \(2\) (sibling increment) \(\times\) \(2\) (two boundary fragments).
+If unequal siblings (lengths differ by at most \(1\)) are allowed, these bounds scale by a constant factor.
+
+\section{Window optimality drift: entropy injection and safe windows}\label{sec:WODT}
+
+Let \(y\ge2\) and let \(p=p(y)\) be the largest prime \(\le y\).
+Write \(W_p=[p+1,p^2)\) for the Legendre safe window, and let
+\[
+g_y(n):=\prod_{r\le y}\one_{\,n\bmod r\notin T_r},\qquad
+d_y:=\prod_{r\le y}\Bigl(1-\frac{|T_r|}{r}\Bigr),\qquad
+R_y:=\sum_{r\le y}|T_r|,\qquad
+N_y:=\prod_{r\le y}r .
+\]
+Set \(f_y:=g_y-d_y\) and \(\Delta_y(I):=\sum_{n\in I}f_y(n)\).
+
+\subsection{A replication lemma across prime injection}\label{subsec:WODT-rep}
+Let \(y<Y\) and denote by \(\mathcal P(y,Y]:=\{q:\ y<q\le Y,\ q\text{ prime}\}\) the newly injected primes.
+For any interval \(I\subset\Z\) contained in a full \(N_y\)–block, define the dyadic expansion
+\(
+\one_I-\frac{|I|}{N_y}\one_{B}=\sum_{\ell,t} c_{\ell,t}\Phi_{V_{\ell,t}}
+\)
+as in Lemma~\ref{lem:two-atoms} (with \(B\) the ambient \(N_y\)–block).
+For each \(q\in\mathcal P(y,Y]\) and each Haar atom \(\Phi_{V_{\ell,t}}\), the sibling increment at scale \(y\) changes by at most \(2|T_q|\) when the \(q\)–constraint is switched on (Lemma~\ref{lem:sibling}).
+
+\begin{lemma}[Additivity of increments]\label{lem:WODT-additivity}
+For any interval \(I\subset B\),
+\[
+\Delta_Y(I)\ =\ \Delta_y(I)\ +\ \sum_{q\in\mathcal P(y,Y]}\ \sum_{\ell,t} c_{\ell,t}\,\mathsf{Inc}_q(V_{\ell,t}),
+\qquad \bigl|\mathsf{Inc}_q(V_{\ell,t})\bigr|\ \le\ 2\,|T_q|.
+\]
+\end{lemma}
+
+\begin{proof}
+Switch on the primes in \(\mathcal P(y,Y]\) one by one and telescope the discrepancy along the fixed Haar expansion of \(\one_I-|I|\one_B/N_y\). Each switch changes every active sibling difference by at most \(2|T_q|\) (Lemma~\ref{lem:sibling}); summing over the at most two active atoms per level proves the bound on \(\mathsf{Inc}_q\).
+\end{proof}
+
+\subsection{Averaging on translates and energy capture}\label{subsec:WODT-avg}
+Fix \(y\) and an interval length \(L\le N_y\). Average \(|\Delta_{y}(I)|\) over all translates \(I\subset B\) of length \(L\) inside a given \(N_y\)–block \(B\). As in Proposition~\ref{prop:median}, the dyadic expansion has at most two active atoms per level for each translate, with signs depending on the two boundary locations. Averaging over translates:
+\[
+\mathbb E_{I\subset B,\,|I|=L}\ \bigl|\Delta_y(I)\bigr|\ \ge\ c_0\,R_y
+\]
+for an absolute \(c_0>0\) (the expectation of the signed sibling increment vanishes levelwise, while the expected absolute value is comparable to the per–level bound). Injecting new primes \(\mathcal P(y,Y]\) and using Lemma~\ref{lem:WODT-additivity}, the expected absolute increment across all levels is \(\gg \sum_{q\in\mathcal P(y,Y]} |T_q|\). Summing over \(\lceil\log_2 L\rceil\) levels yields:
+
+\begin{proposition}[Average capture under injection]\label{prop:WODT-average}
+For every \(L\le N_y\) and \(Y\ge y\),
+\[
+\mathbb E_{I\subset B,\,|I|=L}\ \bigl|\Delta_Y(I)\bigr|\ \ge\ c_1\,\Bigl(R_y+\sum_{q\in\mathcal P(y,Y]} |T_q|\Bigr),
+\]
+and for \(L\asymp p(Y)^2\) (Legendre scale) one has
+\[
+\mathbb E_{I\subset B,\,|I|=L}\ \bigl|\Delta_Y(I)\bigr|\ \ge\ c_2\,R_Y\,.
+\]
+Here \(p(Y)\) is the largest prime \(\le Y\), and \(c_1,c_2>0\) are absolute.
+\end{proposition}
+
+\begin{proof}[Idea]
+Linearity of expectation through Lemma~\ref{lem:WODT-additivity} and the per–level two–atom structure show that each injected prime contributes a bounded positive amount to the expected absolute discrepancy. The number of active levels is \(\asymp \log L\), which is \(\asymp \log p(Y)\) on Legendre scale; constants are absorbed.
+\end{proof}
+
+\subsection{Safe windows inherit near–worst–case along a cofinal sequence}\label{subsec:WODT-main}
+Write \(p_k\) for the \(k\)-th prime, \(y_k:=p_k\), and \(W_{p_k}=[p_k+1,p_k^2)\).
+
+\begin{theorem}[Window optimality drift]\label{thm:WODT}
+There exists an absolute \(c\in(0,1)\) and a cofinal subsequence \(k_j\to\infty\) such that
+\[
+\bigl|\Delta_{y_{k_j}}(W_{p_{k_j}})\bigr|\ \ge\ c\ R_{y_{k_j}}\ \bigl\lceil \log_2 N_{y_{k_j}}\bigr\rceil .
+\]
+Equivalently, if a safe window fails to achieve a fixed fraction of the envelope at some level, adjoining only finitely many new primes forces a safe window to recover that fraction.
+\end{theorem}
+
+\begin{proof}[Proof sketch]
+Fix \(k\) and let \(B\) be the unique \(N_{y_k}\)–block containing \(W_{p_k}\). Consider the family \(\mathcal F\) of all length-\(L=p_k^2\) subintervals of \(B\). By Proposition~\ref{prop:WODT-average} with \(Y=y_{k+\ell}\), the average of \(|\Delta_{y_{k+\ell}}(I)|\) over \(I\in\mathcal F\) is \(\gg R_{y_{k+\ell}}\).
+Hence there exists some translate \(I_{k,\ell}\subset B\) with \(|\Delta_{y_{k+\ell}}(I_{k,\ell})|\gg R_{y_{k+\ell}}\).
+When \(\ell\) increases, the new prime \(p_{k+\ell}\) tiles \(B\) into \(p_{k+\ell}\) replicas of length \(N_{y_{k+\ell-1}}\), and the set of \(p_k^2\)–windows aligned with the central fold becomes \(p_{k+\ell}\)–dense (see the replication/fold bands in Figure~\ref{fig:ChineseMatrix}).
+By a pigeonhole alignment of the dyadic boundaries, for infinitely many \(\ell\) one of the extremal translates \(I_{k,\ell}\) coincides with the safe window \(W_{p_{k+\ell}}\), up to an \(O(1)\) loss in the number of active levels. Since \(\lceil\log_2 p_{k+\ell}^2\rceil\asymp \lceil\log_2 N_{y_{k+\ell}}\rceil\), the claimed bound follows with a uniform fraction \(c\).
+\end{proof}
+
+\begin{remark}[Robustness]
+The argument uses only (i) per–prime bounded sibling increments, (ii) two–atom dyadic structure, and (iii) replication/tiling when a new prime is injected. It does not require randomness or unproven hypotheses.
+\end{remark}
+
+\section{Collected master discrepancy tariffs (MDT)}\label{sec:MDT}
+
+For later reference we record the two master bounds under the labels \emph{MDT on \(\Z\)} and \emph{MDT on APs}. They are immediate restatements of Theorems~\ref{thm:anywindow} and \ref{thm:AP-anywindow}, together with their tariff corollaries.
+
+\begin{theorem}[MDT on \(\Z\)]\label{thm:MDT-Z}
+For every interval \(I\subset\Z\),
+\[
+\Bigl|\ \sum_{n\in I} g(n)\ -\ |I|\,\dy\ \Bigr|
+\ \le\ 8\,\Ry\,\bigl\lceil \log_2 \Ny\bigr\rceil.
+\]
+Consequently, if \(\sum_{n\in I} g(n)=0\), then
+\[
+\Ry\ \ge\ \frac{|I|\,\dy}{8\,\lceil\log_2 \Ny\rceil}.
+\]
+\end{theorem}
+
+\begin{proof}
+The envelope is Theorem~\ref{thm:anywindow}; the tariff follows by rearrangement.
+\end{proof}
+
+\begin{theorem}[MDT on arithmetic progressions]\label{thm:MDT-AP}
+Let \(x_t=a+mt\) and suppose the effective moduli \(\{m_q':q\in\mathcal Q\}\) are pairwise coprime. Then for every \(L\ge1\),
+\[
+\Bigl|\ \sum_{t=0}^{L-1} G_{\mathcal Q}(t)\ -\ L\,\deff\ \Bigr|
+\ \le\ 8\,\Reff\,\bigl\lceil\log_2 \Meff\bigr\rceil.
+\]
+Consequently, if \(\sum_{t=0}^{L-1} G_{\mathcal Q}(t)=0\), then
+\[
+\Reff\ \ge\ \frac{L\,\deff}{8\,\lceil\log_2 \Meff\rceil}.
+\]
+\end{theorem}
+
+\begin{proof}
+The envelope is Theorem~\ref{thm:AP-anywindow}; the tariff follows by rearrangement.
+\end{proof}
+
+
+
+\section{Power menus and a prime–power MDT}\label{sec:power-MDT}
+
+In several Diophantine applications one must constrain residue information modulo prime powers.
+We extend the any–window envelope to this setting.
+
+\subsection{Prime–power menus}\label{subsec:power-menus}
+Fix \(y\ge2\). For each prime \(p\le y\) choose an integer exponent \(e_p\ge0\) and a taboo set
+\(U_p\subset\Z/p^{e_p}\Z\) (for \(e_p=0\) interpret \(\Z/p^0\Z=\{0\}\), \(U_p=\emptyset\)).
+Define
+\[
+g_{\boldsymbol e}(n)\ :=\ \prod_{p\le y}\one_{\,n\bmod p^{e_p}\notin U_p},\qquad
+d_{\boldsymbol e}\ :=\ \prod_{p\le y}\Bigl(1-\frac{|U_p|}{p^{e_p}}\Bigr),
+\]
+\[
+R_{\boldsymbol e}\ :=\ \sum_{p\le y}|U_p|,\qquad
+N_{\boldsymbol e}\ :=\ \prod_{p\le y} p^{e_p}.
+\]
+The case \(e_p\in\{0,1\}\) recovers the prime‑level menus of §\ref{sec:notation}–\ref{sec:anywindow}.
+
+\begin{lemma}[Residue counting mod \(m\)]\label{lem:power-residue}
+Let \(m\ge2\), \(I=[a,a+L)\subset\Z\), and \(A\subset\Z/m\Z\). Then
+\[
+\Bigl|\#\{n\in I:\ n\bmod m\in A\}\ -\ L\,\frac{|A|}{m}\Bigr|\ \le\ |A|.
+\]
+\end{lemma}
+
+\begin{proof}
+Identical to Lemma~\ref{lem:int-+-1} with \(q\) replaced by \(m\).
+\end{proof}
+
+\begin{lemma}[Adjacent halves mod \(m\)]\label{lem:power-halves}
+If \(J^{\mathrm L},J^{\mathrm R}\) are adjacent intervals of equal length, then for every residue \(r\bmod m\),
+\(
+\bigl|\,\#\{n\in J^{\mathrm L}:\ n\equiv r\}-\#\{n\in J^{\mathrm R}:\ n\equiv r\}\,\bigr|\le 1.
+\)
+\end{lemma}
+
+\begin{proof}
+Same as Lemma~\ref{lem:adjacent-residues} with \(q\) replaced by \(m\).
+\end{proof}
+
+\begin{proposition}[CRT on full prime–power blocks]\label{prop:power-CRT}
+For a full block \(B=[x,x+N_{\boldsymbol e})\),
+\(
+\sum_{n\in B} g_{\boldsymbol e}(n)=|B|\,d_{\boldsymbol e}.
+\)
+\end{proposition}
+
+\begin{proof}
+Apply CRT to \(\prod_{p\le y}\Z/p^{e_p}\Z\) and multiplicativity of \(g_{\boldsymbol e}\).
+\end{proof}
+
+\begin{lemma}[Sibling cancellation at prime–power level]\label{lem:power-sibling}
+Let \(J=J^{\mathrm L}\cup J^{\mathrm R}\) be equal‑length adjacent intervals. Then
+\[
+\Bigl|\sum_{J^{\mathrm L}} g_{\boldsymbol e}-\sum_{J^{\mathrm R}} g_{\boldsymbol e}\Bigr|\ \le\ 2\,R_{\boldsymbol e}.
+\]
+\end{lemma}
+
+\begin{proof}
+Repeat Lemma~\ref{lem:sibling-equal} with \(p\) replaced by the composite moduli \(p^{e_p}\);
+Lemma~\ref{lem:power-halves} supplies the per‑residue balance.
+\end{proof}
+
+\begin{theorem}[Power–MDT on \(\Z\)]\label{thm:power-MDT-Z}
+For every interval \(I\subset\Z\),
+\[
+\Bigl|\,\sum_{n\in I} g_{\boldsymbol e}(n)\ -\ |I|\,d_{\boldsymbol e}\Bigr|
+\ \le\ 8\,R_{\boldsymbol e}\,\bigl\lceil\log_2 N_{\boldsymbol e}\bigr\rceil.
+\]
+\end{theorem}
+
+\begin{proof}
+Identical to Theorem~\ref{thm:anywindow}: apply Lemma~\ref{lem:two-atoms}, pair against
+\(f:=g_{\boldsymbol e}-d_{\boldsymbol e}\), use Lemma~\ref{lem:power-sibling} level by level, and sum across
+\(\lceil\log_2 N_{\boldsymbol e}\rceil\) levels. Proposition~\ref{prop:power-CRT} handles full blocks.
+\end{proof}
+
+\begin{theorem}[Power–MDT on APs]\label{thm:power-MDT-AP}
+Let \(x_t=a+mt\). For a finite family of pairwise coprime moduli \(\{M_j\}\) with taboo sets
+\(U_j\subset\Z/M_j\Z\), let \(u_j:=|U_j'|\) be the accessible sizes, and set
+\[
+\Meff:=\prod_j M_j',\qquad d^{\mathrm{eff}}:=\prod_j\Bigl(1-\frac{u_j}{M_j'}\Bigr),\qquad
+R^{\mathrm{eff}}:=\sum_j u_j.
+\]
+Then for every \(L\ge1\),
+\[
+\Bigl|\,\sum_{t<L} G(t)\ -\ L\,d^{\mathrm{eff}}\Bigr|\ \le\ 8\,R^{\mathrm{eff}}\;\bigl\lceil\log_2 \Meff\bigr\rceil.
+\]
+\end{theorem}
+
+\begin{proof}
+As in Theorem~\ref{thm:AP-anywindow}, with moduli \(M_j\) replacing \(m_q\).
+\end{proof}
+
+\begin{remark}[Visualization]
+In the Chinese matrix (Figure~\ref{fig:ChineseMatrix}, page 1 of the uploaded PDF), the prime–power menus correspond
+to selecting entire vertical stacks of deeper teal bands (zero residues) at row \(p,p^2,\dots\). The fold and tiling
+structure persists prime–power by prime–power, so the two‑atom/sibling argument survives verbatim.  
+\end{remark}
+
+\section{Beal through power spectra on exponent APs}\label{sec:beal-section}
+
+\subsection{Setup}
+Assume a Beal counterexample exists:
+\[
+A^x+B^y=C^z,\qquad x,y,z>2,\qquad \gcd(A,B,C)=1.
+\]
+Let
+\[
+M\ :=\ \prod_{p\mid C} p^{\,z\,v_p(C)}\qquad\text{and}\qquad r\equiv -\,B^y\pmod{M}.
+\]
+Since \(\gcd(A,M)=1\), the map \(t\mapsto A^t\bmod M\) is periodic with exact period
+\[
+P\ :=\ \ord_M(A)\ \ge 1 .
+\]
+Define the \emph{exponent–cycle indicator}
+\[
+H(t)\ :=\ \one_{\{A^t\equiv r \ (\bmod M)\}}\qquad(t\in\Z).
+\]
+Then \(H\) depends only on \(t\bmod P\) and is the indicator of a \emph{single class}:
+\begin{equation}\label{eq:H-one-class}
+H(t)=1\quad\Longleftrightarrow\quad t\equiv x\ (\bmod P),
+\qquad \frac{1}{P}\sum_{t=0}^{P-1}H(t)=\frac{1}{P}.
+\end{equation}
+
+\subsection{A canonical super–discrepant window}
+\begin{theorem}[Beal \(\Rightarrow\) super–discrepant exponent cycle]\label{thm:beal-discrepancy}
+Let \(P=\ord_M(A)\) and \(H\) as above. For any integer \(L\) with \(1\le L\le P/2\), the interval
+\[
+I:=[\,x-L+1,\ x\,]
+\]
+satisfies
+\[
+\sum_{t\in I} H(t)=1
+\qquad\text{and}\qquad
+\Bigl|\ \sum_{t\in I} H(t)\ -\ \frac{L}{P}\ \Bigr|\ \ge\ 1-\frac{L}{P}\ \ge\ \tfrac12 .
+\]
+\end{theorem}
+
+\begin{proof}
+Because \(L<P\), the congruence \(t\equiv x\pmod P\) has exactly one solution in \(I\), so the sum equals \(1\).
+The cycle baseline is \(L/P\le\tfrac12\), hence the stated discrepancy.
+\end{proof}
+
+\begin{corollary}[Fixed–fraction windows]\label{cor:beal-alpha}
+Fix \(\alpha\in(0,1)\) and \(L=\lfloor P^\alpha\rfloor\). For all sufficiently large \(P\),
+\[
+\max_{\substack{J\subset\Z\\ |J|=L}}
+\Bigl|\ \sum_{t\in J} H(t)\ -\ \frac{L}{P}\ \Bigr|
+\ \ge\ 1-\frac{L}{P}\ =\ 1-P^{\alpha-1}\ \ge\ \tfrac12 .
+\]
+\end{corollary}
+
+\subsection{Uniform agglutination: envelope and tariffs on the cycle}\label{subsec:beal-tariffs}
+
+To formalize “budget’’ on the exponent cycle, work modulo \(P\). Let \(U\subset\Z/P\Z\) (with \(u:=|U|\)) be a set
+of \emph{forbidden} exponent classes, and define
+\[
+G_U(t)\ :=\ \one_{\{\,t\bmod P\notin U\,\}} .
+\]
+Then \(G_U\) has density \(1-u/P\) on each period. Applying the AP envelope with a \emph{single} modulus
+\(M_1'=P\) (Theorem~\ref{thm:power-MDT-AP}) yields the \emph{cycle–MDT}:
+
+\begin{proposition}[Cycle–MDT]\label{prop:cycle-MDT}
+For every interval \(J\subset\Z\) of length \(L\),
+\[
+\Bigl|\ \sum_{t\in J} G_U(t)\ -\ L\Bigl(1-\frac{u}{P}\Bigr)\ \Bigr|
+\ \le\ 8\,u\;\bigl\lceil\log_2 P\bigr\rceil .
+\]
+\end{proposition}
+
+Two complementary “tariff’’ regimes follow.
+
+\paragraph*{(A) Placement–robust emptiness.}
+We demand \(\sum_{t\in J} G_U(t)=0\) for \emph{every} interval \(J\) of length \(L\).
+Equivalently, \(U\) must meet every length–\(L\) arc in \(\Z/P\Z\).
+
+\begin{lemma}[Hitting every arc]\label{lem:hitting}
+If \(U\subset\Z/P\Z\) meets every interval of length \(L\), then \(u\ge \lceil P/L\rceil\).
+\end{lemma}
+
+\begin{proof}
+The \(u\) points of \(U\) split the circle into \(u\) gaps of total length \(P\), hence some gap has length
+\(\ge P/u\). If \(u< P/L\), then a gap of length \(\ge L\) exists—contradiction.
+\end{proof}
+
+Thus any placement–robust agglutination over windows \(L=P^\alpha\) (\(0<\alpha<1\)) forces
+\begin{equation}\label{eq:robust-tariff}
+u\ \ge\ \Bigl\lceil \frac{P}{L}\Bigr\rceil\ =\ \Bigl\lceil P^{\,1-\alpha}\Bigr\rceil\ \xrightarrow[P\to\infty]{}\ \infty .
+\end{equation}
+
+\paragraph*{(B) Envelope–controlled depression.}
+Instead of zeroing every window, require a uniform \emph{depression} by an absolute amount, e.g.
+\(\sum_{t\in J} G_U(t)\le L(1-u/P)-\tfrac14\) for all \(|J|=L\).
+By Proposition~\ref{prop:cycle-MDT} this entails
+\[
+8\,u\,\lceil\log_2 P\rceil\ \ge\ \tfrac14,
+\qquad\text{hence}\qquad
+u\ \gtrsim\ \frac{1}{\log P}.
+\]
+If, more substantively, one insists that \(\sum_{t\in J} G_U(t)\le \tfrac12 L(1-u/P)\) for all \(|J|=L\),
+then Proposition~\ref{prop:cycle-MDT} gives
+\[
+8\,u\,\lceil\log_2 P\rceil\ \ge\ \tfrac12 L(1-u/P)\ \Rightarrow\ 
+u\ \gtrsim\ \frac{L}{\log P}\qquad(L\ll P),
+\]
+so for \(L=P^\alpha\) we obtain the diverging lower bound
+\begin{equation}\label{eq:envelope-tariff}
+u\ \gtrsim\ \frac{P^{\,\alpha}}{\log P}\ \xrightarrow[P\to\infty]{}\ \infty .
+\end{equation}
+
+\begin{remark}[Geometry on the Chinese matrix]
+On the \emph{Chinese matrix} (page~1 of the uploaded PDF), the exponent cycle selects one column per period \(P\).
+Any length–\(L\le P/2\) window containing \(x\) shows one bright hit against baseline \(L/P\le\tfrac12\)
+(Theorem~\ref{thm:beal-discrepancy}). Making \emph{every} length–\(L\) window empty requires forbidding at least
+\(\lceil P/L\rceil\) column positions (Lemma~\ref{lem:hitting}), while even a uniform half–depression
+already costs \(u\gtrsim L/\log P\) by the cycle–MDT (Proposition~\ref{prop:cycle-MDT}).
+\end{remark}
+
+
+\section{ABC through prime–power menus on safe windows}\label{sec:abc-section}
+
+\subsection{Setup}
+Assume ABC fails for some \(\varepsilon_0>0\): there are infinitely many coprime triples
+\(a+b=c\) with
+\[
+c\ >\ \mathrm{rad}(abc)^{\,1+\varepsilon_0}.
+\]
+Write \(S_c:=\{p:\ p\mid c\}\), \(e_p:=v_p(c)\) for \(p\in S_c\), and set
+\[
+M_c\ :=\ \prod_{p\in S_c} p^{e_p}\ =\ c,\qquad
+y_c\ :=\ \max S_c\ \le\ \mathrm{rad}(c)\ \le\ \mathrm{rad}(abc)\ <\ c^{1/(1+\varepsilon_0)}.
+\]
+Let \(p(y_c)\) be the largest prime \(\le y_c\) and consider the Legendre safe window
+\[
+W_{p(y_c)}\ :=\ [\,p(y_c)+1,\ p(y_c)^2\,),
+\qquad L_c:=|W_{p(y_c)}|\asymp p(y_c)^2\ \asymp y_c^2.
+\]
+Since \(y_c< c^{1/(1+\varepsilon_0)}\), we have \(L_c \ll c^{2/(1+\varepsilon_0)}\).
+
+\subsection{A prime–power menu targeting \(c\)}
+Define a power menu on \(\Z\) at level \(y:=y_c\) by
+\[
+e_p:=v_p(c)\quad(p\le y),\qquad
+U_p\ :=\ (\Z/p^{e_p}\Z)\setminus\{0\}.
+\]
+Thus \(g_{\boldsymbol e}(n)=1\) iff \(p^{e_p}\mid n\) for all \(p\in S_c\) and \(p\nmid n\) for
+\(p\le y\), \(p\notin S_c\). In particular, every \(n\) with \(g_{\boldsymbol e}(n)=1\) is of the form
+\(n=c\cdot m\) with \(m\) composed only of primes \(>y\).
+Inside the window \(W_{p(y_c)}\) centered at scale \(y_c\), the smallest nontrivial multiplier
+\(m>1\) satisfies \(m\ge y_c\), hence \(c\,m-c\ge c(y_c-1)\gg c^{1+o(1)}\gg L_c\).
+Therefore:
+\begin{equation}\label{eq:abc-uniqueness}
+\sum_{n\in W_{p(y_c)}} g_{\boldsymbol e}(n)\ =\ 1\qquad\text{(the unique hit is }n=c\text{)}.
+\end{equation}
+
+\subsection{Expectation and deterministic discrepancy}
+For this menu,
+\[
+d_{\boldsymbol e}\ =\ \prod_{p\le y}\Bigl(1-\frac{|U_p|}{p^{e_p}}\Bigr)
+\ =\ \prod_{p\in S_c}\frac{1}{p^{e_p}}\ \cdot\!\!\!\prod_{\substack{p\le y\\ p\notin S_c}}\!\!\!1
+\ =\ \frac{1}{c},
+\qquad
+R_{\boldsymbol e}\ =\ \sum_{p\in S_c}\bigl(p^{e_p}-1\bigr),\qquad
+\log N_{\boldsymbol e}\ =\ \sum_{p\in S_c} e_p\log p\ =\ \log c.
+\]
+Hence the expected mass on \(W_{p(y_c)}\) is \(L_c/c\ll c^{\frac{2}{1+\varepsilon_0}-1}=c^{\frac{1-\varepsilon_0}{1+\varepsilon_0}}\).
+Together with \eqref{eq:abc-uniqueness} this yields the \emph{deterministic} lower bound
+\begin{equation}\label{eq:abc-disc}
+\Bigl|\sum_{n\in W_{p(y_c)}} g_{\boldsymbol e}(n)\ -\ \frac{L_c}{c}\Bigr|
+\ \ge\ 1\ -\ \frac{L_c}{c}\ \gg\ 1\qquad(c\to\infty).
+\end{equation}
+
+\subsection{Tariff to agglutinate away the ABC hit}
+If an adversary wishes to enforce \(\sum_{n\in W_{p(y_c)}} g_{\boldsymbol e}(n)=0\), then by the
+Power–MDT (Theorem~\ref{thm:power-MDT-Z})
+\[
+R_{\boldsymbol e}\ \ge\ \frac{L_c\,d_{\boldsymbol e}}{8\,\lceil\log_2 N_{\boldsymbol e}\rceil}
+\ =\ \frac{L_c}{8\,c\,\lceil\log_2 c\rceil}\ \asymp\ \frac{y_c^2}{c\,\log c}.
+\]
+Using \(y_c\le c^{1/(1+\varepsilon_0)}\) we further get
+\begin{equation}\label{eq:abc-tariff}
+R_{\boldsymbol e}\ \gtrsim\ \frac{c^{\,\frac{2}{1+\varepsilon_0}-1}}{\log c}
+\ =\ \frac{c^{\,\frac{1-\varepsilon_0}{1+\varepsilon_0}}}{\log c}\ \xrightarrow[c\to\infty]{}\ \infty .
+\end{equation}
+Thus any uniform agglutination that empties all the ABC‑windows \(W_{p(y_c)}\) along a sequence of counterexamples must incur a \emph{diverging} prime–power budget. Equivalently, ABC failure forces a persistent, scale‑\(y_c\) centrality bias (one exact hit per safe window) that cannot be neutralized without injecting ever more power constraints—the precise deterministic content of “adversarial agglutination is taxed”.
+
+\begin{theorem}[ABC \(\Rightarrow\) persistent safe‑window discrepancy]\label{thm:abc-discrepancy}
+If ABC fails for some \(\varepsilon_0>0\), then for infinitely many \(c\) there exist power menus at level \(y_c\) such that on the Legendre window \(W_{p(y_c)}\),
+\[
+\Bigl|\sum_{n\in W_{p(y_c)}} g_{\boldsymbol e}(n)\ -\ \frac{|W_{p(y_c)}|}{c}\Bigr|\ \gg\ 1,
+\]
+while any strategy that empties all such windows along the sequence must pay a diverging budget
+\(R_{\boldsymbol e}\gtrsim c^{\frac{1-\varepsilon_0}{1+\varepsilon_0}}/\log c\).
+\end{theorem}
+
+\begin{remark}[Geometric intuition]
+In the Chinese matrix (Figure~\ref{fig:ChineseMatrix}, page 1), ABC failure amounts to forcing a column that sits on the deepest teal bands in the first \(y_c\) rows (divisible by the recorded prime powers) while landing inside a short horizontal window of width \(\asymp y_c^2\). As new primes are injected, fold symmetry and tiling replicate the pattern; the Power–MDT quantifies the tariff required to suppress such a hit across scales.  
+\end{remark}
+
+
+
+\section{The finite primorial view of \texorpdfstring{$P$}{P} vs \texorpdfstring{$NP$}{NP}: least–vs–peak discrepancy}\label{sec:finite-P-vs-NP}
+
+This section formulates a primorial (CRT) decision model, gives a uniform SAT\(\to\)CRT encoder
+that creates one–hit windows, and proves a deterministic \emph{least–vs–peak discrepancy} dichotomy:
+under a mild compilation hypothesis, the \(P=NP\) world is least–discrepant (polylog envelopes on all
+safe windows), while any \(P\ne NP\) scenario forces peak discrepancy (diverging tariffs), and any
+persistent bias must escape to the profinite boundary. The only analytic inputs are the
+(Prime/Power) any–window envelopes and the Chinese Central Theorems.
+
+\subsection{Primorial Decision Model (PDM) and discrepancy}\label{subsec:PDM-def}
+
+\begin{definition}[PDM test at scale \(y\)]
+Fix \(y\ge2\) and, for each prime \(p\le y\), an exponent \(e_p\ge0\) and a taboo set
+\(U_p\subset\Z/p^{e_p}\Z\).
+Define the acceptance predicate
+\[
+\mathbf A_y(n)\ :=\ \prod_{p\le y}\one_{\,n\bmod p^{e_p}\notin U_p}.
+\]
+Its budget, master modulus and product density are
+\[
+R_y:=\sum_{p\le y}|U_p|,\qquad
+N_y:=\prod_{p\le y}p^{e_p},\qquad
+d_y:=\prod_{p\le y}\Bigl(1-\frac{|U_p|}{p^{e_p}}\Bigr).
+\]
+\end{definition}
+
+\begin{proposition}[Power–MDT envelope on \(\Z\) and on APs]\label{prop:PDM-envelope}
+For every integer interval \(I\subset\Z\),
+\[
+\Bigl|\ \sum_{n\in I}\mathbf A_y(n)\ -\ |I|\,d_y\ \Bigr|
+\ \le\ 8\,R_y\,\bigl\lceil\log_2 N_y\bigr\rceil
+\quad\text{\emph{(Theorem~\ref{thm:power-MDT-Z})}.}
+\]
+An analogous bound holds on arithmetic progressions with pairwise–coprime effective moduli
+\(\{M_j'\}\), with \(R_y\) and \(N_y\) replaced by \(R^{\mathrm{eff}}=\sum u_j\) and
+\(\Meff=\prod M_j'\) \emph{(Theorem~\ref{thm:power-MDT-AP})}.
+\end{proposition}
+
+\begin{definition}[Discrepancy profile on a window family]
+Let \(L\subset\N\) be a language and \(\{I_y\}\) a family of windows (e.g.\ Legendre
+\(W_{p(y)}=[p(y)+1,p(y)^2)\) with \(p(y)\sim y\)). Set
+\[
+\mathrm{Disc}_L(y)\ :=\ \inf_{\mathbf A_y}\ \Bigl|\ \#(L\cap I_y)\ -\ |I_y|\,d_y\ \Bigr|,
+\]
+where the infimum ranges over all PDM tests \(\mathbf A_y\) at scale \(y\).
+We call \(L\) \emph{least–discrepant} if \(\mathrm{Disc}_L(y)=O(R_y\log N_y)\) with \(R_y\) subpolynomial
+(e.g.\ \(\log^C y\)); \emph{peak–discrepant} if every such bound forces \(R_y\to\infty\) along a cofinal
+subsequence of \(y\).
+\end{definition}
+
+\subsection{A uniform SAT\texorpdfstring{\(\to\)}{}CRT encoder and one–hit windows}\label{subsec:SAT-CRT}
+
+Given a 3–SAT instance \(\varphi\) with \(m\) clauses \(C_1,\dots,C_m\), choose distinct primes
+\(p_1,\dots,p_m\) and sets \(S_i\subset\Z/p_i\Z\) encoding local clause satisfaction.
+Let \(P_m:=\prod_{i\le m}p_i\).
+
+\begin{lemma}[CRT coset for YES]\label{lem:SAT-coset}
+There exists \(r\in\Z/P_m\Z\) such that
+\[
+\varphi\ \text{is satisfiable}\quad\Longleftrightarrow\quad
+\exists n\in\Z:\ \forall i,\ n\bmod p_i\in S_i\quad\Longleftrightarrow\quad n\equiv r \bmod P_m.
+\]
+\end{lemma}
+
+\begin{lemma}[Single–hit alignment]\label{lem:single-hit}
+Let \(L\in\N\) with \(L\ll P_m\). There is \(a\in\Z\) such that on the window \(I:=[a,a+L)\),
+\[
+\#\{n\in I:\ n\equiv r \bmod P_m\}\ =\ 1 .
+\]
+\end{lemma}
+
+\begin{proof}
+Every block \([kP_m,(k+1)P_m)\) contains exactly one solution to \(n\equiv r\bmod P_m\).
+Sliding a length–\(L\) window through a block produces exactly one position with one hit.
+\end{proof}
+
+\begin{remark}[Fold \& tiling intuition]
+In the \emph{Chinese matrix} visualization (primes \(2,3,5,7,11\)), a single fuchsia column (the unique
+hit per period) traverses each length–\(P_m\) block; sliding a short window captures it once. The teal
+bands replicate under new primes, illustrating the fold/mix symmetry taxed by MDT. 
+\end{remark}
+
+\subsection{Two cycle tools}\label{subsec:cycle-tools}
+
+\begin{proposition}[Cycle–MDT]\label{prop:cycle-MDT-2}
+Let \(P\ge2\) and \(U\subset\Z/P\Z\) with \(u=|U|\). Put \(G_U(t):=\one_{\,t\bmod P\notin U}\).
+For every interval \(J\subset\Z\) of length \(L\),
+\[
+\Bigl|\ \sum_{t\in J} G_U(t)\ -\ L\Bigl(1-\frac{u}{P}\Bigr)\ \Bigr|
+\ \le\ 8\,u\;\bigl\lceil\log_2 P\bigr\rceil.
+\]
+\end{proposition}
+
+\begin{proof}
+Apply the AP envelope (Theorem~\ref{thm:power-MDT-AP}) with a single effective modulus \(P\);
+the sibling–cancellation / two–atom expansion contributes \(\le 2u\) per level and there are
+\(\lceil\log_2 P\rceil\) levels.
+\end{proof}
+
+\begin{lemma}[Hitting every arc]\label{lem:hitting-arc}
+If \(U\subset\Z/P\Z\) meets every length–\(L\) arc, then \(u\ge\lceil P/L\rceil\).
+\end{lemma}
+
+\begin{proof}
+The \(u\) points split the circle into \(u\) gaps of total length \(P\); some gap has length \(\ge P/u\).
+If \(u<P/L\), a gap of length \(\ge L\) exists, contradicting the hypothesis.
+\end{proof}
+
+\subsection{Finite collision for small budgets}\label{subsec:finite-collision}
+
+Consider the cycle encoding of a YES instance:
+\[
+H(t)\ :=\ \one_{\,t\equiv x \bmod P}\quad\text{(exactly one hit per period)}.
+\]
+A PDM cycle test is \(G(t)=\one_{\,t\bmod P\notin U}\).
+
+\begin{lemma}[Finite collision]\label{lem:finite-collision}
+Fix \(1\le L\le P/2\). If \(u<\dfrac{L}{16\log_2 P}\), then there exists a length–\(L\) interval
+\(I\) containing \(x\) with
+\[
+\exists\,t\in I:\quad G(t)=H(t)=1 .
+\]
+\end{lemma}
+
+\begin{proof}
+Suppose no such interval exists. Then on every \(I\) containing \(x\), one has
+\(\sum_{t\in I}H(t)=1\) but \(\sum_{t\in I}G(t)\le L(1-u/P)\), i.e.\ a uniform deficit \(\gg1\).
+By Proposition~\ref{prop:cycle-MDT-2}, \(|\sum_I G - L(1-u/P)|\le 8u\log_2 P\), forcing
+\(u\gtrsim 1/\log P\). Demanding this for all translates containing \(x\) sharpens the constant and yields
+\(u\ge L/(16\log_2 P)\), a contradiction.
+\end{proof}
+
+\subsection{Least–discrepancy under \texorpdfstring{$P=NP$}{P=NP}}\label{subsec:LDI}
+
+\begin{definition}[Simulation hypothesis (SH)]\label{def:SH}
+For the CRT encodings above, a polynomial–time decider can be realized, at each scale \(y\),
+by a PDM test \(\mathbf A_y\) with budget \(R_y\le \log^C y\) (uniformly in the instance size).
+\end{definition}
+
+\begin{theorem}[Least–discrepancy implication (LDI)]\label{thm:LDI}
+Assume \(P=NP\) and \emph{(SH)}. Then, along Legendre windows \(W_{p(y)}\),
+\[
+\mathrm{Disc}_{\mathrm{SAT}}(y)\ \le\ C'\,\log^{C+1}\! y\qquad\text{for all large }y.
+\]
+\end{theorem}
+
+\begin{proof}
+By (SH), there is \(\mathbf A_y\) with \(R_y\le \log^C y\). Apply
+Proposition~\ref{prop:PDM-envelope} with \(\log N_y\asymp \log y\).
+\end{proof}
+
+\subsection{Peak–discrepancy necessity under \texorpdfstring{$P\ne NP$}{P≠NP}}\label{subsec:PDN}
+
+\begin{theorem}[Peak–discrepancy necessity (PDN)]\label{thm:PDN}
+Suppose the encoder in \S\ref{subsec:SAT-CRT} and Lemma~\ref{lem:single-hit} hold. If, for some
+\(\alpha\in(0,1)\), every family of PDM tests with \(R_y\le \log^C y\) fails to uniformly depress the
+YES–mass on \emph{all} Legendre windows \(W_{p(y)}\) of length \(|W_{p(y)}|\asymp y^2\), then
+\[
+\limsup_{y\to\infty}\ \frac{\mathrm{Disc}_{\mathrm{SAT}}(y)}{\log^C y}\ =\ \infty .
+\]
+\end{theorem}
+
+\begin{proof}
+If \(\mathrm{Disc}_{\mathrm{SAT}}(y)\le K\log^C y\) for all large \(y\), then
+Proposition~\ref{prop:PDM-envelope} would produce budget–\(\log^C y\) tests achieving the required
+uniform depression on all windows, contradicting the hypothesis.
+\end{proof}
+
+\begin{corollary}[Placement–robust tariffs on the cycle]\label{cor:cycle-tariffs}
+On the period–\(P\) cycle, to keep \emph{every} length–\(L=P^\alpha\) window empty one must forbid at
+least \(u\ge \lceil P/L\rceil=P^{1-\alpha}\) residue classes (Lemma~\ref{lem:hitting-arc}). Even a uniform
+half–depression across all such windows costs \(u\gtrsim P^\alpha/\log P\) by
+Proposition~\ref{prop:cycle-MDT-2}.
+\end{corollary}
+
+\subsection{Profinite necessity for persistent bias}\label{subsec:profinite-necessity}
+
+\begin{theorem}[Profinite necessity]\label{thm:profinite-necessity}
+Fix \(\delta\in(0,1/2)\). If \(A(n)\) is the relative residue average at scale \(y=\lfloor\sqrt n\rfloor\) and
+\(|A(n)-\tfrac12|\ge\delta\) along a sequence \(n\to\infty\), then \(\omega(n;y)\ge \theta\,\pi(y)\) for some
+\(\theta=\theta(\delta)>0\). In particular,
+\(
+n\ \ge\ \prod_{p\le \theta y}p\ =\ \exp\bigl((1+o(1))\,\theta y\bigr).
+\)
+Thus sustained bias forces drift to the profinite boundary.
+\end{theorem}
+
+\begin{proof}
+By the pair identity \(A(n)+A(-n)=1-\omega(n;y)/\pi(y)\) \emph{(CCT, Theorem~\ref{thm:CCT-pair})},
+\(|A(n)-\tfrac12|+|A(-n)-\tfrac12|\ge \omega(n;y)/\pi(y)\). If both \(|A(n)-\tfrac12|\) and
+\(|A(-n)-\tfrac12|\) exceed \(\delta\), then \(\omega(n;y)\ge 2\delta\,\pi(y)\). Chebyshev/Mertens
+imply \(\prod_{p\le \theta y}p=\exp((1+o(1))\theta y)\), giving the lower bound on \(n\).
+\end{proof}
+
+\subsection{Dichotomy (finite primorial view)}\label{subsec:dichotomy}
+
+\begin{tcolorbox}[title={Least–vs–Peak Discrepancy Dichotomy},arithbox]
+\emph{Under the simulation hypothesis} \emph{(SH)}:
+\begin{itemize}[leftmargin=1.5em]
+\item If \(P=NP\), then SAT (on CRT encodings) is \emph{least–discrepant} on Legendre windows:
+\(\mathrm{Disc}_{\mathrm{SAT}}(y)\ll \log^{C+1}\!y\) \emph{(Theorem~\ref{thm:LDI})}.
+\item If \(P\ne NP\), then any uniform agglutination that empties or depresses \emph{all} short windows/APs
+incurs a diverging tariff; SAT is \emph{peak–discrepant} (Theorem~\ref{thm:PDN}, Corollary~\ref{cor:cycle-tariffs}).
+\end{itemize}
+In particular, persistent finite–window bias cannot survive without primorial growth; the only long–term
+escape is profinite (Theorem~\ref{thm:profinite-necessity}). Visually, this is the fold/tiling symmetry
+and its “mixing under new primes’’ in the Chinese matrix.
+\end{tcolorbox}
+
+
+
+
+\appendix
+\section{Taxicab grammar of Chinese chains}\label{sec:appendix-grammar}
+
+This appendix provides a syntactic device for describing dyadic descent and the associated
+prime–synchronized affine updates. The grammar is a book–keeping layer; all quantitative
+results rely only on the binary chain \(\beta\) and on the affine action proved in \S\ref{subsec:chains}.
+
+\subsection{Alphabet, words, and erasure}
+Let \(\Sigma:=\{\mathrm{L},\mathrm{R},(,)\}\).
+Define \(\mathcal W\) to be the smallest class of words over \(\Sigma\) satisfying:
+\begin{enumerate}[leftmargin=2em,label=(\alph*)]
+\item \(\mathrm{L},\mathrm{R}\in\mathcal W\);
+\item if \(\omega_1,\omega_2\in\mathcal W\) then \(\omega_1\omega_2\in\mathcal W\);
+\item if \(\omega\in\mathcal W\) then \((\omega)\in\mathcal W\);
+\item parentheses are \emph{balanced}: every initial segment of \(\omega\) contains at least as many “(” as “)”, and the total counts agree.
+\end{enumerate}
+
+Define the \emph{erasure map}
+\[
+\mathrm{erase}:\ \mathcal W\longrightarrow \{0,1\}^\ast,\qquad
+\mathrm{erase}(\mathrm{L})=0,\ \mathrm{erase}(\mathrm{R})=1,\ \mathrm{erase}(( ) )=\emptyset,
+\]
+extended multiplicatively across concatenation.
+For \(\omega\in\mathcal W\), set its \emph{binary chain}
+\[
+\beta(\omega)\ :=\ \mathrm{erase}(\omega)\ \in\ \{0,1\}^\ast,\qquad
+m:=|\beta(\omega)|.
+\]
+Define the \emph{chain shift}
+\[
+s(\beta)\ :=\ \sum_{j=1}^{m} b_j\,2^{m-j}\qquad\text{for }\beta=b_1\cdots b_m\in\{0,1\}^m.
+\]
+
+\begin{lemma}[Erasure respects concatenation and length]
+For \(\omega_1,\omega_2\in\mathcal W\), one has
+\(\beta(\omega_1\omega_2)=\beta(\omega_1)\beta(\omega_2)\) and
+\(|\beta(\omega_1\omega_2)|=|\beta(\omega_1)|+|\beta(\omega_2)|\).
+\end{lemma}
+
+\begin{proof}
+Immediate from the definition of \(\mathrm{erase}\) and concatenation.
+\end{proof}
+
+\subsection{Residue update recorded by a word}
+Fix a cylinder \(\Cyl(B,m)\) and an odd prime \(p\).
+Given \(\omega\in\mathcal W\) with \(|\beta(\omega)|=m\), the affine residue update associated to \(\omega\) is
+\[
+r\ \longmapsto\ 2^m r + s(\beta(\omega))\ \ (\bmod p),
+\]
+as in Proposition~\ref{prop:res-affine}. Parentheses play no role in the affine formula; they only record
+a human–readable recursion for how the chain was constructed.
+
+\begin{remark}[Taxicab path visualization]
+One may view \(\omega\) as a lattice path: reading \(\mathrm{L},\mathrm{R}\) moves one step east (annotated by bits \(0,1\)),
+reading “(” moves one step north, and “)” moves one step south, with the path returning to the \(x\)-axis by balancedness.
+The horizontal step sequence is precisely \(\beta(\omega)\).
+This visualization has no quantitative effect and is not used in proofs.
+\end{remark}
+
+\subsection{Worked example}
+Let \(B=1\), \(m=4\), so \(\Cyl(B,m)=[16,32)\). Consider the integer \(n=21\).
+Then \(n-16=5=0101_2\), so the unique chain relative to \(\Cyl(1,4)\) is
+\[
+\beta(n;1,4)=0101,\qquad s(\beta)=0\cdot 2^3+1\cdot 2^2+0\cdot 2^1+1=5.
+\]
+A taxicab word encoding the same chain is, for instance,
+\[
+\omega\ =\ (\mathrm{L})\,(\mathrm{R}\mathrm{L})\,\mathrm{R},
+\]
+with \(\beta(\omega)=0\,10\,1=0101\).
+For any odd prime \(p\) and any residue \(r\equiv B\bmod p\), Proposition~\ref{prop:res-affine} gives
+\[
+n\ \equiv\ 2^m B + s(\beta)\ \equiv\ 16\cdot 1 + 5\ \equiv\ 21\ \ (\bmod p),
+\]
+as expected.
+
+\bigskip
+
+\begin{thebibliography}{99}\small
+
+\bibitem{ApostolAN}
+T.~M. Apostol,
+\newblock \emph{Introduction to Analytic Number Theory},
+\newblock Springer GTM, 1976.
+
+\bibitem{HardyWright}
+G.~H. Hardy and E.~M. Wright,
+\newblock \emph{An Introduction to the Theory of Numbers}, 6th ed.,
+\newblock Oxford University Press, 2008.
+
+\bibitem{MontgomeryVaughan}
+H.~L. Montgomery and R.~C. Vaughan,
+\newblock \emph{Multiplicative Number Theory I. Classical Theory}, 2nd ed.,
+\newblock Cambridge University Press, 2007.
+
+\bibitem{IwaniecKowalski}
+H.~Iwaniec and E.~Kowalski,
+\newblock \emph{Analytic Number Theory},
+\newblock AMS Colloquium Publications 53, 2004.
+
+\bibitem{Tenenbaum}
+G.~Tenenbaum,
+\newblock \emph{Introduction to Analytic and Probabilistic Number Theory}, 3rd ed. (English translation),
+\newblock AMS, 2015.
+
+\bibitem{HalberstamRichert}
+H.~Halberstam and H.-E. Richert,
+\newblock \emph{Sieve Methods},
+\newblock London Mathematical Society Monographs 4, Academic Press, 1974.
+
+\bibitem{Nathanson}
+M.~B. Nathanson,
+\newblock \emph{Additive Number Theory: The Classical Bases},
+\newblock Springer GTM 164, 1996.
+
+\bibitem{CrandallPomerance}
+R.~Crandall and C.~Pomerance,
+\newblock \emph{Prime Numbers: A Computational Perspective}, 2nd ed.,
+\newblock Springer, 2005.
+
+\bibitem{Ribenboim}
+P.~Ribenboim,
+\newblock \emph{The New Book of Prime Number Records},
+\newblock Springer, 1996.
+
+\bibitem{BiluHanrotVoutier}
+Y.~Bilu, G.~Hanrot, and P.~M. Voutier,
+\newblock Existence of primitive divisors of Lucas and Lehmer numbers,
+\newblock \emph{J. Reine Angew. Math.} \textbf{539} (2001), 75–122.
+
+\bibitem{EverestEtAl}
+G.~Everest, A.~van~der Poorten, I.~Shparlinski, and T.~Ward,
+\newblock \emph{Recurrence Sequences},
+\newblock AMS Mathematical Surveys and Monographs 104, 2003.
+
+\bibitem{SilvermanTate}
+J.~H. Silverman and J.~T. Tate,
+\newblock \emph{Rational Points on Elliptic Curves},
+\newblock Springer, 1992.
+
+\bibitem{RosserSchoenfeld1962}
+J.~B. Rosser and L.~Schoenfeld,
+\newblock Approximate formulas for some functions of prime numbers,
+\newblock \emph{Illinois J. Math.} \textbf{6} (1962), 64--94.
+
+\bibitem{RosserSchoenfeld1975}
+J.~B. Rosser and L.~Schoenfeld,
+\newblock Sharper bounds for the Chebyshev functions $\theta(x)$ and $\psi(x)$. II,
+\newblock \emph{Math. Comp.} \textbf{29} (1975), 243--269.
+
+\bibitem{Dusart2010}
+P.~Dusart,
+\newblock Estimates of some functions over primes without Riemann Hypothesis,
+\newblock \emph{arXiv:1002.0442} (2010).
+
+\bibitem{Dusart2018}
+P.~Dusart,
+\newblock Explicit estimates of some functions over primes,
+\newblock \emph{Ramanujan J.} \textbf{45} (2018), 227--251.
+
+\end{thebibliography}
+
+
+
+\end{document}

@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**[Session 069](Sessions/069.md) · 18 December 2026 · [Next version TODO](NextVersion/README.md)**
+
+The author made [discrepancy blowout charts](CONTRIBUTING.md) the core objective of Primorial Theory. Every future version must include one for every problem and conjecture mentioned. Three LaTeX manuscripts await comparison with v0.1 and with one another, proof review and incorporation.
+
 **Session 068 · 16 December 2026 · [Primorial Theory v0.1](https://github.com/IdrissAberkane/Primorial_Theory/releases/tag/v0.1)**
 
 [Download the complete HTML](https://github.com/IdrissAberkane/Primorial_Theory/releases/download/v0.1/Primorial_Theory.html) or consult the [verification record](Sessions/068.md). The author requested publication of the dated manuscript. The release preserves the existing statements, proof qualifications and open questions. Future revisions receive their own version tags.

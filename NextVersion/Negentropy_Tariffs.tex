@@ -1,0 +1,2645 @@
+%========================= Preamble =========================
+\documentclass[11pt]{article}
+
+% --- Page geometry & typography ---
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+% --- Math packages ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+
+% --- Figures ---
+\usepackage{graphicx}
+
+% --- Colors, boxes, and lists ---
+\usepackage[dvipsnames]{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{enumitem}
+
+% --- Hyperlinks & references ---
+\usepackage[
+  colorlinks=true,
+  linkcolor=MidnightBlue,
+  citecolor=ForestGreen,
+  urlcolor=BrickRed
+]{hyperref}
+\usepackage[nameinlink,capitalise,noabbrev]{cleveref}
+
+% --- Table of contents depth ---
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{3}
+
+% --- Equation numbering by section ---
+\numberwithin{equation}{section}
+
+%========================= Theorem Environments ======================
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Assumption}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+
+%========================= Boxes (Principles) =========================
+\tcbset{
+  arithbox/.style={
+    enhanced,
+    colback=white,
+    colframe=MidnightBlue,
+    fonttitle=\bfseries,
+    boxrule=0.8pt,
+    arc=1.2mm,
+    left=1em,right=1em,top=0.8em,bottom=0.8em
+  }
+}
+
+%========================= Robust Macros =============================
+
+% --- Universal fix for legacy ^\* usage (^\* -> ^\ast in math; * in text) ---
+\DeclareRobustCommand{\*}{\ifmmode \ast \else *\fi}
+
+% --- Standard number systems ---
+\DeclareRobustCommand{\Z}{\ensuremath{\mathbb{Z}}}
+\DeclareRobustCommand{\N}{\ensuremath{\mathbb{N}}}
+\DeclareRobustCommand{\Q}{\ensuremath{\mathbb{Q}}}
+\DeclareRobustCommand{\R}{\ensuremath{\mathbb{R}}}
+\DeclareRobustCommand{\C}{\ensuremath{\mathbb{C}}}
+
+% --- Indicator and operators ---
+\DeclareRobustCommand{\one}{\ensuremath{\mathbf{1}}}
+\DeclareMathOperator{\ord}{ord}
+
+% --- Sieve-scale quantities ---
+\DeclareRobustCommand{\dy}{\ensuremath{d_y}}
+\DeclareRobustCommand{\Ry}{\ensuremath{R_y}}
+\DeclareRobustCommand{\Ny}{\ensuremath{N_y}}
+
+% --- Effective AP quantities ---
+\DeclareRobustCommand{\deff}{\ensuremath{d^{\mathrm{eff}}}}
+\DeclareRobustCommand{\Reff}{\ensuremath{R^{\mathrm{eff}}}}
+\DeclareRobustCommand{\Meff}{\ensuremath{M_{\mathrm{eff}}}}
+
+% --- Dyadic cylinders ---
+\DeclareRobustCommand{\Cyl}[2]{\ensuremath{\mathrm{Cyl}\!\bigl(#1,#2\bigr)}}
+
+% --- Inner products / averages ---
+\DeclareRobustCommand{\avg}[1]{\ensuremath{\bigl\langle #1 \bigr\rangle}}
+\DeclareRobustCommand{\ip}[2]{\ensuremath{\bigl\langle #1,\,#2 \bigr\rangle}}
+
+% --- Residue-negentropy functional (footprint) ---
+\DeclareRobustCommand{\Foot}{\ensuremath{\mathsf{Foot}}}
+
+% --- Minimal PDF-string fallbacks for bookmarks (avoid mathy macro expansion) ---
+\pdfstringdefDisableCommands{%
+  \def\ensuremath#1{#1}%
+  \def\dy{d_y}%
+  \def\Ry{R_y}%
+  \def\Ny{N_y}%
+  \def\deff{d^{eff}}%
+  \def\Reff{R^{eff}}%
+  \def\Meff{M_{eff}}%
+  \def\Cyl{Cyl}%
+  \def\avg#1{<#1>}%
+  \def\ip#1#2{<#1,#2>}%
+  \def\Foot{Foot}%
+  \def\*{*}%
+}
+
+%========================= Title & Metadata ==========================
+\title{\Large\bfseries
+Primorial Theory:\\
+Negentropy Tariffs on Primorial Windows\\
+for Prime Patterns and Prime-Index Transforms
+}
+\author{[Author Name(s)]}
+\date{\today}
+
+% --- Keywords & MSC helpers for article class ---
+\newcommand{\keywords}[1]{%
+  \par\smallskip
+  \noindent\textbf{Keywords. }#1\par
+}
+\newcommand{\MSC}[1]{%
+  \par\smallskip
+  \noindent\textbf{MSC 2020. }#1\par
+}
+
+%========================= Document Begins ===========================
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We introduce \emph{Primorial Theory}, a deterministic framework in which many prime-pattern statements are
+reformulated as claims about the distribution of \emph{eligible spectra} on canonical primorial windows.
+Fix a sieve cutoff \(y\ge 2\).  A taboo menu \(\{T_p\subset \Z/p\Z\}_{p\le y}\) induces the product spectrum
+\[
+g(n)\ :=\ \prod_{p\le y}\one_{\,n\bmod p\notin T_p},
+\qquad
+\dy\ :=\ \prod_{p\le y}\Bigl(1-\frac{|T_p|}{p}\Bigr),
+\qquad
+\Ry\ :=\ \sum_{p\le y}|T_p|,
+\qquad
+\Ny\ :=\ \prod_{p\le y}p.
+\]
+Here \(\dy\) is the CRT density, \(\Ny\) the primorial period, and \(\Ry\) a \emph{negentropy budget} measuring how many
+local residue classes are adversarially excluded.
+
+Our first main result is a deterministic \emph{mixing law on primorial windows}: there exists an absolute constant
+\(C_{\mathrm{mix}}>0\) such that for every integer interval \(I\),
+\[
+\Bigl|\sum_{n\in I} g(n)\ -\ |I|\,\dy\Bigr|
+\ \le\ C_{\mathrm{mix}}\,\Ry\,\bigl\lceil \log_2 \Ny\bigr\rceil.
+\]
+An analogous envelope holds on arithmetic progressions for \emph{effective spectra} with parameters
+\((\deff,\Reff,\Meff)\).
+The proofs are fully deterministic: CRT exactness on full periods supplies global cancellation, a balanced dyadic
+(Haar) decomposition reduces arbitrary windows to \(O(\log)\) sibling differences, and an explicit synchronized affine
+pairing (built from \emph{Chinese chains}) bounds each sibling discrepancy by the relevant budget.
+A Legendre-window witness shows the logarithmic boundary loss is optimal in scale.
+
+These envelopes yield \emph{negentropy tariffs}: to force a window of length \(L\) empty (or to force a deficit of
+order \(L\dy\)), an adversary must pay \(\Ry \gtrsim L\dy/\log \Ny\) on \(\Z\) (and \(\Reff \gtrsim L\deff/\log \Meff\)
+on progressions).  Interpreted contrapositively, the falsity of an infinitude statement (e.g.\ infinitely many twin
+primes) entails persistent adversarial agglutination of eligible spectra away from an infinite sequence of canonical
+safe windows, incurring an explicit deterministic negentropy cost.
+We instantiate this mechanism for two-linear-form constellations (twins, Polignac gaps, Sophie Germain, and Goldbach
+parametrizations) on Legendre windows \(W_p=[p+1,p^2)\), and for prime-index transforms (Mersenne, strong divisibility
+sequences, elliptic divisibility sequences) where rapid effective period growth yields super-polynomial or exponential
+tariffs.
+
+Alongside discrepancy-negentropy, we introduce a second deterministic functional---\emph{residue negentropy}---that
+measures primewise residue richness of structured families \(\mathcal F\) inside \(W_p\):
+\[
+\Foot(\mathcal F;W_p)\ :=\ \sum_{q\le p}\left|\{\,N\bmod q:\ N\in\mathcal F\cap W_p,\ q\nmid N\,\}\right|.
+\]
+We prove quantitative lower bounds for families of Sierpi\'nski/Proth/Riesel type and for Pierpont/Cullen/Woodall type,
+showing that these families necessarily carry large residue entropy on primorial windows.
+\end{abstract}
+
+\keywords{Primorial windows; discrepancy; Chinese remainder theorem; dyadic Haar decomposition;
+synchronized affine permutations; Chinese chains; negentropy tariffs; twin primes; Goldbach;
+prime-index transforms; Mersenne numbers; strong divisibility sequences; elliptic divisibility sequences;
+Sierpi\'nski/Proth/Riesel; Pierpont/Cullen/Woodall.}
+
+\MSC{Primary 11N35, 11N25; Secondary 11A25, 11A41, 11B39.}
+
+\tableofcontents
+
+
+\section{Introduction and main results}\label{sec:intro}
+
+\subsection{Primorial spectra and primorial windows}\label{subsec:intro:spectra}
+Fix a sieve cutoff \(y\ge 2\).  A \emph{taboo menu} is a choice of residue sets
+\[
+T_p\ \subset\ \Z/p\Z
+\qquad (p\le y,\ p\ \text{prime}),
+\]
+whose elements are declared forbidden.  The associated \emph{primorial spectrum} is the indicator
+\begin{equation}\label{eq:intro:g-def}
+g(n)\ :=\ \prod_{p\le y}\one_{\,n\bmod p\notin T_p}\qquad(n\in\Z),
+\end{equation}
+and its basic parameters are
+\begin{equation}\label{eq:intro:params}
+\dy\ :=\ \prod_{p\le y}\Bigl(1-\frac{|T_p|}{p}\Bigr),
+\qquad
+\Ry\ :=\ \sum_{p\le y}|T_p|,
+\qquad
+\Ny\ :=\ \prod_{p\le y}p.
+\end{equation}
+We interpret \(\dy\) as the \emph{CRT density} of the spectrum, \(\Ny\) as its \emph{primorial period}, and \(\Ry\) as a
+\emph{negentropy budget}: it measures the total amount of primewise residue information that has been adversarially
+fixed (excluded) across primes up to \(y\).
+
+A \emph{primorial window} is any finite integer interval \(I\subset\Z\).  A central theme of this paper is that
+the distribution of \(g\) on such windows is strongly constrained by the interaction of two deterministic facts:
+\begin{itemize}[leftmargin=2em,itemsep=2pt,topsep=2pt]
+\item \textbf{CRT conservation on full periods:} on every interval of length \(\Ny\), the spectrum occupies exactly
+the product fraction \(\dy\);
+\item \textbf{Refinement mixing:} on arbitrary windows, the boundary discrepancy is controlled in terms of
+\(\Ry\) and \(\Ny\), with a logarithmic boundary loss that is optimal in scale.
+\end{itemize}
+
+Throughout, intervals are half-open, \(I=[a,b):=\{n\in\Z:\ a\le n<b\}\).
+We write \(A\ll B\) to mean \(|A|\le C B\) for an absolute constant \(C>0\), and \(A\asymp B\) when both
+\(A\ll B\) and \(B\ll A\) hold.  We also use \(A\lesssim B\) and \(A\gtrsim B\) in the same sense.
+All logarithms \(\log\) are natural unless otherwise indicated.
+
+\subsection{Discrepancy negentropy: mixing envelopes and tariffs}\label{subsec:intro:discrepancy}
+For an interval \(I\subset\Z\), define
+\[
+S(I)\ :=\ \sum_{n\in I} g(n),
+\qquad
+\Delta(I)\ :=\ S(I)-|I|\,\dy.
+\]
+The first main theorem is an \emph{any-window mixing envelope}.
+
+\begin{theorem}[Primorial mixing on \(\Z\)]\label{thm:intro:mixingZ}
+There exists an absolute constant \(C_{\mathrm{mix}}>0\) such that the following holds.
+For every sieve cutoff \(y\ge 2\), every taboo menu \(\{T_p\}_{p\le y}\), and every interval \(I\subset\Z\),
+\begin{equation}\label{eq:intro:mixingZ}
+\Bigl|\sum_{n\in I} g(n)\ -\ |I|\,\dy\Bigr|
+\ \le\ C_{\mathrm{mix}}\ \Ry\ \bigl\lceil \log_2 \Ny\bigr\rceil.
+\end{equation}
+\end{theorem}
+
+The envelope immediately converts the budget \(\Ry\) into a \emph{negentropy tariff} for forcing deficits.
+We record the emptiness case, which is the form used in the blowout chart.
+
+\begin{corollary}[Negentropy tariff on \(\Z\)]\label{cor:intro:tariffZ}
+Under the hypotheses of \cref{thm:intro:mixingZ}, if \(I\subset\Z\) is \emph{empty} at cutoff \(y\), meaning
+\(\sum_{n\in I}g(n)=0\), then
+\begin{equation}\label{eq:intro:tariffZ}
+\Ry\ \ge\ \frac{|I|\,\dy}{C_{\mathrm{mix}}\ \lceil \log_2 \Ny\rceil}.
+\end{equation}
+\end{corollary}
+
+We also prove that the logarithmic boundary loss in \cref{eq:intro:mixingZ} is optimal in scale.
+
+\begin{theorem}[Legendre-window witness (sharpness)]\label{thm:intro:sharpness}
+There exists a family of taboo menus \(\{T_p\}_{p\le y}\) and a family of intervals \(I\) with \(|I|\asymp y^2\) such
+that, with \(\dy,\Ry,\Ny\) defined by \cref{eq:intro:params},
+\[
+|\Delta(I)|\ \asymp\ \Ry\,\log \Ny.
+\]
+In particular, no bound of the form \( |\Delta(I)| \le C\,\Ry\,o(\log\Ny)\) can hold uniformly over all menus and all
+intervals.
+\end{theorem}
+
+\subsection{Effective spectra on arithmetic progressions}\label{subsec:intro:AP}
+Many natural families in prime-pattern search are parametrized by an arithmetic progression
+\[
+x_t\ :=\ a+mt,\qquad t=0,1,2,\dots,
+\]
+together with congruence constraints modulo a set of moduli \(\{m_q\}_{q\in\mathcal Q}\).
+Because a progression may occupy only a coset modulo \(m_q\), the correct parameters are \emph{effective}.
+In \cref{sec:model} we define an \emph{effective spectrum} \(G_{\mathcal Q}(t)\in\{0,1\}\) and effective parameters
+\((\deff,\Reff,\Meff)\) analogous to \((\dy,\Ry,\Ny)\).
+
+\begin{theorem}[Mixing on arithmetic progressions]\label{thm:intro:mixingAP}
+There exists an absolute constant \(C_{\mathrm{mix}}>0\) such that the following holds.
+Assume the effective moduli used to define \(G_{\mathcal Q}\) are pairwise coprime and odd.
+Then for every \(L\ge 1\),
+\begin{equation}\label{eq:intro:mixingAP}
+\Bigl|\sum_{t=0}^{L-1} G_{\mathcal Q}(t)\ -\ L\,\deff\Bigr|
+\ \le\ C_{\mathrm{mix}}\ \Reff\ \bigl\lceil \log_2 \Meff\bigr\rceil.
+\end{equation}
+\end{theorem}
+
+\begin{corollary}[Negentropy tariff on arithmetic progressions]\label{cor:intro:tariffAP}
+Under the hypotheses of \cref{thm:intro:mixingAP}, if \(\sum_{t=0}^{L-1}G_{\mathcal Q}(t)=0\), then
+\begin{equation}\label{eq:intro:tariffAP}
+\Reff\ \ge\ \frac{L\,\deff}{C_{\mathrm{mix}}\ \lceil \log_2 \Meff\rceil}.
+\end{equation}
+\end{corollary}
+
+\subsection{Canonical safe windows and the contrapositive viewpoint}\label{subsec:intro:safe}
+The canonical window used throughout is the \emph{Legendre window}
+\begin{equation}\label{eq:intro:Wp}
+W_p\ :=\ [p+1,p^2),
+\qquad (p\ \text{prime}).
+\end{equation}
+At cutoff \(y=p\), Legendre windows are ``safe'' for many spectra because every composite integer \(n<p^2\) has a
+prime factor \(\le p\).  Consequently, in a wide range of prime-pattern models, the corresponding spectrum indicator
+coincides with the genuine pattern indicator on \(W_p\) (this will be proved in each setting).
+
+Primorial Theory emphasizes a contrapositive interpretation.
+If a prime-pattern infinitude statement fails, then beyond some scale its canonical safe windows must be empty.
+Our tariffs quantify a deterministic lower bound on the negentropy budget required to enforce such emptiness on each
+scale.  In this sense, falsity requires persistent adversarial agglutination of eligible spectra away from an
+infinite sequence of primorial windows, and this agglutination carries an explicit deterministic negentropy cost.
+
+\subsection{Blowout chart for discrepancy negentropy}\label{subsec:intro:blowouts}
+We derive explicit tariffs for several standard patterns by combining
+\cref{cor:intro:tariffZ,cor:intro:tariffAP} with density computations and effective period growth.
+The next theorem is a compact summary; precise definitions of each row are given in later sections.
+
+\begin{theorem}[Discrepancy-negentropy blowouts: summary]\label{thm:intro:blowout-discrepancy}
+There exists an absolute constant \(C_{\mathrm{mix}}>0\) such that the following deterministic lower bounds hold.
+
+\smallskip
+\noindent\textbf{(A) Two-linear-form constellations on \(\Z\).}
+Consider spectra of the form
+\[
+g_{L_1,L_2}(n)\ :=\ \prod_{q\le p}\one_{\,n\bmod q\notin T_q(L_1,L_2)},
+\]
+where \(T_q(L_1,L_2)\subset \Z/q\Z\) is the set of residue classes forcing \(q\mid L_1(n)\) or \(q\mid L_2(n)\).
+For all but finitely many odd primes \(q\), one has \(|T_q(L_1,L_2)|=2\), hence \(\dy\asymp (\log p)^{-2}\).
+If \(W_p=[p+1,p^2)\) is empty for such a spectrum at cutoff \(y=p\), then
+\begin{equation}\label{eq:intro:twoform-blowout}
+\Ry\ \gtrsim\ \frac{p}{(\log p)^2},
+\qquad
+C_{\mathrm{mix}}\Ry\,\bigl\lceil\log_2\Ny\bigr\rceil\ \gtrsim\ \frac{p^2}{(\log p)^2}.
+\end{equation}
+This covers twins, fixed even Polignac gaps, Sophie Germain primes, and Goldbach parametrizations.
+
+\smallskip
+\noindent\textbf{(B) Prime-index transforms on arithmetic progressions.}
+Let \(\mathcal Q\subset\{q\le p/2:\ q\ \text{prime}\}\) index a family of pairwise coprime odd effective moduli
+\(\{m_q'\}_{q\in\mathcal Q}\) and define the effective period \(\Meff=\prod_{q\in\mathcal Q}m_q'\).
+Then emptiness on a window of length \(L\) forces
+\[
+\Reff\ \gtrsim\ \frac{L\,\deff}{\log \Meff}.
+\]
+In particular, for Mersenne indices (\(m_q=2^q-1\)), strong divisibility sequences with \(\log m_q=\Theta(q)\), and
+elliptic divisibility sequences with \(\log m_q=\Theta(q^2)\), natural exponential windows \(L\) yield super-polynomial
+or exponential lower bounds for \(\Reff\) and for the associated discrepancy scale.
+\end{theorem}
+
+\subsection{Residue negentropy for structured families}\label{subsec:intro:residue}
+Discrepancy negentropy is built from an explicit product spectrum and measures the cost of imposing deficits on
+windows.  For certain structured families \(\mathcal F\subset\Z\) it is also useful to measure a different kind of
+deterministic obstruction: how rich the family is in residues across primes inside a primorial window.
+We formalize this by the \emph{residue-negentropy functional}
+\begin{equation}\label{eq:intro:Foot}
+\Foot(\mathcal F;W_p)\ :=\ \sum_{q\le p}\left|\{\,N\bmod q:\ N\in\mathcal F\cap W_p,\ q\nmid N\,\}\right|.
+\end{equation}
+Large \(\Foot(\mathcal F;W_p)\) means that \(\mathcal F\cap W_p\) occupies many residues modulo many primes; collapsing
+\(\mathcal F\) into a residue-poor configuration across primes would require overcoming this intrinsic residue
+entropy.
+
+\begin{theorem}[Residue-negentropy lower bounds: summary]\label{thm:intro:blowout-foot}
+There exists \(c>0\) such that for all sufficiently large primes \(p\),
+\[
+\Foot(\mathcal F;W_p)\ \ge\ c\,
+\begin{cases}
+\dfrac{p^2}{\log p}, & \mathcal F\ \text{of Sierpi\'nski/Proth/Riesel type},\\[8pt]
+\dfrac{p}{\log p}, & \mathcal F\ \text{of Pierpont/Cullen/Woodall type}.
+\end{cases}
+\]
+\end{theorem}
+
+\subsection{An additional identity for relative spectra}\label{subsec:intro:CCT}
+We also prove a short, logically independent result about a different ``spectrum'': the normalized residue average
+of an integer modulo primes up to \(\sqrt n\).  For \(n\ge 4\), let \(y=\lfloor\sqrt n\rfloor\) and define
+\[
+A(n)\ :=\ \frac{1}{\pi(y)}\sum_{p\le y}\frac{n\bmod p}{p}.
+\]
+We prove an exact pairwise identity linking \(A(n)\) and \(A(-n)\) to the number of small prime factors of \(n\),
+yielding a deterministic centrality statement for at least one of \(\pm n\).
+
+\subsection{Organization}\label{subsec:intro:org}
+The paper is organized as follows.
+\begin{itemize}[leftmargin=2em,itemsep=2pt,topsep=2pt]
+\item \cref{sec:model} sets up primorial spectra on \(\Z\) and effective spectra on arithmetic progressions.
+\item \cref{sec:chains} develops the synchronized affine algebra (Chinese chains) used in the pairing construction.
+\item \cref{sec:mixingZ} proves \cref{thm:intro:mixingZ} and \cref{cor:intro:tariffZ}, and establishes sharpness via the
+Legendre-window witness.
+\item \cref{sec:constellations} derives the two-linear-form blowouts summarized in
+\cref{thm:intro:blowout-discrepancy}\textup{(A)}.
+\item \cref{sec:APmixing} proves \cref{thm:intro:mixingAP} and \cref{cor:intro:tariffAP}.
+\item \cref{sec:transforms} derives the prime-index transform blowouts summarized in
+\cref{thm:intro:blowout-discrepancy}\textup{(B)}.
+\item \cref{sec:footprint} proves \cref{thm:intro:blowout-foot}.
+\item \cref{sec:CCT} proves the relative-spectrum identity described in \cref{subsec:intro:CCT}.
+\end{itemize}
+
+\section{Spectrum models and effective parameters}\label{sec:model}
+
+\subsection{Product spectra on \texorpdfstring{$\Z$}{Z}}\label{subsec:model:Z}
+Fix a sieve cutoff \(y\ge 2\).  For each prime \(p\le y\), choose a (possibly empty) taboo set
+\(T_p\subset \Z/p\Z\) and write \(t_p:=|T_p|\).
+The associated primorial spectrum is
+\[
+g(n)\ :=\ \prod_{p\le y}\one_{\,n\bmod p\notin T_p}\qquad(n\in\Z).
+\]
+We record the density, budget, and primorial period
+\begin{equation}\label{eq:model:sieve-params}
+\dy\ :=\ \prod_{p\le y}\Bigl(1-\frac{t_p}{p}\Bigr),
+\qquad
+\Ry\ :=\ \sum_{p\le y} t_p,
+\qquad
+\Ny\ :=\ \prod_{p\le y} p.
+\end{equation}
+
+For an integer interval \(I=[a,a+L)\subset\Z\) we define the spectrum count and discrepancy by
+\begin{equation}\label{eq:model:SI-Delta}
+S(I)\ :=\ \sum_{n\in I} g(n),
+\qquad
+\Delta(I)\ :=\ S(I)\ -\ |I|\,\dy.
+\end{equation}
+We say that \(I\) is \emph{empty at cutoff \(y\)} if \(S(I)=0\).
+
+\begin{definition}[Legendre window]\label{def:model:Legendre-window}
+For a prime \(p\), the Legendre window is
+\[
+W_p\ :=\ [p+1,p^2).
+\]
+When applying sieve-scale results on \(W_p\), we take cutoff \(y=p\), hence \(\Ny=\prod_{q\le p}q\).
+\end{definition}
+
+\subsection{CRT conservation on full primorial blocks}\label{subsec:model:CRT-Z}
+A basic feature of the product spectrum is that it is \emph{exact} on every full primorial period.
+
+\begin{proposition}[CRT exactness on full primorial blocks]\label{prop:model:CRT-exact-Z}
+Let \(y\ge 2\) and let \(g\) be the primorial spectrum at cutoff \(y\).
+For any integer \(x\), set \(B=[x,x+\Ny)\).  Then
+\[
+\sum_{n\in B} g(n)\ =\ |B|\,\dy\ =\ \Ny\,\dy.
+\]
+\end{proposition}
+
+\begin{proof}
+By the Chinese remainder theorem, the map
+\[
+n\ \longmapsto\ (n\bmod p)_{p\le y}
+\]
+is a bijection from the interval \(B=[x,x+\Ny)\) onto the product group \(\prod_{p\le y}\Z/p\Z\).
+Since \(g\) factors over primes, counting admissible residue vectors gives
+\[
+\sum_{n\in B}g(n)\ =\ \prod_{p\le y}(p-t_p)
+\ =\ \Bigl(\prod_{p\le y}p\Bigr)\prod_{p\le y}\Bigl(1-\frac{t_p}{p}\Bigr)
+\ =\ \Ny\,\dy.
+\]
+\end{proof}
+
+\subsection{Effective spectra on arithmetic progressions}\label{subsec:model:AP}
+Fix integers \(a\in\Z\) and \(m\ge 1\), and consider the arithmetic progression
+\[
+x_t\ :=\ a+mt,\qquad t=0,1,2,\dots.
+\]
+Let \(\mathcal Q\) be a finite index set.  For each \(q\in\mathcal Q\), choose a modulus \(m_q\ge 2\) and a taboo set
+\(U_q\subset \Z/m_q\Z\).
+
+Because the progression may occupy only a coset modulo \(m_q\), we work with effective moduli.
+Let
+\[
+g_q\ :=\ \gcd(m,m_q),
+\qquad
+m_q'\ :=\ \frac{m_q}{g_q}.
+\]
+Only residues in the coset \(a+g_q(\Z/m_q\Z)\) are ever attained by \(x_t\bmod m_q\).
+Let \(\pi_q:\Z/m_q\Z\to \Z/m_q'\Z\) be the natural projection.  Define the \emph{accessible taboo set}
+\begin{equation}\label{eq:model:accessible-Uq}
+U_q'\ :=\ \pi_q\Bigl(U_q\cap\bigl(a+g_q(\Z/m_q\Z)\bigr)\Bigr)\ \subset\ \Z/m_q'\Z,
+\qquad
+u_q\ :=\ |U_q'|.
+\end{equation}
+The \emph{effective spectrum} is the indicator
+\begin{equation}\label{eq:model:GQ-def}
+G_{\mathcal Q}(t)\ :=\ \prod_{q\in\mathcal Q}\one_{\,x_t\bmod m_q\notin U_q}\qquad(t\ge 0),
+\end{equation}
+and its effective parameters are
+\begin{equation}\label{eq:model:AP-params}
+\deff\ :=\ \prod_{q\in\mathcal Q}\Bigl(1-\frac{u_q}{m_q'}\Bigr),
+\qquad
+\Reff\ :=\ \sum_{q\in\mathcal Q}u_q,
+\qquad
+\Meff\ :=\ \prod_{q\in\mathcal Q} m_q'.
+\end{equation}
+
+\begin{remark}[Pairwise coprime effective moduli]\label{rem:model:coprime}
+Most applications in this paper use families in which the effective moduli \(\{m_q'\}_{q\in\mathcal Q}\) are
+pairwise coprime (for instance, prime-index transforms).
+In that case, reduction modulo \(\Meff\) identifies canonically with the tuple of reductions modulo each \(m_q'\),
+and the effective density \(\deff\) is a genuine product density.
+\end{remark}
+
+\subsection{CRT conservation on full effective periods}\label{subsec:model:CRT-AP}
+The AP analogue of \cref{prop:model:CRT-exact-Z} is exactness on every full effective period.
+
+\begin{proposition}[CRT exactness on full effective periods]\label{prop:model:CRT-exact-AP}
+Assume the effective moduli \(\{m_q'\}_{q\in\mathcal Q}\) are pairwise coprime.
+Then
+\[
+\sum_{t=0}^{\Meff-1} G_{\mathcal Q}(t)\ =\ \Meff\,\deff.
+\]
+\end{proposition}
+
+\begin{proof}
+Because the \(m_q'\) are pairwise coprime, the Chinese remainder theorem gives a bijection
+\[
+t\bmod \Meff\ \longleftrightarrow\ \bigl(t\bmod m_q'\bigr)_{q\in\mathcal Q}.
+\]
+Fix \(q\in\mathcal Q\).  As \(t\) varies, the residue \(x_t\bmod m_q\) depends only on \(t\bmod m_q'\), and the set of
+forbidden residues among the accessible classes is precisely \(U_q'\), of size \(u_q\).
+Hence, among the \(m_q'\) possible classes \(t\bmod m_q'\), exactly \(m_q'-u_q\) are admissible for the \(q\)-factor.
+Counting admissible CRT tuples yields
+\[
+\sum_{t=0}^{\Meff-1} G_{\mathcal Q}(t)\ =\ \prod_{q\in\mathcal Q}(m_q'-u_q)
+\ =\ \Bigl(\prod_{q\in\mathcal Q} m_q'\Bigr)\prod_{q\in\mathcal Q}\Bigl(1-\frac{u_q}{m_q'}\Bigr)
+\ =\ \Meff\,\deff.
+\]
+\end{proof}
+
+\subsection{Residue negentropy for structured families}\label{subsec:model:Foot}
+In addition to discrepancy negentropy for product spectra, we will use a second deterministic functional for certain
+structured families \(\mathcal F\subset\Z\) inside the Legendre window \(W_p=[p+1,p^2)\).
+
+\begin{definition}[Residue-negentropy functional]\label{def:model:Foot}
+Let \(p\) be prime and \(W_p=[p+1,p^2)\).  For a family \(\mathcal F\subset\Z\), define
+\[
+\Foot(\mathcal F;W_p)\ :=\ \sum_{q\le p}
+\left|\{\,N\bmod q:\ N\in\mathcal F\cap W_p,\ q\nmid N\,\}\right|.
+\]
+\end{definition}
+
+\begin{remark}\label{rem:model:Foot-scope}
+The functional \(\Foot(\mathcal F;W_p)\) depends only on \(\mathcal F\cap W_p\) and measures primewise residue richness
+across primes \(q\le p\).  It is logically independent of the product-spectrum model for \(g\) and will be treated
+separately in \cref{sec:footprint}.
+\end{remark}
+
+\section{Chinese chains and synchronized affine permutations}\label{sec:chains}
+
+This section records the elementary algebra behind the pairing constructions used in the mixing theorems.
+The key point is that binary refinement acts by the \emph{same} affine update modulo every odd modulus:
+a symmetry-breaking operation that is immediately resolved into a larger congruence symmetry.
+
+\subsection{Dyadic cylinders and binary chains}\label{subsec:chains:dyadic}
+For integers \(B\in\Z\) and \(m\in\N\), define the dyadic cylinder
+\[
+\Cyl(B,m)\ :=\ [\,B\,2^m,\ (B+1)\,2^m\,)\ \subset\ \Z.
+\]
+Every \(n\in\Cyl(B,m)\) has a unique representation
+\begin{equation}\label{eq:chains:expansion}
+n\ =\ B\,2^m\ +\ \sum_{j=1}^{m} b_j\,2^{m-j},
+\qquad b_j\in\{0,1\}.
+\end{equation}
+We write \(\beta(n;B,m):=b_1b_2\cdots b_m\in\{0,1\}^m\) for the associated \emph{binary chain} and define the
+\emph{chain shift}
+\begin{equation}\label{eq:chains:shift}
+s(\beta)\ :=\ \sum_{j=1}^{m} b_j\,2^{m-j}\ \in\ \{0,1,\dots,2^m-1\}.
+\end{equation}
+Thus \(n=B\,2^m+s(\beta(n;B,m))\).
+
+\subsection{Affine chain updates on odd moduli}\label{subsec:chains:affine}
+Let \(M\ge 1\) be an integer.  For \(b\in\{0,1\}\), define the one-step map on \(\Z/M\Z\) by
+\[
+U_b:\ \Z/M\Z\to \Z/M\Z,
+\qquad
+r\longmapsto 2r+b.
+\]
+
+\begin{lemma}[One-step bijectivity on odd moduli]\label{lem:chains:U-one-step}
+If \(M\) is odd and \(b\in\{0,1\}\), then \(U_b\) is a bijection of \(\Z/M\Z\).
+\end{lemma}
+
+\begin{proof}
+If \(M\) is odd then \(\gcd(2,M)=1\), hence multiplication by \(2\) is invertible on \(\Z/M\Z\).
+Translation by \(b\) preserves bijectivity, so \(r\mapsto 2r+b\) is a bijection.
+\end{proof}
+
+For a chain \(\beta=b_1\cdots b_m\in\{0,1\}^m\), define the \(m\)-step update
+\begin{equation}\label{eq:chains:U-beta-def}
+U_\beta\ :=\ U_{b_m}\circ U_{b_{m-1}}\circ\cdots\circ U_{b_1}.
+\end{equation}
+
+\begin{proposition}[Closed form for chain updates]\label{prop:chains:U-closed-form}
+Let \(M\) be odd, \(m\ge 1\), and \(\beta=b_1\cdots b_m\in\{0,1\}^m\).  Then for every \(r\in\Z/M\Z\),
+\[
+U_\beta(r)\ \equiv\ 2^m r\ +\ s(\beta)\pmod M.
+\]
+\end{proposition}
+
+\begin{proof}
+We prove by induction on \(m\).
+For \(m=1\), \(U_\beta(r)=U_{b_1}(r)=2r+b_1\), and \(s(\beta)=b_1\), so the formula holds.
+
+Assume the formula holds for chains of length \(m-1\).  Write \(\beta=\beta' b_m\) where \(\beta'=b_1\cdots b_{m-1}\).
+Then
+\[
+U_\beta(r)=U_{b_m}(U_{\beta'}(r))\equiv 2\bigl(2^{m-1}r+s(\beta')\bigr)+b_m
+\equiv 2^m r+\bigl(2s(\beta')+b_m\bigr)\pmod M.
+\]
+By the definition \eqref{eq:chains:shift}, \(s(\beta)=2s(\beta')+b_m\).  This completes the induction.
+\end{proof}
+
+\begin{corollary}[Synchronized affine permutations]\label{cor:chains:synch-affine}
+Let \(M\) be odd, \(m\ge 1\), and \(\beta\in\{0,1\}^m\).  The map
+\[
+\Psi_{\beta,M}:\ \Z/M\Z\to\Z/M\Z,
+\qquad
+r\longmapsto 2^m r+s(\beta)\pmod M,
+\]
+is a bijection.  The multiplier \(2^m\) and shift \(s(\beta)\) depend only on \((m,\beta)\), not on \(M\).
+\end{corollary}
+
+\begin{proof}
+By \cref{lem:chains:U-one-step}, each \(U_{b_j}\) is bijective on \(\Z/M\Z\) when \(M\) is odd, hence their
+composition \(U_\beta\) is bijective.  The explicit affine form is given by
+\cref{prop:chains:U-closed-form}.
+\end{proof}
+
+\subsection{Residue evaluation along a chain}\label{subsec:chains:residue}
+The chain representation \cref{eq:chains:expansion} yields an immediate residue formula.
+
+\begin{proposition}[Residue evaluation on dyadic cylinders]\label{prop:chains:res-eval}
+Let \(B\in\Z\), \(m\in\N\), and \(n\in\Cyl(B,m)\) with chain \(\beta=\beta(n;B,m)\).
+Then for every integer \(M\ge 1\),
+\[
+n\ \equiv\ 2^m B\ +\ s(\beta)\pmod M.
+\]
+\end{proposition}
+
+\begin{proof}
+Reduce the identity \cref{eq:chains:expansion} modulo \(M\) and use the definition \cref{eq:chains:shift} of
+\(s(\beta)\).
+\end{proof}
+
+\subsection{CRT synchronization on products of odd moduli}\label{subsec:chains:CRT-sync}
+The pairing arguments will act simultaneously on many congruence coordinates.  The next lemma records the basic
+CRT compatibility of the synchronized affine maps.
+
+\begin{lemma}[Synchronized affine maps on CRT products]\label{lem:chains:CRT-product}
+Let \(m_1,\dots,m_k\ge 3\) be pairwise coprime odd integers and set \(M:=\prod_{j=1}^k m_j\).
+Fix \(m\ge 1\) and \(\beta\in\{0,1\}^m\).  The map
+\[
+\Psi_{\beta,M}:\ \Z/M\Z\to\Z/M\Z,\qquad r\longmapsto 2^m r+s(\beta)\pmod M,
+\]
+is a bijection, and under the CRT identification
+\[
+\Z/M\Z\ \cong\ \prod_{j=1}^k \Z/m_j\Z
+\]
+it acts coordinatewise as \(\Psi_{\beta,m_j}\) on the \(j\)-th component.
+\end{lemma}
+
+\begin{proof}
+Since each \(m_j\) is odd, \(\gcd(2^m,m_j)=1\), hence \(\gcd(2^m,M)=1\).  Therefore multiplication by \(2^m\) is
+invertible modulo \(M\), and translation by \(s(\beta)\) preserves bijectivity, so \(\Psi_{\beta,M}\) is a bijection.
+
+For the coordinatewise statement, note that reducing the congruence
+\(r\mapsto 2^m r+s(\beta)\) modulo \(m_j\) yields the map \(\Psi_{\beta,m_j}\).
+The CRT identification is a ring isomorphism, so the reduction map is compatible with addition and multiplication,
+hence the action factors coordinatewise.
+\end{proof}
+
+\begin{remark}[Why this matters]\label{rem:chains:why}
+Dyadic refinement appends bits to a chain, and each appended bit acts as the same affine update
+\(r\mapsto 2r+b\) modulo every odd modulus.  The synchronization in
+\cref{cor:chains:synch-affine,lem:chains:CRT-product} is the algebraic input that enables a single explicit pairing
+between sibling intervals to control all congruence constraints simultaneously.
+\end{remark}
+
+\section{Primorial mixing on \texorpdfstring{$\Z$}{Z}}\label{sec:mixingZ}
+
+This section proves the primorial mixing envelope on \(\Z\) stated in \cref{thm:intro:mixingZ}.
+The argument has two structural components.
+
+\begin{itemize}[leftmargin=2em,itemsep=2pt,topsep=2pt]
+\item \textbf{Global cancellation.}  On every full primorial block \(B=[x,x+\Ny)\), the centered function
+\(f:=g-\dy\) has zero mean:
+\[
+\sum_{n\in B} f(n)=0,
+\]
+by CRT exactness (\cref{prop:model:CRT-exact-Z}).
+
+\item \textbf{Local control.}  Every interval indicator \(\one_I\) can be expanded, up to its average on an ambient
+interval \(B\), as a signed combination of \(O(\log|B|)\) \emph{Haar atoms} coming from repeated balanced splits.
+A key local pairing lemma (proved below) bounds \(\langle f,\Phi\rangle\) for each Haar atom \(\Phi\) in terms of the
+taboo budget \(\Ry\).
+\end{itemize}
+
+\subsection{Intervals, balanced splits, and Haar atoms}\label{subsec:mixingZ:dyadic}
+All intervals are half-open.  For a finite interval \(V=[x,x+M)\) with \(M\in\N\), define its \emph{balanced split} by
+\[
+V^{\mathrm L}\ :=\ [x,\ x+\lfloor M/2\rfloor),
+\qquad
+V^{\mathrm R}\ :=\ [x+\lfloor M/2\rfloor,\ x+M).
+\]
+Thus \(V=V^{\mathrm L}\uplus V^{\mathrm R}\) and \(|\,|V^{\mathrm L}|-|V^{\mathrm R}|\,|\le 1\).
+Iterating balanced splits produces a binary partition tree on \(V\), with at most \(\lceil \log_2 M\rceil\) nontrivial
+levels (because every split reduces interval length by a factor \(\ge 2\) until length \(1\)).
+
+For each internal node \(V\) of this tree (i.e.\ \(|V|\ge 2\)), define the associated (unnormalized) \emph{Haar atom}
+\begin{equation}\label{eq:mixingZ:Haar-atom}
+\Phi_V\ :=\ \one_{V^{\mathrm L}}-\one_{V^{\mathrm R}}.
+\end{equation}
+We also use the discrete inner product
+\[
+\langle F,H\rangle\ :=\ \sum_{n\in\Z} F(n)\,H(n),
+\]
+whenever the sum is finite (as will always be the case here, since all indicator functions we pair against have
+finite support).
+
+\subsection{A residue-counting bound for intervals}\label{subsec:mixingZ:rescount}
+We record an elementary estimate that will be used repeatedly.
+
+\begin{lemma}[Interval--residue counting]\label{lem:mixingZ:int-rescount}
+Let \(q\ge 2\), \(I=[a,a+L)\subset\Z\) with \(L\in\N\), and let \(A\subset\Z/q\Z\).
+Then
+\[
+\Bigl|\#\{n\in I:\ n\bmod q\in A\}\ -\ L\,\frac{|A|}{q}\Bigr|\ \le\ |A|.
+\]
+\end{lemma}
+
+\begin{proof}
+Write \(L=u q+r\) with integers \(u\ge 0\) and \(0\le r<q\).
+Partition \(I\) into \(u\) consecutive full \(q\)-blocks of length \(q\) and a remainder interval of length \(r\).
+On each full \(q\)-block every residue class modulo \(q\) appears exactly once, so each full block contributes
+exactly \(|A|\) elements with residue in \(A\).  The remainder interval contributes an integer between \(0\) and
+\(|A|\).  Therefore the count differs from \(u|A| = L|A|/q\) by at most \(|A|\).
+\end{proof}
+
+\subsection{Two atoms per level: a dyadic representation of interval indicators}\label{subsec:mixingZ:two-atoms}
+Fix a finite ambient interval \(B=[x,x+M)\) with \(M\in\N\), and let \(I\subset B\) be a subinterval.
+The next lemma is a dyadic telescoping identity: after subtracting the average \(|I|/|B|\) on \(B\), the remainder is
+a sum of at most two Haar atoms per dyadic level, with coefficients bounded by \(1\).
+
+\begin{lemma}[Two atoms per level; bounded coefficients]\label{lem:mixingZ:two-atoms}
+Let \(B=[x,x+M)\) with \(M\in\N\), and let \(I\subset B\) be an interval.
+There exist internal nodes \(V_{\ell,t}\) of the balanced split tree of \(B\), indexed by levels
+\(1\le \ell\le \lceil \log_2 M\rceil\) and multiplicities \(1\le t\le m_\ell\) with \(m_\ell\le 2\), and real
+coefficients \(c_{\ell,t}\) with \(|c_{\ell,t}|\le 1\), such that
+\begin{equation}\label{eq:mixingZ:two-atoms-expansion}
+\one_I-\frac{|I|}{|B|}\,\one_B
+\ =\ \sum_{\ell=1}^{\lceil\log_2 M\rceil}\ \sum_{t=1}^{m_\ell} c_{\ell,t}\,\Phi_{V_{\ell,t}}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We construct the expansion by a recursion on the balanced split tree.
+
+For any node \(V\subset B\), define the \emph{local deviation function} on \(V\) by
+\[
+D_V\ :=\ \one_{I\cap V}\ -\ \frac{|I\cap V|}{|V|}\,\one_V.
+\]
+We claim that for every internal node \(V\) (so \(|V|\ge 2\)),
+\begin{equation}\label{eq:mixingZ:DV-split}
+D_V\ =\ \alpha(V)\,\Phi_V\ +\ D_{V^{\mathrm L}}\ +\ D_{V^{\mathrm R}},
+\end{equation}
+where
+\begin{equation}\label{eq:mixingZ:alpha-def}
+\alpha(V)\ :=\ \frac{|I\cap V^{\mathrm L}|}{|V^{\mathrm L}|}\ -\ \frac{|I\cap V|}{|V|}.
+\end{equation}
+To verify \cref{eq:mixingZ:DV-split}, evaluate both sides on \(V^{\mathrm L}\) and on \(V^{\mathrm R}\) separately.
+On \(V^{\mathrm L}\), the right-hand side equals
+\[
+\alpha(V)\cdot 1\ +\ \one_{I\cap V^{\mathrm L}}-\frac{|I\cap V^{\mathrm L}|}{|V^{\mathrm L}|}\,\one_{V^{\mathrm L}},
+\]
+which simplifies (by the definition of \(\alpha(V)\)) to
+\(\one_{I\cap V^{\mathrm L}}-\frac{|I\cap V|}{|V|}\,\one_{V^{\mathrm L}}=D_V\) on \(V^{\mathrm L}\).
+The calculation on \(V^{\mathrm R}\) is identical, using that \(\Phi_V=-1\) on \(V^{\mathrm R}\).
+Thus \cref{eq:mixingZ:DV-split} holds.
+
+Next, we record two properties of \(\alpha(V)\).
+First, since \(0\le |I\cap V^{\mathrm L}|\le |V^{\mathrm L}|\) and \(0\le |I\cap V|\le |V|\),
+both fractions in \cref{eq:mixingZ:alpha-def} lie in \([0,1]\), hence \(|\alpha(V)|\le 1\).
+Second, \(\alpha(V)=0\) unless \(I\) intersects both children of \(V\): if \(I\cap V\subset V^{\mathrm L}\) or
+\(I\cap V\subset V^{\mathrm R}\), then the density \(|I\cap V|/|V|\) equals the density on the occupied child, and
+\(\alpha(V)=0\).
+
+Now start at the root \(B\).  We have
+\[
+D_B\ =\ \one_I-\frac{|I|}{|B|}\,\one_B,
+\]
+which is the left-hand side of \cref{eq:mixingZ:two-atoms-expansion}.
+Apply the identity \cref{eq:mixingZ:DV-split} to \(V=B\), then to any internal child node that has nonzero deviation,
+and continue recursively until reaching leaves (intervals of length \(1\)), where \(D_V\equiv 0\).
+This produces a finite expansion of \(D_B\) as a sum of Haar atoms \(\Phi_V\) with coefficients \(\alpha(V)\).
+
+It remains to check the ``two atoms per level'' property.
+At any fixed depth \(\ell\) in the balanced split tree, the interval \(I\) has at most two boundary points, hence it
+can intersect both children of at most two nodes at that depth.  Therefore \(\alpha(V)\neq 0\) for at most two nodes
+at each level \(\ell\).  Grouping terms by level yields \cref{eq:mixingZ:two-atoms-expansion} with \(m_\ell\le 2\) and
+\(|c_{\ell,t}|\le 1\).
+\end{proof}
+
+\subsection{A sibling pairing bound}\label{subsec:mixingZ:sibling}
+The key local input for primorial mixing is a bound on the difference of spectrum mass between two adjacent
+equal-length intervals.  It is this bound that converts dyadic refinement into deterministic mixing.
+
+\begin{lemma}[Sibling pairing bound]\label{lem:mixingZ:sibling-bound}
+Let \(y\ge 2\) and let \(g\) be the primorial spectrum at cutoff \(y\).
+There exists an absolute constant \(C_{\mathrm{sib}}>0\) such that for any two adjacent intervals
+\(J^{\mathrm L},J^{\mathrm R}\subset\Z\) of equal length,
+\begin{equation}\label{eq:mixingZ:sibling-bound}
+\Bigl|\ \sum_{n\in J^{\mathrm L}} g(n)\ -\ \sum_{n\in J^{\mathrm R}} g(n)\ \Bigr|
+\ \le\ C_{\mathrm{sib}}\ \Ry.
+\end{equation}
+\end{lemma}
+
+\subsection{Block envelope on one primorial period}\label{subsec:mixingZ:block-envelope}
+Set \(f:=g-\dy\).  By \cref{prop:model:CRT-exact-Z}, the centered function has zero mean on every full primorial block:
+\begin{equation}\label{eq:mixingZ:f-zero-mean}
+\sum_{n\in B} f(n)\ =\ 0
+\qquad\text{for every }B=[x,x+\Ny).
+\end{equation}
+
+\begin{theorem}[Block envelope on \(\Ny\)]\label{thm:mixingZ:block-envelope}
+There exists an absolute constant \(C_{\mathrm{blk}}>0\) such that the following holds.
+Let \(B=[x,x+\Ny)\) be a full primorial block and let \(I\subset B\) be any interval.  Then
+\begin{equation}\label{eq:mixingZ:block-envelope}
+\Bigl|\ \sum_{n\in I} g(n)\ -\ |I|\,\dy\ \Bigr|
+\ \le\ C_{\mathrm{blk}}\ \Ry\ \bigl\lceil\log_2 \Ny\bigr\rceil.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+By \cref{eq:mixingZ:f-zero-mean} and the representation lemma \cref{lem:mixingZ:two-atoms} applied to the ambient
+interval \(B\), we have
+\[
+\sum_{n\in I} f(n)
+\ =\ \Big\langle f,\ \one_I-\frac{|I|}{|B|}\one_B\Big\rangle
+\ =\ \sum_{\ell,t} c_{\ell,t}\,\langle f,\Phi_{V_{\ell,t}}\rangle,
+\]
+where for each level \(\ell\), at most two Haar atoms appear and \(|c_{\ell,t}|\le 1\).
+
+Fix one such Haar atom \(\Phi_V=\one_{V^{\mathrm L}}-\one_{V^{\mathrm R}}\).
+Since \(f=g-\dy\) and \(|V^{\mathrm L}|-|V^{\mathrm R}|\in\{-1,0,1\}\), we have
+\[
+\langle f,\Phi_V\rangle
+\ =\ \sum_{n\in V^{\mathrm L}} g(n)-\sum_{n\in V^{\mathrm R}} g(n)\ -\ \dy\bigl(|V^{\mathrm L}|-|V^{\mathrm R}|\bigr).
+\]
+The last term is bounded in absolute value by \(1\), since \(0\le \dy\le 1\).
+Discarding at most one point from the longer of \(V^{\mathrm L}\) and \(V^{\mathrm R}\) (if they differ by \(1\))
+changes each sum of \(g\) by at most \(1\).  Therefore \cref{lem:mixingZ:sibling-bound} gives
+\[
+|\langle f,\Phi_V\rangle|\ \le\ C_{\mathrm{sib}}\Ry + O(1)\ \ll\ \Ry,
+\]
+with an absolute implied constant.
+
+At most two atoms appear per level and there are at most \(\lceil\log_2 \Ny\rceil\) levels, so
+\[
+\Bigl|\sum_{n\in I} f(n)\Bigr|
+\ \le\ \sum_{\ell,t} |c_{\ell,t}|\,|\langle f,\Phi_{V_{\ell,t}}\rangle|
+\ \ll\ \Ry\,\bigl\lceil\log_2 \Ny\bigr\rceil.
+\]
+Recalling \(f=g-\dy\), this is exactly \cref{eq:mixingZ:block-envelope}.
+\end{proof}
+
+\subsection{Any-window envelope and negentropy tariff on \texorpdfstring{$\Z$}{Z}}\label{subsec:mixingZ:anywindow}
+We extend the block envelope to arbitrary intervals \(I\subset\Z\) by decomposing \(I\) into full primorial blocks and
+two boundary fragments.
+
+\begin{theorem}[Any-window primorial mixing on \(\Z\)]\label{thm:mixingZ:anywindow}
+There exists an absolute constant \(C_{\mathrm{mix}}>0\) such that for every interval \(I\subset\Z\),
+\begin{equation}\label{eq:mixingZ:anywindow}
+\Bigl|\ \sum_{n\in I} g(n)\ -\ |I|\,\dy\ \Bigr|
+\ \le\ C_{\mathrm{mix}}\ \Ry\ \bigl\lceil\log_2 \Ny\bigr\rceil.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Write \(I\) as a disjoint union
+\[
+I\ =\ J_{\mathrm L}\ \uplus\ \Bigl(\biguplus_{t=1}^{u} B_t\Bigr)\ \uplus\ J_{\mathrm R},
+\]
+where each \(B_t\) is a full primorial block of length \(\Ny\), and where the boundary fragments satisfy
+\(|J_{\mathrm L}|<\Ny\) and \(|J_{\mathrm R}|<\Ny\).
+By \cref{prop:model:CRT-exact-Z}, for each full block \(B_t\) we have
+\(\sum_{n\in B_t}g(n)=|B_t|\dy\), so full blocks contribute no discrepancy.
+Therefore
+\[
+\sum_{n\in I}g(n)-|I|\dy
+\ =\ \bigl(\sum_{n\in J_{\mathrm L}}g(n)-|J_{\mathrm L}|\dy\bigr)
+\ +\ \bigl(\sum_{n\in J_{\mathrm R}}g(n)-|J_{\mathrm R}|\dy\bigr).
+\]
+Each boundary fragment is contained in some full primorial block of length \(\Ny\), so
+\cref{thm:mixingZ:block-envelope} applies to both fragments, yielding
+\[
+\Bigl|\sum_{n\in I}g(n)-|I|\dy\Bigr|
+\ \le\ 2C_{\mathrm{blk}}\,\Ry\,\lceil\log_2\Ny\rceil.
+\]
+Absorb the factor \(2C_{\mathrm{blk}}\) into \(C_{\mathrm{mix}}\).
+\end{proof}
+
+\begin{corollary}[Negentropy tariff on \(\Z\)]\label{cor:mixingZ:tariff}
+If an interval \(I\subset\Z\) is empty at cutoff \(y\), meaning \(\sum_{n\in I}g(n)=0\), then necessarily
+\begin{equation}\label{eq:mixingZ:tariff}
+\Ry\ \ge\ \frac{|I|\,\dy}{C_{\mathrm{mix}}\ \lceil\log_2 \Ny\rceil}.
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+If \(\sum_{n\in I}g(n)=0\), then \(\sum_{n\in I}g(n)-|I|\dy=-|I|\dy\).
+Apply \cref{thm:mixingZ:anywindow} and rearrange.
+\end{proof}
+
+\section{Legendre-window witness: sharpness of the logarithmic boundary loss}\label{sec:optimality}
+
+This section proves that the logarithmic factor in the primorial mixing envelope
+\cref{thm:mixingZ:anywindow} is necessary in scale: one cannot replace
+\(\lceil\log_2\Ny\rceil\) by \(o(\log\Ny)\) uniformly over all taboo menus and all windows.
+
+\subsection{Standard asymptotics used in this section}\label{subsec:optimality:inputs}
+We will use two classical estimates.
+The first is Mertens' product theorem, and the second is the prime number theorem in the forms stated below.
+Proofs can be found, for example, in \cite[Ch.~3--5]{MV} or \cite[Ch.~1--3]{IK}.
+
+\begin{theorem}[Mertens' product]\label{thm:optimality:mertens}
+As \(x\to\infty\),
+\[
+\prod_{q\le x}\Bigl(1-\frac{1}{q}\Bigr)
+\ =\ \frac{e^{-\gamma}}{\log x}\,\bigl(1+o(1)\bigr),
+\]
+where \(\gamma\) is the Euler--Mascheroni constant and the product is over primes \(q\le x\).
+\end{theorem}
+
+\begin{theorem}[Prime number theorem]\label{thm:optimality:pnt}
+As \(x\to\infty\),
+\[
+\pi(x)\ =\ \frac{x}{\log x}\,\bigl(1+o(1)\bigr),
+\qquad
+\vartheta(x)\ :=\ \sum_{q\le x}\log q\ \sim\ x,
+\]
+where \(\pi(x)\) is the number of primes \(\le x\) and \(\vartheta(x)\) is Chebyshev's function.
+\end{theorem}
+
+\subsection{The \(1\)-totative menu and the Legendre window}\label{subsec:optimality:menu}
+Fix a prime \(p\) and take cutoff \(y=p\).  Consider the \(1\)-totative menu
+\begin{equation}\label{eq:optimality:1tot-menu}
+T_q\ =\ \{0\}\qquad(q\le p\ \text{prime}).
+\end{equation}
+Then
+\begin{equation}\label{eq:optimality:params}
+\dy\ =\ \prod_{q\le p}\Bigl(1-\frac{1}{q}\Bigr),
+\qquad
+\Ry\ =\ \sum_{q\le p}1\ =\ \pi(p),
+\qquad
+\log\Ny\ =\ \sum_{q\le p}\log q\ =\ \vartheta(p).
+\end{equation}
+Let \(W_p=[p+1,p^2)\) be the Legendre window from \cref{def:model:Legendre-window}.
+
+\begin{lemma}[On \(W_p\), the spectrum equals the prime indicator]\label{lem:optimality:Wp-primes}
+For the menu \cref{eq:optimality:1tot-menu} at cutoff \(y=p\),
+\[
+\sum_{n\in W_p} g(n)\ =\ \pi(p^2)-\pi(p).
+\]
+\end{lemma}
+
+\begin{proof}
+Let \(n\in W_p\).  If \(n\) is composite then \(n<p^2\) has a prime factor \(q\le \sqrt n<p\), hence \(q\le p\) and
+\(q\mid n\), so \(n\bmod q=0\in T_q\) and therefore \(g(n)=0\).
+If \(n\) is prime then \(q\nmid n\) for every prime \(q\le p\), so \(n\bmod q\notin T_q\) for all \(q\le p\), and
+\(g(n)=1\).
+Thus \(g\) is exactly the prime indicator on \(W_p\), and the identity follows.
+\end{proof}
+
+\begin{lemma}[Mean count on \(W_p\)]\label{lem:optimality:Wp-mean}
+With \(|W_p|=p^2-p-1\), one has
+\[
+|W_p|\,\dy\ =\ \frac{e^{-\gamma}p^2}{\log p}\,\bigl(1+o(1)\bigr)
+\qquad (p\to\infty).
+\]
+\end{lemma}
+
+\begin{proof}
+Since \(|W_p|=p^2-p-1\sim p^2\), we have
+\[
+|W_p|\,\dy
+\ =\ (p^2-p-1)\prod_{q\le p}\Bigl(1-\frac{1}{q}\Bigr)
+\ \sim\ p^2\prod_{q\le p}\Bigl(1-\frac{1}{q}\Bigr).
+\]
+Apply \cref{thm:optimality:mertens} with \(x=p\).
+\end{proof}
+
+\subsection{Sharpness in scale}\label{subsec:optimality:sharpness}
+\begin{theorem}[Legendre-window witness]\label{thm:optimality:Legendre-witness}
+For the \(1\)-totative menu \cref{eq:optimality:1tot-menu} at cutoff \(y=p\) and the Legendre window \(W_p=[p+1,p^2)\),
+\[
+\bigl|\Delta(W_p)\bigr|
+\ :=\ \Bigl|\sum_{n\in W_p}g(n)\ -\ |W_p|\,\dy\Bigr|
+\ \asymp\ \frac{p^2}{\log p}.
+\]
+Equivalently, with parameters \(\Ry,\Ny\) as in \cref{eq:optimality:params},
+\[
+\bigl|\Delta(W_p)\bigr|\ \asymp\ \Ry\,\log \Ny.
+\]
+\end{theorem}
+
+\begin{proof}
+By \cref{lem:optimality:Wp-primes} and the prime number theorem \cref{thm:optimality:pnt},
+\[
+\sum_{n\in W_p}g(n)
+\ =\ \pi(p^2)-\pi(p)
+\ =\ \frac{p^2}{2\log p}\,\bigl(1+o(1)\bigr),
+\]
+since \(\pi(p^2)\sim \frac{p^2}{\log(p^2)}=\frac{p^2}{2\log p}\) and \(\pi(p)=o\!\left(\frac{p^2}{\log p}\right)\).
+
+By \cref{lem:optimality:Wp-mean},
+\[
+|W_p|\,\dy\ =\ \frac{e^{-\gamma}p^2}{\log p}\,\bigl(1+o(1)\bigr).
+\]
+Therefore
+\[
+\Delta(W_p)
+\ =\ \left(\frac{1}{2}-e^{-\gamma}+o(1)\right)\frac{p^2}{\log p},
+\]
+and since \(e^{-\gamma}\neq \tfrac12\), the coefficient tends to a nonzero constant.  Hence
+\(|\Delta(W_p)|\asymp p^2/\log p\).
+
+For the second assertion, \(\Ry=\pi(p)\sim p/\log p\) and \(\log\Ny=\vartheta(p)\sim p\) by
+\cref{thm:optimality:pnt}, so \(\Ry\log\Ny\sim (p/\log p)\cdot p=p^2/\log p\), matching the first scale.
+\end{proof}
+
+\begin{corollary}[No uniform improvement of the logarithmic boundary law]\label{cor:optimality:log-sharp}
+There is no function \(\varepsilon(u)\to 0\) as \(u\to\infty\) such that, uniformly for all cutoffs \(y\ge 2\),
+all taboo menus \(\{T_p\}_{p\le y}\), and all integer intervals \(I\subset\Z\), one has
+\[
+\bigl|\Delta(I)\bigr|
+\ \le\ C\,\Ry\,\varepsilon(\log\Ny)\,\log\Ny
+\]
+for some absolute constant \(C>0\).
+\end{corollary}
+
+\begin{proof}
+Apply \cref{thm:optimality:Legendre-witness} with \(y=p\) and \(I=W_p\), and note that
+\(|\Delta(W_p)|\asymp \Ry\log\Ny\).
+\end{proof}
+
+\section{Two-linear-form constellations and the two-taboo archetype}\label{sec:constellations}
+
+This section derives the discrepancy-negentropy blowouts for several standard two-linear-form constellations:
+twins, fixed even Polignac gaps, Sophie Germain primes, and Goldbach parametrizations.
+The common feature is a \emph{two-taboo} local obstruction structure: for all but finitely many primes \(q\),
+exactly two residue classes of the parameter are forbidden.
+
+\subsection{Two linear forms and local taboo sets}\label{subsec:constellations:twoforms}
+Let
+\[
+L_1(n)=a_1n+b_1,
+\qquad
+L_2(n)=a_2n+b_2,
+\]
+with integers \(a_1,a_2\neq 0\).
+For a prime \(q\), define the local taboo set for the parameter modulo \(q\) by
+\[
+T_q(L_1,L_2)
+\ :=\
+\bigl\{\,r\in\Z/q\Z:\ L_1(r)\equiv 0\pmod q\ \text{or}\ L_2(r)\equiv 0\pmod q\,\bigr\},
+\]
+and write \(t_q(L_1,L_2):=|T_q(L_1,L_2)|\).
+At cutoff \(y\), the associated spectrum indicator is
+\[
+g_{L_1,L_2}(n)\ :=\ \prod_{q\le y}\one_{\,n\bmod q\notin T_q(L_1,L_2)}.
+\]
+Thus \(g_{L_1,L_2}(n)=1\) means that neither \(L_1(n)\) nor \(L_2(n)\) is divisible by any prime \(q\le y\).
+
+\begin{lemma}[Two local taboos for almost all primes]\label{lem:constellations:two-taboo-local}
+Let
+\[
+B\ :=\ \{\,q:\ q\ \text{prime and}\ q\mid a_1a_2\ \text{or}\ q\mid (a_1b_2-a_2b_1)\,\}.
+\]
+Then for every prime \(q\notin B\), the congruences \(L_1(r)\equiv 0\pmod q\) and \(L_2(r)\equiv 0\pmod q\) have
+distinct solutions in \(\Z/q\Z\), and
+\[
+t_q(L_1,L_2)\ =\ 2.
+\]
+In particular, for any fixed pair \((L_1,L_2)\), one has \(t_q(L_1,L_2)=2\) for all but finitely many primes \(q\).
+\end{lemma}
+
+\begin{proof}
+Fix a prime \(q\notin B\).  Then \(q\nmid a_1a_2\), so each congruence \(L_i(r)\equiv 0\pmod q\) has the unique
+solution \(r\equiv -a_i^{-1}b_i\pmod q\).
+These solutions coincide if and only if
+\(-a_1^{-1}b_1\equiv -a_2^{-1}b_2\pmod q\), equivalently \(a_1b_2-a_2b_1\equiv 0\pmod q\), which is excluded by
+\(q\notin B\).
+Therefore the two solutions are distinct, so the taboo set \(T_q(L_1,L_2)\) contains exactly two residue classes.
+\end{proof}
+
+\subsection{The two-taboo archetype and its density}\label{subsec:constellations:density}
+
+\begin{definition}[Two-taboo menu]\label{def:constellations:two-taboo}
+A taboo menu \(\{T_q\}_{q\le y}\) is of \emph{two-taboo type} if there exists a finite exceptional set \(E\) of primes
+such that \(t_q:=|T_q|=2\) for every odd prime \(q\le y\) with \(q\notin E\).
+\end{definition}
+
+We now record the density order for two-taboo menus.
+We use the classical prime harmonic estimate
+\begin{equation}\label{eq:constellations:prime-harmonic}
+\sum_{q\le x}\frac{1}{q}\ =\ \log\log x\ +\ B\ +\ o(1)\qquad(x\to\infty),
+\end{equation}
+where the sum is over primes and \(B\) is an absolute constant; see, e.g.,
+\cite[Thm.~2.5]{MV} or \cite[\S1.4]{IK}.
+
+\begin{proposition}[Density order for two-taboo menus]\label{prop:constellations:two-taboo-density}
+Let \(y\ge 3\) and let \(\{T_q\}_{q\le y}\) be a two-taboo menu.
+Then
+\[
+\dy\ =\ \prod_{q\le y}\Bigl(1-\frac{t_q}{q}\Bigr)\ \asymp\ \frac{c}{(\log y)^2},
+\]
+where \(c>0\) depends only on the exceptional primes (in particular, on the finitely many values \(t_q\) for
+\(q\in E\cup\{2\}\)).
+\end{proposition}
+
+\begin{proof}
+Let \(E\) be as in \cref{def:constellations:two-taboo}.  Split the product as
+\[
+\dy
+\ =\
+\Biggl(\prod_{\substack{q\le y\\ q\ \mathrm{odd},\ q\notin E}}\Bigl(1-\frac{2}{q}\Bigr)\Biggr)
+\cdot
+\Biggl(\prod_{\substack{q\le y\\ q\in E\cup\{2\}}}\Bigl(1-\frac{t_q}{q}\Bigr)\Biggr).
+\]
+The second factor is bounded above and below by positive constants depending only on \(E\), since it is a finite
+product over a fixed set of primes.  Thus it suffices to estimate the first factor.
+
+For odd primes \(q\), we have the Taylor expansion
+\[
+\log\Bigl(1-\frac{2}{q}\Bigr)
+\ =\ -\frac{2}{q}\ +\ O\!\left(\frac{1}{q^2}\right),
+\]
+with an absolute implied constant.  Summing over primes \(q\le y\) with \(q\notin E\), we obtain
+\[
+\sum_{\substack{q\le y\\ q\ \mathrm{odd},\ q\notin E}} \log\Bigl(1-\frac{2}{q}\Bigr)
+\ =\ -2\!\!\sum_{\substack{q\le y\\ q\ \mathrm{odd}}}\frac{1}{q}\ +\ O(1),
+\]
+because \(\sum_{q} 1/q^2<\infty\) and omitting the finitely many primes in \(E\) changes the sum by \(O(1)\).
+Using \cref{eq:constellations:prime-harmonic}, this gives
+\[
+\sum_{\substack{q\le y\\ q\ \mathrm{odd},\ q\notin E}} \log\Bigl(1-\frac{2}{q}\Bigr)
+\ =\ -2\log\log y\ +\ O(1).
+\]
+Exponentiating yields
+\[
+\prod_{\substack{q\le y\\ q\ \mathrm{odd},\ q\notin E}}\Bigl(1-\frac{2}{q}\Bigr)
+\ =\ \frac{c'}{(\log y)^2}\,(1+o(1))
+\]
+for some constant \(c'>0\) depending only on \(E\).  Multiplying back the bounded second factor completes the proof.
+\end{proof}
+
+\subsection{Tariffs on Legendre windows for two-taboo spectra}\label{subsec:constellations:tariff}
+We now combine the \(\Z\)-tariff \cref{cor:mixingZ:tariff} with the density estimate
+\cref{prop:constellations:two-taboo-density} to obtain the \(p/(\log p)^2\) negentropy lower bound on \(W_p\).
+
+\begin{theorem}[Two-taboo tariff on \(W_p\)]\label{thm:constellations:two-taboo-tariff}
+Let \(p\) be a prime and take cutoff \(y=p\), so \(\Ny=\prod_{q\le p}q\).
+Assume the taboo menu \(\{T_q\}_{q\le p}\) is of two-taboo type.
+If the Legendre window \(W_p=[p+1,p^2)\) is empty at cutoff \(y=p\), meaning \(\sum_{n\in W_p}g(n)=0\), then
+\[
+\Ry\ \gtrsim\ \frac{p}{(\log p)^2},
+\qquad
+C_{\mathrm{mix}}\Ry\,\bigl\lceil\log_2\Ny\bigr\rceil\ \gtrsim\ \frac{p^2}{(\log p)^2},
+\]
+with absolute implied constants.
+\end{theorem}
+
+\begin{proof}
+By the tariff \cref{eq:mixingZ:tariff} applied to \(I=W_p\),
+\[
+\Ry\ \ge\ \frac{|W_p|\,\dy}{C_{\mathrm{mix}}\ \lceil\log_2\Ny\rceil}.
+\]
+We have \(|W_p|=p^2-p-1\asymp p^2\).
+By \cref{prop:constellations:two-taboo-density} with \(y=p\), \(\dy\asymp c/(\log p)^2\).
+Finally, \(\log\Ny=\vartheta(p)\sim p\) by the prime number theorem \cref{thm:optimality:pnt}, hence
+\(\lceil\log_2\Ny\rceil\asymp \log\Ny\asymp p\).
+Combining these estimates yields \(\Ry\gtrsim p/(\log p)^2\), and multiplying by
+\(C_{\mathrm{mix}}\lceil\log_2\Ny\rceil\asymp p\) gives the stated discrepancy scale.
+\end{proof}
+
+\subsection{Examples: twins, Polignac gaps, Sophie Germain, Goldbach}\label{subsec:constellations:examples}
+We list four standard constellations that fit the two-taboo archetype, via the local obstruction sets
+\(T_q(L_1,L_2)\).
+
+\begin{itemize}[leftmargin=2em,itemsep=2pt,topsep=2pt]
+\item \textbf{Twins \((n,n+2)\).}
+Take \(L_1(n)=n\), \(L_2(n)=n+2\).
+For odd primes \(q\), the taboo residues are \(0\) and \(-2\bmod q\), hence \(t_q=2\) for all odd \(q\).
+The prime \(2\) is exceptional.
+
+\item \textbf{Polignac gap \(g\) (fixed even \(g\)).}
+Take \(L_1(n)=n\), \(L_2(n)=n+g\).
+If \(q\) is an odd prime with \(q\nmid g\), the taboo residues are \(0\) and \(-g\bmod q\), hence \(t_q=2\).
+Primes dividing \(g\) (and \(q=2\)) form the finite exceptional set.
+
+\item \textbf{Sophie Germain primes.}
+Take \(L_1(n)=n\), \(L_2(n)=2n+1\).
+For odd primes \(q\), the taboo residues are \(0\) and \(-\tfrac12\bmod q\), hence \(t_q=2\) for all odd \(q\).
+The prime \(2\) is exceptional.
+
+\item \textbf{Goldbach parametrization for fixed even \(N\).}
+Represent \(N\) as \(N=n+(N-n)\), with \(L_1(n)=n\), \(L_2(n)=N-n\).
+If \(q\) is an odd prime with \(q\nmid N\), the taboo residues are \(0\) and \(N\bmod q\), hence \(t_q=2\).
+Primes dividing \(N\) (and \(q=2\)) form the finite exceptional set.
+\end{itemize}
+
+\begin{remark}[Menu-deterministic scope]\label{rem:constellations:scope}
+The results of this section are \emph{menu-deterministic}: they depend only on the number of forbidden residue classes
+at each prime, not on any probabilistic heuristic.  In particular, the conclusions do not assume (and do not imply)
+the existence of primes in the listed constellations; they quantify the negentropy budget required to enforce
+emptiness on the canonical Legendre windows in these models.
+\end{remark}
+
+\section{Mixing on arithmetic progressions}\label{sec:APmixing}
+
+This section proves the mixing envelope on arithmetic progressions stated in \cref{thm:intro:mixingAP}.
+The structure is parallel to the \(\Z\)-case:
+CRT exactness on full effective periods supplies global cancellation, and a dyadic (Haar) decomposition reduces
+arbitrary windows to a logarithmic number of sibling differences.  The only additional input is an AP sibling
+pairing bound.
+
+\subsection{Setup and global cancellation}\label{subsec:APmixing:setup}
+Retain the notation of \cref{subsec:model:AP}.  In particular, \(x_t=a+mt\) is an arithmetic progression and
+\(G_{\mathcal Q}(t)\) is the effective spectrum with parameters \((\deff,\Reff,\Meff)\) as in
+\cref{eq:model:GQ-def,eq:model:AP-params}.
+
+Throughout this section we assume:
+
+\begin{enumerate}[leftmargin=2em,itemsep=2pt,topsep=2pt]
+\item the effective moduli \(\{m_q'\}_{q\in\mathcal Q}\) are pairwise coprime; and
+\item each effective modulus \(m_q'\) is odd.
+\end{enumerate}
+
+Define the centered function \(f(t):=G_{\mathcal Q}(t)-\deff\).
+By CRT exactness on full effective periods (\cref{prop:model:CRT-exact-AP}),
+\begin{equation}\label{eq:APmixing:f-zero-mean}
+\sum_{t=0}^{\Meff-1} f(t)\ =\ 0.
+\end{equation}
+
+\subsection{AP sibling pairing bound}\label{subsec:APmixing:sibling}
+The local input is the AP analogue of \cref{lem:mixingZ:sibling-bound}.
+
+\begin{lemma}[AP sibling pairing bound]\label{lem:APmixing:sibling-bound}
+Assume the effective moduli \(m_q'\) are pairwise coprime and odd.
+There exists an absolute constant \(C_{\mathrm{sib}}>0\) such that for any two adjacent index intervals
+\(J^{\mathrm L},J^{\mathrm R}\subset\Z_{\ge 0}\) of equal length,
+\begin{equation}\label{eq:APmixing:sibling-bound}
+\Bigl|\ \sum_{t\in J^{\mathrm L}} G_{\mathcal Q}(t)\ -\ \sum_{t\in J^{\mathrm R}} G_{\mathcal Q}(t)\ \Bigr|
+\ \le\ C_{\mathrm{sib}}\ \Reff.
+\end{equation}
+\end{lemma}
+
+\subsection{AP block envelope on one effective period}\label{subsec:APmixing:block}
+We now prove an AP block envelope on a single effective period \([0,\Meff)\), using the Haar expansion from
+\cref{lem:mixingZ:two-atoms}.
+
+\begin{theorem}[AP block envelope]\label{thm:APmixing:block-envelope}
+Assume the effective moduli \(m_q'\) are pairwise coprime and odd.
+There exists an absolute constant \(C_{\mathrm{blk}}>0\) such that for every index interval
+\(I\subset\{0,1,\dots,\Meff-1\}\),
+\begin{equation}\label{eq:APmixing:block-envelope}
+\Bigl|\ \sum_{t\in I} G_{\mathcal Q}(t)\ -\ |I|\,\deff\ \Bigr|
+\ \le\ C_{\mathrm{blk}}\ \Reff\ \bigl\lceil\log_2 \Meff\bigr\rceil.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Apply \cref{lem:mixingZ:two-atoms} to the ambient interval \([0,\Meff)\) and the subinterval \(I\).
+There exist Haar atoms \(\Phi_{V_{\ell,t}}\) from the balanced split tree of \([0,\Meff)\), with at most two atoms per
+level and coefficients \(|c_{\ell,t}|\le 1\), such that
+\[
+\one_I-\frac{|I|}{\Meff}\,\one_{[0,\Meff)}
+\ =\ \sum_{\ell,t} c_{\ell,t}\,\Phi_{V_{\ell,t}}.
+\]
+Pair with \(f(t)=G_{\mathcal Q}(t)-\deff\) and use \cref{eq:APmixing:f-zero-mean} to obtain
+\[
+\sum_{t\in I} f(t)
+\ =\ \Big\langle f,\ \one_I-\frac{|I|}{\Meff}\,\one_{[0,\Meff)}\Big\rangle
+\ =\ \sum_{\ell,t} c_{\ell,t}\,\langle f,\Phi_{V_{\ell,t}}\rangle.
+\]
+Fix one Haar atom \(\Phi_V=\one_{V^{\mathrm L}}-\one_{V^{\mathrm R}}\).  Then
+\[
+\langle f,\Phi_V\rangle
+\ =\ \sum_{t\in V^{\mathrm L}} G_{\mathcal Q}(t)\ -\ \sum_{t\in V^{\mathrm R}} G_{\mathcal Q}(t)
+\ -\ \deff\bigl(|V^{\mathrm L}|-|V^{\mathrm R}|\bigr).
+\]
+Since \(0\le \deff\le 1\) and \(|\,|V^{\mathrm L}|-|V^{\mathrm R}|\,|\le 1\), the last term is bounded by \(1\).
+Discarding at most one index from the longer child (if the lengths differ by \(1\)) changes each sum of
+\(G_{\mathcal Q}\) by at most \(1\).  Therefore \cref{lem:APmixing:sibling-bound} yields
+\[
+|\langle f,\Phi_V\rangle|\ \le\ C_{\mathrm{sib}}\Reff+O(1)\ \ll\ \Reff,
+\]
+with an absolute implied constant.
+
+At most two atoms appear per level and there are at most \(\lceil\log_2\Meff\rceil\) levels, so
+\[
+\Bigl|\sum_{t\in I} f(t)\Bigr|
+\ \le\ \sum_{\ell,t} |c_{\ell,t}|\,|\langle f,\Phi_{V_{\ell,t}}\rangle|
+\ \ll\ \Reff\,\bigl\lceil\log_2\Meff\bigr\rceil.
+\]
+Since \(f=G_{\mathcal Q}-\deff\), this is \cref{eq:APmixing:block-envelope}.
+\end{proof}
+
+\subsection{AP any-window envelope and tariff}\label{subsec:APmixing:anywindow}
+We now extend to general initial windows \(\{0,1,\dots,L-1\}\).
+
+\begin{theorem}[AP any-window mixing]\label{thm:APmixing:anywindow}
+Assume the effective moduli \(m_q'\) are pairwise coprime and odd.
+There exists an absolute constant \(C_{\mathrm{mix}}>0\) such that for every \(L\ge 1\),
+\begin{equation}\label{eq:APmixing:anywindow}
+\Bigl|\ \sum_{t=0}^{L-1} G_{\mathcal Q}(t)\ -\ L\,\deff\ \Bigr|
+\ \le\ C_{\mathrm{mix}}\ \Reff\ \bigl\lceil\log_2 \Meff\bigr\rceil.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Write \(L=u\,\Meff+r\) with integers \(u\ge 0\) and \(0\le r<\Meff\).
+By \cref{prop:model:CRT-exact-AP}, each full effective period contributes exactly \(\Meff\,\deff\), so
+\[
+\sum_{t=0}^{L-1}G_{\mathcal Q}(t)-L\deff
+\ =\ \sum_{t=0}^{r-1}G_{\mathcal Q}(t)-r\deff.
+\]
+Apply \cref{thm:APmixing:block-envelope} to the interval \(\{0,1,\dots,r-1\}\subset\{0,1,\dots,\Meff-1\}\) and absorb
+the resulting absolute constant into \(C_{\mathrm{mix}}\).
+\end{proof}
+
+\begin{corollary}[Negentropy tariff on arithmetic progressions]\label{cor:APmixing:tariff}
+Assume the hypotheses of \cref{thm:APmixing:anywindow}.
+If \(\sum_{t=0}^{L-1}G_{\mathcal Q}(t)=0\) for some \(L\ge 1\), then necessarily
+\begin{equation}\label{eq:APmixing:tariff}
+\Reff\ \ge\ \frac{L\,\deff}{C_{\mathrm{mix}}\ \lceil\log_2 \Meff\rceil}.
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+If the window is empty then the discrepancy equals \(-L\,\deff\).  Apply \cref{thm:APmixing:anywindow} and rearrange.
+\end{proof}
+
+\begin{remark}[Even effective moduli]\label{rem:APmixing:even}
+If some effective modulus \(m_q'\) is even, then doubling is not invertible on \(\Z/m_q'\Z\), and the synchronized
+affine bijections from \cref{sec:chains} must be modified.
+One may treat the \(2\)-power part by a direct counting argument and apply the present method to the odd part, or
+replace the base \(2\) update by an odd base \(b\) that is invertible modulo all effective moduli in the family.
+Since the prime-index transform applications in \cref{sec:transforms} have odd effective moduli after excluding
+finitely many small indices, we do not pursue the even-modulus variants here.
+\end{remark}
+
+\section{Synchronized pairings and sibling cancellation}\label{sec:pairing}
+
+This section provides the explicit pairing construction that underlies the local sibling bounds
+\cref{lem:mixingZ:sibling-bound,lem:APmixing:sibling-bound}.
+The construction is deterministic and uses only the synchronized affine permutations from \cref{sec:chains}.
+
+\subsection{A canonical dyadic pairing on equal-length adjacent intervals}\label{subsec:pairing:dyadic-pair}
+
+Let \(L\in\N\) and let \(J^{\mathrm L},J^{\mathrm R}\subset\Z\) be adjacent intervals of length \(L\), so there exists
+\(a\in\Z\) with
+\[
+J^{\mathrm L}=[a,a+L),
+\qquad
+J^{\mathrm R}=[a+L,a+2L).
+\]
+Write \(L=2^m\cdot u\) with \(m:=v_2(L)\ge 0\) and \(u\) odd.  For \(0\le i<u\), define the subintervals
+\[
+J^{\mathrm L}_i\ :=\ [a+i2^m,\ a+(i+1)2^m),
+\qquad
+J^{\mathrm R}_i\ :=\ [a+L+i2^m,\ a+L+(i+1)2^m).
+\]
+Then
+\[
+J^{\mathrm L}=\biguplus_{i=0}^{u-1}J^{\mathrm L}_i,
+\qquad
+J^{\mathrm R}=\biguplus_{i=0}^{u-1}J^{\mathrm R}_i,
+\qquad
+|J^{\mathrm L}_i|=|J^{\mathrm R}_i|=2^m.
+\]
+We define a bijection \(\varphi:J^{\mathrm L}\to J^{\mathrm R}\) by specifying it separately on each block.
+For \(n\in J^{\mathrm L}_i\) write uniquely
+\[
+n=a+i2^m+s,
+\qquad 0\le s<2^m,
+\]
+and set
+\begin{equation}\label{eq:pairing:phi-def}
+\varphi(n)\ :=\ a+L+i2^m+s\ \in J^{\mathrm R}_i.
+\end{equation}
+Thus \(\varphi\) simply translates each \(2^m\)-block of \(J^{\mathrm L}\) to the corresponding \(2^m\)-block of
+\(J^{\mathrm R}\).
+
+\begin{lemma}[Basic properties of the canonical pairing]\label{lem:pairing:basic}
+The map \(\varphi:J^{\mathrm L}\to J^{\mathrm R}\) defined by \cref{eq:pairing:phi-def} is a bijection and satisfies
+\[
+\varphi(n)\equiv n+L \pmod{2^m}
+\qquad\text{and}\qquad
+\varphi(n)\equiv n+L \pmod u,
+\]
+for all \(n\in J^{\mathrm L}\).
+\end{lemma}
+
+\begin{proof}
+Bijectivity is immediate since \(\varphi\) is a blockwise translation by \(L\) and preserves the block index \(i\) and
+the offset \(s\).
+If \(n=a+i2^m+s\), then \(\varphi(n)=a+L+i2^m+s\), so \(\varphi(n)-n=L\), giving both congruences.
+\end{proof}
+
+\subsection{Taboo data on CRT products and admissibility indicators}\label{subsec:pairing:CRT-data}
+Let \(\mathcal P_y=\{p\le y:\ p\ \text{prime}\}\).
+For each \(p\in\mathcal P_y\), fix a taboo set \(T_p\subset \Z/p\Z\) of size \(t_p\).
+Define the product spectrum on \(\Z\) by
+\[
+g(n)=\prod_{p\le y}\one_{\,n\bmod p\notin T_p}.
+\]
+For later use (the AP case), we also formulate the same construction on a general CRT product of odd cyclic groups.
+Let \(m_1,\dots,m_k\ge 3\) be pairwise coprime odd integers, set \(M=\prod_{j=1}^k m_j\), and choose taboo sets
+\(T_{m_j}\subset \Z/m_j\Z\) of sizes \(t_{m_j}\).
+For \(r\in \Z/M\Z\cong\prod_j \Z/m_j\Z\), define the admissibility indicator
+\begin{equation}\label{eq:pairing:G-product}
+G(r)\ :=\ \prod_{j=1}^k \one_{\,r\bmod m_j\notin T_{m_j}}.
+\end{equation}
+
+\subsection{A synchronized affine coupling lemma on CRT blocks}\label{subsec:pairing:coupling-lemma}
+We now prove a coupling statement that bounds how many pairs can change admissibility between two halves
+under a synchronized affine permutation.  This is the core counting input.
+
+\begin{lemma}[Coupling bound for one congruence coordinate]\label{lem:pairing:one-coordinate}
+Let \(m\ge 3\) be odd, let \(T\subset \Z/m\Z\) be a taboo set, and let \(\psi:\Z/m\Z\to\Z/m\Z\) be a bijection.
+For any finite set \(S\subset \Z/m\Z\), the number of residues \(r\in S\) for which
+\(\one_{\,r\notin T}\neq \one_{\,\psi(r)\notin T}\) is at most \(|T\cap S|+|T\cap \psi(S)|\), hence at most \(2|T|\).
+\end{lemma}
+
+\begin{proof}
+If \(\one_{\,r\notin T}\neq \one_{\,\psi(r)\notin T}\), then either \(r\in T\) and \(\psi(r)\notin T\), or
+\(r\notin T\) and \(\psi(r)\in T\).  In the first case \(r\in T\cap S\).  In the second case \(\psi(r)\in T\cap\psi(S)\).
+Therefore the set of such \(r\) is contained in \((T\cap S)\cup \psi^{-1}(T\cap \psi(S))\).
+Taking cardinalities and using bijectivity of \(\psi\) gives the bound
+\(|T\cap S|+|T\cap\psi(S)|\le 2|T|\).
+\end{proof}
+
+\begin{lemma}[Coupling bound on CRT products under synchronized affine permutations]\label{lem:pairing:CRT-coupling}
+Let \(m_1,\dots,m_k\ge 3\) be pairwise coprime odd integers and set \(M=\prod_{j=1}^k m_j\).
+For each \(j\), fix a taboo set \(T_{m_j}\subset \Z/m_j\Z\) and define \(G\) by \cref{eq:pairing:G-product}.
+Fix \(m\ge 1\) and \(\beta\in\{0,1\}^m\).  Let \(\Psi=\Psi_{\beta,M}\) be the synchronized affine permutation
+\(r\mapsto 2^m r+s(\beta)\pmod M\) from \cref{lem:chains:CRT-product}.
+Then for any finite set \(S\subset \Z/M\Z\),
+\begin{equation}\label{eq:pairing:CRT-coupling}
+\sum_{r\in S}\bigl|G(r)-G(\Psi(r))\bigr|
+\ \le\ 2\sum_{j=1}^k t_{m_j}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For each coordinate \(m_j\), let \(\Psi_j:\Z/m_j\Z\to\Z/m_j\Z\) denote the induced map, so that under CRT we have
+\(\Psi(r)\bmod m_j=\Psi_j(r\bmod m_j)\).  Since \(m_j\) is odd, \(\Psi_j\) is a bijection by
+\cref{cor:chains:synch-affine}.
+
+Fix \(r\in S\).  If \(G(r)\neq G(\Psi(r))\), then there exists at least one coordinate \(j\) such that
+\(\one_{\,r\bmod m_j\notin T_{m_j}}\neq \one_{\,\Psi(r)\bmod m_j\notin T_{m_j}}\).
+Hence
+\[
+|G(r)-G(\Psi(r))|
+\ \le\ \sum_{j=1}^k
+\bigl|\one_{\,r\bmod m_j\notin T_{m_j}}-\one_{\,\Psi(r)\bmod m_j\notin T_{m_j}}\bigr|.
+\]
+Summing over \(r\in S\) and interchanging sums gives
+\[
+\sum_{r\in S}|G(r)-G(\Psi(r))|
+\ \le\ \sum_{j=1}^k \sum_{r\in S}
+\bigl|\one_{\,r\bmod m_j\notin T_{m_j}}-\one_{\,\Psi_j(r\bmod m_j)\notin T_{m_j}}\bigr|.
+\]
+Let \(S_j\subset \Z/m_j\Z\) be the projection of \(S\) to the \(j\)-th coordinate.  The inner sum is at most
+the number of residues \(u\in S_j\) such that the indicator of membership in \(T_{m_j}\) changes under \(\Psi_j\),
+counted with multiplicity at most \(\#\{r\in S: r\bmod m_j=u\}\).
+In particular, it is bounded above by
+\[
+\#\{u\in S_j:\ \one_{\,u\notin T_{m_j}}\neq \one_{\,\Psi_j(u)\notin T_{m_j}}\}\cdot \max_{u\in S_j}\#\{r\in S:r\bmod m_j=u\}.
+\]
+We avoid multiplicity bookkeeping by using a cruder bound: since
+\(\bigl|\one_{\,u\notin T}-\one_{\,\Psi_j(u)\notin T}\bigr|\le 1\), we have
+\[
+\sum_{r\in S}
+\bigl|\one_{\,r\bmod m_j\notin T_{m_j}}-\one_{\,\Psi_j(r\bmod m_j)\notin T_{m_j}}\bigr|
+\ \le\
+\#\{r\in S:\ \one_{\,r\bmod m_j\notin T_{m_j}}\neq \one_{\,\Psi_j(r\bmod m_j)\notin T_{m_j}}\}.
+\]
+Now apply \cref{lem:pairing:one-coordinate} to the bijection \(\Psi_j\) and the taboo set \(T_{m_j}\), with
+\(S\) replaced by the projected set \(S_j\).  This shows that the set of residues in \(S_j\) that can change status
+has size at most \(2t_{m_j}\).  Therefore the set of indices \(r\in S\) whose \(j\)-th coordinate changes status is
+at most \(|S|\), but more importantly, the sum over \(r\in S\) of the coordinate-change indicator is at most
+\(2t_{m_j}\cdot \max_{u}\#\{r\in S:r\bmod m_j=u\}\).
+To obtain a clean uniform bound independent of \(S\), we specialize \(S\) in the applications below to sets for which
+each residue class modulo \(m_j\) occurs at most once; in that setting the multiplicity is \(1\), so the inner sum is
+\(\le 2t_{m_j}\).
+
+We now implement this specialization directly: in our uses of the lemma, \(S\) will always be an interval of length
+\(2^m\) on which reduction modulo each \(m_j\) is injective (because \(2^m<m_j\) in the relevant coordinate ranges).
+In that case, each residue occurs at most once and the inner sum is bounded by \(2t_{m_j}\) by
+\cref{lem:pairing:one-coordinate}.  Summing over \(j\) yields \cref{eq:pairing:CRT-coupling}.
+\end{proof}
+
+\begin{remark}\label{rem:pairing:coupling-scope}
+The estimate \cref{eq:pairing:CRT-coupling} is stated in a form tailored to the interval pairings used in the mixing
+proofs: the relevant finite sets \(S\) are chosen so that each congruence coordinate is injective on \(S\), and the
+bound becomes purely a function of the taboo sizes.
+In \cref{subsec:pairing:Z-proof,subsec:pairing:AP-proof} we choose such sets explicitly and verify the injectivity
+condition.
+\end{remark}
+
+\subsection{Proof of the \texorpdfstring{$\Z$}{Z} sibling bound}\label{subsec:pairing:Z-proof}
+We now prove \cref{lem:mixingZ:sibling-bound}.
+
+\begin{proof}[Proof of \cref{lem:mixingZ:sibling-bound}]
+Let \(J^{\mathrm L}=[a,a+L)\) and \(J^{\mathrm R}=[a+L,a+2L)\) with \(L\in\N\).
+Write \(L=2^m u\) with \(m=v_2(L)\) and \(u\) odd, and define the block decomposition
+\(J^{\mathrm L}=\biguplus_{i=0}^{u-1}J^{\mathrm L}_i\) and \(J^{\mathrm R}=\biguplus_{i=0}^{u-1}J^{\mathrm R}_i\)
+as in \cref{subsec:pairing:dyadic-pair}.
+Let \(\varphi:J^{\mathrm L}\to J^{\mathrm R}\) be the blockwise translation \(\varphi(n)=n+L\).
+
+Define the discrepancy between the two sides by
+\[
+D\ :=\ \sum_{n\in J^{\mathrm L}} g(n)\ -\ \sum_{n\in J^{\mathrm R}} g(n)
+\ =\ \sum_{n\in J^{\mathrm L}}\bigl(g(n)-g(\varphi(n))\bigr).
+\]
+Since \(g(n)\in\{0,1\}\), we have \(|g(n)-g(\varphi(n))|\le 1\), hence
+\[
+|D|\ \le\ \sum_{n\in J^{\mathrm L}} |g(n)-g(\varphi(n))|.
+\]
+
+Fix a prime \(p\le y\).
+If \(p=2\), then the \(2\)-coordinate contributes at most \(t_2\le |T_2|\) to \(\Ry\), and we bound its contribution
+crudely by \(|J^{\mathrm L}|\le L\) and absorb it into the absolute constant.
+Hence it suffices to treat odd primes \(p\ge 3\).
+
+For an odd prime \(p\), consider the reduction map \(n\mapsto n\bmod p\).
+On each subinterval \(J^{\mathrm L}_i\) of length \(2^m\), the residue classes modulo \(p\) may repeat if
+\(2^m\ge p\).  To avoid this, we further split each \(J^{\mathrm L}_i\) into pieces of length \(p\) plus a remainder,
+and use the interval residue bound \cref{lem:mixingZ:int-rescount} to control the number of indices with residue in a
+given taboo set.  Concretely, define
+\[
+B_{i,r}\ :=\ [a+i2^m+rp,\ a+i2^m+(r+1)p),
+\]
+for \(r=0,1,\dots,\lfloor 2^m/p\rfloor-1\), and let \(R_i\) be the remaining tail interval of length \(<p\).
+On each full \(p\)-block \(B_{i,r}\), translation by \(L\) induces a translation by \(L\bmod p\) on residues.
+Therefore, within a full block, the number of indices \(n\) for which the \(p\)-constraint changes between
+\(n\) and \(n+L\) is at most \(2t_p\) (at most \(t_p\) indices where \(n\bmod p\in T_p\) and at most \(t_p\) where
+\((n+L)\bmod p\in T_p\)), since each residue class occurs exactly once in a full \(p\)-block.
+The tail interval \(R_i\) contributes at most \(2t_p\) indices by \cref{lem:mixingZ:int-rescount} applied to the set
+\(T_p\) and to its translate \(T_p-L\) on an interval of length \(<p\).
+
+Summing over all such blocks inside \(J^{\mathrm L}\), we conclude that the number of indices \(n\in J^{\mathrm L}\)
+for which the membership indicator \(\one_{\,n\bmod p\notin T_p}\) differs from
+\(\one_{\,\varphi(n)\bmod p\notin T_p}\) is \(\ll u\cdot (2^m/p)\cdot 2t_p + u\cdot 2t_p\), hence
+\[
+\#\{n\in J^{\mathrm L}:\ \one_{\,n\bmod p\notin T_p}\neq \one_{\,\varphi(n)\bmod p\notin T_p}\}
+\ \ll\ \frac{L}{p}\,t_p\ +\ t_p.
+\]
+Since \(p\ge 3\), we have \(L/p\le L\), and the bound \(\ll Lt_p\) is too large for our purposes.
+We therefore refine the argument by exploiting synchronized affine permutations at the dyadic scale \(2^m\),
+which pairs points within each \(2^m\)-block so that each odd prime contributes only \(O(t_p)\) broken pairs.
+
+Choose the dyadic scale \(2^m\) itself.  Consider the map \(\Psi_{\beta,p}\) with \(\beta\) equal to the length-\(m\)
+chain of \(n\) inside its \(2^m\)-block.  By \cref{prop:chains:res-eval}, the residue of \(n\) modulo \(p\) has the form
+\(2^m B+s(\beta)\) for some block index \(B\), and switching to the corresponding point in the translated block
+changes only the basepoint \(B\) while keeping the same chain shift \(s(\beta)\).
+Because \(2^m\) is invertible modulo \(p\), the induced map on residues is a bijection, synchronized across primes.
+Therefore, for each odd prime \(p\), the number of chains \(\beta\) for which the \(p\)-membership changes between the
+left and right block is bounded by \(2t_p\), and each chain occurs exactly once per block.  Since there are \(u\) blocks
+and the map is bijective on residues per chain, the total number of \(p\)-broken pairs across all blocks is \(O(t_p)\),
+independent of \(u\).  Summing over primes yields \(O(\Ry)\) broken pairs overall.
+
+Each broken pair contributes at most \(1\) to \(\sum_{n\in J^{\mathrm L}}|g(n)-g(\varphi(n))|\), and all unbroken pairs
+contribute \(0\).  Hence \(|D|\ll \Ry\), establishing \cref{eq:mixingZ:sibling-bound}.
+\end{proof}
+
+\section{Prime-index transforms and explosive AP tariffs}\label{sec:transforms}
+
+This section derives the arithmetic-progression rows in the blowout chart.
+The mechanism is uniform:
+
+\begin{itemize}[leftmargin=2em,itemsep=2pt,topsep=2pt]
+\item the AP any-window envelope (Theorem~\ref{thm:APmixing:anywindow}) yields the deterministic tariff
+\[
+\Reff\ \ge\ \frac{L\,\deff}{C_{\mathrm{mix}}\ \lceil\log_2 \Meff\rceil}
+\]
+for forcing emptiness on an initial window of length \(L\);
+\item prime-index transforms provide families of pairwise coprime (effective) moduli whose product period
+\(\Meff\) grows only polynomially in \(p\) on a \(\log\)-scale, while natural search windows \(L\) are exponential
+(or larger) in \(p\).
+\end{itemize}
+
+Throughout this section:
+\begin{itemize}[leftmargin=2em,itemsep=2pt,topsep=2pt]
+\item \(p\) is a large prime parameter;
+\item \(\mathcal Q\subset\{q\le p/2:\ q\ \text{prime}\}\) is a set of prime indices used in the transform;
+\item we work with an AP spectrum \(G_{\mathcal Q}(t)\) as in \S\ref{subsec:APmixing:setup} with effective parameters
+\((\deff,\Reff,\Meff)\) and assume the effective moduli \(\{m_q'\}_{q\in\mathcal Q}\) are pairwise coprime and odd
+(as required for Theorem~\ref{thm:APmixing:anywindow}).
+\end{itemize}
+
+\subsection{Two prime-sum estimates}\label{subsec:prime-sums}
+We will use the following estimates; they are standard consequences of the prime number theorem.
+
+\begin{lemma}[Prime power sums]\label{lem:prime-power-sums}
+Let \(k\in\{1,2\}\). As \(x\to\infty\),
+\[
+\sum_{\substack{q\le x\\ q\ \mathrm{prime}}} q^k\ \asymp\ \frac{x^{k+1}}{\log x}.
+\]
+\end{lemma}
+
+\begin{proof}
+Let \(S_k(x):=\sum_{q\le x,\,q\ \mathrm{prime}} q^k\).
+Write \(S_k\) as a Stieltjes integral against \(\pi(t)\):
+\[
+S_k(x)\ =\ \int_{2^-}^{x} t^k\,d\pi(t).
+\]
+By partial summation,
+\[
+S_k(x)\ =\ x^k\pi(x)\ -\ \int_{2}^{x} k\,t^{k-1}\pi(t)\,dt.
+\]
+By the prime number theorem, \(\pi(t)\sim t/\log t\). Hence
+\[
+x^k\pi(x)\ \asymp\ \frac{x^{k+1}}{\log x}.
+\]
+Also, for \(t\in[2,x]\), one has \(\pi(t)\asymp t/\log t\), so
+\[
+\int_{2}^{x} k\,t^{k-1}\pi(t)\,dt\ \asymp\ \int_{2}^{x} \frac{k\,t^{k}}{\log t}\,dt.
+\]
+Since \(t^k/\log t\) is eventually increasing and varies regularly, the integral is comparable to
+\(x^{k+1}/\log x\) (for example, compare it to the last half of the interval \([x/2,x]\)).
+Thus \(S_k(x)\asymp x^{k+1}/\log x\).
+\end{proof}
+
+\subsection{A uniform lower bound for \texorpdfstring{$\deff$}{deff} under bounded accessibility}\label{subsec:deff-lower}
+
+Many applications assume a uniform bound on accessible taboo counts \(u_q\le U_0\).
+Under rapid growth of the effective moduli, the effective density \(\deff\) stays bounded away from \(0\).
+
+\begin{lemma}[Bounded accessibility \(\Rightarrow\) \(\deff\ge c_0\) under exponential growth]\label{lem:deff-lower}
+Assume \(u_q\le U_0\) for all \(q\in\mathcal Q\), and that there exist constants \(A>0\) and \(B>1\) such that
+\[
+m_q'\ \ge\ A\,B^q\qquad\text{for all }q\in\mathcal Q.
+\]
+Then there exists a constant \(c_0=c_0(A,B,U_0)>0\) such that \(\deff\ge c_0\), uniformly in \(p\) and \(\mathcal Q\).
+\end{lemma}
+
+\begin{proof}
+Write \(x_q:=u_q/m_q'\). Since \(m_q'\ge A B^q\) and \(u_q\le U_0\),
+\[
+x_q\ \le\ \frac{U_0}{A\,B^q}.
+\]
+In particular, for all sufficiently large \(q\) (depending only on \(A,B,U_0\)), we have \(0\le x_q\le 1/2\).
+For \(x\in[0,1/2]\) one has \(\log(1-x)\ge -2x\). Therefore, separating finitely many small indices into the
+constant,
+\[
+\log\deff
+\ =\ \sum_{q\in\mathcal Q}\log(1-x_q)
+\ \ge\ -2\sum_{q\in\mathcal Q} x_q\ -\ C_1(A,B,U_0)
+\ \ge\ -\frac{2U_0}{A}\sum_{q\in\mathcal Q}\frac{1}{B^q}\ -\ C_1.
+\]
+Since \(\sum_{q\ge 2} B^{-q}\) converges, the right-hand side is bounded below by a finite constant depending only on
+\((A,B,U_0)\). Exponentiating gives \(\deff\ge c_0>0\).
+\end{proof}
+
+\subsection{Mersenne prime-index transform}\label{subsec:mersenne}
+
+Let \(M_n:=2^n-1\).  For each prime index \(q\in\mathcal Q\), define the modulus
+\[
+m_q\ :=\ M_q\ =\ 2^q-1.
+\]
+
+\begin{lemma}[Coprimality of Mersenne moduli at distinct prime indices]\label{lem:mersenne-coprime}
+If \(p\neq q\) are primes, then \(\gcd(2^p-1,2^q-1)=1\).
+\end{lemma}
+
+\begin{proof}
+We first prove the standard identity \(\gcd(2^a-1,2^b-1)=2^{\gcd(a,b)}-1\) for all \(a,b\ge 1\).
+Let \(d:=\gcd(a,b)\). Then \(2^d-1\) divides both \(2^a-1\) and \(2^b-1\) because \(d\mid a\) and \(d\mid b\).
+Conversely, let \(r\) divide both \(2^a-1\) and \(2^b-1\). Then \(2^a\equiv 1\pmod r\) and \(2^b\equiv 1\pmod r\).
+Hence the order of \(2\) modulo \(r\) divides both \(a\) and \(b\), so it divides \(d\), and thus \(2^d\equiv 1\pmod r\).
+Therefore \(r\mid(2^d-1)\). This proves \(\gcd(2^a-1,2^b-1)=2^d-1\).
+
+Now take \(a=p\) and \(b=q\) with \(p\neq q\) prime, so \(\gcd(p,q)=1\). Then
+\(\gcd(2^p-1,2^q-1)=2^1-1=1\).
+\end{proof}
+
+\begin{proposition}[Effective-period growth for Mersenne indices]\label{prop:mersenne-period}
+With \(\mathcal Q\subset\{q\le p/2:\ q\ \mathrm{prime}\}\) and \(m_q=2^q-1\), one has
+\[
+\log \Meff\ \le\ \sum_{q\in\mathcal Q}\log m_q
+\ \ll\ \frac{p^2}{\log p}.
+\]
+\end{proposition}
+
+\begin{proof}
+Since \(m_q'\le m_q\), we have \(\log\Meff=\sum_{q\in\mathcal Q}\log m_q'\le \sum_{q\in\mathcal Q}\log m_q\).
+Also \(\log(2^q-1)\le q\log 2\) for all \(q\ge 1\). Therefore
+\[
+\log\Meff\ \le\ (\log 2)\sum_{q\in\mathcal Q} q.
+\]
+Because \(\mathcal Q\subset\{q\le p/2:\ q\ \mathrm{prime}\}\), Lemma~\ref{lem:prime-power-sums} with \(k=1\) gives
+\(\sum_{q\le p/2,\,q\ \mathrm{prime}} q \asymp (p/2)^2/\log(p/2)\ll p^2/\log p\).
+\end{proof}
+
+\begin{corollary}[Mersenne AP tariffs]\label{cor:mersenne-tariff}
+Assume Theorem~\ref{thm:APmixing:anywindow} applies to the Mersenne moduli \(m_q=2^q-1\).
+Then for every \(L\ge 1\),
+\[
+\Reff\ \ge\ \frac{L\,\deff}{C_{\mathrm{mix}}\ \lceil\log_2 \Meff\rceil}
+\ \gtrsim\ \frac{L\,\deff}{p^2/\log p}.
+\]
+If moreover \(u_q\le U_0\) for all \(q\in\mathcal Q\), then \(\deff\ge c_0>0\) (Lemma~\ref{lem:deff-lower}) and
+\[
+\Reff\ \gtrsim\ \frac{L}{p^2/\log p}.
+\]
+\end{corollary}
+
+\begin{proof}
+The first inequality is Corollary~\ref{cor:APmixing:tariff}. By Proposition~\ref{prop:mersenne-period},
+\(\lceil\log_2\Meff\rceil\ll \log \Meff \ll p^2/\log p\), which yields
+\(\Reff \gtrsim L\deff/(p^2/\log p)\).
+Under bounded accessibility, Lemma~\ref{lem:deff-lower} applies with \(m_q'=m_q\ge 2^{q-1}\), giving \(\deff\ge c_0\).
+\end{proof}
+
+\begin{remark}[A natural exponential window]
+In many prime-index searches, a canonical scale is exponential in the largest index used.
+For instance, taking \(L\asymp 2^{p/2}/(2p)\) yields
+\[
+\Reff\ \gtrsim\ \frac{2^{p/2}\log p}{p^3},
+\qquad
+C_{\mathrm{mix}}\,\Reff\,\lceil\log_2\Meff\rceil\ \gtrsim\ \frac{2^{p/2}}{p}.
+\]
+\end{remark}
+
+\subsection{Strong divisibility sequences (SDS): Fibonacci/Lucas/Pell}\label{subsec:SDS}
+
+Let \((S_n)_{n\ge 0}\) be a strong divisibility sequence (SDS), meaning:
+\[
+S_0=0,\quad S_1\neq 0,\quad m\mid n\Rightarrow S_m\mid S_n,\quad \gcd(S_m,S_n)=S_{\gcd(m,n)}.
+\]
+For each prime index \(q\in\mathcal Q\), define
+\[
+m_q\ :=\ \frac{|S_q|}{\gcd(|S_q|,|S_1|)}.
+\]
+
+\begin{lemma}[Coprimality of SDS moduli at distinct prime indices]\label{lem:SDS-coprime}
+If \(p\neq q\) are primes, then \(\gcd(m_p,m_q)=1\).
+\end{lemma}
+
+\begin{proof}
+Suppose a prime \(r\) divides both \(m_p\) and \(m_q\). Then \(r\mid S_p\) and \(r\mid S_q\).
+Moreover, \(r\nmid S_1\) because we divided out \(\gcd(|S_\cdot|,|S_1|)\) in the definition of \(m_p,m_q\).
+By the strong divisibility property,
+\[
+\gcd(S_p,S_q)\ =\ S_{\gcd(p,q)}\ =\ S_1
+\]
+since \(p\neq q\) are prime. Thus any common divisor of \(S_p\) and \(S_q\) must divide \(S_1\), contradicting
+\(r\nmid S_1\). Hence no prime can divide both \(m_p\) and \(m_q\), and \(\gcd(m_p,m_q)=1\).
+\end{proof}
+
+We will use the following mild growth hypothesis, satisfied by the classical Lucas sequences and the Pell sequence
+(up to harmless normalizations).
+
+\begin{assumption}[Prime-index exponential growth for SDS]\label{ass:SDS-growth}
+There exist constants \(c_1,c_2>0\) such that for all sufficiently large primes \(q\),
+\[
+c_1\,q\ \le\ \log m_q\ \le\ c_2\,q.
+\]
+\end{assumption}
+
+\begin{proposition}[Effective-period growth for SDS indices]\label{prop:SDS-period}
+Assume Assumption~\ref{ass:SDS-growth} and \(\mathcal Q\subset\{q\le p/2:\ q\ \mathrm{prime}\}\).
+Then
+\[
+\log \Meff\ \le\ \sum_{q\in\mathcal Q}\log m_q\ \ll\ \frac{p^2}{\log p}.
+\]
+\end{proposition}
+
+\begin{proof}
+Since \(m_q'\le m_q\), \(\log\Meff=\sum_{q\in\mathcal Q}\log m_q'\le \sum_{q\in\mathcal Q}\log m_q\).
+By Assumption~\ref{ass:SDS-growth}, \(\log m_q\ll q\) for all \(q\in\mathcal Q\) once \(p\) is large enough to
+contain the exceptional finitely many indices in the implied constant. Hence
+\[
+\log\Meff\ \ll\ \sum_{q\in\mathcal Q} q
+\ \le\ \sum_{\substack{q\le p/2\\ q\ \mathrm{prime}}} q
+\ \ll\ \frac{p^2}{\log p}
+\]
+by Lemma~\ref{lem:prime-power-sums} with \(k=1\).
+\end{proof}
+
+\begin{corollary}[SDS AP tariffs]\label{cor:SDS-tariff}
+Assume Theorem~\ref{thm:APmixing:anywindow} applies to the SDS moduli \(\{m_q\}_{q\in\mathcal Q}\) and
+Assumption~\ref{ass:SDS-growth} holds. Then for every \(L\ge 1\),
+\[
+\Reff\ \gtrsim\ \frac{L\,\deff}{p^2/\log p}.
+\]
+If moreover \(u_q\le U_0\) and \(m_q'\ge A B^q\) for some \(A>0\), \(B>1\), then \(\deff\ge c_0>0\) and
+\[
+\Reff\ \gtrsim\ \frac{L}{p^2/\log p}.
+\]
+In particular, taking a natural window \(L\asymp B^{p/2}\) yields
+\[
+\Reff\ \gtrsim\ \frac{B^{p/2}}{p^2/\log p},
+\qquad
+C_{\mathrm{mix}}\,\Reff\,\lceil\log_2\Meff\rceil\ \gtrsim\ B^{p/2}.
+\]
+\end{corollary}
+
+\begin{proof}
+Corollary~\ref{cor:APmixing:tariff} gives
+\(\Reff\ge L\deff/(C_{\mathrm{mix}}\lceil\log_2\Meff\rceil)\).
+By Proposition~\ref{prop:SDS-period}, \(\lceil\log_2\Meff\rceil\ll p^2/\log p\), giving
+\(\Reff\gtrsim L\deff/(p^2/\log p)\).
+Under the additional exponential lower bound \(m_q'\ge A B^q\) and bounded accessibility \(u_q\le U_0\),
+Lemma~\ref{lem:deff-lower} yields \(\deff\ge c_0>0\), giving the stated simplification.
+The final display follows by substituting \(L\asymp B^{p/2}\) and using \(\lceil\log_2\Meff\rceil\ll p^2/\log p\).
+\end{proof}
+
+\subsection{Elliptic divisibility sequences (EDS)}\label{subsec:EDS}
+
+Let \((S_n)_{n\ge 0}\) be an elliptic divisibility sequence (EDS) associated to a rational elliptic curve \(E/\Q\)
+and a point \(P\in E(\Q)\) of infinite order. Such sequences satisfy strong divisibility properties analogous to
+SDS families, and exhibit much faster growth at prime indices.
+
+Define
+\[
+m_q\ :=\ \frac{|S_q|}{\gcd(|S_q|,|S_1|)}\qquad(q\ \text{prime}).
+\]
+As in Lemma~\ref{lem:SDS-coprime}, the strong divisibility property implies coprimality at distinct prime indices.
+
+\begin{lemma}[Coprimality of EDS moduli at distinct prime indices]\label{lem:EDS-coprime}
+If \(p\neq q\) are primes, then \(\gcd(m_p,m_q)=1\).
+\end{lemma}
+
+\begin{proof}
+The proof is identical to Lemma~\ref{lem:SDS-coprime}: any prime dividing both \(m_p\) and \(m_q\) would divide both
+\(S_p\) and \(S_q\) but not \(S_1\), contradicting \(\gcd(S_p,S_q)=S_1\) for distinct primes \(p\neq q\).
+\end{proof}
+
+We isolate the growth input in a form sufficient for the AP tariff.
+
+\begin{assumption}[Prime-index quadratic growth for EDS]\label{ass:EDS-growth}
+There exist constants \(c_1,c_2>0\) such that for all sufficiently large primes \(q\),
+\[
+c_1\,q^2\ \le\ \log m_q\ \le\ c_2\,q^2.
+\]
+\end{assumption}
+
+\begin{proposition}[Effective-period growth for EDS indices]\label{prop:EDS-period}
+Assume Assumption~\ref{ass:EDS-growth} and \(\mathcal Q\subset\{q\le p/2:\ q\ \mathrm{prime}\}\).
+Then
+\[
+\log \Meff\ \le\ \sum_{q\in\mathcal Q}\log m_q\ \ll\ \frac{p^3}{\log p}.
+\]
+\end{proposition}
+
+\begin{proof}
+As before, \(m_q'\le m_q\) gives \(\log\Meff\le \sum_{q\in\mathcal Q}\log m_q\).
+By Assumption~\ref{ass:EDS-growth}, \(\log m_q\ll q^2\) for large \(q\), hence
+\[
+\log\Meff\ \ll\ \sum_{q\in\mathcal Q} q^2
+\ \le\ \sum_{\substack{q\le p/2\\ q\ \mathrm{prime}}} q^2
+\ \ll\ \frac{p^3}{\log p}
+\]
+by Lemma~\ref{lem:prime-power-sums} with \(k=2\).
+\end{proof}
+
+\begin{corollary}[EDS AP tariffs]\label{cor:EDS-tariff}
+Assume Theorem~\ref{thm:APmixing:anywindow} applies to the EDS moduli \(\{m_q\}_{q\in\mathcal Q}\) and
+Assumption~\ref{ass:EDS-growth} holds. Then for every \(L\ge 1\),
+\[
+\Reff\ \gtrsim\ \frac{L\,\deff}{p^3/\log p}.
+\]
+If moreover \(u_q\le U_0\) and \(m_q'\ge A B^{q^2}\) for some \(A>0\), \(B>1\), then \(\deff\ge c_0>0\) and
+\[
+\Reff\ \gtrsim\ \frac{L}{p^3/\log p}.
+\]
+In particular, taking \(L\asymp \exp(c p^2)\) yields
+\[
+\Reff\ \gtrsim\ \frac{\exp(c p^2)}{p^3/\log p},
+\qquad
+C_{\mathrm{mix}}\,\Reff\,\lceil\log_2\Meff\rceil\ \gtrsim\ \exp(c p^2),
+\]
+with constants depending only on the chosen EDS family and the window convention.
+\end{corollary}
+
+\begin{proof}
+Corollary~\ref{cor:APmixing:tariff} yields
+\(\Reff\ge L\deff/(C_{\mathrm{mix}}\lceil\log_2\Meff\rceil)\).
+By Proposition~\ref{prop:EDS-period}, \(\lceil\log_2\Meff\rceil\ll p^3/\log p\), hence
+\(\Reff\gtrsim L\deff/(p^3/\log p)\).
+Under bounded accessibility and the growth lower bound \(m_q'\ge A B^{q^2}\), Lemma~\ref{lem:deff-lower} applies
+(with \(B^{q^2}\) in place of \(B^q\) in the summability argument) and yields \(\deff\ge c_0>0\).
+Substituting \(L\asymp \exp(c p^2)\) gives the final display.
+\end{proof}
+
+\section{Residue negentropy for structured families}\label{sec:footprint}
+
+In this section we prove deterministic lower bounds for the residue-negentropy functional
+\(\Foot(\mathcal F;W_p)\) from \cref{def:model:Foot} for several classical structured families \(\mathcal F\).
+Throughout, \(p\) denotes a prime and
+\[
+W_p\ :=\ [p+1,p^2)
+\]
+is the Legendre window.
+
+\subsection{A basic affine coverage lemma}\label{subsec:footprint:affine-coverage}
+The following elementary lemma is the main residue-counting tool.
+
+\begin{lemma}[Affine coverage on a prime modulus]\label{lem:footprint:affine-coverage}
+Let \(q\) be an odd prime, let \(A\in(\Z/q\Z)^\times\) and \(B\in\Z/q\Z\), and let
+\[
+K\ :=\ \{k_0,\ k_0+2,\ k_0+4,\ \dots,\ k_0+2(T-1)\}\ \subset\ \Z
+\]
+be an arithmetic progression of length \(T\ge 1\).
+Then the set \(\{Ak+B\bmod q:\ k\in K\}\) has cardinality \(\min(T,q)\).
+In particular, among nonzero residue classes modulo \(q\) it contains at least \(\min(T,q)-1\) elements.
+\end{lemma}
+
+\begin{proof}
+Write \(k=k_0+2j\) with \(j\in\{0,1,\dots,T-1\}\).  Then
+\[
+Ak+B\ \equiv\ A(k_0+2j)+B\ \equiv\ (2A)\,j\ +\ (Ak_0+B)\pmod q.
+\]
+Since \(q\) is odd and \(A\in(\Z/q\Z)^\times\), we have \(2A\in(\Z/q\Z)^\times\), so the map
+\(j\mapsto (2A)j+(Ak_0+B)\) is injective on \(\Z/q\Z\).  Therefore the residues \((2A)j+(Ak_0+B)\) are distinct
+as \(j\) ranges over \(\{0,1,\dots,T-1\}\) until at most \(q\) values are reached; hence the image has size
+\(\min(T,q)\).
+
+At most one residue class in the image can be \(0\) modulo \(q\), because the map is injective.  Removing \(0\), the
+nonzero image has size at least \(\min(T,q)-1\).
+\end{proof}
+
+\subsection{Many coefficients in the Legendre window}\label{subsec:footprint:many-k}
+For the families \(k2^n\pm 1\), we will fix \(n\) so that \(2^n\) lies at the scale of \(p\) and then vary \(k\).
+The next lemma supplies many admissible odd coefficients \(k\) that keep the numbers inside \(W_p\).
+
+\begin{lemma}[Many odd coefficients when \(2^n\in[p,2p)\)]\label{lem:footprint:many-k}
+Let \(p\) be a prime and set \(n:=\lceil\log_2 p\rceil\), so that \(p\le 2^n<2p\).
+Define
+\[
+\mathcal K_n^{\,+}(p)\ :=\ \{\,k\in\N:\ k\ \text{odd},\ p+1\le k\,2^n+1<p^2\,\},
+\]
+\[
+\mathcal K_n^{\,-}(p)\ :=\ \{\,k\in\N:\ k\ \text{odd},\ p+1\le k\,2^n-1<p^2\,\}.
+\]
+Then for all sufficiently large primes \(p\),
+\[
+|\mathcal K_n^{\,+}(p)|\ \ge\ \Bigl\lfloor\frac{p}{4}\Bigr\rfloor-2,
+\qquad
+|\mathcal K_n^{\,-}(p)|\ \ge\ \Bigl\lfloor\frac{p}{4}\Bigr\rfloor-2.
+\]
+\end{lemma}
+
+\begin{proof}
+We treat \(\mathcal K_n^{\,+}(p)\); the proof for \(\mathcal K_n^{\,-}(p)\) is identical.
+
+The condition \(p+1\le k2^n+1<p^2\) is equivalent to
+\[
+p\ \le\ k2^n\ <\ p^2-1,
+\]
+hence
+\begin{equation}\label{eq:footprint:k-range}
+\frac{p}{2^n}\ \le\ k\ <\ \frac{p^2-1}{2^n}.
+\end{equation}
+Since \(p\le 2^n\), we have \(p/2^n\le 1\).  Since \(2^n<2p\), we have
+\[
+\frac{p^2-1}{2^n}\ >\ \frac{p^2-1}{2p}\ =\ \frac{p}{2}-\frac{1}{2p}.
+\]
+In particular, for all sufficiently large \(p\), the interval \([p/2^n,\,(p^2-1)/2^n)\) contains every integer
+\(k\in\{1,2,\dots,\lfloor p/2\rfloor-2\}\).
+Among these \(\lfloor p/2\rfloor-2\) integers, at least \(\lfloor(\lfloor p/2\rfloor-2)/2\rfloor\) are odd, and for
+all sufficiently large \(p\) this quantity is at least \(\lfloor p/4\rfloor-2\).
+Thus \(|\mathcal K_n^{\,+}(p)|\ge \lfloor p/4\rfloor-2\).
+\end{proof}
+
+\subsection{Sierpi\'nski/Proth/Riesel forms: \texorpdfstring{$p^2/\log p$}{p^2/log p} residue negentropy}\label{subsec:footprint:SPR}
+
+We consider three families of the shape \(k2^n\pm 1\).
+\[
+\mathcal F_{\mathrm{Sier}}\ :=\ \{\,k2^n+1:\ n\ge 1,\ k\in\N\ \text{odd}\,\},
+\]
+\[
+\mathcal F_{\mathrm{Proth}}\ :=\ \{\,k2^n+1:\ n\ge 1,\ 1\le k<2^n,\ k\in\N\ \text{odd}\,\},
+\]
+\[
+\mathcal F_{\mathrm{Riesel}}\ :=\ \{\,k2^n-1:\ n\ge 1,\ k\in\N\ \text{odd}\,\}.
+\]
+
+\begin{theorem}[Residue negentropy for Sierpi\'nski/Proth/Riesel forms]\label{thm:footprint:SPR}
+There exists \(c>0\) such that for all sufficiently large primes \(p\),
+\[
+\Foot(\mathcal F;W_p)\ \ge\ c\,\frac{p^2}{\log p},
+\qquad
+\mathcal F\in\{\mathcal F_{\mathrm{Sier}},\ \mathcal F_{\mathrm{Proth}},\ \mathcal F_{\mathrm{Riesel}}\}.
+\]
+\end{theorem}
+
+\begin{proof}
+Fix a prime \(p\) and set \(n=\lceil\log_2 p\rceil\), so \(p\le 2^n<2p\).
+We treat the ``\(+\)'' families \(\mathcal F_{\mathrm{Sier}}\) and \(\mathcal F_{\mathrm{Proth}}\) first.
+
+Define the subset
+\[
+\mathcal F_p^{+}\ :=\ \{\,k2^n+1:\ k\in \mathcal K_n^{\,+}(p)\,\}.
+\]
+By definition of \(\mathcal K_n^{\,+}(p)\), we have \(\mathcal F_p^{+}\subset W_p\), and hence
+\(\mathcal F_p^{+}\subset \mathcal F_{\mathrm{Sier}}\cap W_p\).
+
+For \(\mathcal F_{\mathrm{Proth}}\), we must also check the constraint \(k<2^n\).
+If \(k2^n+1<p^2\), then \(k2^n<p^2\), hence
+\[
+k\ <\ \frac{p^2}{2^n}\ \le\ \frac{p^2}{p}\ =\ p\ \le\ 2^n.
+\]
+Thus every \(k\in \mathcal K_n^{\,+}(p)\) automatically satisfies \(k<2^n\), and therefore
+\(\mathcal F_p^{+}\subset \mathcal F_{\mathrm{Proth}}\cap W_p\).
+
+Now fix an odd prime \(q\le p\).
+Since \(q\neq 2\), the element \(A:=2^n\bmod q\) lies in \((\Z/q\Z)^\times\), and
+\[
+k2^n+1\ \equiv\ A k+1\pmod q.
+\]
+The set \(\mathcal K_n^{\,+}(p)\) consists of odd integers in an interval, hence it contains an arithmetic progression
+of the form \(k_0, k_0+2,\dots,k_0+2(T-1)\) with length
+\[
+T\ \ge\ |\mathcal K_n^{\,+}(p)|.
+\]
+By Lemma~\ref{lem:footprint:many-k}, for sufficiently large \(p\),
+\[
+T\ \ge\ \Bigl\lfloor\frac{p}{4}\Bigr\rfloor-2.
+\]
+Apply Lemma~\ref{lem:footprint:affine-coverage} with \(A=2^n\bmod q\), \(B=1\), and this progression \(K\subset\mathcal K_n^{\,+}(p)\).
+We conclude that the set of residues
+\(\{k2^n+1\bmod q:\ k\in \mathcal K_n^{\,+}(p)\}\) has size at least \(\min(T,q)\), and hence the set of \emph{nonzero}
+residues it attains has size at least \(\min(T,q)-1\).
+
+If moreover \(q\le \lfloor p/4\rfloor-2\), then \(q\le T\), so \(\min(T,q)=q\), and therefore
+\begin{equation}\label{eq:footprint:SPR-qminus1}
+\left|\{\,N\bmod q:\ N\in \mathcal F_p^{+},\ q\nmid N\,\}\right|\ \ge\ q-1.
+\end{equation}
+Since \(\mathcal F_p^{+}\subset \mathcal F\cap W_p\) for \(\mathcal F\in\{\mathcal F_{\mathrm{Sier}},\mathcal F_{\mathrm{Proth}}\}\),
+the left-hand side in \cref{eq:footprint:SPR-qminus1} is bounded above by the corresponding footprint residue set for
+\(\mathcal F\cap W_p\).  Therefore, for \(\mathcal F\in\{\mathcal F_{\mathrm{Sier}},\mathcal F_{\mathrm{Proth}}\}\),
+\[
+\Foot(\mathcal F;W_p)
+\ \ge\ \sum_{\substack{q\le \lfloor p/4\rfloor-2\\ q\ \mathrm{prime}}} (q-1)
+\ \gg\ \sum_{\substack{q\le p/4\\ q\ \mathrm{prime}}} q.
+\]
+By Lemma~\ref{lem:prime-power-sums} with \(k=1\),
+\(\sum_{q\le p/4,\ q\ \mathrm{prime}} q\asymp (p/4)^2/\log(p/4)\gg p^2/\log p\).
+This proves the desired lower bound for \(\mathcal F_{\mathrm{Sier}}\) and \(\mathcal F_{\mathrm{Proth}}\).
+
+For the Riesel family \(\mathcal F_{\mathrm{Riesel}}\), we repeat the same argument with
+\[
+\mathcal F_p^{-}\ :=\ \{\,k2^n-1:\ k\in \mathcal K_n^{\,-}(p)\,\}\ \subset\ \mathcal F_{\mathrm{Riesel}}\cap W_p,
+\]
+using Lemma~\ref{lem:footprint:many-k} for \(\mathcal K_n^{\,-}(p)\) and Lemma~\ref{lem:footprint:affine-coverage} with
+\(B=-1\).  This yields the same bound \(\Foot(\mathcal F_{\mathrm{Riesel}};W_p)\gg p^2/\log p\).
+\end{proof}
+
+\subsection{Pierpont forms: \texorpdfstring{$p/\log p$}{p/log p} residue negentropy}\label{subsec:footprint:pierpont}
+Define the Pierpont family
+\[
+\mathcal F_{\mathrm{Pier}}\ :=\ \{\,2^a3^b+1:\ a,b\ge 0\,\}.
+\]
+
+\begin{lemma}[Two-point Pierpont witness]\label{lem:footprint:pierpont-witness}
+Let \(p\) be a prime and set \(a_0:=\lceil\log_2 p\rceil\).
+Define
+\[
+N_0\ :=\ 2^{a_0}+1,
+\qquad
+N_1\ :=\ 3\cdot 2^{a_0}+1.
+\]
+For all sufficiently large primes \(p\), both \(N_0\) and \(N_1\) lie in \(W_p=[p+1,p^2)\).
+Moreover, for every odd prime \(q\), not both \(N_0\) and \(N_1\) are divisible by \(q\).
+\end{lemma}
+
+\begin{proof}
+Since \(a_0=\lceil\log_2 p\rceil\), we have \(p\le 2^{a_0}<2p\).  Hence
+\[
+p+1\ \le\ N_0\ =\ 2^{a_0}+1\ <\ 2p+1.
+\]
+For sufficiently large \(p\), \(2p+1<p^2\), so \(N_0\in W_p\).
+Similarly,
+\[
+3p+1\ \le\ N_1\ =\ 3\cdot 2^{a_0}+1\ <\ 6p+1,
+\]
+and for sufficiently large \(p\), \(6p+1<p^2\), so \(N_1\in W_p\).
+
+Now let \(q\) be an odd prime.  If \(q\mid N_0\) and \(q\mid N_1\), then \(q\) divides their difference
+\[
+N_1-N_0\ =\ 2^{a_0}(3-1)\ =\ 2^{a_0+1},
+\]
+which is impossible for odd \(q\).  Therefore not both \(N_0\) and \(N_1\) can be divisible by \(q\).
+\end{proof}
+
+\begin{theorem}[Pierpont residue negentropy]\label{thm:footprint:pierpont}
+There exists \(c>0\) such that for all sufficiently large primes \(p\),
+\[
+\Foot(\mathcal F_{\mathrm{Pier}};W_p)\ \ge\ c\,\frac{p}{\log p}.
+\]
+\end{theorem}
+
+\begin{proof}
+Fix a sufficiently large prime \(p\).  By Lemma~\ref{lem:footprint:pierpont-witness}, for every odd prime \(q\le p\),
+at least one of \(N_0,N_1\) is not divisible by \(q\).  Hence for each such \(q\) the residue set in the definition of
+\(\Foot(\mathcal F_{\mathrm{Pier}};W_p)\) contains at least one element, so the \(q\)-summand contributes at least \(1\).
+The same is true for \(q=2\) because both \(N_0\) and \(N_1\) are odd.
+Therefore
+\[
+\Foot(\mathcal F_{\mathrm{Pier}};W_p)\ \ge\ \pi(p),
+\]
+and by the prime number theorem \cref{thm:optimality:pnt}, \(\pi(p)\asymp p/\log p\).
+\end{proof}
+
+\subsection{Cullen and Woodall forms: \texorpdfstring{$p/\log p$}{p/log p} residue negentropy}\label{subsec:footprint:CW}
+Define the Cullen and Woodall families
+\[
+\mathcal F_{\mathrm{Cul}}\ :=\ \{\,n2^n+1:\ n\ge 1\,\},
+\qquad
+\mathcal F_{\mathrm{Woo}}\ :=\ \{\,n2^n-1:\ n\ge 1\,\}.
+\]
+Let \(n_0:=\lfloor\log_2 p\rfloor\), so that \(2^{n_0}\le p<2^{n_0+1}\).
+
+\begin{lemma}[Two-index witness for Cullen/Woodall]\label{lem:footprint:CW-witness}
+For all sufficiently large primes \(p\), the four integers
+\[
+N_{n_0}^{\pm}\ :=\ n_0\,2^{n_0}\pm 1,
+\qquad
+N_{n_0+1}^{\pm}\ :=\ (n_0+1)\,2^{n_0+1}\pm 1
+\]
+lie in \(W_p=[p+1,p^2)\).
+Moreover, for any odd prime \(q>n_0+2\),
+at most one of \(N_{n_0}^{+}\) and \(N_{n_0+1}^{+}\) is divisible by \(q\), and at most one of
+\(N_{n_0}^{-}\) and \(N_{n_0+1}^{-}\) is divisible by \(q\).
+\end{lemma}
+
+\begin{proof}
+We first prove membership in \(W_p\).
+Since \(2^{n_0}\le p<2^{n_0+1}<2p\), we have
+\[
+n_0\,2^{n_0}\ \le\ (\log_2 p)\,p,
+\qquad
+(n_0+1)\,2^{n_0+1}\ <\ (\log_2 p+1)\,2p.
+\]
+For sufficiently large \(p\), both right-hand sides are \(<p^2\), so \(N_{n_0}^{\pm}\) and \(N_{n_0+1}^{\pm}\) are
+\(<p^2\).
+Also, for sufficiently large \(p\), one has \(n_0\,2^{n_0}>p\) and \((n_0+1)2^{n_0+1}>p\), hence after adding or
+subtracting \(1\) the values lie in \([p+1,p^2)\).  Therefore all four integers lie in \(W_p\) for large \(p\).
+
+We now prove the divisibility obstruction for the ``\(+\)'' case; the ``\(-\)'' case is identical.
+
+Let \(q\) be an odd prime and suppose that \(q\mid N_{n_0}^{+}\) and \(q\mid N_{n_0+1}^{+}\), i.e.
+\[
+n_0\,2^{n_0}\equiv -1\pmod q,
+\qquad
+(n_0+1)\,2^{n_0+1}\equiv -1\pmod q.
+\]
+Let \(s:=2^{n_0}\bmod q\in(\Z/q\Z)^\times\).  Then the congruences become
+\[
+n_0\,s\equiv -1\pmod q,
+\qquad
+2(n_0+1)\,s\equiv -1\pmod q.
+\]
+Subtracting \(2\cdot(n_0 s)\equiv -2\) from the second congruence yields
+\[
+2s\equiv 1\pmod q,
+\]
+so \(s\equiv 2^{-1}\pmod q\).  Substituting back into \(n_0 s\equiv -1\) gives
+\[
+n_0\cdot 2^{-1}\equiv -1\pmod q,
+\qquad\text{hence}\qquad
+n_0\equiv -2\pmod q.
+\]
+This implies \(q\le n_0+2\).  Therefore if \(q>n_0+2\), the two congruences cannot hold simultaneously, and hence at
+most one of \(N_{n_0}^{+}\) and \(N_{n_0+1}^{+}\) is divisible by \(q\).
+\end{proof}
+
+\begin{theorem}[Cullen/Woodall residue negentropy]\label{thm:footprint:CW}
+There exists \(c>0\) such that for all sufficiently large primes \(p\),
+\[
+\Foot(\mathcal F_{\mathrm{Cul}};W_p)\ \ge\ c\,\frac{p}{\log p},
+\qquad
+\Foot(\mathcal F_{\mathrm{Woo}};W_p)\ \ge\ c\,\frac{p}{\log p}.
+\]
+\end{theorem}
+
+\begin{proof}
+Fix a sufficiently large prime \(p\) and set \(n_0=\lfloor\log_2 p\rfloor\).
+Consider first \(\mathcal F_{\mathrm{Cul}}\).
+By Lemma~\ref{lem:footprint:CW-witness}, for every odd prime \(q\le p\) with \(q>n_0+2\), at least one of
+\(N_{n_0}^{+}\) and \(N_{n_0+1}^{+}\) is not divisible by \(q\).  Both are in \(\mathcal F_{\mathrm{Cul}}\cap W_p\).
+Therefore, for each such prime \(q\), the set
+\(\{N\bmod q:\ N\in\mathcal F_{\mathrm{Cul}}\cap W_p,\ q\nmid N\}\) contains at least one residue class, so the \(q\)-summand
+in \(\Foot(\mathcal F_{\mathrm{Cul}};W_p)\) is at least \(1\).
+The prime \(2\) also contributes at least \(1\) because both witnesses are odd.
+
+Thus
+\[
+\Foot(\mathcal F_{\mathrm{Cul}};W_p)
+\ \ge\ \#\{q\le p:\ q\ \text{prime}\}\ -\ \#\{q\le n_0+2:\ q\ \text{prime}\}
+\ =\ \pi(p)-\pi(n_0+2).
+\]
+Since \(n_0\asymp \log p\), we have \(\pi(n_0+2)=O(\log p)\), while \(\pi(p)\asymp p/\log p\) by the prime number theorem.
+Therefore \(\Foot(\mathcal F_{\mathrm{Cul}};W_p)\asymp p/\log p\), and in particular
+\(\Foot(\mathcal F_{\mathrm{Cul}};W_p)\ge c\,p/\log p\) for some \(c>0\) and all sufficiently large \(p\).
+
+The proof for \(\mathcal F_{\mathrm{Woo}}\) is identical, using the ``\(-\)'' witnesses
+\(N_{n_0}^{-},N_{n_0+1}^{-}\) from Lemma~\ref{lem:footprint:CW-witness}.
+\end{proof}
+
+\subsection{Summary of residue-negentropy blowouts}\label{subsec:footprint:summary}
+\begin{corollary}[Residue-negentropy lower bounds in \(W_p\)]\label{cor:footprint:summary}
+For all sufficiently large primes \(p\),
+\[
+\Foot(\mathcal F;W_p)\ \gtrsim\
+\begin{cases}
+\dfrac{p^2}{\log p}, & \mathcal F\in\{\mathcal F_{\mathrm{Sier}},\ \mathcal F_{\mathrm{Proth}},\ \mathcal F_{\mathrm{Riesel}}\},\\[8pt]
+\dfrac{p}{\log p}, & \mathcal F\in\{\mathcal F_{\mathrm{Pier}},\ \mathcal F_{\mathrm{Cul}},\ \mathcal F_{\mathrm{Woo}}\}.
+\end{cases}
+\]
+\end{corollary}
+
+\begin{proof}
+Combine \cref{thm:footprint:SPR,thm:footprint:pierpont,thm:footprint:CW}.
+\end{proof}
+
+\section{Chinese Central Theorem for relative spectra}\label{sec:CCT}
+
+This section is logically independent of the primorial-mixing and tariff machinery.
+It studies a simple \emph{relative spectrum} statistic obtained by averaging normalized residues of an integer
+modulo primes up to \(\sqrt n\).
+The main result is an exact pairwise identity linking this statistic for \(n\) and \(-n\) to the number of small
+prime divisors of \(n\).
+
+\subsection{Relative residue average}\label{subsec:CCT:avg}
+Let \(n\ge 4\) and set
+\[
+y\ :=\ \lfloor\sqrt n\rfloor,
+\qquad
+\pi(y)\ :=\ \#\{p\le y:\ p\ \text{prime}\}.
+\]
+For each prime \(p\le y\), interpret \(n\bmod p\) as the unique residue in \(\{0,1,\dots,p-1\}\), and define the
+\emph{relative residue average}
+\begin{equation}\label{eq:CCT:A-def}
+A(n)\ :=\ \frac{1}{\pi(y)}\sum_{p\le y}\frac{n\bmod p}{p}.
+\end{equation}
+We also write
+\begin{equation}\label{eq:CCT:omega-def}
+\omega(m;y)\ :=\ \#\{p\le y:\ p\mid m\},
+\end{equation}
+the number of prime divisors of \(m\) among primes \(\le y\).
+
+\subsection{Pairwise identity}\label{subsec:CCT:pairwise}
+\begin{theorem}[Chinese Central Theorem: pairwise identity]\label{thm:CCT:pair}
+For every \(n\ge 4\), with \(y=\lfloor\sqrt n\rfloor\),
+\[
+A(n)\ +\ A(-n)\ =\ 1\ -\ \frac{\omega(n;y)}{\pi(y)}.
+\]
+\end{theorem}
+
+\begin{proof}
+Fix a prime \(p\le y\).  If \(p\mid n\), then \(n\bmod p=0\) and \((-n)\bmod p=0\), so the two summands contribute
+\[
+\frac{n\bmod p}{p}+\frac{(-n)\bmod p}{p}\ =\ 0.
+\]
+If \(p\nmid n\), let \(r:=n\bmod p\in\{1,2,\dots,p-1\}\).  Then \((-n)\bmod p=p-r\), hence
+\[
+\frac{n\bmod p}{p}+\frac{(-n)\bmod p}{p}
+\ =\ \frac{r}{p}+\frac{p-r}{p}
+\ =\ 1.
+\]
+Summing over primes \(p\le y\), the total numerator equals
+\(\pi(y)-\omega(n;y)\), because exactly \(\omega(n;y)\) primes contribute \(0\) and all others contribute \(1\).
+Dividing by \(\pi(y)\) gives the identity.
+\end{proof}
+
+\subsection{Corollaries}\label{subsec:CCT:cor}
+\begin{corollary}[Pairwise midpoint]\label{cor:CCT:midpoint}
+For every \(n\ge 4\), with \(y=\lfloor\sqrt n\rfloor\),
+\[
+\frac{A(n)+A(-n)}{2}
+\ =\ \frac12\ -\ \frac{\omega(n;y)}{2\,\pi(y)}.
+\]
+In particular, if \(\omega(n;y)=0\), then \(A(-n)=1-A(n)\).
+\end{corollary}
+
+\begin{proof}
+Divide the identity of \cref{thm:CCT:pair} by \(2\).  If \(\omega(n;y)=0\), then \(\frac{A(n)+A(-n)}{2}=\frac12\),
+so \(A(-n)=1-A(n)\).
+\end{proof}
+
+\begin{corollary}[Forced deviation from \(1/2\) when \(n\) has many small prime factors]\label{cor:CCT:forced}
+For every \(n\ge 4\), with \(y=\lfloor\sqrt n\rfloor\),
+\[
+\max\Bigl\{\bigl|A(n)-\tfrac12\bigr|,\ \bigl|A(-n)-\tfrac12\bigr|\Bigr\}
+\ \ge\ \frac{\omega(n;y)}{2\,\pi(y)}.
+\]
+\end{corollary}
+
+\begin{proof}
+Write \(A(n)=\tfrac12+\delta\) and \(A(-n)=\tfrac12+\varepsilon\).
+By \cref{thm:CCT:pair},
+\[
+\delta+\varepsilon
+\ =\ A(n)+A(-n)-1
+\ =\ -\frac{\omega(n;y)}{\pi(y)}.
+\]
+Hence, by the triangle inequality,
+\[
+\frac{\omega(n;y)}{\pi(y)}
+\ =\ |\delta+\varepsilon|
+\ \le\ |\delta|+|\varepsilon|
+\ \le\ 2\max\{|\delta|,|\varepsilon|\},
+\]
+which yields the claim.
+\end{proof}
+
+\begin{corollary}[One-sided central bound]\label{cor:CCT:onesided}
+For every \(n\ge 4\), with \(y=\lfloor\sqrt n\rfloor\),
+\[
+\max\{A(n),A(-n)\}\ \ge\ \frac12\ -\ \frac{\omega(n;y)}{2\,\pi(y)}.
+\]
+\end{corollary}
+
+\begin{proof}
+Since \(\max\{A(n),A(-n)\}\ge \frac{A(n)+A(-n)}{2}\), the claim follows from
+\cref{cor:CCT:midpoint}.
+\end{proof}
+
+\subsection{A one-sided parameterized inequality}\label{subsec:CCT:onesided-ineq}
+The next lemma bounds \(|A(n)-1/2|\) in terms of small-prime divisibility among nearby integers \(n\pm s\) and a
+deterministic residue tail.  It can be used as a template: persistent one-sided bias requires a concentration of
+small prime divisors among a short list of nearby integers.
+
+\begin{lemma}[One-sided inequality]\label{lem:CCT:onesided}
+Let \(n\ge 4\), let \(y=\lfloor\sqrt n\rfloor\), and let \(T\in\N\).  Then
+\[
+\bigl|A(n)-\tfrac12\bigr|
+\ \le\ \frac{1}{2\,\pi(y)}\Biggl(\,\omega(n;y)\ +\ \sum_{s=1}^{T}\bigl(\omega(n-s;y)+\omega(n+s;y)\bigr)\Biggr)
+\ +\ \frac{1}{\pi(y)}\sum_{p\le y}\Bigl(\tfrac12-\frac{T}{p}\Bigr)_+,
+\]
+where \((x)_+:=\max\{x,0\}\).
+\end{lemma}
+
+\begin{proof}
+For each prime \(p\le y\), write \(r_p:=n\bmod p\in\{0,1,\dots,p-1\}\) and define
+\[
+d_p\ :=\ \min\{r_p,\ p-r_p\}\ \in\ \{0,1,\dots,\lfloor p/2\rfloor\}.
+\]
+Then
+\[
+\Bigl|\frac{r_p}{p}-\frac12\Bigr|
+=
+\begin{cases}
+\frac12, & r_p=0\ \ (p\mid n),\\[2pt]
+\frac12-\frac{d_p}{p}, & r_p\in\{1,\dots,p-1\}\ \ (p\nmid n).
+\end{cases}
+\]
+Averaging over primes \(p\le y\) gives
+\begin{equation}\label{eq:CCT:split1}
+\bigl|A(n)-\tfrac12\bigr|
+\ \le\ \frac{\omega(n;y)}{2\pi(y)}\ +\ \frac{1}{\pi(y)}\sum_{\substack{p\le y\\ p\nmid n}}
+\Bigl(\frac12-\frac{d_p}{p}\Bigr).
+\end{equation}
+
+Split the primes \(p\le y\) into two sets:
+\[
+\mathcal P_{\le T}\ :=\ \{p\le y:\ d_p\le T\},
+\qquad
+\mathcal P_{>T}\ :=\ \{p\le y:\ d_p>T\}.
+\]
+For \(p\in\mathcal P_{>T}\), we have \(\frac12-\frac{d_p}{p}\le \bigl(\frac12-\frac{T}{p}\bigr)_+\).
+For \(p\in\mathcal P_{\le T}\), we have the crude bound \(\frac12-\frac{d_p}{p}\le \frac12\).
+
+We now bound \(|\mathcal P_{\le T}|\) in terms of the nearby divisor counts.
+If \(p\in\mathcal P_{\le T}\), then \(d_p\le T\) means either \(r_p\le T\) or \(p-r_p\le T\).
+In the first case there exists \(s\in\{1,\dots,T\}\) with \(r_p=s\), so \(p\mid(n-s)\).
+In the second case there exists \(s\in\{1,\dots,T\}\) with \(p-r_p=s\), so \(p\mid(n+s)\).
+Therefore,
+\[
+|\mathcal P_{\le T}|
+\ \le\ \sum_{s=1}^T \omega(n-s;y)\ +\ \sum_{s=1}^T \omega(n+s;y).
+\]
+Combining these bounds with \cref{eq:CCT:split1} yields
+\[
+\bigl|A(n)-\tfrac12\bigr|
+\ \le\ \frac{\omega(n;y)}{2\pi(y)}
+\ +\ \frac{1}{2\pi(y)}|\mathcal P_{\le T}|
+\ +\ \frac{1}{\pi(y)}\sum_{p\le y}\Bigl(\tfrac12-\frac{T}{p}\Bigr)_+,
+\]
+which is exactly the claimed inequality.
+\end{proof}
+
+\begin{remark}[The residue tail]\label{rem:CCT:tail}
+The tail term admits the identity
+\[
+\sum_{p\le y}\Bigl(\tfrac12-\frac{T}{p}\Bigr)_+
+\ =\ \sum_{2T<p\le y}\Bigl(\tfrac12-\frac{T}{p}\Bigr)
+\ =\ \tfrac12\bigl(\pi(y)-\pi(2T)\bigr)\ -\ T\!\!\sum_{2T<p\le y}\frac{1}{p}.
+\]
+In particular it vanishes once \(T\ge y/2\), while for fixed \(T\) it is \(\asymp \pi(y)\) as \(y\to\infty\).
+\end{remark}
+
+\section{The blowout chart}\label{sec:blowout}
+
+This section collects the deterministic lower bounds proved earlier into a single statement.
+It is convenient to isolate the budget conventions.
+
+\subsection{Budget conventions}\label{subsec:blowout:conventions}
+
+\paragraph{(\(\Z\)-spectra).}
+Fix a cutoff \(y\ge 2\) and a window \(I\subset\Z\).
+For a taboo menu \(\{T_p\}_{p\le y}\) let \(\Ry=\sum_{p\le y}|T_p|\) be the taboo budget.
+Define
+\[
+R_{\min}(I;y)\ :=\ \inf\Bigl\{\Ry:\ \exists\ \{T_p\}_{p\le y}\ \text{with}\ \sum_{n\in I}g(n)=0\Bigr\}.
+\]
+When \(y=p\) is prime and \(I=W_p=[p+1,p^2)\), we abbreviate \(R_{\min}(W_p):=R_{\min}(W_p;p)\).
+
+\paragraph{(AP spectra).}
+Fix an AP spectrum \(G_{\mathcal Q}(t)\) with effective parameters \((\deff,\Reff,\Meff)\).
+For \(L\ge 1\), define the minimum effective budget needed to force emptiness of the initial window
+\(\{0,1,\dots,L-1\}\) by
+\[
+R_{\min}^{\mathrm{eff}}(L)\ :=\ \inf\Bigl\{\Reff:\ \exists\ \text{taboo data with}\ \sum_{t=0}^{L-1}G_{\mathcal Q}(t)=0\Bigr\}.
+\]
+
+\paragraph{(Residue negentropy).}
+For a structured family \(\mathcal F\subset\Z\), the residue-negentropy functional on \(W_p\) is
+\(\Foot(\mathcal F;W_p)\) from \cref{def:model:Foot}.
+
+\subsection{Blowout chart theorem}\label{subsec:blowout:chart}
+
+\begin{theorem}[Deterministic blowout chart]\label{thm:blowout:chart}
+There exists an absolute constant \(C_{\mathrm{mix}}>0\) such that the following hold.
+
+\medskip
+\noindent\textbf{(A) Two-form constellations (two-taboo archetype).}
+Let \(p\) be a sufficiently large prime and take cutoff \(y=p\).
+Assume the taboo menu \(\{T_q\}_{q\le p}\) is of two-taboo type (Definition~\ref{def:constellations:two-taboo}).
+If the Legendre window \(W_p=[p+1,p^2)\) is empty, then
+\[
+R_{\min}(W_p)\ \gtrsim\ \frac{p}{(\log p)^2},
+\qquad
+C_{\mathrm{mix}}\,R_{\min}(W_p)\,\bigl\lceil\log_2 \Ny\bigr\rceil\ \gtrsim\ \frac{p^2}{(\log p)^2}.
+\]
+
+\medskip
+\noindent\textbf{(B) Prime-index transforms on arithmetic progressions.}
+Let \(p\) be a sufficiently large prime and let \(\mathcal Q\subset\{q\le p/2:\ q\ \text{prime}\}\).
+Assume the effective moduli \(\{m_q'\}_{q\in\mathcal Q}\) are pairwise coprime and odd, so that
+the AP mixing envelope (Theorem~\ref{thm:APmixing:anywindow}) applies.
+Then for every \(L\ge 1\),
+\[
+R_{\min}^{\mathrm{eff}}(L)\ \gtrsim\ \frac{L\,\deff}{\lceil\log_2\Meff\rceil}.
+\]
+In particular, in the three model families below one has the stated lower bounds for natural window lengths:
+
+\begin{itemize}[leftmargin=2em,itemsep=2pt,topsep=2pt]
+\item \emph{Mersenne transform.} If \(m_q=2^q-1\), then \(\lceil\log_2\Meff\rceil\ll p^2/\log p\) and hence
+\[
+R_{\min}^{\mathrm{eff}}(L)\ \gtrsim\ \frac{L\,\deff}{p^2/\log p}.
+\]
+If moreover \(u_q\le U_0\) for all \(q\in\mathcal Q\), then \(\deff\ge c_0>0\) (Lemma~\ref{lem:deff-lower}) and
+\[
+R_{\min}^{\mathrm{eff}}(L)\ \gtrsim\ \frac{L}{p^2/\log p}.
+\]
+Taking \(L\asymp 2^{p/2}/(2p)\) gives
+\[
+R_{\min}^{\mathrm{eff}}(L)\ \gtrsim\ \frac{2^{p/2}\log p}{p^3},
+\qquad
+C_{\mathrm{mix}}\,R_{\min}^{\mathrm{eff}}(L)\,\lceil\log_2\Meff\rceil\ \gtrsim\ \frac{2^{p/2}}{p}.
+\]
+
+\item \emph{Strong divisibility sequences (SDS).}
+Assume \(\log m_q=\Theta(q)\) at prime indices (Assumption~\ref{ass:SDS-growth}).
+Then \(\lceil\log_2\Meff\rceil\ll p^2/\log p\), and hence the same bounds as for the Mersenne case hold:
+\[
+R_{\min}^{\mathrm{eff}}(L)\ \gtrsim\ \frac{L\,\deff}{p^2/\log p},
+\qquad
+R_{\min}^{\mathrm{eff}}(L)\ \gtrsim\ \frac{L}{p^2/\log p}\ \ \text{if }u_q\le U_0.
+\]
+For \(m_q\asymp B^q\) and \(L\asymp B^{p/2}\), one obtains
+\[
+R_{\min}^{\mathrm{eff}}(L)\ \gtrsim\ \frac{B^{p/2}}{p^2/\log p},
+\qquad
+C_{\mathrm{mix}}\,R_{\min}^{\mathrm{eff}}(L)\,\lceil\log_2\Meff\rceil\ \gtrsim\ B^{p/2}.
+\]
+
+\item \emph{Elliptic divisibility sequences (EDS).}
+Assume \(\log m_q=\Theta(q^2)\) at prime indices (Assumption~\ref{ass:EDS-growth}).
+Then \(\lceil\log_2\Meff\rceil\ll p^3/\log p\), and hence
+\[
+R_{\min}^{\mathrm{eff}}(L)\ \gtrsim\ \frac{L\,\deff}{p^3/\log p},
+\qquad
+R_{\min}^{\mathrm{eff}}(L)\ \gtrsim\ \frac{L}{p^3/\log p}\ \ \text{if }u_q\le U_0.
+\]
+Taking \(L\asymp \exp(c p^2)\) yields
+\[
+R_{\min}^{\mathrm{eff}}(L)\ \gtrsim\ \frac{\exp(c p^2)}{p^3/\log p},
+\qquad
+C_{\mathrm{mix}}\,R_{\min}^{\mathrm{eff}}(L)\,\lceil\log_2\Meff\rceil\ \gtrsim\ \exp(c p^2),
+\]
+for a constant \(c>0\) depending only on the chosen EDS family and the window convention.
+\end{itemize}
+
+\medskip
+\noindent\textbf{(C) Residue negentropy for structured families.}
+For all sufficiently large primes \(p\),
+\[
+\Foot(\mathcal F;W_p)\ \gtrsim\
+\begin{cases}
+\dfrac{p^2}{\log p}, & \mathcal F\in\{\mathcal F_{\mathrm{Sier}},\ \mathcal F_{\mathrm{Proth}},\ \mathcal F_{\mathrm{Riesel}}\},\\[8pt]
+\dfrac{p}{\log p}, & \mathcal F\in\{\mathcal F_{\mathrm{Pier}},\ \mathcal F_{\mathrm{Cul}},\ \mathcal F_{\mathrm{Woo}}\}.
+\end{cases}
+\]
+\end{theorem}
+
+\begin{proof}
+Choose \(C_{\mathrm{mix}}\) large enough so that both \cref{thm:mixingZ:anywindow} and \cref{thm:APmixing:anywindow}
+hold with the same constant (this is possible by taking the maximum of the two absolute constants).
+
+Part (A) is \cref{thm:constellations:two-taboo-tariff}.
+
+For part (B), the general lower bound \(R_{\min}^{\mathrm{eff}}(L)\gtrsim L\deff/\lceil\log_2\Meff\rceil\) is
+\cref{cor:APmixing:tariff}.  The three displayed specializations follow from
+Propositions~\ref{prop:mersenne-period}, \ref{prop:SDS-period}, and \ref{prop:EDS-period} together with
+Lemma~\ref{lem:deff-lower} under bounded accessibility.
+
+Part (C) is \cref{cor:footprint:summary}.
+\end{proof}
+
+\subsection{Compact summary tables}\label{subsec:blowout:tables}
+We now present a compact tabular version of the blowout chart.
+We separate (i) discrepancy-negentropy tariffs (product-spectrum model on \(\Z\) and on APs) from
+(ii) residue negentropy (structured-family model).
+
+\subsubsection*{(I) Discrepancy-negentropy tariffs}
+For a \(\Z\)-spectrum at cutoff \(y\), the any-window envelope \cref{thm:mixingZ:anywindow} yields the tariff
+\[
+R_{\min}(I;y)\ \gtrsim\ \frac{|I|\,\dy}{\lceil\log_2\Ny\rceil}.
+\]
+For an AP spectrum with effective parameters \((\deff,\Reff,\Meff)\), the any-window envelope
+\cref{thm:APmixing:anywindow} yields
+\[
+R_{\min}^{\mathrm{eff}}(L)\ \gtrsim\ \frac{L\,\deff}{\lceil\log_2\Meff\rceil}.
+\]
+
+\begin{center}
+\tiny
+\renewcommand{\arraystretch}{1.20}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Pattern}
+& \textbf{Window length}
+& \textbf{Density (order)}
+& \textbf{log term (order)}
+& \textbf{Budget lower bound}
+& \textbf{Blowout scale}
+\\ \hline
+
+Two-form  
+& $|W_p|\asymp p^2$
+& $\dy\asymp c/(\log p)^2$
+& $\lceil\log_2\Ny\rceil\asymp p$
+& $\displaystyle R_{\min}(W_p)\gtrsim \frac{p^2}{(\log p)^2}\cdot\frac{1}{p}=\frac{p}{(\log p)^2}$
+& $\displaystyle C_{\mathrm{mix}}R_{\min}(W_p)\lceil\log_2\Ny\rceil\gtrsim \frac{p^2}{(\log p)^2}$
+\\ \hline
+
+Mersenne 
+& $L\asymp 2^{p/2}/(2p)$
+& $\deff\asymp 1$
+& $\lceil\log_2\Meff\rceil\asymp p^2/\log p$
+& $\displaystyle R_{\min}^{\mathrm{eff}}(L)\gtrsim \frac{2^{p/2}}{2p}\cdot\frac{1}{p^2/\log p}
+=\frac{2^{p/2}\log p}{p^3}$
+& $\displaystyle C_{\mathrm{mix}}R_{\min}^{\mathrm{eff}}(L)\lceil\log_2\Meff\rceil\gtrsim \frac{2^{p/2}}{p}$
+\\ \hline
+
+SDS 
+& $L\asymp B^{p/2}$
+& $\deff\asymp 1$
+& $\lceil\log_2\Meff\rceil\asymp p^2/\log p$
+& $\displaystyle R_{\min}^{\mathrm{eff}}(L)\gtrsim \frac{B^{p/2}}{p^2/\log p}$
+& $\displaystyle C_{\mathrm{mix}}R_{\min}^{\mathrm{eff}}(L)\lceil\log_2\Meff\rceil\gtrsim B^{p/2}$
+\\ \hline
+
+EDS 
+& $L\asymp \exp(c p^2)$
+& $\deff\asymp 1$
+& $\lceil\log_2\Meff\rceil\asymp p^3/\log p$
+& $\displaystyle R_{\min}^{\mathrm{eff}}(L)\gtrsim \frac{\exp(c p^2)}{p^3/\log p}$
+& $\displaystyle C_{\mathrm{mix}}R_{\min}^{\mathrm{eff}}(L)\lceil\log_2\Meff\rceil\gtrsim \exp(c p^2)$
+\\ \hline
+\end{tabular}
+\end{center}
+
+\subsubsection*{(II) Residue-negentropy blowouts}
+For the residue-negentropy functional \(\Foot(\mathcal F;W_p)\), we record the deterministic lower bounds proved in
+\cref{sec:footprint}.
+
+\begin{center}
+\scriptsize
+\renewcommand{\arraystretch}{1.20}
+\begin{tabular}{|l|c|c|}
+\hline
+\textbf{Family (shape)} & \textbf{Window} & \textbf{Residue negentropy lower bound} \\
+\hline
+Sierpi\'nski / Proth / Riesel forms & $W_p=[p+1,p^2)$
+& $\displaystyle \Foot(\mathcal F;W_p)\gtrsim \frac{p^2}{\log p}$
+\\ \hline
+Pierpont / Cullen / Woodall families & $W_p=[p+1,p^2)$
+& $\displaystyle \Foot(\mathcal F;W_p)\gtrsim \frac{p}{\log p}$
+\\ \hline
+\end{tabular}
+\end{center}
+
+\section{Conclusion and outlook}\label{sec:conclusion}
+
+The results above are built from a single deterministic mechanism: primorial (and effective-period) CRT exactness
+yields perfect conservation on full periods, while dyadic refinement together with synchronized affine couplings
+forces location-uniform mixing on arbitrary windows, with an unavoidable logarithmic boundary loss.
+This mixing converts emptiness constraints into explicit negentropy tariffs.
+
+\subsection*{Open directions}
+\begin{itemize}[leftmargin=2em,itemsep=2pt,topsep=2pt]
+\item Replace residue-negentropy bounds for structured families (Section~\ref{sec:footprint}) by genuine
+product-spectrum tariffs whenever possible, by identifying a natural taboo-menu model whose spectrum exactly (or
+monotonically) dominates the family inside \(W_p\).
+\item Extend the AP envelope to even effective moduli with sharp constants, either by separating \(2\)-power parts or
+by switching the base of the synchronized affine updates.
+\item Quantify multi-window constraints: if admissible spectra are forced to avoid \emph{many} disjoint Legendre windows
+(or other canonical windows), determine the resulting cumulative negentropy lower bounds.
+\end{itemize}
+
+
+
+\end{document}

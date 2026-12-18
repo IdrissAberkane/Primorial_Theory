@@ -2,6 +2,10 @@
 
 This is the persistent manuscript for the Polytopes project. Work directly in this directory for every Primorial Theory research prompt. Keep the local originals outside the project untouched.
 
+## Core objective for every contribution
+
+Obtain discrepancy blowout charts. Every version after v0.1 must include a chart for **every problem and conjecture mentioned**, including those carried forward and those introduced in passing. Follow the [chart requirements](CONTRIBUTING.md). Link each problem to its chart, state the assumptions and mark any unknown bound explicitly. Check coverage across the whole edition before release.
+
 ## On resuming
 
 When the user says “next”, continue the manuscript with the next approved chapter from STATE.md. Record the work in the same way as an explicit chapter request.

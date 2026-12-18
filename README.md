@@ -4,6 +4,8 @@
 
 By **Idriss J. Aberkane, Ph.D** · 16 December 2026
 
+> **The core goal of Primorial Theory is to obtain discrepancy blowout charts.** Every future version must include a chart for **every problem and conjecture mentioned**. See the [contributor guide and example chart](CONTRIBUTING.md) and the [next version TODO](NextVersion/README.md).
+
 **[Download the complete book (HTML, 40.7 MB)](https://github.com/IdrissAberkane/Primorial_Theory/releases/download/v0.1/Primorial_Theory.html)** · [Release v0.1](https://github.com/IdrissAberkane/Primorial_Theory/releases/tag/v0.1)
 
 Save `Primorial_Theory.html` and open it in a current browser. All nine books, including the mathematical figures and searchable index, work offline.
