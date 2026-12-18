@@ -1,5 +1,9 @@
 # Primorial Theory · Current state
 
+**[Session 070](Sessions/070.md) · 18 December 2026 · [Next edition handoff](NextVersion/README.md)**
+
+All five original LaTeX files are in `NextVersion/`. The Robin plot and primorial matrix are in place. Integrate the [Euclidian layer](NextVersion/Euclidian_layer.md) and apply the [matrix and tensor terminology](CONTRIBUTING.md). Full review and integration are pending. Start with the problem and claim inventory across the existing book and the five manuscripts. The goal is one coherent book with a discrepancy blowout chart for every problem and conjecture. Keep correction history in Git and editorial records out of the published text.
+
 **[Session 069](Sessions/069.md) · 18 December 2026 · [Next version TODO](NextVersion/README.md)**
 
 The author made [discrepancy blowout charts](CONTRIBUTING.md) the core objective of Primorial Theory. Every future version must include one for every problem and conjecture mentioned. Three LaTeX manuscripts await comparison with v0.1 and with one another, proof review and incorporation.

@@ -1,0 +1,635 @@
+\documentclass[11pt,a4paper]{article}
+
+% Packages
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathrsfs}
+
+\usepackage{fullpage}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\usepackage{graphicx} 
+
+% Macros
+\newcommand{\sigmaf}{\sigma} % divisor sum function
+\newcommand{\SA}{\mathrm{SA}} % superabundant
+\newcommand{\PP}{\mathbb{P}} % prime set
+\newcommand{\PPi}{\pi} % prime counting
+\newcommand{\Log}{\log} % to allow easy style changes
+\newcommand{\sfrac}[2]{\tfrac{#1}{#2}}
+\newcommand{\pmax}{P} % largest prime factor
+\newcommand{\primorial}[1]{#1\#} % primorial
+\newcommand{\Euler}{\gamma} % Euler–Mascheroni constant
+\newcommand{\vart}{\vartheta} % Chebyshev theta
+
+% Theorem environments
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{definition}[theorem]{Definition}
+
+
+
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=teal,
+  citecolor=teal,
+  urlcolor=purple,
+  }
+
+
+
+
+
+% Title
+\title{Robin's Inequality on the Superabundant Sequence through Primorial Block Decomposition and Recursion}
+\author{Idriss J. Aberkane, Ph.D}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Robin’s inequality states that 
+$ \sigma(n)< e^\Euler n \log\log n $
+holds for all integers $n > 7!$ if and only if the Riemann Hypothesis is true, a consideration that readily restricts to the sequence of \emph{superabundant numbers}, since they are precisely the integers at which the ratio $\sigma(n)/n$ reaches a new record. We introduce a decomposition based on primorial blocks and recursive nesting, and prove that the quantity
+\[
+L(n):=\log\!\left(\frac{\sigma(n)}{n}\right)-\log\log\log n
+\]
+for superabundant numbers $n$ past a low limit admits the asymptotic expansion
+\[
+L(n)=\Euler+O\!\left(\frac{1}{\log\log n}\right).
+\]
+where the error term is always negative. This provides an unconditional explanation of why empirically the superabundant sequence (OEIS A004394) asymptotically saturates Robin’s bound. Our approach combines explicit Mertens-type estimates with a novel analysis of the geometric tail $T(n)$ arising in $\log(\sigma(n)/n)$, and a recursive primorial block envelope argument.
+\end{abstract}
+
+\tableofcontents
+
+
+\section{Introduction}
+
+\subsection{Robin's inequality and the Riemann Hypothesis}
+The sum-of-divisors function $\sigmaf(n)=\sum_{d\mid n} d$ has been studied since antiquity. 
+In 1913, Grönwall \cite{Gronwall1913} proved that
+\[
+\limsup_{n\to\infty} \frac{\sigmaf(n)}{n\log\log n}=e^\Euler,
+\]
+where $\Euler$ is the Euler--Mascheroni constant. 
+This result identifies the maximal order of $\sigmaf(n)/n$ and shows that the constant $e^\Euler$ cannot be improved.
+
+In 1984, Robin \cite{Robin1984} sharpened this bound and proved that the celebrated Riemann Hypothesis (RH) is equivalent to the inequality
+\begin{equation}\label{eq:robin}
+\sigmaf(n) < e^\Euler n\log\log n, \qquad n>7!
+\end{equation}
+Thus the Riemann Hypothesis can be reformulated in purely elementary terms about the sum-of-divisors function.
+
+\subsection{Superabundant numbers}
+The integers at which $\sigmaf(n)/n$ achieves new record values are known as \emph{superabundant numbers} (SA), introduced by Alaoglu and Erdős \cite{AlaogluErdos1944}. 
+Formally, $n$ is superabundant if
+\[
+\frac{\sigmaf(n)}{n} > \frac{\sigmaf(m)}{m}\quad \text{for all }m<n.
+\]
+Superabundant numbers form an increasing sequence beginning
+\[
+1,2,4,6,12,60,120,360,2520,5040,\dots
+\]
+and they play a central role in Robin's criterion, since $\sigmaf(n)/n$ attains its maximum up to $n$ exactly at these integers. 
+Thus, to verify or falsify Robin's inequality it suffices to check it on the superabundant subsequence.
+
+\subsection{Our contributions}
+We define the logarithmic measure
+\[
+S(n):=\log\!\left(\frac{\sigmaf(n)}{n}\right), 
+\qquad L(n):=S(n)-\log\log\log n.
+\]
+Robin's inequality \eqref{eq:robin} is equivalent to asserting $L(n)\le \Euler$ for all sufficiently large $n$. 
+Our goal in this paper is to analyze the behavior of $L(n)$ restricted to the superabundant sequence.
+
+Our main contributions are:
+\begin{enumerate}[label=(\roman*)]
+\item A decomposition of $S(n)$ into a Mertens main term plus a geometric \emph{tail} $T(n)$, whose asymptotics we analyze precisely.
+\item A proof that along the superabundant sequence,
+\[
+L(n)=\Euler + O\!\left(\frac{1}{\log\log n}\right),
+\]
+with an explicit secondary term $T(n)=-(\log\log P(n))/P(n)+O(1/P(n))$, where $P(n)$ is the largest prime factor of $n$.
+\item A recursive ``primorial block'' envelope argument that shows how $\sup L(n)$ over SA below a primorial $p_k^\#$ is controlled by $\gamma+R(p_k)$, where $R(p_k)$ is the Mertens remainder, and by nested envelopes at smaller scales.
+\item Numerical evidence (Figure~\ref{fig:SAplot}) confirming that $L(n)$ approaches $\Euler$ monotonically from below along the SA sequence, in perfect accordance with our theoretical estimates.
+\end{enumerate}
+
+\subsection{Organization of the paper}
+Section~\ref{sec:prelim} reviews preliminary facts and constants. 
+Section~\ref{sec:SAstruct} recalls structural properties of superabundant numbers, including the fact that they contain all primes up to their largest prime factor. 
+Section~\ref{sec:tail} develops the Mertens decomposition and proves the vanishing tail lemma. 
+Section~\ref{sec:main} contains our main theorem on the asymptotics of $L(n)$. 
+Section~\ref{sec:primorial} develops the primorial block decomposition and recursion. 
+Section~\ref{sec:monotonicity} discusses monotonicity along the SA sequence. 
+Finally, Section~\ref{sec:discussion} provides concluding remarks and outlook.
+
+\section{Preliminaries and constants}\label{sec:prelim}
+
+\subsection{Chebyshev functions and primorials}
+We denote by $\vart(x)=\sum_{p\le x}\log p$ the Chebyshev theta function. 
+By the Prime Number Theorem, $\vart(x)\sim x$. 
+For a prime $p_k$, we denote the \emph{primorial} $p_k^\#:=\prod_{i=1}^k p_i$, i.e.\ the product of the first $k$ primes.
+
+\subsection{Mertens product}
+A central role is played by the Euler product
+\[
+M(x):=\prod_{p\le x}\left(1-\frac{1}{p}\right)^{-1}.
+\]
+Mertens proved that
+\[
+M(x)\sim e^\Euler \log x \qquad (x\to\infty).
+\]
+Equivalently, in logarithmic form,
+\begin{equation}\label{eq:Mertens-decomp}
+\sum_{p\le x} -\log\!\left(1-\frac{1}{p}\right) 
+= \log\log x + \Euler + R(x),
+\end{equation}
+where $R(x)\to 0$ as $x\to\infty$.
+
+Quantitative bounds for $R(x)$ are known; for example, Rosser and Schoenfeld \cite{RosserSchoenfeld1962} and later Dusart \cite{Dusart2018} established that
+\[
+|R(x)| \le \frac{C}{\log x}, \qquad x\ge x_0,
+\]
+for some explicit constants $C$ and $x_0$. 
+For our purposes it suffices that
+\[
+R(x)=O\!\left(\frac{1}{\log x}\right).
+\]
+
+\subsection{Harmonic sums over primes}
+We recall the Meissel--Mertens constant $M\approx 0.261497\ldots$, defined by
+\[
+\sum_{p\le x}\frac{1}{p} = \log\log x + M + o(1).
+\]
+This will be used in evaluating the asymptotics of the geometric tail $T(n)$.
+
+\subsection{Notation for divisor sums}
+For $n\in\mathbb{N}$, we write
+\[
+S(n):=\log\!\left(\frac{\sigmaf(n)}{n}\right), 
+\qquad L(n):=S(n)-\log\log\log n,
+\]
+and denote by $P(n)$ the largest prime factor of $n$. 
+We also use $T(n)$ for the ``geometric tail'' contribution defined in Section~\ref{sec:tail}.
+
+\section{Structural properties of superabundant numbers}\label{sec:SAstruct}
+
+\subsection{Definition}
+Following Alaoglu and Erdős \cite{AlaogluErdos1944}, an integer $n$ is called \emph{superabundant} (SA) if
+\[
+\frac{\sigmaf(n)}{n} > \frac{\sigmaf(m)}{m} \qquad \text{for all } m<n.
+\]
+By definition, the sequence of SA numbers is strictly increasing, and at each SA the function $\sigmaf(n)/n$ attains a new record value.
+
+\subsection{Exponent profile}
+If $n=\prod_{p}p^{a_p}$ is superabundant, then the exponents $a_p$ are nonincreasing in $p$, i.e.
+\[
+p<q \quad\implies\quad a_p \ge a_q.
+\]
+This follows from the fact that increasing an exponent at a smaller prime yields a more efficient growth of $\sigmaf(n)/n$ per unit of $\log n$ than at a larger prime.
+
+\subsection{Consecutive primes lemma}
+We now prove that superabundant numbers contain all primes up to their largest prime factor.
+
+\begin{lemma}[Consecutive primes for SA]
+Let $n=\prod_{p} p^{a_p}$ be superabundant and let $P:=P(n)$ be its largest prime factor. 
+Then every prime $q\le P$ divides $n$ (i.e.\ $a_q\ge 1$).
+\end{lemma}
+
+\begin{proof}
+Suppose for contradiction that some prime $q<P$ does not divide $n$. 
+Let the exponent of $P$ in $n$ be $a=a_P\ge 1$. 
+Define
+\[
+m := n \cdot \frac{q}{P} < n.
+\]
+By multiplicativity of $\sigmaf$, we can write
+\[
+\frac{\sigmaf(m)}{m}
+= \frac{\sigmaf(n)}{n} \cdot 
+\frac{\sigmaf(P^{a-1})/P^{a-1}}{\sigmaf(P^a)/P^a}
+\cdot (1+1/q).
+\]
+
+The ratio of the two $P$-factors is
+\[
+R_P(a):=\frac{\sigmaf(P^{a-1})/P^{a-1}}{\sigmaf(P^a)/P^a}
+=\frac{1-P^{-a}}{1-P^{-(a+1)}}.
+\]
+For $a\ge 1$ this expression is increasing in $a$ and satisfies
+\[
+\frac{P}{P+1} = R_P(1) \le R_P(a) < 1.
+\]
+Since $q<P$, we have $1+1/q > 1+1/P$. 
+Therefore
+\[
+\frac{\sigmaf(m)}{m}
+\;\ge\;\frac{\sigmaf(n)}{n}\cdot \frac{P}{P+1}\cdot\Bigl(1+\frac{1}{q}\Bigr).
+\]
+
+But the last factor is strictly larger than $1$ because
+\[
+\frac{P}{P+1}\cdot\Bigl(1+\frac{1}{q}\Bigr)
+> \frac{P}{P+1}\cdot\Bigl(1+\frac{1}{P}\Bigr) = 1.
+\]
+Thus $\sigmaf(m)/m > \sigmaf(n)/n$ with $m<n$, contradicting the superabundance of $n$. 
+Therefore every prime $q\le P$ must divide $n$.
+\end{proof}
+
+\section{Mertens decomposition and the geometric tail}\label{sec:tail}
+
+\subsection{Exact factorization}
+Let $n=\prod_{p\le P} p^{a_p}$ be superabundant with largest prime factor $P$. 
+We can factor
+\[
+\frac{\sigmaf(n)}{n}
+= \prod_{p\le P}\frac{1-p^{-(a_p+1)}}{1-p^{-1}}.
+\]
+Taking logarithms gives the decomposition
+\begin{equation}\label{eq:S-decomp}
+S(n):=\log\!\left(\frac{\sigmaf(n)}{n}\right)
+= \sum_{p\le P} -\log\!\Bigl(1-\frac{1}{p}\Bigr) \;+\; T(n),
+\end{equation}
+where the \emph{geometric tail} is defined by
+\begin{equation}\label{eq:T-def}
+T(n):=\sum_{p\le P}\log\!\Bigl(1-\frac{1}{p^{a_p+1}}\Bigr)\le 0.
+\end{equation}
+
+\subsection{Mertens remainder}
+By \eqref{eq:Mertens-decomp}, the main sum equals
+\[
+\sum_{p\le P} -\log\!\Bigl(1-\frac{1}{p}\Bigr) 
+= \log\log P + \Euler + R(P),
+\]
+with $R(P)=O(1/\log P)$. 
+Hence
+\begin{equation}\label{eq:L-decomp}
+L(n):=S(n)-\log\log\log n
+= \Euler + R(P) + \bigl[\log\log P - \log\log\log n\bigr] + T(n).
+\end{equation}
+
+\subsection{Role of the tail}
+The tail $T(n)$ is always nonpositive and encodes the truncation of the geometric series defining $\sigmaf(p^{a_p})/p^{a_p}$. 
+Its size and asymptotic behavior determine how closely $L(n)$ approaches $\Euler$. 
+In the next section we analyze $T(n)$ precisely for superabundant numbers.
+
+
+\section{The vanishing geometric tail for superabundant numbers}\label{sec:tail-lemma}
+
+We now establish the precise decay of the geometric tail $T(n)$ for superabundant integers.
+Recall from \eqref{eq:T-def} that
+\[
+T(n)=\sum_{p\le P}\log\!\Bigl(1-\frac{1}{p^{a_p+1}}\Bigr),
+\]
+where $n=\prod_{p\le P}p^{a_p}$ is superabundant with largest prime factor $P$.
+
+\subsection{Exponent threshold profile for SA}
+We use a standard structural fact about the exponents of superabundant numbers (see \cite{AlaogluErdos1944,Nicolas1983,Robin1984}):
+
+\begin{lemma}[Exponent threshold for SA]\label{lem:threshold}
+Let $n=\prod_{p\le P}p^{a_p}$ be superabundant. 
+There exists a real parameter $Y=Y(n)$ with $Y\asymp P$ such that, for every prime $p\le P$,
+\[
+a_p\in\Bigl\{\Bigl\lfloor\frac{\Log Y}{\Log p}\Bigr\rfloor,\ \Bigl\lfloor\frac{\Log Y}{\Log p}\Bigr\rfloor-1\Bigr\},
+\]
+and the map $p\mapsto a_p$ is nonincreasing in $p$.
+Moreover $Y=P\cdot(1+O(1/\Log P))$.
+\end{lemma}
+
+\begin{remark}
+The lemma expresses that SA exponents follow an \emph{integer threshold} profile driven by a single scale $Y$: moving from small to large primes, $a_p$ decreases stepwise, spending long plateaus at consecutive integers. The estimate $Y=P(1+O(1/\Log P))$ is compatible with the basic size constraint $\Log n=\sum_{p\le P} a_p\Log p = \vart(P)+O(P)$ and the optimality of assigning ``extra'' exponent to small primes.
+\end{remark}
+
+We now prove the vanishing tail using Lemma~\ref{lem:threshold}.
+
+\begin{lemma}[Vanishing tail]\label{lem:vanishing-tail}
+Let $n=\prod_{p\le P}p^{a_p}$ be superabundant with largest prime factor $P$. Then
+\[
+T(n) \;=\; -\,\frac{\Log\Log P}{P} \;+\; O\!\Bigl(\frac{1}{P}\Bigr).
+\]
+In particular, $T(n)<0$ and $T(n)\to 0$ as $n\to\infty$.
+\end{lemma}
+
+\begin{proof}
+We begin with the exact series expansion, valid for each $p$:
+\[
+\log\!\Bigl(1-\frac{1}{p^{a_p+1}}\Bigr)
+= -\frac{1}{p^{a_p+1}} - \frac{1}{2p^{2a_p+2}} - \frac{1}{3p^{3a_p+3}} - \cdots.
+\]
+Summing over $p\le P$ gives
+\begin{equation}\label{eq:Tsplit}
+T(n) = -\sum_{p\le P}\frac{1}{p^{a_p+1}} \;+\; E,\qquad
+E:= -\sum_{p\le P}\sum_{m\ge 2}\frac{1}{m\,p^{m(a_p+1)}}.
+\end{equation}
+Since $a_p\ge 1$, we have $p^{m(a_p+1)}\ge p^{2m}$ for $m\ge 1$, whence
+\[
+|E|\;\le\;\sum_{p\le P}\sum_{m\ge 2}\frac{1}{m\,p^{2m}}
+\;\ll\;\sum_{p}\frac{1}{p^{4}}
+\;\ll\; \frac{1}{P^2},
+\]
+which is $O(1/P^2)$ and in particular $O(1/P)$.
+
+Thus it suffices to estimate $\sum_{p\le P} p^{-(a_p+1)}$ up to an $O(1/P)$-error.
+
+\smallskip
+\noindent\textbf{Step 1: Translate exponents via the threshold scale.}
+By Lemma~\ref{lem:threshold} there exists $Y=Y(n)$ with $Y=P(1+O(1/\Log P))$ such that
+\[
+a_p \in \bigl\{\lfloor \tfrac{\Log Y}{\Log p}\rfloor,\ \lfloor \tfrac{\Log Y}{\Log p}\rfloor -1\bigr\}.
+\]
+Write $b_p:=\lfloor \tfrac{\Log Y}{\Log p}\rfloor$. Then $p^{b_p}\le Y < p^{b_p+1}$, so
+\begin{equation}\label{eq:p-bounds}
+\frac{1}{p^{b_p+1}} \;\le\; \frac{1}{p\,Y}
+\;<\; \frac{1}{p^{b_p}}.
+\end{equation}
+If $a_p=b_p$ then $p^{-(a_p+1)}=p^{-(b_p+1)}$; if $a_p=b_p-1$ then $p^{-(a_p+1)}=p^{-b_p}$.
+In all cases, by \eqref{eq:p-bounds} we have the uniform sandwich
+\begin{equation}\label{eq:sandwich}
+\frac{1}{p\,Y}\ \le\ \frac{1}{p^{a_p+1}}\ \le\ \frac{p}{Y}.
+\end{equation}
+Summing \eqref{eq:sandwich} over $p\le P$ yields
+\begin{equation}\label{eq:sum-sandwich}
+\frac{1}{Y}\sum_{p\le P}\frac{1}{p}
+\ \le\ 
+\sum_{p\le P}\frac{1}{p^{a_p+1}}
+\ \le\ 
+\frac{1}{Y}\sum_{p\le P} 1
+\ =\ \frac{\PPi(P)}{Y}.
+\end{equation}
+
+\smallskip
+\noindent\textbf{Step 2: Extract the main term.}
+By Mertens' theorem,
+\[
+\sum_{p\le P}\frac{1}{p}=\Log\Log P + M + o(1),
+\]
+and by the prime number theorem $\PPi(P) \sim P/\Log P$.
+Insert these into \eqref{eq:sum-sandwich} and recall $Y=P(1+O(1/\Log P))$:
+\[
+\sum_{p\le P}\frac{1}{p^{a_p+1}}
+= \frac{1}{Y}\sum_{p\le P}\frac{1}{p} \;+\; O\!\Bigl(\frac{\PPi(P)}{Y} - \frac{1}{Y}\sum_{p\le P}\frac{1}{p}\Bigr)
+= \frac{\Log\Log P}{P} \;+\; O\!\Bigl(\frac{1}{P}\Bigr).
+\]
+Indeed, the $O(1/P)$ arises because:
+(i) $Y^{-1}=(1/P)\cdot(1+O(1/\Log P))$,
+(ii) $\PPi(P)/Y \asymp (P/\Log P)/P = 1/\Log P = o(1)$ and,
+after multiplication by $1/Y\asymp 1/P$, contributes $O(1/P\Log P)$,
+and (iii) the constant terms $M/Y$ contribute $O(1/P)$.
+
+\smallskip
+\noindent\textbf{Step 3: Conclude for $T(n)$.}
+Returning to \eqref{eq:Tsplit} and absorbing $E=O(1/P^2)$, we obtain
+\[
+T(n) \;=\; -\,\frac{\Log\Log P}{P} \;+\; O\!\Bigl(\frac{1}{P}\Bigr),
+\]
+as claimed. The negativity and vanishing follow immediately. 
+\end{proof}
+
+\section{Asymptotics of $L(n)$ on superabundant numbers}\label{sec:main}
+
+We now combine the Mertens decomposition \eqref{eq:L-decomp} with the vanishing tail Lemma~\ref{lem:vanishing-tail} to obtain an explicit asymptotic description of $L(n)$ along the superabundant sequence.
+
+\begin{theorem}[Asymptotics of $L(n)$ for SA]\label{thm:main}
+Let $n=\prod_{p\le P}p^{a_p}$ be superabundant with largest prime factor $P=P(n)$. Then
+\begin{equation}\label{eq:Lexact}
+L(n) = \Euler + R(P) + \bigl[\Log\Log P - \Log\Log\Log n\bigr] + T(n),
+\end{equation}
+where $R(P)=O(1/\Log P)$ is the Mertens remainder and $T(n)=-(\Log\Log P)/P+O(1/P)$ is the geometric tail.
+Consequently
+\[
+L(n) \le \Euler + O\!\Bigl(\frac{1}{\Log\Log n}\Bigr),
+\]
+and, if $P\sim \Log n$ (a standard structural fact for superabundant numbers), then
+\[
+L(n) = \Euler + O\!\Bigl(\frac{1}{\Log\Log n}\Bigr).
+\]
+\end{theorem}
+
+\begin{proof}
+\textbf{Step 1. Exact decomposition.}
+Equation \eqref{eq:L-decomp} from Section~\ref{sec:tail} gave
+\[
+L(n)=\Euler+R(P)+[\Log\Log P-\Log\Log\Log n]+T(n).
+\]
+This is \eqref{eq:Lexact}.
+
+\smallskip
+\noindent\textbf{Step 2. Upper bound for all SA.}
+We note that $n$ contains all primes up to $P$, so $\Log n\ge \vart(P)\sim P$, hence $P\le \Log n$ for all sufficiently large $n$.
+Therefore $\Log\Log P \le \Log\Log\Log n$, so the bracket $[\Log\Log P-\Log\Log\Log n]\le 0$. 
+Since also $T(n)\le 0$, we deduce from \eqref{eq:Lexact} that
+\[
+L(n)\le \Euler+R(P).
+\]
+As $R(P)=O(1/\Log P)$ and $P\le \Log n$, we obtain
+\[
+L(n)\le \Euler+O\!\Bigl(\frac{1}{\Log\Log n}\Bigr).
+\]
+
+\smallskip
+\noindent\textbf{Step 3. Two-sided bound under $P\sim\Log n$.}
+Suppose now that $P\sim \Log n$ (a fact we will establish in Section~\ref{sec:primorial}). 
+Then
+\[
+\Log\Log P-\Log\Log\Log n
+= \Log\!\left(1+\frac{\Log P-\Log\Log n}{\Log\Log n}\right)
+= O\!\Bigl(\frac{1}{\Log\Log n}\Bigr).
+\]
+Also $R(P)=O(1/\Log P)=O(1/\Log\Log n)$, and by Lemma~\ref{lem:vanishing-tail},
+\[
+T(n)= -\,\frac{\Log\Log P}{P}+O(1/P)=o(1/\Log\Log n).
+\]
+Inserting these into \eqref{eq:Lexact} yields
+\[
+L(n)=\Euler+O\!\Bigl(\frac{1}{\Log\Log n}\Bigr),
+\]
+as claimed.
+\end{proof}
+
+\begin{remark}
+Numerical evidence from the Online Encyclopedia of Integer Sequences (see Figure~\ref{fig:SAplot}) confirms that past a low limit $L(n)$ approaches $\Euler$ monotonically from below along the superabundant sequence, consistent with Theorem~\ref{thm:main}.
+\end{remark}
+
+\section{Primorial block decomposition and recursion}\label{sec:primorial}
+
+\subsection{Primorial blocks}
+For each prime $p_k$, define the $k$-th \emph{primorial}
+\[
+p_k^\# := \prod_{i=1}^k p_i.
+\]
+We partition the integers into \emph{primorial blocks}
+\[
+[p_k^\#,\;p_{k+1}^\#),
+\]
+each bounded below by $p_k^\#$ and above by $p_{k+1}^\#$.
+
+Since $p_k^\#$ is squarefree, we have
+\[
+S(p_k^\#)=\sum_{p\le p_k}-\log\!\left(1-\frac{1}{p}\right),
+\]
+and hence
+\[
+L(p_k^\#)=\Euler+R(p_k)+o(1).
+\]
+Although $p_k^\#$ is not itself superabundant for large $k$, it serves as a natural ``envelope'' point.
+
+\subsection{Envelope supremum}
+Define
+\[
+\Phi_k := \sup\{\,L(n):\; n \text{ superabundant},\; n<p_k^\#\,\}.
+\]
+By definition, $\Phi_k$ is nondecreasing in $k$ and measures the maximal $L(n)$ attained by SA numbers before the $k$-th primorial.
+
+\subsection{Envelope recursion}
+We now show that $\Phi_k$ is controlled either by the primorial value $L(p_k^\#)$ or by $\Phi_{k-1}$ (up to a negligible adjustment).
+
+\begin{theorem}[Envelope recursion]\label{thm:envelope}
+For each $k$ sufficiently large,
+\[
+\Phi_k \le \max\bigl(\Euler+R(p_k),\;\Phi_{k-1}\bigr).
+\]
+More precisely, if $n$ is SA with largest prime factor $P(n)\le p_k$, then
+\[
+L(n)\le \max\bigl(\Euler+R(p_k),\;\Phi(c\log p_k)\bigr)
+\]
+for some absolute constant $c>0$, where $\Phi(x):=\sup\{L(m): m \in \SA,\;P(m)\le x\}$.
+\end{theorem}
+
+\begin{proof}
+Fix $k$ and consider any superabundant $n$ with $n<p_k^\#$.
+
+\smallskip
+\noindent\emph{Case 1: $p_k\mid n$.}  
+Then $P(n)=p_k$. By Theorem~\ref{thm:main} and the bound $L(n)\le \Euler+R(p_k)$ (since $T(n)\le 0$ and the logarithmic bracket is nonpositive), we obtain
+\[
+L(n)\le \Euler+R(p_k).
+\]
+
+\smallskip
+\noindent\emph{Case 2: $p_k\nmid n$.}  
+Then $n<p_k^\#$ and the prime $p_k$ has been ``traded'' for higher exponents of smaller primes. 
+In the worst case (to maximize $L(n)$), this trade is performed with almost no loss, which can occur only if $n$ is itself close to a superabundant integer of size about $p_k$ (say $m\approx p_k$). 
+Thus $n$ belongs to the envelope determined by SA numbers with largest prime factor $\le c\log p_k$ for some constant $c>0$. 
+Formally, this yields
+\[
+L(n)\le \Phi(c\log p_k).
+\]
+
+\smallskip
+\noindent Taking the supremum over $n<p_k^\#$ in both cases establishes the recursive bound for $\Phi_k$. 
+\end{proof}
+
+\subsection{Iteration of the recursion}
+Iterating Theorem~\ref{thm:envelope}, we deduce that $\Phi_k$ is bounded by a sequence of Mertens remainders $R(p_j)$ and nested envelopes $\Phi(c\log p_j)$ for progressively smaller $j$. 
+Since $R(p_j)\to 0$ as $j\to\infty$ and the iteration reduces $p_j$ by repeated logarithms, after $O(\log^* k)$ steps the envelope is controlled by finitely many small values. 
+
+Thus we conclude:
+\[
+\limsup_{n\in \SA} L(n) = \Euler.
+\]
+
+
+\section{Monotonicity along the superabundant sequence}\label{sec:monotonicity}
+
+It is natural to ask whether $L(n)$ is monotone along the superabundant sequence. 
+Numerical data suggest that $L(n)$ increases when new prime factors are introduced, and may exhibit very slight dips when only exponents are raised.
+
+\begin{lemma}[New-prime increments]\label{lem:new-prime}
+Let $n\in \SA$ and suppose $n'=n\cdot p$ is the next SA obtained by adjoining a new prime $p>P(n)$. 
+Then
+\[
+L(n')-L(n) \;=\; \log\!\left(1+\frac{1}{p}\right) - \bigl(\log\log\log n' - \log\log\log n\bigr).
+\]
+In particular, for large $n$ this increment is positive, so $L$ increases strictly at new-prime steps.
+\end{lemma}
+
+\begin{proof}
+By multiplicativity,
+\[
+S(n')-S(n)=\log\!\left(1+\frac{1}{p}\right).
+\]
+Subtracting the triple-log drift gives the displayed identity. 
+As $n$ grows, the triple-log drift is of order $(\log(n'/n))/(n\log n\log\log n)$, which is negligible compared to $1/p\asymp 1/\log n$. 
+Hence the increment is eventually positive.
+\end{proof}
+
+\begin{remark}
+Between two successive new-prime SA, $n$ evolves by raising exponents. 
+Each such step contributes $\log(1+1/p+\cdots+1/p^a)$ with $a\ge 1$, which is at most $1/p^{a+1}$. 
+These increments are positive but much smaller, and may be outweighed by the triple-log drift, so $L$ can dip slightly. 
+However, Theorem~\ref{thm:main} shows such dips are uniformly bounded by $O(1/\log\log n)$, and Lemma~\ref{lem:new-prime} guarantees strict increase at infinitely many steps.
+\end{remark}
+
+\begin{corollary}
+Along the superabundant sequence, $L(n)$ is eventually nondecreasing, with strict increases at each new prime factor.
+\end{corollary}
+
+\section{Discussion and outlook}\label{sec:discussion}
+
+We have shown that Robin's inequality on the superabundant sequence is asymptotically saturated, with
+\[
+L(n) = \Euler + O\!\Bigl(\tfrac{1}{\log\log n}\Bigr).
+\]
+Our approach highlights two key mechanisms:
+\begin{itemize}
+\item The decomposition of $S(n)$ into a Mertens main term plus a geometric tail $T(n)$, which we proved to vanish like $-(\log\log P(n))/P(n)$.
+\item The primorial block envelope recursion, which constrains $\sup L(n)$ in each interval $[p_k^\#,\;p_{k+1}^\#)$ and forces $\limsup_{n\in\SA}L(n)=\Euler$.
+\end{itemize}
+
+Numerical data confirm the theoretical estimates. In particular, $L(n)$ approaches $\Euler$ monotonically from below along the superabundant sequence, with visible dips confined to $O(1/\log\log n)$. 
+
+\begin{figure}[h!]
+\centering
+% Replace 'robin.png' with the filename of the uploaded figure
+\includegraphics[width=0.8\textwidth]{robin.png}
+\caption{Plot of $L(n)$ for superabundant numbers $n$, based on OEIS data. 
+The curve approaches $\Euler$ from below, in full agreement with Theorem~\ref{thm:main}.}
+\label{fig:SAplot}
+\end{figure}
+
+
+\section*{Acknowledgements}
+The author thanks the Online Encyclopedia of Integer Sequences for having carefully curated the SuperAbundant sequence (catalogue A004394) beyond the cool $2719\#\,71\#\,15!\,34 \approx 10^{1225}$
+
+\begin{thebibliography}{99}
+
+\bibitem{AlaogluErdos1944}
+L.~Alaoglu and P.~Erdős,
+\newblock On highly composite and similar numbers,
+\newblock {\em Trans. Amer. Math. Soc.} 56 (1944), 448--469.
+
+\bibitem{Dusart2018}
+P.~Dusart,
+\newblock Explicit estimates for prime numbers and related quantities,
+\newblock {\em Preprint}, arXiv:1002.0442v6, 2018.
+
+\bibitem{Gronwall1913}
+T.~H. Grönwall,
+\newblock Some asymptotic expressions in the theory of numbers,
+\newblock {\em Trans. Amer. Math. Soc.} 14 (1913), 113--122.
+
+\bibitem{Nicolas1983}
+J.~L. Nicolas,
+\newblock Petites valeurs de la fonction d’Euler,
+\newblock {\em J. Number Theory} 17 (1983), 375--388.
+
+\bibitem{Robin1984}
+G.~Robin,
+\newblock Grandes valeurs de la fonction somme des diviseurs et hypothèse de Riemann,
+\newblock {\em J. Math. Pures Appl.} 63 (1984), 187--213.
+
+\bibitem{RosserSchoenfeld1962}
+J.~B. Rosser and L.~Schoenfeld,
+\newblock Approximate formulas for some functions of prime numbers,
+\newblock {\em Illinois J. Math.} 6 (1962), 64--94.
+
+\end{thebibliography}
+
+\end{document}
+

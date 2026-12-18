@@ -6,6 +6,14 @@ This is the persistent manuscript for the Polytopes project. Work directly in th
 
 Obtain discrepancy blowout charts. Every version after v0.1 must include a chart for **every problem and conjecture mentioned**, including those carried forward and those introduced in passing. Follow the [chart requirements](CONTRIBUTING.md). Link each problem to its chart, state the assumptions and mark any unknown bound explicitly. Check coverage across the whole edition before release.
 
+## Next edition handoff
+
+For the next edition, start with the [five-manuscript review and integration plan](NextVersion/README.md) and the latest entry in [STATE.md](STATE.md). Review the entire book and all five sources together, correct errors, check affected proofs and reorganise the material by subject and dependency. Plan for at least a full night of sustained study and integration, with further sessions as needed. Leave a precise checkpoint and the next unresolved task for whoever resumes.
+
+Write one self-contained book in a consistent voice. State the best justified result directly, with its hypotheses, proof, limits and scholarly citations. Keep draft comparisons, filenames, descriptions of corrections and revision history out of the reader, including captions, footnotes and appendices. Git records the changes. Keep source mappings and verification notes in the repository's working records.
+
+Use **primorial matrix** for residue cells and **primorial tensor** for cells containing full base-$p$ representations. Integrate the [Euclidian layer](NextVersion/Euclidian_layer.md) with the other named perspectives. Follow the [terminology guide](CONTRIBUTING.md) in figures as well as prose.
+
 ## On resuming
 
 When the user says “next”, continue the manuscript with the next approved chapter from STATE.md. Record the work in the same way as an explicit chapter request.
@@ -25,6 +33,6 @@ When the user says “next”, continue the manuscript with the next approved ch
 
 ## File ownership
 
-Author chapter content, claim records, audit notes, foundations, new figures, code, tests, sessions and state directly. Sources are frozen. The extracted Archive, Figures/Source, Lean/Source, Certificates/Source, Sources/assets.tsv, the orientation plate, ROADMAP.md, THEOREM_LEDGER.md and the derived files in Ledger are generated views. Their inputs are the six sources, Tools, Ledger/routes.tsv, Ledger/reading-links.tsv, Ledger/rate-inputs.tsv and Ledger/claims.json. Keep corrections to imported material in the audit and chapter files. Refresh writes derived files only.
+Author chapter content, claim records, audit notes, foundations, new figures, code, tests, sessions and state directly. Sources are frozen. The extracted Archive, Figures/Source, Lean/Source, Certificates/Source, Sources/assets.tsv, the orientation plate, ROADMAP.md, THEOREM_LEDGER.md and the derived files in Ledger are generated views. Their inputs are the six sources, Tools, Ledger/routes.tsv, Ledger/reading-links.tsv, Ledger/rate-inputs.tsv and Ledger/claims.json. Apply corrections directly in the chapters and document their rationale in the audit. Refresh writes derived files only.
 
 Any future assembly follows [the assembly specification](Foundations/ASSEMBLY.md). Do not use archive assertions, historical proof labels or a compiled example as a substitute for checking the exact manuscript theorem.

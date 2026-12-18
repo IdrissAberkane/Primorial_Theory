@@ -9,6 +9,12 @@ The author authorized the full build in [session 067](../Sessions/067.md). Gener
 5. Produce one file named **Primorial_Theory.html**. Embed all styles, artwork, necessary scripts and fonts or rely on system fonts. Use no runtime imports, CDNs, external fetches, external data files or linked local dependencies. Keep mathematics and proofs readable without JavaScript.
 6. Verify all IDs, links and equation references. Test with networking disabled, inspect desktop and small-screen layouts and print output, and reconcile every entry and asset against the delivery inventory. Keep the editable sources and version history intact.
 
+## Editorial review of the complete book
+
+For all future editions, assemble a self-contained mathematical work with a consistent voice, notation and order of exposition. Apply the [integration plan](../NextVersion/README.md). Preserve earlier versions in Git and keep the source comparison and correction records in the repository. Publish the reconciled statements and proofs directly, with scholarly citations and explicit mathematical qualifications.
+
+Before release, read the assembled text, including front matter, tables, figure captions, footnotes, indexes and appendices. Remove explanations of version changes, comparisons with earlier LaTeX or PDF drafts, editorial annotations and links to working copies. Check that the argument is understandable without access to any draft.
+
 ## Discrepancy blowout charts in every version after v0.1
 
 Include a discrepancy blowout chart for every problem and conjecture mentioned in the edition. Apply the [contributor checklist](../CONTRIBUTING.md) to the complete text. Verify that every problem links to its chart in the offline book, every chart identifies its supporting argument or open step, and every row is readable on screen and in print. Record any missing chart as a release blocker.

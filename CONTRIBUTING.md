@@ -4,6 +4,18 @@
 
 A chart should tell the reader what it would cost to force the discrepancy that the problem requires. For an empty window, for example, what budget would it take to remove all eligible points, and how large a discrepancy would that imply?
 
+## Write one coherent book
+
+Follow the [next edition plan](NextVersion/README.md) to review, correct, merge and reorganise the five manuscripts with the existing book. Present each definition and result where the reader needs it. Use consistent notation and retain mathematical attributions, proof qualifications and counterexamples.
+
+**Keep revision history in Git.** Write the correct statement and argument directly. Omit comparisons with earlier drafts, LaTeX files or PDFs and accounts of what changed. This applies throughout the published book, including notes, captions, appendices and chart annotations. Keep the evidence for editorial decisions in the repository's audit and session records.
+
+## Primorial matrix, primorial tensor and Euclidian layer
+
+Use **primorial matrix** when the cell for an integer $n$ and a prime $p$ contains the residue $n\bmod p$. Use **primorial tensor** when the cell contains the entire base-$p$ representation of $n$. Specify the precision when showing only a finite number of digits. Apply these names consistently in text, artwork, captions, alt text and indexes.
+
+Include the [Euclidian layer](NextVersion/Euclidian_layer.md) alongside the Galois, Peano, Kolmogorov, Noether, Ramsey and other perspectives. Start with quotient and remainder. Explain how division gives the angle, successive digits, carries and the incomplete turn in a window count.
+
 ## Give each problem its own chart
 
 Name the problem and link to its statement. Specify the obstruction being tested, the allowed choices and the quantifiers. In particular, distinguish emptying one prescribed window from emptying every window of a given length. Give each distinct problem a separately identifiable chart, even when several share a proof. Repeated mentions can link to the same chart.
