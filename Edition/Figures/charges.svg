@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="587" viewBox="0 0 940 587" role="img" aria-labelledby="charges-title charges-desc">
+<title id="charges-title">Twelve words survive both restrictions</title><desc id="charges-desc">Two first letters, three choices for the second letter and five choices for the third. Of three allowed initial pairs, two in the first row permit seven completions. One in the next row permits five.</desc>
+<style>text{font-family:system-ui,sans-serif;fill:#17394b;font-size:19px;font-variant-numeric:tabular-nums}.head{font-size:27px;font-weight:720}.note{font-size:17px;fill:#3b5969}.caps{font-size:15px;font-weight:750;letter-spacing:1px;fill:#496474}.big{font-size:24px;font-weight:700}.green{fill:#06695e;font-weight:700}.white{fill:white;font-weight:700}.red{fill:#a83e1f;font-weight:700}.mid{font-weight:680}.small{font-size:16px}</style>
+<rect width="940" height="587" rx="16" fill="#f3f6f1"/>
+<text x="34" y="46" class="head" text-anchor="start">One shared clock limits the number of words</text>
+<text x="35" y="81" class="note" text-anchor="start">Keep three initial pairs. For each first letter, accept at most seven completions.</text>
+<text x="36" y="135" class="caps" text-anchor="start">FIRST</text>
+<text x="253" y="135" class="caps" text-anchor="middle">SECOND  0</text>
+<text x="441" y="135" class="caps" text-anchor="middle">SECOND  1</text>
+<text x="629" y="135" class="caps" text-anchor="middle">SECOND  2</text>
+<text x="809" y="135" class="caps" text-anchor="middle">BOTH TESTS</text>
+<rect x="23" y="150" width="894" height="105" rx="10" fill="#fff"/>
+<text x="63" y="210" class="big" text-anchor="middle">0</text>
+<rect x="170" y="165" width="166" height="75" rx="7" fill="#ddede7"/>
+<rect x="180" y="181" width="26" height="43" rx="5" fill="#056b5f"/>
+<text x="193" y="209" class="white" text-anchor="middle">0</text>
+<rect x="210" y="181" width="26" height="43" rx="5" fill="#056b5f"/>
+<text x="223" y="209" class="white" text-anchor="middle">1</text>
+<rect x="240" y="181" width="26" height="43" rx="5" fill="#056b5f"/>
+<text x="253" y="209" class="white" text-anchor="middle">2</text>
+<rect x="270" y="181" width="26" height="43" rx="5" fill="#056b5f"/>
+<text x="283" y="209" class="white" text-anchor="middle">3</text>
+<rect x="300" y="181" width="26" height="43" rx="5" fill="#056b5f"/>
+<text x="313" y="209" class="white" text-anchor="middle">4</text>
+<rect x="358" y="165" width="166" height="75" rx="7" fill="#ddede7"/>
+<rect x="368" y="181" width="26" height="43" rx="5" fill="#056b5f"/>
+<text x="381" y="209" class="white" text-anchor="middle">0</text>
+<rect x="398" y="181" width="26" height="43" rx="5" fill="#056b5f"/>
+<text x="411" y="209" class="white" text-anchor="middle">1</text>
+<rect x="428" y="181" width="26" height="43" rx="5" fill="#f8dbc9"/>
+<text x="441" y="209" class="red" text-anchor="middle">2</text>
+<rect x="458" y="181" width="26" height="43" rx="5" fill="#f8dbc9"/>
+<text x="471" y="209" class="red" text-anchor="middle">3</text>
+<rect x="488" y="181" width="26" height="43" rx="5" fill="#f8dbc9"/>
+<text x="501" y="209" class="red" text-anchor="middle">4</text>
+<rect x="546" y="165" width="166" height="75" rx="7" fill="#eef2f4"/>
+<rect x="556" y="181" width="26" height="43" rx="5" fill="#dce4e8"/>
+<text x="569" y="209" class="note" text-anchor="middle">0</text>
+<rect x="586" y="181" width="26" height="43" rx="5" fill="#dce4e8"/>
+<text x="599" y="209" class="note" text-anchor="middle">1</text>
+<rect x="616" y="181" width="26" height="43" rx="5" fill="#dce4e8"/>
+<text x="629" y="209" class="note" text-anchor="middle">2</text>
+<rect x="646" y="181" width="26" height="43" rx="5" fill="#dce4e8"/>
+<text x="659" y="209" class="note" text-anchor="middle">3</text>
+<rect x="676" y="181" width="26" height="43" rx="5" fill="#dce4e8"/>
+<text x="689" y="209" class="note" text-anchor="middle">4</text>
+<text x="809" y="199" class="big green" text-anchor="middle">5 + 2 = 7</text>
+<text x="809" y="228" class="small" text-anchor="middle">At the cap</text>
+<rect x="23" y="266" width="894" height="105" rx="10" fill="#fff"/>
+<text x="63" y="326" class="big" text-anchor="middle">1</text>
+<rect x="170" y="281" width="166" height="75" rx="7" fill="#ddede7"/>
+<rect x="180" y="297" width="26" height="43" rx="5" fill="#056b5f"/>
+<text x="193" y="325" class="white" text-anchor="middle">0</text>
+<rect x="210" y="297" width="26" height="43" rx="5" fill="#056b5f"/>
+<text x="223" y="325" class="white" text-anchor="middle">1</text>
+<rect x="240" y="297" width="26" height="43" rx="5" fill="#056b5f"/>
+<text x="253" y="325" class="white" text-anchor="middle">2</text>
+<rect x="270" y="297" width="26" height="43" rx="5" fill="#056b5f"/>
+<text x="283" y="325" class="white" text-anchor="middle">3</text>
+<rect x="300" y="297" width="26" height="43" rx="5" fill="#056b5f"/>
+<text x="313" y="325" class="white" text-anchor="middle">4</text>
+<rect x="358" y="281" width="166" height="75" rx="7" fill="#eef2f4"/>
+<rect x="368" y="297" width="26" height="43" rx="5" fill="#dce4e8"/>
+<text x="381" y="325" class="note" text-anchor="middle">0</text>
+<rect x="398" y="297" width="26" height="43" rx="5" fill="#dce4e8"/>
+<text x="411" y="325" class="note" text-anchor="middle">1</text>
+<rect x="428" y="297" width="26" height="43" rx="5" fill="#dce4e8"/>
+<text x="441" y="325" class="note" text-anchor="middle">2</text>
+<rect x="458" y="297" width="26" height="43" rx="5" fill="#dce4e8"/>
+<text x="471" y="325" class="note" text-anchor="middle">3</text>
+<rect x="488" y="297" width="26" height="43" rx="5" fill="#dce4e8"/>
+<text x="501" y="325" class="note" text-anchor="middle">4</text>
+<rect x="546" y="281" width="166" height="75" rx="7" fill="#eef2f4"/>
+<rect x="556" y="297" width="26" height="43" rx="5" fill="#dce4e8"/>
+<text x="569" y="325" class="note" text-anchor="middle">0</text>
+<rect x="586" y="297" width="26" height="43" rx="5" fill="#dce4e8"/>
+<text x="599" y="325" class="note" text-anchor="middle">1</text>
+<rect x="616" y="297" width="26" height="43" rx="5" fill="#dce4e8"/>
+<text x="629" y="325" class="note" text-anchor="middle">2</text>
+<rect x="646" y="297" width="26" height="43" rx="5" fill="#dce4e8"/>
+<text x="659" y="325" class="note" text-anchor="middle">3</text>
+<rect x="676" y="297" width="26" height="43" rx="5" fill="#dce4e8"/>
+<text x="689" y="325" class="note" text-anchor="middle">4</text>
+<text x="809" y="315" class="big green" text-anchor="middle">5 + 0 = 5</text>
+<text x="809" y="344" class="small" text-anchor="middle">Two places unused</text>
+<rect x="34" y="399" width="20" height="20" rx="4" fill="#056b5f"/>
+<text x="64" y="415" class="small" text-anchor="start">Accepted third letter</text>
+<rect x="305" y="399" width="20" height="20" rx="4" fill="#f8dbc9"/>
+<text x="335" y="415" class="small" text-anchor="start">Above the cap</text>
+<rect x="510" y="399" width="20" height="20" rx="4" fill="#dce4e8"/>
+<text x="540" y="415" class="small" text-anchor="start">Initial pair rejected</text>
+<rect x="24" y="449" width="892" height="111" rx="10" fill="#e1ece8"/>
+<text x="47" y="490" class="big green" text-anchor="start">12 of 30</text>
+<text x="215" y="490" class="mid" text-anchor="start">Splitting the three pairs across both rows is optimal.</text>
+<text x="47" y="532" class="note" text-anchor="start">A fourth initial pair would be needed to reach seven in both rows.</text>
+</svg>

@@ -1,0 +1,38 @@
+<section id="records-lab" hidden aria-labelledby="records-title">
+ <h4 id="records-title">Follow one residual across the primes</h4>
+ <p>Each record is a primorial times a residual. Walk in integer order or follow a single row of the chart. The marks below compare the scores of nearby records.</p>
+ <div class="rec-steps">
+  <button type="button" id="rec-prev" aria-label="Previous record">−1</button>
+  <label>Rank <input id="rec-rank" type="number" min="1" max="79161" value="95"></label>
+  <button type="button" id="rec-next" aria-label="Next record">+1</button>
+  <span>of 79,161</span>
+ </div>
+ <input id="rec-slider" aria-label="Record rank" type="range" min="1" max="79161" value="95">
+ <div class="rec-buttons">
+  <button type="button" data-rec="20">First after 5040</button>
+  <button type="button" data-rec="95">Hole at 37</button>
+  <button type="button" data-rec="8430">Plot peak</button>
+  <button type="button" data-rec="9719">Two fewer</button>
+  <button type="button" data-rec="18975">Two more</button>
+  <button type="button" data-rec="79139">Census peak</button>
+ </div>
+ <div aria-live="polite">
+  <div class="rec-stats">
+   <div>Largest prime<strong id="rec-prime"></strong></div>
+   <div>Width<strong id="rec-width"></strong></div>
+   <div>Score F<strong id="rec-score"></strong></div>
+   <div>Margin γ − F<strong id="rec-gap"></strong></div>
+  </div>
+  <p id="rec-compare"></p>
+ </div>
+ <div id="rec-plot" role="group" aria-label="Select a neighboring rank by score"></div>
+ <div id="rec-axis"></div>
+ <div class="rec-tail">Residual <b id="rec-t"></b></div>
+ <p id="rec-run"></p>
+ <div class="rec-buttons">
+  <button type="button" id="rec-left">Same residual · previous width</button>
+  <button type="button" id="rec-right">Same residual · next width</button>
+ </div>
+ <p class="rec-note">Widths, ranks and residuals come from the integer recursion through 10<sup>10000</sup>. The local vertical scale runs from the lowest to highest displayed score. Scores and margins are rounded for display. See the <a href="#chart-block-sign">certified sign bound</a>.</p>
+ <script type="application/json" id="records-data">__RECORDS__</script>
+</section>

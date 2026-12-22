@@ -1,0 +1,21 @@
+<section hidden id="robin-exchange-lab" aria-labelledby="rx-title" data-find="Compare the odd-prime waiting test with a thinned divisor test and the signed price of a fourth exchangeable position">
+<div class="ax-kicker">FINOGA · Robin’s inequality</div>
+<h3 id="rx-title">Can you still see the exchange?</h3>
+<p>Keep the trials with at least one yes. First compare the two orders. Then reveal one divisibility flag and compare again.</p>
+<div id="rx-input">
+<label>Integer<select id="rx-n"><option>10080</option><option>15120</option><option>20160</option><option>25200</option><option>720720</option><option>8192</option></select></label>
+<label>Report divisor passes<select id="rx-h"><option value="tie">Balance the pair</option><option value="robin">Use the Robin rate</option><option value="raw">Report every pass</option></select></label>
+<label>Keep a flag for<select id="rx-s"><option value="3">Three</option><option value="5">Five</option><option value="all">Any odd prime</option><option value="none">No prime</option><option value="new">The next absent prime</option></select></label>
+</div>
+<div aria-live="polite" aria-atomic="true">
+<p class="pv-note" id="rx-gate"></p>
+<div class="pv-summary"><span>10 · first alone<b id="rx-x"></b></span><span>01 · second alone<b id="rx-y"></b></span><span>11 · both<b id="rx-b"></b></span></div>
+<div class="rx-bar"><span>Order alone</span><meter id="rx-base" min="0" max="1" aria-label="Distance with prime indicators hidden"></meter><b id="rx-d"></b></div>
+<div class="rx-bar"><span>With flag</span><meter id="rx-flag" min="0" max="1" aria-label="Distance with chosen flag"></meter><b id="rx-f"></b></div>
+<p class="pv-note" id="rx-part"></p>
+<h4>Hide the flag and shuffle the two answers</h4>
+<div class="pv-summary"><span>Three positions<b id="rx-three"></b></span><span>Four positions<b id="rx-four"></b></span><span>Infinite mixture<b id="rx-infinite"></b></span></div>
+<p id="rx-price"></p>
+</div>
+<p class="pv-note">The prices are minimum negative masses. The flag never enters the shuffle. All displays are rounded. The binary example 8192 cannot reach a tie by thinning.</p>
+</section>

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="524" viewBox="0 0 940 524" role="img" aria-labelledby="tit des">
+<title id="tit">Can the three factors of 385 be the first three of a longer list?</title>
+<desc id="des">Dropping one of the two fives keeps all three primes. Six of twenty-seven independent words also contain all three. Dark green cells pass.</desc>
+<rect width="940" height="524" rx="18" fill="#f3f6f1"/>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="32" y="46" text-anchor="start" font-size="32" font-weight="700" fill="#12394a">Three different factors of 385</text>
+<text x="32" y="80" text-anchor="start" font-size="22" font-weight="550" fill="#405f6c">How often can a longer exchangeable list start with 5, 7 and 11 in any order?</text>
+<rect x="24" y="104" width="436" height="392" rx="7" fill="#fff"/>
+<rect x="470" y="104" width="446" height="392" rx="7" fill="#fff"/>
+<text x="48" y="146" text-anchor="start" font-size="25" font-weight="700" fill="#12394a">Four shuffled slips</text>
+<text x="48" y="177" text-anchor="start" font-size="19" font-weight="550" fill="#405f6c">Omit one position. Read the other three.</text>
+<rect x="48" y="207" width="54" height="43" rx="7" fill="#e3eceb"/>
+<text x="75" y="237" text-anchor="middle" font-size="24" font-weight="650" fill="#405f6c">5</text>
+<path d="M56 243l38 -29" stroke="#a34320" stroke-width="3"/>
+<rect x="111" y="207" width="54" height="43" rx="7" fill="#07685b"/>
+<text x="138" y="237" text-anchor="middle" font-size="24" font-weight="650" fill="#fff">5</text>
+<rect x="174" y="207" width="54" height="43" rx="7" fill="#07685b"/>
+<text x="201" y="237" text-anchor="middle" font-size="24" font-weight="650" fill="#fff">7</text>
+<rect x="237" y="207" width="54" height="43" rx="7" fill="#07685b"/>
+<text x="264" y="237" text-anchor="middle" font-size="24" font-weight="650" fill="#fff">11</text>
+<text x="310" y="236" text-anchor="start" font-size="21" font-weight="650" fill="#07685b">All three</text>
+<rect x="48" y="261" width="54" height="43" rx="7" fill="#07685b"/>
+<text x="75" y="291" text-anchor="middle" font-size="24" font-weight="650" fill="#fff">5</text>
+<rect x="111" y="261" width="54" height="43" rx="7" fill="#e3eceb"/>
+<text x="138" y="291" text-anchor="middle" font-size="24" font-weight="650" fill="#405f6c">5</text>
+<path d="M119 297l38 -29" stroke="#a34320" stroke-width="3"/>
+<rect x="174" y="261" width="54" height="43" rx="7" fill="#07685b"/>
+<text x="201" y="291" text-anchor="middle" font-size="24" font-weight="650" fill="#fff">7</text>
+<rect x="237" y="261" width="54" height="43" rx="7" fill="#07685b"/>
+<text x="264" y="291" text-anchor="middle" font-size="24" font-weight="650" fill="#fff">11</text>
+<text x="310" y="290" text-anchor="start" font-size="21" font-weight="650" fill="#07685b">All three</text>
+<rect x="48" y="315" width="54" height="43" rx="7" fill="#e3eceb"/>
+<text x="75" y="345" text-anchor="middle" font-size="24" font-weight="650" fill="#405f6c">5</text>
+<rect x="111" y="315" width="54" height="43" rx="7" fill="#e3eceb"/>
+<text x="138" y="345" text-anchor="middle" font-size="24" font-weight="650" fill="#405f6c">5</text>
+<rect x="174" y="315" width="54" height="43" rx="7" fill="#e3eceb"/>
+<text x="201" y="345" text-anchor="middle" font-size="24" font-weight="650" fill="#405f6c">7</text>
+<path d="M182 351l38 -29" stroke="#a34320" stroke-width="3"/>
+<rect x="237" y="315" width="54" height="43" rx="7" fill="#e3eceb"/>
+<text x="264" y="345" text-anchor="middle" font-size="24" font-weight="650" fill="#405f6c">11</text>
+<text x="310" y="344" text-anchor="start" font-size="21" font-weight="650" fill="#a34320">Repeat</text>
+<rect x="48" y="369" width="54" height="43" rx="7" fill="#e3eceb"/>
+<text x="75" y="399" text-anchor="middle" font-size="24" font-weight="650" fill="#405f6c">5</text>
+<rect x="111" y="369" width="54" height="43" rx="7" fill="#e3eceb"/>
+<text x="138" y="399" text-anchor="middle" font-size="24" font-weight="650" fill="#405f6c">5</text>
+<rect x="174" y="369" width="54" height="43" rx="7" fill="#e3eceb"/>
+<text x="201" y="399" text-anchor="middle" font-size="24" font-weight="650" fill="#405f6c">7</text>
+<rect x="237" y="369" width="54" height="43" rx="7" fill="#e3eceb"/>
+<text x="264" y="399" text-anchor="middle" font-size="24" font-weight="650" fill="#405f6c">11</text>
+<path d="M245 405l38 -29" stroke="#a34320" stroke-width="3"/>
+<text x="310" y="398" text-anchor="start" font-size="21" font-weight="650" fill="#a34320">Repeat</text>
+<text x="48" y="464" text-anchor="start" font-size="26" font-weight="700" fill="#07685b">2 of 4 omissions work</text>
+<text x="494" y="146" text-anchor="start" font-size="25" font-weight="700" fill="#12394a">Independent draws</text>
+<text x="494" y="177" text-anchor="start" font-size="19" font-weight="550" fill="#405f6c">Each prime has probability one third.</text>
+<text x="554" y="220" text-anchor="middle" font-size="19" font-weight="600" fill="#12394a">First 5</text>
+<rect x="494" y="236" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="512.5" y="262" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="535" y="236" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="553.5" y="262" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="576" y="236" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="594.5" y="262" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="494" y="277" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="512.5" y="303" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="535" y="277" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="553.5" y="303" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="576" y="277" width="37" height="37" rx="7" fill="#07685b"/>
+<text x="594.5" y="303" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">✓</text>
+<rect x="494" y="318" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="512.5" y="344" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="535" y="318" width="37" height="37" rx="7" fill="#07685b"/>
+<text x="553.5" y="344" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">✓</text>
+<rect x="576" y="318" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="594.5" y="344" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<text x="691" y="220" text-anchor="middle" font-size="19" font-weight="600" fill="#12394a">First 7</text>
+<rect x="631" y="236" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="649.5" y="262" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="672" y="236" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="690.5" y="262" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="713" y="236" width="37" height="37" rx="7" fill="#07685b"/>
+<text x="731.5" y="262" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">✓</text>
+<rect x="631" y="277" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="649.5" y="303" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="672" y="277" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="690.5" y="303" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="713" y="277" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="731.5" y="303" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="631" y="318" width="37" height="37" rx="7" fill="#07685b"/>
+<text x="649.5" y="344" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">✓</text>
+<rect x="672" y="318" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="690.5" y="344" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="713" y="318" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="731.5" y="344" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<text x="828" y="220" text-anchor="middle" font-size="19" font-weight="600" fill="#12394a">First 11</text>
+<rect x="768" y="236" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="786.5" y="262" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="809" y="236" width="37" height="37" rx="7" fill="#07685b"/>
+<text x="827.5" y="262" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">✓</text>
+<rect x="850" y="236" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="868.5" y="262" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="768" y="277" width="37" height="37" rx="7" fill="#07685b"/>
+<text x="786.5" y="303" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">✓</text>
+<rect x="809" y="277" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="827.5" y="303" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="850" y="277" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="868.5" y="303" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="768" y="318" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="786.5" y="344" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="809" y="318" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="827.5" y="344" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<rect x="850" y="318" width="37" height="37" rx="7" fill="#e3eceb"/>
+<text x="868.5" y="344" text-anchor="middle" font-size="23" font-weight="700" fill="#405f6c">·</text>
+<text x="494" y="386" text-anchor="start" font-size="19" font-weight="550" fill="#405f6c">Rows give the second prime, columns</text>
+<text x="494" y="410" text-anchor="start" font-size="19" font-weight="550" fill="#405f6c">the third. Both run in order 5, 7, 11.</text>
+<text x="494" y="464" text-anchor="start" font-size="26" font-weight="700" fill="#07685b">6 of 27 words work</text>
+</g>
+</svg>

@@ -1,6 +1,8 @@
 # Contributing to Primorial Theory
 
-**Obtaining discrepancy blowout charts is the core objective of Primorial Theory. Every future version must include a chart for every problem and conjecture mentioned.** This applies to every contributor and every part of the book, including examples, appendices, applications and open questions.
+**What does perfect Haar on a full CRT block force on a small arithmetic volume?** Suppose Maxwell’s demon has parked all the eligible spectra outside it. Follow the resulting deficit through the observations that can detect it. Use [the layer census and versioning guide](NextVersion/Versioning.md) to decide which constraints can be combined.
+
+**Every future version must include a discrepancy blowout chart for every problem and conjecture mentioned.** This applies to every contributor and every part of the book, including examples, appendices, applications and open questions.
 
 A chart should tell the reader what it would cost to force the discrepancy that the problem requires. For an empty window, for example, what budget would it take to remove all eligible points, and how large a discrepancy would that imply?
 
@@ -32,6 +34,8 @@ Use these six columns from the [safe-window example](NextVersion/Primorial_Mixin
 
 ## Before each release
 
+- [ ] Follow the [opening experiment](Edition/Chapters/Census.md) through the [chapter routes](Edition/Routes.md) to the strong Primorial Conjecture. Check the named observation and the extra deduction at each transfer. Keep the distinction between the physical origin and a uniform translate visible.
+- [ ] For each adapter verify the new eligibility test, reference and quantifier. In the prime-index examples check the reversal from missing pairs to compulsory divisors. In the Mersenne Forest keep one candidate through the entire filtration.
 - [ ] Inventory every problem and conjecture in the full text, including inherited material and new contributions. Cross-check the [open questions](Foundations/OPEN_QUESTIONS.md) and [claim ledger](Ledger/claims.json). Include problems mentioned only in prose.
 - [ ] Match each item to its chart and verify the links in the assembled edition. Check the assumptions, units, orders of growth and proof status for each row.
 - [ ] Resolve every gap in chart coverage before release. List outstanding mathematical estimates explicitly in their charts.

@@ -2,9 +2,15 @@
 
 This is the persistent manuscript for the Polytopes project. Work directly in this directory for every Primorial Theory research prompt. Keep the local originals outside the project untouched.
 
-## Core objective for every contribution
+## The unifying question for every version
 
-Obtain discrepancy blowout charts. Every version after v0.1 must include a chart for **every problem and conjecture mentioned**, including those carried forward and those introduced in passing. Follow the [chart requirements](CONTRIBUTING.md). Link each problem to its chart, state the assumptions and mark any unknown bound explicitly. Check coverage across the whole edition before release.
+**From perfect Haar on a complete CRT block, how much micro-Haar does arithmetic force on a specified small volume?** Start with [Maxwell’s demon](Edition/Chapters/Census.md). Assume it has parked all eligible spectra outside the volume. Trace where the missing mass must appear, which layers constrain that same placement and what stronger conclusion their shuttle lemmas justify. Fix the physical origin whenever the problem does.
+
+Use the [versioning guide and layer census](NextVersion/Versioning.md) for all future contributions. Keep the [chapter routes](Edition/Routes.md) current. Lead with twins in the Legendre window. For each adapter define the new volume, eligibility, weights and direction of failure. Keep the universal negentropic formulation an open question. Carry hypotheses through every transfer and account for overlap before combining costs.
+
+Use [FINOGA](Edition/Chapters/Finoga.md) at the opening and across applications. Give the exchangeable law, conserved mass, arithmetic action and measurable defect when a prime is added. Distinguish full-block Haar, the accessible orbit of a progression and a restricted observation on a physical volume. Keep [The Giants](Edition/Chapters/Giants.md) with the opening. In every symmetry argument identify the action, its conserved quantity, what breaks under restriction and what remains invariant. For de Finetti specify which observations are exchangeable under which joint law, and justify passage to infinity separately. Preserve the author’s philosophical comparison with Galois and distinguish it from historical claims of influence.
+
+Discrepancy blowout charts record the quantitative answer. Every version after v0.1 must include a chart for **every problem and conjecture mentioned**, including those carried forward and those introduced in passing. Follow the [chart requirements](CONTRIBUTING.md). Link each problem to its chart, state the assumptions and mark any unknown bound explicitly. Check coverage across the whole edition before release.
 
 ## Next edition handoff
 

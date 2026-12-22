@@ -1,0 +1,24 @@
+<section hidden id="index-lab" aria-labelledby="ix-title" data-find="Fibonacci requests at 173 and how much is lost when the observer erases two earlier digits">
+<div class="ax-kicker">FINOGA · The shared prime</div>
+<h3 id="ix-title">What can you exchange on the 173 clock?</h3>
+<p>Choose two phases to exchange. Compare the observer keeping both earlier tests with one who sees only the phase at 173. Try equal private rates to make the second observer miss the entire change.</p>
+<div id="ix-input">
+<label>Experiment<select id="ix-mode"><option value="basic">Fibonacci · short lists</option><option value="off">Exclude two digits</option><option value="same">Copy a request · model</option><option value="equal">Equal private rates · model</option></select></label>
+<label>First phase<select id="ix-s"><option>66</option><option>127</option><option>0</option><option>1</option></select></label>
+<label>Second phase<select id="ix-t"><option>127</option><option>66</option><option>0</option><option>1</option></select></label>
+</div>
+<div aria-live="polite" aria-atomic="true">
+<p id="ix-story"></p>
+<div class="pv-summary">
+<span>Successes<b id="ix-total"></b></span>
+<span>First only<b id="ix-left"></b></span>
+<span>Second only<b id="ix-right"></b></span>
+<span>Hit but fail<b id="ix-extra"></b></span>
+</div>
+<div class="ix-bars">
+<div>Keep earlier tests <strong id="ix-fine"></strong><div><span id="ix-full-bar"></span></div></div>
+<div>Erase earlier tests <strong id="ix-coarse"></strong><div><span id="ix-one-bar"></span></div></div>
+</div>
+<p class="pv-note" id="ix-note"></p>
+</div>
+</section>

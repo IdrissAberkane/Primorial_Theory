@@ -1,0 +1,15 @@
+<section hidden id="scans-lab" aria-labelledby="sc-name" data-find="Compare the possible continuation with the actual next window">
+<div class="ax-kicker">FINOGA · Same wheel, one extra observation</div>
+<h3 id="sc-name">How long does the exchange last?</h3>
+<p>Choose the spacing between successive windows of eighteen centres. Try 12 and 74. The first pair has exactly the same probabilities at both spacings.</p>
+<div class="pv-controls"><label>Spacing <output for="sc-step" id="sc-h"></output>
+<input id="sc-step" type="range" min="0" max="105" value="6"></label></div>
+<div class="pv-buttons"><button type="button" data-sc="6">6 · Third scan fails</button><button type="button" data-sc="11">11 · Finite extension</button><button type="button" data-sc="12">12 · Three scans</button><button type="button" data-sc="74">74 · Eight scans</button></div>
+<div aria-live="polite">
+<div class="pv-summary"><span>Possible length<b id="sc-possible"></b></span><span>Actual length<b id="sc-actual"></b></span><span>Third-scan defect<b id="sc-tv"></b></span></div>
+<p id="sc-why"></p>
+</div>
+<div id="sc-counts" aria-label="Triple counts out of 210 addresses"></div>
+<p class="pv-note">A 1 means an empty window. Each count uses all 210 addresses. An arrow shows the count after swapping the first two bits. Compare any exchangeable continuation of the pair with the longest exchangeable block of actual scans.</p>
+<a href="#SCAN.LEM001">See the extension criterion ↑</a>
+</section>

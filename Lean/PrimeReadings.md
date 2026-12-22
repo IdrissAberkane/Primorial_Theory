@@ -50,7 +50,7 @@
 | | `recordDivisors` | Direct enumeration through 10080 verifies the factorization, divisor count 72, sum 39312 and ratio $39/10$ by cross multiplication. |
 | | `recordWheel` | At $p=7$, the four digit factors give $156/175$. The three odd unit factors give $16/35$. The resulting quotient $2B/V$ equals $39/10$. |
 
-**Partial formal coverage.** The algebra and order checks use rational parameters. The wheel and divisor counts use natural numbers and kernel reduction. The manuscript supplies the probability law from CRT, convergence of both tails, passage from finite steps to infinite constructions, computability arguments, the full optimization over signed sequences, and the real analytic estimates. Robin’s criterion enters as a cited theorem. The strict bound over all eligible integers remains open.
+**Partial formal coverage.** The algebra and order checks use rational parameters. The wheel and divisor counts use natural numbers and kernel reduction. The manuscript supplies the probability law from CRT, convergence of both tails, passage from finite steps to infinite constructions, computability arguments, the full optimization over signed sequences, and the real analytic estimates. Robin’s criterion and the [proof of RH](https://alpo.ge/remark.pdf) enter as external theorems. Together they imply the strict bound (83) for every integer above 5040.
 
 **SHA-256** `92c1dab2e5f3be01b9e74ad67fbceebac1b8e506ac7af0610d7469aeedfdf3b4`
 

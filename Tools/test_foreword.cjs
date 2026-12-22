@@ -12,6 +12,9 @@ for (const block of scripts) assert.equal(block[1], '');
 assert(scripts[0][2].trim() === source.trim(), 'Different tensor script');
 if (edition) assert(scripts[1][2].trim() === fs.readFileSync(path.join(__dirname,'navigation.js'),'utf8').trim());
 
+assert.ok(page.includes('The primorial matrix</div>'));
+assert.ok(page.includes('<title>The primorial matrix</title>'));
+assert.ok(page.includes('Selected primorial tensor column with primorial matrix residues'));
 const nodes = new Map(), primes = [2,3,5,7,11,13];
 for (const [,id,attrs] of page.matchAll(/\bid="fw-([^"]+)"([^>]*)>/g)) {
   assert(!nodes.has(id), 'Duplicate '+id);

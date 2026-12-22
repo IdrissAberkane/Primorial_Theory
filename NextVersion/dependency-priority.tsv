@@ -1,0 +1,970 @@
+claim	line	title	ledger_status	inputs	direct_uses	downstream	question_routes	lean_scope
+CH01.LEM001	67	Finite addresses and hereditary cylinders	proved	0	95	957	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH01.THM001	185	The hereditary Primorial fractal theorem	proved	1	22	923	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH01.LEM003	267	Two ways to group the Fourier modes	proved	2	69	914	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH01.LEM002	133	Independent coordinate symmetries	proved	1	5	895	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH01.PROP001	382	Intervals, nonunit steps and complete cycles	proved	2	47	893	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH01.LEM004	331	Signed boundary charges and the cost of a broken symmetry	proved	2	5	870	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH01.THM002	485	Mixed energy at every order and a sharp integer lower bound	proved	3	8	852	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH01.THM004	712	The affine Baker correspondence at every residual resolution	proved	6	15	813	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH04.LEM001	52	The signed step and the complete digit action	proved	2	7	790	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH01.LEM005	801	A complete clock for the legal launch positions	proved	2	33	785	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH04.THM001	87	The orbit spectrum at arbitrary prime powers	proved	3	8	771	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH02.LEM001	49	Faces, divisor intervals and true complements	proved	1	7	764	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH03.LEM001	88	Integer domains of arbitrary affine words	proved	2	12	710	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH01.PROP003	859	Gödel addresses and the fixed-schedule ACV fractal	proved	1	11	707	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH02.LEM002	90	When two mirror instructions share a digit	proved	3	3	700	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH01.PROP002	443	Additive boxes and the arithmetic of their faces	proved	2	10	697	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH03.THM002	247	The ACV parent and the exact first-hit count	proved	1	57	696	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH02.PROP002	746	Prefix faces and the orientation of every launch column	proved	4	6	696	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH04.PROP001	255	The orientation inherited by a legal launch	proved	5	16	690	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH02.LEM005	831	Two physical paths from one ternary signature	proved	1	8	679	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH03.THM001	119	Simultaneous constraints in the Diophantine atlas	proved	4	6	656	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH03.PROP001	177	Radix addresses and the cost of a change of alphabet	proved	3	5	654	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH07.LEM001	63	The two strips and the exact local scale	proved	2	32	651	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH03.LEM002	208	The two edges of the SG Pascal triangle	proved	1	8	650	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH03.COR001	336	The rooted Gödel code and the joint binary suffix	proved	5	6	647	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH03.PROP005	374	The launch interval for a return below a binary ceiling	proved	2	3	647	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH03.PROP002	432	The exact addresses of 31 and 27	proved	6	8	646	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH03.LEM003	529	Forced tails and the Mersenne ancestor	proved	3	5	642	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH03.THM003	678	Opposite changes on the same pair of reached points	proved	3	4	640	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH04.THM003	330	An exact period and the ternary digits retained by a numerical slice	proved	4	3	616	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH07.LEM002	326	A moving launch and a fixed-budget launch	proved	6	60	612	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q25 Q26 Q27 Q28 Q29 Q30	partial
+CH06.LEM001	62	Which independent directions cancel a character?	proved	2	13	581	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q25 Q27 Q28 Q29 Q30	partial
+CH06.PROP001	99	Mixed radices on an interval and on a reached pair	proved	4	3	535	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q25 Q27 Q28 Q29 Q30	partial
+CH07.COR001	200	Synchronized occupation and the boundary of addresses	proved	5	78	534	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q25 Q27 Q28 Q29 Q30	partial
+CH10.LEM001	55	Entropy of addresses, integers and observations	proved	0	52	519	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH08.LEM001	57	Chronological transfer with a terminal condition	proved	0	7	519	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q25 Q27 Q28 Q29 Q30	partial
+CH08.THM001	97	The multidimensional Pascal–Muhammad equation	proved	1	12	518	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q25 Q27 Q28 Q29 Q30	partial
+CH08.PROP001	133	Mixed sections, simplex multiplicity and signed expenditure	proved	2	8	514	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q25 Q27 Q28 Q29 Q30	partial
+CH08.THM002	201	The phase and cost polynomial	proved	4	12	495	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q25 Q27 Q28 Q29 Q30	partial
+CH06.LEM002	146	Precision through a prescribed suffix	proved	2	7	483	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH07.LEM003	461	Stopping at a carrier resolution	proved	2	20	431	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH05.PROP001	136	CRT overshoot with an exact price for each prescribed tick	proved	1	53	411	Q01 Q02 Q03 Q04 Q05 Q07 Q10 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH02.THM001	120	The Primorial symmetry algebra and the Peano successor	proved	5	8	409	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH06.THM001	180	A legal exchange construction on any finite set of prime axes	proved	3	3	409	Q01 Q02 Q03 Q04 Q05 Q07 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH02.LEM003	205	Conditional mirrors and the cost of seeing more digits	proved	2	7	406	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH06.COR001	241	The two ACV cubes at fixed expenditure	proved	4	16	405	Q01 Q02 Q03 Q04 Q05 Q07 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH02.THM002	258	The exact diamond count for an interval	proved	3	8	405	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH10.THM001	107	The first principle of arithmodynamics	proved	3	25	401	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH08.LEM003	475	A logarithmic bound for the affine height loss	proved	2	15	401	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q25 Q27 Q28 Q29 Q30	partial
+CH05.LEM001	69	From a row of angles to its centre and spin	proved	1	22	397	Q01 Q02 Q03 Q04 Q05 Q07 Q10 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH02.PROP001	449	Progressions, additive boxes and changed weights	proved	4	1	392	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH16.LEM001	56	The cost of forgetting addresses	proved	1	6	391	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH04.LEM002	123	Orientation by opposite pairs and quadratic reciprocity	proved	1	5	370	Q01 Q02 Q03 Q04 Q05 Q07 Q10 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH04.LEM003	406	Weighted fibres and exact energy loss within a row	proved	2	1	370	Q01 Q02 Q03 Q04 Q05 Q07 Q10 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH06.THM002	338	Reproduction and gain of precision	proved	2	9	369	Q01 Q02 Q03 Q04 Q05 Q07 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH04.THM004	460	Recursive spirality and spectral redistribution	proved	4	5	369	Q01 Q02 Q03 Q04 Q05 Q07 Q10 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH04.LEM004	575	The largest branch reads the orientation	proved	3	3	367	Q01 Q02 Q03 Q04 Q05 Q07 Q10 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH11.LEM001	53	The legal address ensemble	proved	6	23	365	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH05.LEM003	263	Finite shifts and the derivative tests	proved	0	8	364	Q01 Q02 Q03 Q04 Q05 Q07 Q10 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH04.THM005	613	The chord law and exact concentration	proved	2	2	364	Q01 Q02 Q03 Q04 Q05 Q07 Q10 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH16.PROP001	139	A finite family of progressions as complete turns and residual arcs	proved	2	12	363	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH05.LEM004	319	Resolving a prime sum into two geometries	proved	2	9	361	Q01 Q02 Q03 Q04 Q05 Q07 Q10 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH05.LEM002	216	A Fourier inequality with a uniform interval endpoint	proved	2	17	360	Q01 Q02 Q03 Q04 Q05 Q07 Q10 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH07.THM005	700	Prepared Haar transport and its inverse	proved	4	10	359	Q01 Q02 Q03 Q04 Q05 Q07 Q09 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH05.LEM005	452	A dual estimate for a reciprocal wave	proved	1	4	349	Q01 Q02 Q03 Q04 Q05 Q07 Q10 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q26 Q27 Q28 Q29 Q30	partial
+CH05.LEM006	519	Equal fractions and nearby fractions	proved	1	4	349	Q01 Q02 Q03 Q04 Q05 Q07 Q10 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q26 Q27 Q28 Q29 Q30	partial
+CH05.THM002	584	Pointwise relative spectral Haarness with an improved exponent	proved	6	38	348	Q01 Q02 Q03 Q04 Q05 Q07 Q10 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q26 Q27 Q28 Q29 Q30	partial
+CH07.THM002	383	Independent residual digits at every intermediate stop	proved	3	3	339	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH08.LEM004	567	The rational series of a mixed arithmetic schedule	proved	4	10	338	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH13.LEM001	81	The signed defect and its composition	proved	1	11	325	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH12.LEM003	532	A chronological path kernel and its coverage defect	proved	5	7	323	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH10.LEM002	286	Entropy lost at the boundary of a segment	proved	2	6	317	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH20.LEM001	72	The two costs at any resolution	proved	3	5	311	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH12.LEM004	735	The exact boundary correction and the bridge law	proved	2	3	308	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.LEM001	77	The exact cost of a mask inside the accessible coset	proved	5	14	306	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH13.THM001	122	The discrete arithmetic conservation theorem	proved	2	10	305	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH14.LEM001	56	Two primitives and an exact interval maximum	proved	2	15	287	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.LEM002	340	An exact count at every interaction order	proved	3	4	284	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH17.LEM001	69	How much imbalance can one refinement hide?	proved	1	5	279	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH05.COR002	668	Spin confinement at every stopping point	proved	3	12	270	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH05.LEM007	736	Cancellation over a range of reciprocal powers	proved	1	1	269	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q26 Q27 Q28 Q29 Q30	partial
+CH05.THM003	778	A joint Chinese Central Theorem for moving prime cutoffs	proved	4	4	268	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q26 Q27 Q28 Q29 Q30	partial
+CH08.THM005	625	Exact balance on complete budget blocks and periodic phase differences	proved	3	9	267	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH16.THM001	97	The complete occupancy table from bounded differences	proved	2	3	267	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH01.COR001	584	Which directions of an additive box cancel a joint interaction?	proved	2	1	267	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH16.LEM002	208	The effective quotient and the surviving conductors	proved	4	11	266	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH05.COR003	854	Prime-power layers and a pooled spectrum	proved	3	1	264	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q26 Q27 Q28 Q29 Q30	partial
+CH05.PROP003	887	The transition at the critical cutoff	proved	3	22	263	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q26 Q27 Q28 Q29 Q30	partial
+CH14.LEM002	260	The exact sector error of one run	proved	2	6	262	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH08.THM006	742	A finite comparison for every fixed direction pattern	proved	4	4	261	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH08.PROP003	523	Cutting a numerical band without cutting the trajectory	proved	3	5	260	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH14.THM001	94	Arithmetic Gauss–Green theorem	proved	2	7	259	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH18.LEM001	64	The exact cost of a circular test	proved	1	9	256	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH14.THM002	295	The CCT double-boundary theorem	proved	5	4	255	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH14.PROP002	336	Weighted boundaries and simultaneous equality	proved	2	2	249	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH18.THM001	101	Weighted integration with the grid bias kept signed	proved	6	8	247	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.LEM004	752	The limiting row at a finite distance in units of p	proved	2	5	246	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q26 Q27 Q28 Q29 Q30	partial
+CH10.PROP001	161	Dependence hidden by Haar marginals	proved	3	6	241	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.THM004	805	The exact band maximum at the edge	proved	3	2	241	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q26 Q27 Q28 Q29 Q30	partial
+CH18.LEM002	239	From a staircase to one common primitive	proved	2	7	239	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.LEM006	1179	Equal survival and unequal reference populations	proved	2	12	233	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q26 Q27 Q28 Q29 Q30	partial
+CH20.LEM007	1446	The three regions and their weights	proved	4	6	228	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.LEM008	1628	A bound for simultaneous alignment on large denominators	proved	3	3	228	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH08.THM008	973	Exact periodic differences in physical binary bands	proved	10	2	228	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH18.LEM004	593	The loss incurred by a sector of positive length	proved	2	5	227	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.LEM007	917	How much budget reaches the last half?	proved	3	3	227	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH08.THM009	1092	Physical Hurwitz balance at every fixed depth	proved	3	2	227	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.THM002	381	The sharp worst mean square over exact supports	proved	2	8	226	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.LEM001	77	Which translates can survive together?	proved	2	22	224	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH20.PROP004	855	A fixed-cutoff Chinese Central Theorem beyond the edge	proved	7	1	224	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.COR004	912	Exactly when the two horizons agree on angular balance	proved	6	3	223	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.THM008	1696	The sharp grid loss and its unique limiting length	proved	3	2	223	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH18.THM002	281	Bidirectional arithmetic volume rigidity	proved	4	4	222	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.LEM005	990	A two-sided estimate for the height left to a suffix	proved	3	1	222	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH08.LEM002	286	The two budget sums and the diagonal refinement	proved	5	18	221	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q25 Q27 Q28 Q29 Q30	partial
+CH15.THM005	1025	Sharp rail density and the terminal waiting law	proved	4	3	221	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH14.COR002	384	A moving square-root horizon	proved	2	4	219	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.LEM005	1147	A harmonic count for the smaller product	proved	2	2	219	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH13.LEM002	232	The orthogonal Noether–Hypercube decomposition	proved	3	9	218	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.THM005	1209	The zero-taboo law throughout a polynomial window	proved	5	6	218	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH02.COR001	316	The exact correction for repeated held residues	proved	1	1	218	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.LEM004	697	Counting nearby prime frequencies	proved	4	6	217	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH02.LEM004	586	Resolving a histogram by conductor and mirror parity	proved	3	5	217	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH18.THM003	443	A single signed profile for every test of bounded variation	proved	5	5	217	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH02.THM003	364	The two extremes of mirror loss	proved	3	2	217	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH02.COR002	486	Almost every partial mirror separates the Legendre window	proved	2	2	216	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH10.THM002	201	The exact cost of a new digit	proved	4	8	215	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH18.LEM003	412	An exact primitive for both square conventions	proved	3	3	215	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.LEM005	966	A finite test for the joint angles	proved	2	3	215	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.THM007	1484	The signed density of the two boundaries	proved	5	3	215	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH18.THM004	640	Exact sector discrepancy of a long moving window	proved	6	2	215	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.LEM003	546	The common mass is a rounded reciprocal	proved	4	2	215	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH02.THM004	528	Total loss over all lengths	proved	2	1	215	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH02.THM006	882	The alternating palindrome at every depth	proved	3	4	214	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q25 Q27 Q28 Q29 Q30	partial
+CH18.PROP004	687	A finite certificate and stability under deletions	proved	3	2	214	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.THM006	1270	The cost of the missing zeros	proved	2	2	214	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.THM004	755	A uniform estimate for the exceptional rows	proved	5	2	214	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH02.THM005	637	Exact equipartition among the even mirror parities	proved	5	1	214	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.THM003	586	The law of the exceptional mirrors	proved	3	1	214	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.THM001	123	The limiting law and sharp extremes for a pair of primes	proved	3	3	213	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.COR007	1579	The strongest sector after the grid correction	proved	3	1	213	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.PROP003	640	The parity spectrum at one length	proved	4	1	213	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.PROP006	1338	The logarithmic region for several simultaneous zeros	proved	3	1	213	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.COR001	244	The information supplied by the third coordinate	proved	4	1	212	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.COR003	694	Which prime coordinates carry the odd signs?	proved	4	1	212	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.COR005	1118	A correlation invisible to every proper subtuple	proved	3	1	212	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.COR006	1387	The TV limit when every zero keeps its prime label	proved	3	1	212	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.PROP007	1533	How much prime spin the wedge cancels	proved	5	1	212	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.PROP008	1776	The exact angular discrepancy of all three regions	proved	5	1	212	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.THM005	1007	Typical prime tuples at growing order	proved	5	1	212	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH20.COR008	1852	The Legendre window mixing theorem	proved	13	1	211	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.LEM007	1275	The largest reported prime is sufficient	proved	3	5	210	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.LEM002	290	Removing frozen primes and complete turns	proved	2	6	209	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH08.COR001	256	Sharp continuation costs after a reserve of A actions	proved	2	9	207	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH10.LEM003	394	What a transition forgets	proved	1	4	207	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM007	1315	Exact separation from repeated readings of one survivor	proved	3	3	207	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.PROP007	1364	Sector readings after the sieve	proved	4	4	206	Q01 Q02 Q03 Q04 Q05 Q07 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH02.PROP003	967	The cost of complementing a word	proved	3	2	204	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q25 Q27 Q28 Q29 Q30	partial
+CH22.LEM003	609	A positive mixture of projection errors	proved	4	11	203	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH20.PROP002	440	A quantitative law for the entire random support	proved	2	1	201	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH20.COR002	484	The number and the product of the missing primes	proved	1	6	200	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH10.LEM005	748	A balanced core can survive an entropy loss	proved	4	5	200	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.THM003	654	The variance profile at all lengths	proved	4	9	198	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24 Q26 Q27 Q28 Q29 Q30	partial
+CH04.PROP003	873	Opposite turns on the ACV wheel	proved	2	3	196	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q25 Q27 Q28 Q29 Q30	partial
+CH04.PROP004	946	Turns along a pure run from the midpoint	proved	5	7	195	Q01 Q02 Q03 Q04 Q05 Q07 Q08 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q25 Q27 Q28 Q29 Q30	partial
+CH23.LEM009	1796	The concealed integer is the mixing variable	proved	2	7	191	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH10.LEM006	896	The input law seen by a transported address	proved	3	4	191	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH08.LEM005	816	A remainder polynomial for every endpoint fibre	proved	4	3	191	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.LEM001	52	Muhammad–Mountain at fixed horizontal depth	proved	2	9	189	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM010	1939	A predictive form of the Chinese Central Theorem	proved	4	4	189	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH08.COR004	897	Recovering the charts of 27 and 31	proved	9	1	189	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM009	1880	Two majorities detect hidden disagreement at the sharp scale	proved	1	1	189	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH13.LEM006	925	Reading both ends of a word from its remainder	proved	4	6	188	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.LEM010	2164	A fair history in a nearly absent volume	proved	6	6	188	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.LEM001	48	What a balanced mass carries through a transformation	proved	2	2	187	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH10.THM006	788	Sharp relative entropy bounds in both directions	proved	2	2	184	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM011	2248	Fixing the clocks once for every Legendre window	proved	3	2	184	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.COR011	2365	A conservation law for changes of prediction	proved	3	4	183	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH13.THM006	958	Simultaneous exchanges preserve every output gap	proved	3	3	183	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH10.PROP005	837	Exact finite capacity and fixed population size	proved	2	2	183	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.COR010	2305	The exact transition from fair prediction to detection	proved	3	2	183	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.PROP011	2641	The entropy of stirring and the information in the integer	proved	4	4	182	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.THM001	104	The protected arithmetic mixing theorem	proved	3	4	180	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.LEM012	2851	A simultaneous bound on imbalances inside any history	proved	2	1	180	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.PROP010	2099	The price of drawing distinct primes	proved	1	5	179	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.PROP012	2911	Choosing a common next prime from all histories at once	proved	3	3	179	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH13.PROP001	161	Which signed readings come from one population?	proved	2	1	179	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH14.LEM007	1185	Start and exit currents on the ternary clock	proved	4	8	178	Q01 Q02 Q03 Q04 Q05 Q07 Q09 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH08.COR003	786	Constructing a balanced subfamily inside a section	proved	5	4	178	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM015	2967	Public prime clocks recover the leading entropy of an interval	proved	3	3	178	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH13.COR001	192	The sharp cost of approximate invariance	proved	3	2	178	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.LEM013	3274	The price of moving within a divisor class	proved	3	4	177	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH18.LEM008	1403	A finite list for all angular sectors	proved	2	2	177	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH17.THM001	108	Exact orders of a single signed population	proved	3	10	176	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH18.THM008	1436	Sharp bidirectional rigidity with a shared phase in each column	proved	1	5	176	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM016	3091	One announcement before the Legendre cutoff is known	proved	3	3	176	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.PROP001	157	Exact protection by sedimentation	proved	2	3	175	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.COR014	3143	The price of knowing which question to ask next	proved	5	3	175	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH07.THM003	487	First visits and the exact steering radius	proved	4	7	173	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.LEM001	64	Counting each available vote once	proved	3	4	173	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.PROP002	485	Cutting each address at its last allotted V	proved	3	12	172	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.COR001	207	When entire packets must be removed together	proved	3	3	171	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.THM001	121	The best certificate from a prescribed packet list	proved	2	3	171	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM019	3447	What de Finetti charges once and what he charges repeatedly	proved	5	13	170	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH07.LEM005	937	Permanent erasure on a shared inverse path	proved	2	5	170	Q01 Q02 Q03 Q04 Q05 Q07 Q09 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.LEM006	830	A local inequality for a finite set of horizontal choices	proved	2	5	168	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH06.LEM003	382	The sharp cost of a decreasing weight	proved	1	4	167	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.COR001	232	The exact cost when all transversals are available	proved	3	3	167	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH06.THM003	472	Physical cancellation for independent alphabets	proved	1	4	166	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.PROP001	419	The two launches for one target	proved	3	4	166	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.THM008	866	A uniform reproduction factor of 29/10	proved	4	10	165	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.LEM002	330	One trit per completed X and a binomial law per bit	proved	3	4	165	Q01 Q02 Q03 Q04 Q05 Q07 Q09 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH07.COR002	527	The last cell when at least one trit is requested	proved	2	2	165	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH08.LEM006	1147	From letter counts to an exact run kernel	proved	3	2	165	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH08.THM010	1212	What a colour bound buys at the working exponent	proved	5	7	164	Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.LEM002	282	The exact location of a sibling fibre	proved	2	7	164	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.LEM005	924	A finite expansion by the labels read together	proved	2	7	164	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.THM004	460	The least universal budget for a single exchange	proved	3	2	164	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH16.LEM005	753	A product before conditioning and a sum after it	proved	2	2	164	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH16.COR001	173	Counting a union once at the integer level	proved	2	1	164	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.THM002	312	Packing the odds with an arbitrary inherited label	proved	2	7	163	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.THM005	975	A block estimate for the entire labelled law	proved	3	4	163	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.THM005	517	The cost of independent observations	proved	8	3	163	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH17.LEM003	450	Centre each signed contribution at the actual mass	proved	4	3	163	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH16.THM005	790	The step of a constrained projection	proved	2	2	163	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.THM010	1038	A variational formula for the universal rate	proved	6	9	162	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH06.PROP003	426	Boundary terms in every dimension	proved	1	3	162	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH13.LEM003	400	When does a change of coordinates transport the defect?	proved	2	2	162	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH16.THM002	243	An exact product and a lower bound for each surviving frequency class	proved	3	2	162	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH16.PROP002	290	How much energy can certify repeated coverage?	proved	3	3	161	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.LEM007	1271	The information in a block of new trits	proved	3	5	159	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.LEM003	509	The most visits a sector can collect	proved	3	5	159	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH07.LEM004	734	The exact finite-window boundary	proved	3	2	159	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH16.PROP005	915	Energy charged only to accessible cells	proved	4	2	159	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH07.THM006	794	The ACV window threshold at half the carrier precision	proved	2	5	158	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.LEM005	701	Numerical capacity and the backward block decoder	proved	2	5	158	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.THM003	548	An exact sector maximum uniform in the translate	proved	3	5	158	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH17.PROP001	153	Best possible TV bound from a quadratic budget	proved	1	4	158	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH06.LEM004	544	The physical spread paid for by a legal reserve	proved	2	3	158	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.PROP005	1020	A uniform rate for arbitrarily many sparse labels	proved	1	3	158	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.THM007	738	The eight-V extremum and the first tied maximum	proved	3	8	157	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH17.COR001	194	The sharp envelope for indivisible votes	proved	3	3	157	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH17.LEM002	234	Three signed contributions to one update	proved	2	3	157	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.THM007	1313	Several disjoint blocks pay for the same final error	proved	1	1	157	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.THM001	128	The joint law of translated windows	proved	2	7	156	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.COR005	1068	The sharp threshold already occurs for divisibility	proved	2	6	156	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH14.LEM003	430	A network for simultaneous run bounds	proved	2	2	156	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.PROP007	1372	An explicit entropy bound from binary separation	proved	3	2	156	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH14.LEM006	1008	Line balance and signed corners	proved	3	4	155	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.LEM008	1535	Equal-cost switches on the other odd clocks	proved	2	4	155	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.PROP003	594	A weighted quantile for the grid correction	proved	3	4	155	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.LEM004	579	The least wait is a recoverable digit	proved	4	3	155	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH14.THM003	463	Sharp joint boundary bound by a minimum cut	proved	1	3	155	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.THM001	132	A single prime exchange approaches the worst projection	proved	2	3	155	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.COR007	1485	The sharp loss in extracting balanced siblings	proved	4	2	155	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH08.PROP002	390	Where the average first exceeds one	proved	1	5	154	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH17.THM003	518	Pair intersections determine the whole energy tensor	proved	5	4	154	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.LEM002	336	No missing frequencies on the active product	proved	3	3	154	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH17.THM002	278	Transport through a changing sequence of resolutions	proved	2	2	154	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.LEM004	891	Alternating bounds for several blocks at once	proved	3	2	154	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.PROP001	196	What a sparse set of active primes can conceal	proved	2	1	154	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.COR001	237	The sharp transition at every order	proved	3	5	153	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.THM004	960	The uniform relative sieve estimate	proved	3	5	153	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.LEM001	76	Carrying a signed error through changing totals	proved	3	5	153	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.LEM007	1363	The shape of the unfinished turns	proved	3	3	153	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.LEM006	1126	The expenditure threshold at every start	proved	2	2	153	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH13.PROP007	1178	Signed numerical windows and the cost of physical weighting	proved	4	4	152	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.PROP007	1449	Reciprocal prime weight on an interior sector	proved	3	4	152	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.THM002	336	Sharp upper bound and rigidity of the maximizing supports	proved	3	3	152	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.THM006	1170	Joint residues with the expenditure of each pair disclosed	proved	4	3	152	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH17.LEM008	1585	The energy available at the next digit	proved	1	1	152	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.LEM007	1688	Turning missing intersections into a single sieve event	proved	4	1	152	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH03.THM006	592	Every positive odd integer belongs to one pair of rails	proved	4	3	151	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH17.THM008	1627	The compounded boundary-energy theorem	proved	3	3	151	Q01 Q02 Q03 Q04 Q05 Q07 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.LEM014	3616	The cost of a table and the length of a recipe	proved	3	3	151	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.THM006	608	The sharp price of gaining precision	proved	5	2	151	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.PROP006	1221	The cost of isolating a prescribed set of switches	proved	6	2	151	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.LEM006	1431	When a clock can delete only one site	proved	2	2	151	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.PROP007	1813	Stopping at a product instead of a fixed number of hits	proved	4	1	151	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.THM007	1742	A uniform lower bound including the second logarithm	proved	3	1	151	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.COR003	839	Where the Legendre interval sits among all translations	proved	4	7	150	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q26 Q27 Q28 Q29 Q30	partial
+CH06.THM006	722	The positive remainder after every complete direction cancels	proved	2	4	150	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.LEM008	1959	The information in one translated test	proved	3	3	150	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.THM002	383	One complex third-order measurement per prime	proved	4	3	150	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.THM006	1471	Independent Poisson counts on disjoint intervals	proved	3	3	150	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH06.THM005	664	Physical orientation on every outer face	proved	6	2	150	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH13.PROP005	844	When do legal suffixes preserve the extremes?	proved	2	2	150	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.PROP002	398	Attaining the bound throughout the short range	proved	2	2	150	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.COR007	1859	The sharp logarithmic scale for individual events and labelled records	proved	5	2	150	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.LEM002	285	Two intervals suffice for any prescribed score	proved	1	2	150	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.COR003	637	Two directions of control for a clipped window	proved	5	1	150	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.COR007	1505	The sharp transition for continuous angular discrepancy	proved	3	1	150	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.PROP008	1655	A stride that minimizes every sector at once	proved	4	1	150	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH16.LEM006	1013	An exact histogram on each gcd stratum	proved	3	4	149	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.PROP009	244	The physical colour weights of two rails	proved	4	3	149	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.LEM003	558	The least single-A preparation for labelled regeneration	proved	6	2	149	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.PROP004	1053	Simultaneous survival and the price of an extra shift	proved	2	2	149	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.PROP005	1276	Both signs of the bias occur in every unit interval	proved	2	2	149	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH10.COR004	869	Entropy guaranteed after selecting legal suffixes	proved	4	1	149	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH21.COR008	1723	The uniform short-window Primorial theorem	proved	19	1	149	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.LEM007	1340	The two phase tests for outstanding mass	proved	4	8	148	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.THM001	98	The Fibonacci–Muhammad lower bound	proved	4	4	148	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.THM003	592	Inherited contrast and the binary law of a changed exponent	proved	5	3	148	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH16.THM006	1053	The least multiplicity is already visible on the units	proved	2	3	148	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM021	3708	The same integer as output address and future input	proved	4	3	148	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.COR004	1098	Every allowed address after survival	proved	3	1	148	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.PROP008	2053	How several directions reduce the translated variance	proved	6	1	148	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.THM008	1998	The sharp cost of undoing the zero sieve	proved	2	1	148	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.LEM008	1536	A finite foundation with a sharp first-hit count	proved	1	4	147	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.LEM004	664	The excess on an affine fibre	proved	3	4	147	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.LEM006	1073	The least trit cost of each recorded history	proved	3	4	147	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM001	136	Two pairs suffice to witness missing precision	proved	3	4	147	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH16.LEM003	387	Removing a complete direction	proved	2	3	147	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH18.PROP008	1491	The least pointwise constant forced by a volume score	proved	2	3	147	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.LEM004	671	Complementing the long sides of a prefix box	proved	4	3	147	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.LEM006	1063	Equalizing the costs of unequal suffixes	proved	5	3	147	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH22.COR008	2111	The collective spectral rigidity theorem	proved	20	2	147	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.THM012	1287	One independent run coordinate per V	proved	4	8	146	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.PROP014	3817	What a larger code must inherit	proved	4	6	146	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM023	3870	The encoded family tested on its own prime spectrum	proved	5	4	146	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.THM008	1583	A lower bound on every missing number from its parity record	proved	2	3	146	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH16.THM003	426	The multidimensional arithmetic volume theorem	proved	3	3	146	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.THM006	1111	The exact number of complete packets	proved	3	3	146	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.LEM003	476	The smallest set of sides visible through an error	proved	6	3	146	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.LEM005	896	The first unequal moment	proved	2	3	146	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM002	324	The sharp weighted progression envelope	proved	3	3	146	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.THM007	1401	Exact worst case with conditional trit errors	proved	1	2	146	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.PROP008	1626	Three infinite seed-mass bounds by exact summation	proved	3	3	145	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.LEM008	1468	The least bound certified by a list of observations	proved	3	3	145	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM003	517	The exact order of loss under independent perturbations	proved	2	3	145	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM005	937	The divisibility price of physical cancellation	proved	3	3	145	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM006	1117	The exact error under cumulative trit ceilings	proved	3	3	145	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH06.THM007	788	Compounded physical cancellation at growing precision	proved	3	2	145	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH07.PROP003	873	The transition profile and the cost of a uniform guarantee	proved	2	2	145	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.PROP006	1161	Exact Baker proportions with indivisible endpoints	proved	3	2	145	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM004	727	The sharp joint budget for all conditional errors	proved	1	2	145	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.PROP005	1143	Buying many independent samples with a horizontal ceiling	proved	6	1	145	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.PROP007	1442	A permanent improvement from vertical waiting	proved	3	1	145	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH16.PROP006	1094	A size bound for divisor covers and its equality test	proved	3	1	145	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM024	3999	Exact transport of the exponent clocks	proved	6	15	144	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.COR007	1478	A ten-renewal test with exceptions	proved	4	3	144	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.PROP001	187	The least sufficient input modulus	proved	3	2	144	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.PROP002	373	Best and worst cuts at fixed retained mass	proved	3	2	144	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.PROP004	781	When votes are indivisible	proved	3	2	144	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM008	1508	Sharp envelopes with a common expenditure budget	proved	5	2	144	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH16.COR003	508	Minimum cost for exact balance with prescribed directions	proved	2	1	144	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH16.COR006	1139	A sharp discrepancy floor that tends to one on primorials	proved	5	1	144	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.COR002	402	A Pascal boundary for physical weights	proved	3	1	144	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.COR006	1204	Reproduction from 1 with a physical mass guarantee	proved	8	1	144	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.PROP008	1722	Spin transported across a packet	proved	6	1	144	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.THM008	1590	Joint Haarness inside the actual ancestor fibres	proved	6	1	144	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH15.COR008	1667	Permanent colour protection for complete rays and mirror families	proved	9	4	143	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH19.COR008	1811	The grand cooperation theorem for arithmetic volumes	proved	9	1	143	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.COR001	242	The exact price of a hidden change of weight	proved	3	1	143	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.COR002	424	Effective length at a growing resolution	proved	3	1	143	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.COR003	614	Minimum volume for a prescribed order of protection	proved	4	1	143	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.COR004	831	One divisor population optimal at every nested reading	proved	4	1	143	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.COR005	1028	The best cut at a fixed legal expenditure	proved	5	1	143	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.COR006	1221	Finite waiting on the actual ray from one	proved	6	1	143	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.COR007	1410	The sharp sector budget after unit multiplication	proved	5	1	143	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.PROP005	987	The least possible first-order coefficient	proved	2	1	143	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.PROP006	1171	The additional price of an average expenditure constraint	proved	2	1	143	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.PROP008	1553	The exact eventual correction for whole packets	proved	3	1	143	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.COR008	1602	The general Primorial Haarness theorem	proved	39	5	142	Q01 Q02 Q03 Q04 Q05 Q07 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM026	4163	Chinese overshoot for a factor and its cofactor	proved	4	9	139	Q03 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.LEM002	149	Clearing unequal waiting periods with positive coefficients	proved	2	3	137	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.THM011	1183	Sharp universal budgets for eight horizontal moves	proved	4	3	137	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.PROP006	1361	The triangular prism and its first six forbidden sites	proved	1	2	136	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.THM002	196	Generalized Fibonacci–Muhammad growth and its inverse	proved	1	2	136	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.LEM003	332	Ordering the legal waits	proved	3	1	135	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.COR002	1121	A fixed terminal phase has the same worst-case rate	proved	5	3	134	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.PROP007	1505	Column growth and the angle on the screen	proved	2	1	134	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.THM003	373	An ACV tribonacci bound with a horizontal cutoff	proved	4	1	134	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH09.THM015	1667	Two births per phase from every point of a Muhammad row	proved	13	5	133	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH14.LEM005	815	Signed incidence in every dimension	proved	2	5	129	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM031	4571	An exact mixing test on every arithmetic volume	proved	8	4	124	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM020	3555	A vertical price on the Pascal–Muhammad family of births	proved	7	2	124	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM034	4761	Joint phase mixing on mixed-radix polytopes	proved	7	3	122	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM032	4616	Sharp conversion of boundary loss into predictive error	proved	5	2	121	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM035	4815	The exact conservation law on a diagonal with unequal precisions	proved	6	2	120	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.COR018	4879	A Gödel reading after a polytope cut	proved	10	2	119	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH23.THM036	4926	The exact cost of concentrating on surviving lifts	proved	9	7	118	Q03 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28 Q29 Q30	partial
+CH25.LEM001	27	The price of a whole window	proved	4	39	94	Q03 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q27 Q28	partial
+CH26.LEM001	33	Three logarithms and two size variables	proved	1	13	72	Q24	partial
+CH26.LEM002	86	The two largest ratios below 10080	proved	1	3	71	Q24	partial
+CH26.LEM003	241	The gain from the next digit	proved	2	19	69	Q24	partial
+CH25.PROP001	134	Three sizes of the same deficit	proved	2	14	65	Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q22 Q23 Q27 Q28	partial
+CH26.LEM004	554	The first nonzero coordinate	proved	1	3	62	Q24	partial
+CH26.THM003	609	An exact divisor law on a product of projective spaces	proved	3	7	61	Q24	partial
+CH26.PROP001	343	What one exchange forces	proved	1	6	56	Q24	partial
+CH26.THM002	379	The unique primorial layers and a finite search	proved	3	7	55	Q24	partial
+CH26.LEM005	1131	A constant density on the occupied cells	proved	2	6	52	Q24	partial
+CH26.THM001	161	The first failure would set a record	proved	2	6	52	Q24	partial
+CH26.LEM006	1243	Trading the largest prime for a smaller one	proved	3	4	52	Q24	partial
+CH26.PROP005	1189	The exact cost of a missing cell	proved	1	5	51	Q24	partial
+CH26.LEM007	1304	Trading a stack of digits for the next prime	proved	3	3	51	Q24	partial
+CH25.LEM002	212	One prime can strike only a few of the early survivors	proved	2	6	49	Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q22 Q23 Q27 Q28	partial
+CH26.COR004	1432	How far does the straight line extend?	proved	3	3	49	Q24	partial
+CH26.PROP006	1506	Coupling the two prime products	proved	3	2	49	Q24	partial
+CH27.LEM001	31	The two costs of a predicate	proved	2	13	48	Q03 Q29 Q30	partial
+CH26.THM007	1364	Robin’s test on a fixed half-window	proved	5	6	48	Q24	partial
+CH26.LEM008	1587	From logarithms to harmonic length	proved	6	5	48	Q24	partial
+CH11.THM001	107	The arithmodynamic equations of state	proved	2	13	44	Q08	partial
+CH26.LEM009	1850	Removing the upper limits on the exponents	proved	5	5	44	Q24	partial
+CH13.THM002	269	Recovering every sector energy from mixed defects	proved	2	3	43	Q12 Q13 Q14 Q23 Q28	partial
+CH25.THM001	167	A second-moment bound at every length	proved	3	7	41	Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q22 Q27	partial
+CH27.PROP001	208	What a refinement preserves	proved	3	6	41	Q03 Q29 Q30	partial
+CH13.COR002	352	Measuring exact prime-power conductors by restricted shifts	proved	2	4	41	Q12 Q13 Q14 Q23 Q28	partial
+CH26.LEM011	2368	Two charges against the same primorial	proved	4	11	38	Q24	partial
+CH25.LEM003	260	A weighted square gives a longer initial sieve	proved	3	3	38	Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q22 Q27	partial
+CH25.THM002	374	Exponential scarcity of nearly empty translates	proved	4	11	37	Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q22 Q27	partial
+CH23.PROP013	3326	The divisor shadows and the broken symmetries balance exactly	proved	4	2	36	Q12 Q13 Q14 Q23 Q28	partial
+CH23.THM028	4296	The resolution at which the two windows diverge	proved	6	5	34	Q12 Q13 Q14 Q23 Q28	partial
+CH25.PROP002	460	The arithmetic volume of a twin pair	proved	3	9	33	Q14 Q15 Q16 Q17 Q19 Q20 Q22 Q27	partial
+CH23.THM027	4240	Three mirror trees and the number of early representatives	proved	5	5	33	Q12 Q13 Q14 Q23 Q28	partial
+CH23.THM025	4049	Vertical transport and the overlap of prime powers	proved	4	2	32	Q12 Q13 Q14 Q23 Q28	partial
+CH23.PROP015	4127	What every strong divisibility sequence transports	proved	4	8	31	Q12 Q13 Q14 Q23 Q28	partial
+CH23.THM029	4346	The angular spectrum of almost every trial after sieving	proved	6	2	31	Q12 Q13 Q14 Q23 Q28	partial
+CH27.LEM003	721	The two stopping laws	proved	3	24	30	Q03 Q29 Q30	partial
+CH26.PROP008	2430	A finite upper bound on the search	proved	3	9	30	Q24	partial
+CH27.THM001	79	The least change of law that forces an answer	proved	3	2	30	Q03 Q29 Q30	partial
+CH26.THM011	2483	The strict tangent test	proved	3	8	29	Q24	partial
+CH25.LEM007	1099	The two Legendre windows	proved	3	5	29	Q14 Q17 Q18 Q19 Q20 Q22	partial
+CH24.LEM001	68	The fewest sites that can escape detection	proved	3	4	29	Q01 Q03 Q29 Q30	partial
+CH25.LEM008	1176	A block down the first column	proved	3	3	27	Q14 Q17 Q18 Q19 Q20 Q22	partial
+CH25.PROP007	1221	Where the missing roots go	proved	1	5	26	Q14 Q17 Q18 Q19 Q20 Q22	partial
+CH25.LEM004	560	The Goldbach core and its edges	proved	2	4	25	Q14 Q15 Q16 Q17 Q19 Q20 Q22 Q27	partial
+CH27.LEM002	543	Continuity on a common address	proved	2	5	24	Q03 Q29 Q30	partial
+CH25.PROP003	598	Which barycentres receive more Haar mass?	proved	4	3	24	Q14 Q15 Q16 Q17 Q19 Q20 Q22 Q27	partial
+CH25.LEM006	814	A progression reserved for consecutive gaps	proved	5	2	24	Q14 Q15 Q17 Q19 Q20 Q22 Q27	partial
+CH26.LEM014	2835	The price of the omitted prime tail	proved	1	9	23	Q24	partial
+CH10.THM003	431	The second principle on a fixed Primorial	proved	5	4	23	Q08	partial
+CH25.PROP004	734	A prime and twice that prime plus one	proved	4	3	23	Q14 Q15 Q17 Q19 Q20 Q22 Q27	partial
+CH25.PROP005	863	How much does consecutiveness cost?	proved	4	2	23	Q14 Q15 Q17 Q19 Q20 Q22 Q27	partial
+CH25.LEM009	1269	Testing for a fixed divisor	proved	2	1	23	Q14 Q17 Q18 Q19 Q20 Q22	partial
+CH25.THM004	919	A price for the full Polignac window	proved	5	3	22	Q14 Q15 Q17 Q19 Q20 Q22 Q27	partial
+CH25.COR002	649	One failed barycentre or infinitely many?	proved	5	2	22	Q14 Q15 Q16 Q17 Q19 Q20 Q22 Q27	partial
+CH25.PROP008	1312	The polynomial window and a first price	proved	4	2	22	Q14 Q17 Q18 Q19 Q20 Q22	partial
+CH25.THM003	683	The square of the Legendre ratio	proved	3	2	22	Q14 Q15 Q16 Q17 Q19 Q20 Q22 Q27	partial
+CH25.THM005	982	A dense exceptional set of Haar measure zero	proved	9	8	21	Q14 Q15 Q17 Q19 Q20 Q22 Q27	partial
+CH12.LEM001	52	Exact lifts of a prescribed spin path	proved	3	7	21		partial
+CH23.PROP016	4414	What de Finetti can price at the scale of one visit	proved	4	3	21	Q14 Q23 Q28	partial
+CH25.PROP009	1358	The number field input for higher degrees	proved	2	1	21	Q14 Q17 Q18 Q19 Q20 Q22	partial
+CH25.LEM010	1393	From a smoothed count to the actual cutoff	proved	3	4	20	Q14 Q17 Q18 Q19 Q20 Q22	partial
+CH04.EX002	1232	All output phases on the first 27 launches	proved	3	3	19	Q08 Q25	partial
+CH12.THM001	87	Pascal bridges at prescribed prime cutoffs	proved	1	4	18		partial
+CH26.LEM012	2550	From exponent vectors to prefixes	proved	3	3	18	Q24	partial
+CH26.LEM015	2889	The size charge and its inverse	proved	3	4	17	Q24	partial
+CH10.PROP003	473	Permutations and hidden choices	proved	4	3	17	Q08	partial
+CH25.LEM018	2714	Reading the last two denominators in a mirror	proved	2	6	16	Q21 Q22	partial
+CH25.LEM024	3681	Which indices have to be tested?	proved	2	4	16	Q14 Q23 Q28	partial
+CH27.COR001	162	Counting, negentropy and successive demands	proved	3	4	16	Q03 Q29	partial
+CH26.LEM013	2602	Certifying a minimum without assuming that all scores differ	proved	2	2	16	Q24	partial
+CH26.PROP010	2934	A profile with two equal leading costs	proved	5	2	16	Q24	partial
+CH05.COR001	182	A factorial saving for a window of allowed ticks	proved	1	1	16	Q12 Q13	partial
+CH23.COR017	4204	The same two clocks separate 11 and 13	proved	2	1	16	Q14 Q23 Q28	partial
+CH25.LEM011	1449	Small divisors under the sieve weights	proved	2	1	16	Q14 Q17 Q18 Q19 Q20 Q22	partial
+CH25.THM006	1490	The clipped loss and a stronger price	proved	5	4	15	Q14 Q17 Q18 Q19 Q20 Q22	partial
+CH25.PROP018	3726	Four volumes in the Mersenne calculation	proved	6	3	15	Q14 Q23 Q28	partial
+CH23.THM037	5052	The first lift past a cut	proved	5	2	15	Q12 Q13	partial
+CH26.LEM016	3008	Why the second layer cannot disappear	proved	4	2	15	Q24	partial
+CH26.THM013	3057	The optimal cost of breaking the primorial	proved	5	9	14	Q24	partial
+CH27.THM006	954	Separating and decoding the first different bit	proved	1	5	14	Q03	partial
+CH08.THM004	417	Reference weights, complete refinements and the two balances	proved	3	4	14	Q04 Q05	partial
+CH25.LEM013	1828	Six primes cover a complete exponent period	proved	2	4	14	Q14 Q19 Q20 Q22	partial
+CH25.LEM025	3790	Both Fibonacci progressions	proved	3	3	14	Q14 Q23 Q28	partial
+CH04.PROP006	1287	The matrix of directed phase differences	proved	2	1	14	Q08 Q25	partial
+CH04.THM009	1335	Horizontal launches, vertical transfer and the two roots	proved	4	6	13	Q08 Q25	partial
+CH23.PROP018	5134	Transporting the modulus and sorting the image	proved	4	4	13	Q12 Q13	partial
+CH25.LEM026	3863	Extra congruences that preserve every physical hit	proved	3	3	13	Q14 Q23 Q28	partial
+CH27.THM005	867	Every value is a first-zero mass	proved	1	2	13	Q03	partial
+CH26.LEM017	3595	The five small supports	proved	4	1	13	Q24	partial
+CH27.LEM008	2591	The score forced by a cell	proved	5	6	12	Q30	partial
+CH26.THM014	3167	A cutoff for every fixed height	proved	4	4	12	Q24	partial
+CH26.THM016	3664	The exact margin on a primorial	proved	5	4	12	Q24	partial
+CH25.PROP019	3933	The count, the frequency and the price of one hit	proved	6	3	12	Q14 Q23 Q28	partial
+CH23.THM038	5090	The relative spectrum as a Peano integral	proved	8	2	12	Q12 Q13	partial
+CH25.THM008	1922	The full Proth row	proved	5	2	12	Q14 Q19 Q20 Q22	partial
+CH23.THM040	5213	Which Mersenne spectrum has centre one half?	proved	7	3	11	Q12 Q13	partial
+CH25.LEM027	4027	How little weight the early primes carry	proved	3	3	11	Q14 Q23 Q28	partial
+CH12.PROP001	128	Site fields, neutral steps and the full partition polynomial	proved	2	2	11		partial
+CH27.LEM004	1098	The intervals that contain all codes	proved	3	1	11	Q03	partial
+CH12.LEM005	971	A common progression for every intermediate value	proved	4	6	10		partial
+CH11.LEM003	428	A distribution on words with three activities	proved	3	5	10		partial
+CH27.THM007	1152	The unresolved variation equals the proportion of units	proved	3	5	10	Q03	partial
+CH26.LEM018	3815	The correct length to subtract	proved	2	4	10	Q24	partial
+CH25.LEM014	1981	The area between two logarithmic lines	proved	2	3	10	Q20 Q22	partial
+CH27.THM013	2708	The parent score is the average of its children	proved	4	3	10	Q30	partial
+CH01.THM003	627	The two equality laws for energy and information	proved	3	2	10	Q13	partial
+CH12.LEM002	290	The entropy cost of one displacement	proved	2	7	9		partial
+CH25.THM021	4137	The price of a matching	proved	4	6	9	Q14 Q23 Q28	partial
+CH11.LEM008	1358	A first crossing converts growth into distinct integers	proved	3	4	9	Q08	partial
+CH11.LEM002	255	The exact fixed-height section	proved	5	2	9	Q08	partial
+CH12.THM005	1004	The joint path integral over arithmetic time and prime coordinates	proved	6	2	9		partial
+CH25.PROP012	2019	Two translations of one Pierpont shell	proved	3	2	9	Q20 Q22	partial
+CH26.PROP012	3871	The endpoint term and the prime tail	proved	3	2	9	Q24	partial
+CH27.THM003	304	Two translated twin tests on one address	proved	5	2	9	Q03	partial
+CH25.LEM015	2064	The cost of two sites sharing a strike	proved	2	5	8	Q20 Q22	partial
+CH07.THM007	990	Exact periodic contraction of inverse distributions	proved	2	4	8	Q09	partial
+CH11.THM008	1408	A certified physical growth exponent above nine tenths	proved	3	4	8	Q08	partial
+CH12.PROP005	1050	Exactly which temporal bits are independent?	proved	2	4	8		partial
+CH12.THM002	326	Least action through checkpoints and the entropy of a bridge	proved	3	4	8		partial
+CH27.PROP006	1597	One integer supplies all the lists	proved	4	3	8	Q03 Q29	partial
+CH23.THM042	5348	The assembled Mersenne angle fills the circle	proved	6	2	8	Q12 Q13	partial
+CH27.COR011	2776	The exact decrease in disagreement	proved	2	2	8	Q30	partial
+CH26.THM018	3942	Recovering the prime product by moving the lower endpoint	proved	2	1	8	Q24	partial
+CH27.PROP002	377	Six gives the smallest positive overlap	proved	2	1	8	Q03	partial
+CH27.PROP008	2639	Exactly how much disagreement a projection hides	proved	2	1	8	Q30	partial
+CH25.THM020	4081	The leading weight of each list	proved	4	6	7	Q14 Q23 Q28	partial
+CH08.PROP005	1355	Exact balance across consecutive heights of fixed-depth launches	proved	5	4	7	Q08	partial
+CH11.LEM007	1220	Incoming mass on the entire reached set	proved	3	4	7	Q02 Q07	partial
+CH26.LEM019	4261	What the Nicolas estimates give at the primes	proved	3	4	7	Q24	partial
+CH27.LEM009	2904	When every continuation agrees	proved	3	4	7	Q30	partial
+CH06.THM004	575	Five binary switches are necessary and sufficient on a complete cube	proved	4	3	7		partial
+CH26.COR012	3999	No loss in the upper limit	proved	3	3	7	Q24	partial
+CH27.LEM005	1544	A witness and a counterexample	proved	3	3	7	Q03 Q29	partial
+CH05.PROP002	367	A bilinear bound from short shifts	proved	2	2	7	Q24	partial
+CH12.LEM007	1393	A common prime horizon for several affine observations	proved	7	2	7		partial
+CH23.THM043	5391	Covariance of two physical cuts and a recurrence criterion	proved	7	2	7	Q13	partial
+CH25.LEM021	3237	The obstruction modulo nine	proved	2	2	7	Q22	partial
+CH26.PROP003	693	One integer period produces the entire invariant law	proved	3	2	7		partial
+CH26.THM008	1645	A uniform comparison by switching one prime at a time	proved	5	2	7		partial
+CH26.THM017	3735	Every optimizer sees the harmonic half-window	proved	8	2	7	Q24	partial
+CH04.PROP007	1479	Recovering a nested Pascal tope from one phase	proved	3	1	7		partial
+CH23.THM041	5260	The half-law one Peano integral later	proved	5	1	7	Q13	partial
+CH25.PROP015	2776	Counting witnesses and counting solutions	proved	2	1	7	Q21	partial
+CH27.COR002	458	All 210 shifts and their prices	proved	2	1	7	Q03	partial
+CH27.LEM006	1664	The exact probability error from truncating the lists	proved	3	1	7	Q03 Q29	partial
+CH27.THM014	2836	Convergence of the scores	proved	4	1	7	Q30	partial
+CH12.THM007	1445	A time history measured across primes at one input	proved	4	6	6		partial
+CH07.THM004	622	An exact coverage criterion for fixed-width codes	proved	2	4	6		partial
+CH11.LEM006	1041	An exact increment at the next V	proved	5	4	6		partial
+CH25.LEM028	4239	Almost all the weight can be assigned to separate rows	proved	3	4	6	Q14 Q23 Q28	partial
+CH25.PROP017	3284	One new prime for each height	proved	3	4	6	Q22	partial
+CH26.THM019	4329	The sharp Robin margin	proved	4	4	6	Q24	partial
+CH27.COR006	1325	The rate of logical continuity	proved	5	4	6	Q03	partial
+CH27.THM009	1723	Countable truth from ordered limits	proved	3	4	6	Q03 Q29	partial
+CH03.PROP003	480	The eight-V section closes exactly	proved	3	3	6		partial
+CH07.COR004	1059	Mixing at finite precision and on the full product	proved	3	3	6	Q09	partial
+CH07.PROP004	1110	Which grafts change the board?	proved	2	3	6		partial
+CH26.PROP013	4042	Consecutive squares suffice	proved	2	3	6	Q24	partial
+CH27.COR003	657	What two marginal prices leave undetermined	proved	3	3	6	Q03	partial
+CH09.PROP004	790	The horizontal clock and the pincer staircase to 27	proved	6	2	6		partial
+CH25.THM013	2817	One bit is the exact threshold	proved	5	2	6	Q21	partial
+CH26.THM004	767	What survives when we erase digits?	proved	5	2	6		partial
+CH27.PROP009	2971	A score of one with no finite certificate anywhere	proved	6	2	6	Q30	partial
+CH04.COR005	1531	The unique matching pair of embedded phases	proved	5	1	6		partial
+CH08.PROP004	938	The single uninterrupted diagonal	proved	4	1	6	Q08 Q25	partial
+CH23.PROP019	5306	The concentration required to defeat a centre or a sector	proved	9	1	6	Q13	partial
+CH23.THM044	5477	Vertical lifts and the exact resonance of two clocks	proved	6	1	6	Q13	partial
+CH07.THM008	1146	A single residue certifies an entire tree	proved	3	5	5		partial
+CH07.THM001	113	The hereditary Baker theorem for a chain of carriers	proved	2	4	5		partial
+CH25.LEM022	3335	The size of a cubic surface	proved	2	4	5	Q22	partial
+CH11.PROP008	1493	Every sufficiently high binary band contains fresh launches in each phase	proved	7	3	5	Q08	partial
+CH12.PROP004	819	A uniform bound on the affine loss along every simple ACV path	proved	3	3	5		partial
+CH14.LEM004	600	The covariance of two translates	proved	3	3	5		partial
+CH23.THM045	5534	How much negentropy can cross a change of order?	proved	8	3	5	Q13	partial
+CH25.THM011	2446	The power law for moving constellations	proved	4	3	5	Q14 Q15	partial
+CH26.PROP014	4100	Removing the prime locations	proved	6	3	5	Q24	partial
+CH26.THM009	1768	A positive limiting distance at the scale of cells	proved	4	3	5		partial
+CH09.THM016	1768	The exact A and C fold	proved	5	2	5		partial
+CH11.THM003	465	Inverting the equations of state and fixing either budget	proved	3	2	5		partial
+CH13.LEM004	593	The loss as the mirror moves	proved	3	2	5		partial
+CH25.THM022	4286	The sharp price of a compulsory hit on every row	proved	4	2	5	Q14 Q23 Q28	partial
+CH08.THM011	1297	A Haar marginal with persistent information in the launch height	proved	3	1	5	Q08 Q25	partial
+CH08.THM012	1409	No eventual exact balance at fixed expenditure	proved	3	1	5	Q08 Q25	partial
+CH10.LEM007	1166	The complete layers and the residual count	proved	3	4	4		partial
+CH27.LEM007	2234	The exact test for a change of presentation	proved	3	4	4	Q03	partial
+CH09.THM013	1410	Pascal and Muhammad as confocal parabolas	proved	2	3	4		partial
+CH14.THM005	851	Two boundary estimates for an affine packet	proved	4	3	4		partial
+CH16.LEM007	1202	The least input precision for a legal output	proved	2	3	4		partial
+CH25.LEM017	2517	The order of a fixed taboo menu	proved	3	3	4	Q14 Q15	partial
+CH27.THM015	3041	Identical scores and different waiting times	proved	4	3	4		partial
+CH04.PROP005	1021	The shortest arc containing a pure run	proved	3	2	4		partial
+CH07.THM009	1187	How long can the same exit repeat?	proved	2	2	4		partial
+CH08.THM003	325	An exact one-V overlap law and a budget padding theorem	proved	4	2	4		partial
+CH13.PROP006	1002	The first eleven consecutive outputs at a common cost	proved	4	2	4		partial
+CH15.LEM004	806	The energy lost when a digit is discarded	proved	3	2	4		partial
+CH21.PROP004	803	What consecutive integers gain from the prime gaps	proved	5	2	4		partial
+CH26.COR013	4381	A finite test at each scale	proved	5	2	4	Q24	partial
+CH26.LEM010	1937	The centered cut and the primes above the support	proved	4	2	4		partial
+CH08.COR005	1450	What full coverage would predict for launch heights	proved	3	1	4	Q08 Q25	partial
+CH09.THM017	1844	The cost of reaching a matching pair	proved	3	1	4		partial
+CH23.THM030	4465	A genuine factor pair can share very few transported axes	proved	7	1	4		partial
+CH24.LEM008	1390	The exact mass concealed inside a residue	proved	3	1	4	Q02 Q07	partial
+CH25.COR005	2884	A finite decision for each input	proved	3	1	4	Q21	partial
+CH25.PROP010	1595	A void that squares cannot reach	proved	3	1	4	Q14 Q17	partial
+CH08.THM014	1600	Every phase vector at one physical height	proved	3	3	3		partial
+CH09.COR006	1923	From a folded wheel to Fibonacci–Muhammad births	proved	9	3	3		partial
+CH09.THM020	2192	Complete phase coverage at one subpower V budget	proved	10	3	3		partial
+CH10.LEM004	558	The gain from a direction depends on what is still observed	proved	5	3	3		partial
+CH11.LEM004	609	The exact vertical susceptibility of a pattern	proved	5	3	3		partial
+CH11.LEM005	807	A physical cell is a mixture of geometric waits	proved	6	3	3		partial
+CH12.LEM006	1143	The entropy cost of recording a row	proved	4	3	3		partial
+CH13.THM003	433	A single quadratic test for the full hierarchy	proved	4	3	3		partial
+CH16.LEM004	558	The holes left between consecutive starts	proved	2	3	3		partial
+CH17.LEM004	666	The energy left by a prescribed cube	proved	5	3	3		partial
+CH17.LEM005	944	The cost of a mirror is a sum count	proved	3	3	3		partial
+CH17.LEM006	1162	The part of the error that no rotation can move	proved	4	3	3		partial
+CH18.LEM005	797	Removing the repeated prime coordinates	proved	1	3	3		partial
+CH24.LEM002	238	The same prime list at both ends	proved	7	3	3		partial
+CH24.LEM003	414	The two ends of the sieve count	proved	2	3	3		partial
+CH24.LEM007	1173	The signed reading and the mass still missing	proved	6	3	3	Q04 Q05	partial
+CH25.LEM019	2989	The first row restricts the prime input	proved	2	3	3		partial
+CH26.THM005	890	Robin as the negentropy of an arithmetic volume	proved	5	3	3		partial
+CH08.LEM007	1756	The exact quotient of a legal ACV word	proved	2	2	3		partial
+CH08.THM013	1485	All-depth transfer between endpoints and fresh launches	proved	3	2	3	Q08	partial
+CH09.THM021	2329	A bounded phase forces the exact Mersenne target	proved	5	2	3		partial
+CH11.THM009	1601	What one generation inherits	proved	5	2	3		partial
+CH12.LEM008	1634	The two costs that determine a spin correlation	proved	5	2	3		partial
+CH12.PROP007	1497	Independent bits along a growing legal path	proved	4	2	3		partial
+CH13.LEM007	1092	Charges at the last root trit	proved	2	2	3		partial
+CH13.LEM008	1280	A unit translation from seven legal edges	proved	3	2	3		partial
+CH15.LEM006	1178	Numerical capacity along synchronized lifts	proved	3	2	3		partial
+CH15.THM004	848	One arithmetic rule is optimal at every horizon and divisor	proved	4	2	3		partial
+CH19.LEM005	862	The exact price of a repeated pattern at one clock	proved	2	2	3		partial
+CH24.LEM004	597	The binary block forced by one ternary turn	proved	4	2	3		partial
+CH24.LEM005	798	A complete test for stationary Haar	proved	4	2	3		partial
+CH24.THM001	110	Rigidity at the first invisible size	proved	2	2	3	Q01	partial
+CH24.THM008	1425	A single weighted residue recovers numerical coverage	proved	3	2	3	Q02 Q07	partial
+CH25.LEM016	2118	The sum over multiplicative orders	proved	2	2	3	Q20	partial
+CH25.PROP014	2556	Why consecutiveness adds no power	proved	3	2	3	Q14 Q15	partial
+CH26.THM010	2036	The largest discrepancy and its location	proved	4	2	3		partial
+CH26.THM020	4480	A local test using only counts in one band	proved	3	2	3	Q24	partial
+CH27.PROP010	3118	Which prime should we inspect next?	proved	3	2	3		partial
+CH09.THM009	982	A uniform height radius of order $K\log^2 K$ at fixed accuracy	proved	3	1	3		partial
+CH10.THM008	1222	Joint distribution of inverse launch positions	proved	3	1	3		partial
+CH12.PROP002	398	Exact first-contact reflection and maximal deviations	proved	2	1	3		partial
+CH13.COR006	1047	Repeating consecutive blocks at one multiplier height	proved	3	1	3		partial
+CH15.THM002	367	Exact loss of rank when the itinerary is hidden	proved	2	1	3	Q09	partial
+CH16.LEM008	1362	Counting through a sequence of legal prefixes	proved	1	1	3		partial
+CH18.LEM006	1049	Variation of the inverse difference on a band	proved	1	1	3		partial
+CH18.LEM007	1230	The exact box error on a digit clock	proved	1	1	3		partial
+CH19.LEM003	496	Disjoint exchanges and the order of the integers	proved	4	1	3		partial
+CH23.COR019	4989	Almost every cofactor mirror is active on every early row	proved	7	1	3		partial
+CH24.LEM006	986	An upper bound for the number of continuations	proved	3	1	3		partial
+CH25.LEM012	1659	Averaging the unequal chances at the late primes	proved	3	1	3	Q14 Q17	partial
+CH25.LEM023	3433	Two distinct translates meet in at most six times the prime	proved	2	1	3	Q22	partial
+CH04.THM002	170	Orientation at every precision	proved	2	2	2		partial
+CH07.PROP005	1272	A tiling by the opening fork	proved	3	2	2		partial
+CH10.THM005	592	Sharp control by the chance of missing one direction	proved	5	2	2		partial
+CH10.THM009	1292	The limiting occupancy law of a complete signed lap	proved	2	2	2		partial
+CH11.COR008	1552	One physical abscissa for the tree and every prescribed A phase	proved	6	2	2	Q08	partial
+CH11.THM002	295	Strict entropy response of a compensated exchange	proved	7	2	2		partial
+CH11.THM004	646	Every free wait suppresses phase error	proved	4	2	2		partial
+CH12.THM006	1183	The Pascal–CCT path-integral theorem	proved	5	2	2		partial
+CH13.THM008	1322	Rigidity of continuous ACV invariants	proved	2	2	2		partial
+CH14.THM004	638	The complete law for one interval in each fixed-prime slice	proved	2	2	2		partial
+CH14.THM006	1049	Sharp variation constants for an additive packet	proved	3	2	2		partial
+CH15.PROP002	409	Two stationary laws and the exact overlap identity	proved	4	2	2	Q09	partial
+CH16.THM008	1398	Exact loss under local and global branch limits	proved	1	2	2		partial
+CH17.THM004	784	The optimal choice after observing the boundary	proved	3	2	2		partial
+CH18.THM007	1265	A simultaneous extremum on the zero faces	proved	2	2	2		partial
+CH23.LEM011	2576	The energy of the ordinary prime clocks	proved	4	2	2		partial
+CH24.THM006	1026	One V per five bits leaves exponentially small density	proved	6	2	2		partial
+CH25.COR004	2605	The precise fixed-constellation conjecture	proved	6	2	2	Q14 Q15	partial
+CH25.COR007	4358	Accumulation over every late index	proved	4	2	2	Q14 Q23 Q28	partial
+CH25.LEM020	3066	A weighted prime estimate with an explicit modulus error	proved	2	2	2		partial
+CH25.THM007	1711	The price at a square start	proved	4	2	2	Q14 Q17	partial
+CH25.THM014	2918	Which mirror bits can be added?	proved	5	2	2		partial
+CH25.THM017	3498	The price of missing a shell of cubes	proved	6	2	2	Q22	partial
+CH26.COR006	2137	Three different signs from the same distribution	proved	6	2	2		partial
+CH26.LEM020	4622	The common oscillation under RH	proved	6	2	2	Q24	partial
+CH26.PROP011	3244	The continuous radius and the two smooth costs	proved	5	2	2		partial
+CH27.COR008	1808	Several names for one object	proved	3	2	2	Q03	partial
+CH27.THM008	1396	The divisor sum from the modulus	proved	4	2	2		partial
+CH27.THM012	2285	The sharp price of independent repetition	proved	3	2	2	Q03	partial
+CH27.THM016	3168	The cheapest exact residue certificate	proved	8	2	2		partial
+CH03.PROP004	905	An independent nine-step cost bound	proved	2	1	2	Q02	partial
+CH04.EX001	1200	Following the integer 485 on the 243-tick wheel	proved	2	1	2		partial
+CH04.PROP002	659	The exact change of direction at an incomplete boundary	proved	4	1	2		partial
+CH07.COR003	669	Two disjoint dense components with the same code lengths	proved	3	1	2		partial
+CH10.THM007	940	Exact relative entropy balance for Baker regeneration	proved	4	1	2		partial
+CH11.THM005	867	Increasing the price of one internal wait shortens every internal wait	proved	2	1	2		partial
+CH11.THM007	1252	Exact response of the two occupation cuts	proved	2	1	2		partial
+CH12.COR002	451	A trajectory large-deviation principle and the shape of a rare crossing	proved	3	1	2		partial
+CH12.THM003	573	Resolving the Pascal action into letters, short waits and full turns	proved	7	1	2		partial
+CH12.THM008	1680	The spin law at one binary expenditure	proved	4	1	2		partial
+CH13.COR007	1214	A signed criterion for full reach at the working exponent	proved	4	1	2	Q04 Q05	partial
+CH14.PROP003	506	Signed weights and integral optimal decompositions	proved	3	1	2		partial
+CH15.THM006	1216	A complete packet of bounded diameter from every reached start	proved	4	1	2		partial
+CH16.THM004	593	All multiplicities from the ordered gaps	proved	1	1	2		partial
+CH16.THM007	1243	Exact selection under lower and upper phase quotas	proved	1	1	2		partial
+CH18.PROP002	326	Product saving on rectangles and a test at two integers	proved	3	1	2		partial
+CH18.PROP003	503	Enough primes enter in a doubling window	proved	1	1	2		partial
+CH18.THM006	1085	Multiplication of the wave savings	proved	3	1	2		partial
+CH19.THM003	535	An explicit packet boundary for every numerical cut	proved	3	1	2		partial
+CH19.THM004	733	A physical bound using only the shorter sides	proved	2	1	2		partial
+CH19.THM005	908	A cost independent of the number of repeated blocks	proved	2	1	2		partial
+CH24.THM004	645	The exact generating function for two complexity measures	proved	4	1	2		partial
+CH25.PROP013	2162	The surviving proportion on the exponent periods	proved	4	1	2	Q20	partial
+CH25.PROP020	4195	When one prime can pretend to be many	proved	2	1	2	Q28	partial
+CH25.THM023	4466	A Poisson law and the price of an empty block	proved	3	1	2	Q23 Q28	partial
+CH03.LEM004	739	A bounded cost for continuing indefinitely	proved	1	1	1		partial
+CH04.COR004	1437	A permanent loss in dyadic address mass	proved	1	1	1		partial
+CH04.LEM005	789	A branch can be refined in any number of stages	proved	2	1	1		partial
+CH04.THM006	698	The orientation product with its boundary factor	proved	2	1	1		partial
+CH06.COR004	999	Incidence accounting for a union	proved	2	1	1		partial
+CH06.THM008	910	The Chinese Central Theorem on every divisor face	proved	3	1	1		partial
+CH08.THM015	1796	Sharp budgets for eight horizontal moves at a common height	proved	4	1	1		partial
+CH09.THM014	1558	Perpendicular V directions and the inherited face	proved	2	1	1		partial
+CH09.THM018	2029	Three lifts on the path through 31 to 27	proved	10	1	1		partial
+CH09.THM022	2391	What a complete V period embeds	proved	7	1	1		partial
+CH09.THM023	2433	Exponentially many long flights at exact V expenditure	proved	7	1	1		partial
+CH10.COR003	713	The entropy gained on a vertical ACV ray	proved	5	1	1		partial
+CH10.COR007	1337	The exact precision criterion for horizontal launches	proved	3	1	1		partial
+CH10.PROP006	983	Sharp transmission of the last trit	proved	6	1	1		partial
+CH10.PROP007	1075	The phase mean as a difference of entropies	proved	4	1	1		partial
+CH11.PROP001	156	Which arithmetic means determine the fields?	proved	3	1	1		partial
+CH11.PROP002	348	The leading cost of an incomplete lap	proved	3	1	1		partial
+CH11.PROP003	522	Which starting trits are seen by a weighted word?	proved	6	1	1		partial
+CH11.PROP004	705	The leading trit response and its cancellation	proved	3	1	1		partial
+CH11.PROP005	920	Successive orders of the affine response	proved	2	1	1		partial
+CH11.PROP006	1132	Horizontal depth increases in stochastic order through thirteen Vs	proved	2	1	1		partial
+CH11.PROP007	1286	Tail fluxes without a moment assumption	proved	2	1	1		partial
+CH11.PROP009	1637	Two complete copies at the original precision	proved	5	1	1		partial
+CH12.COR007	1591	The temporal Pascal law and its entropy action	proved	6	1	1		partial
+CH12.PROP003	632	Uniform concentration of the least waits at a fixed input	proved	5	1	1		partial
+CH12.PROP006	1243	How many adaptive cuts preserve fertility?	proved	2	1	1		partial
+CH12.PROP008	1718	The disagreement process on two vertical rays	proved	4	1	1		partial
+CH12.THM004	776	Which changes of action can bridges detect?	proved	1	1	1		partial
+CH13.LEM005	754	A conservation identity at each residual conductor	proved	3	1	1		partial
+CH13.PROP004	673	Aligned ACV columns at every lag and conditioning depth	proved	2	1	1		partial
+CH13.PROP008	1366	Mean-square rigidity at every odd modulus	proved	2	1	1		partial
+CH14.PROP001	173	Which vector potential uses the least energy?	proved	2	1	1		partial
+CH14.PROP004	689	A maximal bound with the exact variance	proved	2	1	1		partial
+CH14.PROP005	914	Which strides cost only one spin?	proved	2	1	1		partial
+CH14.PROP006	1103	Spin detects the extremal error in every even order	proved	2	1	1		partial
+CH14.PROP007	1268	Resolving the six piano keys at every conductor	proved	3	1	1		partial
+CH14.PROP008	1442	A sharp inverse law for recent high excursions	proved	3	1	1		partial
+CH14.THM007	1223	Sharp conversion of boundary imbalance into total variation	proved	1	1	1		partial
+CH15.PROP003	636	The physical correction is exponentially small on the packet	proved	4	1	1		partial
+CH15.PROP004	887	The sharp obstruction to contracting every spectral direction equally	proved	3	1	1		partial
+CH15.PROP005	1082	Reading a binary residue as a subset of bit positions	proved	3	1	1		partial
+CH15.PROP006	1257	Many disjoint packets in every sufficiently high narrow band	proved	4	1	1		partial
+CH16.PROP004	653	Which starts attain every optimal length?	proved	3	1	1		partial
+CH16.PROP007	1283	One order optimal at every divisor and every prefix	proved	1	1	1		partial
+CH16.PROP008	1491	A sharp coverage test for pruned mixed radices	proved	3	1	1		partial
+CH17.LEM007	1376	Three first waits erase the last observed trit	proved	3	1	1		partial
+CH17.PROP002	333	Worst output with a prescribed fine energy budget	proved	1	1	1		partial
+CH17.PROP006	1256	Exact savings from changing the generator	proved	3	1	1		partial
+CH17.PROP007	1474	The boundary at the opposite end of the period	proved	2	1	1		partial
+CH17.THM006	1210	Sharp energy loss for an incomplete turn	proved	1	1	1		partial
+CH18.COR003	547	Positive mean spin and the limiting signed law	proved	4	1	1		partial
+CH18.PROP001	156	Filling holes at the exact cost of row information	proved	2	1	1		partial
+CH18.PROP006	1126	A binomial boundary for repeated boxes	proved	2	1	1		partial
+CH18.PROP007	1308	Sharp run maximum for a digit character	proved	1	1	1		partial
+CH18.THM005	839	Two boundaries for a volume of prime tuples	proved	7	1	1		partial
+CH19.PROP003	587	The physical annulus with every legal placement included	proved	4	1	1		partial
+CH19.PROP004	782	The sharp physical constant on three colours	proved	3	1	1		partial
+CH19.PROP005	959	The product saving survives gaps	proved	5	1	1		partial
+CH21.LEM008	1557	One random start controls every sector	proved	4	1	1		partial
+CH21.THM007	1399	Every possible limiting profile of the grid error	proved	3	1	1		partial
+CH22.PROP001	187	Recovering the spans between survivors	proved	2	1	1		partial
+CH22.PROP002	434	Pair counts can agree beyond reflection	proved	4	1	1		partial
+CH22.PROP006	1542	The view from a uniformly chosen survivor	proved	5	1	1		partial
+CH23.PROP009	2007	The price of changing sides along a prime row	proved	2	1	1		partial
+CH23.THM012	2468	Simultaneous entropy optimality under adaptive prime readings	proved	5	1	1		partial
+CH23.THM013	2706	The optimal entropy range for the ordinary Legendre cut	proved	4	1	1		partial
+CH23.THM017	3187	Learning almost all the bits while learning almost nothing about location	proved	4	1	1		partial
+CH23.THM018	3375	A factorial obstruction to concentration on low-order spectra	proved	3	1	1		partial
+CH23.THM033	4658	From physical boundary to mixing on a lattice or a diagonal	proved	6	1	1		partial
+CH24.COR008	1513	Exponential mass convergence and logarithmic first hits	proved	6	1	1	Q02	partial
+CH24.PROP001	152	Shortest interval at minimal support	proved	2	1	1		partial
+CH24.PROP003	504	The largest variance under the same cap	proved	4	1	1		partial
+CH24.PROP004	698	The complexity law at a fixed vertical expenditure	proved	3	1	1		partial
+CH24.PROP005	894	Exact memory when all contracting labels are hidden	proved	4	1	1		partial
+CH24.PROP006	1086	Exponential supply within the sparse section	proved	5	1	1		partial
+CH24.PROP007	1271	A signed test on five trits of missing seeds	proved	7	1	1	Q04 Q05	partial
+CH24.PROP008	1477	A strict certificate for a numerical prefix	proved	4	1	1	Q02	partial
+CH24.THM002	282	From prime incidences to distinct integers	proved	3	1	1		partial
+CH24.THM003	456	Sharp relative accuracy at every starting integer	proved	4	1	1		partial
+CH24.THM005	846	The exact split between two possible root counts	proved	5	1	1		partial
+CH24.THM007	1213	Exact equilibrium and two recurrent tests	proved	6	1	1	Q04 Q05	partial
+CH25.COR001	508	The deficit forced by a last twin prime pair	proved	6	1	1	Q14	partial
+CH25.PROP006	1136	The accumulated rows remember the origin	proved	3	1	1	Q17	partial
+CH25.PROP016	3033	An explicit family of independent rows	proved	2	1	1		partial
+CH25.PROP021	4410	A general sequence and two opposite outcomes	proved	4	1	1	Q28	partial
+CH25.THM009	2208	A limit for the actual Pierpont shells	proved	4	1	1	Q20	partial
+CH25.THM018	3552	What changes with the resolution?	proved	4	1	1	Q22	partial
+CH25.THM024	4528	A single address across all heights	proved	4	1	1	Q23 Q28	partial
+CH26.COR002	840	Charging a shared layer only once	proved	4	1	1		partial
+CH26.COR010	3317	The first two corrections to the price	proved	1	1	1		partial
+CH26.PROP007	2241	Limits on either side of the half-window	proved	3	1	1		partial
+CH26.PROP009	2650	Two tangent prices can survive	proved	4	1	1		partial
+CH26.THM006	978	An exact test for approaching the upper limit	proved	4	1	1		partial
+CH26.THM015	3387	The sum of the digit prices and the correction for curvature	proved	6	1	1		partial
+CH26.THM021	4710	The spectrum from local counts alone	proved	3	1	1	Q24	partial
+CH27.COR007	1460	Independence of the endpoint and the case 10080	proved	3	1	1		partial
+CH27.COR010	2424	Joint observations and the two prime readings	proved	5	1	1	Q03	partial
+CH27.COR012	3236	The best search with a fixed budget in bits	proved	5	1	1		partial
+CH27.THM010	1869	One table gives two opposite answers	proved	3	1	1	Q29	partial
+CH03.THM004	800	Relative arithmetic dimensionality and complexity inversion	proved	4	0	0		partial
+CH03.THM005	853	Reciprocal inversions in two fixed radix charts	proved	4	0	0		partial
+CH04.COR001	212	The sign of the Fourier relabelling	proved	4	0	0		partial
+CH04.COR002	519	Fixed populations, longer populations and repeated splits	proved	3	0	0		partial
+CH04.COR003	749	Orientation on an exact prime-power conductor	proved	3	0	0		partial
+CH04.THM007	824	Exact folding of the infinite spectrum	proved	2	0	0		partial
+CH04.THM008	1083	The largest empty arc at almost all depths	proved	2	0	0		partial
+CH05.THM001	417	A first uniform rate for the Chinese Central Theorem	proved	4	0	0		partial
+CH06.COR002	630	Physical decay on the binary Double Hypercube	proved	3	0	0		partial
+CH06.COR003	859	How much vertical cost buys a prescribed precision?	proved	1	0	0		partial
+CH06.PROP002	291	Conditioning an exchange box on legality	proved	2	0	0		partial
+CH06.PROP004	954	What really contracts across overlapping faces	proved	2	0	0		partial
+CH07.COR005	1230	How a card can keep reproducing	proved	2	0	0		partial
+CH07.COR006	1353	What repeats across the whole tree?	proved	4	0	0		partial
+CH07.PROP001	155	Joining two μ-arithmetics across a shared prime	proved	2	0	0		partial
+CH07.PROP002	560	When only binary digits are requested	proved	3	0	0		partial
+CH07.PROP006	246	The binary cylinder of a mirror history	proved	2	0	0		partial
+CH07.THM010	1311	Aperiodic order and its exact diffraction	proved	2	0	0		partial
+CH08.COR002	682	Two arithmetic directions and the cost of counting the same integer twice	proved	3	0	0		partial
+CH08.COR006	1697	Uniform control when the number of observations grows	proved	2	0	0		partial
+CH08.THM007	861	Exact multiplicities in a three-direction atlas	proved	2	0	0		partial
+CH08.THM016	1864	Independent successive phases from every Muhammad row	proved	6	0	0		partial
+CH08.THM017	1946	Whole populations at arbitrary joint budgets	proved	4	0	0		partial
+CH09.COR001	291	Distinct births at simultaneous ternary and quinary precision	proved	3	0	0		partial
+CH09.COR003	1238	Exponential supply on the 27-phase wheel	proved	7	0	0		partial
+CH09.COR004	1470	A fully occupied half of the budget grid	proved	3	0	0		partial
+CH09.COR005	1610	Ternary levels of the Muhammad family	proved	4	0	0		partial
+CH09.COR007	2511	Complete phase periods inside long flights	proved	4	0	0		partial
+CH09.PROP003	663	The exact time to a fresh phase	proved	4	0	0		partial
+CH09.PROP008	2093	The price of testing five trits	proved	4	0	0		partial
+CH09.THM019	2141	Iterated folds with any prescribed A and C pattern	proved	3	0	0		partial
+CH09.THM024	2552	Short flights form an exponentially small share	proved	6	0	0		partial
+CH10.COR001	327	Strict loss of normalized Haarness on a coprime progression	proved	4	0	0		partial
+CH10.COR002	626	A sharper rate when all low-order marginals are Haar	proved	6	0	0		partial
+CH10.COR005	1042	What unit total mass permits	proved	4	0	0		partial
+CH10.COR006	1111	Persistent first-trit bias above the phase threshold	proved	5	0	0		partial
+CH10.PROP002	238	Fixed populations and moving resolutions	proved	4	0	0		partial
+CH10.PROP004	668	The entropy decay rate after pooling schedules	proved	4	0	0		partial
+CH10.THM004	500	Which transitions obey the exact production law?	proved	3	0	0		partial
+CH10.THM010	1379	Transfer from horizontal launches to consecutive vertical positions	proved	7	0	0		partial
+CH11.COR001	203	The smallest budgets that separate the four fields	proved	4	0	0		partial
+CH11.COR002	383	The exponent that concentrates a timing packet	proved	5	0	0		partial
+CH11.COR003	556	A Haar input and a mass-selected input can have disjoint typical sets	proved	4	0	0		partial
+CH11.COR004	744	The leading phase response survives physical weighting	proved	5	0	0		partial
+CH11.COR005	968	Certified error for the infinite physical mixture	proved	3	0	0		partial
+CH11.COR006	1175	Reversal of the weighted response at seven Vs	proved	3	0	0		partial
+CH11.COR007	1318	Entropy lost on passing to the parent	proved	3	0	0		partial
+CH11.THM006	1081	The first infinite row would have a simple pole	proved	5	0	0		partial
+CH11.THM010	1696	Haar balance forces doubling in consecutive physical bands	proved	10	0	0		partial
+CH12.COR001	164	The exact peak with all neutral residues retained	proved	2	0	0		partial
+CH12.COR003	686	Many central patterns at one exact V count in every final phase	proved	6	0	0		partial
+CH12.COR004	932	A bounded change from multiplier to physical weights	proved	6	0	0		partial
+CH12.COR005	1088	The exact large-prime criterion for joint temporal balance	proved	4	0	0		partial
+CH12.COR006	1295	Numerical rows inside a fertile class	proved	6	0	0		partial
+CH12.COR008	1763	Least action for a prescribed number of branch disagreements	proved	5	0	0		partial
+CH13.COR003	556	All quadratic invariants of an affine μ-arithmetic	proved	4	0	0		partial
+CH13.COR004	713	Correlation and dimension of the shifted columns	proved	3	0	0		partial
+CH13.COR005	884	Sharp amplification before the selected ACV row becomes Haar	proved	2	0	0		partial
+CH13.COR008	1411	The logarithmic loss is necessary	proved	3	0	0		partial
+CH13.PROP002	310	Sharp joint controls from directional tests	proved	2	0	0		partial
+CH13.PROP003	478	Repairing a permutation from failed pair tests	proved	2	0	0		partial
+CH13.THM004	627	The exact ambiguity of all squared mirror losses	proved	3	0	0		partial
+CH13.THM005	800	Exact loss when overlapping Baker images are pooled	proved	3	0	0		partial
+CH13.THM007	1124	Exact growth of the contribution of each root trit	proved	4	0	0		partial
+CH14.COR001	207	The two leading energy terms on a primorial period	proved	4	0	0		partial
+CH14.COR003	557	Unbounded improvement on relative prime regions	proved	4	0	0		partial
+CH14.COR004	728	Exactly when the normalized current becomes Gaussian	proved	2	0	0		partial
+CH14.COR005	957	Legal packets with simultaneous cancellation and a spacing cost	proved	5	0	0		partial
+CH14.COR006	1140	The parity correction and the large-cycle limit	proved	3	0	0		partial
+CH14.COR007	1310	Exact damping after lifting and completing the terminal tail	proved	3	0	0		partial
+CH14.COR008	1502	A recent height ceiling preserving almost every reached A in each phase	proved	3	0	0		partial
+CH14.LEM008	1369	A one-sided order hidden in the equal entrance counts	proved	1	0	0		partial
+CH14.THM008	1402	The missing population as an oriented boundary current	proved	2	0	0		partial
+CH15.COR002	447	Neither stationary law has a square-integrable Haar density	proved	4	0	0	Q09	partial
+CH15.COR003	733	Sharp tolerance for a forward weight error	proved	3	0	0		partial
+CH15.COR004	935	Exact protection under a conditional entropy budget	proved	3	0	0		partial
+CH15.COR005	1127	Successive thresholds for the overlap with joint Haar	proved	2	0	0		partial
+CH15.COR006	1293	Permanent mass after an arbitrarily long vertical continuation	proved	3	0	0		partial
+CH16.COR002	338	A signed permutation gives one exceptional cell	proved	4	0	0		partial
+CH16.COR004	702	The unique obstruction one phase short of guaranteed coverage	proved	2	0	0		partial
+CH16.COR005	962	A sharp integer threshold for covering every slice	proved	3	0	0		partial
+CH16.COR007	1319	Two incomplete legal images at one expenditure	proved	3	0	0		partial
+CH16.COR008	1530	Two generations suffice at the sharp radix	proved	2	0	0		partial
+CH16.PROP003	470	The least period is independent of every reduction choice	proved	3	0	0		partial
+CH17.COR002	382	A sharp plateau for one legal ACV choice	proved	3	0	0		partial
+CH17.COR003	615	A common direction needs only the endpoints	proved	3	0	0		partial
+CH17.COR004	889	The sharp compound loss at six cells	proved	2	0	0		partial
+CH17.COR005	1094	All common optima for two parallel rails	proved	3	0	0		partial
+CH17.COR006	1297	One stride for every digit of a nested spiral	proved	4	0	0		partial
+CH17.COR007	1518	Simultaneous balanced layers in the reduced tree	proved	4	0	0		partial
+CH17.COR008	1748	From the linear rail estimate to a square-root gain	proved	5	0	0		partial
+CH17.PROP003	570	Pair costs in logarithmically many divisions	proved	1	0	0		partial
+CH17.PROP004	849	One dilation suffices on a prime wheel	proved	3	0	0		partial
+CH17.PROP005	1054	A weighted choice on the divisor lattice	proved	3	0	0		partial
+CH17.PROP008	1704	A logarithmic loss is necessary for rigid packets	proved	2	0	0	Q11	partial
+CH17.THM005	1005	A single mirror with a saving along an entire chain	proved	1	0	0		partial
+CH17.THM007	1420	Compounding the savings through all horizontal letters	proved	5	0	0		partial
+CH18.COR001	193	A geometric criterion and a row witness	proved	4	0	0		partial
+CH18.COR002	367	A quantitative condition on a ragged edge	proved	4	0	0		partial
+CH18.COR004	738	Two different angular scales in the same volume	proved	6	0	0		partial
+CH18.COR005	993	Preserving both marginals while forcing agreement	proved	3	0	0		partial
+CH18.COR006	1169	Exponential approach to the mixture of prime clocks	proved	4	0	0		partial
+CH18.COR007	1356	Two length scales under a moving cutoff	proved	4	0	0		partial
+CH18.COR008	1556	An unmeasured row improves both bounds	proved	4	0	0		partial
+CH18.PROP005	896	How many centred factors can cooperate?	proved	3	0	0		partial
+CH19.COR003	618	Growing depth and growing ternary precision together	proved	2	0	0		partial
+CH19.COR004	815	How much of a physical box can be removed?	proved	2	0	0		partial
+CH19.COR005	1007	Uniform angular control inside each ancestry and trit class	proved	5	0	0		partial
+CH19.PROP001	194	A strict gain from combining two families of progressions	proved	2	0	0		partial
+CH19.PROP002	361	Every deeper merger preserves the acquired balance	proved	2	0	0		partial
+CH20.PROP001	182	Counting every subprimorial below a given error	proved	2	0	0		partial
+CH20.PROP005	1061	The exact pair test and a moving diagonal	proved	3	0	0		partial
+CH21.COR002	444	A change of maximizing conductor at one sixth	proved	2	0	0		partial
+CH21.COR004	868	Sharpness and the cost of changing the stride	proved	6	0	0		partial
+CH21.COR006	1299	Equal expenditure can attain the indivisible optimum	proved	7	0	0		partial
+CH21.THM008	1598	The limiting fluctuations of an ordinary translated interval	proved	5	0	0		partial
+CH22.COR001	235	The three lengths with the Legendre range at thirteen	proved	6	0	0		partial
+CH22.COR002	511	The sample cost of the compressed observation	proved	2	0	0		partial
+CH22.COR005	1330	How small can the two extremes become?	proved	2	0	0		partial
+CH22.COR006	1620	The local point process and successive gaps	proved	3	0	0		partial
+CH22.PROP003	779	When the variance is smaller than the approximation error	proved	3	0	0		partial
+CH23.COR009	2047	The switching threshold in a Legendre window	proved	5	0	0		partial
+CH23.COR012	2518	The sharp two-clock loss in the Legendre window	proved	3	0	0		partial
+CH23.COR013	3053	Why the clocks must change scale	proved	4	0	0		partial
+CH23.COR015	3506	No parking for families of public answers in the short window	proved	4	0	0		partial
+CH23.COR016	3937	When the loss of location compounds across scales	proved	3	0	0		partial
+CH23.PROP003	567	Exact worst discrepancy when each side makes complete turns	proved	3	0	0		partial
+CH23.PROP017	4707	When different directions really compound	proved	7	0	0		partial
+CH23.THM014	2760	Exactly when the hidden row conceals the most entropy loss	proved	6	0	0		partial
+CH23.THM022	3765	When the parking and diagonal restrictions reinforce one another	proved	4	0	0		partial
+CH23.THM039	5171	A last tick becomes a midpoint and a face toggle reverses the side	proved	3	0	0	Q12	partial
+CH24.CONJ001	1631	Polynomial stability below the first invisible size	open	2	0	0	Q01	partial
+CH24.CONJ002	1682	Exponential decay of the late Hurwitz mass	open	3	0	0	Q02	partial
+CH24.COR001	195	Shortest interval with unlimited support	proved	4	0	0		partial
+CH24.COR002	368	A hidden prime clock and an exact primality test	proved	5	0	0		partial
+CH24.COR003	549	How much can be removed after the sieve is read?	proved	4	0	0		partial
+CH24.COR004	743	A non-Gaussian limit for growing horizontal depth	proved	2	0	0		partial
+CH24.COR005	932	Arbitrarily many dense numerical components at exact equilibrium	proved	3	0	0		partial
+CH24.COR006	1128	Exact mixed phases with vanishing numerical occupation	proved	5	0	0		partial
+CH24.COR007	1317	A single colour suffices at the limit	proved	4	0	0	Q04 Q05	partial
+CH24.PROP002	333	The location and size of the prime divisor	proved	3	0	0		partial
+CH25.COR003	1772	Two directions through the same arithmetic volume	proved	6	0	0	Q17	partial
+CH25.COR006	3393	Exactly which targets pass every congruence test?	proved	2	0	0	Q22	partial
+CH25.COR008	4659	One failure, many failures and the price of a tail	proved	13	0	0	Q14	partial
+CH25.LEM005	770	Equal density, different prices	proved	6	0	0		partial
+CH25.PROP011	1890	A progression of prime Sierpiński coefficients	proved	1	0	0	Q19	partial
+CH25.THM010	2304	How much the late primes must pay	proved	4	0	0	Q20	partial
+CH25.THM012	2656	What order alone can determine	proved	6	0	0		partial
+CH25.THM015	3129	The sharp order of the number of independent signs	proved	4	0	0		partial
+CH25.THM016	3168	Taboos on the input prime	proved	5	0	0		partial
+CH25.THM019	3596	An ordinary address can be rarer than a void	proved	5	0	0		partial
+CH25.THM025	4573	Arbitrary prime patterns at Mersenne growth	proved	6	0	0	Q28	partial
+CH26.COR001	477	When can the layers be collected into factorials?	proved	1	0	0		partial
+CH26.COR003	1047	Two families with arbitrarily long trains	proved	3	0	0		partial
+CH26.COR005	1729	A complementary observation in the primorial block	proved	4	0	0		partial
+CH26.COR007	2290	The sign that would decide Robin’s criterion	proved	7	0	0		partial
+CH26.COR008	2779	Which record does an optimum set?	proved	4	0	0		partial
+CH26.COR009	3120	How much can a nearly optimal profile move?	proved	2	0	0		partial
+CH26.COR011	3488	At most one undecided prime in each layer	proved	6	0	0		partial
+CH26.COR014	4856	Recurring low margins and the local threshold	proved	4	0	0	Q24	partial
+CH26.PROP002	423	Breaking seven at the budget 210	proved	3	0	0		partial
+CH26.PROP004	731	The same volume counts planar lattices	proved	2	0	0		partial
+CH26.PROP015	4561	If RH fails, every finite margin recurs arbitrarily closely	proved	3	0	0		partial
+CH26.THM012	2723	All optimizing integers form a divisibility chain	proved	3	0	0		partial
+CH27.CONJ001	2468	The strong Primorial Conjecture	open	8	0	0	Q03	partial
+CH27.COR004	918	Effective choices without testing equality	proved	2	0	0		partial
+CH27.COR005	1000	The first exception fixes a narrow price interval	proved	3	0	0		partial
+CH27.COR009	2165	The cost of missing every later twin pair	proved	3	0	0		partial
+CH27.COR013	3434	The proportion of units measures continuity and the wait for certainty	proved	9	0	0		partial
+CH27.PROP003	800	The exact joint law on one address	proved	3	0	0		partial
+CH27.PROP004	1044	Boolean operations on the code	proved	3	0	0		partial
+CH27.PROP005	1220	An exact formula at every radius	proved	3	0	0		partial
+CH27.PROP007	2359	Which permutations can change the names cheaply?	proved	3	0	0		partial
+CH27.THM002	245	Why the price is logarithmic	proved	0	0	0		partial
+CH27.THM004	598	The sharp change in cost under disagreement	proved	2	0	0		partial
+CH27.THM011	1961	What the diagonal remembers about the primes	proved	3	0	0		partial
+CH27.THM017	3320	Every possible waiting law at constant score one	proved	4	0	0	Q30	partial

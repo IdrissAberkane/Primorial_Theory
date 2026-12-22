@@ -48,7 +48,7 @@
 | COR014 | `repeatedMinimum` | If $b-W\le e/2$ and $G-(a-W)\le e/2$, then $G\le a-b+e$. |
 | | `finiteTail` | For a discarded coefficient mass $0\le b\le r$ and discarded oscillation $-b\le y\le b$, the full deficit $(a+b)-(x+y)$ exceeds the truncated deficit $a-x$ by a quantity in $[0,2r]$. |
 
-**Partial formal coverage.** The unit uses natural numbers, rational parameters, arbitrary index types and finite lists. It verifies the displayed reductions for the indicated domains. The real logarithms, integration by parts for the prime staircase, prime estimates, existence of the optimizing profiles, limiting arguments, theorems of Robin and Nicolas, and recurrence of the zero phases enter through the written proofs and cited inputs. The universal sign in Robin’s criterion remains open.
+**Partial formal coverage.** The unit uses natural numbers, rational parameters, arbitrary index types and finite lists. It verifies the displayed reductions for the indicated domains. The real logarithms, integration by parts for the prime staircase, prime estimates, existence of the optimizing profiles, limiting arguments, theorems of Robin and Nicolas, and recurrence of the zero phases enter through the written proofs and cited inputs. The strict sign for all integers above 5040 follows from Robin’s criterion and the [external proof of RH](https://alpo.ge/remark.pdf).
 
 **SHA-256** `92a1c46213aafeac517d4ffdcca4a5c01688fa9fde17d23fec3b6b12c2a9fe30`
 

@@ -1,0 +1,60 @@
+<figure id="forest-lab" data-find="Grow a Mersenne forest" aria-labelledby="mf-title" hidden
+        style="background:#eff4ed;padding:clamp(.85rem,3vw,1.7rem);border-top:4px solid var(--teal);color:#163442">
+<div class="ax-kicker" id="mf-title">Grow a Mersenne forest</div>
+<p class="lab-key">Each edge carries a different prime. Keep the same candidate as the trees grow.</p>
+<div class="lab-controls">
+  <label>Roots <output id="mf-t" for="mf-roots"></output><input type="range" min="1" max="3" value="2" id="mf-roots"></label>
+  <label>Children per vertex <output id="mf-w" for="mf-width"></output><input type="range" min="2" max="3" value="2" id="mf-width"></label>
+  <label>Generations <output id="mf-d" for="mf-depth"></output><input type="range" min="1" max="4" value="4" id="mf-depth"></label>
+</div>
+<svg id="mf-trees" viewBox="0 0 760 240" width="100%" role="img"></svg>
+<div class="lab-readouts" aria-live="polite">
+  <span>Fresh tests<b id="mf-tests"></b></span>
+  <span>Mean at most<b id="mf-mean"></b></span>
+  <span>Excess at least<b id="mf-excess"></b></span>
+  <span>Volume at most<b>2<sup id="mf-power"></sup></b></span>
+</div>
+<figcaption id="mf-explain"></figcaption>
+</figure>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById('mf-'+id);
+  const scene = byId('trees');
+  const controls = ['roots','width','depth'].map(byId);
+  function shape(tag,attributes) {
+    const element = document.createElementNS('http://www.w3.org/2000/svg',tag);
+    for(const [key,value] of Object.entries(attributes)) element.setAttribute(key,value);
+    scene.appendChild(element);
+  }
+  function draw(){
+    const [t,w,d] = controls.map(input => input.valueAsNumber);
+    const counts = Array.from({length:d},(_,j) => t*w**(j+1));
+    const total = counts.reduce((x,y) => x+y,0);
+    scene.replaceChildren();
+    for(let i=0;i<t;i++){
+      const color = ['#17695f','#214f70','#a44d30'][i];
+      const width = 760/t-24, start=760*i/t+12;
+      const x = (n,j) => start+width*(j+0.5)/n;
+      const y = layer => 16+layer*208/d;
+      shape('circle',{cx:x(1,0),cy:y(0),r:8,fill:color});
+      for(let layer=1;layer<=d;layer++){
+        const n = w**layer;
+        for(let j=0;j<n;j++){
+          const px=x(n/w,Math.floor(j/w)),py=y(layer-1),cx=x(n,j),cy=y(layer);
+          shape('line',{x1:px,y1:py,x2:cx,y2:cy,stroke:color,'stroke-width':Math.max(1,4-layer*0.68)});
+          shape('circle',{cx,cy,r:Math.min(5,width/n*0.34),fill:color});
+        }
+      }
+    }
+    const label = t+(t===1?' root':' roots')+', '+w+' children per vertex and '+d+(d===1?' generation':' generations');
+    scene.setAttribute('aria-label',label+'. '+total+' edges.');
+    for(const [key,value] of Object.entries({t,w,d,tests:total,mean:total/2,excess:total/2,power:'−'+total}))
+      byId(key).textContent=value;
+    byId('explain').textContent=label+'. New tests by generation sum to '+total+' ('+counts.join(' + ')+'). The bounds use at most half the unit tuples per edge. No large repunits are evaluated.';
+  }
+  for(const input of controls) input.addEventListener('input',draw);
+  draw();
+  document.getElementById('forest-lab').hidden=false;
+})();
+</script>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="828" height="646" viewBox="0 0 828 646" role="img" aria-labelledby="spin-title spin-desc">
+<title id="spin-title">What keeping the prime reveals</title>
+<desc id="spin-desc">On a doubling window an old clock begins at x and ends at twice x modulo one. The entrance tent is higher than the exit tent between one third and two thirds. Twice their positive difference has height one, base one third and area one sixth.</desc>
+<rect width="828" height="646" rx="14" fill="#f3f5ef"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#143543">
+<text x="34" y="40" font-size="17" font-weight="bold" letter-spacing="2" fill="#056960">FINOGA · THE DOUBLING WINDOW</text>
+<text x="34" y="87" font-family="Georgia, serif" font-size="36" font-weight="bold">What keeping the prime reveals</text>
+<text x="34" y="124" font-size="20">An old clock enters at x and exits at twice x, reduced modulo one.</text>
+<path d="M75 162h46" stroke="#006d64" stroke-width="5"/>
+<path d="M469 162h46" stroke="#435da0" stroke-width="5" stroke-dasharray="9 5"/>
+<g font-size="20" font-weight="bold">
+<text x="130" y="169" fill="#006d64">Entrance g(x)</text>
+<text x="525" y="169" fill="#435da0">Exit g(2x)</text>
+</g>
+<g fill="none" stroke="#a3b6b5" stroke-width="1.5">
+<path d="M54 190v145h720M54 420v136h720"/>
+<path d="M54 199H774 M54 420H414 M294 244.3333V556 M534 244.3333V556 M414 199V556" stroke-dasharray="5 6"/>
+</g>
+<path d="M294 244.3333L414 199L534 244.3333L414 335Z" fill="#f4d0b4"/>
+<path d="M54 335L414 199L774 335" fill="none" stroke="#006d64" stroke-width="5" stroke-linejoin="round"/>
+<path d="M54 335L234 199L414 335L594 199L774 335" fill="none" stroke="#435da0" stroke-width="4" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<g fill="#993a15"><circle cx="294" cy="244.3333" r="5"/><circle cx="534" cy="244.3333" r="5"/></g>
+<g text-anchor="end" font-size="18"><text x="44" y="205">1/2</text><text x="44" y="340">0</text><text x="44" y="426">1</text><text x="44" y="562">0</text></g>
+<rect x="138" y="361" width="552" height="38" rx="8" fill="#f3f5ef"/>
+<text x="414" y="387" text-anchor="middle" fill="#903914" font-size="21" font-weight="bold">Double the gap where the entrance is higher.</text>
+<path d="M294 556L414 420L534 556Z" fill="#f4d0b4"/>
+<path id="spin-graph" d="M54 556H294L414 420L534 556H774" stroke="#993a15" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<g text-anchor="middle" font-size="19"><text x="54" y="586">0</text><text x="294" y="586">1/3</text><text x="414" y="586">1/2</text><text x="534" y="586">2/3</text><text x="774" y="586">1</text></g>
+<text x="175" y="493" font-size="23" text-anchor="middle" fill="#903914" font-weight="bold">h(x)</text>
+<text x="656" y="493" font-size="22" text-anchor="middle" fill="#903914" font-weight="bold">Area = 1/6</text>
+<text x="414" y="624" text-anchor="middle" font-size="19">On each old clock, q times the height differs from the extra count by at most two.</text>
+</g></svg>

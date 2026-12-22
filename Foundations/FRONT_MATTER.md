@@ -4,13 +4,15 @@
 
 **Idriss J. Aberkane, Ph.D**
 
-16 December 2026
+v0.2 · 22 December 2026
 
 ## Abstract
 
-An integer leaves a residue at every prime. How much of this address can we read before a short interval becomes distinguishable from a complete period? Over a primorial period the Chinese remainder theorem gives every possible address once. A shorter interval can still give each prime almost equal counts while missing most of the joint addresses. This book studies how the answer changes as we vary the population, the observation and the scale.
+On a complete primorial block, the Chinese remainder theorem gives every possible residue address exactly once. Now imagine that Maxwell’s demon has crowded the eligible addresses outside a chosen region. How much damage must this do to the balance we can observe inside it? For a pair of integers two steps apart in the Legendre window, even one address that escapes all the prime tests certifies twin primes.
 
-What could Maxwell’s demon do to concentrate a family of spectra? Keeping the directed successor forces a rotation of the wheel. Every deficit on an interval is an equal surplus outside it. We measure the broken symmetries of a concentrated family and the information gained by locating a member. A separate question asks how much of the original arrangement a reversible sorter must remember. Chapters 2 and 23 connect these questions through Peano rigidity, parking tariffs and the Kolmogorov description of the tensor.
+I call the approach **FINOGA**, after de Finetti, Noether and Galois. De Finetti asks which exchanges preserve the joint law of the observations. Noether directs our attention to the quantity conserved by a permitted motion. Galois asks which permutations respect the arithmetic relations. Adding one prime is an experiment in symmetry breaking. A mirror of the old survivors can remain perfect while the new prime strikes every one of them.
+
+The aim is to measure how much Haar balance persists on a specified arithmetic volume. Progressions may reach only part of a residue clock. In a region of a lattice the boundary can control the error. On the physical integers we must keep the actual origin. Chapters 2 and 23 connect these tests to the order of the addresses, the cost of a concentration and the description of the primorial tensor.
 
 Fix a positive integer $n$ and consider the angles $\{n/q\}$ as $q$ runs through the primes up to $\sqrt n$. The Chinese Central Theorem bounds the counting error in every prime band and angular interval by $O(\pi(\sqrt n)n^{-1/24})$. The denominator here is the size of the full row. In particular its mean angle tends to one half. CH05.THM002 proves a sharper estimate. Further integration and a terminal normalization give the Mersenne half-law in CH23.THM041. Selecting only candidates that survive a factor search changes the population.
 

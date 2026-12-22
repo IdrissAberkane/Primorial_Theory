@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="828" height="594" viewBox="0 0 828 594" role="img" aria-labelledby="lines-title lines-desc">
+<title id="lines-title">Where are the 24 empty windows?</title>
+<desc id="lines-desc">Knowing that 24 pairs are active at two leaves four candidate runs. Their residues modulo 42 put precisely the middle two runs on active lines at five. Each run has twelve launches.</desc>
+<rect width="828" height="594" rx="14" fill="#f3f5ef"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#143543">
+<text x="32" y="40" font-weight="bold" font-size="17" letter-spacing="2" fill="#00685e">FINOGA · THE TWO DIRECTIONS</text>
+<text x="31" y="89" font-family="Georgia, serif" font-size="36" font-weight="bold">Where are the 24 empty windows?</text>
+<text x="32" y="128" text-anchor="start" font-size="20" fill="#143543">At two, 24 active pairs account for all failures. Keep both ends for now.</text>
+<text x="32" y="169" text-anchor="start" font-size="21" fill="#345e97" font-weight="bold">1    Candidate launches on the wheel of 210</text>
+<g data-launch="3">
+<text x="129" y="212" text-anchor="middle" font-size="23" fill="#143543" font-weight="bold">3–14</text>
+<rect x="47" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="61" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="75" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="89" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="103" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="117" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="131" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="145" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="159" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="173" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="187" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="201" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<path d="M129 281v30m-7 -7l7 7 7 -7" fill="none" stroke="#718a8d" stroke-width="2.5"/>
+<text x="129" y="345" text-anchor="middle" font-size="23" fill="#00685e" font-weight="bold">3–14</text>
+<rect x="45" y="363" width="168" height="45" rx="6" fill="#00685e"/>
+<text x="129" y="393" text-anchor="middle" font-size="20" fill="white" font-weight="bold">Inactive</text>
+</g>
+<g data-launch="72">
+<text x="319" y="212" text-anchor="middle" font-size="23" fill="#143543" font-weight="bold">72–83</text>
+<rect x="237" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="251" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="265" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="279" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="293" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="307" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="321" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="335" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="349" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="363" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="377" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="391" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<path d="M319 281v30m-7 -7l7 7 7 -7" fill="none" stroke="#718a8d" stroke-width="2.5"/>
+<text x="319" y="345" text-anchor="middle" font-size="23" fill="#a33d1c" font-weight="bold">30–41</text>
+<rect x="235" y="363" width="168" height="45" rx="6" fill="#a33d1c"/>
+<text x="319" y="393" text-anchor="middle" font-size="20" fill="white" font-weight="bold">Active</text>
+</g>
+<g data-launch="108">
+<text x="509" y="212" text-anchor="middle" font-size="23" fill="#143543" font-weight="bold">108–119</text>
+<rect x="427" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="441" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="455" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="469" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="483" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="497" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="511" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="525" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="539" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="553" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="567" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="581" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<path d="M509 281v30m-7 -7l7 7 7 -7" fill="none" stroke="#718a8d" stroke-width="2.5"/>
+<text x="509" y="345" text-anchor="middle" font-size="23" fill="#a33d1c" font-weight="bold">24–35</text>
+<rect x="425" y="363" width="168" height="45" rx="6" fill="#a33d1c"/>
+<text x="509" y="393" text-anchor="middle" font-size="20" fill="white" font-weight="bold">Active</text>
+</g>
+<g data-launch="177">
+<text x="699" y="212" text-anchor="middle" font-size="23" fill="#143543" font-weight="bold">177–188</text>
+<rect x="617" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="631" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="645" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="659" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="673" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="687" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="701" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="715" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="729" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="743" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="757" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<rect x="771" y="229" width="11" height="41" rx="3" fill="#345e97"/>
+<path d="M699 281v30m-7 -7l7 7 7 -7" fill="none" stroke="#718a8d" stroke-width="2.5"/>
+<text x="699" y="345" text-anchor="middle" font-size="23" fill="#00685e" font-weight="bold">9–20</text>
+<rect x="615" y="363" width="168" height="45" rx="6" fill="#00685e"/>
+<text x="699" y="393" text-anchor="middle" font-size="20" fill="white" font-weight="bold">Inactive</text>
+</g>
+<text x="32" y="454" text-anchor="start" font-size="21" fill="#143543" font-weight="bold">2    Reduce each launch modulo 42</text>
+<text x="32" y="487" text-anchor="start" font-size="20" fill="#143543">At five, only lines 24 through 41 are active. Every line has a success.</text>
+<text x="32" y="517" text-anchor="start" font-size="20" fill="#143543">The inactive lines have only successes, eliminating the outer two runs.</text>
+<text x="32" y="565" text-anchor="start" font-size="21" fill="#a33d1c" font-weight="bold">Exactly 24 places remain. Every launch in 72–83 and 108–119 fails.</text>
+</g>
+</svg>

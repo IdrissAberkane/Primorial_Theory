@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="476" viewBox="0 0 1040 476" role="img" aria-labelledby="t d">
+<title id="t">Three Mersenne filters at the exponent list (1, 2) and k = 2</title>
+<desc id="d">Cumulative compulsory passes 1, 2, 3 against expected counts 0.111, 0.140, 0.148. Cumulative information costs 3.17, 8.28, 15.28 bits.</desc>
+<style>
+text{font-family:Arial,sans-serif;fill:#173546;text-anchor:middle;font-size:19px;font-variant-numeric:tabular-nums}
+.h{font-family:Georgia,serif;font-size:29px;font-weight:bold}
+.a{fill:#4c6570;font-size:17px}
+.data{fill:#0a665d;font-weight:bold}
+.n{fill:#9d3e2d;font-weight:bold;font-size:17px}
+.grid{stroke:#cad6d0;stroke-width:1.2}
+</style>
+<rect width="1040" height="476" rx="14" fill="#faf8ef"/>
+<text x="257" y="46" class="h">Passes after each filter</text><text x="780" y="46" class="h">Price of all passes</text>
+<text x="151" y="83" class="data">Required</text><text x="348" y="83" class="n">CRT mean</text>
+<text x="780" y="83" class="a">Cumulative cost in bits</text>
+<path d="M518 33V426" stroke="#d6dbd3"/>
+<path class="grid" d="M63 369H475"/><text x="42" y="375" class="a">0</text>
+<path class="grid" d="M63 290H475"/><text x="42" y="296" class="a">1</text>
+<path class="grid" d="M63 211H475"/><text x="42" y="217" class="a">2</text>
+<path class="grid" d="M63 132H475"/><text x="42" y="138" class="a">3</text>
+<path class="grid" d="M585 369H998"/><text x="562" y="375" class="a">0</text>
+<path class="grid" d="M585 309H998"/><text x="562" y="315" class="a">4</text>
+<path class="grid" d="M585 249H998"/><text x="562" y="255" class="a">8</text>
+<path class="grid" d="M585 189H998"/><text x="562" y="195" class="a">12</text>
+<path class="grid" d="M585 129H998"/><text x="562" y="135" class="a">16</text>
+<rect x="86" y="290" width="53" height="79" rx="3" fill="#18776a"/>
+<text x="112.5" y="278" class="data">1</text>
+<rect x="142" y="360.22222222222223" width="41" height="8.777777777777777" rx="2" fill="#b5543e"/>
+<text x="163" y="348.22222222222223" class="n">0.111</text>
+<rect x="613" y="321.4511249783653" width="73" height="47.548875021634686" rx="3" fill="#214b60"/>
+<text x="649.5" y="309.4511249783653" style="font-weight:bold">3.17</text>
+<text x="134" y="401">7</text><text x="649.5" y="401">7</text>
+<rect x="227" y="211" width="53" height="158" rx="3" fill="#18776a"/>
+<text x="253.5" y="199" class="data">2</text>
+<rect x="283" y="357.94" width="41" height="11.059999999999999" rx="2" fill="#b5543e"/>
+<text x="304" y="345.94" class="n">0.140</text>
+<rect x="754" y="244.75100288222615" width="73" height="124.24899711777385" rx="3" fill="#214b60"/>
+<text x="790.5" y="232.75100288222615" style="font-weight:bold">8.28</text>
+<text x="275" y="401">31</text><text x="790.5" y="401">31</text>
+<rect x="368" y="132" width="53" height="237" rx="3" fill="#18776a"/>
+<text x="394.5" y="120" class="data">3</text>
+<rect x="424" y="357.3229680020156" width="41" height="11.677031997984377" rx="2" fill="#b5543e"/>
+<text x="445" y="345.3229680020156" class="n">0.148</text>
+<rect x="895" y="139.74554983303176" width="73" height="229.25445016696824" rx="3" fill="#214b60"/>
+<text x="931.5" y="127.74554983303176" style="font-weight:bold">15.28</text>
+<text x="416" y="401">127</text><text x="931.5" y="401">127</text>
+<text x="265" y="445" class="a">Prime added</text><text x="790" y="445" class="a">Prime added</text>
+</svg>

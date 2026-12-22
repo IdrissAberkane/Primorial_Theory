@@ -1,0 +1,29 @@
+# Power menus, Beal and ABC
+
+These notes supplement the [tariff decisions](Tariffs.tsv) for all eleven declarations of MIX.S16–18 in [Primorial Mixing and Discrepancy Tariffs](../../NextVersion/Primorial_Mixing_and_Discrepancy_Tariffs.tex). They distinguish a fixed test, a change of its target and a search for a test selected from the observed arithmetic. The distinction affects both the count and the cost.
+
+## MIX.S16, L1727–1824
+
+Retain MIX.LEMMA025–026 and MIX.PROPOSITION012. One unrestricted residue has a floor or ceiling count. A joint turn is exact by CRT. The word “multiplicativity” at L1773 needs only multiplication of the independent local counts. An arbitrary product of residue indicators need not be a multiplicative arithmetic function.
+
+Reject MIX.LEMMA027 and MIX.THEOREM024–025 as universal inequalities. Equal raw counts need not remain equal after the other tests are imposed. The [existing construction](../Chapters/Tariffs.md#TARIFF.THM003) uses distinct increasing primes. POWER.THM001 uses only 3 and 7, with powers comparable in size. Every penultimate row has a single surviving child and every such row gives the same expected count after averaging the possible starts on its lifts. The joint last digits can nevertheless give an empty half. The [sharp gap theorem](../Chapters/Budget.md#BUDGET.THM001) remains sharp even with this restriction. For a prescribed nonzero stride the expanded clocks have extra low digits, all but one low label inaccessible. Compare [TARIFF.LEM001](../Chapters/Tariffs.md#TARIFF.LEM001) and [STEP.COR001](../Chapters/Stride.md#STEP.COR001). A zero stride instead gives a constant sequence.
+
+## MIX.S17, L1826–1942
+
+Keep MIX.THEOREM026 as an observation conditional on an attained target. For period one its length range is empty. MIX.COROLLARY010 at L1869–1876 must retain $1-\lfloor P^\alpha\rfloor/P$, which is at least $1-P^{\alpha-1}$. Specify consecutive intervals for the exact maximum. Arbitrary subsets of the integers can choose all their points on one congruence class.
+
+MIX.PROPOSITION013 follows from the one-clock edge calculation without the rejected product bound. MIX.LEMMA028 prices hitting each arc. Its gap proof should use a distance **greater** than $L$ to obtain $L$ unmarked consecutive sites. See [TARIFF.LEM002](../Chapters/Tariffs.md#TARIFF.LEM002) for a direct incidence count. At L1896–1941 distinguish hitting each arc from emptying all of them. The latter requires all classes. A strict deficit from the menu’s own mean on every translate contradicts averaging. A uniform half-depression requires zero mean. For integer $L=\lfloor P^\alpha\rfloor$ retain $\lceil P/L\rceil$ even in the hitting experiment.
+
+POWER.THM002 uses the joint image of both unit subgroups, with individual periods from [CH04.THM001](../../Chapters/CH04.md#CH04.THM001). The physical restriction below $M$ turns divisibility of the sum into equality. The last row and column are determined before any solution is known. The negatives in the counting bound require $-1$ in the joint image. POWER.COR001 charges one common shift of both arms. With independent shifts the overlap formula would change. Targets 35 and 22621 illustrate the finite congruence calculation only.
+
+## MIX.S18, L1945–2023
+
+**Revise the first clause of MIX.THEOREM027.** L1971–1975 gives a test at exponent zero which the definition at L1732–1737 does not impose. Even after rejecting the unused primes, the multiplier could have extra factors from the primes of the sum itself. The exact valuation test in POWER.PROP001 changes those clocks as well. The original count at L1977–1979 is the [two-floor count](../Chapters/Tariffs.md#TARIFF.PROP006). Its only possible positive discrepancy for a composite sum is $1/c$. This leaves negative discrepancies possible. A different, existential reading of L2013–2016 is settled positively. With density $1/c$ and period $c$ a suitably chosen target always gives absolute discrepancy at least one half because $y$ does not divide the window length. No ABC hypothesis is needed. The fixed zero target cannot be inferred from this.
+
+**Reject the proposed tariff deduction.** The upper bound on $y$ at L1956 cannot supply a lower bound at L2005–2009. The displayed rate would not even diverge when $\epsilon_0\ge1$. With unrestricted changes a complete small clock can always kill the test. With fixed period and density POWER.PROP001 gives the exact number of empty phases. With the arithmetic predicate prescribed on every integer, POWER.THM004 gives its minimum literal cost. POWER.COR003 sharpens the lower bound for small radicals. Its extremal examples impose only a condition on an integer and do not claim a sequence of exceptional coprime triples.
+
+**Use three clocks for a radical comparison.** POWER.THM003 uses pairwise coprimality twice, for the scalar label and for injectivity before reduction. The bins are chosen from a fixed partition. The conditioning moduli depend on the input. POWER.COR002 therefore gives an equivalent reformulation of ABC with a sharp four-bit loss, approached by powers of three and five at opposite residues modulo 343, leaving the central bound open. Its Beal consequence is a necessary cost under an assumed equality. Neither result assigns a uniform law to the physical target.
+
+## Finite evidence
+
+Run [powers.py](../Checks/powers.py) with Python 3.10 or later. It checks the fixed-prime construction including signed strides, compares the full exponent rectangle and its two arms, verifies the translated law on 242 attainable tests and checks the named collision. It independently computes three simultaneous readings and determinant labels for all coprime pairs through 70 and the larger example. It also checks signs, phase extrema, valuation masks and literal local costs through 180. The asymptotic constants use the prime number theorem and partial summation, independently of these finite checks.

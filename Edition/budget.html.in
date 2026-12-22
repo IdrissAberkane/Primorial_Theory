@@ -1,0 +1,18 @@
+<section id="bg-lab" hidden aria-labelledby="bg-title">
+  <h4 id="bg-title">Rearrange the survivors of 385</h4>
+  <p>Choose how many readings each clock allows. The upper strip takes consecutive additive coordinates. The lower takes consecutive physical residues. Both begin at zero.</p>
+  <div class="bg-controls">
+    <label>Mod 5 <select id="bg-5"></select></label>
+    <label>Mod 7 <select id="bg-7"></select></label>
+    <label>Mod 11 <select id="bg-11"></select></label>
+    <button id="bg-reset" type="button">Two each</button>
+  </div>
+  <div class="bg-stats" aria-live="polite">
+    <div>Forbidden classes<b id="bg-paid"></b></div>
+    <div>Survivor share<b id="bg-share"></b></div>
+    <div>Gap bound<b id="bg-limit"></b></div>
+  </div>
+  <div id="bg-strips"></div>
+  <p id="bg-detail"></p>
+  <p class="bg-key">Teal marks show survivors. The ochre band marks a longest empty run. Its loss is the run length times the survivor share.</p>
+</section>

@@ -11,13 +11,13 @@ The prime cutoff is $p$. Letters $q,r$ denote primes when indexing spectra. Resi
 | Symbol | Meaning |
 | --- | --- |
 | $\mathcal P_p,\ P=p\#$ | Primes $q\le p$ and their product $\prod_{q\le p}q$. |
-| $\Sigma_p(n)$ | Row $([n]_q)_{q\in\mathcal P_p}$ of the Primorial **matrix**. |
-| $\Sigma_{p,\mathbf k}(n)$ | Row $([n]_{q^{k_q}})_q$ of the prime-power **tensor**. Its space is the Cartesian product of residue rings with $k_q>0$. |
+| $\Sigma_p(n)$ | Spectrum $([n]_q)_{q\in\mathcal P_p}$ of the **primorial matrix**, with one remainder per cell. |
+| $\Sigma_{p,\mathbf k}(n)$ | Finite view $([n]_{q^{k_q}})_q$ of the **primorial tensor**, retaining $k_q$ low digits at each prime. Its space is the Cartesian product of residue rings with $k_q>0$. |
 | $Q,\ G_Q,\ U_Q$ | Finite resolution, $G_Q=\mathbb Z/Q\mathbb Z$ and its uniform probability. A cylinder specifies a residue at this resolution. |
 | $Q_S,\ S\subseteq\mathcal P_p$ | Square-free subprimorial $\prod_{q\in S}q$. The empty product is 1. Complementary vertex $P/Q_S$. |
 | $\widehat{\mathbb Z}$ | Profinite space $\prod_q\mathbb Z_q$ with compatible Haar probability. The full limit uses arbitrarily high powers of each prime. |
 
-[ARC#s03][] calls even the first-digit array a tensor. The matrix, tensor and fractal naming above follows the approved [ARC#s12][]. A square-free projection has no information about the second digit at a prime. See [GEN#P03][], [GEN#P06][] and [ISO#r37][].
+In the Euclidian layer write $n=qa+r$ with $0\le r<q$. The angle is $r/q$ in turns. Repeated division of the quotient recovers the entire base-$q$ numeral of $n\ge0$ in a tensor cell. The units digit gives the matrix cell. The squarefree spectrum alone does not determine the next digit over unrestricted integer lifts. For $q\mid P$ with $P$ squarefree, the $q$ lifts of one spectrum in $[0,qP)$ display all $q$ next digits since $P/q$ is invertible modulo $q$. On the restricted block $[0,P)$ each spectrum already determines the integer and hence every digit. See [GEN#P03][], [GEN#P06][] and [ISO#r37][].
 
 For $q$ dividing the square-free $P$, $e_q=(P/q)[(P/q)^{-1}]_q$ is a CRT idempotent modulo $P$, where the inverse is taken modulo $q$. Write $T_q f(n)=f(n+e_q)$, $\nabla_q=T_q-I$ and $R_S(n)=n-2\sum_{q\in S}e_q n\bmod P$. Sign reversal at 2 is trivial. A midpoint mirror on $[a,a+L)$ replaces the selected coordinates by $2a+L-1-n$. Specify the centre when measuring mirror defects.
 
@@ -44,7 +44,7 @@ For equally weighted $A(a,d,L)$ with $\gcd(d,Q)=1$, the source convention is $E_
 | Entropy | $\mathcal S_Q(\mu)=-\sum_r\mu(r)\log\mu(r)$ in nats, with $0\log 0=0$. Capacity $\log Q$. |
 | Normalized Haarness | $\mathcal H_Q=\mathcal S_Q/\log Q$ for $Q>1$. Negentropy $\mathcal N_Q=\log Q-\mathcal S_Q=D_{\rm KL}(\mu\Vert U_Q)$. |
 | Noetherian defect | $\mathcal B_g(\mu)=g_*\mu-\mu$ is a signed measure. Here $gh=g\circ h$ acts by $h$ first. |
-| Directional averaging | $\mathcal A_q=q^{-1}\sum_{j=0}^{q-1}T_q^j$ on the square-free tensor. This averages a coordinate of the **joint** law. |
+| Directional averaging | $\mathcal A_q=q^{-1}\sum_{j=0}^{q-1}T_q^j$ on the square-free matrix. This averages a coordinate of the **joint** law. |
 
 **Arithmodynamics** studies these entropies, constrained transformations and expenditure. A permutation, a coordinate average and a refinement of an observation are three different operations. Specify the measure before and after each operation. In particular, entropy and normalized Haarness have different denominators under refinement. See [GEN#P06][], [ARC#s03][], [ARC#s09][] and [ARC#s10][].
 

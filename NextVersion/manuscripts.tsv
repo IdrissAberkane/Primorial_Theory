@@ -1,0 +1,747 @@
+key	section	kind	first	last	title_or_incipit	source_label	compare	destination
+CRT.DEFINITION001	CRT.S02	definition	594	603	Canonical primorial block		CH01	Tensor
+CRT.DEFINITION002	CRT.S02	definition	620	634	Full CRT spectrum		CH01	Tensor
+CRT.THEOREM001	CRT.S02	theorem	640	655	CRT address rigidity	thm:crt-address	CH01	Tensor
+CRT.COROLLARY001	CRT.S02	corollary	712	716	Full-block Haar rigidity	cor:full-block-haar	CH01	Tensor
+CRT.DEFINITION003	CRT.S02	definition	731	746	Prime-base digit string		CH01	Tensor
+CRT.DEFINITION004	CRT.S02	definition	757	778	Primorial tensor		CH01	Tensor
+CRT.DEFINITION005	CRT.S02	definition	811	836	Prime menu and menu modulus		CH01	Tensor
+CRT.DEFINITION006	CRT.S02	definition	842	852	Haarness at declared resolution		CH01	Tensor
+CRT.WARNING001	CRT.S02	warning	854	860	Resolution must be declared		CH01	Tensor
+CRT.THEOREM002	CRT.S02	theorem	870	894	Menu Haar theorem	thm:menu-haar	CH01	Tensor
+CRT.COROLLARY002	CRT.S02	corollary	915	923	First conservation law	cor:first-conservation-law	CH01	Tensor
+CRT.THEOREM003	CRT.S02	theorem	936	956	Primorial tensor address and Haar theorem	thm:primorial-tensor-address-haar	CH01	Tensor
+CRT.DEFINITION007	CRT.S03	definition	1004	1011	Divisor hypercube		CH02	Tensor
+CRT.DEFINITION008	CRT.S03	definition	1019	1038	Menu inclusion		CH02	Tensor
+CRT.DEFINITION009	CRT.S03	definition	1048	1066	Menu projection		CH02	Tensor
+CRT.DEFINITION010	CRT.S03	definition	1068	1079	Fiber above a spectrum		CH02	Tensor
+CRT.THEOREM004	CRT.S03	theorem	1081	1099	Divisor hypercube projection theorem	thm:divisor-hypercube-projection	CH02	Tensor
+CRT.THEOREM005	CRT.S03	theorem	1145	1179	Nested fiber multiplicity theorem	thm:nested-fiber-multiplicity	CH02	Tensor
+CRT.COROLLARY003	CRT.S03	corollary	1210	1214	Conditional uniformity across the hypercube	cor:conditional-uniformity-hypercube	CH02	Tensor
+CRT.THEOREM006	CRT.S03	theorem	1241	1270	Recursive primorial block decomposition	thm:recursive-block-decomposition	CH02	Tensor
+CRT.THEOREM007	CRT.S03	theorem	1328	1348	Divisor hypercube theorem	thm:divisor-hypercube	CH02	Tensor
+CRT.DEFINITION011	CRT.S04	definition	1390	1408	Interval residue count		CH06	Tensor
+CRT.LEMMA001	CRT.S04	lemma	1412	1416	Length-\(D\) local Haar rigidity	lem:length-D-local-haar	CH06	Tensor
+CRT.DEFINITION012	CRT.S04	definition	1430	1444	Edge set of an interval		CH06	Tensor
+CRT.THEOREM008	CRT.S04	theorem	1446	1476	Interval floor/ceiling rigidity	thm:interval-floor-ceiling	CH06	Tensor
+CRT.COROLLARY004	CRT.S04	corollary	1507	1512	Boundary-only source of interval discrepancy	cor:boundary-only-discrepancy	CH06	Tensor
+CRT.PROPOSITION001	CRT.S04	proposition	1529	1544	Total variation form	prop:tv-interval-haar	CH06	Tensor
+CRT.COROLLARY005	CRT.S04	corollary	1583	1597	Resolution hierarchy	cor:resolution-hierarchy	CH06	Tensor
+CRT.WARNING002	CRT.S04	warning	1599	1608	Do not replace \(D_M\) by the largest prime		CH06	Tensor
+CRT.DEFINITION013	CRT.S04	definition	1618	1639	Allowed-set count and discrepancy		CH06	Tensor
+CRT.THEOREM009	CRT.S04	theorem	1641	1665	Allowed-set edge formula	thm:allowed-set-edge-formula	CH06	Tensor
+CRT.COROLLARY006	CRT.S04	corollary	1686	1700	Allowed-set discrepancy bounds	cor:allowed-set-bounds	CH06	Tensor
+CRT.COROLLARY007	CRT.S04	corollary	1734	1746	Complement parking identity	cor:complement-parking	CH06	Tensor
+CRT.DEFINITION014	CRT.S04	definition	1768	1789	Product taboo menu		CH06	Tensor
+CRT.THEOREM010	CRT.S04	theorem	1791	1823	Taboo-menu floor/ceiling bound	thm:taboo-menu-bound	CH06	Tensor
+CRT.DEFINITION015	CRT.S04	definition	1857	1872	Unit mask		CH06	Tensor
+CRT.THEOREM011	CRT.S04	theorem	1874	1903	Coprime-mask interval count	thm:coprime-mask-interval	CH06	Tensor
+CRT.COROLLARY008	CRT.S04	corollary	1918	1926	Full-block coprime density	cor:full-block-coprime-density	CH06	Tensor
+CRT.WARNING003	CRT.S04	warning	1933	1938	Permission is not primality		CH06	Tensor
+CRT.DEFINITION016	CRT.S04	definition	1948	1966	Permissible twin center		CH06	Tensor
+CRT.THEOREM012	CRT.S04	theorem	1968	2001	Twin-center permission count	thm:twin-center-permission-count	CH06	Tensor
+CRT.WARNING004	CRT.S04	warning	2035	2039	Twin-center permission is not the twin-prime theorem		CH06	Tensor
+CRT.THEOREM013	CRT.S04	theorem	2052	2073	First-order edge obstruction	thm:first-order-edge-obstruction	CH06	Tensor
+CRT.DEFINITION017	CRT.S05	definition	2137	2146	Canonical reduction		CH02	Tensor
+CRT.DEFINITION018	CRT.S05	definition	2148	2161	Translation flow		CH02	Tensor
+CRT.DEFINITION019	CRT.S05	definition	2163	2176	Peano successor		CH02	Tensor
+CRT.THEOREM014	CRT.S05	theorem	2178	2191	Peano diagonal flow	thm:peano-diagonal-flow	CH02	Tensor
+CRT.DEFINITION020	CRT.S05	definition	2223	2244	Normalized CRT basis element		CH02	Tensor
+CRT.DEFINITION021	CRT.S05	definition	2246	2259	CRT coordinate flow		CH02	Tensor
+CRT.THEOREM015	CRT.S05	theorem	2261	2277	CRT coordinate-flow rigidity	thm:crt-coordinate-flow	CH02	Tensor
+CRT.COROLLARY009	CRT.S05	corollary	2305	2329	Peano flow decomposes into CRT coordinate flows	cor:peano-coordinate-decomposition	CH02	Tensor
+CRT.DEFINITION022	CRT.S05	definition	2367	2386	Residue-quotient channel		CH02	Tensor
+CRT.DEFINITION023	CRT.S05	definition	2388	2401	Global wrap counter		CH02	Tensor
+CRT.DEFINITION024	CRT.S05	definition	2403	2422	Local base-\(q\) carry		CH02	Tensor
+CRT.THEOREM016	CRT.S05	theorem	2424	2461	General base-quotient transport identity	thm:base-quotient-transport	CH02	Tensor
+CRT.COROLLARY010	CRT.S05	corollary	2519	2538	Divisible-step Euclidean carry rigidity	cor:divisible-step-carry	CH02	Tensor
+CRT.THEOREM017	CRT.S05	theorem	2567	2611	Peano--Chinese--Euclidean compatibility	thm:pce-compatibility	CH02	Tensor
+CRT.THEOREM018	CRT.S05	theorem	2657	2684	Coordinate motion / quotient motion duality	thm:coordinate-quotient-duality	CH02	Tensor
+CRT.DEFINITION025	CRT.S05	definition	2737	2752	Future lift		CH02	Tensor
+CRT.THEOREM019	CRT.S05	theorem	2754	2792	Future-period lift identity	thm:future-period-lift	CH02	Tensor
+CRT.DEFINITION026	CRT.S05	definition	2846	2863	Depth-\(a\) truncation		CH02	Tensor
+CRT.THEOREM020	CRT.S05	theorem	2865	2908	Digit-depth carry transport	thm:digit-depth-carry-transport	CH02	Tensor
+CRT.WARNING005	CRT.S05	warning	2954	2960	Global wrap at genuine digit depth		CH02	Tensor
+CRT.PROPOSITION002	CRT.S05	proposition	2970	2989	Compatible transport implies fiber conservation	prop:compatible-transport-conservation	CH02	Tensor
+CRT.COROLLARY011	CRT.S05	corollary	3005	3019	Translation conservation of menu fibers	cor:translation-conservation-menu	CH02	Tensor
+CRT.DEFINITION027	CRT.S06	definition	3102	3125	Digit-depth menu		CH01	Tensor
+CRT.DEFINITION028	CRT.S06	definition	3127	3143	Digit-depth spectrum		CH01	Tensor
+CRT.DEFINITION029	CRT.S06	definition	3145	3160	Euclidean cylinder		CH01	Tensor
+CRT.THEOREM021	CRT.S06	theorem	3167	3196	Digit-depth cylinder equivalence	thm:digit-depth-cylinder-equivalence	CH01	Tensor
+CRT.DEFINITION030	CRT.S06	definition	3239	3271	Digit-depth discrepancy		CH01	Tensor
+CRT.THEOREM022	CRT.S06	theorem	3273	3317	Prime-power interval floor/ceiling theorem	thm:prime-power-interval-floor-ceiling	CH01	Tensor
+CRT.COROLLARY012	CRT.S06	corollary	3333	3347	Digit-depth total variation bound	cor:digit-depth-tv-bound	CH01	Tensor
+CRT.THEOREM023	CRT.S06	theorem	3365	3400	Full primorial block at digit-depth resolution	thm:full-block-digit-depth	CH01	Tensor
+CRT.EXAMPLE001	CRT.S06	example	3441	3462	Depth two in base \(2\) for \(P=30\)		CH01	Tensor
+CRT.PROPOSITION003	CRT.S06	proposition	3489	3500	Cyclic digit-depth transport	prop:cyclic-digit-depth-transport	CH01	Tensor
+CRT.WARNING006	CRT.S06	warning	3514	3519	Squarefree intuition is insufficient at digit depth		CH01	Tensor
+CRT.THEOREM024	CRT.S06	theorem	3528	3555	Euclidean cylinder theorem	thm:euclidean-cylinder-theorem	CH01	Tensor
+CRT.DEFINITION031	CRT.S07	definition	3611	3624	Permitted residue and permitted integer		CH22	Tensor
+CRT.DEFINITION032	CRT.S07	definition	3626	3640	Unit negation and mirror pair		CH22	Tensor
+CRT.THEOREM025	CRT.S07	theorem	3642	3654	Unit-mask closure under negation	thm:unit-negation-closure	CH22	Tensor
+CRT.THEOREM026	CRT.S07	theorem	3668	3675	No fixed points under unit negation	thm:no-fixed-points-unit-negation	CH22	Tensor
+CRT.THEOREM027	CRT.S07	theorem	3693	3707	Unit-mask mirror decomposition	thm:unit-mask-mirror-decomposition	CH22	Tensor
+CRT.EXAMPLE002	CRT.S07	example	3721	3740	The first mirror masks		CH22	Tensor
+CRT.THEOREM028	CRT.S07	theorem	3758	3775	Unit average centrality	thm:unit-average-centrality	CH22	Tensor
+CRT.THEOREM029	CRT.S07	theorem	3806	3835	Local unit-coordinate centrality	thm:local-unit-coordinate-centrality	CH22	Tensor
+CRT.COROLLARY013	CRT.S07	corollary	3874	3892	Full-block permitted centrality	cor:full-block-permitted-centrality	CH22	Tensor
+CRT.DEFINITION033	CRT.S07	definition	3910	3927	Primorial reflection		CH22	Tensor
+CRT.THEOREM030	CRT.S07	theorem	3929	3944	Negation symmetry conservation law	thm:negation-conservation	CH22	Tensor
+CRT.THEOREM031	CRT.S07	theorem	3974	3996	Prime permission theorem	thm:prime-permission	CH22	Tensor
+CRT.WARNING007	CRT.S07	warning	4019	4024	Permission layer		CH22	Tensor
+CRT.DEFINITION034	CRT.S07	definition	4034	4051	Lift of a residue class		CH22	Tensor
+CRT.DEFINITION035	CRT.S07	definition	4053	4064	Permission fertility		CH22	Tensor
+CRT.THEOREM032	CRT.S07	theorem	4066	4080	Uniform unit lift theorem	thm:uniform-unit-lift	CH22	Tensor
+CRT.COROLLARY014	CRT.S07	corollary	4115	4126	Equal fertility under prime extension	cor:equal-fertility-prime-extension	CH22	Tensor
+CRT.COROLLARY015	CRT.S07	corollary	4140	4155	Permission-level prime-spawning theorem	cor:permission-prime-spawning	CH22	Tensor
+CRT.EXAMPLE003	CRT.S07	example	4167	4190	The refinement \(6\to30\)		CH22	Tensor
+CRT.THEOREM033	CRT.S07	theorem	4199	4222	Mask symmetry persistence	thm:mask-symmetry-persistence	CH22	Tensor
+CRT.THEOREM034	CRT.S07	theorem	4255	4267	CRT product form of unit refinement	thm:unit-refinement-product-form	CH22	Tensor
+CRT.COROLLARY016	CRT.S07	corollary	4287	4299	Multi-step equal descendant fertility	cor:multi-step-equal-descendant-fertility	CH22	Tensor
+CRT.THEOREM035	CRT.S07	theorem	4325	4341	Multiplication-by-unit mixing	thm:multiplication-unit-mixing	CH22	Tensor
+CRT.COROLLARY017	CRT.S07	corollary	4361	4369	Multiplication by a later prime	cor:later-prime-mixing	CH22	Tensor
+CRT.COROLLARY018	CRT.S07	corollary	4376	4384	Uniform sieve-hit corollary	cor:uniform-sieve-hit	CH22	Tensor
+CRT.THEOREM036	CRT.S07	theorem	4415	4429	Permission-level prime-spawning theorem	thm:permission-level-prime-spawning	CH22	Tensor
+CRT.WARNING008	CRT.S07	warning	4440	4446	Permission fertility versus prime fertility		CH22	Tensor
+CRT.DEFINITION036	CRT.S08	definition	4469	4497	Circular unit-gap sequence		CH22	Tensor
+CRT.DEFINITION037	CRT.S08	definition	4499	4514	Gap support and gap grammar		CH22	Tensor
+CRT.DEFINITION038	CRT.S08	definition	4516	4530	Elementary richness measures		CH22	Tensor
+CRT.THEOREM037	CRT.S08	theorem	4542	4547	Even gap rigidity	thm:even-gap-rigidity	CH22	Tensor
+CRT.THEOREM038	CRT.S08	theorem	4562	4586	Mirror symmetry of the circular gap sequence	thm:mirror-gap-symmetry	CH22	Tensor
+CRT.THEOREM039	CRT.S08	theorem	4645	4662	Gap refinement grammar	thm:gap-refinement-grammar	CH22	Tensor
+CRT.THEOREM040	CRT.S08	theorem	4689	4709	Gap support persistence	thm:gap-support-persistence	CH22	Tensor
+CRT.COROLLARY019	CRT.S08	corollary	4735	4748	Nondecreasing primorial gap support	cor:nondecreasing-gap-support	CH22	Tensor
+CRT.CONJECTURE001	CRT.S08	conjecture	4760	4775	Strict gap-richness growth	conj:strict-gap-richness-growth	CH22	Tensor
+CRT.DEFINITION039	CRT.S08	definition	4825	4840	Offset constellation		CH22	Tensor
+CRT.DEFINITION040	CRT.S08	definition	4842	4856	Local obstruction count		CH22	Tensor
+CRT.DEFINITION041	CRT.S08	definition	4858	4868	\(D\)-admissibility		CH22	Tensor
+CRT.THEOREM041	CRT.S08	theorem	4870	4897	Constellation permission criterion	thm:constellation-permission	CH22	Tensor
+CRT.EXAMPLE004	CRT.S08	example	4938	4952	One prime candidate		CH22	Tensor
+CRT.EXAMPLE005	CRT.S08	example	4954	4979	Twin-prime centers		CH22	Tensor
+CRT.WARNING009	CRT.S08	warning	4981	4986	Permission only		CH22	Tensor
+CRT.DEFINITION042	CRT.S09	definition	5036	5040	\(p\)-roughness relative to \(P_n\)		CH20	Parking
+CRT.THEOREM042	CRT.S09	theorem	5042	5056	Permission equals roughness	thm:permission-equals-roughness	CH20	Parking
+CRT.DEFINITION043	CRT.S09	definition	5094	5107	Certification window		CH20	Parking
+CRT.DEFINITION044	CRT.S09	definition	5109	5117	Certified prime		CH20	Parking
+CRT.THEOREM043	CRT.S09	theorem	5119	5137	Legendre certification theorem	thm:legendre-certification	CH20	Parking
+CRT.THEOREM044	CRT.S09	theorem	5172	5199	Sharp certification boundary	thm:sharp-certification-boundary	CH20	Parking
+CRT.COROLLARY020	CRT.S09	corollary	5231	5243	Survivors inside the sharp window	cor:sharp-window-survivors	CH20	Parking
+CRT.COROLLARY021	CRT.S09	corollary	5263	5282	Legendre survivor count equals later-prime count	cor:legendre-survivor-count	CH20	Parking
+CRT.COROLLARY022	CRT.S09	corollary	5291	5316	Certified counts have the edge formula	cor:certified-counts-edge	CH20	Parking
+CRT.WARNING010	CRT.S09	warning	5325	5330	Exact but not automatically small relative error		CH20	Parking
+CRT.THEOREM045	CRT.S09	theorem	5339	5355	Mirror coprimality	thm:mirror-coprimality	CH20	Parking
+CRT.DEFINITION045	CRT.S09	definition	5368	5382	Low and anti-Legendre mirror windows		CH20	Parking
+CRT.THEOREM046	CRT.S09	theorem	5384	5395	Anti-Legendre permission symmetry	thm:anti-legendre-permission	CH20	Parking
+CRT.COROLLARY023	CRT.S09	corollary	5407	5431	Legendre survivors mirror to permitted high points	cor:legendre-survivors-mirror	CH20	Parking
+CRT.FAILEDCLAIM001	CRT.S09	failedclaim	5438	5460	Anti-Legendre primality symmetry	fail:anti-legendre-primality	CH20	Parking
+CRT.DEFINITION046	CRT.S09	definition	5476	5499	Survivors, primes, and false positives below \(X\)		CH20	Parking
+CRT.DEFINITION047	CRT.S09	definition	5501	5516	Certification precision		CH20	Parking
+CRT.THEOREM047	CRT.S09	theorem	5518	5537	First false-positive threshold	thm:first-false-positive-threshold	CH20	Parking
+CRT.DEFINITION048	CRT.S09	definition	5546	5554	Later-prime alphabet		CH20	Parking
+CRT.THEOREM048	CRT.S09	theorem	5556	5569	Composite structure of false positives	thm:false-positive-structure	CH20	Parking
+CRT.THEOREM049	CRT.S09	theorem	5593	5620	False-positive monoid	thm:false-positive-monoid	CH20	Parking
+CRT.THEOREM050	CRT.S09	theorem	5638	5661	First decay layer is semiprime	thm:first-decay-layer-semiprime	CH20	Parking
+CRT.COROLLARY024	CRT.S09	corollary	5681	5701	Precision decomposition	cor:precision-decomposition	CH20	Parking
+CRT.DEFINITION049	CRT.S10	definition	5797	5819	CRT representative		CH05	Parking
+CRT.DEFINITION050	CRT.S10	definition	5821	5843	Pegged menu		CH05	Parking
+CRT.DEFINITION051	CRT.S10	definition	5845	5855	Overshoot height		CH05	Parking
+CRT.DEFINITION052	CRT.S10	definition	5857	5874	Mirror spectrum		CH05	Parking
+CRT.THEOREM051	CRT.S10	theorem	5881	5902	All-\(-1\) overshoot	thm:all-minus-one-overshoot	CH05	Parking
+CRT.THEOREM052	CRT.S10	theorem	5915	5945	Mirror location theorem	thm:mirror-location	CH05	Parking
+CRT.COROLLARY025	CRT.S10	corollary	5970	5978	Unit overshoot pairing	cor:unit-overshoot-pairing	CH05	Parking
+CRT.THEOREM053	CRT.S10	theorem	5994	6016	Proper-divisor repetition theorem	thm:proper-divisor-repetition	CH05	Parking
+CRT.COROLLARY026	CRT.S10	corollary	6031	6039	Mirror repetition in larger blocks	cor:mirror-repetition	CH05	Parking
+CRT.THEOREM054	CRT.S10	theorem	6050	6070	Coarse peg refinement formula	thm:coarse-peg-refinement	CH05	Parking
+CRT.COROLLARY027	CRT.S10	corollary	6077	6085	Scale cost of unique location engineering	cor:scale-cost-unique-location	CH05	Parking
+CRT.THEOREM055	CRT.S10	theorem	6098	6119	Location engineering theorem	thm:location-engineering	CH05	Parking
+CRT.THEOREM056	CRT.S10	theorem	6137	6155	Overshoot--Haar shuttle	thm:overshoot-haar-shuttle	CH05	Parking
+CRT.DEFINITION053	CRT.S10	definition	6172	6181	Fixed-menu residue average		CH05	Parking
+CRT.DEFINITION054	CRT.S10	definition	6183	6198	Unconditioned Haar baseline		CH05	Parking
+CRT.THEOREM057	CRT.S10	theorem	6200	6213	Fixed-menu Haar baseline	thm:fixed-menu-haar-baseline	CH05	Parking
+CRT.THEOREM058	CRT.S10	theorem	6230	6247	Fixed-menu unit centrality	thm:fixed-menu-unit-centrality	CH05	Parking
+CRT.THEOREM059	CRT.S10	theorem	6256	6280	Fixed-menu interval average bound	thm:fixed-menu-interval-average	CH05	Parking
+CRT.DEFINITION055	CRT.S10	definition	6338	6347	Square-root prime menu		CH05	Parking
+CRT.DEFINITION056	CRT.S10	definition	6349	6362	Relative spectrum and raw CCT average		CH05	Parking
+CRT.DEFINITION057	CRT.S10	definition	6364	6374	Relative Haar baseline		CH05	Parking
+CRT.FAILEDCLAIM002	CRT.S10	failedclaim	6376	6425	Raw pointwise CCT	fail:raw-pointwise-cct	CH05	Parking
+CRT.DEFINITION058	CRT.S10	definition	6440	6455	Pegged relative instance		CH05	Parking
+CRT.DEFINITION059	CRT.S10	definition	6457	6478	Controlled and uncontrolled coordinates		CH05	Parking
+CRT.DEFINITION060	CRT.S10	definition	6480	6497	Controlled and uncontrolled averages		CH05	Parking
+CRT.THEOREM060	CRT.S10	theorem	6499	6515	Pegged/unpegged decomposition	thm:pegged-unpegged-decomposition	CH05	Parking
+CRT.COROLLARY028	CRT.S10	corollary	6538	6546	Controlled influence bound	cor:controlled-influence-bound	CH05	Parking
+CRT.DEFINITION061	CRT.S10	definition	6563	6570	New-prime burden		CH05	Parking
+CRT.THEOREM061	CRT.S10	theorem	6572	6589	New relative prime inclusion	thm:new-relative-prime-inclusion	CH05	Parking
+CRT.THEOREM062	CRT.S10	theorem	6603	6638	Overshoot dilution identity	thm:overshoot-dilution	CH05	Parking
+CRT.COROLLARY029	CRT.S10	corollary	6658	6694	All-\(-1\) primorial overshoot dilution	cor:all-minus-one-dilution	CH05	Parking
+CRT.THEOREM063	CRT.S10	theorem	6727	6752	Conditional pegging-dilution centrality bound	thm:conditional-pegging-dilution	CH05	Parking
+CRT.CONJECTURE002	CRT.S10	conjecture	6785	6815	Quantitative pegging-dilution CCT	conj:quantitative-pegging-dilution	CH05	Parking
+CRT.PROPOSITION004	CRT.S10	proposition	6849	6865	CCT--overshoot shuttle	prop:cct-overshoot-shuttle	CH05	Parking
+CRT.PROPOSITION005	CRT.S10	proposition	6874	6880	CCT--demon scale-cost shuttle	prop:cct-demon-shuttle	CH05	Parking
+CRT.DEFINITION062	CRT.S11	definition	6948	6965	Residue distribution		CH13	Tensor
+CRT.DEFINITION063	CRT.S11	definition	6967	6977	Haar distribution		CH13	Tensor
+CRT.DEFINITION064	CRT.S11	definition	6979	6989	Finite arithmodynamic entropy		CH13	Tensor
+CRT.DEFINITION065	CRT.S11	definition	6991	7005	Entropy defect		CH13	Tensor
+CRT.THEOREM064	CRT.S11	theorem	7007	7016	Haar--entropy equivalence	thm:haar-entropy-equivalence	CH13	Tensor
+CRT.PRINCIPLE001	CRT.S11	principle	7047	7058	First arithmodynamic principle: conservation	principle:arith-conservation	CH13	Tensor
+CRT.THEOREM065	CRT.S11	theorem	7060	7078	Full-block conservation and maximum entropy	thm:full-block-entropy-conservation	CH13	Tensor
+CRT.THEOREM066	CRT.S11	theorem	7104	7143	Interval entropy formula	thm:interval-entropy-formula	CH13	Tensor
+CRT.EXAMPLE006	CRT.S11	example	7169	7181	Intervals shorter than one period		CH13	Tensor
+CRT.THEOREM067	CRT.S11	theorem	7183	7203	Entropy defect bound	thm:entropy-defect-bound	CH13	Tensor
+CRT.PRINCIPLE002	CRT.S11	principle	7275	7286	Second arithmodynamic principle: edge-limited entropy defect	principle:edge-limited-entropy	CH13	Tensor
+CRT.WARNING011	CRT.S11	warning	7288	7294	Joint versus marginal entropy		CH13	Tensor
+CRT.DEFINITION066	CRT.S11	definition	7304	7335	Predicate partition entropy		CH13	Tensor
+CRT.THEOREM068	CRT.S11	theorem	7337	7350	Partition entropy cannot exceed residue entropy defect	thm:partition-entropy-monotonicity	CH13	Tensor
+CRT.COROLLARY030	CRT.S11	corollary	7384	7408	Allowed/forbidden entropy defect bound	cor:allowed-forbidden-entropy-bound	CH13	Tensor
+CRT.THEOREM069	CRT.S11	theorem	7430	7439	Entropy capacity increase under coprime refinement	thm:entropy-capacity-refinement	CH13	Tensor
+CRT.WARNING012	CRT.S11	warning	7450	7456	Entropy increase needs a declared comparison		CH13	Tensor
+CRT.DEFINITION067	CRT.S11	definition	7466	7487	Allowed-set density and specificity		CH13	Tensor
+CRT.DEFINITION068	CRT.S11	definition	7489	7503	Haar conditioning on an allowed set		CH13	Tensor
+CRT.THEOREM070	CRT.S11	theorem	7505	7525	Specificity cost of allowed-set selection	thm:specificity-cost	CH13	Tensor
+CRT.COROLLARY031	CRT.S11	corollary	7546	7562	Product-menu specificity is additive	cor:product-menu-specificity	CH13	Tensor
+CRT.EXAMPLE007	CRT.S11	example	7583	7605	Specificity of common masks		CH13	Tensor
+CRT.PRINCIPLE003	CRT.S11	principle	7607	7615	Third arithmodynamic principle: specificity cost	principle:specificity-cost	CH13	Tensor
+CRT.DEFINITION069	CRT.S11	definition	7622	7630	Degenerate menu		CH13	Tensor
+CRT.DEFINITION070	CRT.S11	definition	7632	7646	Absolute-zero residue predicate		CH13	Tensor
+CRT.THEOREM071	CRT.S11	theorem	7648	7665	Point-class entropy zero	thm:point-class-entropy-zero	CH13	Tensor
+CRT.THEOREM072	CRT.S11	theorem	7680	7702	Degenerate menus do not violate Haarness	thm:degenerate-menus	CH13	Tensor
+CRT.COROLLARY032	CRT.S11	corollary	7721	7738	Singleton CRT peg equals absolute-zero selection	cor:singleton-crt-absolute-zero	CH13	Tensor
+CRT.COROLLARY033	CRT.S11	corollary	7748	7764	Coarse peg residual entropy	cor:coarse-peg-residual-entropy	CH13	Tensor
+CRT.PROPOSITION006	CRT.S11	proposition	7784	7811	Entropy cost and parking	prop:entropy-cost-parking	CH13	Tensor
+CRT.DEFINITION071	CRT.S12	definition	7882	7907	First-order demon strategy		CH23	Parking
+CRT.DEFINITION072	CRT.S12	definition	7909	7920	Agglutination objective		CH23	Parking
+CRT.THEOREM073	CRT.S12	theorem	7926	7947	First-order demon edge bound	thm:first-order-demon-edge	CH23	Parking
+CRT.COROLLARY034	CRT.S12	corollary	7954	7965	First-order interval annihilation bound	cor:first-order-annihilation	CH23	Parking
+CRT.COROLLARY035	CRT.S12	corollary	7988	7998	Relative agglutination scale bound	cor:relative-agglutination-scale	CH23	Parking
+CRT.DEFINITION073	CRT.S12	definition	8022	8040	Residue parking ledger		CH23	Parking
+CRT.THEOREM074	CRT.S12	theorem	8042	8055	Partition parking conservation	thm:partition-parking-conservation	CH23	Parking
+CRT.THEOREM075	CRT.S12	theorem	8074	8089	Full-block parking conservation	thm:full-block-parking	CH23	Parking
+CRT.THEOREM076	CRT.S12	theorem	8112	8147	Divisor-hypercube parking conservation	thm:divisor-hypercube-parking	CH23	Parking
+CRT.COROLLARY036	CRT.S12	corollary	8175	8184	Full-block hypercube parking vanishes	cor:full-block-hypercube-parking	CH23	Parking
+CRT.DEFINITION074	CRT.S12	definition	8204	8227	First-order demon budget		CH23	Parking
+CRT.THEOREM077	CRT.S12	theorem	8229	8282	First-order demon budget theorem	thm:first-order-demon-budget	CH23	Parking
+CRT.DEFINITION075	CRT.S12	definition	8306	8318	Kolmogorov complexity convention		CH23	Parking
+CRT.DEFINITION076	CRT.S12	definition	8320	8330	Predicate as subset		CH23	Parking
+CRT.DEFINITION077	CRT.S12	definition	8332	8346	Lookup-table demon		CH23	Parking
+CRT.THEOREM078	CRT.S12	theorem	8348	8364	Lookup table cost	thm:lookup-table-cost	CH23	Parking
+CRT.DEFINITION078	CRT.S12	definition	8380	8390	Low-complexity demon		CH23	Parking
+CRT.THEOREM079	CRT.S12	theorem	8392	8424	Low-complexity predicate budget	thm:low-complexity-budget	CH23	Parking
+CRT.DEFINITION079	CRT.S12	definition	8452	8463	Information parking ticket		CH23	Parking
+CRT.THEOREM080	CRT.S12	theorem	8465	8486	Information parking ticket	thm:information-parking-ticket	CH23	Parking
+CRT.WARNING013	CRT.S12	warning	8503	8513	Low complexity is not randomness		CH23	Parking
+CRT.THEOREM081	CRT.S12	theorem	8524	8551	Simple bijection complexity invariance	thm:simple-bijection-complexity	CH23	Parking
+CRT.THEOREM082	CRT.S12	theorem	8563	8581	Predicate complexity under simple bijections	thm:predicate-complexity-bijection	CH23	Parking
+CRT.COROLLARY037	CRT.S12	corollary	8589	8595	Compressomorphism--demon cost shuttle, preliminary	cor:compressomorphism-demon-cost-prelim	CH23	Parking
+CRT.DEFINITION080	CRT.S13	definition	8642	8656	Declared compression background		CH23	Tensor
+CRT.DEFINITION081	CRT.S13	definition	8665	8685	Tensor state		CH23	Tensor
+CRT.DEFINITION082	CRT.S13	definition	8695	8709	Short map		CH23	Tensor
+CRT.DEFINITION083	CRT.S13	definition	8711	8724	Explicit tensor transport rule		CH23	Tensor
+CRT.DEFINITION084	CRT.S13	definition	8726	8741	Compressomorphism		CH23	Tensor
+CRT.DEFINITION085	CRT.S13	definition	8743	8758	Compression-compatible map		CH23	Tensor
+CRT.THEOREM083	CRT.S13	theorem	8765	8781	Peano flow is a compressomorphism	thm:peano-compressomorphism	CH23	Tensor
+CRT.THEOREM084	CRT.S13	theorem	8812	8829	CRT coordinate flows are compressomorphisms	thm:coordinate-flow-compressomorphism	CH23	Tensor
+CRT.COROLLARY038	CRT.S13	corollary	8848	8868	Translation group acts by compressomorphisms	cor:translation-group-compressomorphisms	CH23	Tensor
+CRT.THEOREM085	CRT.S13	theorem	8885	8893	Negation is a compressomorphism	thm:negation-compressomorphism	CH23	Tensor
+CRT.THEOREM086	CRT.S13	theorem	8917	8941	Unit multiplication is a compressomorphism	thm:unit-multiplication-compressomorphism	CH23	Tensor
+CRT.COROLLARY039	CRT.S13	corollary	8959	8963	Later-prime multiplication is compressive mixing	cor:later-prime-compressive-mixing	CH23	Tensor
+CRT.DEFINITION086	CRT.S13	definition	8978	8997	Reversible projection package		CH23	Tensor
+CRT.THEOREM087	CRT.S13	theorem	8999	9020	Menu projection is compression-compatible	thm:menu-projection-compression-compatible	CH23	Tensor
+CRT.COROLLARY040	CRT.S13	corollary	9041	9052	Forgetting one prime coordinate	cor:forget-one-prime-coordinate	CH23	Tensor
+CRT.THEOREM088	CRT.S13	theorem	9078	9129	Certified natural compressomorphisms	thm:natural-compressomorphism-catalogue	CH23	Tensor
+CRT.THEOREM089	CRT.S13	theorem	9152	9190	Compressomorphism conservation theorem	thm:compressomorphism-conservation	CH23	Tensor
+CRT.THEOREM090	CRT.S13	theorem	9217	9243	Low generative description of the primorial tensor	thm:low-generative-description	CH23	Tensor
+CRT.WARNING014	CRT.S13	warning	9262	9267	Generation is not storage		CH23	Tensor
+CRT.DEFINITION087	CRT.S13	definition	9276	9289	CRT displacement vector		CH23	Tensor
+CRT.DEFINITION088	CRT.S13	definition	9291	9298	Circular coordinate distance		CH23	Tensor
+CRT.DEFINITION089	CRT.S13	definition	9300	9312	Coordinate word metric		CH23	Tensor
+CRT.THEOREM091	CRT.S13	theorem	9314	9327	Coordinate word metric	thm:coordinate-word-metric	CH23	Tensor
+CRT.DEFINITION090	CRT.S13	definition	9350	9364	Coordinate word and geodesic		CH23	Tensor
+CRT.THEOREM092	CRT.S13	theorem	9366	9384	Coordinate geodesic length	thm:coordinate-geodesic-length	CH23	Tensor
+CRT.THEOREM093	CRT.S13	theorem	9404	9425	Translation geodesics	thm:translation-geodesics	CH23	Tensor
+CRT.DEFINITION091	CRT.S13	definition	9448	9460	Parallel transport along a coordinate path		CH23	Tensor
+CRT.THEOREM094	CRT.S13	theorem	9462	9479	Parallel transport is explicit	thm:parallel-transport-explicit	CH23	Tensor
+CRT.THEOREM095	CRT.S13	theorem	9491	9504	Coordinate commutator loops are flat	thm:coordinate-commutator-flat	CH23	Tensor
+CRT.DEFINITION092	CRT.S13	definition	9527	9545	Carry log		CH23	Tensor
+CRT.THEOREM096	CRT.S13	theorem	9547	9571	Carry curvature is low-complexity boundary data	thm:carry-curvature-low-complexity	CH23	Tensor
+CRT.THEOREM097	CRT.S13	theorem	9613	9628	Geometry--Hamiltonian transport shuttle	thm:geometry-hamiltonian-shuttle	CH23	Tensor
+CRT.CONJECTURE003	CRT.S13	conjecture	9639	9656	\(K^\infty\)-smoothness candidate	conj:k-infinity-smoothness	CH23	Tensor
+CRT.DEFINITION093	CRT.S14	definition	9705	9720	Mirror-paired permitted classes		CH25	Parking
+CRT.DEFINITION094	CRT.S14	definition	9722	9738	Permission fertility		CH25	Parking
+CRT.THEOREM098	CRT.S14	theorem	9740	9765	Exact permission symmetry over full masks	thm:gcct-full-permission-symmetry	CH25	Parking
+CRT.THEOREM099	CRT.S14	theorem	9792	9828	Interval permission symmetry bound	thm:gcct-interval-permission-bound	CH25	Parking
+CRT.THEOREM100	CRT.S14	theorem	9871	9891	Equal descendant fertility of old unit classes	thm:gcct-equal-descendant-fertility	CH25	Parking
+CRT.DEFINITION095	CRT.S14	definition	9924	9952	Certified-prime fertility		CH25	Parking
+CRT.THEOREM101	CRT.S14	theorem	9954	9978	Certification transfers permission counts to prime counts	thm:gcct-certification-transfer	CH25	Parking
+CRT.THEOREM102	CRT.S14	theorem	9989	10044	Certified mirror imbalance is a certifying-mask edge term	thm:certified-mirror-edge-term	CH25	Parking
+CRT.FAILEDCLAIM003	CRT.S14	failedclaim	10088	10126	Exact certified mirror fertility in short windows	fail:certified-mirror-equality	CH25	Parking
+CRT.DEFINITION096	CRT.S14	definition	10142	10161	Actual-prime fertility		CH25	Parking
+CRT.DEFINITION097	CRT.S14	definition	10163	10177	Fertility hierarchy		CH25	Parking
+CRT.CONJECTURE004	CRT.S14	conjecture	10179	10206	Grand Central Chinese theorem for actual primes	conj:actual-prime-gcct	CH25	Parking
+CRT.DEFINITION098	CRT.S15	definition	10322	10334	Poll sample		CH16	Parking
+CRT.DEFINITION099	CRT.S15	definition	10339	10354	Poll representativity defects		CH16	Parking
+CRT.DEFINITION100	CRT.S15	definition	10356	10369	Flat polling temperature		CH16	Parking
+CRT.DEFINITION101	CRT.S15	definition	10379	10389	Orbit poll sample		CH16	Parking
+CRT.DEFINITION102	CRT.S15	definition	10391	10401	Honest orbit sample		CH16	Parking
+CRT.DEFINITION103	CRT.S15	definition	10403	10415	Effective period		CH16	Parking
+CRT.DEFINITION104	CRT.S15	definition	10422	10434	Orbit edge		CH16	Parking
+CRT.THEOREM103	CRT.S15	theorem	10436	10471	Flat cycle sampling theorem	thm:flat-cycle-sampling	CH16	Parking
+CRT.THEOREM104	CRT.S15	theorem	10491	10521	Honest orbit representativity bound	thm:honest-orbit-representativity	CH16	Parking
+CRT.THEOREM105	CRT.S15	theorem	10556	10590	Simultaneous AP representativity	thm:simultaneous-ap-representativity	CH16	Parking
+CRT.THEOREM106	CRT.S15	theorem	10619	10648	Non-coprime progression quotient theorem	thm:non-coprime-progression	CH16	Parking
+CRT.DEFINITION105	CRT.S15	definition	10712	10723	Dust vector		CH16	Parking
+CRT.DEFINITION106	CRT.S15	definition	10725	10735	Edge dust capacity		CH16	Parking
+CRT.THEOREM107	CRT.S15	theorem	10737	10770	Edge dust capacity theorem	thm:edge-dust-capacity	CH16	Parking
+CRT.COROLLARY041	CRT.S15	corollary	10801	10816	Orbit edge dust capacity	cor:orbit-edge-dust-capacity	CH16	Parking
+CRT.DEFINITION107	CRT.S15	definition	10832	10842	Variance and tightness		CH16	Parking
+CRT.THEOREM108	CRT.S15	theorem	10844	10862	Variance--tightness cancellation	thm:variance-tightness-cancellation	CH16	Parking
+CRT.DEFINITION108	CRT.S15	definition	10896	10906	Zero-depth		CH16	Parking
+CRT.DEFINITION109	CRT.S15	definition	10908	10919	Divisor epicenter		CH16	Parking
+CRT.THEOREM109	CRT.S15	theorem	10921	10930	Divisor epicenter theorem	thm:divisor-epicenter	CH16	Parking
+CRT.EXAMPLE008	CRT.S15	example	10949	10967	The central epicenter \(P/2\)		CH16	Parking
+CRT.DEFINITION110	CRT.S15	definition	11002	11016	Divisor-hypercube edge ledger		CH16	Parking
+CRT.THEOREM110	CRT.S15	theorem	11018	11038	Divisor-hypercube edge ledger theorem	thm:divisor-hypercube-edge-ledger	CH16	Parking
+CRT.THEOREM111	CRT.S15	theorem	11063	11095	Edge dust specificity theorem	thm:edge-dust-specificity	CH16	Parking
+CRT.DEFINITION111	CRT.S15	definition	11151	11156	Boundary complexity		CH16	Parking
+CRT.THEOREM112	CRT.S15	theorem	11158	11173	Low-boundary polling bound	thm:low-boundary-polling	CH16	Parking
+CRT.THEOREM113	CRT.S15	theorem	11232	11253	Dust covariance	thm:dust-covariance	CH16	Parking
+CRT.THEOREM114	CRT.S15	theorem	11265	11289	Compressomorphisms transport representativity	thm:compressomorphisms-transport-representativity	CH16	Parking
+CRT.THEOREM115	CRT.S15	theorem	11318	11337	Temporal unit non-stickiness	thm:temporal-unit-nonstickiness	CH16	Parking
+CRT.DEFINITION112	CRT.S15	definition	11374	11395	Binary poll defect		CH16	Parking
+CRT.DEFINITION113	CRT.S15	definition	11397	11408	Predicate poll temperature		CH16	Parking
+CRT.THEOREM116	CRT.S15	theorem	11410	11441	Binary poll entropy lemma	thm:binary-poll-entropy	CH16	Parking
+CRT.PROPOSITION007	CRT.S15	proposition	11475	11502	Legendre low-order poll constants, analytic input	prop:legendre-poll-constants	CH16	Parking
+CRT.EXAMPLE009	CRT.S15	example	11528	11546	One and two taboo constants		CH16	Parking
+CRT.THEOREM117	CRT.S15	theorem	11553	11581	Representative geometry emergence theorem	thm:representative-geometry-emergence	CH16	Parking
+CRT.THEOREM118	CRT.S15	theorem	11594	11602	Compressive flatness--representativity shuttle	thm:compressive-flatness-representativity-shuttle	CH16	Parking
+CRT.CONJECTURE005	CRT.S16	conjecture	11681	11699	Strict gap-richness growth	conj:future-strict-gap-richness	CH24	Tensor
+CRT.CONJECTURE006	CRT.S16	conjecture	11720	11754	Certification decay density	conj:future-certification-decay	CH24	Tensor
+CRT.CONJECTURE007	CRT.S16	conjecture	11779	11814	Quantitative corrected CCT	conj:future-corrected-cct	CH24	Tensor
+CRT.CONJECTURE008	CRT.S16	conjecture	11832	11852	Low-complexity demon bound with non-alignment	conj:future-low-complexity-demon	CH24	Tensor
+CRT.CONJECTURE009	CRT.S16	conjecture	11871	11888	\(K^\infty\)-smoothness of the primorial tensor	conj:future-k-infinity	CH24	Tensor
+CRT.CONJECTURE010	CRT.S16	conjecture	11910	11937	Actual-prime Grand Central Chinese theorem	conj:future-actual-gcct	CH24	Tensor
+CRT.CONJECTURE011	CRT.S16	conjecture	11960	11984	Coordinate-box representativity	conj:future-coordinate-box	CH24	Tensor
+CRT.CONJECTURE012	CRT.S16	conjecture	12003	12014	Variance epicenter non-locking	conj:future-variance-nonlocking	CH24	Tensor
+NPT.DEFINITION001	NPT.S02	definition	118	131	Prime menu		CH01	Tensor
+NPT.DEFINITION002	NPT.S02	definition	137	147	Canonical prime menu		CH01	Tensor
+NPT.DEFINITION003	NPT.S02	definition	157	171	Primorial block		CH01	Tensor
+NPT.DEFINITION004	NPT.S02	definition	177	187	Finite prime torus		CH01	Tensor
+NPT.DEFINITION005	NPT.S03	definition	195	200	Full spectrum		CH01	Tensor
+NPT.DEFINITION006	NPT.S03	definition	206	229	Partial spectrum		CH01	Tensor
+NPT.DEFINITION007	NPT.S04	definition	241	260	Primorial matrix		CH01	Tensor
+NPT.DEFINITION008	NPT.S04	definition	268	284	Primorial tensor		CH01	Tensor
+NPT.DEFINITION009	NPT.S04	definition	292	312	Nested primorial tensor		CH01	Tensor
+NPT.DEFINITION010	NPT.S04	definition	318	334	Ordered branch		CH01	Tensor
+NPT.DEFINITION011	NPT.S05	definition	342	376	Mixed-radix digits		CH01	Tensor
+NPT.THEOREM001	NPT.S05	theorem	382	401	Mixed-radix expansion		CH01	Tensor
+NPT.COROLLARY001	NPT.S05	corollary	445	460	Mixed-radix bijection on a full block		CH01	Tensor
+NPT.THEOREM002	NPT.S05	theorem	478	509	CRT coordinates from mixed-radix digits		CH01	Tensor
+NPT.THEOREM003	NPT.S05	theorem	535	575	Mixed-radix digits from CRT coordinates		CH01	Tensor
+NPT.COROLLARY002	NPT.S05	corollary	622	640	Two coordinate languages for one block		CH01	Tensor
+NPT.LEMMA001	NPT.S06	lemma	652	662	Single-row periodicity		CH01	Tensor
+NPT.THEOREM004	NPT.S06	theorem	686	700	Full spectrum periodicity		CH01	Tensor
+NPT.COROLLARY003	NPT.S06	corollary	731	741	Matrix periodicity		CH01	Tensor
+NPT.LEMMA002	NPT.S07	lemma	753	762	Coprime product divisibility		CH01	Tensor
+NPT.THEOREM005	NPT.S07	theorem	792	815	Spectral reconstruction		CH01	Tensor
+NPT.THEOREM006	NPT.S07	theorem	846	865	Chinese remainder rigidity		CH01	Tensor
+NPT.DEFINITION012	NPT.S08	definition	918	926	Finite Haar measure		CH01	Tensor
+NPT.LEMMA003	NPT.S08	lemma	932	942	Translation invariance of finite Haar measure		CH01	Tensor
+NPT.DEFINITION013	NPT.S08	definition	965	977	Perfect Haarness		CH01	Tensor
+NPT.THEOREM007	NPT.S08	theorem	983	1001	Full Haar rigidity		CH01	Tensor
+NPT.DEFINITION014	NPT.S08	definition	1027	1044	Coordinate projection		CH01	Tensor
+NPT.THEOREM008	NPT.S08	theorem	1050	1076	Partial Haar rigidity in a full block		CH01	Tensor
+NPT.THEOREM009	NPT.S08	theorem	1106	1120	Partial Haar rigidity at its own scale		CH01	Tensor
+NPT.DEFINITION015	NPT.S09	definition	1156	1173	Divisor attached to a prime subset		CH02	Tensor
+NPT.THEOREM010	NPT.S09	theorem	1179	1199	Divisor hypercube rigidity		CH02	Tensor
+NPT.THEOREM011	NPT.S09	theorem	1231	1242	Divisibility order is inclusion order		CH02	Tensor
+NPT.THEOREM012	NPT.S09	theorem	1263	1276	Meet and join of divisor scales		CH02	Tensor
+NPT.DEFINITION016	NPT.S10	definition	1304	1312	Finite sigma-algebra		CH01	Tensor
+NPT.DEFINITION017	NPT.S10	definition	1318	1336	Spectrum sigma-algebra		CH01	Tensor
+NPT.DEFINITION018	NPT.S10	definition	1342	1349	Atoms of \(\mathcal F_S\)		CH01	Tensor
+NPT.THEOREM013	NPT.S10	theorem	1355	1360	Uniform atoms		CH01	Tensor
+NPT.THEOREM014	NPT.S10	theorem	1373	1384	Sigma-algebra inclusion rigidity		CH01	Tensor
+NPT.DEFINITION019	NPT.S10	definition	1413	1419	Join of finite sigma-algebras		CH01	Tensor
+NPT.THEOREM015	NPT.S10	theorem	1425	1438	Meet and join of spectrum sigma-algebras		CH01	Tensor
+NPT.THEOREM016	NPT.S11	theorem	1561	1587	Scale numerology		CH01	Tensor
+NPT.THEOREM017	NPT.S11	theorem	1618	1620	Haar--sigma-algebra complementarity		CH01	Tensor
+NPT.COROLLARY004	NPT.S11	corollary	1637	1647	Nested scale balance inside the divisor hypercube		CH01	Tensor
+NPT.DEFINITION020	NPT.S12	definition	1676	1695	Peano successor		CH02	Tensor
+NPT.DEFINITION021	NPT.S12	definition	1701	1719	Diagonal torus rotation		CH02	Tensor
+NPT.THEOREM018	NPT.S12	theorem	1725	1739	Peano rigidity		CH02	Tensor
+NPT.COROLLARY005	NPT.S12	corollary	1768	1778	Single-cycle rigidity		CH02	Tensor
+NPT.THEOREM019	NPT.S12	theorem	1802	1823	Local Peano rigidity		CH02	Tensor
+NPT.DEFINITION022	NPT.S13	definition	1851	1874	Mixed-radix odometer		CH02	Tensor
+NPT.THEOREM020	NPT.S13	theorem	1880	1894	Peano--odometer conjugacy		CH02	Tensor
+NPT.DEFINITION023	NPT.S14	definition	1958	1976	Torus translation		CH02	Tensor
+NPT.THEOREM021	NPT.S14	theorem	1986	1992	Global translation rigidity		CH02	Tensor
+NPT.THEOREM022	NPT.S14	theorem	2008	2026	Local-global translation compatibility		CH02	Tensor
+NPT.COROLLARY006	NPT.S14	corollary	2058	2064	Translations preserve partial Haarness		CH02	Tensor
+NPT.DEFINITION024	NPT.S15	definition	2094	2117	Residue constraint		CH02	Tensor
+NPT.THEOREM023	NPT.S15	theorem	2123	2132	Constraint size		CH02	Tensor
+NPT.DEFINITION025	NPT.S15	definition	2149	2162	Cylinder set		CH02	Tensor
+NPT.THEOREM024	NPT.S15	theorem	2168	2185	Cylinder size formula		CH02	Tensor
+NPT.DEFINITION026	NPT.S15	definition	2216	2229	Rotation of a constraint		CH02	Tensor
+NPT.THEOREM025	NPT.S15	theorem	2231	2253	Constraint rotation rigidity		CH02	Tensor
+NPT.THEOREM026	NPT.S15	theorem	2283	2302	Peano transport of constraints		CH02	Tensor
+NPT.DEFINITION027	NPT.S15	definition	2324	2343	Permutation of a prime menu		CH02	Tensor
+NPT.THEOREM027	NPT.S15	theorem	2349	2359	Permutation covariance		CH02	Tensor
+NPT.DEFINITION028	NPT.S15	definition	2384	2393	Translation symmetry group		CH02	Tensor
+NPT.THEOREM028	NPT.S15	theorem	2395	2408	Simple transitivity of translations		CH02	Tensor
+NPT.DEFINITION029	NPT.S16	definition	2436	2453	Divisibility stratum		CH02	Tensor
+NPT.THEOREM029	NPT.S16	theorem	2459	2468	Size of divisibility strata		CH02	Tensor
+NPT.DEFINITION030	NPT.S16	definition	2489	2505	Exact divisibility profile		CH02	Tensor
+NPT.THEOREM030	NPT.S16	theorem	2511	2522	Size of exact divisibility profiles		CH02	Tensor
+NPT.DEFINITION031	NPT.S16	definition	2546	2551	Reduced residue stratum		CH02	Tensor
+NPT.THEOREM031	NPT.S16	theorem	2553	2570	Reduced residue product		CH02	Tensor
+NPT.THEOREM032	NPT.S16	theorem	2601	2603	Sieve-face rigidity		CH02	Tensor
+NPT.DEFINITION032	NPT.S17	definition	2631	2647	Row quotient and row residue		CH01	Tensor
+NPT.THEOREM033	NPT.S17	theorem	2653	2671	One-step carry rule		CH01	Tensor
+NPT.THEOREM034	NPT.S17	theorem	2723	2740	Multi-step quotient-residue update		CH01	Tensor
+NPT.DEFINITION033	NPT.S18	definition	2790	2804	Finite branch product		CH01	Tensor
+NPT.THEOREM035	NPT.S18	theorem	2810	2831	Finite branch expansion		CH01	Tensor
+NPT.THEOREM036	NPT.S18	theorem	2870	2890	Branch reconstruction		CH01	Tensor
+NPT.THEOREM037	NPT.S18	theorem	2914	2920	Termination of branches		CH01	Tensor
+NPT.DEFINITION034	NPT.S18	definition	2956	2958	Subtree rooted at a quotient		CH01	Tensor
+NPT.THEOREM038	NPT.S18	theorem	2964	2966	Nested self-similarity		CH01	Tensor
+NPT.THEOREM039	NPT.S18	theorem	2990	3000	Tree coherence		CH01	Tensor
+NPT.DEFINITION035	NPT.S19	definition	3022	3040	Quotient map along a branch		CH01	Tensor
+NPT.LEMMA004	NPT.S19	lemma	3046	3051	Terminal quotient as floor division		CH01	Tensor
+NPT.THEOREM040	NPT.S19	theorem	3086	3100	Exact quotient-block lifting		CH01	Tensor
+NPT.THEOREM041	NPT.S19	theorem	3126	3152	Nested Haar rigidity		CH01	Tensor
+NPT.COROLLARY007	NPT.S19	corollary	3176	3182	Nested full Haar rigidity		CH01	Tensor
+NPT.LEMMA005	NPT.S20	lemma	3202	3223	Residue counts in an arbitrary interval		CH06	Tensor
+NPT.THEOREM042	NPT.S20	theorem	3249	3271	Boundary rigidity for partial spectra		CH06	Tensor
+NPT.COROLLARY008	NPT.S20	corollary	3290	3298	Boundary discrepancy bound		CH06	Tensor
+NPT.THEOREM043	NPT.S20	theorem	3320	3338	Boundary rigidity at quotient nodes		CH06	Tensor
+NPT.DEFINITION036	NPT.S21	definition	3362	3375	Bit length		CH23	Tensor
+NPT.DEFINITION037	NPT.S21	definition	3381	3389	Generating description		CH23	Tensor
+NPT.DEFINITION038	NPT.S21	definition	3395	3410	Raw size		CH23	Tensor
+NPT.THEOREM044	NPT.S21	theorem	3416	3432	Global compressive rigidity of the primorial matrix		CH23	Tensor
+NPT.THEOREM045	NPT.S21	theorem	3460	3470	Global compressive rigidity of the primorial tensor		CH23	Tensor
+NPT.THEOREM046	NPT.S21	theorem	3497	3514	Global compressive rigidity of the nested primorial tensor		CH23	Tensor
+NPT.DEFINITION039	NPT.S21	definition	3546	3550	Compressibility geometry		CH23	Tensor
+NPT.THEOREM047	NPT.S21	theorem	3556	3558	Local compressive rigidity		CH23	Tensor
+NPT.DEFINITION040	NPT.S22	definition	3594	3608	Boolean ring of subsets		CH23	Tensor
+NPT.DEFINITION041	NPT.S22	definition	3614	3628	Elementary primorial descriptions		CH23	Tensor
+NPT.DEFINITION042	NPT.S22	definition	3634	3644	Primorial description complexity		CH23	Tensor
+NPT.DEFINITION043	NPT.S22	definition	3650	3660	Filtered compressibility classes		CH23	Tensor
+NPT.THEOREM048	NPT.S22	theorem	3666	3672	Description completeness		CH23	Tensor
+NPT.THEOREM049	NPT.S22	theorem	3692	3718	Compressibility algebra inequalities		CH23	Tensor
+NPT.THEOREM050	NPT.S22	theorem	3751	3765	Cylinder compression		CH23	Tensor
+NPT.DEFINITION044	NPT.S23	definition	3787	3804	Transversal cylinder sets		CH23	Tensor
+NPT.THEOREM051	NPT.S23	theorem	3810	3829	Transversal Haar product rule		CH23	Tensor
+NPT.THEOREM052	NPT.S23	theorem	3876	3897	Transversal compressibility additivity		CH23	Tensor
+NPT.DEFINITION045	NPT.S23	definition	3929	3936	Recursive tensor rule		CH23	Tensor
+NPT.THEOREM053	NPT.S23	theorem	3942	3948	Fractal compressibility		CH23	Tensor
+NPT.THEOREM054	NPT.S24	theorem	3973	4009	Scale-unification theorem		CH23	Tensor
+NPT.COROLLARY009	NPT.S24	corollary	4058	4063	Compression--Haar complementarity		CH23	Tensor
+NPT.THEOREM055	NPT.S24	theorem	4079	4092	Nested compression--Haar complementarity		CH23	Tensor
+NPT.DEFINITION046	NPT.S25	definition	4126	4140	Canonical primorial tower		CH01	Tensor
+NPT.DEFINITION047	NPT.S25	definition	4146	4163	Tower projection		CH01	Tensor
+NPT.THEOREM056	NPT.S25	theorem	4169	4174	Tower compatibility of spectra		CH01	Tensor
+NPT.THEOREM057	NPT.S25	theorem	4197	4214	Uniform lifting of old spectra		CH01	Tensor
+NPT.THEOREM058	NPT.S25	theorem	4236	4250	Tower compatibility of Haar measure		CH01	Tensor
+NPT.DEFINITION048	NPT.S25	definition	4282	4295	Tower projection on blocks		CH01	Tensor
+NPT.THEOREM059	NPT.S25	theorem	4301	4311	Block-torus tower commutativity		CH01	Tensor
+NPT.THEOREM060	NPT.S25	theorem	4329	4338	Tower refinement of sigma-algebras		CH01	Tensor
+NPT.DEFINITION049	NPT.S25	definition	4362	4377	Mixed-radix tower projection		CH01	Tensor
+NPT.THEOREM061	NPT.S25	theorem	4383	4407	Mixed-radix tower refinement		CH01	Tensor
+NPT.THEOREM062	NPT.S25	theorem	4438	4462	Canonical tower rigidity		CH01	Tensor
+NPT.DEFINITION050	NPT.S26	definition	4496	4509	Primorial ring		CH02	Tensor
+NPT.THEOREM063	NPT.S26	theorem	4515	4525	CRT ring splitting		CH02	Tensor
+NPT.DEFINITION051	NPT.S26	definition	4568	4595	Coordinate idempotents		CH02	Tensor
+NPT.THEOREM064	NPT.S26	theorem	4601	4619	Idempotent coordinate algebra		CH02	Tensor
+NPT.DEFINITION052	NPT.S26	definition	4654	4667	Subset idempotent		CH02	Tensor
+NPT.THEOREM065	NPT.S26	theorem	4669	4686	Boolean algebra of idempotents		CH02	Tensor
+NPT.DEFINITION053	NPT.S26	definition	4709	4736	Mixed-radix evaluation map		CH02	Tensor
+NPT.THEOREM066	NPT.S26	theorem	4742	4758	Split algebra and nested algebra are conjugate		CH02	Tensor
+NPT.DEFINITION054	NPT.S26	definition	4783	4796	Odometer addition by a residue class		CH02	Tensor
+NPT.THEOREM067	NPT.S26	theorem	4802	4830	Rotations become odometer additions		CH02	Tensor
+NPT.THEOREM068	NPT.S26	theorem	4874	4876	Permutation versus nesting		CH02	Tensor
+NPT.THEOREM069	NPT.S26	theorem	4906	4920	Algebraic-geometric synthesis		CH02	Tensor
+NPT.DEFINITION055	NPT.S27	definition	4953	4969	Finite flow		CH13	Tensor
+NPT.DEFINITION056	NPT.S27	definition	4979	4996	Measure-preserving finite flow		CH13	Tensor
+NPT.THEOREM070	NPT.S27	theorem	5002	5020	Peano flow preserves Haar measure		CH13	Tensor
+NPT.DEFINITION057	NPT.S27	definition	5050	5069	Finite ergodicity		CH13	Tensor
+NPT.THEOREM071	NPT.S27	theorem	5075	5089	Finite ergodicity of the Peano flow		CH13	Tensor
+NPT.THEOREM072	NPT.S27	theorem	5107	5140	Time average equals Haar average		CH13	Tensor
+NPT.DEFINITION058	NPT.S27	definition	5162	5172	Finite phase space		CH13	Tensor
+NPT.DEFINITION059	NPT.S27	definition	5178	5191	Finite symplectic form		CH13	Tensor
+NPT.DEFINITION060	NPT.S27	definition	5201	5216	Symplectic map		CH13	Tensor
+NPT.THEOREM073	NPT.S27	theorem	5222	5235	Phase-space translations are symplectic		CH13	Tensor
+NPT.THEOREM074	NPT.S27	theorem	5273	5283	Peano lift is symplectic		CH13	Tensor
+NPT.DEFINITION061	NPT.S27	definition	5301	5322	Coordinate shear		CH13	Tensor
+NPT.THEOREM075	NPT.S27	theorem	5328	5334	Coordinate shears are symplectic		CH13	Tensor
+NPT.DEFINITION062	NPT.S28	definition	5382	5401	Horizontal, lateral, and vertical geometries		CH16	Tensor
+NPT.THEOREM076	NPT.S28	theorem	5407	5417	Horizontal torus theorem		CH16	Tensor
+NPT.THEOREM077	NPT.S28	theorem	5435	5461	Lateral hypercube theorem		CH16	Tensor
+NPT.THEOREM078	NPT.S28	theorem	5497	5503	Vertical nesting theorem		CH16	Tensor
+NPT.THEOREM079	NPT.S28	theorem	5513	5523	Coordinate duality theorem		CH16	Tensor
+NPT.THEOREM080	NPT.S28	theorem	5539	5571	Absolute primorial geometry theorem		CH16	Tensor
+NPT.DEFINITION063	NPT.S29	definition	5603	5616	Continuous window		CH23	Parking
+NPT.DEFINITION064	NPT.S29	definition	5622	5635	Eligible spectrum set		CH23	Parking
+NPT.DEFINITION065	NPT.S29	definition	5649	5658	Spectral arrangement		CH23	Parking
+NPT.THEOREM081	NPT.S29	theorem	5664	5692	Global Haar alone does not prevent agglutination		CH23	Parking
+NPT.DEFINITION066	NPT.S29	definition	5742	5756	Peano-admissible arrangement		CH23	Parking
+NPT.THEOREM082	NPT.S29	theorem	5762	5784	Peano anti-demon rigidity		CH23	Parking
+NPT.DEFINITION067	NPT.S29	definition	5827	5841	Agglutination problem		CH23	Parking
+NPT.DEFINITION068	NPT.S30	definition	5871	5884	Divisor tile		CH17	Parking
+NPT.THEOREM083	NPT.S30	theorem	5890	5910	Divisor tiles are perfectly Haar		CH17	Parking
+NPT.DEFINITION069	NPT.S30	definition	5940	5949	Visible divisor scale		CH17	Parking
+NPT.DEFINITION070	NPT.S30	definition	5955	5975	Boundary decomposition at scale \(S\)		CH17	Parking
+NPT.THEOREM084	NPT.S30	theorem	5981	6019	Boundary-only Haarness		CH17	Parking
+NPT.COROLLARY010	NPT.S30	corollary	6072	6097	Individual spectral discrepancy bound		CH17	Parking
+NPT.THEOREM085	NPT.S30	theorem	6137	6164	Cylinder edge formula		CH17	Parking
+NPT.COROLLARY011	NPT.S30	corollary	6210	6220	Boundary-only freedom		CH17	Parking
+NPT.DEFINITION071	NPT.S31	definition	6265	6267	Anti-demon force		CH23	Parking
+NPT.THEOREM086	NPT.S31	theorem	6273	6345	The anti-demon arsenal		CH23	Parking
+NPT.DEFINITION072	NPT.S31	definition	6355	6376	Product-cylinder		CH23	Parking
+NPT.THEOREM087	NPT.S31	theorem	6382	6397	Product-cylinder density		CH23	Parking
+NPT.DEFINITION073	NPT.S31	definition	6430	6432	Selective agglutination		CH23	Parking
+NPT.PROPOSITION001	NPT.S31	proposition	6438	6447	Anti-demon dichotomy		CH23	Parking
+NPT.DEFINITION074	NPT.S32	definition	6496	6518	Aligned divisor tiling		CH02	Parking
+NPT.DEFINITION075	NPT.S32	definition	6524	6532	Divisor-tile atlas		CH02	Parking
+NPT.THEOREM088	NPT.S32	theorem	6538	6558	Atlas Haar theorem		CH02	Parking
+NPT.THEOREM089	NPT.S32	theorem	6575	6591	Point participation in the atlas		CH02	Parking
+NPT.DEFINITION076	NPT.S32	definition	6624	6643	Boundary fingerprint		CH02	Parking
+NPT.THEOREM090	NPT.S32	theorem	6649	6678	Fingerprint coherence		CH02	Parking
+NPT.DEFINITION077	NPT.S32	definition	6715	6728	Legendre window of a primorial menu		CH02	Parking
+NPT.THEOREM091	NPT.S32	theorem	6742	6774	Legendre window across the divisor atlas		CH02	Parking
+NPT.THEOREM092	NPT.S32	theorem	6796	6825	Atlas overlap obstruction		CH02	Parking
+NPT.DEFINITION078	NPT.S33	definition	6881	6904	Divisor-tile ledger		CH23	Parking
+NPT.DEFINITION079	NPT.S33	definition	6910	6929	Ledger discrepancy		CH23	Parking
+NPT.DEFINITION080	NPT.S33	definition	6935	6946	Total parking bill		CH23	Parking
+NPT.THEOREM093	NPT.S33	theorem	6956	6965	Canonical arrangement has zero bill		CH23	Parking
+NPT.DEFINITION081	NPT.S33	definition	6986	6996	Atlas-Haar arrangement		CH23	Parking
+NPT.THEOREM094	NPT.S33	theorem	7002	7027	Zero-bill characterization		CH23	Parking
+NPT.COROLLARY012	NPT.S33	corollary	7103	7117	Peano plus zero bill gives translation		CH23	Parking
+NPT.DEFINITION082	NPT.S33	definition	7165	7178	Local replacement		CH23	Parking
+NPT.THEOREM095	NPT.S33	theorem	7180	7212	Raw shadow cost of a local replacement		CH23	Parking
+NPT.DEFINITION083	NPT.S33	definition	7258	7276	Correction map		CH23	Parking
+NPT.THEOREM096	NPT.S33	theorem	7282	7301	No-free-parking rigidity		CH23	Parking
+NPT.DEFINITION084	NPT.S34	definition	7375	7400	Strict twin-center inventory		CH20	Parking
+NPT.DEFINITION085	NPT.S34	definition	7406	7419	Haar-density benchmark		CH20	Parking
+NPT.THEOREM097	NPT.S34	theorem	7425	7435	Inventory growth		CH20	Parking
+NPT.THEOREM098	NPT.S34	theorem	7468	7477	Density update		CH20	Parking
+NPT.THEOREM099	NPT.S34	theorem	7506	7518	Legendre compensation theorem		CH20	Parking
+NPT.DEFINITION086	NPT.S34	definition	7578	7583	Relative Legendre scale		CH20	Parking
+NPT.EXAMPLE001	NPT.S34	example	7589	7606	Early canonical values		CH20	Parking
+NPT.THEOREM100	NPT.S34	theorem	7635	7652	Compensation is multiplicative, not accidental		CH20	Parking
+NPT.DEFINITION087	NPT.S35	definition	7702	7730	Strict primorial twin center		CH25	Parking
+NPT.DEFINITION088	NPT.S35	definition	7736	7762	Twin-center spectrum set		CH25	Parking
+NPT.THEOREM101	NPT.S35	theorem	7768	7785	Full-block twin-center inventory		CH25	Parking
+NPT.COROLLARY013	NPT.S35	corollary	7837	7848	Twin-center density		CH25	Parking
+NPT.THEOREM102	NPT.S35	theorem	7888	7908	Legendre twin-center certificate		CH25	Parking
+NPT.DEFINITION089	NPT.S35	definition	7952	7957	Nondegenerate twin center		CH25	Parking
+NPT.THEOREM103	NPT.S35	theorem	7963	7986	Twin centers as quotient-cylinder conditions		CH25	Parking
+NPT.EXAMPLE002	NPT.S35	example	8028	8066	The toy model up to \(13\)		CH25	Parking
+NPT.EXAMPLE003	NPT.S35	example	8068	8091	Strict centers in the \(13\)-Legendre window		CH25	Parking
+NPT.THEOREM104	NPT.S35	theorem	8101	8115	Twin-center rule is additively compressible		CH25	Parking
+NPT.DEFINITION090	NPT.S36	definition	8158	8181	Local twin-center factors		CH25	Parking
+NPT.DEFINITION091	NPT.S36	definition	8187	8200	Projected twin-center set		CH25	Parking
+NPT.DEFINITION092	NPT.S36	definition	8206	8217	Twin-center tile ledger		CH25	Parking
+NPT.THEOREM105	NPT.S36	theorem	8223	8232	Canonical twin-center tile count		CH25	Parking
+NPT.DEFINITION093	NPT.S36	definition	8253	8265	Twin-center ledger discrepancy		CH25	Parking
+NPT.DEFINITION094	NPT.S36	definition	8271	8281	Twin-center parking bill		CH25	Parking
+NPT.THEOREM106	NPT.S36	theorem	8287	8296	Canonical twin-center bill is zero		CH25	Parking
+NPT.DEFINITION095	NPT.S36	definition	8317	8335	Twin-eligibility loss coordinates		CH25	Parking
+NPT.THEOREM107	NPT.S36	theorem	8341	8370	Horizontal twin-center shadow cost		CH25	Parking
+NPT.DEFINITION096	NPT.S36	definition	8430	8447	Twin-center quotient window		CH25	Parking
+NPT.THEOREM108	NPT.S36	theorem	8453	8467	Vertical twin-center shadow		CH25	Parking
+NPT.DEFINITION097	NPT.S36	definition	8497	8503	Translation stabilizer of the twin-center cylinder		CH25	Parking
+NPT.THEOREM109	NPT.S36	theorem	8505	8514	Trivial stabilizer of the strict twin-center cylinder		CH25	Parking
+NPT.THEOREM110	NPT.S36	theorem	8602	8622	Twin-center dynamical lock		CH25	Parking
+NPT.DEFINITION098	NPT.S36	definition	8658	8671	Twin-center correction map		CH25	Parking
+NPT.THEOREM111	NPT.S36	theorem	8677	8686	Twin-center no-free-parking theorem		CH25	Parking
+NPT.DEFINITION099	NPT.S37	definition	8730	8749	Edge pressure		CH25	Parking
+NPT.DEFINITION100	NPT.S37	definition	8755	8764	Multiscale edge profile		CH25	Parking
+NPT.THEOREM112	NPT.S37	theorem	8770	8797	Edge-pressure limitation for spectra		CH25	Parking
+NPT.THEOREM113	NPT.S37	theorem	8813	8847	Edge-pressure limitation for cylinders		CH25	Parking
+NPT.COROLLARY014	NPT.S37	corollary	8904	8910	No interior demon		CH25	Parking
+NPT.DEFINITION101	NPT.S37	definition	8920	8929	Edge-only explanation		CH25	Parking
+NPT.THEOREM114	NPT.S37	theorem	8931	8937	Every lawful local deviation is edge-only		CH25	Parking
+NPT.DEFINITION102	NPT.S37	definition	8967	8969	Agglutination pressure		CH25	Parking
+NPT.THEOREM115	NPT.S37	theorem	8971	8973	Agglutination pressure violates divisor-tile Haarness		CH25	Parking
+NPT.THEOREM116	NPT.S37	theorem	8989	9002	Edge pressure is coherent across scales		CH25	Parking
+NPT.THEOREM117	NPT.S37	theorem	9044	9046	Edge versus parking bill		CH25	Parking
+NPT.DEFINITION103	NPT.S38	definition	9088	9098	Coordinate unit vector		CH13	Parking
+NPT.DEFINITION104	NPT.S38	definition	9107	9116	Discrete \(0\)-forms		CH13	Parking
+NPT.DEFINITION105	NPT.S38	definition	9122	9141	Discrete \(1\)-forms		CH13	Parking
+NPT.DEFINITION106	NPT.S38	definition	9147	9160	Finite difference		CH13	Parking
+NPT.DEFINITION107	NPT.S38	definition	9166	9187	Discrete \(k\)-forms		CH13	Parking
+NPT.DEFINITION108	NPT.S38	definition	9193	9218	Discrete exterior derivative		CH13	Parking
+NPT.THEOREM118	NPT.S38	theorem	9224	9237	Discrete de Rham identity		CH13	Parking
+NPT.DEFINITION109	NPT.S38	definition	9268	9276	Discrete de Rham cohomology		CH13	Parking
+NPT.DEFINITION110	NPT.S38	definition	9282	9296	Constant coordinate \(1\)-forms		CH13	Parking
+NPT.THEOREM119	NPT.S38	theorem	9298	9311	Prime-coordinate cycles		CH13	Parking
+NPT.DEFINITION111	NPT.S38	definition	9341	9351	Pullback of forms under a torus map		CH13	Parking
+NPT.THEOREM120	NPT.S38	theorem	9357	9375	Coordinate projections commute with finite difference		CH13	Parking
+NPT.DEFINITION112	NPT.S38	definition	9416	9429	Finite uniform covering		CH13	Parking
+NPT.THEOREM121	NPT.S38	theorem	9435	9459	Primorial tower projections are finite uniform coverings		CH13	Parking
+NPT.DEFINITION113	NPT.S38	definition	9481	9483	Finite \'{e}tale-flavored map		CH13	Parking
+NPT.THEOREM122	NPT.S38	theorem	9489	9512	Tower pullback preserves finite difference in old directions		CH13	Parking
+NPT.THEOREM123	NPT.S38	theorem	9556	9577	Peano translation acts on cochains		CH13	Parking
+NPT.THEOREM124	NPT.S38	theorem	9594	9605	Cohomological horizon principle		CH13	Parking
+NEG.THEOREM001	NEG.S01	theorem	245	252	Primorial mixing on \(\Z\)	thm:intro:mixingZ	CH25	Tariffs
+NEG.COROLLARY001	NEG.S01	corollary	257	263	Negentropy tariff on \(\Z\)	cor:intro:tariffZ	CH25	Tariffs
+NEG.THEOREM002	NEG.S01	theorem	267	275	Legendre-window witness (sharpness)	thm:intro:sharpness	CH25	Tariffs
+NEG.THEOREM003	NEG.S01	theorem	287	295	Mixing on arithmetic progressions	thm:intro:mixingAP	CH25	Tariffs
+NEG.COROLLARY002	NEG.S01	corollary	297	302	Negentropy tariff on arithmetic progressions	cor:intro:tariffAP	CH25	Tariffs
+NEG.THEOREM004	NEG.S01	theorem	325	355	Discrepancy-negentropy blowouts: summary	thm:intro:blowout-discrepancy	CH25	Tariffs
+NEG.THEOREM005	NEG.S01	theorem	369	378	Residue-negentropy lower bounds: summary	thm:intro:blowout-foot	CH25	Tariffs
+NEG.DEFINITION001	NEG.S02	definition	431	437	Legendre window	def:model:Legendre-window	CH22	Tariffs
+NEG.PROPOSITION001	NEG.S02	proposition	442	448	CRT exactness on full primorial blocks	prop:model:CRT-exact-Z	CH22	Tariffs
+NEG.PROPOSITION002	NEG.S02	proposition	509	515	CRT exactness on full effective periods	prop:model:CRT-exact-AP	CH22	Tariffs
+NEG.DEFINITION002	NEG.S02	definition	537	543	Residue-negentropy functional	def:model:Foot	CH22	Tariffs
+NEG.LEMMA001	NEG.S03	lemma	582	584	One-step bijectivity on odd moduli	lem:chains:U-one-step	CH06	Tariffs
+NEG.PROPOSITION003	NEG.S03	proposition	596	601	Closed form for chain updates	prop:chains:U-closed-form	CH06	Tariffs
+NEG.COROLLARY003	NEG.S03	corollary	616	624	Synchronized affine permutations	cor:chains:synch-affine	CH06	Tariffs
+NEG.PROPOSITION004	NEG.S03	proposition	635	641	Residue evaluation on dyadic cylinders	prop:chains:res-eval	CH06	Tariffs
+NEG.LEMMA002	NEG.S03	lemma	652	663	Synchronized affine maps on CRT products	lem:chains:CRT-product	CH06	Tariffs
+NEG.LEMMA003	NEG.S04	lemma	726	732	Interval--residue counting	lem:mixingZ:int-rescount	CH22	Tariffs
+NEG.LEMMA004	NEG.S04	lemma	747	756	Two atoms per level; bounded coefficients	lem:mixingZ:two-atoms	CH22	Tariffs
+NEG.LEMMA005	NEG.S04	lemma	810	818	Sibling pairing bound	lem:mixingZ:sibling-bound	CH22	Tariffs
+NEG.THEOREM006	NEG.S04	theorem	827	834	Block envelope on \(\Ny\)	thm:mixingZ:block-envelope	CH22	Tariffs
+NEG.THEOREM007	NEG.S04	theorem	873	879	Any-window primorial mixing on \(\Z\)	thm:mixingZ:anywindow	CH22	Tariffs
+NEG.COROLLARY004	NEG.S04	corollary	905	910	Negentropy tariff on \(\Z\)	cor:mixingZ:tariff	CH22	Tariffs
+NEG.THEOREM008	NEG.S05	theorem	928	935	Mertens' product	thm:optimality:mertens	CH20	Tariffs
+NEG.THEOREM009	NEG.S05	theorem	937	945	Prime number theorem	thm:optimality:pnt	CH20	Tariffs
+NEG.LEMMA006	NEG.S05	lemma	962	967	On \(W_p\), the spectrum equals the prime indicator	lem:optimality:Wp-primes	CH20	Tariffs
+NEG.LEMMA007	NEG.S05	lemma	977	983	Mean count on \(W_p\)	lem:optimality:Wp-mean	CH20	Tariffs
+NEG.THEOREM010	NEG.S05	theorem	996	1007	Legendre-window witness	thm:optimality:Legendre-witness	CH20	Tariffs
+NEG.COROLLARY005	NEG.S05	corollary	1034	1042	No uniform improvement of the logarithmic boundary law	cor:optimality:log-sharp	CH20	Tariffs
+NEG.LEMMA008	NEG.S06	lemma	1077	1088	Two local taboos for almost all primes	lem:constellations:two-taboo-local	CH25	Tariffs
+NEG.DEFINITION003	NEG.S06	definition	1101	1104	Two-taboo menu	def:constellations:two-taboo	CH25	Tariffs
+NEG.PROPOSITION005	NEG.S06	proposition	1114	1122	Density order for two-taboo menus	prop:constellations:two-taboo-density	CH25	Tariffs
+NEG.THEOREM011	NEG.S06	theorem	1164	1174	Two-taboo tariff on \(W_p\)	thm:constellations:two-taboo-tariff	CH25	Tariffs
+NEG.LEMMA009	NEG.S07	lemma	1251	1259	AP sibling pairing bound	lem:APmixing:sibling-bound	CH25	Tariffs
+NEG.THEOREM012	NEG.S07	theorem	1265	1273	AP block envelope	thm:APmixing:block-envelope	CH25	Tariffs
+NEG.THEOREM013	NEG.S07	theorem	1315	1322	AP any-window mixing	thm:APmixing:anywindow	CH25	Tariffs
+NEG.COROLLARY006	NEG.S07	corollary	1335	1341	Negentropy tariff on arithmetic progressions	cor:APmixing:tariff	CH25	Tariffs
+NEG.LEMMA010	NEG.S08	lemma	1398	1406	Basic properties of the canonical pairing	lem:pairing:basic	CH06	Tariffs
+NEG.LEMMA011	NEG.S08	lemma	1433	1437	Coupling bound for one congruence coordinate	lem:pairing:one-coordinate	CH06	Tariffs
+NEG.LEMMA012	NEG.S08	lemma	1447	1457	Coupling bound on CRT products under synchronized affine permutations	lem:pairing:CRT-coupling	CH06	Tariffs
+NEG.LEMMA013	NEG.S09	lemma	1610	1615	Prime power sums	lem:prime-power-sums	CH25	Tariffs
+NEG.LEMMA014	NEG.S09	lemma	1645	1651	Bounded accessibility \(\Rightarrow\) \(\deff\ge c_0\) under exponential growth	lem:deff-lower	CH25	Tariffs
+NEG.LEMMA015	NEG.S09	lemma	1678	1680	Coprimality of Mersenne moduli at distinct prime indices	lem:mersenne-coprime	CH25	Tariffs
+NEG.PROPOSITION006	NEG.S09	proposition	1693	1699	Effective-period growth for Mersenne indices	prop:mersenne-period	CH25	Tariffs
+NEG.COROLLARY007	NEG.S09	corollary	1711	1722	Mersenne AP tariffs	cor:mersenne-tariff	CH25	Tariffs
+NEG.LEMMA016	NEG.S09	lemma	1752	1754	Coprimality of SDS moduli at distinct prime indices	lem:SDS-coprime	CH25	Tariffs
+NEG.ASSUMPTION001	NEG.S09	assumption	1770	1775	Prime-index exponential growth for SDS	ass:SDS-growth	CH25	Tariffs
+NEG.PROPOSITION007	NEG.S09	proposition	1777	1783	Effective-period growth for SDS indices	prop:SDS-period	CH25	Tariffs
+NEG.COROLLARY008	NEG.S09	corollary	1797	1813	SDS AP tariffs	cor:SDS-tariff	CH25	Tariffs
+NEG.LEMMA017	NEG.S09	lemma	1837	1839	Coprimality of EDS moduli at distinct prime indices	lem:EDS-coprime	CH25	Tariffs
+NEG.ASSUMPTION002	NEG.S09	assumption	1848	1853	Prime-index quadratic growth for EDS	ass:EDS-growth	CH25	Tariffs
+NEG.PROPOSITION008	NEG.S09	proposition	1855	1861	Effective-period growth for EDS indices	prop:EDS-period	CH25	Tariffs
+NEG.COROLLARY009	NEG.S09	corollary	1874	1891	EDS AP tariffs	cor:EDS-tariff	CH25	Tariffs
+NEG.LEMMA018	NEG.S10	lemma	1916	1924	Affine coverage on a prime modulus	lem:footprint:affine-coverage	CH25	Tariffs
+NEG.LEMMA019	NEG.S10	lemma	1944	1959	Many odd coefficients when \(2^n\in[p,2p)\)	lem:footprint:many-k	CH25	Tariffs
+NEG.THEOREM014	NEG.S10	theorem	1996	2003	Residue negentropy for Sierpi\'nski/Proth/Riesel forms	thm:footprint:SPR	CH25	Tariffs
+NEG.LEMMA020	NEG.S10	lemma	2073	2083	Two-point Pierpont witness	lem:footprint:pierpont-witness	CH25	Tariffs
+NEG.THEOREM015	NEG.S10	theorem	2104	2109	Pierpont residue negentropy	thm:footprint:pierpont	CH25	Tariffs
+NEG.LEMMA021	NEG.S10	lemma	2132	2143	Two-index witness for Cullen/Woodall	lem:footprint:CW-witness	CH25	Tariffs
+NEG.THEOREM016	NEG.S10	theorem	2186	2193	Cullen/Woodall residue negentropy	thm:footprint:CW	CH25	Tariffs
+NEG.COROLLARY010	NEG.S10	corollary	2220	2229	Residue-negentropy lower bounds in \(W_p\)	cor:footprint:summary	CH25	Tariffs
+NEG.THEOREM017	NEG.S11	theorem	2262	2267	Chinese Central Theorem: pairwise identity	thm:CCT:pair	CH05	Tariffs
+NEG.COROLLARY011	NEG.S11	corollary	2286	2293	Pairwise midpoint	cor:CCT:midpoint	CH05	Tariffs
+NEG.COROLLARY012	NEG.S11	corollary	2300	2306	Forced deviation from \(1/2\) when \(n\) has many small prime factors	cor:CCT:forced	CH05	Tariffs
+NEG.COROLLARY013	NEG.S11	corollary	2326	2331	One-sided central bound	cor:CCT:onesided	CH05	Tariffs
+NEG.LEMMA022	NEG.S11	lemma	2343	2351	One-sided inequality	lem:CCT:onesided	CH05	Tariffs
+NEG.THEOREM018	NEG.S12	theorem	2442	2525	Deterministic blowout chart	thm:blowout:chart	CH25	Tariffs
+MIX.THEOREM001	MIX.S01	theorem	207	217	MDT on \(\Z\); proof in \S\ref{sec:mixing-Z}	thm:MDT-Z	CH25	Tariffs
+MIX.THEOREM002	MIX.S01	theorem	219	231	MDT on APs; proof in \S\ref{sec:AP-envelope-proof}	thm:MDT-AP	CH25	Tariffs
+MIX.THEOREM003	MIX.S01	theorem	236	241	Optimality; proof in \S\ref{sec:legendre-optimal}	thm:intro-optimality	CH25	Tariffs
+MIX.THEOREM004	MIX.S01	theorem	246	254	WODT; proof in \S\ref{sec:WODT}	thm:intro-WODT	CH25	Tariffs
+MIX.PROPOSITION001	MIX.S01	proposition	259	266	Median bound; proof in \S\ref{sec:typical-proof}	prop:intro-typical	CH25	Tariffs
+MIX.THEOREM005	MIX.S01	theorem	271	281	Coverage tariffs; proofs in \S\ref{sec:coverage}	thm:intro-coverage	CH25	Tariffs
+MIX.THEOREM006	MIX.S01	theorem	286	297	AP tariffs for prime‑index transforms; proofs in \S\ref{sec:transforms}	thm:intro-APtrans	CH25	Tariffs
+MIX.LEMMA001	MIX.S02	lemma	330	336	Interval–residue counting	lem:int-rescount	CH01	Tariffs
+MIX.LEMMA002	MIX.S02	lemma	343	349	Per–residue balance for adjacent halves	lem:adjacent-halves	CH01	Tariffs
+MIX.PROPOSITION002	MIX.S02	proposition	351	356	CRT exactness on full primorial blocks	prop:primorial-exact	CH01	Tariffs
+MIX.LEMMA003	MIX.S02	lemma	364	372	Two atoms per level; bounded coefficients	lem:two-atoms	CH01	Tariffs
+MIX.LEMMA004	MIX.S02	lemma	395	397	One–step affine update	lem:one-step	CH01	Tariffs
+MIX.PROPOSITION003	MIX.S02	proposition	399	404	Closed form of the \(m\)–step update	prop:m-step	CH01	Tariffs
+MIX.COROLLARY001	MIX.S02	corollary	406	412	Prime–synchronized affine permutation	cor:synch	CH01	Tariffs
+MIX.PROPOSITION004	MIX.S02	proposition	414	419	Residue evaluation along a chain	prop:res-affine	CH01	Tariffs
+MIX.LEMMA005	MIX.S03	lemma	437	442	Sibling cancellation	lem:sibling	CH22	Tariffs
+MIX.THEOREM007	MIX.S03	theorem	460	465	Block envelope	thm:block	CH22	Tariffs
+MIX.THEOREM008	MIX.S03	theorem	475	480	Any–window envelope	thm:anywindow	CH22	Tariffs
+MIX.PROPOSITION005	MIX.S03	proposition	493	498	Median bound	prop:median	CH22	Tariffs
+MIX.LEMMA006	MIX.S04	lemma	510	516	Mertens’ product	lem:mertens	CH20	Tariffs
+MIX.LEMMA007	MIX.S04	lemma	518	524	Prime number theorem	lem:pnt	CH20	Tariffs
+MIX.LEMMA008	MIX.S04	lemma	535	537	One has \(S(I)=\pi(y^2)-\pi(y)\).	lem:SI-primes	CH20	Tariffs
+MIX.LEMMA009	MIX.S04	lemma	545	551	With \(|I|=y^2-y\), \[ |I|\,\dy\ =\ (y^2-y)\prod_{p\le y}\Bigl(1-\frac{1}{p}\Bigr) \ =\ \frac{e^{-\gamma}y^2}{\log y}\,\bigl(1+o(1)\bigr). \]	lem:Idy	CH20	Tariffs
+MIX.THEOREM009	MIX.S04	theorem	558	569	For the \(1\)-totative menu and \(I=[y,y^2)\), \[ \bigl|\,\Delta(I)\,\bigr| \ =\ \Bigl|\,\pi(y^2)-\pi(y)\ -\ (y^2-y)\!\prod_{p\le y}\Bigl(1-\frac	thm:legendre-optimality	CH20	Tariffs
+MIX.COROLLARY002	MIX.S04	corollary	588	591	Sharpness of the any–window envelope	cor:AW-sharp	CH20	Tariffs
+MIX.THEOREM010	MIX.S05	theorem	612	617	Pairwise identity	thm:CCT-pair	CH05	Tariffs
+MIX.COROLLARY003	MIX.S05	corollary	625	635	Deterministic pairwise centrality	cor:CCT-central	CH05	Tariffs
+MIX.LEMMA010	MIX.S05	lemma	642	649	One–sided inequality	lem:CCT-one-sided	CH05	Tariffs
+MIX.THEOREM011	MIX.S05	theorem	688	695	CCT—cylinder fold	thm:CCT-fold	CH05	Tariffs
+MIX.LEMMA011	MIX.S05	lemma	706	713	Factorization and size of coefficients	lem:Fourier-factor	CH05	Tariffs
+MIX.LEMMA012	MIX.S05	lemma	719	726	Windowed annihilation for partial–prime tests	lem:CCT-annihilation	CH05	Tariffs
+MIX.LEMMA013	MIX.S07	lemma	822	829	Two local taboos for almost all primes	lem:two-taboo-local	CH25	Tariffs
+MIX.THEOREM012	MIX.S07	theorem	850	857	Two–taboo archetype tariff	thm:two-taboo-tariff	CH25	Tariffs
+MIX.LEMMA014	MIX.S08	lemma	916	924	Large index set when \(2^n\in[p,2p)\)	lem:Kn-size	CH25	Tariffs
+MIX.LEMMA015	MIX.S08	lemma	930	933	Linear coverage with invertible slope	lem:invertible-slope	CH25	Tariffs
+MIX.LEMMA016	MIX.S08	lemma	939	944	Sum of primes	lem:sum-primes	CH25	Tariffs
+MIX.THEOREM013	MIX.S08	theorem	953	963	Sierpiński/Proth/Riesel coverage	thm:SPR-coverage	CH25	Tariffs
+MIX.COROLLARY004	MIX.S08	corollary	973	978	SPR budgets	cor:SPR-budgets	CH25	Tariffs
+MIX.LEMMA017	MIX.S08	lemma	983	987	Two–value obstruction	lem:pierpont-two	CH25	Tariffs
+MIX.THEOREM014	MIX.S08	theorem	994	999	Pierpont coverage	thm:pierpont-coverage	CH25	Tariffs
+MIX.LEMMA018	MIX.S08	lemma	1008	1011	Membership and two–index obstruction	lem:CW-lemmas	CH25	Tariffs
+MIX.THEOREM015	MIX.S08	theorem	1018	1023	Cullen/Woodall coverage	thm:CW-coverage	CH25	Tariffs
+MIX.COROLLARY005	MIX.S08	corollary	1030	1040	Deterministic coverage tariffs	cor:coverage-summary	CH25	Tariffs
+MIX.LEMMA019	MIX.S09	lemma	1073	1078	AP cycle count	lem:AP-cycle	CH22	Tariffs
+MIX.PROPOSITION006	MIX.S09	proposition	1085	1090	Full–period CRT exactness	prop:AP-CRT	CH22	Tariffs
+MIX.LEMMA020	MIX.S09	lemma	1105	1110	AP sibling cancellation for equal halves	lem:AP-sibling	CH22	Tariffs
+MIX.THEOREM016	MIX.S09	theorem	1124	1130	AP block envelope	thm:AP-block	CH22	Tariffs
+MIX.THEOREM017	MIX.S09	theorem	1138	1144	AP any–window envelope	thm:AP-anywindow	CH22	Tariffs
+MIX.COROLLARY006	MIX.S09	corollary	1150	1155	Deterministic AP tariff	cor:AP-tariff	CH22	Tariffs
+MIX.LEMMA021	MIX.S10	lemma	1176	1181	Propagation of congruences	lem:mersenne-propagation	CH25	Tariffs
+MIX.LEMMA022	MIX.S10	lemma	1187	1189	Coprimality of prime–index moduli	lem:mersenne-coprime	CH25	Tariffs
+MIX.LEMMA023	MIX.S10	lemma	1195	1197	Fermat divisor constraint	lem:mersenne-FLT	CH25	Tariffs
+MIX.PROPOSITION007	MIX.S10	proposition	1212	1226	Mersenne AP tariff	prop:mersenne-tariff	CH25	Tariffs
+MIX.COROLLARY007	MIX.S10	corollary	1233	1242	Exponential tariff under bounded accessibility	cor:mersenne-exp	CH25	Tariffs
+MIX.PROPOSITION008	MIX.S10	proposition	1256	1258	Pairwise coprimality at prime indices	prop:SDS-coprime	CH25	Tariffs
+MIX.PROPOSITION009	MIX.S10	proposition	1270	1282	SDS AP tariff	prop:SDS-tariff	CH25	Tariffs
+MIX.COROLLARY008	MIX.S10	corollary	1284	1290	Exponential tariffs for Fibonacci/Lucas/Pell		CH25	Tariffs
+MIX.PROPOSITION010	MIX.S10	proposition	1299	1310	EDS AP tariff	prop:EDS-tariff	CH25	Tariffs
+MIX.COROLLARY009	MIX.S10	corollary	1312	1317	Super–exponential tariffs for EDS		CH25	Tariffs
+MIX.THEOREM018	MIX.S13	theorem	1532	1538	Envelope for a union of \(M\) intervals	thm:union-Z	CH17	Tariffs
+MIX.THEOREM019	MIX.S13	theorem	1552	1558	AP envelope for a union of \(M\) index intervals	thm:union-AP	CH17	Tariffs
+MIX.THEOREM020	MIX.S13	theorem	1570	1576	Weighted envelope on \(\Z\)	thm:weighted-Z	CH17	Tariffs
+MIX.LEMMA024	MIX.S14	lemma	1629	1635	Additivity of increments	lem:WODT-additivity	CH20	Tariffs
+MIX.PROPOSITION011	MIX.S14	proposition	1648	1658	Average capture under injection	prop:WODT-average	CH20	Tariffs
+MIX.THEOREM021	MIX.S14	theorem	1667	1673	Window optimality drift	thm:WODT	CH20	Tariffs
+MIX.THEOREM022	MIX.S15	theorem	1690	1700	MDT on \(\Z\)	thm:MDT-Z	CH22	Tariffs
+MIX.THEOREM023	MIX.S15	theorem	1706	1716	MDT on arithmetic progressions	thm:MDT-AP	CH22	Tariffs
+MIX.LEMMA025	MIX.S16	lemma	1743	1748	Residue counting mod \(m\)	lem:power-residue	CH23	Tariffs
+MIX.LEMMA026	MIX.S16	lemma	1754	1759	Adjacent halves mod \(m\)	lem:power-halves	CH23	Tariffs
+MIX.PROPOSITION012	MIX.S16	proposition	1765	1770	CRT on full prime–power blocks	prop:power-CRT	CH23	Tariffs
+MIX.LEMMA027	MIX.S16	lemma	1776	1781	Sibling cancellation at prime–power level	lem:power-sibling	CH23	Tariffs
+MIX.THEOREM024	MIX.S16	theorem	1788	1794	Power–MDT on \(\Z\)	thm:power-MDT-Z	CH23	Tariffs
+MIX.THEOREM025	MIX.S16	theorem	1802	1813	Power–MDT on APs	thm:power-MDT-AP	CH23	Tariffs
+MIX.THEOREM026	MIX.S17	theorem	1851	1862	Beal \(\Rightarrow\) super–discrepant exponent cycle	thm:beal-discrepancy	CH25	Tariffs
+MIX.COROLLARY010	MIX.S17	corollary	1869	1876	Fixed–fraction windows	cor:beal-alpha	CH25	Tariffs
+MIX.PROPOSITION013	MIX.S17	proposition	1888	1894	Cycle–MDT	prop:cycle-MDT	CH25	Tariffs
+MIX.LEMMA028	MIX.S17	lemma	1902	1904	Hitting every arc	lem:hitting	CH25	Tariffs
+MIX.THEOREM027	MIX.S18	theorem	2012	2019	ABC \(\Rightarrow\) persistent safe‑window discrepancy	thm:abc-discrepancy	CH25	Tariffs
+MIX.DEFINITION001	MIX.S19	definition	2038	2051	PDM test at scale \(y\)		CH27	Tariffs
+MIX.PROPOSITION014	MIX.S19	proposition	2053	2063	Power–MDT envelope on \(\Z\) and on APs	prop:PDM-envelope	CH27	Tariffs
+MIX.DEFINITION002	MIX.S19	definition	2065	2075	Discrepancy profile on a window family		CH27	Tariffs
+MIX.LEMMA029	MIX.S19	lemma	2083	2089	CRT coset for YES	lem:SAT-coset	CH27	Tariffs
+MIX.LEMMA030	MIX.S19	lemma	2091	2096	Single–hit alignment	lem:single-hit	CH27	Tariffs
+MIX.PROPOSITION015	MIX.S19	proposition	2111	2118	Cycle–MDT	prop:cycle-MDT-2	CH27	Tariffs
+MIX.LEMMA031	MIX.S19	lemma	2126	2128	Hitting every arc	lem:hitting-arc	CH27	Tariffs
+MIX.LEMMA032	MIX.S19	lemma	2143	2149	Finite collision	lem:finite-collision	CH27	Tariffs
+MIX.DEFINITION003	MIX.S19	definition	2161	2164	Simulation hypothesis (SH)	def:SH	CH27	Tariffs
+MIX.THEOREM028	MIX.S19	theorem	2166	2171	Least–discrepancy implication (LDI)	thm:LDI	CH27	Tariffs
+MIX.THEOREM029	MIX.S19	theorem	2180	2187	Peak–discrepancy necessity (PDN)	thm:PDN	CH27	Tariffs
+MIX.COROLLARY011	MIX.S19	corollary	2195	2200	Placement–robust tariffs on the cycle	cor:cycle-tariffs	CH27	Tariffs
+MIX.THEOREM030	MIX.S19	theorem	2204	2212	Profinite necessity	thm:profinite-necessity	CH27	Tariffs
+MIX.LEMMA033	MIX.S20	lemma	2272	2276	Erasure respects concatenation and length		CH06	Tariffs
+ROB.LEMMA001	ROB.S03	lemma	200	203	Consecutive primes for SA		CH26	Robin
+ROB.LEMMA002	ROB.S05	lemma	295	303	Exponent threshold for SA	lem:threshold	CH26	Robin
+ROB.LEMMA003	ROB.S05	lemma	311	317	Vanishing tail	lem:vanishing-tail	CH26	Robin
+ROB.THEOREM001	ROB.S06	theorem	398	412	Asymptotics of $L(n)$ for SA	thm:main	CH26	Robin
+ROB.THEOREM002	ROB.S07	theorem	492	502	Envelope recursion	thm:envelope	CH26	Robin
+ROB.LEMMA004	ROB.S08	lemma	543	550	New-prime increments	lem:new-prime	CH26	Robin
+ROB.COROLLARY001	ROB.S08	corollary	569	571	Along the superabundant sequence, $L(n)$ is eventually nondecreasing, with strict increases at each new prime factor.		CH26	Robin

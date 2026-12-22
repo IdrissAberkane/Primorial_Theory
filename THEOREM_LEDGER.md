@@ -76,8 +76,8 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH05.LEM002](Chapters/CH05.md) | A Fourier inequality with a uniform interval endpoint | proved | CH05.LEM001, CH04.THM005 | partial |
 | [CH05.LEM003](Chapters/CH05.md) | Finite shifts and the derivative tests | proved | — | partial |
 | [CH05.LEM004](Chapters/CH05.md) | Resolving a prime sum into two geometries | proved | CH05.PROP001, CH05.LEM003 | partial |
-| [CH05.PROP002](Chapters/CH05.md) | Audit of the archived bilinear estimate | proved | CH05.LEM003, CH05.LEM004 | partial |
-| [CH05.THM001](Chapters/CH05.md) | The Chinese Central Theorem at the proposed rate | proved | CH05.PROP002, CH05.PROP001, CH05.LEM001, CH05.LEM002 | partial |
+| [CH05.PROP002](Chapters/CH05.md) | A bilinear bound from short shifts | proved | CH05.LEM003, CH05.LEM004 | partial |
+| [CH05.THM001](Chapters/CH05.md) | A first uniform rate for the Chinese Central Theorem | proved | CH05.PROP002, CH05.PROP001, CH05.LEM001, CH05.LEM002 | partial |
 | [CH05.LEM005](Chapters/CH05.md) | A dual estimate for a reciprocal wave | proved | CH05.LEM003 | partial |
 | [CH05.LEM006](Chapters/CH05.md) | Equal fractions and nearby fractions | proved | CH05.LEM004 | partial |
 | [CH05.THM002](Chapters/CH05.md) | Pointwise relative spectral Haarness with an improved exponent | proved | CH05.LEM001, CH05.PROP001, CH05.LEM002, CH05.LEM004, CH05.LEM005, CH05.LEM006 | partial |
@@ -279,7 +279,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH12.COR006](Chapters/CH12.md) | Numerical rows inside a fertile class | proved | CH12.LEM006, CH12.THM006, CH12.PROP006, CH12.LEM002, CH10.LEM001, CH05.COR002 | partial |
 | [CH12.LEM007](Chapters/CH12.md) | A common prime horizon for several affine observations | proved | CH05.PROP001, CH05.LEM002, CH05.LEM003, CH05.LEM004, CH05.LEM005, CH05.LEM006, CH05.THM002 | partial |
 | [CH12.THM007](Chapters/CH12.md) | A time history measured across primes at one input | proved | CH12.LEM007, CH12.LEM005, CH12.PROP005, CH05.PROP001 | partial |
-| [CH12.PROP007](Chapters/CH12.md) | Independent bits along a growing legal path | proved | CH12.LEM005, CH12.PROP005, CH12.THM007 | partial |
+| [CH12.PROP007](Chapters/CH12.md) | Independent bits along a growing legal path | proved | CH12.LEM005, CH12.PROP005, CH12.LEM007, CH12.THM007 | partial |
 | [CH12.COR007](Chapters/CH12.md) | The temporal Pascal law and its entropy action | proved | CH12.PROP007, CH12.LEM002, CH12.THM002, CH12.COR002, CH12.LEM003, CH12.THM007 | partial |
 | [CH12.LEM008](Chapters/CH12.md) | The two costs that determine a spin correlation | proved | CH12.LEM005, CH12.PROP005, CH12.THM007, CH07.LEM001, CH05.PROP001 | partial |
 | [CH12.THM008](Chapters/CH12.md) | The spin law at one binary expenditure | proved | CH12.LEM008, CH12.THM007, CH10.LEM001, CH12.LEM003 | partial |
@@ -364,10 +364,10 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH15.LEM002](Chapters/CH15.md) | One trit per completed X and a binomial law per bit | proved | CH07.LEM003, CH07.LEM005, CH10.LEM001 | partial |
 | [CH15.THM002](Chapters/CH15.md) | Exact loss of rank when the itinerary is hidden | proved | CH15.LEM002, CH07.THM007 | partial |
 | [CH15.PROP002](Chapters/CH15.md) | Two stationary laws and the exact overlap identity | proved | CH15.THM002, CH07.COR004, CH07.THM007, CH14.LEM007 | partial |
-| [CH15.COR002](Chapters/CH15.md) | Neither stationary law has a square-integrable Haar density | proved | CH15.PROP002, CH15.LEM002 | partial |
+| [CH15.COR002](Chapters/CH15.md) | Neither stationary law has a square-integrable Haar density | proved | CH15.PROP002, CH15.LEM002, CH07.COR004, CH07.THM007 | partial |
 | [CH15.LEM003](Chapters/CH15.md) | The least single-A preparation for labelled regeneration | proved | CH03.THM002, CH06.LEM002, CH07.LEM002, CH07.LEM003, CH07.THM005, CH09.THM006 | partial |
 | [CH15.THM003](Chapters/CH15.md) | Inherited contrast and the binary law of a changed exponent | proved | CH15.LEM003, CH06.THM002, CH07.THM006, CH10.COR004, CH13.PROP005 | partial |
-| [CH15.PROP003](Chapters/CH15.md) | The physical correction is exponentially small on the packet | proved | CH15.LEM003, CH15.THM003, CH08.LEM003 | partial |
+| [CH15.PROP003](Chapters/CH15.md) | The physical correction is exponentially small on the packet | proved | CH15.LEM003, CH15.THM003, CH08.LEM003, CH01.LEM005 | partial |
 | [CH15.COR003](Chapters/CH15.md) | Sharp tolerance for a forward weight error | proved | CH15.THM003, CH15.PROP003, CH07.PROP003 | partial |
 | [CH15.LEM004](Chapters/CH15.md) | The energy lost when a digit is discarded | proved | CH10.PROP003, CH13.LEM002, CH01.LEM003 | partial |
 | [CH15.THM004](Chapters/CH15.md) | One arithmetic rule is optimal at every horizon and divisor | proved | CH15.LEM004, CH01.PROP001, CH01.THM002, CH10.LEM002 | partial |
@@ -414,7 +414,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH16.LEM006](Chapters/CH16.md) | An exact histogram on each gcd stratum | proved | CH01.LEM001, CH02.LEM001, CH06.LEM001 | partial |
 | [CH16.THM006](Chapters/CH16.md) | The least multiplicity is already visible on the units | proved | CH16.LEM006, CH01.LEM001 | partial |
 | [CH16.PROP006](Chapters/CH16.md) | A size bound for divisor covers and its equality test | proved | CH16.LEM006, CH16.THM006, CH06.LEM001 | partial |
-| [CH16.COR006](Chapters/CH16.md) | A sharp discrepancy floor that tends to one on primorials | proved | CH16.LEM006, CH16.THM006, CH06.LEM001, CH01.LEM001 | partial |
+| [CH16.COR006](Chapters/CH16.md) | A sharp discrepancy floor that tends to one on primorials | proved | CH16.LEM006, CH16.THM006, CH06.LEM001, CH01.LEM001, CH16.PROP006 | partial |
 | [CH16.LEM007](Chapters/CH16.md) | The least input precision for a legal output | proved | CH07.LEM001, CH04.THM003 | partial |
 | [CH16.THM007](Chapters/CH16.md) | Exact selection under lower and upper phase quotas | proved | CH16.LEM007 | partial |
 | [CH16.PROP007](Chapters/CH16.md) | One order optimal at every divisor and every prefix | proved | CH16.THM007 | partial |
@@ -422,7 +422,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH16.LEM008](Chapters/CH16.md) | Counting through a sequence of legal prefixes | proved | CH03.LEM001 | partial |
 | [CH16.THM008](Chapters/CH16.md) | Exact loss under local and global branch limits | proved | CH16.LEM008 | partial |
 | [CH16.PROP008](Chapters/CH16.md) | A sharp coverage test for pruned mixed radices | proved | CH16.THM008, CH03.PROP001, CH01.PROP001 | partial |
-| [CH16.COR008](Chapters/CH16.md) | Two generations suffice at the sharp radix | proved | CH16.PROP008 | partial |
+| [CH16.COR008](Chapters/CH16.md) | Two generations suffice at the sharp radix | proved | CH16.PROP008, CH16.THM008 | partial |
 | [CH09.PROP007](Chapters/CH09.md) | Column growth and the angle on the screen | proved | CH09.THM012, CH09.THM001 | partial |
 | [CH09.THM014](Chapters/CH09.md) | Perpendicular V directions and the inherited face | proved | CH09.THM012, CH09.PROP006 | partial |
 | [CH09.COR005](Chapters/CH09.md) | Ternary levels of the Muhammad family | proved | CH07.LEM002, CH09.THM008, CH09.THM012, CH09.THM014 | partial |
@@ -442,7 +442,7 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH17.THM004](Chapters/CH17.md) | The optimal choice after observing the boundary | proved | CH17.LEM004, CH17.THM001, CH01.LEM003 | partial |
 | [CH17.PROP004](Chapters/CH17.md) | One dilation suffices on a prime wheel | proved | CH17.THM004, CH17.LEM004, CH15.PROP004 | partial |
 | [CH17.COR004](Chapters/CH17.md) | The sharp compound loss at six cells | proved | CH17.LEM004, CH17.THM004 | partial |
-| [CH17.LEM005](Chapters/CH17.md) | The cost of a mirror is a sum count | proved | CH13.LEM004, CH16.LEM001 | partial |
+| [CH17.LEM005](Chapters/CH17.md) | The cost of a mirror is a sum count | proved | CH13.LEM004, CH16.LEM001, CH17.LEM003 | partial |
 | [CH17.THM005](Chapters/CH17.md) | A single mirror with a saving along an entire chain | proved | CH17.LEM005 | partial |
 | [CH17.PROP005](Chapters/CH17.md) | A weighted choice on the divisor lattice | proved | CH17.LEM005, CH17.THM001, CH01.LEM003 | partial |
 | [CH17.COR005](Chapters/CH17.md) | All common optima for two parallel rails | proved | CH17.LEM005, CH01.PROP001, CH16.PROP001 | partial |
@@ -513,14 +513,14 @@ The live claim register is [claims.json](Ledger/claims.json). Each dependency po
 | [CH19.LEM006](Chapters/CH19.md) | Equalizing the costs of unequal suffixes | proved | CH07.LEM001, CH07.LEM002, CH07.LEM003, CH07.COR001, CH06.COR001 | partial |
 | [CH19.THM006](Chapters/CH19.md) | The exact number of complete packets | proved | CH19.LEM006, CH07.LEM003, CH07.THM006 | partial |
 | [CH19.PROP006](Chapters/CH19.md) | Exact Baker proportions with indivisible endpoints | proved | CH19.LEM006, CH19.THM006, CH07.THM005 | partial |
-| [CH19.COR006](Chapters/CH19.md) | Reproduction from 1 with a physical mass guarantee | proved | CH19.LEM006, CH19.THM006, CH19.PROP006, CH09.THM008, CH09.PROP005, CH06.COR001, CH07.COR001 | partial |
+| [CH19.COR006](Chapters/CH19.md) | Reproduction from 1 with a physical mass guarantee | proved | CH19.LEM006, CH19.THM006, CH19.PROP006, CH09.THM008, CH09.PROP005, CH09.THM010, CH06.COR001, CH07.COR001 | partial |
 | [CH19.LEM007](Chapters/CH19.md) | The information in a block of new trits | proved | CH15.LEM002, CH19.LEM002, CH19.THM002 | partial |
 | [CH19.THM007](Chapters/CH19.md) | Several disjoint blocks pay for the same final error | proved | CH19.LEM007 | partial |
 | [CH19.PROP007](Chapters/CH19.md) | An explicit entropy bound from binary separation | proved | CH19.THM007, CH19.LEM007, CH01.LEM001 | partial |
 | [CH19.COR007](Chapters/CH19.md) | The sharp loss in extracting balanced siblings | proved | CH19.COR001, CH19.THM002, CH19.LEM007, CH19.PROP007 | partial |
 | [CH19.LEM008](Chapters/CH19.md) | Equal-cost switches on the other odd clocks | proved | CH19.LEM007, CH01.LEM003 | partial |
 | [CH19.THM008](Chapters/CH19.md) | Joint Haarness inside the actual ancestor fibres | proved | CH19.LEM002, CH19.THM002, CH19.LEM007, CH19.PROP007, CH19.COR007, CH19.LEM008 | partial |
-| [CH19.PROP008](Chapters/CH19.md) | Spin transported across a packet | proved | CH05.COR002, CH05.THM002, CH05.PROP001, CH13.LEM001, CH19.LEM001 | partial |
+| [CH19.PROP008](Chapters/CH19.md) | Spin transported across a packet | proved | CH05.COR002, CH05.THM002, CH05.PROP001, CH13.LEM001, CH19.LEM001, CH18.THM008 | partial |
 | [CH19.COR008](Chapters/CH19.md) | The grand cooperation theorem for arithmetic volumes | proved | CH19.THM002, CH19.COR002, CH19.THM008, CH19.PROP008, CH19.COR006, CH19.THM006, CH03.THM002, CH05.PROP001, CH19.PROP006 | partial |
 | [CH20.LEM001](Chapters/CH20.md) | The two costs at any resolution | proved | CH01.PROP001, CH10.LEM002, CH01.LEM001 | partial |
 | [CH20.THM001](Chapters/CH20.md) | The limiting law and sharp extremes for a pair of primes | proved | CH20.LEM001, CH10.PROP001, CH10.LEM002 | partial |

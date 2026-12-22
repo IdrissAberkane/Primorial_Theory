@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="574" viewBox="0 0 1040 574" role="img" aria-labelledby="title desc">
+<title id="title">When does a repunit meet 45?</title>
+<desc id="desc">The repunits at indices three, five and seven in base two give coprime bases 7, 31 and 127. Branching again from 7, the repunit 57 shares the factor 3 with 45, while 2801 is coprime. Two more coprime descendants are shown.</desc>
+<style>
+text{font-family:Georgia,serif;fill:#173546;text-anchor:middle;font-variant-numeric:tabular-nums}
+.cap,.id,.stop,.tag,.sub{font-family:Arial,sans-serif}
+.cap{font-size:16px;letter-spacing:2px;font-weight:bold;fill:#365565}
+.id{font-size:19px;font-weight:bold;fill:#0a665d}
+.num{font-size:32px;font-weight:bold}
+.sub{font-size:20px;fill:#244c5d}
+.branch{stroke:#237669;fill:none;stroke-width:3}
+.fail{stroke:#aa422f;stroke-width:3;stroke-dasharray:6 6;fill:none}
+.stop{fill:#9d3e2d;font-size:20px}
+.tag{fill:#315567;font-size:18px}
+.node{stroke:#649990;fill:#f4faf6;stroke-width:1.75}
+</style>
+<rect width="1040" height="574" rx="14" fill="#faf8ef"/>
+<text x="36" y="46" class="cap" style="text-anchor:start">REPUNIT BRANCHES</text>
+<text x="1005" y="46" class="cap" style="text-anchor:end">N = 45</text>
+<path d="M520 116V147M187 219V180Q187 158 210 158H823Q847 158 847 180V219M520 146V219" class="branch"/>
+<rect x="409" y="21" width="222" height="98" rx="13" fill="#173546"/>
+<text x="520" y="62" class="num" style="fill:white">b = 2</text>
+<text x="520" y="96" class="sub" style="fill:#d0f0e5">H = 12    ·    h = 12</text>
+<g class="id"><text x="235" y="197" class="id">ℓ = 3</text><text x="567" y="197" class="id">ℓ = 5</text><text x="894" y="197" class="id">ℓ = 7</text></g>
+<path class="branch" d="M187 315V343H311Q329 343 329 364V405M520 315V405M847 315V405"/>
+<path class="fail" d="M187 343H114Q96 343 96 361V405"/>
+<rect class="node" x="68" y="219" width="238" height="96" rx="12"/><rect class="node" x="401" y="219" width="238" height="96" rx="12"/><rect class="node" x="728" y="219" width="238" height="96" rx="12"/>
+<text x="187" y="259" class="num">7</text><text x="520" y="259" class="num">31</text><text x="847" y="259" class="num">127</text>
+<text x="187" y="292" class="sub">H = 12   ·   h = 36</text><text x="520" y="292" class="sub">H = 3   ·   h = 45</text><text x="847" y="292" class="sub">H = 4   ·   h = 36</text>
+<text x="142" y="382" class="stop">ℓ = 3</text><text x="281" y="382" class="id">ℓ = 5</text><text x="567" y="382" class="id">ℓ = 7</text><text x="894" y="382" class="id">ℓ = 5</text>
+<rect x="16" y="405" width="160" height="91" fill="#fff1e9" stroke="#ba6553" stroke-width="1.75" rx="12"/>
+<text x="96" y="443" class="num" style="fill:#9d3e2d">57</text><text x="96" y="475" class="stop">gcd = 3</text>
+<rect x="208" y="405" width="195" height="91" class="node" rx="12"/>
+<text x="305" y="443" class="num">2,801</text><text x="305" y="475" class="sub">H = 6   ·   h = 30</text>
+<rect x="421" y="405" width="248" height="91" class="node" rx="12"/>
+<text x="545" y="443" class="num">917,087,137</text><text x="545" y="475" class="sub">H = 12   ·   h = 36</text>
+<rect x="723" y="405" width="248" height="91" class="node" rx="12"/>
+<text x="847" y="443" class="num">262,209,281</text><text x="847" y="475" class="sub">H = 6   ·   h = 30</text>
+<path d="M34 520H1006" stroke="#cbd4ce"/>
+<text x="520" y="553" class="tag">Each edge takes ℓ ones in the parent base.     H = first power difference     ·     h = first repunit</text>
+</svg>

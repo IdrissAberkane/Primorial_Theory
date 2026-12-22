@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primorial Theory · A guide to the proofs</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e3e;--teal:#08665d;--line:#c8d4cd;--paper:#fcfbf7;--wash:#eaf1ed;--amber:#9a4c26;--serif:Georgia,serif}
+body{margin:0;color:var(--ink);font:16px/1.53 system-ui,sans-serif;background:var(--paper)}
+main,header{width:min(72rem,94%);margin:0 auto}
+header{padding:1.75rem 0 1.15rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);font-size:.87rem;font-weight:600}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2.4rem,5vw,4.4rem);margin:.42em 0 .25em;letter-spacing:-.04em}
+h2{font-size:1.65rem;margin:0 0 .6rem}h3{font-size:1.25rem}
+a{color:var(--teal);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+p{margin:.65em 0;max-width:76ch}
+summary{cursor:pointer;color:var(--teal);font-weight:600;font-size:.94rem}
+details[open] summary{margin-bottom:.75rem}
+.method{margin:1rem 0 1.65rem}
+.method div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1.6rem}
+.method p{font-size:.94rem}
+.mainset{display:grid;grid-template-columns:1fr 1.5fr;gap:2rem;padding:1.35rem 0;border-block:1px solid var(--line)}
+.filter{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.whole{grid-column:1/-1}
+label{font-size:.78rem;font-weight:650;letter-spacing:.015em}
+input,select,button{font:inherit;color:var(--ink);padding:.6rem .75rem;background:white;border:1px solid #879d96;border-radius:.32rem;cursor:pointer}
+input,select{width:100%;margin-top:.25rem;font-size:.95rem;font-weight:400}
+input{cursor:text}
+button{color:var(--teal);font-weight:600}
+button:disabled{cursor:default;opacity:.5}
+button:enabled:hover{border-color:var(--teal);background:var(--wash);color:var(--ink)}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #d7832a;outline-offset:3px}
+.end{justify-content:space-between;display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+#plane{display:grid;gap:3px;text-align:center;align-items:stretch;font-size:clamp(.65rem,1.15vw,.85rem);font-variant-numeric:tabular-nums}
+#plane button,#plane span{padding:0;display:grid;place-items:center;min-height:1.75rem;font-weight:550;min-width:0}
+#plane button{border:1px solid transparent;border-radius:4px;background:var(--shade);color:var(--ink)}
+#plane button:hover{border:1px solid var(--ink)}
+#plane button[aria-pressed=true]{background:var(--teal);color:white;outline:2px solid var(--teal)}
+#plane span{font-size:.76rem;color:#596b72}
+.hint{color:#395457;font-size:.83rem}
+#picked{font-size:.86rem;color:var(--teal)}
+#results{margin:1.5rem 0 .35rem;font-family:var(--serif);font-size:1.6rem;font-weight:400}
+article{border-top:1px solid var(--line);padding:.87rem 0;display:grid;grid-template-columns:1fr auto;align-items:center;gap:.1rem 1rem;overflow-wrap:anywhere;break-inside:avoid}
+.chip a{color:inherit}article h3{margin:.3rem 0 .45rem}
+.chip{color:var(--amber);font-size:.78rem;font-weight:650}
+.ranks{font-size:.75rem;text-align:right;display:flex;gap:1.5rem;line-height:1.25}
+.ranks b{font:2rem var(--serif);display:block;text-align:right;font-variant-numeric:tabular-nums}
+article details{grid-column:1/-1;min-width:0}
+article details>summary{font-size:.86rem;font-weight:500}
+article details[open]{margin-top:.5rem;border-left:3px solid #b0cec0;padding:.6rem 1.25rem;background:#f1f5f2}
+article details p{font-size:.9rem;max-width:92ch}
+nav{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:1rem 0 4rem;border-top:1px solid var(--line)}
+@media(max-width:850px){.mainset{grid-template-columns:1fr}#plane{font-size:.83rem}}
+@media(max-width:620px){article{grid-template-columns:1fr}.ranks{margin:.25rem 0 .6rem}.ranks b{font:500 1.1rem system-ui;display:inline;margin-left:.3em}#plane{gap:1px;font-size:clamp(.5rem,2.4vw,.8rem)}#plane button,#plane span{min-height:1.55rem}#plane span{font-size:.62rem}.filter{gap:.65rem;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}section{min-width:0}select{font-size:.84rem;padding:.5rem .3rem}.mainset{gap:1.25rem}nav{font-size:.9rem}}
+@media print{.mainset,nav{display:none}header{padding-top:0}article{padding:.35rem 0}article details:not([open]){display:none}}
+</style>
+</head>
+<body>
+<header><span>Primorial Theory · FINOGA</span><a href="@@BOOK@@#finoga">Read the book ↗</a></header>
+<main>
+<h1>A guide to the proofs</h1>
+<p>Explore @@COUNT@@ lemmas and theorems. <strong>Use</strong> measures how much of the book draws on a result. <strong>Power</strong> is an editorial assessment of what the result delivers under its hypotheses. The two ranks share a starting point of 1. Equal scores share a rank.</p>
+<details class="method">
+<summary>How the scores work</summary>
+<div>
+<p><strong>Use.</strong> Count binary digits of the direct user count, then add half the digit count of further users rounded down. Zero takes zero digits. Add up to three outside chapter homes among direct users, up to two distinct chart subjects and two points for explicit use in the formal question register. Each downstream record is counted once. Open assertions are excluded from the dependency count.</p>
+<p><strong>Power.</strong> General methods earn 3 breadth points, families 2, restricted regimes 1 and fixed examples or finite ranges 0. Add 4 for an exact criterion or decisive obstruction, 3 for an identity, estimate or quantitative transfer, 2 for a reduction, 1 for an ingredient. These judgments concern the principal conclusion. An open problem can share a chart with a proved bound.</p>
+<p><strong>Pareto layers.</strong> The first layer contains the results that none can improve on either score while matching or bettering the other. Remove these, then repeat. New results may have very few later users even when they settle a whole class of questions. Read the proof inputs before transferring a conclusion.</p>
+</div>
+</details>
+<noscript><p>Interactive filtering needs JavaScript. The companion files Ranking.md and RankingIndex.md contain the method and all ranks.</p></noscript>
+<div class="mainset">
+<section class="filter" aria-label="Filter results">
+<label class="whole">Result, subject, proof input or chart
+<input type="search" id="query" placeholder="Try Legendre or CH23.LEM009"></label>
+<label>Kind<select id="kind"><option value="">All results</option><option value="lemma">Lemmas</option><option value="theorem">Theorems</option></select></label>
+<label>Order<select id="sort"><option value="front">Pareto layers</option><option value="u">Use rank</option><option value="p">Power rank</option><option value="id">Identifier</option></select></label>
+<label>Scope<select id="scope"><option value="">All scopes</option></select></label>
+<label>Conclusion<select id="effect"><option value="">All conclusions</option></select></label>
+<label class="whole">Editorial route<select id="route"><option value="">All routes and results</option></select></label>
+<div class="whole end"><button id="clear" type="button">Reset filters</button><span id="picked"></span></div>
+</section>
+<section>
+<h2>How do the two scores align?</h2>
+<p class="hint">Power increases upwards. Use increases to the right. Each coloured cell counts results matching the filters. Select it to read those results or select it again to clear.</p>
+<div id="plane" aria-label="Results by power and use scores"></div>
+</section>
+</div>
+<h2 id="results" role="status" aria-live="polite"></h2>
+<div id="rows"></div>
+<nav aria-label="More results">
+<button id="prev" type="button">Previous</button><span id="page"></span><button id="next" type="button">Next</button>
+</nav>
+</main>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const {rows, book, routes, maxUse, charts, proved}=JSON.parse(byId('data').textContent);
+const query=byId('query'), plane=byId('plane'), picked=byId('picked'), result=byId('results');
+const size=24;
+let cell='', page=0;
+const make=(tag,txt='',cls='')=>{
+ const n=document.createElement(tag); n.textContent=txt;
+ if(cls) n.className=cls;
+ return n;
+};
+const link=(anchor,txt)=>{
+ const el=make('a',txt);el.href=book+'#'+anchor;return el;
+};
+const words=s=>s.trim().split(/\s+/).filter(Boolean);
+const normal=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const selects=Object.fromEntries(['kind','scope','effect','sort','route'].map(k=>[k,byId(k)]));
+for (const k of ['scope','effect']) {
+ for (const opt of [...new Set(rows.map(r=>r[k]))].sort()) selects[k].add(new Option(opt,opt));
+}
+for(const [i,[name,ids]] of routes.entries()) selects.route.add(new Option(name,String(i)));
+for(const r of rows){
+ r.hay=normal([r.id,r.title,r.home,r.subjects,r.formal,r.inputs,r.evidence,r.labels,
+  ...r.charts.map(k=>[k,...charts[k]].join(' '))].join(' '));
+}
+function sources(parent,label,ids,owner=''){
+ if(!ids) return;
+ const line=make('p',label+'  ');
+ for(const id of words(ids)){
+   const pending=proved[owner+'/'+id];
+   line.append(pending?link(...pending):link(id,id),' ');
+ }
+ parent.append(line);
+}
+function rowCard(r){
+ const card=make('article'), block=make('div'), head=make('h3');
+ const note=make('div','','chip');
+ note.append(link(r.id,r.id),' · '+r.home+' · '+r.kind+' · Layer '+r.front);block.append(note);
+ head.append(link(r.id,r.title));block.append(head);card.append(block);
+ const ranks=make('div','','ranks');
+ for(const [name,n] of [['Use',r.u],['Power',r.p]]){
+   const el=make('span',name);el.append(make('b',String(n)));ranks.append(el);
+ }
+ card.append(ranks);
+ const more=make('details');
+ more.append(make('summary','Scores '+r.utility+' and '+r.power+' · '+r.scope+' · '+r.effect+' · Proof and charts'));
+ more.append(make('p',r.evidence));
+ more.append(make('p',r.direct+' direct users, '+r.further+' further users, '+r.outside+
+   ' outside homes. Subjects include '+words(r.subjects).join(', ')+'.'+(r.formal?' Registered questions include '+words(r.formal).join(', ')+'.':'')));
+ sources(more,'Proof inputs',r.inputs,r.id);sources(more,'Direct users',r.users);
+ for(const key of r.charts){
+   const [label,status]=charts[key], line=make('p');
+   line.append(link('chart-'+key,label),' · '+status);more.append(line);
+ }
+ card.append(more);return card;
+}
+function draw(counts){
+ const previous=document.activeElement?.dataset?.cell;
+ plane.style.gridTemplateColumns='repeat('+(maxUse+1)+',minmax(0,1fr))';
+ const cells=document.createDocumentFragment(), peak=Math.max(1,...counts.values());
+ for(let p=7;p>=1;--p){
+   cells.append(make('span',String(p)));
+   for(let u=1;u<=maxUse;++u){
+    const tag=p+'-'+u, n=counts.get(tag)||0, btn=make(n?'button':'span',n?String(n):'·');
+    if(n){
+      btn.type='button';btn.dataset.cell=tag;
+      btn.title='Power '+p+' · Use '+u+' · '+n+' matching';
+      btn.setAttribute('aria-label',btn.title);
+      btn.setAttribute('aria-pressed',String(cell===tag));
+      btn.style.setProperty('--shade','rgba(32,147,126,'+(.08+.45*Math.sqrt(n/peak))+')');
+      btn.onclick=()=>{cell=cell===tag?'':tag;page=0;update();};
+    }
+    cells.append(btn);
+   }
+ }
+ cells.append(make('span',''));
+ for(let u=1;u<=maxUse;++u) cells.append(make('span',String(u)));
+ plane.replaceChildren(cells);
+ if(previous) plane.querySelector('[data-cell="'+previous+'"]')?.focus({preventScroll:true});
+}
+function update(){
+ const {kind,scope,effect,sort,route}=Object.fromEntries(Object.entries(selects).map(([k,v])=>[k,v.value]));
+ const terms=words(normal(query.value)), counts=new Map();
+ let list=rows.filter(r=>(!kind||r.kind===kind)&&(!scope||r.scope===scope)&&(!effect||r.effect===effect)&&
+    (!route||routes[Number(route)][1].includes(r.id))&&terms.every(s=>r.hay.includes(s)));
+ for(const r of list){
+   const tag=r.power+'-'+r.utility;
+   counts.set(tag,(counts.get(tag)||0)+1);
+ }
+ draw(counts);
+ if(cell) list=list.filter(r=>r.power+'-'+r.utility===cell);
+ picked.textContent=cell?'Power '+cell.split('-')[0]+' · Use '+cell.split('-')[1]:'';
+ if(sort!=='front') list.sort((a,b)=>sort==='id'?a.id.localeCompare(b.id):a[sort]-b[sort]||a.front-b.front||a.id.localeCompare(b.id));
+ page=Math.min(page,Math.max(0,Math.ceil(list.length/size)-1));
+ const portion=list.slice(size*page,size*(page+1));
+ result.textContent=list.length?(size*page+1)+'–'+(size*page+portion.length)+' of '+list.length+' matching':'No matches';
+ byId('rows').replaceChildren(...portion.map(rowCard));
+ byId('prev').disabled=!page;byId('next').disabled=size*(page+1)>=list.length;
+ byId('page').textContent=list.length?'Page '+(page+1)+' of '+Math.ceil(list.length/size):'';
+}
+for(const el of [query,...Object.values(selects)]) el.addEventListener('input',()=>{
+ if(el!==selects.sort) cell='';page=0;update();
+});
+byId('clear').onclick=()=>{
+ query.value='';for(const el of Object.values(selects)) el.selectedIndex=0;
+ page=0;cell='';update();query.focus();
+};
+for(const [key,step] of [['prev',-1],['next',1]])byId(key).onclick=()=>{
+ page+=step;update();result.scrollIntoView();
+};
+update();
+</script>
+</body>
+</html>

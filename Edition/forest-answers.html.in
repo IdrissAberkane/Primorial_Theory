@@ -1,0 +1,75 @@
+<style>
+#forest-answers[hidden]{display:none}
+#forest-answers{background:#edf4ef;color:#173845;border-top:4px solid #06645e;padding:clamp(.85rem,3vw,1.55rem);font:1rem/1.48 var(--sans,system-ui,sans-serif);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#forest-answers *{box-sizing:border-box;min-width:0}
+#forest-answers :is(p,figcaption){text-align:left;margin:.6rem 0}
+#forest-answers .ma-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin:.9rem 0}
+#forest-answers label{display:block;font-weight:650;font-size:.875rem}
+#forest-answers select{display:block;border:1px solid #708c87;background:white;color:#163442;min-height:2.7rem;width:100%;margin-top:.25rem;padding:.3rem;font:500 1rem var(--sans,system-ui,sans-serif)}
+#forest-answers select:focus-visible{outline:3px solid #98412d;outline-offset:3px}
+#forest-answers .ma-reading{display:flex;justify-content:space-between;align-items:baseline;gap:.1rem .7rem;flex-wrap:wrap}
+#forest-answers .ma-reading b{font:600 1.35rem/1.4 var(--serif,Georgia,serif);color:#075b54}
+#forest-answers .ma-track{background:#d6e1de;height:.8rem;margin:.2rem 0 .8rem;border-radius:.2rem;overflow:hidden}
+#forest-answers .ma-track span{height:100%;display:block;background:#267268}
+#forest-answers #ma-wordbar{background:#a75922}
+#forest-answers #ma-caption{font-size:.92rem;margin:1.15rem 0 0}
+@media(max-width:520px){#forest-answers .ma-options{grid-template-columns:1fr}}
+@media print{#forest-answers{display:none}}
+</style>
+<figure id="forest-answers" data-find="Hide the prime names" aria-labelledby="ma-title" hidden>
+  <div class="ax-kicker" id="ma-title">Hide the prime names</div>
+  <p>Draw both reports once. Choose which report to read again at each step. Exchange the two reports and compare the probabilities of the resulting words.</p>
+  <div class="ma-options">
+    <label>Candidate<select id="ma-number"><option value="45">45 · three and five</option><option value="117" selected>117 · three and thirteen</option></select></label>
+    <label>What you hear<select id="ma-rule"><option value="both">Both answers together</option><option value="val">Valuation pass</option><option value="unit">Unit pass</option></select></label>
+    <label>Chance of reading three<select id="ma-weight"><option value="0">0</option><option value="1">1/4</option><option value="2">1/2</option><option selected value="3">3/4</option><option value="4">1</option></select></label>
+    <label>Questions<select id="ma-count"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></label>
+  </div>
+  <div id="ma-results" aria-live="polite" aria-atomic="true">
+    <div class="ma-reading">Both prime names visible <b id="ma-total"></b></div>
+    <div class="ma-track" aria-hidden="true"><span id="ma-fullbar"></span></div>
+    <div class="ma-reading">Anonymous word <b id="ma-word"></b></div>
+    <div class="ma-track" aria-hidden="true"><span id="ma-wordbar"></span></div>
+    <p id="ma-take"></p>
+  </div>
+  <figcaption id="ma-caption">Bars show total variation on the same scale from 0 to 1/8. Set the weight to one half, then to three quarters. At three quarters try two questions and then three.</figcaption>
+</figure>
+<script>
+(() => {
+  const el = key => document.getElementById('ma-'+key);
+  function fraction(n,d){
+    let x=n, y=d;
+    while(y) [x,y]=[y,x%y];
+    return n===0 ? '0' : n/x+'/'+(d/x);
+  }
+  function draw(){
+    const rule=el('rule').value, h=Number(el('count').value), a=Number(el('weight').value), b=4-a;
+    const reduce=r=>rule==='both'?r:rule==='val'?[r[0],r[1]+r[2]]:[r[0]+r[1],r[2]];
+    const p=reduce([16,1,1]), q=reduce(el('number').value==='45'?[20,0,0]:[132,22,2]);
+    const size=r=>r.reduce((x,y)=>x+y);
+    let joint=0, one=0;
+    for(let i=0;i<p.length;i++){
+      one+=Math.abs(p[i]*size(q)-q[i]*size(p))/2;
+      for(let j=0;j<i;j++)joint+=Math.abs(p[i]*q[j]-q[i]*p[j]);
+    }
+    const constant=Math.abs(a**h-b**h);
+    let mixed=0, ways=1;
+    for(let i=1;i<h;i++){
+      ways=ways*(h-i+1)/i;
+      mixed+=ways*Math.abs(a**i*b**(h-i)-b**i*a**(h-i))/2;
+    }
+    const n=constant*one+mixed*joint, scale=size(p)*size(q);
+    el('total').textContent=fraction(joint,scale);
+    el('word').textContent=fraction(n,scale*4**h);
+    el('fullbar').style.width=800*joint/scale+'%';
+    el('wordbar').style.width=800*n/(scale*4**h)+'%';
+    el('take').textContent=a===b?'Equal weights hide the exchange at every length.':
+      a*b===0?'Only one prime is heard. The difference is the distance between the two marginal laws.':
+      h<3?'At this length only constant words contribute.':
+      'Constant words contribute '+fraction(constant*one,scale*4**h)+'. Words with two different replies contribute '+fraction(mixed*joint,scale*4**h)+'.';
+  }
+  for(const key of ['number','rule','weight','count'])el(key).addEventListener('change',draw);
+  draw();
+  document.getElementById('forest-answers').hidden=false;
+})();
+</script>

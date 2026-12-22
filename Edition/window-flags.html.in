@@ -1,0 +1,20 @@
+<section id="wf-lab" data-find="The two envelopes · how many starts still fit?" aria-labelledby="wf-title" hidden>
+<div class="ax-kicker">FINOGA · The two envelopes</div>
+<h3 id="wf-title">How many starts still fit?</h3>
+<p>Keep the length fixed. Reveal each prime’s count, then the joint counts for every pair, every triple and finally all four primes. Each dot is a possible first start, from 0 to 209.</p>
+<div class="wf-select">
+<label>Window to match<select id="wf-target">
+<option value="72,18">72 through 89 · empty</option>
+<option value="2,18">2 through 19 · two pairs</option>
+<option value="8,40">8 through 47 · prime test</option>
+<option value="0,40">0 through 39 · fourth test</option></select></label>
+<label>Answers revealed<select id="wf-depth"><option value="0">Length alone</option><option value="1">Singles</option><option value="2" selected>Through pairs</option><option value="3">Through triples</option><option value="4">All four</option></select></label>
+</div>
+<div class="wf-stats" aria-live="polite">
+<span>Matching starts<b id="wf-size"></b></span><span>Least survivors<b id="wf-min"></b></span><span>Most survivors<b id="wf-max"></b></span>
+</div>
+<div id="wf-grid" aria-hidden="true"></div>
+<div class="wf-key"><span>Chosen start</span><span>Also matches</span><span>Ruled out</span></div>
+<p id="wf-finding"></p>
+<details><summary>List the starts by surviving count</summary><ul id="wf-counts"></ul></details>
+</section>

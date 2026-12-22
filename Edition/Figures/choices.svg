@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="587" viewBox="0 0 940 587" role="img" aria-labelledby="choices-title choices-desc">
+<title id="choices-title">When does the demon choose?</title><desc id="choices-desc">Each residue r modulo six admits two successful residues modulo 35, r and r+1. The union over r has size seven. There are 28 columns without any success.</desc>
+<style>text{font-family:system-ui,sans-serif;fill:#17394b;font-size:19px;font-variant-numeric:tabular-nums}.head{font-size:27px;font-weight:720}.note{font-size:17px;fill:#3b5969}.caps{font-size:15px;font-weight:750;letter-spacing:1px;fill:#496474}.big{font-size:24px;font-weight:700}.green{fill:#06695e;font-weight:700}.white{fill:white;font-weight:700}.red{fill:#a83e1f;font-weight:700}.mid{font-weight:680}.small{font-size:16px}</style>
+<rect width="940" height="587" rx="16" fill="#f3f6f1"/>
+<text x="34" y="46" class="head" text-anchor="start">The same twelve addresses in two orders</text>
+<text x="34" y="80" class="note" text-anchor="start">An entry shows a shift modulo 210 that empties both windows. The other 28 columns are empty.</text>
+<rect x="22" y="103" width="520" height="454" rx="12" fill="white"/>
+<text x="287" y="140" class="mid" text-anchor="middle">Uniform answer modulo 35</text>
+<text x="69" y="177" class="note" text-anchor="middle">mod 6</text>
+<text x="142" y="177" class="mid" text-anchor="middle">0</text>
+<text x="199" y="177" class="mid" text-anchor="middle">1</text>
+<text x="256" y="177" class="mid" text-anchor="middle">2</text>
+<text x="313" y="177" class="mid" text-anchor="middle">3</text>
+<text x="370" y="177" class="mid" text-anchor="middle">4</text>
+<text x="427" y="177" class="mid" text-anchor="middle">5</text>
+<text x="484" y="177" class="mid" text-anchor="middle">6</text>
+<text x="72" y="223" class="mid" text-anchor="middle">0</text>
+<rect x="116" y="192" width="52" height="45" rx="6" fill="#06756b"/>
+<text x="142" y="222" class="white" text-anchor="middle">0</text>
+<rect x="173" y="192" width="52" height="45" rx="6" fill="#06756b"/>
+<text x="199" y="222" class="white" text-anchor="middle">36</text>
+<rect x="230" y="192" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="287" y="192" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="344" y="192" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="401" y="192" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="458" y="192" width="52" height="45" rx="6" fill="#eff3f3"/>
+<text x="72" y="275" class="mid" text-anchor="middle">1</text>
+<rect x="116" y="244" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="173" y="244" width="52" height="45" rx="6" fill="#06756b"/>
+<text x="199" y="274" class="white" text-anchor="middle">1</text>
+<rect x="230" y="244" width="52" height="45" rx="6" fill="#06756b"/>
+<text x="256" y="274" class="white" text-anchor="middle">37</text>
+<rect x="287" y="244" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="344" y="244" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="401" y="244" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="458" y="244" width="52" height="45" rx="6" fill="#eff3f3"/>
+<text x="72" y="327" class="mid" text-anchor="middle">2</text>
+<rect x="116" y="296" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="173" y="296" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="230" y="296" width="52" height="45" rx="6" fill="#a84422"/>
+<text x="256" y="326" class="white" text-anchor="middle">2</text>
+<rect x="287" y="296" width="52" height="45" rx="6" fill="#a84422"/>
+<text x="313" y="326" class="white" text-anchor="middle">38</text>
+<rect x="344" y="296" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="401" y="296" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="458" y="296" width="52" height="45" rx="6" fill="#eff3f3"/>
+<text x="72" y="379" class="mid" text-anchor="middle">3</text>
+<rect x="116" y="348" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="173" y="348" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="230" y="348" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="287" y="348" width="52" height="45" rx="6" fill="#06756b"/>
+<text x="313" y="378" class="white" text-anchor="middle">3</text>
+<rect x="344" y="348" width="52" height="45" rx="6" fill="#06756b"/>
+<text x="370" y="378" class="white" text-anchor="middle">39</text>
+<rect x="401" y="348" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="458" y="348" width="52" height="45" rx="6" fill="#eff3f3"/>
+<text x="72" y="431" class="mid" text-anchor="middle">4</text>
+<rect x="116" y="400" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="173" y="400" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="230" y="400" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="287" y="400" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="344" y="400" width="52" height="45" rx="6" fill="#06756b"/>
+<text x="370" y="430" class="white" text-anchor="middle">4</text>
+<rect x="401" y="400" width="52" height="45" rx="6" fill="#06756b"/>
+<text x="427" y="430" class="white" text-anchor="middle">40</text>
+<rect x="458" y="400" width="52" height="45" rx="6" fill="#eff3f3"/>
+<text x="72" y="483" class="mid" text-anchor="middle">5</text>
+<rect x="116" y="452" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="173" y="452" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="230" y="452" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="287" y="452" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="344" y="452" width="52" height="45" rx="6" fill="#eff3f3"/>
+<rect x="401" y="452" width="52" height="45" rx="6" fill="#06756b"/>
+<text x="427" y="482" class="white" text-anchor="middle">5</text>
+<rect x="458" y="452" width="52" height="45" rx="6" fill="#06756b"/>
+<text x="484" y="482" class="white" text-anchor="middle">41</text>
+<text x="282" y="535" class="note" text-anchor="middle">Each row allows two of the 35 answers.</text>
+<rect x="559" y="103" width="359" height="224" rx="12" fill="white"/>
+<text x="586" y="147" class="big" text-anchor="start">Choose first</text>
+<text x="586" y="186" class="note" text-anchor="start">Fix one row, for example 2.</text>
+<text x="586" y="214" class="note" text-anchor="start">Only 2 and 38 can win.</text>
+<rect x="586" y="243" width="305" height="56" rx="8" fill="#a84422"/>
+<text x="739" y="278" class="white" text-anchor="middle">Best chance     2 / 35</text>
+<rect x="559" y="333" width="359" height="224" rx="12" fill="white"/>
+<text x="586" y="377" class="big" text-anchor="start">Choose last</text>
+<text x="586" y="416" class="note" text-anchor="start">Read the column first.</text>
+<text x="586" y="444" class="note" text-anchor="start">Any of 0 through 6 can win.</text>
+<rect x="586" y="473" width="305" height="56" rx="8" fill="#06756b"/>
+<text x="739" y="508" class="white" text-anchor="middle">Best chance     7 / 35</text>
+</svg>

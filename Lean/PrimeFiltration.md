@@ -48,7 +48,7 @@
 | COR013 | `unitBridge` | The identities $Mv=a$ and $Mw=1$ are preserved with $M$ multiplied by $q$, $a$ by $q-1$, $v$ by $1-1/q$ and $w$ divided by $q$. |
 | | `robinBridge` | Direct counting gives unit density $2/3$ at three and $48/105=16/35$ at 105. With numerator $156/175$ the corresponding divisor ratio is $39/10$. |
 
-**Partial formal coverage.** The logical arguments use arbitrary types and the diagonal construction uses functions on natural numbers. The counts, inequalities and algebra use natural numbers or rationals. The written proofs establish the measure and topology hypotheses in the arithmetic space, convergence, the infinite waiting and price laws, adaptive optimality, realization of the entire sequence of occupied prefixes and the link to the modulus of continuity. The comparison with forcing is a research analogy. The universal claims about the Primorial Conjecture and Robin's inequality stay open.
+**Partial formal coverage.** The logical arguments use arbitrary types and the diagonal construction uses functions on natural numbers. The counts, inequalities and algebra use natural numbers or rationals. The written proofs establish the measure and topology hypotheses in the arithmetic space, convergence, the infinite waiting and price laws, adaptive optimality, realization of the entire sequence of occupied prefixes and the link to the modulus of continuity. The comparison with forcing is a research analogy. The strong Primorial Conjecture remains open. Robin’s inequality for every integer above 5040 follows from the [external proof of RH](https://alpo.ge/remark.pdf) through Robin’s criterion.
 
 **SHA-256** `c859376a9f685dab07db88e76de449d5950f24ceb371f7d74425a66bd308e337`
 

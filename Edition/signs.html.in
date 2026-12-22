@@ -1,0 +1,19 @@
+<section hidden id="signs-lab" aria-labelledby="sg-name" data-find="Compare the sign exchange with and without a shift label">
+<div class="ax-kicker">FINOGA · Fifteen coefficient shifts</div>
+<h3 id="sg-name">How much does one label reveal?</h3>
+<p>Choose the label each observer keeps. Try modulo 3 and modulo 5. How many records can still be matched after exchanging the two observers?</p>
+<div class="pv-buttons" role="group" aria-label="Shift label">
+<button type="button" data-sg="1">Counts only</button>
+<button type="button" data-sg="3">Modulo 3</button>
+<button type="button" data-sg="5">Modulo 5</button>
+<button type="button" data-sg="15">Full shift</button>
+</div>
+<div class="pv-summary" aria-live="polite"><span>Matched<b id="sg-match"></b></span><span>Unmatched<b id="sg-loss"></b></span><span>Total variation<b id="sg-tv"></b></span></div>
+<p class="pv-note">Pick a shift to inspect its plus and minus counts. The two rows use the same shift. Only the minus label is reflected.</p>
+<div id="sg-shifts" role="group" aria-label="Shift and pair of counts"></div>
+<div aria-live="polite">
+<p id="sg-terms"></p>
+<p id="sg-record" class="pv-note"></p>
+</div>
+<a href="#SIGN.THM001">Why the endpoint matters ↓</a>
+</section>

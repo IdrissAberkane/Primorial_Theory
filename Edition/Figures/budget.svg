@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 418" role="img" aria-labelledby="tit desc">
+<title id="tit">Building eight survivors by addition</title>
+<desc id="desc">The choices zero or 77, zero or 55 and zero or 35 generate eight subset sums. All are in the first 168 sites of a period of 385. The final 217 sites form a largest possible empty interval.</desc>
+<rect width="820" height="418" fill="#faf7ef"/>
+<g font-family="Georgia,serif" fill="#122f39">
+<text x="32" y="46" font-size="27">Three clocks, eight sums, one long gap</text>
+<text x="32" y="79" font-size="18">On each clock allow the additive coordinates 0 and 1.</text>
+</g>
+<g fill="#24434b" font-family="Arial,sans-serif" font-size="16">
+<text x="32" y="132">Mod 5</text><text x="32" y="192">Add mod 7</text><text x="32" y="252">Add mod 11</text>
+<g stroke="#cdd7d4" fill="none">
+<path d="M142 126H760M142 186H760M142 246H760"/>
+</g>
+<g transform="translate(145 126) scale(3.65 1)">
+<path d="M0 0v60 M77 0v60 M0 60v60 M55 60v60 M77 60v60 M132 60v60" fill="none" stroke="#799691" stroke-width=".55"/>
+<path d="M0 0L55 60 M77 0L132 60 M0 60L35 120 M55 60L90 120 M77 60L112 120 M132 60L167 120" stroke-width=".75" stroke="#aa6718" fill="none"/>
+</g>
+<g fill="#086459">
+<circle cx="145" cy="126" r="6"/><circle cx="426.05" cy="126" r="6"/>
+<circle cx="145" cy="186" r="6"/><circle cx="345.75" cy="186" r="6"/><circle cx="426.05" cy="186" r="6"/><circle cx="626.8" cy="186" r="6"/>
+<circle cx="145" cy="246" r="6"/><circle cx="272.75" cy="246" r="6"/><circle cx="345.75" cy="246" r="6"/><circle cx="426.05" cy="246" r="6"/>
+<circle cx="473.5" cy="246" r="6"/><circle cx="553.8" cy="246" r="6"/><circle cx="626.8" cy="246" r="6"/><circle cx="754.55" cy="246" r="6"/>
+</g>
+<g text-anchor="middle">
+<text x="145" y="114">0</text><text x="426" y="114">77</text>
+<text x="145" y="271">0</text><text x="273" y="271">35</text><text x="346" y="271">55</text><text x="426" y="271">77</text>
+<text x="474" y="271">90</text><text x="554" y="271">112</text><text x="627" y="271">132</text><text x="755" y="271">167</text>
+</g>
+<text x="481" y="145" fill="#895215">+ 55</text>
+<text x="674" y="204" fill="#895215">+ 35</text>
+<path d="M32 298H788" stroke="#bbc6c0"/>
+<text x="32" y="329" font-size="15" font-weight="bold" letter-spacing="1.5">ONE COMPLETE TURN</text>
+<g transform="translate(32 343) scale(1.96 1)">
+<rect width="168" height="34" fill="#d0e7e0"/>
+<rect x="168" width="217" height="34" fill="#efc477"/>
+<path d="M.5 0v34M35.5 0v34M55.5 0v34M77.5 0v34M90.5 0v34M112.5 0v34M132.5 0v34M167.5 0v34" stroke="#075f54" stroke-width="1.4"/>
+</g>
+<text x="573" y="366" font-weight="bold" text-anchor="middle" fill="#573300">217 empty sites</text>
+<text x="32" y="399">0</text><text x="361" y="399" text-anchor="middle">168</text>
+<text x="787" y="399" text-anchor="end">385</text>
+</g></svg>

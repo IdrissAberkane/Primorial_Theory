@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="463" viewBox="0 0 912 463" role="img" aria-labelledby="title desc">
+<title id="title">One more centre changes every history</title>
+<desc id="desc">The label counts at centres 354, 384, 402 and 420 are one, three, one and zero. Only centre 420 has nonzero charge. Striking five removes the first two centres and preserves the total of three.</desc>
+<style>text{font-family:system-ui,sans-serif;font-size:19px;fill:#173547;font-variant-numeric:tabular-nums}.head{font-size:26px;font-weight:600}.dark{font-weight:650;fill:#07594d}.label{font-size:17px;fill:#446073}.site{font-size:23px;font-weight:650}.hit{fill:#fff;font-size:17px;font-weight:650}.gold{fill:#88450a;font-weight:700}</style>
+<rect width="912" height="463" rx="14" fill="#f6f7f1"/>
+<text x="34" y="46" class="head">At p = 23, the next centre adds three</text>
+<text x="35" y="79" class="label">Each retained centre contributes (D − 1)(D − 3) to the sum.</text>
+<rect x="30" y="105" width="851" height="240" rx="10" fill="#fff"/>
+<rect x="708" y="105" width="173" height="240" rx="10" fill="#fcedd4"/>
+<path d="M43 163H868 M43 235H868 M43 286H868" stroke="#c5d6d3"/>
+<path d="M699 105V346" stroke-width="2" stroke="#9e570e" stroke-dasharray="6 6"/>
+<g class="label"><text x="51" y="142">Centre</text><text x="51" y="207">Prime labels</text>
+<text x="51" y="268">Contribution</text><text x="51" y="322">After striking 5</text></g>
+<g text-anchor="middle">
+<text x="275" y="143" class="site">354</text><text x="447" y="143" class="site">384</text>
+<text x="617" y="143" class="site">402</text><text x="794" y="143" class="site gold">420</text>
+<g fill="#126c61"><circle cx="275" cy="200" r="20"/><circle cx="399" cy="200" r="20"/><circle cx="447" cy="200" r="20"/><circle cx="495" cy="200" r="20"/><circle cx="617" cy="200" r="20"/></g>
+<text x="275" y="206" class="hit">5</text><text x="399" y="206" class="hit">5</text><text x="447" y="206" class="hit">7</text><text x="495" y="206" class="hit">11</text><text x="617" y="206" class="hit">13</text>
+<text x="794" y="206" class="gold">None</text>
+<text x="275" y="268" class="dark">0</text><text x="447" y="268" class="dark">0</text><text x="617" y="268" class="dark">0</text><text x="794" y="268" class="gold">+3</text>
+<text x="275" y="322" class="label">Removed</text><text x="447" y="322" class="label">Removed</text>
+<text x="617" y="322" class="dark">0</text><text x="794" y="322" class="gold">+3</text></g>
+<text x="35" y="391" class="dark">Through 419</text><text x="209" y="391">The sum stays at zero.</text>
+<text x="35" y="429" class="gold">Through 420</text><text x="209" y="429">The sum stays at three. The excess rises from 3/4 to 3/2.</text>
+</svg>

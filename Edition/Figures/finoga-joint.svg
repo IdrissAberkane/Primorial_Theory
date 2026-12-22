@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="478" viewBox="0 0 960 478" role="img" aria-labelledby="title desc">
+<title id="title">Two tests, one survivor</title>
+<desc id="desc">The mirror estimates add to five thirds and the signed estimates to thirteen ninths. The signed bound at five plus the mirror bound at seven costs one sixth plus two thirds, or five sixths, below one. This certifies a survivor.</desc>
+<style>text{font-family:system-ui,sans-serif;font-size:19px;fill:#173649;font-variant-numeric:tabular-nums}.head{font-size:27px;font-weight:650}.sub{font-size:18px;fill:#425866}.cut{fill:#8c3617;font-weight:650}.w{fill:#fff;text-anchor:middle;font-weight:600}.total{font-weight:690;font-size:22px}</style>
+<rect width="960" height="478" rx="14" fill="#f7f8f2"/>
+<text x="34" y="46" class="head">Six centres, two prime tests</text>
+<text x="34" y="78" class="sub">A total below one guarantees that a pair escapes both strikes.</text>
+<rect x="34" y="103" width="20" height="20" rx="3" fill="#09685e"/><text x="64" y="120">Mirror bound</text>
+<rect x="254" y="103" width="20" height="20" rx="3" fill="#37588b"/><text x="284" y="120">Signed bound</text>
+<text x="222" y="168" text-anchor="middle" class="sub">0</text>
+<text x="582" y="168" text-anchor="middle" class="cut">1</text>
+<path d="M222 178V398" stroke="#607570" stroke-width="1.5"/>
+<text x="34" y="224">Mirrors only</text>
+<rect x="222" y="194" width="360" height="46" fill="#09685e"/>
+<rect x="582" y="194" width="240" height="46" fill="#09685e"/>
+<path d="M582 194v46" stroke="#fff" stroke-width="2"/>
+<text x="402" y="224" class="w">1</text>
+<text x="702" y="224" class="w">2/3</text>
+<text x="840" y="225" class="total">5/3</text>
+<text x="34" y="301">Signed only</text>
+<rect x="222" y="271" width="60" height="46" fill="#37588b"/>
+<rect x="282" y="271" width="460" height="46" fill="#37588b"/>
+<path d="M282 271v46" stroke="#fff" stroke-width="2"/>
+<text x="252" y="301" class="w">1/6</text>
+<text x="512" y="301" class="w">23/18</text>
+<text x="760" y="302" class="total">13/9</text>
+<text x="34" y="378">Combined</text>
+<rect x="222" y="348" width="60" height="46" fill="#37588b"/>
+<rect x="282" y="348" width="240" height="46" fill="#09685e"/>
+<path d="M282 348v46" stroke="#fff" stroke-width="2"/>
+<text x="252" y="378" class="w">1/6</text>
+<text x="402" y="378" class="w">2/3</text>
+<text x="540" y="379" class="total">5/6</text>
+<path d="M582 178V403" stroke="#a64218" stroke-width="2.75" stroke-dasharray="6 4"/>
+<text x="34" y="445" class="sub">Read each row from left to right. The first cost is at 5 and the second is at 7.</text>
+</svg>

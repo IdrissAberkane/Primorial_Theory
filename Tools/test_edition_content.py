@@ -259,7 +259,7 @@ def apparatus(book, chapters):
     require([k for k in re.findall(r' id="([^"]+)"',book) if k in ids]==sequence, 'Book order')
     source=(ROOT/'Foundations/FRONT_MATTER.md').read_text()
     front=book[:book.index(' id="contents"')]
-    require('<h1>Primorial <em>Theory</em></h1>' in front and 'v.0.1' in front and
+    require('<h1>Primorial <em>Theory</em></h1>' in front and 'v0.2' in front and
             source.splitlines()[2].strip('*') in front, 'Title page')
     author='Idriss J. Aberkane, Ph.D'
     cover=front.split('<header class="ed-title">',1)[1].split('</header>',1)[0]
@@ -267,7 +267,12 @@ def apparatus(book, chapters):
             re.findall(r'<meta name="author" content="([^"]*)">',front.split('</head>',1)[0])==[author]
             and re.findall(r'<p class="ed-author">([^<]+)</p>',cover)==[author],
             'Author credit must match the title page and HTML metadata')
-    stamp=source.split('\n\n',4)[3]
+    version,stamp=source.split('\n\n',4)[3].split(' · ')
+    head=front.split('</head>',1)[0]
+    require(version in cover and
+            re.findall(r'<meta name="version" content="([^"]+)">',head)==[version] and
+            f'<title>Primorial Theory · {version} · {stamp}</title>' in head,
+            'Edition version must match source, cover and HTML metadata')
     dates=re.findall(r'<meta name="date" content="([^"]+)">',front.split('</head>',1)[0])
     require(len(dates)==1 and date.fromisoformat(dates[0]).strftime('%d %B %Y').lstrip('0')==stamp
             and re.findall(r'<time class="ed-date" datetime="([^"]+)">([^<]+)</time>',cover)==[(dates[0],stamp)],

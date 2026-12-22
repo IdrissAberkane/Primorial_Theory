@@ -1,0 +1,105 @@
+key	file	first	last	section	compare	destination
+CRT.S01	Primorial_Theory_CRT_Haarness.tex	179	566	Introduction	CH01	Tensor
+CRT.S02	Primorial_Theory_CRT_Haarness.tex	567	973	The Primorial Tensor	CH01	Tensor
+CRT.S03	Primorial_Theory_CRT_Haarness.tex	974	1370	The Divisor Hypercube	CH02	Tensor
+CRT.S04	Primorial_Theory_CRT_Haarness.tex	1371	2118	Interval Haarness and Edge Rigidity	CH06	Tensor
+CRT.S05	Primorial_Theory_CRT_Haarness.tex	2119	3067	Peano--Chinese--Euclidean Transport	CH02	Tensor
+CRT.S06	Primorial_Theory_CRT_Haarness.tex	3068	3576	Euclidean Digit-Depth Haarness	CH01	Tensor
+CRT.S07	Primorial_Theory_CRT_Haarness.tex	3577	4448	Unit Masks and Prime-Spawning Permission	CH22	Tensor
+CRT.S08	Primorial_Theory_CRT_Haarness.tex	4449	5008	Gap Grammar and Constellation Permission	CH22	Tensor
+CRT.S09	Primorial_Theory_CRT_Haarness.tex	5009	5774	Legendre Certification and Certification Decay	CH20	Parking
+CRT.S10	Primorial_Theory_CRT_Haarness.tex	5775	6928	CRT Overshoot and the Corrected Central Chinese Program	CH05	Parking
+CRT.S11	Primorial_Theory_CRT_Haarness.tex	6929	7861	Arithmodynamics: Conservation, Entropy, and Specificity	CH13	Tensor
+CRT.S12	Primorial_Theory_CRT_Haarness.tex	7862	8620	Maxwell Demons: Edge, Parking, and Information Cost	CH23	Parking
+CRT.S13	Primorial_Theory_CRT_Haarness.tex	8621	9676	Compressive Geometry	CH23	Tensor
+CRT.S14	Primorial_Theory_CRT_Haarness.tex	9677	10283	GCCT: Permission, Certification, and Actual-Prime Fertility	CH25	Parking
+CRT.S15	Primorial_Theory_CRT_Haarness.tex	10284	11656	Representative Geometry	CH16	Parking
+CRT.S16	Primorial_Theory_CRT_Haarness.tex	11657	12060	Conjectures and Future Directions	CH24	Tensor
+CRT.S17	Primorial_Theory_CRT_Haarness.tex	12061	12365	Data Tables and Small Computations	CH20	Tensor
+CRT.S18	Primorial_Theory_CRT_Haarness.tex	12366	12548	Entropy and Kolmogorov Conventions	CH23	Tensor
+CRT.S19	Primorial_Theory_CRT_Haarness.tex	12549	12860	Theorem Ledger and Dependency Map	CH01	Tensor
+CRT.S20	Primorial_Theory_CRT_Haarness.tex	12861	12978	Notation Index	CH01	Tensor
+CRT.S21	Primorial_Theory_CRT_Haarness.tex	12979	13025	Acknowledgement of Scope	CH01	Tensor
+NPT.S01	Nested_Primorial_Tensors.tex	65	115	Purpose and Guiding Picture	CH01	Tensor
+NPT.S02	Nested_Primorial_Tensors.tex	116	192	Prime Menus and Primorial Blocks	CH01	Tensor
+NPT.S03	Nested_Primorial_Tensors.tex	193	234	Spectra	CH01	Tensor
+NPT.S04	Nested_Primorial_Tensors.tex	235	339	The Three Basic Objects	CH01	Tensor
+NPT.S05	Nested_Primorial_Tensors.tex	340	649	Mixed-Radix Coordinates and Nestedness	CH01	Tensor
+NPT.S06	Nested_Primorial_Tensors.tex	650	750	Periodicity Rigidity	CH01	Tensor
+NPT.S07	Nested_Primorial_Tensors.tex	751	915	Reconstruction Rigidity	CH01	Tensor
+NPT.S08	Nested_Primorial_Tensors.tex	916	1153	CRT Torus and Haar Measure	CH01	Tensor
+NPT.S09	Nested_Primorial_Tensors.tex	1154	1301	The Divisor Hypercube	CH02	Tensor
+NPT.S10	Nested_Primorial_Tensors.tex	1302	1558	Sigma-Algebra Rigidity	CH01	Tensor
+NPT.S11	Nested_Primorial_Tensors.tex	1559	1673	Haar--Sigma-Algebra Complementarity	CH01	Tensor
+NPT.S12	Nested_Primorial_Tensors.tex	1674	1848	Peano Rigidity	CH02	Tensor
+NPT.S13	Nested_Primorial_Tensors.tex	1849	1955	Peano Dynamics in Mixed-Radix Coordinates	CH02	Tensor
+NPT.S14	Nested_Primorial_Tensors.tex	1956	2091	Translation Invariance	CH02	Tensor
+NPT.S15	Nested_Primorial_Tensors.tex	2092	2433	Constraint Geometry: Rotations, Permutations, and Symmetries	CH02	Tensor
+NPT.S16	Nested_Primorial_Tensors.tex	2434	2628	Divisibility Strata and Sieve Faces	CH02	Tensor
+NPT.S17	Nested_Primorial_Tensors.tex	2629	2787	Carry Geometry of the Primorial Tensor	CH01	Tensor
+NPT.S18	Nested_Primorial_Tensors.tex	2788	3019	Self-Similarity of the Nested Primorial Tensor	CH01	Tensor
+NPT.S19	Nested_Primorial_Tensors.tex	3020	3199	Nested Haar Rigidity	CH01	Tensor
+NPT.S20	Nested_Primorial_Tensors.tex	3200	3359	Boundary Rigidity	CH06	Tensor
+NPT.S21	Nested_Primorial_Tensors.tex	3360	3591	Compressibility Geometry	CH23	Tensor
+NPT.S22	Nested_Primorial_Tensors.tex	3592	3784	The Compressibility Algebra	CH23	Tensor
+NPT.S23	Nested_Primorial_Tensors.tex	3785	3970	Transversal and Fractal Compressibility	CH23	Tensor
+NPT.S24	Nested_Primorial_Tensors.tex	3971	4123	Complementarity of Haar, Sigma-Algebras, and Compression	CH23	Tensor
+NPT.S25	Nested_Primorial_Tensors.tex	4124	4493	The Canonical Primorial Tower	CH01	Tensor
+NPT.S26	Nested_Primorial_Tensors.tex	4494	4950	Algebraic Split Geometry and Mixed-Radix Algebra	CH02	Tensor
+NPT.S27	Nested_Primorial_Tensors.tex	4951	5379	Dynamical and Symplectic Viewpoint	CH13	Tensor
+NPT.S28	Nested_Primorial_Tensors.tex	5380	5594	Absolute Primorial Geometry	CH16	Tensor
+NPT.S29	Nested_Primorial_Tensors.tex	5595	5866	The Anti-Agglutination Problem	CH23	Parking
+NPT.S30	Nested_Primorial_Tensors.tex	5867	6260	Boundary-Only Haarness and Visible Scales	CH17	Parking
+NPT.S31	Nested_Primorial_Tensors.tex	6261	6483	The Anti-Demon Arsenal	CH23	Parking
+NPT.S32	Nested_Primorial_Tensors.tex	6484	6876	The Divisor-Tile Atlas	CH02	Parking
+NPT.S33	Nested_Primorial_Tensors.tex	6877	7360	Parking Ledgers and No-Free-Parking Rigidity	CH23	Parking
+NPT.S34	Nested_Primorial_Tensors.tex	7361	7697	The Legendre Compensation Principle	CH20	Parking
+NPT.S35	Nested_Primorial_Tensors.tex	7698	8153	Twin Centers as a Product-Cylinder Case Study	CH25	Parking
+NPT.S36	Nested_Primorial_Tensors.tex	8154	8725	The Twin-Center Parking Bill	CH25	Parking
+NPT.S37	Nested_Primorial_Tensors.tex	8726	9081	Edge Pressure: The Spoon Against the Mountain	CH25	Parking
+NPT.S38	Nested_Primorial_Tensors.tex	9082	9636	Cohomological Horizon	CH13	Parking
+NPT.S39	Nested_Primorial_Tensors.tex	9637	9836	Final Synthesis	CH23	Parking
+NPT.S40	Nested_Primorial_Tensors.tex	9837	11840	Portable Compendium of Primorial Theory	CH01	Parking
+NEG.S01	Negentropy_Tariffs.tex	198	404	Introduction and main results	CH25	Tariffs
+NEG.S02	Negentropy_Tariffs.tex	405	550	Spectrum models and effective parameters	CH22	Tariffs
+NEG.S03	Negentropy_Tariffs.tex	551	681	Chinese chains and synchronized affine permutations	CH06	Tariffs
+NEG.S04	Negentropy_Tariffs.tex	682	916	Primorial mixing on \texorpdfstring{$\Z$}{Z}	CH22	Tariffs
+NEG.S05	Negentropy_Tariffs.tex	917	1048	Legendre-window witness: sharpness of the logarithmic boundary loss	CH20	Tariffs
+NEG.S06	Negentropy_Tariffs.tex	1049	1221	Two-linear-form constellations and the two-taboo archetype	CH25	Tariffs
+NEG.S07	Negentropy_Tariffs.tex	1222	1355	Mixing on arithmetic progressions	CH25	Tariffs
+NEG.S08	Negentropy_Tariffs.tex	1356	1581	Synchronized pairings and sibling cancellation	CH06	Tariffs
+NEG.S09	Negentropy_Tariffs.tex	1582	1902	Prime-index transforms and explosive AP tariffs	CH25	Tariffs
+NEG.S10	Negentropy_Tariffs.tex	1903	2234	Residue negentropy for structured families	CH25	Tariffs
+NEG.S11	Negentropy_Tariffs.tex	2235	2411	Chinese Central Theorem for relative spectra	CH05	Tariffs
+NEG.S12	Negentropy_Tariffs.tex	2412	2624	The blowout chart	CH25	Tariffs
+NEG.S13	Negentropy_Tariffs.tex	2625	2644	Conclusion and outlook	CH24	Tariffs
+MIX.S01	Primorial_Mixing_and_Discrepancy_Tariffs.tex	163	310	Introduction and main results	CH25	Tariffs
+MIX.S02	Primorial_Mixing_and_Discrepancy_Tariffs.tex	311	426	Preliminaries and notation	CH01	Tariffs
+MIX.S03	Primorial_Mixing_and_Discrepancy_Tariffs.tex	427	504	Microscopic mixing on \texorpdfstring{$\Z$}{Z}	CH22	Tariffs
+MIX.S04	Primorial_Mixing_and_Discrepancy_Tariffs.tex	505	597	Optimality on Legendre windows	CH20	Tariffs
+MIX.S05	Primorial_Mixing_and_Discrepancy_Tariffs.tex	598	741	Chinese Central Theorems for relative spectra	CH05	Tariffs
+MIX.S06	Primorial_Mixing_and_Discrepancy_Tariffs.tex	742	812	Profinite completions, Haar measure, and fractal motifs	CH01	Tariffs
+MIX.S07	Primorial_Mixing_and_Discrepancy_Tariffs.tex	813	900	Constellations on safe windows: the two–taboo archetype	CH25	Tariffs
+MIX.S08	Primorial_Mixing_and_Discrepancy_Tariffs.tex	901	1041	Deterministic coverage tariffs for structured families	CH25	Tariffs
+MIX.S09	Primorial_Mixing_and_Discrepancy_Tariffs.tex	1042	1166	Arithmetic progressions: accessible cosets and any–window envelope	CH22	Tariffs
+MIX.S10	Primorial_Mixing_and_Discrepancy_Tariffs.tex	1167	1318	Prime–index transforms on arithmetic progressions	CH25	Tariffs
+MIX.S11	Primorial_Mixing_and_Discrepancy_Tariffs.tex	1319	1381	Principles of Arithmodynamics	CH13	Tariffs
+MIX.S12	Primorial_Mixing_and_Discrepancy_Tariffs.tex	1382	1523	Discrepancy blow–out summary on safe windows	CH25	Tariffs
+MIX.S13	Primorial_Mixing_and_Discrepancy_Tariffs.tex	1524	1607	Refinements: unions of intervals and weighted windows	CH17	Tariffs
+MIX.S14	Primorial_Mixing_and_Discrepancy_Tariffs.tex	1608	1685	Window optimality drift: entropy injection and safe windows	CH20	Tariffs
+MIX.S15	Primorial_Mixing_and_Discrepancy_Tariffs.tex	1686	1723	Collected master discrepancy tariffs (MDT)	CH22	Tariffs
+MIX.S16	Primorial_Mixing_and_Discrepancy_Tariffs.tex	1724	1824	Power menus and a prime–power MDT	CH23	Tariffs
+MIX.S17	Primorial_Mixing_and_Discrepancy_Tariffs.tex	1825	1944	Beal through power spectra on exponent APs	CH25	Tariffs
+MIX.S18	Primorial_Mixing_and_Discrepancy_Tariffs.tex	1945	2026	ABC through prime–power menus on safe windows	CH25	Tariffs
+MIX.S19	Primorial_Mixing_and_Discrepancy_Tariffs.tex	2027	2239	The finite primorial view of \texorpdfstring{$P$}{P} vs \texorpdfstring{$NP$}{NP}: least–vs–peak discrepancy	CH27	Tariffs
+MIX.S20	Primorial_Mixing_and_Discrepancy_Tariffs.tex	2240	2403	Taxicab grammar of Chinese chains	CH06	Tariffs
+ROB.S01	Robin_Superabundant_Sequence.tex	72	131	Introduction	CH26	Robin
+ROB.S02	Robin_Superabundant_Sequence.tex	132	180	Preliminaries and constants	CH26	Robin
+ROB.S03	Robin_Superabundant_Sequence.tex	181	244	Structural properties of superabundant numbers	CH26	Robin
+ROB.S04	Robin_Superabundant_Sequence.tex	245	282	Mertens decomposition and the geometric tail	CH26	Robin
+ROB.S05	Robin_Superabundant_Sequence.tex	283	393	The vanishing geometric tail for superabundant numbers	CH26	Robin
+ROB.S06	Robin_Superabundant_Sequence.tex	394	458	Asymptotics of $L(n)$ on superabundant numbers	CH26	Robin
+ROB.S07	Robin_Superabundant_Sequence.tex	459	537	Primorial block decomposition and recursion	CH26	Robin
+ROB.S08	Robin_Superabundant_Sequence.tex	538	572	Monotonicity along the superabundant sequence	CH26	Robin
+ROB.S09	Robin_Superabundant_Sequence.tex	573	596	Discussion and outlook	CH26	Robin
+ROB.S10	Robin_Superabundant_Sequence.tex	597	635	Acknowledgements	CH26	Robin

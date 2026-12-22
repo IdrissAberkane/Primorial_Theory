@@ -1,0 +1,24 @@
+<section id="digits-lab" hidden aria-labelledby="dig-title">
+  <h4 id="dig-title">One turn, thirty addresses</h4>
+  <div class="dig-presets" role="group" aria-label="Choose the three readings">
+    <button type="button" data-divisions="1,1,1">Matrix</button>
+    <button type="button" data-divisions="1,2,6">One branch</button>
+    <button type="button" data-divisions="5,2,3">Cycle</button>
+  </div>
+  <p>Divide each number by the chosen divisor, then read the units digit of the quotient in the indicated base.</p>
+  <div class="dig-picks">
+    <label>Base 2 <span>÷</span> <select id="dig-2" aria-label="Divisor before base 2"></select></label>
+    <label>Base 3 <span>÷</span> <select id="dig-3" aria-label="Divisor before base 3"></select></label>
+    <label>Base 5 <span>÷</span> <select id="dig-5" aria-label="Divisor before base 5"></select></label>
+  </div>
+  <div class="bg-stats" aria-live="polite">
+    <div>Missing<b id="dig-loss"></b></div>
+    <div>Balanced pairs<b id="dig-pairs"></b></div>
+    <div>Most visits<b id="dig-peak"></b></div>
+  </div>
+  <p>Each cell shows its visit count. Read the second digit down the side and the third across the top. Select a cell to trace its inputs.</p>
+  <div class="dig-grid" id="dig-grid"></div>
+  <p id="dig-trace" aria-live="polite"></p>
+  <p id="dig-edges"></p>
+  <a href="#chart-digit-thirty">Open the thirty-site chart</a>
+</section>

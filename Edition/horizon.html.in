@@ -1,0 +1,32 @@
+<section id="hz-lab" hidden aria-labelledby="hz-heading">
+<h4 id="hz-heading">One shift, two lists of primes</h4>
+<p>Keep the rows 14 through 169 fixed. The fixed list tests all primes through 13. The moving list on row <i>n</i> stops at its square root. Both read the same shifted integer.</p>
+<div class="lab-controls">
+<label for="hz-phase">Common shift <output id="hz-shift" for="hz-phase">0</output>
+<input id="hz-phase" min="0" max="30029" value="0" step="1" type="range"></label>
+</div>
+<div class="lab-presets">
+<button type="button" data-hz="0">Physical phase</button>
+<button type="button" data-hz="6928">One change</button>
+<button type="button" data-hz="61">Most frequent gap</button>
+<button type="button" data-hz="101">Widest gap</button>
+</div>
+<div id="hz-stats" aria-live="polite">
+<span>Fixed survivors<b id="hz-fixed"></b></span>
+<span>Moving survivors<b id="hz-moving"></b></span>
+<span>Changed rows<b id="hz-d"></b></span>
+</div>
+<svg viewBox="0 0 780 90" role="img" aria-labelledby="hz-legend">
+<title id="hz-legend">Decisions on all 156 rows</title>
+<rect width="780" height="90" fill="#d5e0df"/>
+<path id="hz-both" fill="#175f65"/>
+<path id="hz-only" fill="#a33830"/>
+</svg>
+<div class="gap-endpoints"><span>14</span><span>Row before shifting</span><span>169</span></div>
+<p class="lab-key">Green spans both strips when both tests pass. Red marks a pass on the lower strip alone. Grey means rejection.</p>
+<div id="hz-reason"></div>
+<h5>How often do the decisions differ?</h5>
+<p class="lab-key">Each bar counts shifts with the indicated number of changes. Height uses a logarithmic scale. Select a bar to see its first example.</p>
+<div id="hz-bars"></div>
+<p id="hz-frequency"></p>
+</section>

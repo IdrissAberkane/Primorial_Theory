@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="552" viewBox="0 0 900 552" role="img" aria-labelledby="title description">
+<title id="title">How seven breaks the exchange of distances twelve and eighteen</title>
+<desc id="description">Each spacing has two joint hits in one turn of thirty. Modulo seven, starts in classes one, three, four and six pass both tests at spacing twelve. Only two, four and six pass at spacing eighteen. This gives eight versus six joint hits in a turn of two hundred and ten. On the fixed interval of starts from seventy-two through eighty-nine the change goes in the opposite direction.</desc>
+<style>text{font-family:system-ui,sans-serif;fill:#173744;font-size:21px;font-variant-numeric:tabular-nums}.title{font-family:Georgia,serif;font-size:34px}.sub{fill:#4a6369;font-size:19px}.head{font-size:20px;font-weight:650}.hit{fill:#fff;font-size:21px;font-weight:700}.gap{fill:#92512b;font-size:21px}.bold{font-weight:680;fill:#096357;font-size:23px}.loss{font-weight:680;fill:#943d28;font-size:23px}</style>
+<rect width="900" height="552" rx="14" fill="#f7f6ed"/>
+<text x="30" y="46" class="title">The mirror stays. One exchange breaks.</text>
+<text x="30" y="83">Read a twin start and a second start at the indicated distance.</text>
+<rect x="22" y="106" width="856" height="224" rx="9" fill="#fff"/>
+<g text-anchor="middle">
+<text x="96" y="142" class="head">Distance</text>
+<text x="250" y="142" class="head">Starts mod 30</text>
+<text x="529" y="142" class="head">Starting classes mod 7</text>
+<text x="789" y="142" class="head">Hits in 210</text>
+<path d="M37 161H863 M37 235H863" fill="none" stroke="#cfdad4"/>
+<text x="96" y="207" class="bold">12</text>
+<text x="250" y="207">17, 29</text>
+<text x="96" y="283" class="bold">18</text>
+<text x="250" y="283">11, 29</text>
+<g fill="#f9e3ce" stroke="#e0b899">
+<circle cx="376" cy="199" r="20"/><circle cx="478" cy="199" r="20"/><circle cx="631" cy="199" r="20"/>
+<circle cx="376" cy="275" r="20"/><circle cx="427" cy="275" r="20"/><circle cx="529" cy="275" r="20"/><circle cx="631" cy="275" r="20"/>
+</g>
+<g fill="#096357">
+<circle cx="427" cy="199" r="20"/><circle cx="529" cy="199" r="20"/><circle cx="580" cy="199" r="20"/><circle cx="682" cy="199" r="20"/>
+<circle cx="478" cy="275" r="20"/><circle cx="580" cy="275" r="20"/><circle cx="682" cy="275" r="20"/>
+</g>
+<text x="376" y="207" class="gap">0</text><text x="427" y="207" class="hit">1</text><text x="478" y="207" class="gap">2</text><text x="529" y="207" class="hit">3</text><text x="580" y="207" class="hit">4</text><text x="631" y="207" class="gap">5</text><text x="682" y="207" class="hit">6</text>
+<text x="376" y="283" class="gap">0</text><text x="427" y="283" class="gap">1</text><text x="478" y="283" class="hit">2</text><text x="529" y="283" class="gap">3</text><text x="580" y="283" class="hit">4</text><text x="631" y="283" class="gap">5</text><text x="682" y="283" class="hit">6</text>
+<text x="789" y="207" class="bold">2 × 4 = 8</text>
+<text x="789" y="283" class="bold">2 × 3 = 6</text>
+</g>
+<circle cx="43" cy="360" r="10" fill="#096357"/><text x="62" y="367" class="sub">Both starts pass</text>
+<circle cx="259" cy="360" r="10" fill="#f9e3ce" stroke="#e0b899"/><text x="278" y="367" class="sub">At least one fails</text>
+<path d="M31 391H869" stroke="#b3c9c4"/>
+<text x="34" y="430" class="head">Exchange defect</text><text x="499" y="430" text-anchor="middle" class="head">Through 5</text><text x="746" y="430" text-anchor="middle" class="head">Through 7</text>
+<g text-anchor="middle">
+<text x="499" y="476" class="bold">0</text><text x="745" y="476" class="loss">2/105</text>
+<text x="499" y="519" class="loss">2/18</text><text x="745" y="519" class="bold">1/18</text>
+</g>
+<path d="M570 469H666l-9 -6m9 6l-9 6M570 512H666l-9 -6m9 6l-9 6" stroke="#69817f" stroke-width="2" fill="none"/>
+<text x="34" y="476">One full turn</text>
+<text x="34" y="519">Starts 72 through 89</text>
+</svg>

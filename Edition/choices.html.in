@@ -1,0 +1,28 @@
+<section hidden id="choices-lab" aria-labelledby="ch-goal" data-find="Change the order of the four prime readings and the cost of forcing both voids on 210">
+<div class="ax-kicker">FINOGA · Two voids on 210</div>
+<h3 id="ch-goal">When should the demon choose?</h3>
+<p>Try to empty both windows, six places apart. At a free prime, choose any residue. At a charged prime, a uniform residue arrives. Keep it or pay one edit to change it.</p>
+<div class="pv-buttons" role="group" aria-label="Three example strategies">
+<button type="button" data-ch-example="2357-57">Free first<span>Choose 2 and 3 early</span></button>
+<button type="button" data-ch-example="5723-57">Free last<span>Choose 2 and 3 late</span></button>
+<button type="button" data-ch-example="2357-2357">Charge all<span>Start with Haar</span></button>
+</div>
+<label for="ch-order">Reading order</label>
+<select id="ch-order"></select>
+<p id="ch-guide">Select a prime to switch between charged and free.</p>
+<div id="ch-path" role="group" aria-labelledby="ch-guide">
+<button type="button"><b></b><span></span></button>
+<button type="button"><b></b><span></span></button>
+<button type="button"><b></b><span></span></button>
+<button type="button"><b></b><span></span></button>
+</div>
+<div aria-live="polite" aria-atomic="true">
+<div class="pv-summary">
+<span>Best chance (p*)<b id="ch-pass"></b></span>
+<span>Mean edits<b id="ch-cost"></b></span>
+<span>With foresight<b id="ch-known"></b></span>
+</div>
+<p id="ch-range"></p>
+</div>
+<p class="pv-note">The chance uses no edits. The two means give the least cost of forcing both voids, first deciding at each step, then seeing every input in advance. All three fractions count the same equally likely inputs.</p>
+</section>

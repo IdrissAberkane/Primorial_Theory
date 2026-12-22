@@ -224,7 +224,7 @@ def render():
     index('index','Result index',[(k,k,titles[k]+(' · Open' if k in open_ids else '')) for k in ids])
     index('illustrations','Figures',[(f'Figure 27.{n}',f'ch27-fig-{n}',title) for n,title in figlist])
     out.append('''<section id="evidence"><div class="label">Chapter 27</div><h2>Verification and sources</h2>
-<p>This reading copy contains all thirteen sections of Chapter 27. The <a href="#CH27.CONJ001">strong Primorial Conjecture</a> asks whether each logical problem determines its own arithmetic experiment. Section VI proves an equivalence with the Riemann hypothesis. The universal strict bound is open.</p>
+<p>This reading copy contains all thirteen sections of Chapter 27. The <a href="#CH27.CONJ001">strong Primorial Conjecture</a> asks whether each logical problem determines its own arithmetic experiment. Section VI proves that the strict bound (83) is equivalent to the Riemann hypothesis. The proof of the hypothesis by Levent Alpöge and Claude therefore gives the bound for every integer above 5040.</p>
 <h4>Formal checks</h4>
 <p>The 103 Lean excerpts in the chapter compiled jointly within each of their four units and separately with Lean 4.36.0. Each result identifies the part checked. Expand the Lean block beneath it to read the declarations. To check a declaration on its own, place this line above it.</p><pre><code>import Std</code></pre>
 <p>Sections I–II use the namespace <code>Primorial.AnswerCosts</code>. Sections III–VI use <code>Primorial.PrimeReadings</code>. Sections VII–IX use <code>Primorial.OrderedTrials</code>. Sections X–XIII use <code>Primorial.PrimeFiltration</code>. The proofs in the text supply the real analysis, probability arguments and passages to infinite limits.</p>

@@ -1,0 +1,159 @@
+key	decision	destination	evidence
+NEG.THEOREM001	reject	TARIFF.THM003	Three active primes, each between X and 2X, concentrate every survivor in one fifth of their product. A half-period deficit of order X³ beats R log N even for the full primorial. Prime powers include this case.
+NEG.COROLLARY001	reject	TARIFF.THM003	The concentrated wheel has a genuinely empty half with positive density bounded below. Its literal class budget violates the claimed necessary inequality.
+NEG.THEOREM002	retain	TARIFF.THM004	The fixed zero menu gives the nonzero leading difference 1/2 minus exp(−γ) by the prime number theorem and Mertens. This is a witness on that scale, not a sharp universal envelope.
+NEG.THEOREM003	reject	TARIFF.THM003	Use the three odd prime axes and a unit step, translating the origin to the empty half. The AP claim fails even for coprime odd effective moduli.
+NEG.COROLLARY002	reject	TARIFF.THM003	Start the progression at floor(M/2) in the concentrated example. Its first floor(M/2) sites are empty while R is only of order the cube root of M.
+NEG.THEOREM004	split	TARIFF.COR002	The footprint rows survive. For proper two-form tests the local budget is prescribed. Recover logarithmic scales for measured contrast, and use the density-floor tariff separately for transformed literal classes.
+NEG.THEOREM005	strengthen	TARIFF.PROP002	All six lower orders hold for the sum of nonzero projection sizes. Counting pair collisions improves the sparse rows to sharp orders.
+NEG.DEFINITION001	retain	TARIFF.THM004	The half-open window starts at p+1 and has length p²−p−1. The endpoint p² is composite.
+NEG.PROPOSITION001	retain	TARIFF.LEM001	One CRT representative per permissible tuple gives the exact product count for ordinary primes or powers. Modulus-one tests are constant.
+NEG.PROPOSITION002	correct	TARIFF.LEM001	The direct reduction of reachable taboos may collapse them. Divide by the common gcd and invert the reduced step first. Check constant tests separately.
+NEG.DEFINITION002	retain	TARIFF.THM005	The nonzero projection count is the exact all-axis marking budget. A single strike per site is a different demand.
+NEG.LEMMA001	retain	TARIFF.PROP004	Multiplication by 2 is a permutation modulo every odd modulus. Translation preserves bijectivity.
+NEG.PROPOSITION003	retain	TARIFF.PROP004	Appending bits gives the stated binary affine shift by induction on word length.
+NEG.COROLLARY003	retain	TARIFF.PROP004	The same bit string acts simultaneously on all odd axes. This does not control restricted counts.
+NEG.PROPOSITION004	retain	TARIFF.PROP004	For initial value B the m-bit path ends at 2^m B plus its binary suffix. The worked path 0101 gives 21 at B=1.
+NEG.LEMMA002	retain	TARIFF.PROP004	The coordinatewise permutation on a coprime odd product agrees with its scalar affine action modulo the product.
+NEG.LEMMA003	retain	TARIFF.THM002	Division into complete turns and one partial turn bounds each residue error by one, hence by the set size after summation.
+NEG.LEMMA004	correct	TARIFF.THM001	With three sites and a one-site left child the unweighted atom has nonzero mean. Use the child-average difference times the parent-relative excess instead.
+NEG.LEMMA005	reject	TARIFF.THM003	Consecutive equal halves have survivor counts of order X³ and zero on the concentrated example. The weighted taboo correction is not controlled by raw count differences.
+NEG.THEOREM006	reject	TARIFF.THM003	Three active primes, each between X and 2X, concentrate every survivor in one fifth of their product. A half-period deficit of order X³ beats R log N even for the full primorial. Prime powers include this case.
+NEG.THEOREM007	reject	TARIFF.THM003	Three active primes, each between X and 2X, concentrate every survivor in one fifth of their product. A half-period deficit of order X³ beats R log N even for the full primorial. Prime powers include this case.
+NEG.COROLLARY004	reject	TARIFF.THM003	The concentrated wheel has a genuinely empty half with positive density bounded below. Its literal class budget violates the claimed necessary inequality.
+NEG.THEOREM008	input	TARIFF.THM004	Use Mertens’ product as a named classical input for the product over primes. No local proof is claimed.
+NEG.THEOREM009	input	TARIFF.THM004	Use the prime number theorem for π and the Chebyshev function. A fixed endpoint shift leaves the equivalent unchanged.
+NEG.LEMMA006	retain	TARIFF.THM004	All values exceed p and lie below p². Any composite has a prime divisor through p.
+NEG.LEMMA007	retain	TARIFF.THM004	The baseline equals density times length, with the O(1) endpoint change immaterial to its asymptotic.
+NEG.THEOREM010	retain	TARIFF.THM004	The fixed zero menu gives the nonzero leading difference 1/2 minus exp(−γ) by the prime number theorem and Mertens. This is a witness on that scale, not a sharp universal envelope.
+NEG.COROLLARY005	retain	TARIFF.THM004	The Legendre prime count precludes any uniform little-oh improvement. The stronger proposed big-oh bound also fails by the mean square identity.
+NEG.LEMMA008	correct	TARIFF.PROP001	The exceptional set is finite only for a nonzero determinant of the two forms. Proportional forms such as n and 2n share their root at every odd prime.
+NEG.DEFINITION003	correct	TARIFF.PROP001	Require a fixed finite exceptional set across all cutoffs. Otherwise every menu qualifies by naming the whole finite set of tested primes.
+NEG.PROPOSITION005	correct	TARIFF.PROP001	A saturated exceptional axis makes the density zero. Require proper tests, separate prime 2 and factor out the convergent correction product.
+NEG.THEOREM011	reframe	TARIFF.PROP001	For a fixed two-taboo pattern R already equals 2π(p)+O(1) regardless of emptiness. The meaningful forced p/log²p scale applies to tree contrast.
+NEG.LEMMA009	reject	TARIFF.THM003	The same adjacent intervals work in progression parameter space with step one. The restriction to odd effective moduli cannot help.
+NEG.THEOREM012	reject	TARIFF.THM003	Use the three odd prime axes and a unit step, translating the origin to the empty half. The AP claim fails even for coprime odd effective moduli.
+NEG.THEOREM013	reject	TARIFF.THM003	Use the three odd prime axes and a unit step, translating the origin to the empty half. The AP claim fails even for coprime odd effective moduli.
+NEG.COROLLARY006	reject	TARIFF.THM003	Start the progression at floor(M/2) in the concentrated example. Its first floor(M/2) sites are empty while R is only of order the cube root of M.
+NEG.LEMMA010	retain	TARIFF.THM003	The subblock pairing is exactly translation by the half-length. Both congruences follow directly. No count improvement follows from its existence.
+NEG.LEMMA011	retain	TARIFF.THM003	An invertible map can switch membership only at the taboo set or its inverse image. This counts distinct coordinate residues.
+NEG.LEMMA012	reject	TARIFF.THM003	Modulo 15 with one taboo at 0 modulo 3, 2u+1 changes 10 sites, exceeding 2. The projection has fivefold multiplicity.
+NEG.LEMMA013	correct	TARIFF.PROP003	The orders of the prime power sums are correct. To prove lower bounds count primes in the final half by PNT. Subtracting two comparable quantities alone is insufficient.
+NEG.LEMMA014	correct	RATE.THM001	Properness is required on every effective axis. For arbitrary nonzero steps, summability of the reciprocals of the least prime factors is necessary and sufficient on coprime clocks. The four named exponential families pass by the two-sign sieve.
+NEG.LEMMA015	retain	TARIFF.PROP003	If a prime divides two distinct prime-index Mersenne numbers the order of 2 divides both indices, impossible.
+NEG.PROPOSITION006	retain	TARIFF.PROP003	Effective logarithms are at most the originals. Summing q over primes through p/2 gives the stated upper order.
+NEG.COROLLARY007	correct	TARIFF.COR002	Without a void premise the empty menu refutes a positive lower bound. On a void use the measured contrast scale and a separate literal class bound with a fixed density floor. For bounded proper menus RATE.THM001 and RATE.COR001 instead give a uniform floor and gaps at most linear in the number of clocks.
+NEG.LEMMA016	correct	TARIFF.PROP003	Divide both terms and their gcd by the common first term. A prime of the quotient may also divide that term. Ordinary Lucas companions require the separate F(2n) identity.
+NEG.ASSUMPTION001	retain	TARIFF.PROP003	The prime-index growth hypothesis is explicit. Fibonacci and Pell follow from their quadratic recurrences. The ordinary Lucas companion is handled separately.
+NEG.PROPOSITION007	retain	TARIFF.PROP003	Summing O(q) over any subset gives the upper bound. A matching lower order needs sufficiently many indices and controlled reduction.
+NEG.COROLLARY008	correct	TARIFF.COR002	No unconditional tariff applies to nonempty windows. Separate the effective density assumption, the conditional contrast, and the actual class bound from odd truncation. For Fibonacci, Lucas and Pell use RATE.THM001 on all steps. See WIT.THM001 for actual paired trials.
+NEG.LEMMA017	conditional	TARIFF.PROP003	Assume the required gcd identity for the actual normalised sequence before dividing by its first term. Infinite order by itself is not a proof of this input here.
+NEG.ASSUMPTION002	conditional	TARIFF.PROP003	Retain quadratic logarithmic growth as a hypothesis on the selected elliptic sequence. No height argument is supplied.
+NEG.PROPOSITION008	conditional	TARIFF.PROP003	Given the growth hypothesis, the upper order follows from the second prime power sum. Subsets may have shorter periods.
+NEG.COROLLARY009	conditional	TARIFF.COR002	With coprime normalised axes, logarithmic growth O(q²), a density floor and an empty index window, obtain the exponent-scale contrast and the separate Bonferroni price. WIT.THM002 verifies growth for one model. WIT.COR001 applies to its masks and WIT.THM003 counts compulsory divisor witnesses.
+NEG.LEMMA018	retain	TARIFF.PROP002	On odd primes the doubled affine slope is invertible. Consecutive odd coefficients fill classes until the first full turn.
+NEG.LEMMA019	retain	TARIFF.PROP002	The coefficient interval has length exceeding p/2−2, yielding at least p/4−2 odd integers. Both signs have the same interval length.
+NEG.THEOREM014	correct	TARIFF.PROP002	The full family contains the fixed slice with at least floor(p/4) consecutive odd coefficients. Sum its nonzero projections over primes in (p/2,p].
+NEG.LEMMA020	retain	TARIFF.PROP002	The Pierpont values 2^a+1 and 3·2^a+1 differ by a power of two, so no odd prime divides both. The collision bound uses the whole family instead.
+NEG.THEOREM015	strengthen	TARIFF.PROP002	Count Θ(log²p) independent exponent pairs, then use the global collision estimate for footprint Θ(p log p).
+NEG.LEMMA021	retain	TARIFF.PROP002	The difference at adjacent indices is (n+2)2^n for either sign. No odd q>n+2 can divide both. Many admissible indices yield the sharper count.
+NEG.THEOREM016	strengthen	TARIFF.PROP002	There are Θ(log p) sites of either sign and only O(log³p) possible losses to collisions and zeros. The footprint has order p.
+NEG.COROLLARY010	strengthen	TARIFF.PROP002	All six lower orders hold for the sum of nonzero projection sizes. Counting pair collisions improves the sparse rows to sharp orders.
+NEG.THEOREM017	retain	TARIFF.PROP005	Fix the same cutoff for both signs. The two residues total either zero or the prime, giving the identity.
+NEG.COROLLARY011	retain	TARIFF.PROP005	Halving the exact sum gives the midpoint. With no vanishing residue the means are complementary.
+NEG.COROLLARY012	retain	TARIFF.PROP005	The larger absolute displacement dominates that of the midpoint by the triangle inequality.
+NEG.COROLLARY013	retain	TARIFF.PROP005	The larger mean is at least the midpoint. There is no separate upper bound for either deviation from the identity alone.
+NEG.LEMMA022	retain	TARIFF.PROP005	Charge near-zero residues to a divisor of a shifted integer, and bound the others by the positive-part tail. Count all primes at a zero shift value.
+NEG.THEOREM018	split	TARIFF.COR002	The footprint rows survive. For proper two-form tests the local budget is prescribed. Recover logarithmic scales for measured contrast, and use the density-floor tariff separately for transformed literal classes.
+MIX.THEOREM001	reject	TARIFF.THM003	Three active primes, each between X and 2X, concentrate every survivor in one fifth of their product. A half-period deficit of order X³ beats R log N even for the full primorial. Prime powers include this case.
+MIX.THEOREM002	reject	TARIFF.THM003	Use the three odd prime axes and a unit step, translating the origin to the empty half. The AP claim fails even for coprime odd effective moduli.
+MIX.THEOREM003	retain	TARIFF.THM004	The fixed zero menu gives the nonzero leading difference 1/2 minus exp(−γ) by the prime number theorem and Mertens. This is a witness on that scale, not a sharp universal envelope.
+MIX.THEOREM004	reject	TARIFF.PROP005	Append unrestricted primes to the parity test. Every discrepancy stays below one and the proposed positive multiple of R log N diverges.
+MIX.PROPOSITION001	reject	TARIFF.THM003	A half-window sees all or none of the concentrated survivors for more than half of cyclic starts. Dropping block-crossing windows is negligible in the full primorial.
+MIX.THEOREM005	split	TARIFF.THM005	The sum of occupied nonzero classes obeys the family bounds. A taboo at the odd class alone empties any all-odd family. No such site-cover lower bound follows.
+MIX.THEOREM006	correct	TARIFF.COR002	State the event, permitted menu class and density floor before minimising. Contrast and literal class count have different quantitative lower bounds.
+MIX.LEMMA001	retain	TARIFF.THM002	Division into complete turns and one partial turn bounds each residue error by one, hence by the set size after summation.
+MIX.LEMMA002	retain	TARIFF.THM002	In equally long intervals a fixed class occurs either floor or ceiling of length divided by modulus times. This comparison is for raw counts only.
+MIX.PROPOSITION002	retain	TARIFF.LEM001	One CRT representative per permissible tuple gives the exact product count for ordinary primes or powers. Modulus-one tests are constant.
+MIX.LEMMA003	correct	TARIFF.THM001	With three sites and a one-site left child the unweighted atom has nonzero mean. Use the child-average difference times the parent-relative excess instead.
+MIX.LEMMA004	retain	TARIFF.PROP004	Multiplication by 2 is a permutation modulo every odd modulus. Translation preserves bijectivity.
+MIX.PROPOSITION003	retain	TARIFF.PROP004	Appending bits gives the stated binary affine shift by induction on word length.
+MIX.COROLLARY001	retain	TARIFF.PROP004	The same bit string acts simultaneously on all odd axes. This does not control restricted counts.
+MIX.PROPOSITION004	retain	TARIFF.PROP004	For initial value B the m-bit path ends at 2^m B plus its binary suffix. The worked path 0101 gives 21 at B=1.
+MIX.LEMMA005	reject	TARIFF.THM003	Consecutive equal halves have survivor counts of order X³ and zero on the concentrated example. The weighted taboo correction is not controlled by raw count differences.
+MIX.THEOREM007	reject	TARIFF.THM003	Three active primes, each between X and 2X, concentrate every survivor in one fifth of their product. A half-period deficit of order X³ beats R log N even for the full primorial. Prime powers include this case.
+MIX.THEOREM008	reject	TARIFF.THM003	Three active primes, each between X and 2X, concentrate every survivor in one fifth of their product. A half-period deficit of order X³ beats R log N even for the full primorial. Prime powers include this case.
+MIX.PROPOSITION005	reject	TARIFF.THM003	A half-window sees all or none of the concentrated survivors for more than half of cyclic starts. Dropping block-crossing windows is negligible in the full primorial.
+MIX.LEMMA006	input	TARIFF.THM004	Use Mertens’ product as a named classical input for the product over primes. No local proof is claimed.
+MIX.LEMMA007	input	TARIFF.THM004	Use the prime number theorem for π and the Chebyshev function. A fixed endpoint shift leaves the equivalent unchanged.
+MIX.LEMMA008	correct	TARIFF.THM004	The count is right, but the left endpoint y itself fails at every integer y≥2, including prime y. Start at p+1 to identify primality pointwise.
+MIX.LEMMA009	retain	TARIFF.THM004	The baseline equals density times length, with the O(1) endpoint change immaterial to its asymptotic.
+MIX.THEOREM009	retain	TARIFF.THM004	The fixed zero menu gives the nonzero leading difference 1/2 minus exp(−γ) by the prime number theorem and Mertens. This is a witness on that scale, not a sharp universal envelope.
+MIX.COROLLARY002	retain	TARIFF.THM004	The Legendre prime count precludes any uniform little-oh improvement. The stronger proposed big-oh bound also fails by the mean square identity.
+MIX.THEOREM010	retain	TARIFF.PROP005	Fix the same cutoff for both signs. The two residues total either zero or the prime, giving the identity.
+MIX.COROLLARY003	reject	TARIFF.PROP005	At n=11 the two averages are 7/12 and 5/12 although the small-prime divisor count is zero. The proposed bound on the smaller deviation fails.
+MIX.LEMMA010	retain	TARIFF.PROP005	Charge near-zero residues to a divisor of a shifted integer, and bound the others by the positive-part tail. Count all primes at a zero shift value.
+MIX.THEOREM011	reject	TARIFF.PROP004	Freezing modulo 3 at ±1 with taboo 1 gives one zero count and one count L even with no free taboos.
+MIX.LEMMA011	correct	TARIFF.PROP004	Global centring removes only the joint constant. A trivial local coordinate in a nontrivial product frequency contributes its passing density.
+MIX.LEMMA012	reject	TARIFF.PROP004	Test against the partial passing indicator over repeated full periods. Its positive covariance persists as the proposed upper bound tends to zero.
+MIX.LEMMA013	correct	TARIFF.PROP001	The exceptional set is finite only for a nonzero determinant of the two forms. Proportional forms such as n and 2n share their root at every odd prime.
+MIX.THEOREM012	correct	TARIFF.PROP001	Unconstrained minimisation permits rejecting both classes modulo 2. A fixed proper two-form pattern forces its own class count. State the contrast implication and a distinct late-prime bound.
+MIX.LEMMA014	reject	TARIFF.PROP002	The p/2−1 lower estimate loses a factor two from parity. At p=17 and 2^n=32 four plus and five minus coefficients occur, below the claimed seven.
+MIX.LEMMA015	retain	TARIFF.PROP002	On odd primes the doubled affine slope is invertible. Consecutive odd coefficients fill classes until the first full turn.
+MIX.LEMMA016	correct	TARIFF.PROP003	The orders of the prime power sums are correct. To prove lower bounds count primes in the final half by PNT. Subtracting two comparable quantities alone is insufficient.
+MIX.THEOREM013	correct	TARIFF.PROP002	The fixed slice contains at least floor(p/4) consecutive odd coefficients, treating the exceptional minus endpoint separately. This proves the per-prime projection and aggregate bound without the flawed intermediate count.
+MIX.COROLLARY004	reject	TARIFF.THM005	Forbid the odd class modulo 2 alone. Every integer k2^n±1 with n positive is then rejected.
+MIX.LEMMA017	retain	TARIFF.PROP002	The Pierpont values 2^a+1 and 3·2^a+1 differ by a power of two, so no odd prime divides both. The collision bound uses the whole family instead.
+MIX.THEOREM014	strengthen	TARIFF.PROP002	Count Θ(log²p) independent exponent pairs, then use the global collision estimate for footprint Θ(p log p).
+MIX.LEMMA018	retain	TARIFF.PROP002	The difference at adjacent indices is (n+2)2^n for either sign. No odd q>n+2 can divide both. Many admissible indices yield the sharper count.
+MIX.THEOREM015	strengthen	TARIFF.PROP002	There are Θ(log p) sites of either sign and only O(log³p) possible losses to collisions and zeros. The footprint has order p.
+MIX.COROLLARY005	split	TARIFF.THM005	The sum of occupied nonzero classes obeys the family bounds. A taboo at the odd class alone empties any all-odd family. No such site-cover lower bound follows.
+MIX.LEMMA019	correct	RATE.PROP001	At step 6 with origin 1 and modulus 12 both accessible labels 1 and 7 reduce to 1 modulo 2. Subtract the origin and use the inverse on the quotient. Prescribed reductions have a least simultaneous step.
+MIX.PROPOSITION006	correct	TARIFF.LEM001	The direct reduction of reachable taboos may collapse them. Divide by the common gcd and invert the reduced step first. Check constant tests separately.
+MIX.LEMMA020	reject	TARIFF.THM003	The same adjacent intervals work in progression parameter space with step one. The restriction to odd effective moduli cannot help.
+MIX.THEOREM016	reject	TARIFF.THM003	Use the three odd prime axes and a unit step, translating the origin to the empty half. The AP claim fails even for coprime odd effective moduli.
+MIX.THEOREM017	reject	TARIFF.THM003	Use the three odd prime axes and a unit step, translating the origin to the empty half. The AP claim fails even for coprime odd effective moduli.
+MIX.COROLLARY006	reject	TARIFF.THM003	Start the progression at floor(M/2) in the concentrated example. Its first floor(M/2) sites are empty while R is only of order the cube root of M.
+MIX.LEMMA021	retain	TARIFF.PROP003	The multiplicative period of 2 divides q modulo 2^q−1, hence congruent nonnegative exponents give equal powers.
+MIX.LEMMA022	retain	TARIFF.PROP003	If a prime divides two distinct prime-index Mersenne numbers the order of 2 divides both indices, impossible.
+MIX.LEMMA023	correct	WIT.PROP001	Use the order of two at prime divisors. Multiply their progressions to obtain the class for all divisors. Eligible prime 79 at index thirteen leaves remainder 54.
+MIX.PROPOSITION007	correct	TARIFF.COR002	Without a void premise the empty menu refutes a positive lower bound. On a void use the measured contrast scale and a separate literal class bound with a fixed density floor. For bounded proper menus RATE.THM001 and RATE.COR001 instead give a uniform floor and gaps at most linear in the number of clocks.
+MIX.COROLLARY007	correct	TARIFF.COR002	Without a void premise the empty menu refutes a positive lower bound. On a void use the measured contrast scale and a separate literal class bound with a fixed density floor. For bounded proper menus RATE.THM001 and RATE.COR001 instead give a uniform floor and gaps at most linear in the number of clocks.
+MIX.PROPOSITION008	correct	TARIFF.PROP003	Divide both terms and their gcd by the common first term. A prime of the quotient may also divide that term. Ordinary Lucas companions require the separate F(2n) identity.
+MIX.PROPOSITION009	correct	TARIFF.COR002	No unconditional tariff applies to nonempty windows. Separate the effective density assumption, the conditional contrast, and the actual class bound from odd truncation. For Fibonacci, Lucas and Pell use RATE.THM001 on all steps. See WIT.THM001 for actual paired trials.
+MIX.COROLLARY008	correct	TARIFF.COR002	No unconditional tariff applies to nonempty windows. Separate the effective density assumption, the conditional contrast, and the actual class bound from odd truncation. For Fibonacci, Lucas and Pell use RATE.THM001 on all steps. See WIT.THM001 for actual paired trials.
+MIX.PROPOSITION010	conditional	TARIFF.COR002	With coprime normalised axes, logarithmic growth O(q²), a density floor and an empty index window, obtain the exponent-scale contrast and the separate Bonferroni price. WIT.THM002 verifies growth for one model. WIT.COR001 applies to its masks and WIT.THM003 counts compulsory divisor witnesses.
+MIX.COROLLARY009	conditional	TARIFF.COR002	With coprime normalised axes, logarithmic growth O(q²), a density floor and an empty index window, obtain the exponent-scale contrast and the separate Bonferroni price. WIT.THM002 verifies growth for one model. WIT.COR001 applies to its masks and WIT.THM003 counts compulsory divisor witnesses.
+MIX.THEOREM018	correct	WEIGHT.THM002	The interval sum works with a genuine measured one-window cost. Folding gives the fewest disjoint physical intervals attaining a given histogram. No single-class log envelope follows.
+MIX.THEOREM019	correct	WEIGHT.THM002	Use the actual accessible joint mean on one progression and fold the parameter intervals. A fixed span needs the separate run curve. Unit steps retain the counterexample.
+MIX.THEOREM020	correct	WEIGHT.THM001	Even weights one and two alternating on their whole support give unbounded parity discrepancy. Charge total rises and height. The interpolated run curve gives the exact answer.
+MIX.LEMMA024	correct	WEIGHT.PROP002	Retention must include the new mean on the old whole block. Sorting the old weights gives the exact extrema. Pair inclusion probabilities give a conditional variance for a uniform new subset.
+MIX.PROPOSITION011	reject	WEIGHT.THM004	Proper nested menus with every prime active and at most four exclusions per prime give mean absolute error of smaller order than the class count inside every old block simultaneously for lengths through the new square.
+MIX.THEOREM021	reject	WEIGHT.THM004	One active class at every prime already permits a coherent choice with vanishing ratio to class count times depth on all sufficiently large prescribed square windows at once. The zero classes give the opposite order.
+MIX.THEOREM022	reject	TARIFF.THM003	Three active primes, each between X and 2X, concentrate every survivor in one fifth of their product. A half-period deficit of order X³ beats R log N even for the full primorial. Prime powers include this case.
+MIX.THEOREM023	reject	TARIFF.THM003	Use the three odd prime axes and a unit step, translating the origin to the empty half. The AP claim fails even for coprime odd effective moduli.
+MIX.LEMMA025	retain	TARIFF.THM002	Division into complete turns and one partial turn bounds each residue error by one, hence by the set size after summation.
+MIX.LEMMA026	retain	TARIFF.THM002	In equally long intervals a fixed class occurs either floor or ceiling of length divided by modulus times. This comparison is for raw counts only.
+MIX.PROPOSITION012	retain	TARIFF.LEM001	One CRT representative per permissible tuple gives the exact product count for ordinary primes or powers. Modulus-one tests are constant.
+MIX.LEMMA027	reject	POWER.THM001	The two fixed prime towers at three and seven can put all survivors in the first half even though every row of lower digits retains a single child. The half difference grows faster than the literal cost.
+MIX.THEOREM024	reject	POWER.THM001	For comparable powers of three and seven, a half-period void has mass of order the product and class cost of order the larger modulus. The ratio to class cost times log period is unbounded.
+MIX.THEOREM025	reject	POWER.THM001	For any prescribed nonzero stride extend both towers by its valuations. A single accessible low label per tower gives the same parameter-space deficit and budget.
+MIX.THEOREM026	conditional	TARIFF.PROP006	Given a primitive equality and an attained target, invertibility gives one exponent class. Its aligned count is one for 1≤L≤P/2. POWER.THM002 instead fixes the exponent arms before discovering a solution. POWER.COR001 counts collisions.
+MIX.COROLLARY010	correct	TARIFF.PROP006	Flooring P^α gives 1−floor(P^α)/P at least 1−P^(α−1). The latter is a lower bound, not an equality.
+MIX.PROPOSITION013	strengthen	TARIFF.LEM002	Only the last partial turn contributes. Absolute error at a single axis is at most u regardless of its period.
+MIX.LEMMA028	retain	TARIFF.LEM002	Count incidences of marked points with all cyclic arcs. Marking every L steps attains the ceiling. This solves hitting, not erasure.
+MIX.THEOREM027	split	POWER.PROP001	A movable target gives discrepancy at least a half for every sum. The zero-target menu can have zero or two hits even under a strict radical inequality. The upper bound on the largest prime does not yield the asserted lower budget. See POWER.COR002 for the three-term equivalence and POWER.COR003 for the cost of the exact multiples predicate.
+MIX.DEFINITION001	retain	TARIFF.LEM001	Prime-power product tests fit the effective wheel model, including constant axes.
+MIX.PROPOSITION014	reject	TARIFF.THM003	Three active primes, each between X and 2X, concentrate every survivor in one fifth of their product. A half-period deficit of order X³ beats R log N even for the full primorial. Prime powers include this case.
+MIX.DEFINITION002	diagnose	TARIFF.PROP007	The infimum uses only densities and allows unbounded precision. A single power-of-two axis approximates any observed fraction, giving zero infimum.
+MIX.LEMMA029	reject	TARIFF.PROP007	Independent clause witnesses need not agree on a shared variable. Nonempty local sets already guarantee a nonempty Cartesian product.
+MIX.LEMMA030	retain	TARIFF.LEM002	For an attained singleton choose an arc ending at it with length at most one period. The witness need not be unique as a placement.
+MIX.PROPOSITION015	strengthen	TARIFF.LEM002	Only the last partial turn contributes. Absolute error at a single axis is at most u regardless of its period.
+MIX.LEMMA031	retain	TARIFF.LEM002	Count incidences of marked points with all cyclic arcs. Marking every L steps attains the ceiling. This solves hitting, not erasure.
+MIX.LEMMA032	reject	TARIFF.PROP007	A single taboo at the designated hit prevents every collision. For P=1024, L=512, 1 is below the proposed budget cutoff.
+MIX.DEFINITION003	defer	TARIFF.PROP007	No established relationship between a uniform computation and the stated independent product tests is supplied.
+MIX.THEOREM028	diagnose	TARIFF.PROP007	The unrestricted profile vanishes identically, making this upper bound vacuous. The asserted logarithmic period bound does not follow from a budget cap.
+MIX.THEOREM029	reject	TARIFF.PROP007	The proposed divergence is incompatible with the zero infimum. Failure of a uniform depression is not a lower bound for fitting counts.
+MIX.COROLLARY011	correct	TARIFF.LEM002	Exact erasure of all arcs costs P. One strike per arc costs ceil(P/L). Strict depression on every translate relative to its own mean is impossible.
+MIX.THEOREM030	defer	TARIFF.PROP005	Opposite signed deviations can cancel, so the implication is not established by the pair identity. Separate angular equidistribution precludes the asymptotic premise.
+MIX.LEMMA033	retain	TARIFF.PROP004	Parenthesis erasure is multiplicative by definition and lengths add under concatenation.

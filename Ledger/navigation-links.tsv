@@ -2612,6 +2612,7 @@ CH12.PROP007	item-CH12.PROP007	index
 CH12.PROP007	dep-CH12.PROP007	dependencies
 CH12.PROP007	CH12.LEM005	uses
 CH12.PROP007	CH12.PROP005	uses
+CH12.PROP007	CH12.LEM007	uses
 CH12.PROP007	CH12.THM007	uses
 CH12	CH12.COR007	chapter
 CH12.COR007	item-CH12.COR007	index
@@ -3302,6 +3303,8 @@ CH15.COR002	item-CH15.COR002	index
 CH15.COR002	dep-CH15.COR002	dependencies
 CH15.COR002	CH15.PROP002	uses
 CH15.COR002	CH15.LEM002	uses
+CH15.COR002	CH07.COR004	uses
+CH15.COR002	CH07.THM007	uses
 CH15	CH15.LEM003	chapter
 CH15.LEM003	item-CH15.LEM003	index
 CH15.LEM003	dep-CH15.LEM003	dependencies
@@ -3325,6 +3328,7 @@ CH15.PROP003	dep-CH15.PROP003	dependencies
 CH15.PROP003	CH15.LEM003	uses
 CH15.PROP003	CH15.THM003	uses
 CH15.PROP003	CH08.LEM003	uses
+CH15.PROP003	CH01.LEM005	uses
 CH15	CH15.COR003	chapter
 CH15.COR003	item-CH15.COR003	index
 CH15.COR003	dep-CH15.COR003	dependencies
@@ -3476,6 +3480,7 @@ CH15.PROP002	CH15-eq-13	equation
 CH15.PROP002	CH15-eq-14	equation
 CH15.COR002	CH15-eq-15	equation
 CH15.COR002	CH15-eq-16	equation
+CH15.COR002	CH15-eq-15a	equation
 CH15.COR002	CH15-eq-16a	equation
 CH15.LEM003	CH15-eq-17	equation
 CH15.LEM003	CH15-eq-18	equation
@@ -3484,6 +3489,7 @@ CH15.THM003	CH15-eq-20	equation
 CH15.PROP003	CH15-eq-21	equation
 CH15.PROP003	CH15-eq-22	equation
 CH15.PROP003	CH15-eq-22a	equation
+CH15.PROP003	CH15-eq-22b	equation
 CH15.COR003	CH15-eq-23	equation
 CH15.COR003	CH15-eq-24	equation
 CH15.COR003	CH15-eq-24a	equation
@@ -3538,6 +3544,7 @@ CH15.COR008	CH15-eq-65	equation
 CH15.COR008	CH15-eq-66	equation
 CH15.COR008	CH15-eq-67	equation
 CH15.COR008	CH15-eq-68	equation
+CH15.COR008	CH15-eq-69	equation
 CH15	sec-CH15-a-the-protected-arithmetic-mixing-theorem	section
 CH15	sec-CH15-b-what-the-inverse-forgets-and-where-its-mass-settles	section
 CH15	sec-CH15-c-what-a-forward-baker-packet-can-protect	section
@@ -3683,6 +3690,7 @@ CH16.COR006	CH16.LEM006	uses
 CH16.COR006	CH16.THM006	uses
 CH16.COR006	CH06.LEM001	uses
 CH16.COR006	CH01.LEM001	uses
+CH16.COR006	CH16.PROP006	uses
 CH16	CH16.LEM007	chapter
 CH16.LEM007	item-CH16.LEM007	index
 CH16.LEM007	dep-CH16.LEM007	dependencies
@@ -3720,6 +3728,7 @@ CH16	CH16.COR008	chapter
 CH16.COR008	item-CH16.COR008	index
 CH16.COR008	dep-CH16.COR008	dependencies
 CH16.COR008	CH16.PROP008	uses
+CH16.COR008	CH16.THM008	uses
 CH16.LEM001	CH16-eq-1	equation
 CH16.LEM001	CH16-eq-2	equation
 CH16.LEM001	CH16-eq-2a	equation
@@ -3908,6 +3917,7 @@ CH17.LEM005	item-CH17.LEM005	index
 CH17.LEM005	dep-CH17.LEM005	dependencies
 CH17.LEM005	CH13.LEM004	uses
 CH17.LEM005	CH16.LEM001	uses
+CH17.LEM005	CH17.LEM003	uses
 CH17	CH17.THM005	chapter
 CH17.THM005	item-CH17.THM005	index
 CH17.THM005	dep-CH17.THM005	dependencies
@@ -4347,6 +4357,9 @@ CH18.THM005	CH18-eq-36a	equation
 CH18.PROP005	CH18-eq-37	equation
 CH18.PROP005	CH18-eq-38	equation
 CH18.PROP005	CH18-eq-38a	equation
+CH18.PROP005	CH18-eq-38b	equation
+CH18.PROP005	CH18-eq-38c	equation
+CH18.PROP005	CH18-eq-38d	equation
 CH18.COR005	CH18-eq-39	equation
 CH18.COR005	CH18-eq-40	equation
 CH18.COR005	CH18-eq-40a	equation
@@ -4538,6 +4551,7 @@ CH19.COR006	CH19.THM006	uses
 CH19.COR006	CH19.PROP006	uses
 CH19.COR006	CH09.THM008	uses
 CH19.COR006	CH09.PROP005	uses
+CH19.COR006	CH09.THM010	uses
 CH19.COR006	CH06.COR001	uses
 CH19.COR006	CH07.COR001	uses
 CH19	CH19.LEM007	chapter
@@ -4585,6 +4599,7 @@ CH19.PROP008	CH05.THM002	uses
 CH19.PROP008	CH05.PROP001	uses
 CH19.PROP008	CH13.LEM001	uses
 CH19.PROP008	CH19.LEM001	uses
+CH19.PROP008	CH18.THM008	uses
 CH19	CH19.COR008	chapter
 CH19.COR008	item-CH19.COR008	index
 CH19.COR008	dep-CH19.COR008	dependencies
@@ -4603,6 +4618,7 @@ CH19.LEM001	CH19-eq-2a	equation
 CH19.THM001	CH19-eq-3	equation
 CH19.THM001	CH19-eq-4	equation
 CH19.THM001	CH19-eq-4a	equation
+CH19.THM001	CH19-eq-4b	equation
 CH19.PROP001	CH19-eq-5	equation
 CH19.PROP001	CH19-eq-6	equation
 CH19.PROP001	CH19-eq-6a	equation
@@ -4620,6 +4636,9 @@ CH19.PROP002	CH19-eq-14a	equation
 CH19.COR002	CH19-eq-15	equation
 CH19.COR002	CH19-eq-16	equation
 CH19.COR002	CH19-eq-16a	equation
+CH19.COR002	CH19-eq-16b	equation
+CH19.COR002	CH19-eq-16c	equation
+CH19.COR002	CH19-eq-16d	equation
 CH19.LEM003	CH19-eq-17	equation
 CH19.LEM003	CH19-eq-18	equation
 CH19.LEM003	CH19-eq-18a	equation
@@ -4662,6 +4681,7 @@ CH19.PROP006	CH19-eq-46	equation
 CH19.PROP006	CH19-eq-46a	equation
 CH19.COR006	CH19-eq-47	equation
 CH19.COR006	CH19-eq-48	equation
+CH19.COR006	CH19-eq-47a	equation
 CH19.COR006	CH19-eq-48a	equation
 CH19.LEM007	CH19-eq-49	equation
 CH19.LEM007	CH19-eq-50	equation
@@ -4672,16 +4692,26 @@ CH19.THM007	CH19-eq-52a	equation
 CH19.PROP007	CH19-eq-53	equation
 CH19.PROP007	CH19-eq-54	equation
 CH19.PROP007	CH19-eq-54a	equation
+CH19.PROP007	CH19-eq-54b	equation
+CH19.PROP007	CH19-eq-54c	equation
+CH19.PROP007	CH19-eq-54d	equation
 CH19.COR007	CH19-eq-55	equation
 CH19.COR007	CH19-eq-56	equation
 CH19.LEM008	CH19-eq-57	equation
 CH19.LEM008	CH19-eq-58	equation
+CH19.LEM008	CH19-eq-58a	equation
 CH19.THM008	CH19-eq-59	equation
 CH19.THM008	CH19-eq-60	equation
 CH19.THM008	CH19-eq-60a	equation
+CH19.THM008	CH19-eq-60b	equation
+CH19.THM008	CH19-eq-60c	equation
+CH19.THM008	CH19-eq-60d	equation
+CH19.THM008	CH19-eq-60e	equation
 CH19.PROP008	CH19-eq-61	equation
 CH19.PROP008	CH19-eq-62	equation
 CH19.PROP008	CH19-eq-62a	equation
+CH19.PROP008	CH19-eq-62b	equation
+CH19.PROP008	CH19-eq-62c	equation
 CH19.COR008	CH19-eq-63	equation
 CH19.COR008	CH19-eq-64	equation
 CH19.COR008	CH19-eq-64a	equation
@@ -13862,6 +13892,9 @@ def-effective-quotient	CH16.THM003	definition
 def-entropy	CH10.LEM001	definition
 def-entropy	CH10.THM001	definition
 def-entropy	CH23.THM019	definition
+def-euclidian-layer	CH01.PROP001	definition
+def-euclidian-layer	CH03.PROP001	definition
+def-euclidian-layer	CH05.LEM001	definition
 def-fibonaccimuhammad-bound	CH09.THM001	definition
 def-fibonaccimuhammad-bound	CH09.THM002	definition
 def-finite-certificate	CH27.LEM009	definition
@@ -13872,10 +13905,10 @@ def-fourier-energy	CH17.THM001	definition
 def-gaussgreen-law	CH14.LEM001	definition
 def-gaussgreen-law	CH14.THM001	definition
 def-gaussgreen-law	CH14.THM002	definition
+def-graft	CH07.THM008	definition
 def-godel-address	CH01.PROP003	definition
 def-godel-address	CH23.THM021	definition
 def-godel-address	CH23.THM023	definition
-def-graft	CH07.THM008	definition
 def-haar-probability	CH01.LEM001	definition
 def-haar-probability	CH01.THM001	definition
 def-haar-probability	CH01.PROP001	definition

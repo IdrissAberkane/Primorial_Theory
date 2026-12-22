@@ -15,6 +15,11 @@ from register_notation import html_text
 
 CH = {ch:(ROOT/'Chapters'/f'{ch}.md').read_text().splitlines()[0].split(' · ',1)[1]
       for ch in ('CH25','CH26','CH27')}
+BIBLIOGRAPHY = {
+    'https://alpo.ge/remark.pdf': 'rh-proof',
+    'https://leanprover-community.github.io/blog/posts/riemann-hypothesis/': 'rh-proof',
+    'https://www.impan.pl/shop/en/publication/transaction/download/product/83792': 'nicolas',
+}
 
 
 def wheel():
@@ -50,7 +55,7 @@ def wheel():
 def front():
     return """.device svg{max-width:245px}
     #proof-paths h3 a{font:500 1rem var(--ui)}
-    .states p{max-width:66ch}.states h3{margin-top:1.55em}
+    .states p{max-width:66ch;overflow-wrap:anywhere}.states h3{margin-top:1.55em}
     .minor details a{display:block}
     @media(max-width:620px){h1{font-size:clamp(1.9rem,10vw,2.5rem)}.device{display:block;margin:1.3rem auto 0}.device svg{max-width:235px}}
     </style></head>
@@ -76,7 +81,8 @@ def guide():
         return jump('CH'+k[:2]+'-eq-'+k[4:-1],k)
     for block in src.split('\n\n'):
         tag='h2' if block.startswith('# ') else 'h3' if block.startswith('## ') else 'p'
-        anchor={'## Sources for Robin’s criterion':' id="sources-robin"',
+        anchor={'## The proof of the Riemann hypothesis':' id="rh-proof"',
+                '## Sources for Robin’s criterion':' id="sources-robin"',
                 '## The signed prime product':' id="nicolas"',
                 '## Trial laws and logical order':' id="trials"'}.get(block,'')
         html=''.join(maths[s] if s.startswith('$') else re.sub(pattern,render,escape(s,quote=False))
@@ -152,7 +158,8 @@ def outside(m):
 
 def appendix(db,back,files,texts,refs,cites):
     aliases={f'Chapters/CH{i:02}.md':f'inputs-CH{i:02}' for i in range(1,25)}
-    aliases.update({'Sessions/027.md':'sources-robin','Sessions/028.md':'trials','sources/nicolas':'nicolas'})
+    aliases.update({'Sessions/027.md':'sources-robin','Sessions/028.md':'trials'})
+    aliases.update({'sources/'+key:key for key in BIBLIOGRAPHY.values()})
     for path in files:
         if path.endswith('.lean'):
             aliases['Lean/'+Path(path).stem+'.md']=unit_id(path)
@@ -165,8 +172,8 @@ def appendix(db,back,files,texts,refs,cites):
     def address(m):
         name,path=m.groups()
         if path.startswith('https:'):
-            require('impan.pl' in path and 'Nicolas' in name,'Review bibliography')
-            return '['+name.replace('*','')+'](../sources/nicolas)'
+            require(path in BIBLIOGRAPHY,'Review bibliography for '+path)
+            return '['+name.replace('*','')+'](../sources/'+BIBLIOGRAPHY[path]+')'
         if name.startswith('CH') and re.fullmatch(r'CH\d\d\.\w+\d\d\d',name):
             return name
         target=mapping.get(name,'inputs-'+path[:4])

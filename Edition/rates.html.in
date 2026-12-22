@@ -1,0 +1,24 @@
+<section id="rates-lab" hidden aria-labelledby="rates-title">
+ <h4 id="rates-title">How far can five clocks reach?</h4>
+ <p>Pick a row length and the share that must pass over the whole period. Each clock may forbid one label. The search leaves as few survivors in the row as possible.</p>
+ <div class="rate-choices">
+  <label>Sites <select id="rates-sites">
+   <option>1</option><option>2</option><option>3</option><option>4</option>
+   <option>5</option><option>6</option><option selected>7</option><option>8</option></select></label>
+  <label>Minimum share <select id="rates-floor">
+   <option value="0/1">None</option><option value="1/2">½</option>
+   <option value="3/5">⅗</option><option value="13/20">65%</option>
+   <option value="2/3">⅔</option><option value="4/5">⅘</option>
+   <option value="9/10">90%</option><option value="99/100">99%</option>
+   <option value="999/1000">99.9%</option><option value="1/1">100%</option></select></label>
+ </div>
+ <div class="bg-stats" aria-live="polite">
+   <div>Longest void<b id="rates-void"></b></div>
+   <div>Left in row<b id="rates-left"></b></div>
+   <div>Passing share<b id="rates-share"></b></div>
+ </div>
+ <div id="rates-grid" aria-hidden="true"></div>
+ <p id="rates-explain" aria-live="polite"></p>
+ <p>Among tied rows the search uses the fewest classes, then keeps the largest passing share. A filled dot marks a strike. A ring marks a survivor.</p>
+ <a href="#chart-rate-four">Read the chart at two thirds</a>
+</section>

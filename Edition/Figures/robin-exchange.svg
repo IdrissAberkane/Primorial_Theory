@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="860" viewBox="0 0 640 586" role="img" aria-labelledby="title details">
+<title id="title">Two equal counts at 10080</title>
+<desc id="details">At retention 20 over 39, there are 103, 103 and 105 units on the three retained words. Keeping the prime three separates 64 units on the second word from the remaining 39. The absolute differences after the swap sum to 128 out of 311.</desc>
+<rect width="640" height="586" rx="8" fill="#f3f6f1"/>
+<g fill="#12394a" font-family="system-ui,sans-serif" font-size="24">
+ <text x="28" y="41" font-weight="730" letter-spacing="1.5" font-size="20" fill="#09695e">10080  /  RETAIN 20 OF 39 PASSES</text>
+ <text x="28" y="86" font-family="Georgia,serif" font-size="37">Where the tie breaks</text>
+ <text x="28" y="127">311 units after removing the 00 trials</text>
+ <g fill="#155f59"><rect x="28" y="155" width="193.64" height="62" rx="4"/><rect x="225.64" y="155" width="193.64" height="62" rx="4"/></g>
+ <rect x="423.28" y="155" width="197.4" height="62" rx="4" fill="#446479"/>
+ <g fill="#fff" font-weight="660" text-anchor="middle">
+  <text x="125" y="195">10 · 103</text><text x="322" y="195">01 · 103</text><text x="522" y="195">11 · 105</text>
+ </g>
+ <text x="28" y="257">Keep the flag for divisibility by three.</text>
+ <text x="28" y="293" font-size="21">The 105 agreements stay fixed under exchange.</text>
+ <g font-size="25" font-weight="700">
+  <text x="29" y="360">10</text><text x="29" y="424">01</text>
+ </g>
+ <path d="M92 326H287V374H92Z M92 390H287V438H92Z" fill="#155f59"/>
+ <path d="M287 326H607V374H287Z" fill="#d2e8de"/>
+ <path d="M287 390H607V438H287Z" fill="#a94522"/>
+ <path d="M287 316V448" stroke="#f3f6f1" stroke-width="3"/>
+ <g text-anchor="middle" font-weight="630" font-size="24">
+  <text fill="#fff" x="189" y="359">39 clear</text>
+  <text fill="#fff" x="189" y="423">39 clear</text>
+  <text x="447" y="359">64 clear</text>
+  <text fill="#fff" x="447" y="423">64 flagged</text>
+ </g>
+ <path d="M28 470H608" stroke="#8ba9a4"/>
+ <text x="28" y="511">Swap distance with the flag visible</text>
+ <text x="28" y="557" fill="#943d1d" font-size="30" font-weight="710">(64 + 64) / 311 = 128 / 311</text>
+</g>
+</svg>

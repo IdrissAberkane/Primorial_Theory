@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1026" height="494" viewBox="0 0 1026 494" role="img" aria-labelledby="name description">
+<title id="name">Growing loss for the prime support 3 and 13</title>
+<desc id="description">The vertical axis gives the log of normalized volume in nats. The four labelled volumes relative to one over N grow by a factor 27 at each step from b equal to 2 through 20.</desc>
+<rect width="1026" height="494" fill="#faf9f2" rx="14"/>
+<g fill="#163947" font-family="Helvetica,Arial,sans-serif">
+<text x="32" y="39" font-size="16" font-weight="bold" letter-spacing="2" fill="#08695f">THE UNIT TEST   /   k = 2   /   TWO PRIME FACTORS</text>
+<text x="31" y="83" font-family="Georgia,serif" font-size="33">How far above 1/N can the volume rise?</text>
+<text x="32" y="119" font-size="19">Loss in nats</text>
+<g text-anchor="end" font-size="17">
+<path d="M92 379H972" stroke="#ccdad5" stroke-width="1" /><text x="77" y="385">−2</text>
+<path d="M92 335H972" stroke="#ad543a" stroke-width="2" stroke-dasharray="7 5"/><text x="77" y="341">0</text>
+<path d="M92 291H972" stroke="#ccdad5" stroke-width="1" /><text x="77" y="297">2</text>
+<path d="M92 247H972" stroke="#ccdad5" stroke-width="1" /><text x="77" y="253">4</text>
+<path d="M92 203H972" stroke="#ccdad5" stroke-width="1" /><text x="77" y="209">6</text>
+<path d="M92 159H972" stroke="#ccdad5" stroke-width="1" /><text x="77" y="165">8</text>
+</g>
+<text x="969" y="325" font-size="17" text-anchor="end" fill="#934327">Volume = 1/N</text>
+<polyline points="158,365.50 393,292.99 628,220.48 863,147.97" fill="none" stroke="#08695f" stroke-width="4"/>
+<g text-anchor="middle" font-weight="bold"><circle cx="158" cy="365.50" r="9" stroke="#faf9f2" stroke-width="3" fill="#a14428"/><text x="141" y="362" font-size="20" text-anchor="end" fill="#a14428">1/4</text><text x="158" y="410" font-size="19">b = 2</text></g>
+<g text-anchor="middle" font-weight="bold"><circle cx="393" cy="292.99" r="9" stroke="#faf9f2" stroke-width="3" fill="#08695f"/><text x="378" y="279" font-size="20" text-anchor="end" fill="#08695f">27/4</text><text x="393" y="410" font-size="19">b = 8</text></g>
+<g text-anchor="middle" font-weight="bold"><circle cx="628" cy="220.48" r="9" stroke="#faf9f2" stroke-width="3" fill="#08695f"/><text x="611" y="192" font-size="20" text-anchor="end" fill="#08695f">729/4</text><text x="628" y="410" font-size="19">b = 14</text></g>
+<g text-anchor="middle" font-weight="bold"><circle cx="863" cy="147.97" r="9" stroke="#faf9f2" stroke-width="3" fill="#08695f"/><text x="880" y="133.97" font-size="20" text-anchor="start" fill="#08695f">19,683/4</text><text x="863" y="410" font-size="19">b = 20</text></g>
+<path d="M32 433H994" stroke="#bdcfcb"/>
+<text x="32" y="468" font-size="18">The labels give the surviving fraction multiplied by N. Each step adds 3 log 3 nats.</text>
+</g></svg>

@@ -5,3 +5,6 @@ __pycache__/
 *.ilean
 .lake/
 *.updating
+
+# Preserve the original contributor deposit locally.
+/NextVersion/StaticReview.zip

@@ -75,6 +75,8 @@ These are the two principles behind the thermodynamic metaphor I call *arithmody
 
 Imagine asking Maxwell’s demon to bring a scattered family of spectra together in one corner of a primorial block. I want to know what freedom the demon has, where the displaced spectra go and how much information the operation requires.
 
+**The Euclidian layer.** How many turns have we made, and where have we stopped? Divide 17 by 3. Five turns are complete and two steps remain. The same two is a matrix entry, the last digit of $122_3$ and the numerator of the angle $2/3$. Divide the quotient again and the next digit appears. Division gives us a way to count a missing population too. Eight consecutive integers visit every class modulo three twice. Only the two remaining visits can upset the balance.
+
 **The Peano layer.** Place a mirror at zero and another halfway between zero and one. Their actions on a residue circle are $R_0(x)=-x$ and $R_1(x)=1-x$. Apply either mirror twice and you return. Apply them in succession and you obtain the Peano step.
 
 $$
@@ -107,7 +109,11 @@ Here is the second parking problem. The demon can draw six consecutive marks wit
 
 **The Gödel question.** Suppose a rule picks out a family of columns. Encode its instructions as an integer, using prime exponents. The description now has a column of its own. Does the rule accept that column? In Chapter 23 a selection of rows becomes a word of arithmetic instructions, and we can ask whether its own code can carry them out.
 
-Put these questions together. Peano fixes the order of the columns. The Noetherian calculation tells us where to look for a change. De Finetti asks what we can infer about a hidden column. Kolmogorov asks how briefly we can describe our choice of columns. Gödel lets us put the description back into the tensor as a new integer. We can now ask all the questions again about that integer.
+**The Galois layer.** Which changes of viewpoint preserve an equation? For example, take a quadratic with coefficients in a finite prime field. Raising both roots to the power of that prime either fixes them or exchanges them. The ratio of two nonzero roots then goes to itself or to its inverse. We shall use this choice to narrow the search for a divisor of a Lucas or Pell number.
+
+**The Ramsey layer.** Which regularities survive an arbitrary colouring? Join six columns in pairs and colour each joining line red or blue according to any test. At one column at least three lines have the same colour, say red. If any two of their other ends are joined in red we have a red triangle. If none are, the three ends make a blue triangle. A pattern is forced. Its colour and its location are still free. An arithmetic problem may prescribe both.
+
+Put these questions together. Euclidean division supplies the digits and angles. Peano fixes the order of the columns. The Noetherian calculation tells us where to look for a change. De Finetti asks what we can infer about a hidden column. Kolmogorov asks how briefly we can describe our choice of columns. Gödel lets us put the description back into the tensor as a new integer. We can now ask all the questions again about that integer.
 
 ## What would a counterexample cost?
 
@@ -133,6 +139,8 @@ $$
 \qquad(n>5040).
 $$
 
+Levent Alpöge and Claude proved the Riemann hypothesis and formalized their proof in Lean. This settles the sign. We can now ask how the same strict inequality appears in a divisor count, a harmonic interval and a waiting time.
+
 For **Collatz**, the volume consists first of legal histories. A path in the inverse arithmetic uses letters $A,C,V$. Count the horizontal letters $A,C$ together and one gets the Pascal filtration. Count the vertical letters $V$ and one gets the Muhammad filtration. The two cuts partition the same histories in different ways. Asking how many distinct integers they reach gives the Pascal–Muhammad method its purpose. If two histories arrive at the same integer, the integer occupies only one place. This is why the book keeps track of paths and endpoints separately.
 
 These examples explain the ambition of this volume. It offers tools for finding a cost, a symmetry or an exact equivalent of a question. A finite obstruction, a conditional estimate and a proof for every integer have different force. The reader should be able to tell at every stage which one has been obtained.
@@ -155,7 +163,7 @@ Here is a small test of that ambition. Suppose I tell you that I examined every 
 
 Popper taught us to ask what could refute an assertion. I would go further than falsifiability as a criterion of science. My proposal is that an inquiry is scientific insofar as it is **absolutely systematic**. I want an inquiry to be *integrally tight*. Show the region you set out to explore, the operations by which you traversed it, the parts counted twice, and the size of what escaped you. Where you can bound the omission, make the bounds meet to any prescribed tolerance. Where you cannot yet measure it, make the missing direction visible. A refutable assertion can occupy a single square of the chart. What method led us to examine the neighbouring squares? The demand applies even to the way we chose the region.
 
-I offer this as a philosophical programme. I do not have a measure of the universe of thought. I do have an instance in which changing one’s way of looking at an object creates whole new regions to explore. That is why this book bears the number **v.0.1**. It can and must be enriched. Each edition will keep a history of its changes in Git. A correction should leave the earlier reading recoverable. A new proof should tell us which earlier arguments it strengthens. A new angle should be able to change the map of the book.
+I offer this as a philosophical programme. I do not have a measure of the universe of thought. I do have an instance in which changing one’s way of looking at an object creates whole new regions to explore. That is why this book bears the version number **v0.2**. It can and must be enriched. Each edition will keep a history of its changes in Git. A correction should leave the earlier reading recoverable. A new proof should tell us which earlier arguments it strengthens. A new angle should be able to change the map of the book.
 
 I think of the distance from Euclid’s proof to the sustained study of this tensor as an ocean we might have crossed long ago. Its peculiar beauty is that our own habits of thought determined so much of its width. Each time we let a familiar use harden into the only imaginable use, the opposite shore receded. On the page, the distance from Euclid’s construction to the object of this book is the space it takes to write out a single row.
 

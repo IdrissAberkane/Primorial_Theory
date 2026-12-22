@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 343" role="img" aria-labelledby="term-title term-desc">
+<title id="term-title">An alternative peak and a compulsory collision</title>
+<desc id="term-desc">Each bar partitions one union into two private parts and one shared part. At prime 130639 either 802-site class holds the 793 required. Two distinct primes require 154 sites where only 153 are available.</desc>
+<rect width="760" height="343" rx="8" fill="#faf7ef"/>
+<g font-family="system-ui, sans-serif" fill="#163638">
+ <g font-size="21" font-weight="650">
+  <text x="28" y="34">One prime · choose either phase</text>
+  <text x="28" y="205">Two primes · take both phases</text>
+ </g>
+ <g font-size="16">
+  <text x="28" y="62">130639 at 76859</text><text x="732" y="62" text-anchor="end">130639 at 76861</text>
+  <text x="28" y="234">4987 at 2380</text><text x="732" y="234" text-anchor="end">4999 at 856</text>
+ </g>
+ <g fill="#20595a">
+  <path d="M28 75h218v40H28zM28 247h350v40H28z"/>
+  <path d="M514 75h218v40H514zM382 247h350v40H382z" fill="#394b71"/>
+  <path d="M246 75h268v40H246zM378 247h4v40H378z" fill="#e2aa52"/>
+ </g>
+ <g font-size="18" font-weight="600" text-anchor="middle" fill="#fff">
+  <text x="137" y="101">360</text><text x="380" y="101" fill="#34280e">442 shared</text><text x="623" y="101">360</text>
+  <text x="203" y="274">76</text><text x="557" y="274">76</text>
+ </g>
+ <path d="M380 247v-22" stroke="#996211" stroke-width="2"/>
+ <text x="380" y="220" font-size="15" font-weight="600" fill="#845409" text-anchor="middle">1 shared</text>
+ <text x="28" y="144" font-size="18">793 places needed · either choice leaves 9 free</text>
+ <path d="M28 166h704" stroke="#c5c6bb"/>
+ <text x="28" y="318" font-size="18">77 + 77 places needed · only 153 different sites</text>
+</g>
+</svg>

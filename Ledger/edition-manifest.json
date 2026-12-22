@@ -1,18 +1,18 @@
 {
   "totals": {
-    "inline": 49431,
-    "display": 3678,
+    "inline": 50303,
+    "display": 3747,
     "figures": 604,
     "excerpts": 1229,
-    "equations": 2569,
+    "equations": 2590,
     "results": 969,
     "status": {
       "proved": 966,
       "open": 3
     },
-    "uses": 3384,
+    "uses": 3393,
     "forward": 4,
-    "glossary": 88,
+    "glossary": 89,
     "notation": 42,
     "questions": 30,
     "classical": 23
@@ -25,7 +25,7 @@
       "book_name": "The universal geometry of Primorial Theory",
       "path": "Chapters/CH01.md",
       "first_line": 54,
-      "sha256": "3c2cb0ea796b051bb96b8e73de99567b3c9ecbdcf525657b287a4beced0b1387",
+      "sha256": "1181161295b79129815936a76b109fe34a3e3935389cc86a50cc42dce158dd61",
       "results": [
         "CH01.LEM001",
         "CH01.LEM002",
@@ -41,7 +41,7 @@
         "CH01.LEM005",
         "CH01.PROP003"
       ],
-      "inline": 919,
+      "inline": 923,
       "display": 46,
       "tags": [
         "1",
@@ -63,7 +63,7 @@
       "book_name": "The universal geometry of Primorial Theory",
       "path": "Chapters/CH02.md",
       "first_line": 36,
-      "sha256": "31bd470bc3319b7776ed65b929289128fe258a56f6c14ad793076f1d00bfccff",
+      "sha256": "583ff1ed219551dd80cf3e276c8a60dbf7dbb162c210af2b52e5c3fbb9f79add",
       "results": [
         "CH02.LEM001",
         "CH02.LEM002",
@@ -82,7 +82,7 @@
         "CH02.THM006",
         "CH02.PROP003"
       ],
-      "inline": 813,
+      "inline": 825,
       "display": 53,
       "tags": [
         "1",
@@ -114,7 +114,7 @@
       "book_name": "The universal geometry of Primorial Theory",
       "path": "Chapters/CH03.md",
       "first_line": 47,
-      "sha256": "3e3dc9b440cf3c898b8aca7256ebe111b3f8404fb98a868383ec6ee7a3ff6e4c",
+      "sha256": "bdfe5e0a92ed02756749b6ff314466614a839e1a69a2f3d108064b26520e6c7b",
       "results": [
         "CH03.LEM001",
         "CH03.THM001",
@@ -133,7 +133,7 @@
         "CH03.THM005",
         "CH03.PROP004"
       ],
-      "inline": 805,
+      "inline": 815,
       "display": 51,
       "tags": [
         "1",
@@ -163,7 +163,7 @@
       "book_name": "The elementary forces of Haarness",
       "path": "Chapters/CH04.md",
       "first_line": 37,
-      "sha256": "170f4bb67b2f7b930e92e15ed09915ce5200961e3535c7ad29e14633b2d8033e",
+      "sha256": "9a9c45c1cb6868a9eb4a49edcbeae061f48c2de5100d05ff21b9e4231a8683ba",
       "results": [
         "CH04.LEM001",
         "CH04.THM001",
@@ -194,7 +194,7 @@
         "CH04.PROP007",
         "CH04.COR005"
       ],
-      "inline": 1617,
+      "inline": 1626,
       "display": 109,
       "tags": [
         "1",
@@ -261,7 +261,7 @@
       "book_name": "The elementary forces of Haarness",
       "path": "Chapters/CH05.md",
       "first_line": 43,
-      "sha256": "aab67ef7efeda329cdd034e3ab796675235034c9ebf559d5defd010737dc6cb8",
+      "sha256": "9bb8bf42dfbc46bbbf6913e20d11ba602f4709e4d8887a57a9ec102b095be902",
       "results": [
         "CH05.LEM001",
         "CH05.PROP001",
@@ -280,8 +280,8 @@
         "CH05.COR003",
         "CH05.PROP003"
       ],
-      "inline": 888,
-      "display": 68,
+      "inline": 898,
+      "display": 69,
       "tags": [
         "1",
         "2",
@@ -319,7 +319,7 @@
       "book_name": "The elementary forces of Haarness",
       "path": "Chapters/CH06.md",
       "first_line": 43,
-      "sha256": "7426645a14a26e129c1844d8bacb3458816b6abde0931a17c3886608f8165156",
+      "sha256": "8e9a6b478d534c188a57f6238fc7fa41d8e9cae4497c49992406754dc6a907d9",
       "results": [
         "CH06.LEM001",
         "CH06.PROP001",
@@ -342,7 +342,7 @@
         "CH06.PROP004",
         "CH06.COR004"
       ],
-      "inline": 964,
+      "inline": 975,
       "display": 59,
       "tags": [
         "1",
@@ -391,7 +391,7 @@
       "book_name": "The dynamics of coprime arithmetic exploration",
       "path": "Chapters/CH07.md",
       "first_line": 46,
-      "sha256": "fe686ff9df23740028a6e6f8b2a8995608b5dd24bdb5de5db5e6faaa7660dc12",
+      "sha256": "077c7d92be3f49a79faa29931d1ccd3099ff0cac4845d7d03d9fbce2ea3c60db",
       "results": [
         "CH07.LEM001",
         "CH07.THM001",
@@ -421,7 +421,7 @@
         "CH07.THM010",
         "CH07.COR006"
       ],
-      "inline": 1191,
+      "inline": 1203,
       "display": 89,
       "tags": [
         "1",
@@ -491,7 +491,7 @@
       "book_name": "The dynamics of coprime arithmetic exploration",
       "path": "Chapters/CH08.md",
       "first_line": 46,
-      "sha256": "16fd796021441c98c697be2dccda9693f756a58f27ea5b70c3cd4517c6b8f685",
+      "sha256": "b6d181806df0bfbd0440143415fe29e3c6430fe683a2fcee8a379693f3827656",
       "results": [
         "CH08.LEM001",
         "CH08.THM001",
@@ -529,8 +529,8 @@
         "CH08.THM016",
         "CH08.THM017"
       ],
-      "inline": 1900,
-      "display": 133,
+      "inline": 1959,
+      "display": 137,
       "tags": [
         "1",
         "2",
@@ -603,7 +603,7 @@
       "book_name": "The dynamics of coprime arithmetic exploration",
       "path": "Chapters/CH09.md",
       "first_line": 43,
-      "sha256": "c2b7af62418749f8c4afdf8771671363a71b3866b9f44409355686b7c0003ae4",
+      "sha256": "ac79c1150c83a2c7078e36b6da35c7ab2fd89caa41b0f5b49e653773aed11aee",
       "results": [
         "CH09.LEM001",
         "CH09.THM001",
@@ -652,7 +652,7 @@
         "CH09.COR007",
         "CH09.THM024"
       ],
-      "inline": 2567,
+      "inline": 2578,
       "display": 199,
       "tags": [
         "1",
@@ -795,7 +795,7 @@
       "book_name": "Arithmodynamics",
       "path": "Chapters/CH10.md",
       "first_line": 46,
-      "sha256": "1fd795239f4a87565281fa2da427e08ea473185e56a580bd9d744c18e0bac5a9",
+      "sha256": "84c1bedd1dc5960d44929f6751a5c9ac8f36a1249cd382d606ce438cbaf089f8",
       "results": [
         "CH10.LEM001",
         "CH10.THM001",
@@ -829,7 +829,7 @@
         "CH10.COR007",
         "CH10.THM010"
       ],
-      "inline": 1451,
+      "inline": 1455,
       "display": 94,
       "tags": [
         "1",
@@ -902,7 +902,7 @@
       "book_name": "Arithmodynamics",
       "path": "Chapters/CH11.md",
       "first_line": 44,
-      "sha256": "1cb5e25df7ec44cc82a61c7427debc41e824d08b97d08126c8c08c360538fa96",
+      "sha256": "7d7ac70d7ca553828a5cc80691959092fd20c795463e861ebe3fe171c631f9dd",
       "results": [
         "CH11.LEM001",
         "CH11.THM001",
@@ -940,7 +940,7 @@
         "CH11.PROP009",
         "CH11.THM010"
       ],
-      "inline": 2031,
+      "inline": 2027,
       "display": 143,
       "tags": [
         "1",
@@ -1033,7 +1033,7 @@
       "book_name": "Arithmodynamics",
       "path": "Chapters/CH12.md",
       "first_line": 41,
-      "sha256": "6c432a84f739539fedf182b4ec9cb06bf550fafdb14aaa7e494062de03470008",
+      "sha256": "4eb38efafa6b58503fdac413bd73233c01814f80040a143cd248146341b70f42",
       "results": [
         "CH12.LEM001",
         "CH12.THM001",
@@ -1068,8 +1068,8 @@
         "CH12.PROP008",
         "CH12.COR008"
       ],
-      "inline": 1745,
-      "display": 127,
+      "inline": 1832,
+      "display": 131,
       "tags": [
         "1",
         "2",
@@ -1147,7 +1147,7 @@
       "book_name": "Conservation, vorticity and irreversibility",
       "path": "Chapters/CH13.md",
       "first_line": 47,
-      "sha256": "313fd02089c419dc02cfabc79212e08f9093e2f35dad8b617041210096e36a3d",
+      "sha256": "44ebca0858e7b7760d8b2b4a15f7f6fa9c3b0a0d8e6ef9b9890fe4527565cf6a",
       "results": [
         "CH13.LEM001",
         "CH13.THM001",
@@ -1182,8 +1182,8 @@
         "CH13.PROP008",
         "CH13.COR008"
       ],
-      "inline": 1323,
-      "display": 79,
+      "inline": 1334,
+      "display": 80,
       "tags": [
         "1",
         "2",
@@ -1263,7 +1263,7 @@
       "book_name": "Conservation, vorticity and irreversibility",
       "path": "Chapters/CH14.md",
       "first_line": 45,
-      "sha256": "bbee49db41e73403e84830f3468b6dada65c1ea072e4cd2a9a93fe48e356b7da",
+      "sha256": "91ec6952949a23684a8e0265adced2de409454e52c3a7919fce7206bf557af46",
       "results": [
         "CH14.LEM001",
         "CH14.THM001",
@@ -1298,7 +1298,7 @@
         "CH14.PROP008",
         "CH14.COR008"
       ],
-      "inline": 1575,
+      "inline": 1578,
       "display": 83,
       "tags": [
         "1",
@@ -1383,7 +1383,7 @@
       "book_name": "Conservation, vorticity and irreversibility",
       "path": "Chapters/CH15.md",
       "first_line": 37,
-      "sha256": "b5ef75c1943073eb552a97be20410c594e4f047a120b1f7bca19ae155ab6ce9a",
+      "sha256": "aff38ff2379ae1faa64ddbdcec8a69c1258b18fb4d5c13f7a2167c4777a3d2e7",
       "results": [
         "CH15.LEM001",
         "CH15.THM001",
@@ -1419,8 +1419,8 @@
         "CH15.PROP008",
         "CH15.COR008"
       ],
-      "inline": 1892,
-      "display": 106,
+      "inline": 2106,
+      "display": 123,
       "tags": [
         "1",
         "2",
@@ -1441,6 +1441,7 @@
         "14",
         "15",
         "16",
+        "15a",
         "16a",
         "17",
         "18",
@@ -1449,6 +1450,7 @@
         "21",
         "22",
         "22a",
+        "22b",
         "23",
         "24",
         "24a",
@@ -1502,7 +1504,8 @@
         "65",
         "66",
         "67",
-        "68"
+        "68",
+        "69"
       ],
       "figures": 18,
       "excerpts": 36
@@ -1514,7 +1517,7 @@
       "book_name": "Quantitative Haarness of arithmetic volumes",
       "path": "Chapters/CH16.md",
       "first_line": 45,
-      "sha256": "ec7726d9a1f6909b1428d095ac8fe33fc9abab63fc34ee8c192ccc7c22c92b6f",
+      "sha256": "c4cf1fccf70f81eebb9f5f3c9dc72e02517e7984118fa1f2dbc03aed0130d148",
       "results": [
         "CH16.LEM001",
         "CH16.THM001",
@@ -1549,8 +1552,8 @@
         "CH16.PROP008",
         "CH16.COR008"
       ],
-      "inline": 1554,
-      "display": 90,
+      "inline": 1635,
+      "display": 94,
       "tags": [
         "1",
         "2",
@@ -1645,7 +1648,7 @@
       "book_name": "Quantitative Haarness of arithmetic volumes",
       "path": "Chapters/CH17.md",
       "first_line": 54,
-      "sha256": "3d2acae5ae8b8030df396991c3ee38960fd015b20cacc8279011a12ee84c6c10",
+      "sha256": "6b7b49fc01f0610b69819e917f012bdfb1e9832848f72c619b3b5ca455be1fe6",
       "results": [
         "CH17.LEM001",
         "CH17.THM001",
@@ -1680,8 +1683,8 @@
         "CH17.PROP008",
         "CH17.COR008"
       ],
-      "inline": 1939,
-      "display": 118,
+      "inline": 1949,
+      "display": 119,
       "tags": [
         "1",
         "2",
@@ -1787,7 +1790,7 @@
       "book_name": "Quantitative Haarness of arithmetic volumes",
       "path": "Chapters/CH18.md",
       "first_line": 42,
-      "sha256": "1049098f09bf6ce50ec9e1079f3fd1c88763fbb2ca1f4aacb8375536a2e5c7ed",
+      "sha256": "1e1e955222b01fc0d464e154209836d429ce5b36d70a2aa0b259945ea79b88a4",
       "results": [
         "CH18.LEM001",
         "CH18.THM001",
@@ -1822,8 +1825,8 @@
         "CH18.PROP008",
         "CH18.COR008"
       ],
-      "inline": 1316,
-      "display": 105,
+      "inline": 1411,
+      "display": 112,
       "tags": [
         "1",
         "2",
@@ -1878,6 +1881,9 @@
         "37",
         "38",
         "38a",
+        "38b",
+        "38c",
+        "38d",
         "39",
         "40",
         "40a",
@@ -1924,7 +1930,7 @@
       "book_name": "Quantitative Haarness of arithmetic volumes",
       "path": "Chapters/CH19.md",
       "first_line": 53,
-      "sha256": "6e64e79baf49189701afb13efbe0a5d2cdc9279c0c2e397bd5bf167690b27169",
+      "sha256": "603ec1d388733095d50621ce28fe2dc5bf30df0eefabd767943e584e1ead991c",
       "results": [
         "CH19.LEM001",
         "CH19.THM001",
@@ -1959,8 +1965,8 @@
         "CH19.PROP008",
         "CH19.COR008"
       ],
-      "inline": 1632,
-      "display": 103,
+      "inline": 1837,
+      "display": 132,
       "tags": [
         "1",
         "2",
@@ -1968,6 +1974,7 @@
         "3",
         "4",
         "4a",
+        "4b",
         "5",
         "6",
         "6a",
@@ -1985,6 +1992,9 @@
         "15",
         "16",
         "16a",
+        "16b",
+        "16c",
+        "16d",
         "17",
         "18",
         "18a",
@@ -2027,6 +2037,7 @@
         "46a",
         "47",
         "48",
+        "47a",
         "48a",
         "49",
         "50",
@@ -2037,16 +2048,26 @@
         "53",
         "54",
         "54a",
+        "54b",
+        "54c",
+        "54d",
         "55",
         "56",
         "57",
         "58",
+        "58a",
         "59",
         "60",
         "60a",
+        "60b",
+        "60c",
+        "60d",
+        "60e",
         "61",
         "62",
         "62a",
+        "62b",
+        "62c",
         "63",
         "64",
         "64a"
@@ -2206,7 +2227,7 @@
       "book_name": "The Legendre window and general short-window arithmetic",
       "path": "Chapters/CH21.md",
       "first_line": 51,
-      "sha256": "9a20362a05f1ce5ae5b1d4b4b4dd934950192528e23b3a2cca4247a4c48db17e",
+      "sha256": "c51bd979484b59d9830cca5fbbc4400c81aa5d90a02519cac6b6b6e738dcdecd",
       "results": [
         "CH21.LEM001",
         "CH21.THM001",
@@ -2351,7 +2372,7 @@
       "book_name": "The Legendre window and general short-window arithmetic",
       "path": "Chapters/CH22.md",
       "first_line": 49,
-      "sha256": "df5f1f99c90921574e033223a0e93784be7c9b6f6ac90bca19458fa3e93a7f92",
+      "sha256": "4274b665651fc603ecab4a3df890c86b8f6d8d227ad4c8896d7abe62593a0525",
       "results": [
         "CH22.LEM001",
         "CH22.THM001",
@@ -2496,7 +2517,7 @@
       "book_name": "Synthesis and the master theorem",
       "path": "Chapters/CH23.md",
       "first_line": 42,
-      "sha256": "79db6fd5431bb48c8c9bd74bfd8bb0279441b3a3c27c07d1ed455aae2de4cddb",
+      "sha256": "aa0addc7f15996ae28547eb70feeb5daf8fb01e1fe8c4258d0f43e3c0319708a",
       "results": [
         "CH23.LEM001",
         "CH23.THM001",
@@ -2596,7 +2617,7 @@
         "CH23.THM044",
         "CH23.THM045"
       ],
-      "inline": 5800,
+      "inline": 5804,
       "display": 427,
       "tags": [
         "1",
@@ -2896,7 +2917,7 @@
       "book_name": "Synthesis and the master theorem",
       "path": "Chapters/CH24.md",
       "first_line": 36,
-      "sha256": "047d01416814d445c57db35b3b6e45e8b9b06dcf397393cdad2480726676bc2d",
+      "sha256": "7d4ff58ddd68ec786e918330cc5e7846fad28085012bbe59317ec77921602304",
       "results": [
         "CH24.LEM001",
         "CH24.THM001",
@@ -2933,7 +2954,7 @@
         "CH24.CONJ001",
         "CH24.CONJ002"
       ],
-      "inline": 1539,
+      "inline": 1541,
       "display": 124,
       "tags": [
         "1",
@@ -3047,7 +3068,7 @@
       "book_name": "Arithmetic volumes, counterexamples and truth",
       "path": "Chapters/CH25.md",
       "first_line": 14,
-      "sha256": "8d91a970391218f93d91ba9897a0dddd02b6671155355ba10e65fec83ccc0e0a",
+      "sha256": "1a9ced70e8cef53f91e0e6d573f9fb11039d71b2b0246723f84f95a45c5a77f3",
       "results": [
         "CH25.LEM001",
         "CH25.PROP001",
@@ -3132,7 +3153,7 @@
         "CH25.THM025",
         "CH25.COR008"
       ],
-      "inline": 3248,
+      "inline": 3256,
       "display": 308,
       "tags": [
         "1",
@@ -3394,7 +3415,7 @@
       "book_name": "Arithmetic volumes, counterexamples and truth",
       "path": "Chapters/CH26.md",
       "first_line": 16,
-      "sha256": "6cc2ed6fd4cc81112f84cf1beb9ef316334a02d7a99c93976628faeda9b60e7a",
+      "sha256": "dbf173a0700db79f626e1ed013672bca062416c3e51565c3073e01510a400f10",
       "results": [
         "CH26.LEM001",
         "CH26.LEM002",
@@ -3467,8 +3488,8 @@
         "CH26.THM021",
         "CH26.COR014"
       ],
-      "inline": 2304,
-      "display": 310,
+      "inline": 2316,
+      "display": 311,
       "tags": [
         "1",
         "2",
@@ -3767,7 +3788,7 @@
       "book_name": "Arithmetic volumes, counterexamples and truth",
       "path": "Chapters/CH27.md",
       "first_line": 16,
-      "sha256": "14c2cae343570f75dd1dcf8b00ccd95f25ccf81e71b79a73a98324bf9b2cea11",
+      "sha256": "b662844622977ce081c8e76c896ec2d61fa1be57bcfea2652458578c8bdb229e",
       "results": [
         "CH27.LEM001",
         "CH27.THM001",
@@ -3820,7 +3841,7 @@
         "CH27.THM017",
         "CH27.COR013"
       ],
-      "inline": 1492,
+      "inline": 1494,
       "display": 192,
       "tags": [
         "1",

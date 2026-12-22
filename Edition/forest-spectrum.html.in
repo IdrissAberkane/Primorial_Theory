@@ -1,0 +1,157 @@
+<style>
+#forest-spectrum[hidden]{display:none}
+#forest-spectrum{padding:clamp(.8rem,3vw,1.55rem);background:#eff4ed;border-top:4px solid #08665d;color:#163442;font:1rem/1.45 var(--sans,system-ui,sans-serif);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#forest-spectrum *{box-sizing:border-box;min-width:0}
+#forest-spectrum :is(p,figcaption){text-align:left;margin:.6rem 0}
+#forest-spectrum .ms-choices{display:flex;align-items:end;gap:.45rem;flex-wrap:wrap;margin-top:.85rem}
+#forest-spectrum label{font-size:.875rem;font-weight:600;cursor:pointer}
+#forest-spectrum .ms-select{flex:1 1 5rem}
+#forest-spectrum .ms-select:nth-child(2){flex:1.55 1 8rem}
+#forest-spectrum select{display:block;width:100%;margin-top:.25rem;padding:.45rem .3rem;min-height:2.7rem;border:1px solid #708c87;background:white;color:#163442;font:600 1rem var(--sans,system-ui,sans-serif);cursor:pointer}
+#forest-spectrum input{width:1.15rem;height:1.15rem;flex:none;margin:0;accent-color:#08665d;cursor:pointer}
+#forest-spectrum :is(select,input,button):focus-visible{outline:3px solid #a34a15;outline-offset:3px}
+#forest-spectrum .ms-picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem;flex:2.5 1 15rem}
+#forest-spectrum .ms-picks label{display:flex;gap:.3rem;align-items:center;justify-content:center;min-height:2.7rem;background:white;border:1px solid #708c87;font-size:1rem}
+#forest-spectrum .ms-picks label:has(:checked){background:#d6eae3;border-color:#08665d}
+#forest-spectrum .ms-picks small{display:block;text-align:center;margin-top:.25rem;font-size:.81rem}
+#forest-spectrum .ms-picks b{color:#08665d}
+#forest-spectrum .ms-res{display:flex;flex-wrap:wrap;gap:.45rem 1.15rem;align-items:baseline;margin:1.1rem 0 .45rem;border-block:1px solid #b1c9be;padding:.65rem 0;font-size:.83rem}
+#forest-spectrum .ms-res b{display:block;font:600 clamp(1.2rem,2vw,1.55rem)/1.3 var(--serif,Georgia,serif);color:#08665d}
+#forest-spectrum .ms-res span{flex:auto}
+#forest-spectrum #ms-bin{font:600 1rem/1.55 var(--sans,system-ui,sans-serif);color:#86402b}
+#forest-spectrum #ms-path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));font-size:.78rem;text-align:center;gap:.18rem;margin:.75rem 0 1.1rem}
+#ms-path span{position:relative}
+#ms-path span+span::before{content:'→';position:absolute;left:0;bottom:.06rem;transform:translateX(-55%);color:#637b79}
+#ms-path b{display:block;font-size:1rem;color:#163442}
+#forest-spectrum .ms-row{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1rem;justify-content:space-between}
+#forest-spectrum .ms-row label{display:flex;align-items:center;gap:.45rem;min-height:2rem;color:#08665d}
+#ms-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.44rem;margin:.5rem 0 .65rem}
+#ms-grid button{background:white;border:1px solid #abbeba;cursor:pointer;padding:.5rem .3rem;color:#163442;font:600 .94rem/1.35 var(--sans,system-ui,sans-serif);font-variant-numeric:tabular-nums;text-align:center}
+#ms-grid button:hover{border-color:#163442}
+#ms-grid button[data-same="true"]{box-shadow:inset 0 -4px #c77023}
+#ms-grid[data-show="true"] button[data-orbit="true"]{background:#d6eae3;border-color:#08665d}
+#ms-grid button[aria-pressed="true"]{background:#08665d!important;color:white}
+#ms-grid button b{display:block;font:600 1rem/1.2 ui-monospace,monospace;letter-spacing:.14em}
+#ms-grid button small{display:block;font-size:.83rem;font-weight:500;margin:.15rem 0}
+#ms-grid button[data-orbit="true"] b::after{content:' ↔';letter-spacing:normal}
+#ms-grid[data-show="false"] button b::after{display:none}
+#forest-spectrum figcaption{font-size:.885rem;margin-bottom:0}
+#forest-spectrum .ms-key{font-size:.83rem;margin:.45rem 0}
+@media(max-width:580px){
+  #ms-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #forest-spectrum .ms-picks{flex-basis:100%}
+  #forest-spectrum .ms-res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+  #ms-path b{font-size:.84rem}
+  #forest-spectrum #ms-path{font-size:.72rem}
+  #ms-path span+span::before{font-size:.7rem;bottom:.1rem}
+}
+@media print{#forest-spectrum{display:none}}
+</style>
+<figure id="forest-spectrum" data-find="Permute the divisor masks" aria-labelledby="ms-title" hidden>
+  <div class="ax-kicker" id="ms-title">Permute the divisor masks</div>
+  <p>Start with a divisor of 45. Each checked prime multiplies it once. Change the modulus to see which positions still have the same mark.</p>
+  <div class="ms-choices">
+    <label class="ms-select">Core <i>d</i>
+      <select id="ms-core">
+        <option>1</option><option>3</option><option selected>5</option><option>9</option><option>15</option><option>45</option>
+      </select>
+    </label>
+    <label class="ms-select">Modulus <i>A</i>
+      <select id="ms-mod">
+        <option value="8">8</option><option value="16">16</option><option value="27559">7 × 31 × 127</option>
+      </select>
+    </label>
+    <div class="ms-picks" role="group" aria-label="Prime factors in mask order">
+      <div><label><input id="ms-b7" type="checkbox">7</label><small>Mark <b id="ms-r7"></b></small></div>
+      <div><label><input id="ms-b31" type="checkbox" checked>31</label><small>Mark <b id="ms-r31"></b></small></div>
+      <div><label><input id="ms-b127" type="checkbox">127</label><small>Mark <b id="ms-r127"></b></small></div>
+    </div>
+  </div>
+  <div class="ms-res" aria-live="polite" aria-atomic="true">
+    <span>Mask <b id="ms-mask"></b></span>
+    <span>Divisor <i>D</i> <b id="ms-value"></b></span>
+    <span>Bin <b id="ms-bin"></b></span>
+    <span>Final residue <b id="ms-residue"></b></span>
+    <span>Matches among 48 <b id="ms-matches"></b></span>
+  </div>
+  <div id="ms-path" role="group" aria-label="Residues at successive steps">
+    <span>Core<b data-step="0"></b></span><span>After 7<b data-step="1"></b></span>
+    <span>After 31<b data-step="2"></b></span><span>After 127<b data-step="3"></b></span>
+  </div>
+  <div class="ms-row">
+    <strong>Eight masks for this core</strong>
+    <label><input id="ms-orbits" type="checkbox" checked>Show orbit of size <span id="ms-size"></span></label>
+  </div>
+  <div id="ms-grid" role="group" aria-label="Choose a mask"></div>
+  <p class="ms-key">The orange line marks the same final residue. The orbit ↔ allows swaps only between equal prime marks.</p>
+  <figcaption id="ms-caption"></figcaption>
+</figure>
+<script>
+(() => {
+  'use strict';
+  const get = name => document.getElementById('ms-' + name);
+  const core = get('core'), modulus = get('mod'), grid = get('grid'), orbits = get('orbits');
+  const primes = [7, 31, 127];
+  const inputs = primes.map(r => get('b' + r));
+  const masks = Array.from({length: 8}, (_, i) => i.toString(2).padStart(3, '0'));
+  const cores = Array.from(core.options, option => Number(option.value));
+  const steps = get('path').querySelectorAll('[data-step]');
+  const scale = mask => primes.reduce((v, r, i) => mask[i] === '1' ? v * r : v, 1);
+  const tiles = masks.map(mask => {
+    const tile = document.createElement('button');
+    tile.type = 'button';
+    tile.dataset.mask = mask;
+    const word = document.createElement('b');
+    word.textContent = mask;
+    tile.append(word, document.createElement('small'));
+    tile.addEventListener('click', () => {
+      inputs.forEach((box, i) => { box.checked = mask[i] === '1'; });
+      draw();
+    });
+    grid.appendChild(tile);
+    return tile;
+  });
+  function draw() {
+    const d = Number(core.value), a = Number(modulus.value);
+    const marks = primes.map(r => r % a);
+    const choice = inputs.map(box => Number(box.checked)).join('');
+    const value = d * scale(choice), residue = value % a;
+    // A permutation within a mark class preserves exactly its number of ones.
+    const signature = mask => marks.filter((_, i) => mask[i] === '1').sort((x, y) => x - y).join(',');
+    const key = signature(choice);
+    const count = cores.reduce((n, c) => n + masks.filter(mask => c * scale(mask) % a === residue).length, 0);
+    const facts = {mask:choice, value, residue, matches:count, bin:45 % value === 0 ? 'Divides 45' : 'Outside 45'};
+    for (const [name, text] of Object.entries(facts)) get(name).textContent = text;
+    let prefix = d;
+    steps[0].textContent = d % a;
+    inputs.forEach((box, i) => {
+      get('r' + primes[i]).textContent = marks[i];
+      if (box.checked) prefix *= primes[i];
+      steps[i + 1].textContent = prefix % a;
+    });
+    grid.dataset.show = String(orbits.checked);
+    let size = 0;
+    tiles.forEach(tile => {
+      const mask = tile.dataset.mask;
+      const visible = d * scale(mask) % a;
+      const member = signature(mask) === key;
+      if (member) size++;
+      tile.dataset.orbit = String(member);
+      tile.dataset.same = String(visible === residue);
+      tile.setAttribute('aria-pressed', String(mask === choice));
+      tile.setAttribute('aria-label', 'Mask ' + mask.split('').join(' ') + ', residue ' + visible +
+        (member && orbits.checked ? ', in this orbit' : '') + (visible === residue ? ', matching residue' : ''));
+      tile.lastElementChild.textContent = 'Residue ' + visible;
+    });
+    get('size').textContent = size;
+    get('caption').textContent = a === 8
+      ? 'All three primes leave 7 modulo 8. Masks with the same number of ones form an orbit. Even different orbits can agree because two factors of 7 cancel modulo 8.'
+      : a === 16
+        ? 'Only 31 and 127 share a mark. Their positions can trade places. The first position is fixed.'
+        : 'All three marks differ. A zero modulo one of the three primes tells you that its bit is on. The three bits are recoverable even when two cores give the same residue.';
+  }
+  for (const control of [core, modulus, ...inputs, orbits]) control.addEventListener('input', draw);
+  draw();
+  document.getElementById('forest-spectrum').hidden = false;
+})();
+</script>

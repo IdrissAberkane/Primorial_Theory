@@ -1,0 +1,10 @@
+<section id="ex-wheel" hidden aria-label="Inspect the Legendre window at seventeen">
+<div class="ax-kicker">17,017 completions · centres 19 to 288</div>
+<h4>Move the four remaining prime tests</h4>
+<p>Keep the phases through five fixed. Choose one midpoint per prime. Each prime strikes the two neighbouring residues.</p>
+<div id="ex-controls"></div>
+<div class="ex-buttons"><button id="ex-origin" type="button">Physical origin</button><button id="ex-least" type="button">Find a minimum</button></div>
+<div id="ex-score" aria-live="polite"></div>
+<div id="ex-grid" aria-label="First strike or survival at each centre"></div>
+<p id="ex-explain"></p>
+</section>

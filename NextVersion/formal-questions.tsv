@@ -1,0 +1,43 @@
+key	question	arguments	charts
+Q01	Can small residue errors control the whole population at polynomial cost?	CH24.CONJ001 CH24.LEM001 CH24.THM001	stability plane-power plane-quadratic
+Q02	How much weight arrives late in the inverse tree?	CH24.CONJ002 CH24.COR008	late
+Q03	Can a logical problem determine its arithmetic trials?	CH27.CONJ001 CH27.LEM007 CH27.THM012 CH27.COR010	trials presentation-repeat
+Q04	Does every positive odd integer reach 1?	CH03.THM002 CH24.COR007	reach
+Q05	Does the one-colour test succeed infinitely often?	CH24.THM007 CH24.COR007	colour
+Q06	Can both active colour shares be kept small on the outstanding set?	CH08.THM010	twocolour
+Q07	Can one show that the weighted reading at the root tends to zero?	CH24.THM008	root
+Q08	How fast does the reached population grow?	CH11.THM008 CH11.COR008	growth
+Q09	How regular are the two stationary laws on the ternary integers?	CH15.PROP002 CH15.COR002	regular
+Q10	How small can a prime band be while retaining angular control?	CH05.THM002	angular square-terminal short-span short-uniform short-polynomial
+Q11	When do rigid packets admit simultaneous balance without logarithmic loss?	CH17.THM008 CH17.PROP008	packets
+Q12	Do short terminal samples of the assembled Mersenne angle fill the circle?	CH23.THM042 CH23.THM039	words
+Q13	How much dependence accumulates across successive observations?	CH23.THM045	dependence
+Q14	Which prime pairs recur infinitely often?	CH25.COR001 CH25.PROP004 CH25.THM004 CH25.COR008	twins sophie polignac
+Q15	Does the prime tuple asymptotic hold for every fixed admissible pattern?	CH25.COR004 CH25.THM011	tuples
+Q16	Is every even integer at least four a sum of two primes?	CH25.LEM004 CH25.COR002 CH25.THM003	goldbach
+Q17	Is there a prime between every pair of consecutive positive squares?	CH25.LEM007 CH25.THM007 CH25.COR003	legendre linear-legendre linear-square
+Q18	Does the first column contain infinitely many primes?	CH25.PROP008 CH25.THM006	landau bunyakovsky linear-landau
+Q19	Are there infinitely many Proth primes?	CH25.THM008 CH25.LEM013 CH25.PROP011	proth linear-proth
+Q20	Are there infinitely many interior Pierpont primes?	CH25.THM009 CH25.THM010	pierpont
+Q21	Do the Erdős–Straus and Sierpiński unit fraction identities hold for every input?	CH25.LEM018 CH25.THM013 CH25.COR005	erdos five
+Q22	Which integers are sums of three signed cubes?	CH25.COR006 CH25.THM017 CH25.THM018	cubes
+Q23	Are there infinitely many Mersenne primes and infinitely many Fibonacci primes?	CH25.COR007 CH25.THM024	mersenne fibonacci
+Q24	Is the Robin margin always strictly positive beyond 5040?	CH26.THM001 CH26.THM016 CH26.THM020 CH26.COR014	robin robin-band record-entrance record-tail-sign
+Q25	Does one height threshold give exact ternary launch balance for all roots?	CH08.COR005	launch
+Q26	Must a long interval behave like a typical translation?	CH20.LEM006 CH22.COR003	long horizon-price horizon-tail
+Q27	Does an exceptional set of Haar measure zero exclude ordinary integers?	CH25.THM005	null
+Q28	Do strong divisibility and Mersenne growth force a prime pattern?	CH25.THM025	sds
+Q29	Can finite truth tables determine the order of the logical limits?	CH27.THM009 CH27.THM010	order
+Q30	Does score one on every finite cell guarantee a finite certificate?	CH27.THM017	waiting
+CRT.CONJECTURE001	Strict gap-richness growth	PARK.THM001	gap-growth
+CRT.CONJECTURE002	Quantitative pegging-dilution CCT	TENSOR.THM004	pegging tensor-12
+CRT.CONJECTURE003	\(K^\infty\)-smoothness candidate	TENSOR.PROP002	smooth
+CRT.CONJECTURE004	Grand Central Chinese theorem for actual primes	PARK.PROP001	mirror
+CRT.CONJECTURE005	Strict gap-richness growth	PARK.THM001	gap-growth
+CRT.CONJECTURE006	Certification decay density	LAYER.THM001	decay later-layers growing-layers marked-layer prime-fraction cumulative-price factor-shape factor-surplus
+CRT.CONJECTURE007	Quantitative corrected CCT	TENSOR.THM004	pegging tensor-12
+CRT.CONJECTURE008	Low-complexity demon bound with non-alignment	CODE.THM001	demon code-test code-alignment code-bill code-random code-physical
+CRT.CONJECTURE009	\(K^\infty\)-smoothness of the primorial tensor	TENSOR.PROP002	smooth
+CRT.CONJECTURE010	Actual-prime Grand Central Chinese theorem	PARK.PROP001	mirror
+CRT.CONJECTURE011	Coordinate-box representativity	LAW.PROP002	box law-box law-unit-band law-edge-box law-turn-band
+CRT.CONJECTURE012	Variance epicenter non-locking	PARK.THM007	locking

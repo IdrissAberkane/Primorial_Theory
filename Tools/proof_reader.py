@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 import argparse
 
+from edition_register import edition_stamp
 from corpus import ROOT, require
 from edition_math import TAG, MATH
 from foreword_reader import fragment
@@ -277,9 +278,10 @@ def build(foreword_first=False):
     require(sorted(p for obj in engines.values() for p in obj.pics)==sorted(paths),'plate coverage')
     css='\n'.join((TOOLS/f).read_text() for f in ('foreword.css','math_reader.css','proof_reader.css'))
     js=(TOOLS/'primorial_tensor.js').read_text()
+    version,stamp,iso=edition_stamp()
     line=('<a href="#fw-perspectives">Maxwell’s demon</a> · <a href="#contents">Contents</a>'
           if foreword_first else 'Selected proofs')
-    mast=f'<div class="fw-mast pt-title"><strong>Primorial Theory</strong><span>v.0.1 · {line}</span></div>'
+    mast=f'<div class="fw-mast pt-title"><strong>Primorial Theory</strong><span>{version} · {line}</span></div>'
     front=[fw,cover()] if foreword_first else [cover(),fw]
     turn=('<div class="pt-turn"><a href="#foreword">Foreword ↑</a>' if foreword_first else
           '<div class="pt-turn"><a href="#contents">Contents ↑</a>')
@@ -289,11 +291,13 @@ def build(foreword_first=False):
           len(r.scope),'checks,',content.count('<math '),'math nodes')
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
+<meta name="version" content="{version}">
+<meta name="date" content="{iso}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
-<title>Primorial Theory · Foreword and selected proofs</title><style>{css}</style></head>
+<title>Primorial Theory · {version} · Foreword and selected proofs</title><style>{css}</style></head>
 <body><main id="start">{content}
-<footer class="fw-mast"><span>Primorial Theory · v.0.1</span><a href="#contents">Contents ↑</a></footer>
+<footer class="fw-mast"><span>Primorial Theory · {version} · {stamp}</span><a href="#contents">Contents ↑</a></footer>
 </main><script>{js}</script></body></html>
 '''
 

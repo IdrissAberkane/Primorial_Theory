@@ -1,0 +1,21 @@
+<section id="seat-lab" hidden aria-labelledby="seat-title">
+<div class="ax-kicker">Root 1 · eight horizontal actions</div>
+<h4 id="seat-title">Write a ternary address</h4>
+<p>Move a setting to see the first place that changes. Each row gives four trits, with the units of the row at the right. Read the rows from bottom to top for the entire numeral.</p>
+<div class="seat-tools">
+<label>Last letter <select id="seat-letter"><option>A</option><option>C</option></select></label>
+<button type="button" id="seat-reset">First settings</button>
+<span id="seat-pattern"></span>
+</div>
+<div class="seat-row seat-key"><span>Places</span><span>Setting</span><span>Trits</span></div>
+<div id="seat-board"></div>
+<div class="seat-read" aria-live="polite">
+<span>Phase mod 43,046,721<strong id="seat-phase"></strong></span>
+<span id="seat-note"></span>
+</div>
+<form id="seat-goal" class="seat-tools">
+<label>Target phase <input type="number" step="1" min="0" max="43046720" value="0" required id="seat-target"></label>
+<button type="submit">Find settings</button>
+</form>
+<p class="seat-foot">Every target has one solution per last letter. The display checks the eight actions in order by modular arithmetic. The V count stays fixed.</p>
+</section>

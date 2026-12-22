@@ -13,6 +13,8 @@ The author authorized the full build in [session 067](../Sessions/067.md). Gener
 
 For all future editions, assemble a self-contained mathematical work with a consistent voice, notation and order of exposition. Apply the [integration plan](../NextVersion/README.md). Preserve earlier versions in Git and keep the source comparison and correction records in the repository. Publish the reconciled statements and proofs directly, with scholarly citations and explicit mathematical qualifications.
 
+Use [the versioning guide](../NextVersion/Versioning.md) throughout. The opening must make the passage from perfect Haar to micro-Haar explicit. State what the demon would have to achieve on the physical volume, then show how the layer census and shuttle lemmas narrow its possibilities. Check the [chapter routes](../Edition/Routes.md) for a concrete connection to this argument and an accurately scoped chart in every numbered chapter.
+
 Before release, read the assembled text, including front matter, tables, figure captions, footnotes, indexes and appendices. Remove explanations of version changes, comparisons with earlier LaTeX or PDF drafts, editorial annotations and links to working copies. Check that the argument is understandable without access to any draft.
 
 ## Discrepancy blowout charts in every version after v0.1
@@ -21,7 +23,7 @@ Include a discrepancy blowout chart for every problem and conjecture mentioned i
 
 ## Title, foreword and living edition
 
-Show the book title, existing subtitle and edition v.0.1 once. Follow with [Before Euclid added one](FOREWORD.md), then the [abstract, wheel problem and reading guide](FRONT_MATTER.md), the contents and the nine books. The closing words of the foreword lead into the first worked problem. Preserve the essay’s first person. Keep noematics and integral tightness in the author’s voice, outside the numbered proofs.
+Show the title and existing subtitle once. Use a release number only for the corresponding release. In the [working edition](../Edition/README.md), open with [Maxwell’s demon and the twin wheel](../Edition/Chapters/Census.md), [The Giants](../Edition/Chapters/Giants.md) and the [first chart](../Edition/Chapters/Blowout.md). Follow with [Before Euclid added one](FOREWORD.md), then the [abstract, wheel problem and reading guide](FRONT_MATTER.md), the contents and the nine books. Keep the complete chart atlas at the back with direct links from the title and the arguments. The closing words of the foreword lead into the first worked problem. Preserve the essay’s first person. Keep noematics and integral tightness in the author’s voice, outside the numbered proofs.
 
 Use [fragment()](../Tools/foreword_reader.py) once in the edition. Reserve the identifiers foreword, fig-F.1, fig-F.2 and fw- for this material. Inline the article styles from [the stylesheet](../Tools/foreword.css) and the [optional inspector](../Tools/primorial_tensor.js) once. Omit the preview wrapper and mastheads. Keep the two front figures in the assembly inventory, with the three SVG panels, their accessible tables and mathematical captions. The static page must already contain the midpoint data. Use the [arithmetic checks](../Tools/test_foreword.py) and [control tests](../Tools/test_foreword.cjs) on its isolated build. Carry their invariants into the complete reader tests.
 

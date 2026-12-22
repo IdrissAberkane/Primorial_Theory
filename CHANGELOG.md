@@ -1,5 +1,20 @@
 # Primorial Theory · Edition history
 
+## [v0.2 · 22 December 2026](https://github.com/IdrissAberkane/Primorial_Theory/releases/tag/v0.2)
+
+**FINOGA · From Perfect Haar to Micro-Haar**
+
+The opening asks how a complete Chinese remainder wheel constrains the eligible addresses in a small volume. [FINOGA](Edition/Chapters/Finoga.md) follows the effect of one prime strike. [The Giants](Edition/Chapters/Giants.md) introduces the three symmetries and their philosophical connections. [Book IX](Edition/Chapters/Forest.md#L1464) applies the Mersenne Forest to bounded existence of k-multiperfect numbers. [Session 105](Sessions/105.md) records the Riemann hypothesis update and [Session 106](Sessions/106.md) describes the release.
+
+Open the full HTML alone or extract the ZIP and open `FINOGA.html`. Keep the three readers together so links between them work. The [proof guide](NextVersion/Rankings.md) ranks 344 lemmas and 671 theorems by usefulness and power.
+
+| Download | Bytes | SHA-256 |
+| --- | ---: | --- |
+| [Primorial_Theory.html](https://github.com/IdrissAberkane/Primorial_Theory/releases/download/v0.2/Primorial_Theory.html) | 69,181,474 | `0b28b3955d1de82376f551a5f56a891ba3714b7528785a85b3f5e4cbe243505e` |
+| [FINOGA.html](https://github.com/IdrissAberkane/Primorial_Theory/releases/download/v0.2/FINOGA.html) | 2,603,885 | `7c4758ae86fec2a21899d4e15e252a480ff6770c0f129a8c2c4d189bdcaccaa4` |
+| [Ranking.html](https://github.com/IdrissAberkane/Primorial_Theory/releases/download/v0.2/Ranking.html) | 831,172 | `dde8bce927b16beade881816ac293bb054d0e31d5a7fce8ee76b21900b69a033` |
+| [Primorial_Theory-v0.2.zip](https://github.com/IdrissAberkane/Primorial_Theory/releases/download/v0.2/Primorial_Theory-v0.2.zip) | 13,484,427 | `7417d0207ed413005e45cfd8ade4ca0afdf87216880ada00ba126664a7ef6105` |
+
 ## [v.0.1 · 16 December 2026](https://github.com/IdrissAberkane/Primorial_Theory/releases/tag/v0.1)
 
 **[Primorial_Theory.html](https://github.com/IdrissAberkane/Primorial_Theory/releases/download/v0.1/Primorial_Theory.html)** · 40,679,824 bytes · Git tag `v0.1`

@@ -1,0 +1,31 @@
+<section id="gap-lab" hidden aria-labelledby="gap-heading">
+<h4 id="gap-heading">Move the last available site</h4>
+<p>Choose a gap length. The bars show one optimal population in site order. A shorter prescribed gap may admit the same population with extra empty sites.</p>
+<div class="lab-controls">
+<label for="gap-size">Required gap <output id="gap-length" for="gap-size">43</output>
+<input id="gap-size" type="range" min="0" max="209" step="1" value="43"></label>
+</div>
+<div class="lab-presets">
+<button type="button" data-gap="42">Last zero cost</button>
+<button type="button" data-gap="43">First positive cost</button>
+<button type="button" data-gap="105">Half a turn</button>
+<button type="button" data-gap="209">One site left</button>
+</div>
+<div class="gap-score" aria-live="polite">Least visible energy <strong id="gap-cost"></strong></div>
+<svg viewBox="0 0 840 150" role="img" aria-labelledby="gap-alt">
+<title id="gap-alt">Weights of an optimal population</title>
+<rect id="gap-mask" y="0" height="144" fill="#edc788"/>
+<path id="gap-bars" fill="#185887"/>
+<path d="M0 144H840" stroke="#173b4c" stroke-width="2"/>
+</svg>
+<div class="gap-endpoints"><span>Site 0</span><span id="gap-sites"></span><span>209</span></div>
+<p class="lab-key">The highest bar sets the scale. Gold marks the required gap. The four clocks below each omit one prime. Their individual energies can overlap.</p>
+<div id="gap-faces"></div>
+<details>
+<summary>Check the certificate</summary>
+<p id="gap-verify"></p>
+<p>The following list gives the integer weights in order up to the required gap. Append one zero for each missing site, then divide by the total.</p>
+<div id="gap-weights"></div>
+</details>
+<script type="application/json" id="gap-data">GAP_WEIGHTS</script>
+</section>

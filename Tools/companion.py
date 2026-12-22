@@ -158,15 +158,16 @@ def build():
                 result.append(prose(part) if part.startswith('$$') else f'<p{cls}>{prose(part)}</p>')
         return ''.join(result)
 
-    title,subtitle,byline,stamp,iso,body=title_fields(docs[0])
+    title,subtitle,byline,version,stamp,iso,body=title_fields(docs[0])
     author=escape(byline)
     css=(ROOT/'Tools/companion.css').read_text()
     out=['''<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="author" content="'''+author+'''">
+<meta name="version" content="'''+version+'''">
 <meta name="date" content="'''+iso+'''">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Primorial Theory · Reader’s companion</title><style>'''+css+'''</style></head>
-<body id="start"><header><div class="k"><span>Reader’s companion</span><span>Books I–IX &nbsp; / &nbsp; <time datetime="'''+iso+'''">'''+escape(stamp)+'''</time></span></div>
+<title>Primorial Theory · Reader’s companion · '''+version+''' · '''+escape(stamp)+'''</title><style>'''+css+'''</style></head>
+<body id="start"><header><div class="k"><span>Reader’s companion</span><span>Books I–IX &nbsp; / &nbsp; '''+version+''' · <time datetime="'''+iso+'''">'''+escape(stamp)+'''</time></span></div>
 <div class="hero"><div><div class="step">A guide to the manuscript</div><h1>'''+escape(title)+'</h1><p>'+escape(subtitle)+'</p><p><strong>'+author+'</strong></p></div>'+
          '<a href="#wheel" aria-label="Read the example of the fifteen passing positions">'+ring()+'</a></div></header>']
     menu=[('opening','Overview'),('books','Books'),('notation','Notation'),('glossary','Glossary'),

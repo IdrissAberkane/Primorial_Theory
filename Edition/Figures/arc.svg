@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 984 522" aria-labelledby="name detail" role="img">
+<title id="name">The first compulsory signal on a smaller wheel</title>
+<desc id="detail">The least visible energy is zero through 42 missing sites, then rises from one over 18269 at 43 sites to 161 at 209. The positive scale is logarithmic.</desc>
+<rect width="984" height="522" rx="14" fill="#f7f6f0"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#163445" font-size="18">
+<text x="34" y="40" font-weight="bold" font-size="25">Least energy visible on proper divisors of 210</text>
+<text x="34" y="72">Each positive step on the vertical scale is a factor of ten.</text>
+<rect x="102" y="103" width="168" height="340" fill="#dbece4"/>
+<text text-anchor="middle" x="186" y="234" font-size="17">All faces</text>
+<text text-anchor="middle" x="186" y="257" font-size="17">can agree</text>
+<text text-anchor="middle" x="186" y="280" font-size="17">with Haar</text>
+<path d="M102 429h836" stroke="#69818c" opacity=".36"/>
+<text x="88" y="435" text-anchor="end">0</text>
+<path d="M102 374.0h836" stroke="#69818c" opacity=".36"/>
+<text x="88" y="380.0" text-anchor="end">0.0001</text>
+<path d="M102 338.0h836" stroke="#69818c" opacity=".36"/>
+<text x="88" y="344.0" text-anchor="end">0.001</text>
+<path d="M102 302.0h836" stroke="#69818c" opacity=".36"/>
+<text x="88" y="308.0" text-anchor="end">0.01</text>
+<path d="M102 266.0h836" stroke="#69818c" opacity=".36"/>
+<text x="88" y="272.0" text-anchor="end">0.1</text>
+<path d="M102 230.0h836" stroke="#69818c" opacity=".36"/>
+<text x="88" y="236.0" text-anchor="end">1</text>
+<path d="M102 194.0h836" stroke="#69818c" opacity=".36"/>
+<text x="88" y="200.0" text-anchor="end">10</text>
+<path d="M102 158.0h836" stroke="#69818c" opacity=".36"/>
+<text x="88" y="164.0" text-anchor="end">100</text>
+<path d="M102 444v7" stroke="#163445"/>
+<text x="102" y="474" text-anchor="middle">0</text>
+<path d="M270 444v7" stroke="#163445"/>
+<text x="270" y="474" text-anchor="middle">42</text>
+<path d="M382 444v7" stroke="#163445"/>
+<text x="382" y="474" text-anchor="middle">70</text>
+<path d="M522 444v7" stroke="#163445"/>
+<text x="522" y="474" text-anchor="middle">105</text>
+<path d="M662 444v7" stroke="#163445"/>
+<text x="662" y="474" text-anchor="middle">140</text>
+<path d="M802 444v7" stroke="#163445"/>
+<text x="802" y="474" text-anchor="middle">175</text>
+<path d="M938 444v7" stroke="#163445"/>
+<text x="938" y="474" text-anchor="middle">209</text>
+<path d="M102 429H270" stroke="#14745c" stroke-width="5"/>
+<polyline points="274,383.42 278,361.56 282,354.48 286,353.69 290,353.13 294,352.07 298,349.03 302,342.04 306,337.13 310,336.52 314,335.97 318,335.62 322,334.92 326,333.41 330,329.96 334,327.44 338,323.89 342,320.92 346,316.72 350,314.31 354,312.41 358,311.56 362,310.55 366,309.77 370,309.10 374,308.47 378,307.85 382,307.04 386,304.50 390,302.22 394,300.29 398,298.53 402,296.86 406,295.67 410,294.45 414,293.12 418,291.95 422,290.93 426,290.09 430,289.23 434,288.42 438,287.70 442,286.67 446,285.57 450,284.57 454,283.59 458,282.69 462,281.84 466,280.78 470,279.52 474,278.33 478,277.10 482,275.89 486,274.58 490,273.43 494,272.39 498,271.58 502,270.75 506,270.06 510,269.42 514,268.84 518,268.30 522,267.76 526,266.37 530,265.06 534,263.85 538,262.73 542,261.69 546,260.75 550,259.83 554,259.01 558,258.23 562,257.50 566,256.76 570,256.03 574,255.31 578,254.60 582,253.86 586,253.06 590,252.29 594,251.53 598,250.77 602,250.02 606,249.24 610,248.35 614,247.49 618,246.64 622,245.78 626,244.98 630,244.21 634,243.48 638,242.69 642,241.91 646,241.23 650,240.56 654,239.91 658,239.29 662,238.69 666,237.90 670,237.10 674,236.31 678,235.53 682,234.79 686,233.99 690,233.20 694,232.53 698,231.84 702,231.16 706,230.41 710,229.67 714,228.92 718,228.14 722,227.45 726,226.74 730,226.04 734,225.35 738,224.63 742,223.88 746,223.19 750,222.46 754,221.74 758,221.03 762,220.30 766,219.64 770,218.95 774,218.25 778,217.42 782,216.59 786,215.77 790,214.92 794,214.02 798,213.12 802,212.23 806,211.56 810,210.87 814,210.16 818,209.42 822,208.68 826,207.84 830,206.98 834,206.16 838,205.28 842,204.36 846,203.35 850,202.31 854,201.24 858,200.08 862,199.03 866,197.97 870,196.86 874,195.71 878,194.50 882,193.19 886,191.91 890,190.65 894,189.31 898,187.91 902,186.40 906,184.85 910,183.09 914,181.12 918,178.70 922,175.95 926,172.47 930,167.99 934,161.59 938,150.55" stroke="#154f84" stroke-width="3" fill="none"/>
+<circle cx="274" cy="383.42" r="5.5" fill="#a63726"/>
+<text x="289" y="386.42" font-weight="bold" fill="#912f20">1 / 18 269</text>
+<circle cx="522" cy="267.76" r="5.5" fill="#a63726"/>
+<text x="532" y="297.76" font-weight="bold" fill="#912f20">201 / 2 249</text>
+<circle cx="938" cy="150.55" r="5.5" fill="#a63726"/>
+<text x="890" y="146.55" font-weight="bold" fill="#912f20">161</text>
+<text x="520" y="504" text-anchor="middle">Length of the missing run</text>
+</g>
+</svg>

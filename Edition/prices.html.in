@@ -1,0 +1,33 @@
+<section id="pr-lab" hidden aria-labelledby="pr-title">
+<h4 id="pr-title">Where did the empty windows come from?</h4>
+<p>Keep the twin test through 13. Select a length, then a group of starts with the same count through 7.</p>
+<div class="pr-controls">
+<label for="pr-length">Length <output id="pr-h" for="pr-length">65</output>
+<input id="pr-length" type="range" min="1" max="90" value="65" step="1"></label>
+<div class="lab-presets">
+<button type="button" data-pr="18">18</button><button type="button" data-pr="40">40</button>
+<button type="button" data-pr="65">65</button><button type="button" data-pr="66">66</button>
+</div></div>
+<div class="pr-summary" aria-live="polite">
+<span>Mean through 13<b id="pr-mean"></b></span>
+<span>Empty starts<b id="pr-void"></b></span>
+<span>Price of a void<b id="pr-cost"></b></span>
+</div>
+<div class="pr-cols">
+<div>
+<h5>Count through 7</h5>
+<div id="pr-early"></div>
+<p class="pr-caption">Each bar counts starts on the full wheel. Select one to isolate it.</p>
+</div>
+<div>
+<h5>Count through 13</h5>
+<div id="pr-late"></div>
+<p class="pr-caption" id="pr-caption"></p>
+</div>
+</div>
+<div id="pr-detail" aria-live="polite">
+<p id="pr-example"></p>
+<div id="pr-sites"></div>
+<p class="pr-caption">Each label gives the start of a pair passing through 7 and the first later prime to strike either endpoint. A check mark means that both endpoints pass through 13.</p>
+</div>
+</section>

@@ -19,11 +19,18 @@ ID = re.compile(r'\bCH\d\d\.[A-Z]+\d{3}\b')
 
 def title_fields(front):
     """Keep the saved edition date stable when rebuilding the book later."""
-    title,subtitle,byline,stamp,opening=front.split('\n\n',4)
+    title,subtitle,byline,edition,opening=front.split('\n\n',4)
+    version,stamp=edition.split(' · ',1)
+    require(re.fullmatch(r'v\d+\.\d+(?:\.\d+)?',version),'Invalid edition version')
     author=byline.strip('*')
     require(author and opening.startswith('## Abstract\n'),'Missing author, date or abstract')
     iso=datetime.strptime(stamp,'%d %B %Y').date().isoformat()
-    return title[2:],subtitle.strip('*'),author,stamp,iso,opening
+    return title[2:],subtitle.strip('*'),author,version,stamp,iso,opening
+
+
+def edition_stamp():
+    """Version, printed date and ISO date for standalone readers."""
+    return title_fields((ED.parent/'FRONT_MATTER.md').read_text())[3:6]
 
 
 def read(name):

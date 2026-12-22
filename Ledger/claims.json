@@ -2066,7 +2066,7 @@
   },
   {
     "id": "CH05.PROP002",
-    "title": "Audit of the archived bilinear estimate",
+    "title": "A bilinear bound from short shifts",
     "hypotheses": "Scales from X to the power 23/24 through X, positive integer frequencies at most X to the power 1/24.",
     "status": "proved",
     "sources": [
@@ -2090,12 +2090,12 @@
       "Certificates/ch05_vaughan.py",
       "Certificates/ch05_cells.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.PROP002 · Session 047 · 15 December 2026 · Book II proof review",
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.PROP002 · Session 047 · 15 December 2026 · Book II proof review · Session 080 · 18 December 2026 · Direct chart audit",
     "supersedes": null
   },
   {
     "id": "CH05.THM001",
-    "title": "The Chinese Central Theorem at the proposed rate",
+    "title": "A first uniform rate for the Chinese Central Theorem",
     "hypotheses": "All sufficiently large integers, strict or inclusive cutoff, consecutive prime bands, full-row denominator.",
     "status": "proved",
     "sources": [
@@ -2173,7 +2173,7 @@
     "certificates": [
       "Certificates/ch05_cells.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.LEM006 · Session 047 · 15 December 2026 · Book II proof review",
+    "review": "PROOF_AUDIT.md · Session 005 · 12 December 2026 · CH05.LEM006 · Session 047 · 15 December 2026 · Book II proof review · Session 080 · 18 December 2026 · Direct chart audit",
     "supersedes": null
   },
   {
@@ -2424,7 +2424,7 @@
       "Certificates/ch04_midpoint.py",
       "Certificates/book2_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 006.1 · 12 December 2026 · CH04.PROP004 · Session 047 · 15 December 2026 · Book II proof review",
+    "review": "PROOF_AUDIT.md · Session 006.1 · 12 December 2026 · CH04.PROP004 · Session 047 · 15 December 2026 · Book II proof review · Session 080 · 18 December 2026 · Direct chart audit",
     "supersedes": null
   },
   {
@@ -2613,7 +2613,7 @@
   {
     "id": "CH06.THM002",
     "title": "Reproduction and gain of precision",
-    "hypotheses": "Complete fine cells, specified mass ratios and full legal cylinders. Count labelled choices or prove disjointness. For the reference calculation take every nonnegative V gap after each X, unpruned root residues and s > 0.",
+    "hypotheses": "Complete fine cells, specified mass ratios and full legal cylinders. Count labelled choices or prove disjointness. Balanced submeasures allow fractional atoms. For the reference calculation take every nonnegative V gap after each X, unpruned root residues and s > 0.",
     "status": "proved",
     "sources": [
       "GEN.P23",
@@ -2640,7 +2640,7 @@
       "Certificates/ch06_inherited.py",
       "Certificates/ch06_switches.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.THM002 · Session 047 · 15 December 2026 · Book II proof review",
+    "review": "PROOF_AUDIT.md · Session 007 · 12 December 2026 · CH06.THM002 · Session 047 · 15 December 2026 · Book II proof review · Session 072 · Scope and evidence review",
     "supersedes": null
   },
   {
@@ -3648,7 +3648,7 @@
       "Certificates/ch07_regeneration.py",
       "Certificates/ch07_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM006 · Session 048 · 15 December 2026 · Book III proof review",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.THM006 · Session 048 · 15 December 2026 · Book III proof review · Session 072 · Scope and evidence review",
     "supersedes": null
   },
   {
@@ -3677,7 +3677,7 @@
       "Certificates/ch07_regeneration.py",
       "Certificates/ch07_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.PROP003 · Session 048 · 15 December 2026 · Book III proof review",
+    "review": "PROOF_AUDIT.md · Session 008 · 12 December 2026 · CH07.PROP003 · Session 048 · 15 December 2026 · Book III proof review · Session 072 · Scope and evidence review",
     "supersedes": null
   },
   {
@@ -3791,7 +3791,7 @@
     "certificates": [
       "Certificates/ch04_matrix.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 008.1 · 12 December 2026 · CH04.PROP006 · Session 047 · 15 December 2026 · Book II proof review",
+    "review": "PROOF_AUDIT.md · Session 008.1 · 12 December 2026 · CH04.PROP006 · Session 047 · 15 December 2026 · Book II proof review · Session 072 · Scope and evidence review",
     "supersedes": null
   },
   {
@@ -3943,7 +3943,7 @@
     "certificates": [
       "Certificates/ch08_phasecensus.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR001 · Session 048 · 15 December 2026 · Book III proof review",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR001 · Session 048 · 15 December 2026 · Book III proof review · Session 072 · Scope and evidence review",
     "supersedes": null
   },
   {
@@ -4371,7 +4371,7 @@
   {
     "id": "CH08.COR004",
     "title": "Recovering the charts of 27 and 31",
-    "hypotheses": "A fixed family of rooted charts. Record all marks on which the chosen cost depends and the appropriate reduction at 1.",
+    "hypotheses": "A fixed family of rooted charts. Record all marks on which the chosen cost depends and the appropriate reduction at 1. Use nonnegative integer costs for automatic attainment on nonempty support.",
     "status": "proved",
     "sources": [
       "ARC.S05.05",
@@ -4406,7 +4406,7 @@
     "certificates": [
       "Certificates/ch08_atlas.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR004 · Session 048 · 15 December 2026 · Book III proof review",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.COR004 · Session 048 · 15 December 2026 · Book III proof review · Session 072 · Scope and evidence review",
     "supersedes": null
   },
   {
@@ -4592,7 +4592,7 @@
       "Certificates/ch08_renewal.py",
       "Certificates/book3_budgets.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM010 · Session 048 · 15 December 2026 · Book III proof review",
+    "review": "PROOF_AUDIT.md · Session 009 · 12 December 2026 · CH08.THM010 · Session 048 · 15 December 2026 · Book III proof review · Session 072 · Scope and evidence review",
     "supersedes": null
   },
   {
@@ -4978,7 +4978,7 @@
       "Certificates/ch09_cuts.py",
       "Certificates/book3_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM005 · Session 049 · 15 December 2026 · Book III proof review",
+    "review": "PROOF_AUDIT.md · Session 010 · 12 December 2026 · CH09.THM005 · Session 049 · 15 December 2026 · Book III proof review · Session 072 · Scope and evidence review",
     "supersedes": null
   },
   {
@@ -6040,7 +6040,7 @@
     "certificates": [
       "Certificates/ch10_baker.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM006 · Session 050 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.LEM006 · Session 050 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -6101,7 +6101,7 @@
     "certificates": [
       "Certificates/ch10_baker.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP006 · Session 050 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.PROP006 · Session 050 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -6308,7 +6308,7 @@
     "certificates": [
       "Certificates/ch10_occupancy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR007 · Session 050 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.COR007 · Session 050 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -6341,7 +6341,7 @@
     "certificates": [
       "Certificates/ch10_occupancy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM010 · Session 050 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 011 · 12 December 2026 · CH10.THM010 · Session 050 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -6430,7 +6430,7 @@
     "certificates": [
       "Certificates/ch08_launches.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.THM012 · Session 048 · 15 December 2026 · Book III proof review",
+    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.THM012 · Session 048 · 15 December 2026 · Book III proof review · Session 072 · Scope and evidence review",
     "supersedes": null
   },
   {
@@ -6464,7 +6464,7 @@
   {
     "id": "CH08.THM013",
     "title": "All-depth transfer between endpoints and fresh launches",
-    "hypotheses": "Any fixed signed odd root. Distinct endpoints at all horizontal depths, unweighted physical bands. Equivalence at fixed powers of three from nine upwards.",
+    "hypotheses": "Any fixed signed odd root. Distinct endpoints at all horizontal depths, unweighted physical bands. Equivalence at every fixed power of three starting at three. The lower launch share requires convergence of either law.",
     "status": "proved",
     "sources": [
       "PFM.L01",
@@ -6487,7 +6487,7 @@
     "certificates": [
       "Certificates/ch08_launches.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.THM013 · Session 048 · 15 December 2026 · Book III proof review",
+    "review": "PROOF_AUDIT.md · Session 011.1 · 12 December 2026 · CH08.THM013 · Session 048 · 15 December 2026 · Book III proof review · Session 072 · Scope and evidence review",
     "supersedes": null
   },
   {
@@ -6648,7 +6648,7 @@
     "certificates": [
       "Certificates/ch11_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM002 · Session 050 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM002 · Session 050 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -6863,7 +6863,7 @@
     "certificates": [
       "Certificates/ch11_mean.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR003 · Session 050 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR003 · Session 050 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -7026,7 +7026,7 @@
     "certificates": [
       "Certificates/ch11_physical.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM005 · Session 050 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.LEM005 · Session 050 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -7110,7 +7110,7 @@
       "Certificates/ch11_physical.py",
       "Certificates/book4_normalization.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR005 · Session 050 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR005 · Session 050 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -7232,7 +7232,7 @@
     "certificates": [
       "Certificates/ch11_muhammad.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR006 · Session 050 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR006 · Session 050 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -7319,7 +7319,7 @@
     "certificates": [
       "Certificates/ch11_flux.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP007 · Session 050 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP007 · Session 050 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -7349,7 +7349,7 @@
     "certificates": [
       "Certificates/ch11_flux.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR007 · Session 050 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR007 · Session 050 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -7449,7 +7449,7 @@
     "certificates": [
       "Certificates/ch11_pressure.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP008 · Session 050 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.PROP008 · Session 050 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -7483,7 +7483,7 @@
     "certificates": [
       "Certificates/ch11_pressure.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR008 · Session 050 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 012 · 12 December 2026 · CH11.COR008 · Session 050 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -7591,7 +7591,7 @@
     "certificates": [
       "Certificates/ch12_spin.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR001 · Session 051 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR001 · Session 051 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -7900,7 +7900,7 @@
   {
     "id": "CH12.PROP004",
     "title": "A uniform bound on the affine loss along every simple ACV path",
-    "hypotheses": "Simple positive ACV path with no restriction on earlier excursions. The bound (30) is strengthened to exp(−6) by a finite rational comparison on 324 full dyadic blocks.",
+    "hypotheses": "Simple positive ACV path with no restriction on earlier excursions. The bound (30) is strengthened to exp(−3.94) using a finite prefix estimate on 399 dyadic scales and a geometric tail.",
     "status": "proved",
     "sources": [
       "ARC.S09.04",
@@ -7925,13 +7925,13 @@
       "Certificates/ch12_gauge.py",
       "Certificates/ch12_affine_loss.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP004 · Session 051 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP004 · Session 051 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
     "id": "CH12.COR004",
     "title": "A bounded change from multiplier to physical weights",
-    "hypotheses": "Reduced root 1 for the bounded potential. Nonnegative coefficients on simple positive paths for both series. Use finite positive totals to compare event probabilities. The strengthened loss estimate gives exp(6 times the absolute exponent).",
+    "hypotheses": "Reduced root 1 for the bounded potential. Nonnegative coefficients on simple positive paths for both series. Use finite positive totals to compare event probabilities. The strengthened loss estimate gives exp(3.94 times the absolute exponent).",
     "status": "proved",
     "sources": [
       "ARC.S09.04",
@@ -7959,7 +7959,7 @@
       "Certificates/ch12_gauge.py",
       "Certificates/ch12_affine_loss.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR004 · Session 051 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR004 · Session 051 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -8288,6 +8288,7 @@
     "uses": [
       "CH12.LEM005",
       "CH12.PROP005",
+      "CH12.LEM007",
       "CH12.THM007"
     ],
     "figures": [
@@ -8301,13 +8302,13 @@
       "Certificates/ch12_time.py",
       "Certificates/ch12_records.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP007 · Session 051 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.PROP007 · Session 051 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review · Session 083 · Formula destinations",
     "supersedes": null
   },
   {
     "id": "CH12.COR007",
     "title": "The temporal Pascal law and its entropy action",
-    "hypotheses": "One bit per time at a common odd-prime horizon, nonnegative payoffs on ordinary histories, zero payoff on neutral cases, and prime-independent path weights. The relative bounds require the stated length restriction or common grid condition.",
+    "hypotheses": "One bit per time at a common odd-prime horizon, nonnegative payoffs on ordinary histories, zero payoff on neutral cases, and prime-independent path weights. The relative bounds require the stated length restriction or a uniform relative estimate.",
     "status": "proved",
     "sources": [
       "ARC.S08.02",
@@ -8333,7 +8334,7 @@
     "certificates": [
       "Certificates/ch12_time.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR007 · Session 051 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR007 · Session 051 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -8458,7 +8459,7 @@
       "Certificates/ch12_branch.py",
       "Certificates/ch12_records.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR008 · Session 051 · 15 December 2026 · Book IV proof review",
+    "review": "PROOF_AUDIT.md · Session 013 · 12 December 2026 · CH12.COR008 · Session 051 · 15 December 2026 · Book IV proof review · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -8568,7 +8569,7 @@
       "Certificates/ch11_reproduce.py",
       "Tools/ch11_suffix_entropy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 013.1 · 12 December 2026 · CH11.THM010 · Session 050 · 15 December 2026 · Book IV proof review · Equation (77) adds a summable entropy bound over all terminal waits at each fixed block depth. The finite checks treat complete ambient cells.",
+    "review": "PROOF_AUDIT.md · Session 013.1 · 12 December 2026 · CH11.THM010 · Session 050 · 15 December 2026 · Book IV proof review · Equation (77) adds a summable entropy bound over all terminal waits at each fixed block depth. The finite checks treat complete ambient cells. · Session 073 · Estimates and chart review",
     "supersedes": null
   },
   {
@@ -8594,7 +8595,7 @@
     "certificates": [
       "Certificates/ch13_flow.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM001 · Session 052 · 15 December 2026 · Book V proof review",
+    "review": "PROOF_AUDIT.md · Session 014 · 13 December 2026 · CH13.LEM001 · Session 052 · 15 December 2026 · Book V proof review · Session 074 · Separate chronological first entry at the absorbing state from cancellation in the transported signed terms of (2).",
     "supersedes": null
   },
   {
@@ -10098,7 +10099,7 @@
     "certificates": [
       "Certificates/ch14_volume.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR005 · Session 052 · 15 December 2026 · Book V proof review",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.COR005 · Session 052 · 15 December 2026 · Book V proof review · Session 074 · Give the every-start and every-length quantifiers of (40) explicitly for each prime.",
     "supersedes": null
   },
   {
@@ -10402,7 +10403,7 @@
     "certificates": [
       "Certificates/ch14_window.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP008 · Session 052 · 15 December 2026 · Book V proof review",
+    "review": "PROOF_AUDIT.md · Session 015 · 13 December 2026 · CH14.PROP008 · Session 052 · 15 December 2026 · Book V proof review · Session 074 · Use only the complete-block branch law on repeated paths and distinguish the simple-path loss bound.",
     "supersedes": null
   },
   {
@@ -10716,7 +10717,7 @@
   {
     "id": "CH15.COR002",
     "title": "Neither stationary law has a square-integrable Haar density",
-    "hypotheses": "Finite quotient mean squares and higher density moments under either stationary law as precision increases.",
+    "hypotheses": "Compatible stationary cylinder laws of (9) and the ordinary inverse. The sufficient regularity test assumes finite liminf of E_r/r.",
     "status": "proved",
     "sources": [
       "ISO.R20",
@@ -10725,7 +10726,9 @@
     ],
     "uses": [
       "CH15.PROP002",
-      "CH15.LEM002"
+      "CH15.LEM002",
+      "CH07.COR004",
+      "CH07.THM007"
     ],
     "figures": [
       "Figures/Original/CH15-04.svg"
@@ -10737,7 +10740,7 @@
     "certificates": [
       "Certificates/ch15_inverse.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR002 · Session 053 · 15 December 2026 · Book V proof review · The translate weights in (16a) give a logarithm plus an iterated logarithm lower bound on mean squares.",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR002 · Session 053 · 15 December 2026 · Book V proof review · The translate weights in (16a) give a logarithm plus an iterated logarithm lower bound on mean squares. · Session 074 · Use the positive cross terms of the squared density to prove a gain above 1/30 per trit, an absolute continuity dichotomy and a sufficient moment test. Q09 remains open.",
     "supersedes": null
   },
   {
@@ -10821,7 +10824,8 @@
     "uses": [
       "CH15.LEM003",
       "CH15.THM003",
-      "CH08.LEM003"
+      "CH08.LEM003",
+      "CH01.LEM005"
     ],
     "figures": [
       "Figures/Original/CH15-06.svg"
@@ -10833,13 +10837,13 @@
     "certificates": [
       "Certificates/ch15_forward.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP003 · Session 053 · 15 December 2026 · Book V proof review · The exact moment (22a) retains the final incomplete decision.",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP003 · Session 053 · 15 December 2026 · Book V proof review · The exact moment (22a) retains the final incomplete decision. · Session 074 · Use the ternary valuation of the rational comparison seed in (22b) to bound the physical error for every real word exponent.",
     "supersedes": null
   },
   {
     "id": "CH15.COR003",
     "title": "Sharp tolerance for a forward weight error",
-    "hypotheses": "Fixed positive physical exponent, growing m, arbitrary r and bounded t varying with m. The overlap estimate is uniform over any fixed compact interval of word exponents, for the binary and the joint observation.",
+    "hypotheses": "Fixed positive physical exponent, growing m, arbitrary r and any real t varying with m. The overlap estimate is uniform over any fixed compact interval of word exponents, for the binary and the joint observation.",
     "status": "proved",
     "sources": [
       "GEN.P15",
@@ -10862,7 +10866,7 @@
     "certificates": [
       "Certificates/ch15_forward.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR003 · Session 053 · 15 December 2026 · Book V proof review · Equation (24a) gives the exponential rate and the transition prefactor under the physical law.",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR003 · Session 053 · 15 December 2026 · Book V proof review · Equation (24a) gives the exponential rate and the transition prefactor under the physical law. · Session 074 · Extend (23) by separating the central binary counts at unbounded exponents. Retain the compact range in (24a).",
     "supersedes": null
   },
   {
@@ -11042,7 +11046,7 @@
   {
     "id": "CH15.PROP005",
     "title": "Reading a binary residue as a subset of bit positions",
-    "hypotheses": "The same full ceiling with K at least the fixed cut count J, at most logarithmically many binary bits in a and q little-o of a.",
+    "hypotheses": "The same full ceiling with K at least the fixed cut count J and both m and q little-o of a.",
     "status": "proved",
     "sources": [
       "GEN.P32",
@@ -11064,7 +11068,7 @@
     "certificates": [
       "Certificates/ch15_binary.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP005 · Session 053 · 15 December 2026 · Book V proof review",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.PROP005 · Session 053 · 15 December 2026 · Book V proof review · Session 074 · The relative rail error is small for every m=o(a) with q=o(a) and fixed J. The statements for larger cut counts retain their separate assumptions.",
     "supersedes": null
   },
   {
@@ -11411,7 +11415,7 @@
   {
     "id": "CH15.COR008",
     "title": "Permanent colour protection for complete rays and mirror families",
-    "hypotheses": "Any union of complete V-rays containing the reduced cumulative Pascal polytope at 395. Compare at exponent 9/8 to the full weighted odd law. For the actual reduced cumulative sets from 1 at each k ≥ 395 and their increasing limit, the retained fraction exceeds 0.962 and the colour TV is below 0.0039 by (65).",
+    "hypotheses": "Physical exponent 9/8 and complete V-ray unions containing the cumulative Pascal population at k ≥ 391. Equation (69) distinguishes these from the actual root and its limiting closure. The stronger row assumes k ≥ 395.",
     "status": "proved",
     "sources": [
       "DIA.L30",
@@ -11446,7 +11450,7 @@
       "Certificates/ch15_paired.py",
       "Tools/ch15_pair_figure.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR008 · Session 053 · 15 December 2026 · Book V proof review · Equations (65)–(68) combine whole mirror families, a three-birth pullback and the nesting of the missing seed sets.",
+    "review": "PROOF_AUDIT.md · Session 016 · 13 December 2026 · CH15.COR008 · Session 053 · 15 December 2026 · Book V proof review · Equations (65)–(68) combine whole mirror families, a three-birth pullback and the nesting of the missing seed sets. · Session 074 · Compute adaptive parity prefixes against (57), (64) and (68) using Edition/Checks/ch15.py. At k ≥ 395 the exact root has W/H > 0.965 and colour TV < 0.00357.",
     "supersedes": null
   },
   {
@@ -11589,7 +11593,7 @@
     "certificates": [
       "Certificates/ch16_counts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP001 · Session 054 · 16 December 2026 · Book VI proof review",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP001 · Session 054 · 16 December 2026 · Book VI proof review · Session 075 · A sharp upper bound for several residual arcs.",
     "supersedes": null
   },
   {
@@ -12017,7 +12021,7 @@
       "Certificates/ch16_slices.py",
       "Certificates/ch16_conditioning.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM005 · Session 054 · 16 December 2026 · Book VI proof review · Verified both discrepancy signs and proved the exact interval under allowed support and a global TV budget.",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM005 · Session 054 · 16 December 2026 · Book VI proof review · Verified both discrepancy signs and proved the exact interval under allowed support and a global TV budget. · Session 075 · Several prescribed conditional laws at once.",
     "supersedes": null
   },
   {
@@ -12074,7 +12078,7 @@
     "certificates": [
       "Certificates/ch16_slices.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR005 · Session 054 · 16 December 2026 · Book VI proof review",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR005 · Session 054 · 16 December 2026 · Book VI proof review · Session 075 · A table with repeated coverage requirements.",
     "supersedes": null
   },
   {
@@ -12158,7 +12162,7 @@
     "certificates": [
       "Certificates/ch16_divisors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP006 · Session 054 · 16 December 2026 · Book VI proof review",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP006 · Session 054 · 16 December 2026 · Book VI proof review · Session 075 · Attainment of the size bound for all moduli.",
     "supersedes": null
   },
   {
@@ -12176,7 +12180,8 @@
       "CH16.LEM006",
       "CH16.THM006",
       "CH06.LEM001",
-      "CH01.LEM001"
+      "CH01.LEM001",
+      "CH16.PROP006"
     ],
     "figures": [
       "Figures/Original/CH16-12.svg"
@@ -12188,7 +12193,7 @@
     "certificates": [
       "Certificates/ch16_divisors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR006 · Session 054 · 16 December 2026 · Book VI proof review",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR006 · Session 054 · 16 December 2026 · Book VI proof review · Session 075 · Equality in the floor and a different sampling law.",
     "supersedes": null
   },
   {
@@ -12306,7 +12311,7 @@
       "Certificates/ch16_baker.py",
       "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR007 · Session 054 · 16 December 2026 · Book VI proof review",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR007 · Session 054 · 16 December 2026 · Book VI proof review · Session 075 · Least waits for a cover and for a cover of minimum size.",
     "supersedes": null
   },
   {
@@ -12339,7 +12344,7 @@
   {
     "id": "CH16.THM008",
     "title": "Exact loss under local and global branch limits",
-    "hypotheses": "Equal branching by level, adjacent integer loads at every level for one terminal event. Independent local and global upper caps without transfer. The interval of outcomes uses feasible fixed deletion totals.",
+    "hypotheses": "Equal branching by level, adjacent integer loads at every level for one terminal event. Independent local and global upper caps without transfer. The interval of outcomes uses feasible fixed deletion totals. Under upper caps the fraction requires positive terminal size. At a given denominator use the greatest feasible predecessor path.",
     "status": "proved",
     "sources": [
       "GEN.P03",
@@ -12359,7 +12364,7 @@
       "Certificates/ch16_recursive.py",
       "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM008 · Session 054 · 16 December 2026 · Book VI proof review",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.THM008 · Session 054 · 16 December 2026 · Book VI proof review · Session 075 · Varying the number of survivors.",
     "supersedes": null
   },
   {
@@ -12387,7 +12392,7 @@
     "certificates": [
       "Certificates/ch16_recursive.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP008 · Session 054 · 16 December 2026 · Book VI proof review",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.PROP008 · Session 054 · 16 December 2026 · Book VI proof review · Session 075 · Consequence for the phase mass.",
     "supersedes": null
   },
   {
@@ -12400,7 +12405,8 @@
       "GEN.P01"
     ],
     "uses": [
-      "CH16.PROP008"
+      "CH16.PROP008",
+      "CH16.THM008"
     ],
     "figures": [
       "Figures/Original/CH16-16.svg"
@@ -12413,7 +12419,7 @@
       "Certificates/ch16_recursive.py",
       "Certificates/ch16_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR008 · Session 054 · 16 December 2026 · Book VI proof review",
+    "review": "PROOF_AUDIT.md · Session 017 · 13 December 2026 · CH16.COR008 · Session 054 · 16 December 2026 · Book VI proof review · Session 075 · Scope of the limiting fraction.",
     "supersedes": null
   },
   {
@@ -12493,7 +12499,7 @@
     "certificates": [
       "Certificates/ch09_orthogonal.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 017.4 · 13 December 2026 · CH09.COR005 · Session 049 · 15 December 2026 · Book III proof review",
+    "review": "PROOF_AUDIT.md · Session 017.4 · 13 December 2026 · CH09.COR005 · Session 049 · 15 December 2026 · Book III proof review · Session 072 · Scope and evidence review",
     "supersedes": null
   },
   {
@@ -12520,7 +12526,7 @@
       "Certificates/ch17_tensor.py",
       "Certificates/ch17_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.LEM001 · Session 055 · 16 December 2026 · Both lift extrema and intermediate values for each statistic.",
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.LEM001 · Session 055 · 16 December 2026 · Both lift extrema and intermediate values for each statistic. · Session 075 · What must a simultaneous void cost?.",
     "supersedes": null
   },
   {
@@ -12551,7 +12557,7 @@
       "Certificates/ch17_tensor.py",
       "Certificates/ch17_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.THM001 · Session 055 · 16 December 2026 · Arbitrary faces, shared primes and the signed reconstruction.",
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.THM001 · Session 055 · 16 December 2026 · Arbitrary faces, shared primes and the signed reconstruction. · Session 075 · Exact proper-order energy of a missing run in GAP.THM001–002.",
     "supersedes": null
   },
   {
@@ -12685,7 +12691,7 @@
     "certificates": [
       "Certificates/ch17_transport.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.PROP002 · Session 055 · 16 December 2026 · Explicit quadratic cost on each clipping interval, including ties.",
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.PROP002 · Session 055 · 16 December 2026 · Explicit quadratic cost on each clipping interval, including ties. · Session 075 · The exact radius at which a stochastic output can disappear.",
     "supersedes": null
   },
   {
@@ -12713,7 +12719,7 @@
     "certificates": [
       "Certificates/ch17_transport.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR002 · Session 055 · 16 December 2026 · Exact square-root rounding with sharp error 1/(12Q) for Q ≥ 9.",
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR002 · Session 055 · 16 December 2026 · Exact square-root rounding with sharp error 1/(12Q) for Q ≥ 9. · Session 075 · Empty classes invisible to the TV plateau.",
     "supersedes": null
   },
   {
@@ -12747,7 +12753,7 @@
       "Certificates/ch17_gram.py",
       "Certificates/ch17_corners.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.LEM003 · Session 055 · 16 December 2026 · Separated the coset deficit from the whole-period cancellation and made the uniform constant explicit. · Checked DIA.L30 on both signs after loss and gave equal-energy examples on opposite sides of the cap.",
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.LEM003 · Session 055 · 16 December 2026 · Separated the coset deficit from the whole-period cancellation and made the uniform constant explicit. · Checked DIA.L30 on both signs after loss and gave equal-energy examples on opposite sides of the cap. · Session 075 · Measure the actual cuts of a weighted rail.",
     "supersedes": null
   },
   {
@@ -12831,7 +12837,7 @@
     "certificates": [
       "Certificates/ch17_gram.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR003 · Session 055 · 16 December 2026 · Folded jumps before estimating the two norms and separated relabelling from sorting cost.",
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR003 · Session 055 · 16 December 2026 · Folded jumps before estimating the two norms and separated relabelling from sorting cost. · Session 075 · Minimum boundary and energy for a prescribed void.",
     "supersedes": null
   },
   {
@@ -12922,7 +12928,7 @@
     "certificates": [
       "Certificates/ch17_cube.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.PROP004 · Session 055 · 16 December 2026 · Strengthened the fixed-list obstruction to an equivalence using parity of pair counts.",
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.PROP004 · Session 055 · 16 December 2026 · Strengthened the fixed-list obstruction to an equivalence using parity of pair counts. · Session 075 · The adaptive value on a prime-power clock.",
     "supersedes": null
   },
   {
@@ -12964,7 +12970,8 @@
     ],
     "uses": [
       "CH13.LEM004",
-      "CH16.LEM001"
+      "CH16.LEM001",
+      "CH17.LEM003"
     ],
     "figures": [
       "Figures/Original/CH17-09.svg"
@@ -12976,7 +12983,7 @@
     "certificates": [
       "Certificates/ch17_mirror.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.LEM005 · Session 055 · 16 December 2026 · Conditional pair counts give the covariance at the common divisor.",
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.LEM005 · Session 055 · 16 December 2026 · Conditional pair counts give the covariance at the common divisor. · Session 075 · A second way to average a mirror.",
     "supersedes": null
   },
   {
@@ -13113,7 +13120,7 @@
     "certificates": [
       "Certificates/ch17_spiral.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.THM006 · Session 055 · 16 December 2026 · Nearest complete turns give a necessary and sufficient condition for uniform relative contraction.",
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.THM006 · Session 055 · 16 December 2026 · Nearest complete turns give a necessary and sufficient condition for uniform relative contraction. · Session 075 · The sharp TV multiplier.",
     "supersedes": null
   },
   {
@@ -13289,7 +13296,7 @@
       "Certificates/ch17_regression.py",
       "Tools/ch17_six_layers.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR007 · Session 055 · 16 December 2026 · The two initial blockages give the original rectangle. · Figure 17.14a verifies the eight depth-three columns by first moves and by ordered patterns.",
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR007 · Session 055 · 16 December 2026 · The two initial blockages give the original rectangle. · Figure 17.14a verifies the eight depth-three columns by first moves and by ordered patterns. · Session 075 · Sharp edges even when counts are divisible by three.",
     "supersedes": null
   },
   {
@@ -13346,7 +13353,7 @@
       "Certificates/ch17_placement.py",
       "Certificates/ch17_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.THM008 · Session 055 · 16 December 2026 · Count distinct increments at each stage.",
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.THM008 · Session 055 · 16 December 2026 · Count distinct increments at each stage. · Session 075 · Many observations with bounded cost.",
     "supersedes": null
   },
   {
@@ -13373,7 +13380,7 @@
     "certificates": [
       "Certificates/ch17_placement.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.PROP008 · Session 055 · 16 December 2026 · A different random phase is assigned to each incomparable product.",
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.PROP008 · Session 055 · 16 December 2026 · A different random phase is assigned to each incomparable product. · Session 075 · A criterion for every family with a bounded number of factors.",
     "supersedes": null
   },
   {
@@ -13405,7 +13412,7 @@
       "Certificates/ch17_placement.py",
       "Certificates/ch17_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR008 · Session 055 · 16 December 2026 · Each rail contributes the exact remainder product after weighting by the square of its share.",
+    "review": "PROOF_AUDIT.md · Session 018 · 13 December 2026 · CH17.COR008 · Session 055 · 16 December 2026 · Each rail contributes the exact remainder product after weighting by the square of its share. · Session 075 · An exact alternative for parallel progressions.",
     "supersedes": null
   },
   {
@@ -13523,7 +13530,7 @@
     "certificates": [
       "Certificates/ch18_masks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR001 · Session 056 · 16 December 2026 · Invert the mask minimum to find the least scalar multiplier compatible with a given score.",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR001 · Session 056 · 16 December 2026 · Invert the mask minimum to find the least scalar multiplier compatible with a given score. · Session 075 · The exact scalar cost of an empty sector.",
     "supersedes": null
   },
   {
@@ -13638,7 +13645,7 @@
     "certificates": [
       "Certificates/ch18_endpoints.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR002 · Session 056 · 16 December 2026 · Maximal constant-sign runs simultaneously minimize band count and the sum of terminal primes.",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR002 · Session 056 · 16 December 2026 · Maximal constant-sign runs simultaneously minimize band count and the sum of terminal primes. · Session 083 · Formula destinations",
     "supersedes": null
   },
   {
@@ -13695,7 +13702,7 @@
     "certificates": [
       "Certificates/ch18_birth.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM003 · Session 056 · 16 December 2026 · Extend the moving-window law to signed row weights by separating each entrance from the older prefix.",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM003 · Session 056 · 16 December 2026 · Extend the moving-window law to signed row weights by separating each entrance from the older prefix. · Session 075 · An arc keeps its own length in the error term.",
     "supersedes": null
   },
   {
@@ -13748,7 +13755,7 @@
     "certificates": [
       "Certificates/ch18_birth.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR003 · Session 056 · 16 December 2026 · Evaluate both prime integrals with a variable upper endpoint to obtain the partial-window constant.",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR003 · Session 056 · 16 December 2026 · Evaluate both prime integrals with a variable upper endpoint to obtain the partial-window constant. · Session 075 · Spin under arbitrary fixed weights of bounded variation.",
     "supersedes": null
   },
   {
@@ -13865,7 +13872,7 @@
     "certificates": [
       "Certificates/ch18_zero.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR004 · Session 056 · 16 December 2026 · Use the proportional sector loss at the two arcs joining zero to a positive tick to protect one deletion per 120 rows.",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR004 · Session 056 · 16 December 2026 · Use the proportional sector loss at the two arcs joining zero to a positive tick to protect one deletion per 120 rows. · Session 075 · The order of the arbitrary deletion budget.",
     "supersedes": null
   },
   {
@@ -13932,7 +13939,7 @@
   {
     "id": "CH18.PROP005",
     "title": "How many centred factors can cooperate?",
-    "hypotheses": "Fully centred factors in the complete tuple model, with the normalized singleton charge small uniformly. The additional second-moment bound holds for every $2\\le b$ and $1\\le k\\le b$. Vanishing requires the number of undrawn labels to diverge uniformly for this argument.",
+    "hypotheses": "Fully centred factors in the complete tuple model, with the normalized singleton charge small uniformly. The additional second-moment bound holds for every $2\\le b$ and $1\\le k\\le b$. The transposition estimate (38b) needs at least one unused position. With $d/b\\to0$, this suffices for uniform vanishing as $b\\to\\infty$. For multiple exchanges take t no larger than either population and require 3t<b in (38d).",
     "status": "proved",
     "sources": [
       "ARC.S03.11",
@@ -13955,7 +13962,7 @@
       "Certificates/ch18_tuples.py",
       "Certificates/book6_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP005 · Session 056 · 16 December 2026 · The recurrence controls small orders. Conditional on the first draws the last mean is a uniform subset mean. Its second moment gives (38a), allowing every order with a growing complement.",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.PROP005 · Session 056 · 16 December 2026 · The recurrence controls small orders. Conditional on the first draws the last mean is a uniform subset mean. Its second moment gives (38a), allowing every order with a growing complement. · Session 075 · A single unused prime suffices. Equations (38c) and (38d) give exponential suppression in the smaller of the two populations and sharp fixed even complement orders.",
     "supersedes": null
   },
   {
@@ -14096,7 +14103,7 @@
     "certificates": [
       "Certificates/ch18_waves.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR006 · Session 056 · 16 December 2026 · Round both angular endpoints under finite inversion. For a fixed band the largest nonconstant multiplier gives an upper estimate by inversion and a lower estimate by isolating one nonzero prime tick.",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.COR006 · Session 056 · 16 December 2026 · Round both angular endpoints under finite inversion. For a fixed band the largest nonconstant multiplier gives an upper estimate by inversion and a lower estimate by isolating one nonzero prime tick. · Session 075 · Reading the rate from the Euclidian remainders.",
     "supersedes": null
   },
   {
@@ -14150,7 +14157,7 @@
     "certificates": [
       "Certificates/ch18_digits.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM007 · Session 056 · 16 December 2026 · The same box just missing every zero face gives the lower bound simultaneously at every prime. Combine signed residual counts before taking positive mass to refine both vertical estimates.",
+    "review": "PROOF_AUDIT.md · Session 019 · 13 December 2026 · CH18.THM007 · Session 056 · 16 December 2026 · The same box just missing every zero face gives the lower bound simultaneously at every prime. Combine signed residual counts before taking positive mass to refine both vertical estimates. · Session 075 · Exact price of disturbing the zero faces.",
     "supersedes": null
   },
   {
@@ -14385,7 +14392,7 @@
     "certificates": [
       "Certificates/ch19_cover.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM001 · Session 056 · 16 December 2026 · Added the exact event and atom price dual for signed costs in (4a).",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM001 · Session 056 · 16 December 2026 · Added the exact event and atom price dual for signed costs in (4a). · Session 076 · The signed certificate with one constraint per label.",
     "supersedes": null
   },
   {
@@ -14443,7 +14450,7 @@
     "certificates": [
       "Certificates/ch19_cover.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR001 · Session 056 · 16 December 2026 · Computed both equality tests and the exact within-group cost in (8a).",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR001 · Session 056 · 16 December 2026 · Computed both equality tests and the exact within-group cost in (8a). · Session 076 · The same six divisors with two voting rules.",
     "supersedes": null
   },
   {
@@ -14554,7 +14561,7 @@
     "certificates": [
       "Certificates/ch19_siblings.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR002 · Session 056 · 16 December 2026 · Replaced the estimated cut cost by the exact pre-matching discarded mass in (16a).",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR002 · Session 056 · 16 December 2026 · Replaced the estimated cut cost by the exact pre-matching discarded mass in (16a). · Session 076 · A cut at the first and last actual siblings.",
     "supersedes": null
   },
   {
@@ -14586,7 +14593,7 @@
       "Certificates/ch19_exchange.py",
       "Certificates/book6_windows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM003 · Session 056 · 16 December 2026 · Checked singleton sides, all simultaneous exchanges and the strict comparison of endpoint order. · Each gap sequence contributes once with actual legality and the endpoint cut.",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM003 · Session 056 · 16 December 2026 · Checked singleton sides, all simultaneous exchanges and the strict comparison of endpoint order. · Each gap sequence contributes once with actual legality and the endpoint cut. · Session 076 · Both signs of a displacement.",
     "supersedes": null
   },
   {
@@ -14648,7 +14655,7 @@
     "certificates": [
       "Certificates/ch19_exchange.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP003 · Session 056 · 16 December 2026 · Passed the sharper ternary product bound through the layer integral and retained the exact residual TV factor.",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP003 · Session 056 · 16 December 2026 · Passed the sharper ternary product bound through the layer integral and retained the exact residual TV factor. · Session 076 · Only five shells can meet the annulus.",
     "supersedes": null
   },
   {
@@ -14709,7 +14716,7 @@
       "Certificates/ch19_physical.py",
       "Certificates/book6_windows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM004 · Session 056 · 16 December 2026 · Made the multidimensional telescoping explicit and separated address multiplicities from actual ACV endpoints. · Expenditure fixes orientation. A switch of waits cannot replace a free choice of letter.",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM004 · Session 056 · 16 December 2026 · Made the multidimensional telescoping explicit and separated address multiplicities from actual ACV endpoints. · Expenditure fixes orientation. A switch of waits cannot replace a free choice of letter. · Session 083 · Formula destinations",
     "supersedes": null
   },
   {
@@ -14822,7 +14829,7 @@
       "Certificates/ch19_cuts.py",
       "Certificates/book6_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM005 · Session 056 · 16 December 2026 · Cyclic differencing gives the exact sector cost. Splitting the strip into complete joint periods gives bounded cost precisely for equal pattern masses modulo the gcd.",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM005 · Session 056 · 16 December 2026 · Cyclic differencing gives the exact sector cost. Splitting the strip into complete joint periods gives bounded cost precisely for equal pattern masses modulo the gcd. · Session 076 · A repeated product of local passing tests.",
     "supersedes": null
   },
   {
@@ -14910,7 +14917,7 @@
     "certificates": [
       "Certificates/ch19_cuts.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR005 · Session 056 · 16 December 2026 · One progression per leaf gives optimal packet capacity and exact residual TV. Removing a final incomplete period extends the angular estimate to all positive L.",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR005 · Session 056 · 16 December 2026 · One progression per leaf gives optimal packet capacity and exact residual TV. Removing a final incomplete period extends the angular estimate to all positive L. · Session 076 · Exact joint tick budgets with the prime retained.",
     "supersedes": null
   },
   {
@@ -15025,6 +15032,7 @@
       "CH19.PROP006",
       "CH09.THM008",
       "CH09.PROP005",
+      "CH09.THM010",
       "CH06.COR001",
       "CH07.COR001"
     ],
@@ -15038,7 +15046,7 @@
     "certificates": [
       "Certificates/ch19_fertile.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR006 · Session 056 · 16 December 2026 · Bound the affine loss uniformly, trim each group at its own minimum, then optimize weighted excess over a finite set of cell shares. Group weights in the mixture are actual totals.",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR006 · Session 056 · 16 December 2026 · Bound the affine loss uniformly, trim each group at its own minimum, then optimize weighted excess over a finite set of cell shares. Group weights in the mixture are actual totals. · Session 076 · A larger supply at the same ceilings.",
     "supersedes": null
   },
   {
@@ -15121,7 +15129,7 @@
     "certificates": [
       "Certificates/ch19_entropy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP007 · Session 056 · 16 December 2026 · Recover the exponents, control the integer quotient by a square-root moment and count candidates. Subtract the side deficit after applying CRT to the joint modulus.",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP007 · Session 056 · 16 December 2026 · Recover the exponents, control the integer quotient by a square-root moment and count candidates. Subtract the side deficit after applying CRT to the joint modulus. · Session 076 · A variable fractional power and a smaller entropy charge.",
     "supersedes": null
   },
   {
@@ -15151,7 +15159,7 @@
     "certificates": [
       "Certificates/ch19_entropy.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR007 · Session 056 · 16 December 2026 · Group by the least occupied cell. Convexity yields the sharp mean inequality, and mixing a threshold law with uniform fibres gives the sharp linear tail.",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR007 · Session 056 · 16 December 2026 · Group by the least occupied cell. Convexity yields the sharp mean inequality, and mixing a threshold law with uniform fibres gives the sharp linear tail. · Session 076 · The resulting triple thresholds.",
     "supersedes": null
   },
   {
@@ -15179,7 +15187,7 @@
     "certificates": [
       "Certificates/ch19_cooperation.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM008 · Session 056 · 16 December 2026 · Separate conditional orientations from the subsequent average over pair sums. At the first large frequency its own pair is still fresh. With fewer than two exponents the offset is known.",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.LEM008 · Session 056 · 16 December 2026 · Separate conditional orientations from the subsequent average over pair sums. At the first large frequency its own pair is still fresh. With fewer than two exponents the offset is known. · Session 076 · Retaining the estimate before taking a logarithm.",
     "supersedes": null
   },
   {
@@ -15212,7 +15220,7 @@
     "certificates": [
       "Certificates/ch19_cooperation.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM008 · Session 056 · 16 December 2026 · Expand the same conditional entropy in two orders to isolate all three losses. The joint-modulus estimate allows the final logarithm in the growth hypothesis to depend only on K.",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.THM008 · Session 056 · 16 December 2026 · Expand the same conditional entropy in two orders to isolate all three losses. The joint-modulus estimate allows the final logarithm in the growth hypothesis to depend only on K. · Session 076 · Successive blocks contract the remaining information deficit.",
     "supersedes": null
   },
   {
@@ -15231,7 +15239,8 @@
       "CH05.THM002",
       "CH05.PROP001",
       "CH13.LEM001",
-      "CH19.LEM001"
+      "CH19.LEM001",
+      "CH18.THM008"
     ],
     "figures": [
       "Figures/Original/CH19-16.svg"
@@ -15243,7 +15252,7 @@
     "certificates": [
       "Certificates/ch19_cooperation.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP008 · Session 056 · 16 December 2026 · The spin jump counts the three divisor events. Removing the total charge at the anchor and telescoping gives a bound using actual gaps and signed prefixes.",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.PROP008 · Session 056 · 16 December 2026 · The spin jump counts the three divisor events. Removing the total charge at the anchor and telescoping gives a bound using actual gaps and signed prefixes. · Session 076 · Spin increments and the exact joint price of all gaps.",
     "supersedes": null
   },
   {
@@ -15284,7 +15293,7 @@
       "Certificates/ch19_cooperation.py",
       "Certificates/book6_windows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR008 · Session 056 · 16 December 2026 · Retained fibres pay TV for signed charge and least-cell loss for packing. Physical weights are trimmed within each common-cost group. Mixed expenditures need separate diameter control. · Cauchy–Schwarz on the retained selected mass gives a square-root dependence on the reciprocal frequency in the entropy term.",
+    "review": "PROOF_AUDIT.md · Session 020 · 13 December 2026 · CH19.COR008 · Session 056 · 16 December 2026 · Retained fibres pay TV for signed charge and least-cell loss for packing. Physical weights are trimmed within each common-cost group. Mixed expenditures need separate diameter control. · Cauchy–Schwarz on the retained selected mass gives a square-root dependence on the reciprocal frequency in the entropy term. · Session 076 · The common spin rate and the sharp cost of a rare label.",
     "supersedes": null
   },
   {
@@ -15316,7 +15325,7 @@
       "Certificates/ch20_pairs.py",
       "Certificates/book7_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM001 · Session 057 · Resolve the clock into two possible visit counts and use a pointwise increasing family of unnormalized densities to compare conditional TV. · Removing the common turns reduces the TV of two translates to the shorter displacement capped by the shorter run.",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM001 · Session 057 · Resolve the clock into two possible visit counts and use a pointwise increasing family of unnormalized densities to compare conditional TV. · Removing the common turns reduces the TV of two translates to the shorter displacement capped by the shorter run. · Session 076 · An exact test with a prescribed number of addresses.",
     "supersedes": null
   },
   {
@@ -15403,7 +15412,7 @@
     "certificates": [
       "Certificates/ch20_pairs.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR001 · Session 057 · Average the entropy increments by the chain rule. In the sharper count, order three primes by size and apply the prime number theorem to the largest one. Interpolation against the reciprocal cube converts the conditional mean in (8a) to a convergent logarithmic series.",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR001 · Session 057 · Average the entropy increments by the chain rule. In the sharper count, order three primes by size and apply the prime number theorem to the largest one. Interpolation against the reciprocal cube converts the conditional mean in (8a) to a convergent logarithmic series. · Session 076 · The probability of recovering the original row.",
     "supersedes": null
   },
   {
@@ -15492,7 +15501,7 @@
     "certificates": [
       "Certificates/ch20_conductors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP002 · Session 057 · Multiply by the parity of the support size before taking the four-term difference. Removing the constant costs its exact mass.",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP002 · Session 057 · Multiply by the parity of the support size before taking the four-term difference. Removing the constant costs its exact mass. · Session 076 · How a short complementary period forces dependence.",
     "supersedes": null
   },
   {
@@ -15577,7 +15586,7 @@
     "certificates": [
       "Certificates/ch20_mirrors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM003 · Session 057 · Count odd square-free integers with one large prime removed. Partial summation of reciprocals gives the mean on a different scale from each fixed tail.",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM003 · Session 057 · Count odd square-free integers with one large prime removed. Partial summation of reciprocals gives the mean on a different scale from each fixed tail. · Session 076 · The fractional moments of a surviving mirror.",
     "supersedes": null
   },
   {
@@ -15638,7 +15647,7 @@
     "certificates": [
       "Certificates/ch20_mirrors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR003 · Session 057 · Project the raw histogram first, then recover each exact omission pattern by inclusion and exclusion. The exponent at two fixes the final sign.",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR003 · Session 057 · Project the raw histogram first, then recover each exact omission pattern by inclusion and exclusion. The exponent at two fixes the final sign. · Session 076 · A summable bound on the joint sign error.",
     "supersedes": null
   },
   {
@@ -15758,7 +15767,7 @@
     "certificates": [
       "Certificates/ch20_rows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR004 · Session 057 · A convergent subsequence at the lower edge obstructs balance. For sufficiency use the logarithmic prime remainder up to a power of the logarithm and (29) above.",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR004 · Session 057 · A convergent subsequence at the lower edge obstructs balance. For sufficiency use the logarithmic prime remainder up to a power of the logarithm and (29) above. · Session 076 · Which rows account for the large moments.",
     "supersedes": null
   },
   {
@@ -15846,7 +15855,7 @@
       "Certificates/ch20_angles.py",
       "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP005 · Session 057 · 16 December 2026 · Separate divergent and bounded reciprocal numerators. Integrate the overlap of two arcs over the unfinished turn. Its unit slope bound is attained by half circles.",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP005 · Session 057 · 16 December 2026 · Separate divergent and bounded reciprocal numerators. Integrate the overlap of two arcs over the unfinished turn. Its unit slope bound is attained by half circles. · Session 076 · Empty boxes on the moving diagonal.",
     "supersedes": null
   },
   {
@@ -15875,7 +15884,7 @@
     "certificates": [
       "Certificates/ch20_angles.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR005 · Session 057 · 16 December 2026 · Count equal-sum lists before discarding short extra relations. The Fourier estimate controls proper lists even on their own longer runs. Fejér approximation gives (40a).",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR005 · Session 057 · 16 December 2026 · Count equal-sum lists before discarding short extra relations. The Fourier estimate controls proper lists even on their own longer runs. Fejér approximation gives (40a). · Session 076 · The strongest box and the largest empty box.",
     "supersedes": null
   },
   {
@@ -15908,7 +15917,7 @@
       "Certificates/ch20_sieve.py",
       "Certificates/book7_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM006 · Session 057 · 16 December 2026 · Count primes by the least-divisor test. Restrict the moving product to the long terminal portion, then charge omitted rows and strict squares at absolute cost one. · The two inclusive survivor counts at thirteen agree at exactly one of 30,030 translations. A second proof lifts the admissible starts one prime at a time.",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.LEM006 · Session 057 · 16 December 2026 · Count primes by the least-divisor test. Restrict the moving product to the long terminal portion, then charge omitted rows and strict squares at absolute cost one. · The two inclusive survivor counts at thirteen agree at exactly one of 30,030 translations. A second proof lifts the admissible starts one prime at a time. · Session 076 · First-strike variance, price of common agreement and summable small-deviation test.",
     "supersedes": null
   },
   {
@@ -15936,7 +15945,7 @@
     "certificates": [
       "Certificates/ch20_sieve.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM006 · Session 057 · 16 December 2026 · Sum the cofactor intervals and telescope the reference decrements. With labels retained, conditional TV equals the removed-zero probability. Pair intersections contribute only a lower order term.",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.THM006 · Session 057 · 16 December 2026 · Sum the cofactor intervals and telescope the reference decrements. With labels retained, conditional TV equals the removed-zero probability. Pair intersections contribute only a lower order term. · Session 076 · How much is lost when the row label is dropped.",
     "supersedes": null
   },
   {
@@ -15994,7 +16003,7 @@
     "certificates": [
       "Certificates/ch20_sieve.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR006 · Session 057 · 16 December 2026 · Sum all inclusion and exclusion errors before taking minima. Counts alone attain the limiting TV at lower exponent at least two thirds. At exponent one half the two-name errors have both signs on positive measure sets.",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR006 · Session 057 · 16 December 2026 · Sum all inclusion and exclusion errors before taking minima. Counts alone attain the limiting TV at lower exponent at least two thirds. At exponent one half the two-name errors have both signs on positive measure sets. · Session 076 · The complete threshold for losing information by counting.",
     "supersedes": null
   },
   {
@@ -16201,7 +16210,7 @@
       "Certificates/ch20_sectors.py",
       "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP008 · Session 057 · 16 December 2026 · Use the exact cumulative test at both sides of zero. Divide the grid loss by the same arc length. In the wedge only the backward half turn reaches the limiting threshold. Partial summation over cutoffs gives the lower fraction for the other two regions.",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.PROP008 · Session 057 · 16 December 2026 · Use the exact cumulative test at both sides of zero. Divide the grid loss by the same arc length. In the wedge only the backward half turn reaches the limiting threshold. Partial summation over cutoffs gives the lower fraction for the other two regions. · Session 076 · The sharp deletion threshold in both larger regions.",
     "supersedes": null
   },
   {
@@ -16244,7 +16253,7 @@
     "certificates": [
       "Certificates/ch20_sectors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR008 · Session 057 · 16 December 2026 · Locate the exceptional prime columns before merging zero ticks. Compare sector probabilities through the wedge. Row multiplicity is monotone, so a single initial segment attains row TV.",
+    "review": "PROOF_AUDIT.md · Session 021 · 13 December 2026 · CH20.COR008 · Session 057 · 16 December 2026 · Locate the exceptional prime columns before merging zero ticks. Compare sector probabilities through the wedge. Row multiplicity is monotone, so a single initial segment attains row TV. · Session 076 · An exact one-sector observation.",
     "supersedes": null
   },
   {
@@ -16556,7 +16565,7 @@
     "certificates": [
       "Certificates/ch21_projection.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR001 · Session 057 · 16 December 2026 · Use a fixed mesh of relative intervals for the replacement argument and isolate bounded smallest primes. Equation (8a) separates the losses from a smaller product and an incomplete half turn.",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR001 · Session 057 · 16 December 2026 · Use a fixed mesh of relative intervals for the replacement argument and isolate bounded smallest primes. Equation (8a) separates the losses from a smaller product and an incomplete half turn. · Session 076 · A profile across complete turns.",
     "supersedes": null
   },
   {
@@ -16642,7 +16651,7 @@
     "certificates": [
       "Certificates/ch21_spectrum.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP002 · Session 057 · 16 December 2026 · Select distinct primes by successive adjacent exchanges. The minimum-prime condition persists with any fixed log power, using the same product and the same reciprocal estimate.",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP002 · Session 057 · 16 December 2026 · Select distinct primes by successive adjacent exchanges. The minimum-prime condition persists with any fixed log power, using the same product and the same reciprocal estimate. · Session 076 · Size of the least auxiliary prime.",
     "supersedes": null
   },
   {
@@ -16670,7 +16679,7 @@
       "Certificates/ch21_spectrum.py",
       "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR002 · Session 057 · 16 December 2026 · Control large omitted products uniformly before maximizing. At exact halves, thirds and sixths invert on the two divisor lists. At fifths the sign modulo five factors out of the inverse sum.",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR002 · Session 057 · 16 December 2026 · Control large omitted products uniformly before maximizing. At exact halves, thirds and sixths invert on the two divisor lists. At fifths the sign modulo five factors out of the inverse sum. · Session 076 · Finite error in the conductor profile.",
     "supersedes": null
   },
   {
@@ -16727,7 +16736,7 @@
     "certificates": [
       "Certificates/ch21_sectors.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM003 · Session 057 · 16 December 2026 · Maximize the accepted tick count simultaneously and use CRT to choose each attaining shift. Count containment of the shorter cyclic block to obtain the exact number of maximizing starts.",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM003 · Session 057 · 16 December 2026 · Maximize the accepted tick count simultaneously and use CRT to choose each attaining shift. Count containment of the shorter cyclic block to obtain the exact number of maximizing starts. · Session 076 · Counts of all near-optimal starts.",
     "supersedes": null
   },
   {
@@ -16846,7 +16855,7 @@
     "certificates": [
       "Certificates/ch21_rows.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM004 · Session 057 · 16 December 2026 · In the active normalization omit only the prime divisors of each harmonic. Combine the frequency count with separation and decompose bands by bisection. The bound applies even when the active density tends to zero.",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM004 · Session 057 · 16 December 2026 · In the active normalization omit only the prime divisors of each harmonic. Combine the frequency count with separation and decompose bands by bisection. The bound applies even when the active density tends to zero. · Session 076 · Sharp row scale on long windows.",
     "supersedes": null
   },
   {
@@ -16937,7 +16946,7 @@
       "Certificates/ch21_interactions.py",
       "Certificates/book7_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM005 · Session 057 · 16 December 2026 · Include the empty term in reconstruction and drop it only in the error. A fully marked prime permits formal blanks whose values cancel in reconstruction. · The interaction term is an intersection of two sets of known sizes, giving separate upper and lower bounds.",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM005 · Session 057 · 16 December 2026 · Include the empty term in reconstruction and drop it only in the error. A fully marked prime permits formal blanks whose values cancel in reconstruction. · The interaction term is an intersection of two sets of known sizes, giving separate upper and lower bounds. · Session 076 · A signed obstruction to an empty menu.",
     "supersedes": null
   },
   {
@@ -17019,7 +17028,7 @@
     "certificates": [
       "Certificates/ch21_interactions.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR005 · Session 057 · 16 December 2026 · Separate the regimes at the square root of the cutoff. Count distinct choices in the top band and use all hits if that band is too small.",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR005 · Session 057 · 16 December 2026 · Separate the regimes at the square root of the cutoff. Count distinct choices in the top band and use all hits if that band is too small. · Session 076 · The worst labelled law for growing menus.",
     "supersedes": null
   },
   {
@@ -17047,7 +17056,7 @@
       "Certificates/ch21_directions.py",
       "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM006 · Session 057 · 16 December 2026 · Binary and accessible input periods are coprime. A list and input cell occupy one class. For an unfinished list each extra step consumes at least one bit.",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.LEM006 · Session 057 · 16 December 2026 · Binary and accessible input periods are coprime. A list and input cell occupy one class. For an unfinished list each extra step consumes at least one bit. · Session 076 · An exact translate average at the expenditure threshold.",
     "supersedes": null
   },
   {
@@ -17148,7 +17157,7 @@
       "Certificates/ch21_directions.py",
       "Certificates/book7_clocks.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR006 · Session 057 · 16 December 2026 · Squaring permutes the run phases up to signs. The nonconstant Fourier magnitudes force rounded counts. Complementation reflects the count histogram about its exceptional cell. · Price every cell of a leaf at its requested weight. The largest fractional gains determine the joint optimum.",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR006 · Session 057 · 16 December 2026 · Squaring permutes the run phases up to signs. The nonconstant Fourier magnitudes force rounded counts. Complementation reflects the count histogram about its exceptional cell. · Price every cell of a leaf at its requested weight. The largest fractional gains determine the joint optimum. · Session 076 · Limited availability of labelled launches. · Session 083 · Formula destinations",
     "supersedes": null
   },
   {
@@ -17319,7 +17328,7 @@
     "certificates": [
       "Certificates/ch21_placement.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM008 · Session 057 · 16 December 2026 · Integrate the overlap of two arcs after taking complements. Independence and bounded third moments give finite-dimensional convergence. Dyadic control yields tightness and uniform integrability.",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.THM008 · Session 057 · 16 December 2026 · Integrate the overlap of two arcs after taking complements. Independence and bounded third moments give finite-dimensional convergence. Dyadic control yields tightness and uniform integrability. · Session 076 · The continuous discrepancy of a typical translate.",
     "supersedes": null
   },
   {
@@ -17349,7 +17358,7 @@
       "Certificates/ch21_placement.py",
       "Certificates/book7_regression.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP008 · Session 057 · 16 December 2026 · The inverse step gives a floor difference. Conversely each column must hit its own ceiling. Prefix errors then occupy consecutive residues, and the shifted overlap forces the signed inverse.",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.PROP008 · Session 057 · 16 December 2026 · The inverse step gives a floor difference. Conversely each column must hit its own ceiling. Prefix errors then occupy consecutive residues, and the shifted overlap forces the signed inverse. · Session 076 · A stride for every clipped column.",
     "supersedes": null
   },
   {
@@ -17400,7 +17409,7 @@
     "certificates": [
       "Certificates/ch21_placement.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR008 · Session 057 · 16 December 2026 · Separate the five observations in (63). Use opposite ordering for full relative rows and consecutive indices for capped columns. Iterated Hölder combines mean-square gains across overlapping supports.",
+    "review": "PROOF_AUDIT.md · Session 022 · 13 December 2026 · CH21.COR008 · Session 057 · 16 December 2026 · Separate the five observations in (63). Use opposite ordering for full relative rows and consecutive indices for capped columns. Iterated Hölder combines mean-square gains across overlapping supports. · Session 076 · Exact energy with overlapping directions.",
     "supersedes": null
   },
   {
@@ -20698,7 +20707,7 @@
       "Certificates/ch03_blocks.py",
       "Certificates/ch24_review_gh.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR008 · Session 061 · Choose one or three triples per residue on each late seed. Removing the last three X letters and their waits recovers that seed, so restoring the rays gives (64a). The 27-class certificate rules out cancellation of late mass by the root-cell error. The nine-step cost estimate bounds the fastest possible rate separately.",
+    "review": "PROOF_AUDIT.md · Session 025 · 13 December 2026 · CH24.COR008 · Session 061 · Choose one or three triples per residue on each late seed. Removing the last three X letters and their waits recovers that seed, so restoring the rays gives (64a). The 27-class certificate rules out cancellation of late mass by the root-cell error. The nine-step cost estimate bounds the fastest possible rate separately. · Session 083 · Formula destinations",
     "supersedes": null
   },
   {
@@ -20902,7 +20911,7 @@
     "certificates": [
       "Certificates/ch09_moments.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.1 · 13 December 2026 · CH09.THM020 · Session 049 · 15 December 2026 · Book III proof review",
+    "review": "PROOF_AUDIT.md · Session 025.1 · 13 December 2026 · CH09.THM020 · Session 049 · 15 December 2026 · Book III proof review · Session 072 · Scope and evidence review",
     "supersedes": null
   },
   {
@@ -21333,7 +21342,7 @@
       "Certificates/ch09_moments.py",
       "Certificates/ch09_runway.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.COR007 · Session 049 · 15 December 2026 · Book III proof review",
+    "review": "PROOF_AUDIT.md · Session 025.3 · 13 December 2026 · CH09.COR007 · Session 049 · 15 December 2026 · Book III proof review · Session 083 · Formula destinations",
     "supersedes": null
   },
   {
@@ -22468,7 +22477,7 @@
       "Certificates/ch23_mersenne.py",
       "Certificates/ch23_review_n.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM030 · Session 060 · Check cyclic carries including the wrap to bit zero. A shared modulus must be smaller than the smaller factor, excluding every axis above half the exponent.",
+    "review": "PROOF_AUDIT.md · Session 025.8 · 14 December 2026 · CH23.THM030 · Session 060 · Check cyclic carries including the wrap to bit zero. A shared modulus must be smaller than the smaller factor, excluding every axis above half the exponent. · Session 083 · Formula destinations",
     "supersedes": null
   },
   {
@@ -23680,7 +23689,7 @@
     "certificates": [
       "Certificates/ch25_pairs.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 031 · 14 December 2026 · CH25.THM005 · Session 062 · Summable two-sided tails give the Haar conclusion. The shift boundary costs at most its length. Squaring the local correction and applying Cauchy yields (52a). At cutoff six the exact second moment of the passing density is 26/1125. Every fixed integer has a positive proportion of fractional deficits in every sufficiently late doubling interval.",
+    "review": "PROOF_AUDIT.md · Session 031 · 14 December 2026 · CH25.THM005 · Session 062 · Summable two-sided tails give the Haar conclusion. The shift boundary costs at most its length. Squaring the local correction and applying Cauchy yields (52a). At cutoff six the exact second moment of the passing density is 26/1125. Every fixed integer has a positive proportion of fractional deficits in every sufficiently late doubling interval. Session 081 · For the quarter-mean tails apply (14) to the Goldbach core and Sophie Germain tests and (45) to consecutive gaps. At t = 10/3, δ = 1/8 the cutoff fraction is 7/16. Equation (29) concerns a fixed ceiling including the edge count.",
     "supersedes": null
   },
   {
@@ -25501,7 +25510,7 @@
     "certificates": [
       "Certificates/ch25_witnesses.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.COR008 · Session 062 · The uniform bounds in (15a), (76a) and (84a) apply after conditioning through the stipulated smaller cutoff. An unspecified failure instead uses a union bound. The widened price ranges apply to the same separated intersections. The adjacent-index matching in (218) uses a separate argument.",
+    "review": "PROOF_AUDIT.md · Session 035 · 14 December 2026 · CH25.COR008 · Session 062 · The uniform bounds in (15a), (76a) and (84a) apply after conditioning through the stipulated smaller cutoff. An unspecified failure instead uses a union bound. The widened price ranges apply to the same separated intersections. The adjacent-index matching in (218) uses a separate argument. · Session 083 · Formula destinations",
     "supersedes": null
   },
   {
@@ -26463,7 +26472,7 @@
       "Certificates/ch26_window.py",
       "Certificates/ch26_review_early.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.COR007 · Session 062 · Equation (121a) adds the actual missing length divided by the abundancy ratio to the measured excess. The correction vanishes throughout the required half-window on records. The resulting relative excess equals (11a) and (43a). Rational bounds give a negative gap at the excluded 5040 and positive gaps on the twenty records through 21621600. The universal sign stays open.",
+    "review": "PROOF_AUDIT.md · Session 037 · 14 December 2026 · CH26.COR007 · Session 062 · Equation (121a) adds the actual missing length divided by the abundancy ratio to the measured excess. The correction vanishes throughout the required half-window on records. The resulting relative excess equals (11a) and (43a). Rational bounds give a negative gap at the excluded 5040 and positive gaps on the twenty records through 21621600. Session 105 · The verified Riemann hypothesis gives the universal sign through Robin’s criterion, independently of these finite checks.",
     "supersedes": null
   },
   {
@@ -26630,7 +26639,7 @@
       "Certificates/ch26_optimum.py",
       "Certificates/ch26_review_late.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.PROP009 · Session 062 · Test the actual charge after the tangent test. Independent intersection of (133a) avoids any ordering comparisons between rates. Both candidates survive at 29 and 97. The multipliers 1440 and 259459200 win, in opposite positions. At 13 the winner uses 24.",
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.PROP009 · Session 062 · Test the actual charge after the tangent test. Independent intersection of (133a) avoids any ordering comparisons between rates. Both candidates survive at 29 and 97. The multipliers 1440 and 259459200 win, in opposite positions. At 13 the winner uses 24. · Session 072 · Scope and evidence review",
     "supersedes": null
   },
   {
@@ -26936,7 +26945,7 @@
     "certificates": [
       "Certificates/ch26_optimum.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.COR010 · Session 062 · Repeated integration by parts gives a signed remainder for each fixed order. Expand the radius equation separately from the factorial series. The negative first correction gives eventual approach from below. At 101 the exact scaled cost is still above the limit.",
+    "review": "PROOF_AUDIT.md · Session 038 · 14 December 2026 · CH26.COR010 · Session 062 · Repeated integration by parts gives a signed remainder for each fixed order. Expand the radius equation separately from the factorial series. The negative first correction gives eventual approach from below. At 101 the exact scaled cost is still above the limit. · Session 083 · Formula destinations",
     "supersedes": null
   },
   {
@@ -27458,7 +27467,7 @@
       "Certificates/ch26_margin.py",
       "Certificates/ch26_review_late.py"
     ],
-    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.THM021 · Session 062 · Under RH vanishing log cell widths and uniform convergence allow averages at arbitrary starting points. The finite recurrence in (265a)–(265c) recovers the margin with an explicit boundary error for each fixed radius. The radius-one weights are 8, 20 and 8 divided by 17. Independent rational tests verify 4,355 coefficients through radius 64. Sharpness concerns only sequences with bounded endpoints.",
+    "review": "PROOF_AUDIT.md · Session 039 · 15 December 2026 · CH26.THM021 · Session 062 · Under RH vanishing log cell widths and uniform convergence allow averages at arbitrary starting points. The finite recurrence in (265a)–(265c) recovers the margin with an explicit boundary error for each fixed radius. The radius-one weights are 8, 20 and 8 divided by 17. Independent rational tests verify 4,355 coefficients through radius 64. Sharpness concerns only sequences with bounded endpoints. · Session 072 · Scope and evidence review",
     "supersedes": null
   },
   {

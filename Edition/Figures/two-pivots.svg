@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="828" height="526" viewBox="0 0 828 526" role="img" aria-labelledby="fold-title fold-desc">
+<title id="fold-title">Two mirrors turn the seven-clock into a path</title>
+<desc id="fold-desc">Alternating pivots plus two and minus two visit 5, 6, 4, 0, 3, 1, 2. Seven rejects residues 6 and 1. Five physical centres occupy the first four positions and the last position. Nonzero edge terms are minus one and minus two.</desc>
+<rect width="828" height="526" rx="14" fill="#f3f5ef"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#143543">
+<text x="34" y="41" font-size="17" font-weight="bold" letter-spacing="2" fill="#056960">FINOGA · THE SEVEN-CLOCK</text>
+<text x="34" y="88" font-family="Georgia, serif" font-size="36" font-weight="bold">Two mirrors make one path</text>
+<text x="34" y="124" font-size="20">Alternate the pivots +2 and −2. Seven strikes the two shaded residues.</text>
+<path d="M90 197h108 M306 197h108 M522 197h108" stroke="#006d64" stroke-width="5"/>
+<path d="M198 197h108 M414 197h108 M630 197h108" stroke="#435da0" stroke-width="5" stroke-dasharray="9 4"/>
+<g text-anchor="middle" font-weight="bold">
+<text x="144" y="182" font-size="18" fill="#006d64">+2</text>
+<text x="252" y="182" font-size="18" fill="#435da0">−2</text>
+<text x="360" y="182" font-size="18" fill="#006d64">+2</text>
+<text x="468" y="182" font-size="18" fill="#435da0">−2</text>
+<text x="576" y="182" font-size="18" fill="#006d64">+2</text>
+<text x="684" y="182" font-size="18" fill="#435da0">−2</text>
+<circle cx="90" cy="197" r="26" fill="white" stroke="#839e9d" stroke-width="2"/><text data-tick="5" x="90" y="205" font-size="24" fill="#143543">5</text>
+<circle cx="198" cy="197" r="26" fill="#993a15" stroke="#993a15" stroke-width="2"/><text data-tick="6" x="198" y="205" font-size="24" fill="white">6</text>
+<circle cx="306" cy="197" r="26" fill="white" stroke="#839e9d" stroke-width="2"/><text data-tick="4" x="306" y="205" font-size="24" fill="#143543">4</text>
+<circle cx="414" cy="197" r="26" fill="white" stroke="#839e9d" stroke-width="2"/><text data-tick="0" x="414" y="205" font-size="24" fill="#143543">0</text>
+<circle cx="522" cy="197" r="26" fill="white" stroke="#839e9d" stroke-width="2"/><text data-tick="3" x="522" y="205" font-size="24" fill="#143543">3</text>
+<circle cx="630" cy="197" r="26" fill="#993a15" stroke="#993a15" stroke-width="2"/><text data-tick="1" x="630" y="205" font-size="24" fill="white">1</text>
+<circle cx="738" cy="197" r="26" fill="white" stroke="#839e9d" stroke-width="2"/><text data-tick="2" x="738" y="205" font-size="24" fill="#143543">2</text>
+</g>
+<text x="34" y="262" font-size="18" font-weight="bold">Visits after two, three and five on the physical window</text>
+<g text-anchor="middle" font-size="21" font-weight="bold">
+<text data-count="1" x="90" y="294" fill="#143543">1</text>
+<text data-count="1" x="198" y="294" fill="#143543">1</text>
+<text data-count="1" x="306" y="294" fill="#143543">1</text>
+<text data-count="1" x="414" y="294" fill="#143543">1</text>
+<text data-count="0" x="522" y="294" fill="#516873">0</text>
+<text data-count="0" x="630" y="294" fill="#516873">0</text>
+<text data-count="1" x="738" y="294" fill="#143543">1</text>
+</g>
+<path d="M34 310H794" stroke="#b8ccc7" stroke-width="2"/>
+<text x="34" y="345" font-size="19">On each edge multiply the left count minus the right by the number below.</text>
+<g text-anchor="middle" font-size="22" font-weight="bold">
+<text data-prefix="-2" x="144" y="382" fill="#006d64">−2</text>
+<text data-prefix="3" x="252" y="382" fill="#435da0">+3</text>
+<text data-prefix="1" x="360" y="382" fill="#006d64">+1</text>
+<text data-prefix="-1" x="468" y="382" fill="#435da0">−1</text>
+<text data-prefix="-3" x="576" y="382" fill="#006d64">−3</text>
+<text data-prefix="2" x="684" y="382" fill="#435da0">+2</text>
+<rect x="110" y="396" width="68" height="38" rx="7" fill="#e0e9e3"/><text data-charge="0" x="144" y="422" fill="#415965">0</text>
+<rect x="218" y="396" width="68" height="38" rx="7" fill="#e0e9e3"/><text data-charge="0" x="252" y="422" fill="#415965">0</text>
+<rect x="326" y="396" width="68" height="38" rx="7" fill="#e0e9e3"/><text data-charge="0" x="360" y="422" fill="#415965">0</text>
+<rect x="434" y="396" width="68" height="38" rx="7" fill="#183a52"/><text data-charge="-1" x="468" y="422" fill="white">−1</text>
+<rect x="542" y="396" width="68" height="38" rx="7" fill="#e0e9e3"/><text data-charge="0" x="576" y="422" fill="#415965">0</text>
+<rect x="650" y="396" width="68" height="38" rx="7" fill="#183a52"/><text data-charge="-2" x="684" y="422" fill="white">−2</text>
+</g>
+<text x="34" y="467" font-size="19">The multiplier counts seven per shaded tick and subtracts two per tick so far.</text>
+<text x="34" y="503" font-size="22" font-weight="bold" fill="#00645e">The two jumps give −3. Seven takes (10 − 3) / 7 = 1 of the five visits.</text>
+</g></svg>

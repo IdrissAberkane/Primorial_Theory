@@ -1,0 +1,38 @@
+<section id="fp-lab" hidden aria-labelledby="fp-title">
+<h4 id="fp-title">Which residues reveal a difference?</h4>
+<p>Select any of the seven points to read its prime column. The six straight lines and the circle each join three points.</p>
+<div class="fp-prefs">
+<label>Signed weights
+<select id="fp-law">
+<option value="0">Three axes · mass 15</option>
+<option value="1" selected>Four or five axes · mass 56</option>
+<option value="2">Six axes · mass 119</option>
+<option value="3">Seven axes · mass 9</option>
+</select></label>
+<div class="fp-presets" aria-label="Examples">
+<button type="button" data-fp="7" data-law="0">On a line</button>
+<button type="button" data-fp="11" data-law="0">Off a line</button>
+<button type="button" data-fp="120" data-law="1">Four points</button>
+<button type="button" data-fp="127">All seven</button>
+</div></div>
+<div class="fp-summary" aria-live="polite">
+<span>Primes read<b id="fp-chosen"></b></span>
+<span>Largest cell error<b id="fp-peak"></b></span>
+<span>Projected TV<b id="fp-total"></b></span>
+</div>
+<div class="fp-view">
+<div>
+<div id="fp-points" role="group" aria-label="Points of the Fano plane">
+<svg viewBox="0 0 300 256" aria-hidden="true" fill="none" stroke="#69847f" stroke-width="1.8">
+<path d="M150 24 L32 228 H268 Z M150 24 V228 M32 228 L209 126 M268 228 L91 126"/>
+<circle cx="150" cy="160" r="68" stroke-dasharray="4 3"/>
+</svg></div>
+<p class="fp-small" id="fp-info"></p>
+</div>
+<div>
+<div class="fp-key fp-row"><span>Cell</span><span class="fp-neg">Loss</span><span>Excess</span><span>Net</span></div>
+<div id="fp-cells"></div>
+<p class="fp-small" id="fp-note"></p>
+</div>
+</div>
+</section>

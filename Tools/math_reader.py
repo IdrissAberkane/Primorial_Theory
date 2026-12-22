@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import re
 
+from edition_register import edition_stamp
 from corpus import ROOT, require, sha
 from edition_math import MATH, TAG, RATIO, prepare
 from foreword_reader import fragment
@@ -223,13 +224,16 @@ def reader():
 {passages}</section>''')
     css = '\n'.join((TOOLS/name).read_text() for name in ('foreword.css','math_reader.css'))
     js = (TOOLS/'primorial_tensor.js').read_text()
+    version,stamp,iso=edition_stamp()
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
+<meta name="version" content="{version}">
+<meta name="date" content="{iso}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
-<title>Primorial Theory · Six readings in arithmetic</title><style>{css}</style></head>
+<title>Primorial Theory · {version} · Six readings in arithmetic</title><style>{css}</style></head>
 <body><main id="contents">
-<div class="fw-mast"><strong>Primorial Theory</strong><span>v.0.1 · Selected readings</span></div>
+<div class="fw-mast"><strong>Primorial Theory</strong><span>{version} · Selected readings</span></div>
 <header class="pt-cover"><p>One integer leaves a clue at every prime.</p>
 <h1>How much does a digit tell us?</h1>
 <figure><div class="pt-drawing" tabindex="0" role="group" aria-label="Residues of zero through twenty-nine">{strip()}{strip(True)}</div>
@@ -240,7 +244,7 @@ def reader():
 {fragment()}
 <div class="pt-turn"><a href="#contents">Contents ↑</a><a href="#CH01">Chapter 1 ↓</a></div>
 {''.join(sections)}
-<footer class="fw-mast"><span>Primorial Theory · v.0.1</span><a href="#contents">Contents ↑</a></footer>
+<footer class="fw-mast"><span>Primorial Theory · {version} · {stamp}</span><a href="#contents">Contents ↑</a></footer>
 </main><script>{js}</script></body></html>
 '''
 

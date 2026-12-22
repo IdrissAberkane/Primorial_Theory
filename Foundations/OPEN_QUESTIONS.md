@@ -77,7 +77,7 @@ Set $X=\sqrt n$. For the angles $[n]_q/q$ over a consecutive band of primes thro
 
 ### When do rigid packets admit simultaneous balance without logarithmic loss?
 
-CH17.THM008 chooses translations along a chain of refinements to control the energy at several observations. CH17.PROP008 supplies families of divisors for which every placement incurs a logarithmic loss in energy at some observation. Which restrictions on the observed divisors keep the factor bounded independently of their number?
+CH17.THM008 chooses translations along a chain of refinements to control the energy at several observations. CH17.PROP008 supplies families of divisors for which every placement incurs a logarithmic loss in energy at some observation. For requests with a bounded number of prime factors counted with multiplicity, join two primes when a requested divisor contains both. The loss is bounded uniformly in the number of packets and requests exactly when the primes can be ordered with a bounded number of earlier neighbours per prime. Which families admit a uniform bound when the number of prime factors in each request is unrestricted?
 
 ### Do short terminal samples of the assembled Mersenne angle fill the circle?
 
@@ -133,9 +133,9 @@ These are separate questions. For either family CH25.COR007 prices the requireme
 
 ### Is the Robin margin always strictly positive beyond 5040?
 
-With $\sigma(n)$ the sum of divisors, set $F(n)=\log(\sigma(n)/(n\log\log n))$. Robin’s criterion makes $\gamma-F(n)>0$ for every $n>5040$ equivalent to the Riemann hypothesis. CH26.THM001 reduces a first failure to a record. CH26.THM016 computes the least margin over integers supported on exactly the primes through $p$ for each prime $p\ge13$.
+Yes. Apply Robin’s criterion to the verified Riemann hypothesis. With $\sigma(n)$ the sum of divisors, set $F(n)=\log(\sigma(n)/(n\log\log n))$. Robin’s criterion makes $\gamma-F(n)>0$ for every $n>5040$ equivalent to the Riemann hypothesis. CH26.THM001 reduces a first failure to a record. CH26.THM016 computes the least margin over integers supported on exactly the primes through $p$ for each prime $p\ge13$.
 
-CH26.THM020 and CH26.COR014 give another equivalent target, $L_m<1$ for every sufficiently large integer $m$, using counts in the band from $m^2$ to $16m^2$. The equivalence is proved. Establishing that eventual bound remains the problem.
+CH26.THM020 and CH26.COR014 give another equivalent target, $L_m<1$ for every sufficiently large integer $m$, using counts in the band from $m^2$ to $16m^2$. Both assertions follow from the verified Riemann hypothesis. In fact the upper limit of $L_m$ is below $0.605$. This controls a weighted sum across the band. It gives no guarantee of a prime in each individual square interval.
 
 ## Shortcuts ruled out by counterexamples
 

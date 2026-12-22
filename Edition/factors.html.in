@@ -1,0 +1,22 @@
+<section hidden id="factor-lab" aria-labelledby="fa-title" data-find="Strike a prime and compare conditional negative mass with the conserved variance">
+<div class="ax-kicker">FINOGA · The actual factors</div>
+<h3 id="fa-title">Which rows disappear when you strike five?</h3>
+<p>Choose a window, then strike any prime below. Select it again to undo the strike. Move the right endpoint from 419 to 420 to include one more row.</p>
+<div id="fa-input">
+<label>Centres and cutoff<select id="fa-window"><option value="419">349–419 · p = 23</option><option value="420">349–420 · p = 23</option><option value="97">99–9408 · p = 97</option></select></label>
+<label>Exchangeable positions <output for="fa-length" id="fa-n">∞</output><input type="range" min="4" max="61" step="1" value="61" id="fa-length" aria-valuetext="Infinity"></label>
+</div>
+<div class="pv-buttons" id="fa-primes" role="group" aria-label="Prime strikes"></div>
+<div class="pv-buttons"><button type="button" id="fa-clear">Clear strikes</button><button type="button" id="fa-all">Strike all</button></div>
+<div aria-live="polite" aria-atomic="true">
+<p id="fa-sites"></p>
+<div class="pv-summary">
+<span>Rows · N<b id="fa-size"></b></span>
+<span>Incidences · A<b id="fa-A"></b></span>
+<span>Marked cost<b id="fa-cost"></b></span>
+<span>Sum · 3T<b id="fa-sum"></b></span>
+</div>
+<p id="fa-math"></p>
+<p id="fa-detail" class="pv-note"></p>
+</div>
+</section>

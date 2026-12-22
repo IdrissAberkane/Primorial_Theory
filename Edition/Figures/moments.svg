@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="358" viewBox="0 0 760 358" role="img" aria-labelledby="title description">
+<title id="title">The cost of a void at a given density floor</title>
+<desc id="description">Guaranteed powers of L for the number of forbidden classes. At a boundary, filled circles give powers of L log L. The next interval has a strictly smaller exponent.</desc>
+<rect width="760" height="358" fill="#faf8ef" rx="14"/>
+<g font-family="system-ui,sans-serif" fill="#1a3447" font-size="15">
+<text x="34" y="33" font-weight="bold" font-size="19">A higher density floor forces a larger class budget</text>
+<text x="35" y="59" font-size="14">Required power</text>
+<path d="M92 69V274H710" fill="none" stroke="#1a3447" stroke-width="1.5"/>
+<g stroke="#c6ced1" stroke-dasharray="3 4">
+<path d="M92 78H246V274 M92 176H246 M92 209H400V274 M92 225H400 M92 235H572V274 M92 241H572 M92 246H708"/>
+</g>
+<g text-anchor="end">
+<text x="80" y="83">1</text><text x="80" y="181">1/2</text><text x="80" y="214">1/3</text><text x="80" y="240">1/5</text>
+</g>
+<g text-anchor="middle">
+<text x="92" y="294">0</text><text x="246" y="294">1</text><text x="400" y="294">2</text><text x="572" y="294">3.117…</text><text x="708" y="294">4</text>
+<text x="400" y="333">Allowed log cost a</text>
+</g>
+<g fill="#faf8ef" stroke="#05716a" stroke-width="3">
+<path d="M92 78H246 M246 209H400 M400 235H572 M572 246H708" stroke-width="5"/>
+<circle cx="92" cy="78" r="4"/><circle cx="246" cy="78" r="5"/>
+<circle cx="246" cy="209" r="5"/><circle cx="400" cy="209" r="5"/>
+<circle cx="400" cy="235" r="5"/><circle cx="572" cy="235" r="5"/>
+<circle cx="572" cy="246" r="5"/>
+</g>
+<g fill="#aa3b11" stroke="#faf8ef" stroke-width="1">
+<circle cx="246" cy="176" r="6"/><circle cx="400" cy="225" r="6"/><circle cx="572" cy="241" r="5"/>
+<circle cx="433" cy="112" r="6"/>
+</g>
+<path d="M421 82H445" stroke="#05716a" stroke-width="5"/>
+<text x="458" y="87">Power of L</text><text x="458" y="117">Power of L log L at a boundary</text>
+<g fill="#92330c"><text x="258" y="168">1/2</text><text x="411" y="222">1/4</text><text x="583" y="228">1/6</text></g>
+<text x="638" y="266" fill="#05716a">1/7</text>
+</g></svg>

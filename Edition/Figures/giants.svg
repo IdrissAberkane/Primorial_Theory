@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 452" role="img" aria-labelledby="title desc">
+<title id="title">Which start can hide a void?</title>
+<desc id="desc">The common class modulo six has four voids among 35 starts. Modulo thirty the class of 72 has one void and the class of 90 has none.</desc>
+<rect width="640" height="452" rx="8" fill="#faf7ef"/>
+<g text-anchor="middle" font-family="Helvetica,Arial,sans-serif">
+<text x="320" y="35" font-size="26" fill="#183840" font-weight="700">Starts divisible by 6</text>
+<text x="320" y="67" font-size="22" fill="#183840" font-weight="400">4 empty windows among 35 starts</text>
+<path d="M320 84v307" stroke="#b3bcb3" stroke-width="2" stroke-dasharray="4 7"/>
+<text x="160" y="113" font-size="24" fill="#096352" font-weight="700">12 modulo 30</text>
+<text x="84" y="147" font-size="21" fill="#183840" font-weight="400">Start</text>
+<text x="199" y="147" font-size="21" fill="#183840" font-weight="400">Marks in 18</text>
+<text x="84" y="178" font-size="22" fill="#183840" font-weight="400">12</text>
+<text x="159" y="178" font-size="22" fill="#096352" font-weight="700">2</text>
+<circle cx="204" cy="170" r="8" fill="#096352"/>
+<circle cx="229" cy="170" r="8" fill="#096352"/>
+<text x="84" y="207" font-size="22" fill="#183840" font-weight="400">42</text>
+<text x="159" y="207" font-size="22" fill="#096352" font-weight="700">1</text>
+<circle cx="204" cy="199" r="8" fill="#096352"/>
+<rect x="37" y="214" width="246" height="28" rx="4" fill="#f5ddd3"/>
+<text x="84" y="236" font-size="22" fill="#183840" font-weight="700">72</text>
+<text x="159" y="236" font-size="22" fill="#963629" font-weight="700">0</text>
+<text x="225" y="236" font-size="20" fill="#963629" font-weight="700">empty</text>
+<text x="84" y="265" font-size="22" fill="#183840" font-weight="400">102</text>
+<text x="159" y="265" font-size="22" fill="#096352" font-weight="700">1</text>
+<circle cx="204" cy="257" r="8" fill="#096352"/>
+<text x="84" y="294" font-size="22" fill="#183840" font-weight="400">132</text>
+<text x="159" y="294" font-size="22" fill="#096352" font-weight="700">2</text>
+<circle cx="204" cy="286" r="8" fill="#096352"/>
+<circle cx="229" cy="286" r="8" fill="#096352"/>
+<text x="84" y="323" font-size="22" fill="#183840" font-weight="400">162</text>
+<text x="159" y="323" font-size="22" fill="#096352" font-weight="700">2</text>
+<circle cx="204" cy="315" r="8" fill="#096352"/>
+<circle cx="229" cy="315" r="8" fill="#096352"/>
+<text x="84" y="352" font-size="22" fill="#183840" font-weight="400">192</text>
+<text x="159" y="352" font-size="22" fill="#096352" font-weight="700">2</text>
+<circle cx="204" cy="344" r="8" fill="#096352"/>
+<circle cx="229" cy="344" r="8" fill="#096352"/>
+<text x="160" y="399" font-size="23" fill="#963629" font-weight="700">1 of 7 empty</text>
+<text x="480" y="113" font-size="24" fill="#096352" font-weight="700">0 modulo 30</text>
+<text x="404" y="147" font-size="21" fill="#183840" font-weight="400">Start</text>
+<text x="519" y="147" font-size="21" fill="#183840" font-weight="400">Marks in 18</text>
+<text x="404" y="178" font-size="22" fill="#183840" font-weight="400">0</text>
+<text x="479" y="178" font-size="22" fill="#096352" font-weight="700">2</text>
+<circle cx="524" cy="170" r="8" fill="#096352"/>
+<circle cx="549" cy="170" r="8" fill="#096352"/>
+<text x="404" y="207" font-size="22" fill="#183840" font-weight="400">30</text>
+<text x="479" y="207" font-size="22" fill="#096352" font-weight="700">1</text>
+<circle cx="524" cy="199" r="8" fill="#096352"/>
+<text x="404" y="236" font-size="22" fill="#183840" font-weight="400">60</text>
+<text x="479" y="236" font-size="22" fill="#096352" font-weight="700">1</text>
+<circle cx="524" cy="228" r="8" fill="#096352"/>
+<rect x="357" y="243" width="246" height="28" rx="4" fill="#d7ebe5"/>
+<text x="404" y="265" font-size="22" fill="#183840" font-weight="700">90</text>
+<text x="479" y="265" font-size="22" fill="#096352" font-weight="700">2</text>
+<circle cx="524" cy="257" r="8" fill="#096352"/>
+<circle cx="549" cy="257" r="8" fill="#096352"/>
+<text x="404" y="294" font-size="22" fill="#183840" font-weight="400">120</text>
+<text x="479" y="294" font-size="22" fill="#096352" font-weight="700">1</text>
+<circle cx="524" cy="286" r="8" fill="#096352"/>
+<text x="404" y="323" font-size="22" fill="#183840" font-weight="400">150</text>
+<text x="479" y="323" font-size="22" fill="#096352" font-weight="700">1</text>
+<circle cx="524" cy="315" r="8" fill="#096352"/>
+<text x="404" y="352" font-size="22" fill="#183840" font-weight="400">180</text>
+<text x="479" y="352" font-size="22" fill="#096352" font-weight="700">2</text>
+<circle cx="524" cy="344" r="8" fill="#096352"/>
+<circle cx="549" cy="344" r="8" fill="#096352"/>
+<text x="480" y="399" font-size="23" fill="#096352" font-weight="700">0 of 7 empty</text>
+<text x="320" y="434" font-size="20" fill="#183840" font-weight="400">Two of the five classes modulo 30</text>
+</g></svg>

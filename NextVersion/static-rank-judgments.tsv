@@ -1,0 +1,94 @@
+file	line	kind	role	observation	scope	conclusion	reason
+Beyond.md	24	theorem	caution	related	restricted	obstruction	The weighted two-arm comparison rules out one proposed coupling for the stated upper exponents.
+Beyond.md	35	lemma	tool	related	restricted	estimate	The base estimate gives a power saving for the two weighted progressions at every fixed exponent below 17/33.
+Bridge.md	33	theorem	transfer	related	restricted	estimate	Keep the narrow band explicit when comparing the corrected weighted sum with the twin term.
+CCT_geometry.md	73	theorem	transfer	physical	family	identity	At the physical direction no excluded endpoint can contribute a live strike below its prime square.
+CCT_geometry.md	100	theorem	transfer	related	family	estimate	Compare a general direction with its truncated rows using the least circular representative.
+CCT_geometry.md	121	theorem	foundation	related	general	identity	Averaging all directions recovers each section as a conditional mean and the joint correlation as a sum.
+CCT_geometry.md	132	theorem	transfer	related	general	identity	Integrate over the second point and keep the circular overlap kernel in each clock.
+Chronology.md	16	theorem	transfer	physical	family	estimate	Price the order and the choice of surviving side separately on the same stopped list.
+Clipping.md	15	theorem	transfer	physical	family	estimate	Use pre-test populations to bound the accumulated positive excess of the paired peak over individual departures.
+Cofactors.md	26	theorem	transfer	related	restricted	reduction	At the exact large-factor threshold a last pair would force a signed cofactor sum of the opposite sign.
+Coincidence.md	42	theorem	transfer	related	restricted	estimate	Separate genuine matches from false coincidences in almost all of the specified short intervals.
+Composite.md	24	lemma	foundation	related	family	identity	Remove the left rough composite cases with a right prime, counted by J minus M, from the right-prime total on the same rough subset.
+Composite.md	45	theorem	transfer	related	restricted	estimate	Compare the normalized excess over actual twins at the two stated levels only.
+Countertest.md	35	lemma	tool	model	restricted	ingredient	Positivity and decay of the delay function constrain both bounds in the comparison model.
+Countertest.md	96	lemma	tool	model	restricted	identity	The two integrals distinguish the two orders of selection in the signed matrix.
+Diagonal.md	26	lemma	foundation	related	restricted	identity	At full relative cutoffs the two signed weights differ by the parity of the number of distinct factors.
+Diagonal.md	51	theorem	transfer	related	restricted	identity	The paired matrix keeps the joint term explicit without assuming independent arms.
+Difference.md	37	theorem	transfer	related	restricted	identity	The same unknown weighted twin term appears in every entry of the two-population table up to the stated error.
+Dual.md	40	theorem	foundation	model	general	criterion	The fractional optimum allows a relaxed right label. Attainment with binary labels needs a separate argument.
+Faces.md	25	theorem	transfer	physical	restricted	obstruction	A large stopped cost would confine the selected favourable classes to a sparse set.
+Faces.md	38	lemma	tool	related	restricted	estimate	Selected classes have a lower count outside a quantified exceptional set of primes.
+FixedArm.md	25	theorem	caution	model	restricted	obstruction	An artificial right word can pass the specified progression tests with every left prime fixed and no matches.
+FixedArm.md	177	theorem	caution	model	restricted	obstruction	Prescribed integer cell totals remain compatible with the artificial construction in the permitted ranges.
+Frontier.md	7	theorem	transfer	related	family	estimate	Restoring the square-root strip changes the precision of the mirror estimate.
+Height.md	22	theorem	transfer	physical	family	estimate	A large weighted terminal contribution forces every common integer lift of the chosen residues to be large.
+Height.md	83	theorem	transfer	physical	restricted	estimate	Optimize the intersection estimate with an optional height bound on the same degrees.
+Hyperbola.md	12	theorem	tool	physical	restricted	estimate	Control missed peaks and double exits together for primes above a fixed positive power.
+Information.md	28	lemma	foundation	model	general	identity	Disjoint children separate the parent information from the conditional contribution.
+Information.md	98	theorem	transfer	related	restricted	estimate	Price both orientations and their intersection with one fixed set of coefficients.
+Integral.md	43	theorem	transfer	model	general	criterion	For at least three pairwise coprime moduli, binary weights permit exact recovery beyond the real rank bound.
+Intersections.md	22	theorem	transfer	related	restricted	estimate	The error permits one maximum per modulus. Adding all sections separately changes the bound.
+Isolation.md	11	lemma	case	related	finite	criterion	Excluding the factor five resolves the remaining ambiguity in the small projection example.
+Isolation.md	45	theorem	transfer	related	restricted	estimate	A common list of auxiliary primes separates competing sites after removing the stated exceptional set.
+Kernel.md	26	lemma	foundation	physical	family	identity	Divide by the scale after the test. The physical integral then telescopes to the final count.
+Margins.md	39	theorem	caution	related	restricted	obstruction	A restricted class of weighted margins misses the divisibilities needed for the target.
+Marks.md	34	lemma	tool	related	restricted	estimate	A marked companion changes the conditioning in the two opposite orientations.
+Marks.md	78	theorem	transfer	related	restricted	estimate	The two certified sets of prices give separate floors for the refined observation.
+Masks.md	15	theorem	transfer	related	family	identity	The two single-arm counts and the twin total fix the difference between the two menu counts.
+Masks.md	44	theorem	tool	related	restricted	estimate	Track the absolute error uniformly over the stated small menus. Relative precision would require a denominator.
+Mirrors.md	23	lemma	foundation	related	family	identity	Separate the single-prime-power part before identifying the parity term of the complementary pairs.
+Mirrors.md	41	lemma	tool	related	restricted	identity	Localize the surviving signed weight by an alternating sum over the remaining factors.
+Options.md	27	theorem	foundation	physical	general	criterion	One maximizing cut determines how the deficit changes under every restriction of the same family.
+OrderCases.md	36	lemma	tool	related	family	criterion	The one-step maximum over assignments is explicit. Optimal choices at different steps can conflict.
+Orders.md	22	theorem	transfer	related	family	identity	On actual addresses keep the correction for sites whose first strike changes sides with the order.
+Orders.md	37	theorem	transfer	related	family	identity	A complete grid prices the ordering without prescribing the physical start.
+Orders.md	79	lemma	tool	model	general	criterion	Cycle consistency and the component count determine the number of admissible sign assignments.
+Orphans.md	52	lemma	tool	model	restricted	criterion	The displayed inverse-square bound licenses the optimizing assignment for one direction.
+Partitions.md	21	lemma	caution	model	restricted	obstruction	A signed change can preserve all the specified observations of small sublists.
+Partitions.md	62	theorem	transfer	model	general	identity	With at least two unused pieces the extension coefficients cancel for every prescribed partial grouping.
+Partner_echo.md	25	lemma	foundation	physical	family	identity	Separate the prediction from the individual arms and the residual joint observation before pricing either.
+Partner_echo.md	49	theorem	transfer	physical	restricted	estimate	The accumulated uniform error controls the separate-arm term only. The joint residual remains.
+Partner_target.md	53	lemma	foundation	physical	family	estimate	The early survivor floor prevents a crossing before the certified prefix and calibrates the endpoint counts.
+Partner_target.md	67	lemma	tool	physical	family	estimate	The entire early partner cost stays bounded even as the prime list grows.
+Partner_target.md	85	theorem	transfer	physical	family	reduction	Only large peaks on small remaining populations can carry a positive fraction of the logarithmic cost.
+Partner_target.md	116	theorem	foundation	physical	family	estimate	Compare the signed physical total with the population ratio after the last included strike, allowing the vanishing error.
+Phases.md	29	lemma	transfer	related	restricted	identity	When a fifth factor cannot fit, keep the four-factor contribution and subtract half the two-against-three term.
+Power.md	16	theorem	transfer	physical	restricted	reduction	A sufficiently large positive auxiliary count implies the strict quarter along a subsequence.
+Power.md	55	theorem	transfer	physical	restricted	estimate	A floor on the reported upper bounds forces a correction between the auxiliary count and actual twins.
+Prefix_integral.md	10	theorem	foundation	physical	restricted	estimate	The two forbidden classes leave a positive fraction of the reference at the specified logarithmic ratio.
+Pressure.md	15	lemma	tool	related	restricted	estimate	Form the moment test with the two repeated-hit corrections on the same centres.
+Pressure.md	47	theorem	transfer	related	restricted	identity	One common reference budget prevents charging the four-factor correction twice.
+Pressure.md	71	theorem	transfer	related	restricted	obstruction	A negligible twin count on the chosen sequence forces a second-order deficit there.
+Product.md	39	theorem	transfer	physical	family	criterion	Two integers per part bound the stopped cost by a product. Keep the crossing prime and the positive entrance.
+Quarter.md	35	lemma	tool	physical	restricted	estimate	A local upper price needs the four population bounds simultaneously for every residue.
+Quarter.md	52	lemma	transfer	physical	restricted	estimate	A history controls the remaining charge through the joint loss of paired and individual survivors.
+Ramsey_energy.md	38	lemma	tool	physical	restricted	estimate	The two-clock intersection bound is uniform over the chosen phases in the stated late range.
+Ramsey_energy.md	84	theorem	transfer	physical	family	estimate	A common late population pays for singly assigned sites and for overlaps between different clocks.
+Rank.md	29	theorem	foundation	related	family	criterion	An extra ternary digit can determine a real profile even when the horizontal counts leave ambiguity.
+Reflection.md	59	theorem	transfer	related	restricted	identity	Compare the two weight systems on the same centres at the fixed modulus.
+Resolution.md	11	theorem	caution	model	restricted	obstruction	A single artificial binary word can satisfy all the coarse margins without a match.
+Rotation.md	18	theorem	transfer	related	family	estimate	A selected cyclic order can have bounded phase excess. This leaves the actual increasing order open.
+Sections.md	19	lemma	foundation	related	general	identity	Compatible refinements distribute viable lifts evenly over viable parents.
+Sections.md	25	theorem	transfer	related	restricted	estimate	Localize the two-composite comparison to viable arithmetic sections at the classical level.
+Separation.md	72	lemma	tool	model	general	criterion	Enough edges allow selection on one side with a cap on incidence at each target.
+Short.md	15	lemma	transfer	related	restricted	estimate	Shortening one or both relative cutoffs keeps the stated weighted signal.
+Shuffle.md	30	theorem	transfer	physical	family	transfer	A common loss controls alternative orders after clipping. The increasing order can still be exceptional.
+Signs.md	18	theorem	tool	related	restricted	estimate	A single exceptional set of logarithmic density zero remains in the four parity comparisons.
+Squares.md	30	lemma	transfer	related	family	identity	Read both arms on the common branch before subtracting the one-arm contributions.
+Squares.md	93	lemma	foundation	related	general	criterion	The zero conditional means and zero total fix four prices once the double pass has unit value.
+Stability.md	19	theorem	caution	related	restricted	obstruction	Even close linear approximation of the left prime indicator requires exponentially large total absolute coefficients.
+Stability.md	57	lemma	tool	related	restricted	estimate	A positive correlation with the actual prime indicator supplies the interpolation test.
+Static.md	33	lemma	tool	related	restricted	ingredient	A fifth factor would exceed the window. This limits the grades on each surviving arm.
+Static.md	58	lemma	tool	related	restricted	identity	Recover the two corrections from repeated incidences before pooling the arms.
+Static.md	94	theorem	transfer	related	restricted	identity	The physical lower bound leaves a specific product of corrections for exact equality.
+StaticBlocks.md	29	theorem	transfer	physical	restricted	transfer	Compare the two maxima after a common truncation and keep the original stopping convention.
+Terminal.md	46	lemma	foundation	physical	general	criterion	Maximum excess over capacities counts exactly the demand that must remain unmatched.
+Terminal.md	59	lemma	transfer	physical	general	criterion	One assignment attaining every suffix optimum gives the weighted deficit.
+Threshold.md	37	lemma	tool	physical	restricted	estimate	Use the squared exit weights only with a positive final population.
+Threshold.md	55	lemma	tool	related	family	estimate	The two-class sieve supplies an upper bound with a specified prime cutoff.
+Top.md	47	lemma	tool	physical	restricted	estimate	At a maximizing phase use the union of possible offsets to price both sources of loss.
+Top.md	84	theorem	tool	physical	restricted	estimate	The end strip needs a separate bound at the two-thirds exponent.
+Top.md	103	theorem	transfer	physical	restricted	transfer	In a twin-free window, entering the final strip of width at most z^(2/3) converts the stopped maximum there into a logarithmic population ratio up to vanishing error.
+Triangle.md	13	theorem	transfer	physical	family	estimate	Price the last exits by the area available to their two factors. Keep stronger analytic inputs separate.

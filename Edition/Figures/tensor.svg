@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="tensor-title tensor-desc">
+<title id="tensor-title">A ternary carry and an eight-site window</title><desc id="tensor-desc">17 has base three digits 122. The successor 18 has digits 200. Modulo three the eight successive sites from 17 through 24 give two complete turns and final residues two and zero.</desc>
+<rect width="1000" height="490" rx="14" fill="#f8fafc"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="35" y="47" text-anchor="start" font-size="29" fill="#142f46" font-weight="700">One step through the ternary digits</text>
+<text x="35" y="136" text-anchor="start" font-size="39" fill="#142f46" font-weight="700">17</text>
+<text x="106" y="136" text-anchor="middle" font-size="29" fill="#4f6479" font-weight="400">=</text>
+<rect x="145" y="88" width="70" height="69" rx="8" fill="#215f97"/>
+<text x="180" y="135" text-anchor="middle" font-size="37" fill="#ffffff" font-weight="700">1</text>
+<text x="180" y="182" text-anchor="middle" font-size="18" fill="#4f6479" font-weight="400">nines</text>
+<rect x="224" y="88" width="70" height="69" rx="8" fill="#215f97"/>
+<text x="259" y="135" text-anchor="middle" font-size="37" fill="#ffffff" font-weight="700">2</text>
+<text x="259" y="182" text-anchor="middle" font-size="18" fill="#4f6479" font-weight="400">threes</text>
+<rect x="303" y="88" width="70" height="69" rx="8" fill="#14685d"/>
+<text x="338" y="135" text-anchor="middle" font-size="37" fill="#ffffff" font-weight="700">2</text>
+<text x="338" y="182" text-anchor="middle" font-size="18" fill="#4f6479" font-weight="400">units</text>
+<text x="589" y="136" text-anchor="start" font-size="39" fill="#142f46" font-weight="700">18</text>
+<text x="660" y="136" text-anchor="middle" font-size="29" fill="#4f6479" font-weight="400">=</text>
+<rect x="699" y="88" width="70" height="69" rx="8" fill="#215f97"/>
+<text x="734" y="135" text-anchor="middle" font-size="37" fill="#ffffff" font-weight="700">2</text>
+<text x="734" y="182" text-anchor="middle" font-size="18" fill="#4f6479" font-weight="400">nines</text>
+<rect x="778" y="88" width="70" height="69" rx="8" fill="#215f97"/>
+<text x="813" y="135" text-anchor="middle" font-size="37" fill="#ffffff" font-weight="700">0</text>
+<text x="813" y="182" text-anchor="middle" font-size="18" fill="#4f6479" font-weight="400">threes</text>
+<rect x="857" y="88" width="70" height="69" rx="8" fill="#14685d"/>
+<text x="892" y="135" text-anchor="middle" font-size="37" fill="#ffffff" font-weight="700">0</text>
+<text x="892" y="182" text-anchor="middle" font-size="18" fill="#4f6479" font-weight="400">units</text>
+<path d="M435 123 L559 123" stroke="#914717" stroke-width="3" fill="none"/>
+<path d="M546 114 L559 123" stroke="#914717" stroke-width="3" fill="none"/>
+<path d="M546 132 L559 123" stroke="#914717" stroke-width="3" fill="none"/>
+<text x="497" y="105" text-anchor="middle" font-size="23" fill="#914717" font-weight="700">+1</text>
+<text x="497" y="158" text-anchor="middle" font-size="19" fill="#914717" font-weight="400">carry</text>
+<path d="M35 206 L965 206" stroke="#d1dae4" stroke-width="2" fill="none"/>
+<text x="35" y="247" text-anchor="start" font-size="27" fill="#142f46" font-weight="700">Eight visits modulo 3</text>
+<text x="165" y="290" text-anchor="middle" font-size="21" fill="#4f6479" font-weight="400">17</text>
+<rect x="116" y="306" width="98" height="60" rx="8" fill="#14685d"/>
+<text x="165" y="347" text-anchor="middle" font-size="32" fill="#ffffff" font-weight="700">2</text>
+<text x="272" y="290" text-anchor="middle" font-size="21" fill="#4f6479" font-weight="400">18</text>
+<rect x="223" y="306" width="98" height="60" rx="8" fill="#14685d"/>
+<text x="272" y="347" text-anchor="middle" font-size="32" fill="#ffffff" font-weight="700">0</text>
+<text x="379" y="290" text-anchor="middle" font-size="21" fill="#4f6479" font-weight="400">19</text>
+<rect x="330" y="306" width="98" height="60" rx="8" fill="#14685d"/>
+<text x="379" y="347" text-anchor="middle" font-size="32" fill="#ffffff" font-weight="700">1</text>
+<text x="486" y="290" text-anchor="middle" font-size="21" fill="#4f6479" font-weight="400">20</text>
+<rect x="437" y="306" width="98" height="60" rx="8" fill="#14685d"/>
+<text x="486" y="347" text-anchor="middle" font-size="32" fill="#ffffff" font-weight="700">2</text>
+<text x="593" y="290" text-anchor="middle" font-size="21" fill="#4f6479" font-weight="400">21</text>
+<rect x="544" y="306" width="98" height="60" rx="8" fill="#14685d"/>
+<text x="593" y="347" text-anchor="middle" font-size="32" fill="#ffffff" font-weight="700">0</text>
+<text x="700" y="290" text-anchor="middle" font-size="21" fill="#4f6479" font-weight="400">22</text>
+<rect x="651" y="306" width="98" height="60" rx="8" fill="#14685d"/>
+<text x="700" y="347" text-anchor="middle" font-size="32" fill="#ffffff" font-weight="700">1</text>
+<text x="807" y="290" text-anchor="middle" font-size="21" fill="#4f6479" font-weight="400">23</text>
+<rect x="758" y="306" width="98" height="60" rx="8" fill="#914717"/>
+<text x="807" y="347" text-anchor="middle" font-size="32" fill="#ffffff" font-weight="700">2</text>
+<text x="914" y="290" text-anchor="middle" font-size="21" fill="#4f6479" font-weight="400">24</text>
+<rect x="865" y="306" width="98" height="60" rx="8" fill="#914717"/>
+<text x="914" y="347" text-anchor="middle" font-size="32" fill="#ffffff" font-weight="700">0</text>
+<text x="38" y="290" text-anchor="start" font-size="18" fill="#4f6479" font-weight="400">Site</text>
+<text x="38" y="342" text-anchor="start" font-size="18" fill="#142f46" font-weight="700">Digit</text>
+<path d="M116 383 L428 383" stroke="#14685d" stroke-width="3" fill="none"/>
+<text x="272.0" y="414" text-anchor="middle" font-size="20" fill="#14685d" font-weight="700">One of each</text>
+<path d="M437 383 L749 383" stroke="#14685d" stroke-width="3" fill="none"/>
+<text x="593.0" y="414" text-anchor="middle" font-size="20" fill="#14685d" font-weight="700">One of each</text>
+<path d="M758 383 L963 383" stroke="#914717" stroke-width="3" fill="none"/>
+<text x="860.5" y="414" text-anchor="middle" font-size="20" fill="#914717" font-weight="700">Edge</text>
+<text x="500" y="463" text-anchor="middle" font-size="22" fill="#142f46" font-weight="500">Counts for 0, 1, 2     •     3, 2, 3     •     Uniform share 8/3 per digit</text>
+</g>
+</svg>

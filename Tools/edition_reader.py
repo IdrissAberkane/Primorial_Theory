@@ -240,7 +240,7 @@ class Chapter(Render):
         return self.links.searchable('\n'.join(out))
 
 
-def title_page(subtitle,author,stamp,iso):
+def title_page(subtitle,author,version,stamp,iso):
     # One row of the wheel modulo 30. A tall tick marks a reduced residue.
     marks=''.join('<i'+(' class="ed-unit"' if n%2 and n%3 and n%5 else '')+'></i>' for n in range(30))
     return f'''<a href="#contents" class="ed-skip">Skip to contents</a>
@@ -254,7 +254,7 @@ def title_page(subtitle,author,stamp,iso):
 </form><a class="ed-fallback" href="#indexes">Indexes</a></div>
 </div></nav>
 <main><header class="ed-title">
-<div class="ed-eyebrow">Books I–IX &nbsp; · &nbsp; v.0.1</div>
+<div class="ed-eyebrow">Books I–IX &nbsp; · &nbsp; {version}</div>
 <h1>Primorial <em>Theory</em></h1>
 <p>{escape(subtitle)}</p>
 <p class="ed-author">{escape(author)}</p>
@@ -274,7 +274,7 @@ def preliminary(r,text):
 
 def directories(r,links):
     for kind,key,title,intro in [
-        ('figure','illustrations','Figures','The opening plates show the tensor, its residue matrix and the passage to the next prime.'),
+        ('figure','illustrations','Figures','The opening plates show the primorial tensor, its primorial matrix and the passage to the next prime.'),
         ('equation','equations','Numbered equations','Choose a chapter and a number to read the equation. Its number leads back to the result or chapter that contains it.')]:
         yield f'<section class="eb-index" id="{key}"><div class="eb-head"><h2>{title}</h2><a href="#contents">↑ Contents</a></div><p>{intro}</p>'
         if kind=='figure':
@@ -318,18 +318,19 @@ def pages():
     back=Back(r)
     fw,returns=connect(routes())
     front=(ROOT/'Foundations/FRONT_MATTER.md').read_text()
-    _,subtitle,author,stamp,iso,_=title_fields(front)
+    _,subtitle,author,version,stamp,iso,_=title_fields(front)
     css='\n'.join((TOOLS/f).read_text() for f in ('foreword.css','math_reader.css','proof_reader.css',
                                                    'edition_back.css','edition_reader.css'))
     yield f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="author" content="{escape(author)}">
+<meta name="version" content="{version}">
 <meta name="date" content="{iso}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
-<title>Primorial Theory</title><style>{css}</style></head>
+<title>Primorial Theory · {version} · {escape(stamp)}</title><style>{css}</style></head>
 <body id="top">'''
-    yield title_page(subtitle,author,stamp,iso)
+    yield title_page(subtitle,author,version,stamp,iso)
     yield fw
     yield from preliminary(r,front)
     yield back.contents()

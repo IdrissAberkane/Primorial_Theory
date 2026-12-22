@@ -1,0 +1,7 @@
+# Can the exceptional bottom of the Legendre interval erase the signed cost?
+
+The [complete proof](../Chapters/Precision.md) was read independently before integration. It uses a polynomial bound on the denominator of the count law. The structural steps are a small integer polynomial on a proper arc, a tilted Chebyshev test, a beta integral for the exact coefficient multiplier and a trace bound on the resulting matrix. The two sides of the arc estimate have separate roles. The low-frequency side uses the proposed saving in signed mass. The complement uses the integer polynomial. Their combination, after multiplication by the denominator, is strictly below one.
+
+The beta tilt remains central for every shift up to the recurrence degree, which is logarithmic in the word length. Thus the tail estimate is uniform and the trace uses the same recurrence for every column. The application uses the quantitative rate on the upper half, keeping the complete untrimmed uniform law. The iid comparison explains why a soft probability estimate alone would lose the conclusion.
+
+[Python](../Checks/precision.py) checks the finite example, coefficient extraction and a synthetic recurrence. [Lean](../Checks/precision.lean) checks the 37 histogram, its signed combination and the algebraic arc identity. The asymptotic proof is analytic. See the [bound for arbitrary priors](TransportWide.md) for a different question.

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-labelledby="name description">
+<title id="name">Eight prohibitions clear two intervals</title>
+<desc id="description">On the first and second rows, each numeral is the residue modulo five at that position. The forbidden ones and twos are filled. In the last row, the same six residues on clock 31 clear every remaining position in both intervals.</desc>
+<rect width="760" height="340" fill="#faf8ef" rx="14"/>
+<g font-family="system-ui, sans-serif" fill="#113c40">
+<text x="26" y="40" font-weight="680" font-size="24">Two windows, one set of prohibitions</text>
+<text x="26" y="79" font-size="15" font-weight="600">Local position</text>
+<path d="M25 92H735 M25 232H735" stroke="#bccbc4" stroke-width="1.5"/>
+<text x="26" y="127" font-weight="700" font-size="18">Sites 0–7</text>
+<text x="26" y="147" font-size="15">modulo 5</text>
+<text x="26" y="189" font-size="18" font-weight="700">Sites 31–38</text>
+<text x="26" y="209" font-size="15">modulo 5</text>
+<text x="26" y="262" font-size="18" font-weight="700">Both windows</text>
+<text x="26" y="283" font-size="15">modulo 31</text>
+<g text-anchor="middle" font-weight="650">
+<text x="202" y="79" font-size="16">0</text>
+<rect x="174" y="107" width="56" height="46" rx="7" fill="#e6ebe2"/><text x="202" y="137" font-size="21" fill="#415c59">0</text>
+<rect x="174" y="169" width="56" height="46" rx="7" fill="#08605c"/><text x="202" y="199" font-size="21" fill="#fff">1</text>
+<rect x="174" y="244" width="56" height="46" rx="7" fill="#994718"/><text x="202" y="274" font-size="21" fill="#fff">0</text>
+<text x="269" y="79" font-size="16">1</text>
+<rect x="241" y="107" width="56" height="46" rx="7" fill="#08605c"/><text x="269" y="137" font-size="21" fill="#fff">1</text>
+<rect x="241" y="169" width="56" height="46" rx="7" fill="#08605c"/><text x="269" y="199" font-size="21" fill="#fff">2</text>
+<rect x="241" y="244" width="56" height="46" rx="7" fill="#e6ebe2"/><text x="269" y="274" font-size="21" fill="#415c59">1</text>
+<text x="336" y="79" font-size="16">2</text>
+<rect x="308" y="107" width="56" height="46" rx="7" fill="#08605c"/><text x="336" y="137" font-size="21" fill="#fff">2</text>
+<rect x="308" y="169" width="56" height="46" rx="7" fill="#e6ebe2"/><text x="336" y="199" font-size="21" fill="#415c59">3</text>
+<rect x="308" y="244" width="56" height="46" rx="7" fill="#994718"/><text x="336" y="274" font-size="21" fill="#fff">2</text>
+<text x="403" y="79" font-size="16">3</text>
+<rect x="375" y="107" width="56" height="46" rx="7" fill="#e6ebe2"/><text x="403" y="137" font-size="21" fill="#415c59">3</text>
+<rect x="375" y="169" width="56" height="46" rx="7" fill="#e6ebe2"/><text x="403" y="199" font-size="21" fill="#415c59">4</text>
+<rect x="375" y="244" width="56" height="46" rx="7" fill="#994718"/><text x="403" y="274" font-size="21" fill="#fff">3</text>
+<text x="470" y="79" font-size="16">4</text>
+<rect x="442" y="107" width="56" height="46" rx="7" fill="#e6ebe2"/><text x="470" y="137" font-size="21" fill="#415c59">4</text>
+<rect x="442" y="169" width="56" height="46" rx="7" fill="#e6ebe2"/><text x="470" y="199" font-size="21" fill="#415c59">0</text>
+<rect x="442" y="244" width="56" height="46" rx="7" fill="#994718"/><text x="470" y="274" font-size="21" fill="#fff">4</text>
+<text x="537" y="79" font-size="16">5</text>
+<rect x="509" y="107" width="56" height="46" rx="7" fill="#e6ebe2"/><text x="537" y="137" font-size="21" fill="#415c59">0</text>
+<rect x="509" y="169" width="56" height="46" rx="7" fill="#08605c"/><text x="537" y="199" font-size="21" fill="#fff">1</text>
+<rect x="509" y="244" width="56" height="46" rx="7" fill="#994718"/><text x="537" y="274" font-size="21" fill="#fff">5</text>
+<text x="604" y="79" font-size="16">6</text>
+<rect x="576" y="107" width="56" height="46" rx="7" fill="#08605c"/><text x="604" y="137" font-size="21" fill="#fff">1</text>
+<rect x="576" y="169" width="56" height="46" rx="7" fill="#08605c"/><text x="604" y="199" font-size="21" fill="#fff">2</text>
+<rect x="576" y="244" width="56" height="46" rx="7" fill="#e6ebe2"/><text x="604" y="274" font-size="21" fill="#415c59">6</text>
+<text x="671" y="79" font-size="16">7</text>
+<rect x="643" y="107" width="56" height="46" rx="7" fill="#08605c"/><text x="671" y="137" font-size="21" fill="#fff">2</text>
+<rect x="643" y="169" width="56" height="46" rx="7" fill="#e6ebe2"/><text x="671" y="199" font-size="21" fill="#415c59">3</text>
+<rect x="643" y="244" width="56" height="46" rx="7" fill="#994718"/><text x="671" y="274" font-size="21" fill="#fff">7</text>
+</g>
+<text x="26" y="320" font-size="16">Dark cells are forbidden. Positions 1 and 6 are already covered in both windows.</text>
+</g></svg>

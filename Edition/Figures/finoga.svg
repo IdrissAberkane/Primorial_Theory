@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="510" viewBox="0 0 960 510" role="img" aria-labelledby="title desc">
+<title id="title">Two mirrors on the same seven positions</title>
+<desc id="desc">The occupied residues one and six trade places about zero. About one, one stays still and six moves to the vacant three. The two exchange defects are zero and one half.</desc>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="5.6" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#aa491d"/></marker></defs>
+<style>text{font-family:system-ui,sans-serif;fill:#14344a;text-anchor:middle;font-size:19px} .head{font-weight:680;font-size:24px}.tick{font-size:20px;font-weight:650}.sub{font-size:17px;fill:#46616b}.hit{fill:white}.note{font-weight:660;fill:#88401a}</style>
+<rect width="960" height="510" rx="18" fill="#f8f8f2"/>
+<path d="M480 32V477" stroke="#cdd7cf" stroke-width="1.5"/>
+<text class="head" x="244" y="46">Reflect about zero</text>
+<text class="sub" x="244" y="74">1 and 6 exchange places</text>
+<circle cx="244" cy="242" r="119" stroke="#94abae" stroke-width="2" fill="#fff"/>
+<path d="M244 85 L244 399" stroke="#476478" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M179.96 167.80 L308.04 167.80" stroke="#aa491d" stroke-width="3" marker-end="url(#tip)" marker-start="url(#tip)"/>
+<circle cx="244" cy="123" r="22" fill="#fcfcf8" stroke="#acbbba" stroke-width="1.6"/><text x="244" y="130.00" class="tick">0</text>
+<circle cx="337.04" cy="167.8" r="22" fill="#08655e" stroke="#08655e" stroke-width="1.6"/><text x="337.04" y="174.80" class="tick hit">1</text>
+<circle cx="360.02" cy="268.48" r="22" fill="#fcfcf8" stroke="#acbbba" stroke-width="1.6"/><text x="360.02" y="275.48" class="tick">2</text>
+<circle cx="295.63" cy="349.22" r="22" fill="#fcfcf8" stroke="#acbbba" stroke-width="1.6"/><text x="295.63" y="356.22" class="tick">3</text>
+<circle cx="192.37" cy="349.22" r="22" fill="#fcfcf8" stroke="#acbbba" stroke-width="1.6"/><text x="192.37" y="356.22" class="tick">4</text>
+<circle cx="127.98" cy="268.48" r="22" fill="#fcfcf8" stroke="#acbbba" stroke-width="1.6"/><text x="127.98" y="275.48" class="tick">5</text>
+<circle cx="150.96" cy="167.8" r="22" fill="#08655e" stroke="#08655e" stroke-width="1.6"/><text x="150.96" y="174.80" class="tick hit">6</text>
+<text x="244" y="438" class="note">Exchange defect  0</text><text x="244" y="470" class="sub">(1, 6) and (6, 1) are equally likely</text>
+<text class="head" x="716" y="46">Reflect about one</text>
+<text class="sub" x="716" y="74">6 moves to an empty place</text>
+<circle cx="716" cy="242" r="119" stroke="#94abae" stroke-width="2" fill="#fff"/>
+<path d="M838.75 144.11 L593.25 339.89" stroke="#476478" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M641.04 190.47 L749.55 326.55" stroke="#aa491d" stroke-width="3" marker-end="url(#tip)"/>
+<circle cx="716" cy="123" r="22" fill="#fcfcf8" stroke="#acbbba" stroke-width="1.6"/><text x="716" y="130.00" class="tick">0</text>
+<circle cx="809.04" cy="167.8" r="22" fill="#08655e" stroke="#08655e" stroke-width="1.6"/><text x="809.04" y="174.80" class="tick hit">1</text>
+<circle cx="832.02" cy="268.48" r="22" fill="#fcfcf8" stroke="#acbbba" stroke-width="1.6"/><text x="832.02" y="275.48" class="tick">2</text>
+<circle cx="767.63" cy="349.22" r="22" fill="#fff1d9" stroke="#aa491d" stroke-width="3"/><text x="767.63" y="356.22" class="tick">3</text>
+<circle cx="664.37" cy="349.22" r="22" fill="#fcfcf8" stroke="#acbbba" stroke-width="1.6"/><text x="664.37" y="356.22" class="tick">4</text>
+<circle cx="599.98" cy="268.48" r="22" fill="#fcfcf8" stroke="#acbbba" stroke-width="1.6"/><text x="599.98" y="275.48" class="tick">5</text>
+<circle cx="622.96" cy="167.8" r="22" fill="#08655e" stroke="#08655e" stroke-width="1.6"/><text x="622.96" y="174.80" class="tick hit">6</text>
+<text x="716" y="438" class="note">Exchange defect  1/2</text><text x="716" y="470" class="sub">(6, 3) occurs, (3, 6) never occurs</text>
+</svg>

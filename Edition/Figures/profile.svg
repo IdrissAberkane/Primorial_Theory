@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="828" height="640" viewBox="0 0 828 640" role="img" aria-labelledby="profile-title profile-desc">
+<title id="profile-title">How far can the shift move?</title>
+<desc id="profile-desc">The limiting Goldbach block ratio rises from 0.79305 at exponent one to 1.00259 at five fourths. It reaches the translated mean at about 1.24166. In a separate finite example at twelve the five lifts of two modulo six have counts four, six, three, five and six.</desc>
+<rect width="828" height="640" rx="14" fill="#f3f5ef"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#143543">
+<text x="34" y="40" text-anchor="start" font-size="18" font-weight="bold" font-family="Arial" fill="#006d64">FINOGA   ·   THE GOLDBACH BLOCK</text>
+<text x="34" y="86" text-anchor="start" font-size="38" font-weight="bold" font-family="Georgia" fill="#143543">How far can the shift move?</text>
+<text x="34" y="122" text-anchor="start" font-size="23" font-weight="bold" font-family="Arial" fill="#143543">Limiting ratio of the total to its translated mean</text>
+<path d="M96 340.0 L760 340.0" stroke="#adc3c2" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="84" y="347.0" text-anchor="end" font-size="19" font-weight="normal" font-family="Arial" fill="#143543">0.80</text>
+<path d="M96 250.0 L760 250.0" stroke="#adc3c2" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="84" y="257.0" text-anchor="end" font-size="19" font-weight="normal" font-family="Arial" fill="#143543">0.90</text>
+<path d="M96 160.0 L760 160.0" stroke="#006d64" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="84" y="167.0" text-anchor="end" font-size="19" font-weight="normal" font-family="Arial" fill="#143543">1.00</text>
+<path d="M96 147 L96 358" stroke="#adc3c2" stroke-width="1.5"/>
+<path d="M96 358 L760 358" stroke="#adc3c2" stroke-width="1.5"/>
+<path d="M96.0 358 L96.0 365" stroke="#adc3c2" stroke-width="1.5"/>
+<text x="96.0" y="387" text-anchor="middle" font-size="19" font-weight="normal" font-family="Arial" fill="#143543">1.00</text>
+<path d="M228.8 358 L228.8 365" stroke="#adc3c2" stroke-width="1.5"/>
+<text x="228.8" y="387" text-anchor="middle" font-size="19" font-weight="normal" font-family="Arial" fill="#143543">1.05</text>
+<path d="M361.6 358 L361.6 365" stroke="#adc3c2" stroke-width="1.5"/>
+<text x="361.6" y="387" text-anchor="middle" font-size="19" font-weight="normal" font-family="Arial" fill="#143543">1.10</text>
+<path d="M494.4 358 L494.4 365" stroke="#adc3c2" stroke-width="1.5"/>
+<text x="494.4" y="387" text-anchor="middle" font-size="19" font-weight="normal" font-family="Arial" fill="#143543">1.15</text>
+<path d="M627.2 358 L627.2 365" stroke="#adc3c2" stroke-width="1.5"/>
+<text x="627.2" y="387" text-anchor="middle" font-size="19" font-weight="normal" font-family="Arial" fill="#143543">1.20</text>
+<path d="M760.0 358 L760.0 365" stroke="#adc3c2" stroke-width="1.5"/>
+<text x="760.0" y="387" text-anchor="middle" font-size="19" font-weight="normal" font-family="Arial" fill="#143543">1.25</text>
+<polyline id="profile-curve" points="96.0,346.251 102.64,342.704 109.28,339.202 115.92,335.744 122.56,332.329 129.2,328.957 135.84,325.628 142.48,322.342 149.12,319.098 155.76,315.895 162.4,312.734 169.04,309.614 175.68,306.535 182.32,303.496 188.96,300.496 195.6,297.537 202.24,294.617 208.88,291.735 215.52,288.893 222.16,286.088 228.8,283.321 235.44,280.592 242.08,277.9 248.72,275.245 255.36,272.627 262.0,270.044 268.64,267.498 275.28,264.986 281.92,262.51 288.56,260.069 295.2,257.663 301.84,255.29 308.48,252.951 315.12,250.646 321.76,248.374 328.4,246.135 335.04,243.929 341.68,241.755 348.32,239.612 354.96,237.502 361.6,235.422 368.24,233.374 374.88,231.357 381.52,229.369 388.16,227.412 394.8,225.485 401.44,223.587 408.08,221.719 414.72,219.879 421.36,218.068 428.0,216.286 434.64,214.531 441.28,212.804 447.92,211.105 454.56,209.433 461.2,207.788 467.84,206.17 474.48,204.578 481.12,203.012 487.76,201.473 494.4,199.959 501.04,198.47 507.68,197.006 514.32,195.567 520.96,194.153 527.6,192.763 534.24,191.398 540.88,190.056 547.52,188.737 554.16,187.443 560.8,186.171 567.44,184.922 574.08,183.696 580.72,182.492 587.36,181.31 594.0,180.151 600.64,179.013 607.28,177.897 613.92,176.802 620.56,175.727 627.2,174.674 633.84,173.642 640.48,172.63 647.12,171.638 653.76,170.666 660.4,169.714 667.04,168.781 673.68,167.868 680.32,166.974 686.96,166.099 693.6,165.242 700.24,164.405 706.88,163.585 713.52,162.784 720.16,162.001 726.8,161.236 733.44,160.488 740.08,159.757 746.72,159.044 753.36,158.348 760.0,157.669" fill="none" stroke="#435da0" stroke-width="5"/>
+<circle cx="96" cy="346.251" r="6" fill="#006d64"/>
+<circle cx="627.2" cy="174.674" r="6" fill="#006d64"/>
+<circle cx="760.0" cy="157.669" r="6" fill="#006d64"/>
+<text x="121" y="345" text-anchor="start" font-size="20" font-weight="bold" font-family="Arial" fill="#006d64">0.79305</text>
+<text x="386" y="148" text-anchor="start" font-size="19" font-weight="bold" font-family="Arial" fill="#006d64">0.98370 at 1.20</text>
+<path d="M538 143 L622 171" stroke="#006d64" stroke-width="1.5"/>
+<text x="728" y="213" text-anchor="end" font-size="19" font-weight="bold" font-family="Arial" fill="#006d64">1.00259 at 1.25</text>
+<path d="M738 206 L759 166" stroke="#006d64" stroke-width="1.5"/>
+<text x="420" y="417" text-anchor="middle" font-size="20" font-weight="bold" font-family="Arial" fill="#143543">Exponent of the shift in powers of X</text>
+<path d="M34 442 L794 442" stroke="#adc3c2" stroke-width="1.5"/>
+<text x="34" y="479" text-anchor="start" font-size="22" font-weight="bold" font-family="Arial" fill="#143543">At X = 12, keep the shift equal to 2 modulo 6.</text>
+<text x="34" y="520" text-anchor="start" font-size="20" font-weight="bold" font-family="Arial" fill="#143543">Shift</text>
+<text x="34" y="560" text-anchor="start" font-size="20" font-weight="bold" font-family="Arial" fill="#143543">Total</text>
+<text x="225" y="520" text-anchor="middle" font-size="20" font-weight="normal" font-family="Arial" fill="#143543">2</text>
+<rect x="177" y="534" width="96" height="36" rx="4" fill="#a13814"/>
+<text x="225" y="560" text-anchor="middle" font-size="22" font-weight="bold" font-family="Arial" fill="white">4</text>
+<text x="350" y="520" text-anchor="middle" font-size="20" font-weight="normal" font-family="Arial" fill="#143543">8</text>
+<rect x="302" y="534" width="96" height="36" rx="4" fill="#006d64"/>
+<text x="350" y="560" text-anchor="middle" font-size="22" font-weight="bold" font-family="Arial" fill="white">6</text>
+<text x="475" y="520" text-anchor="middle" font-size="20" font-weight="normal" font-family="Arial" fill="#143543">14</text>
+<rect x="427" y="534" width="96" height="36" rx="4" fill="#a13814"/>
+<text x="475" y="560" text-anchor="middle" font-size="22" font-weight="bold" font-family="Arial" fill="white">3</text>
+<text x="600" y="520" text-anchor="middle" font-size="20" font-weight="normal" font-family="Arial" fill="#143543">20</text>
+<rect x="552" y="534" width="96" height="36" rx="4" fill="#006d64"/>
+<text x="600" y="560" text-anchor="middle" font-size="22" font-weight="bold" font-family="Arial" fill="white">5</text>
+<text x="725" y="520" text-anchor="middle" font-size="20" font-weight="normal" font-family="Arial" fill="#143543">26</text>
+<rect x="677" y="534" width="96" height="36" rx="4" fill="#006d64"/>
+<text x="725" y="560" text-anchor="middle" font-size="22" font-weight="bold" font-family="Arial" fill="white">6</text>
+<text x="34" y="609" text-anchor="start" font-size="21" font-weight="bold" font-family="Arial" fill="#a13814">Two totals fall below 99% of the mean over all 30 shifts.</text>
+</g>
+</svg>

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+from edition_register import edition_stamp
 from hashlib import sha256
 from html import escape
 from pathlib import Path
@@ -35,7 +36,7 @@ def panel(full):
     width = 552 if full else 350
     xs = [158, 310, 462] if full else [121, 209, 297]
     centers = [x + 14 for x in xs] if full else xs
-    title = 'The primorial tensor' if full else 'The residue matrix'
+    title = 'The primorial tensor' if full else 'The primorial matrix'
     d = '. '.join(f'Base {q}, ' + ', '.join(digits(n,q) if full else str(n%q)
                                            for n in (29,30,31)) for q in PRIMES[:3])
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="266" '
@@ -126,8 +127,8 @@ def matrix_band(n):
             items.append(f'<td class="fw-{kind}">{digits(m%q,q)}</td>')
         rows.append(f'<tr id="fw-band-{q}"><th scope="row">{q}</th>{"".join(items)}</tr>')
     return f"""<div class="fw-band">
-<div class="fw-kicker">The residue matrix</div>
-<table aria-label="Eleven consecutive columns in their respective bases">
+<div class="fw-kicker">The primorial matrix</div>
+<table aria-label="Primorial matrix. Eleven integers in columns and prime bases in rows">
 <colgroup><col/>{"".join('<col class="fw-picked"/>' if m==n else '<col/>' for m in window)}</colgroup>
 <thead><tr id="fw-band-labels"><th>Base</th>{labels}</tr></thead>
 <tbody>{''.join(rows)}</tbody></table>
@@ -159,7 +160,7 @@ def second_plate():
 <div class="fw-desc">Selected column</div>
 <div id="fw-current">15,015</div>
 <div id="fw-gcd">Greatest common divisor · 15,015</div>
-<table aria-label="Selected tensor column and its units projection">
+<table aria-label="Selected primorial tensor column with primorial matrix residues">
 <thead><tr><th>Base</th><th>Full numeral</th><th>Residue</th></tr></thead>
 <tbody>{''.join(cells)}</tbody></table>
 <div class="fw-desc">A, B and C stand for 10, 11 and 12. Residues are shown in decimal.</div>
@@ -259,16 +260,19 @@ def fragment():
 def reader():
     css = (TOOLS/'foreword.css').read_text()
     script = (TOOLS/'primorial_tensor.js').read_text()
+    version,stamp,iso=edition_stamp()
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
+<meta name="version" content="{version}">
+<meta name="date" content="{iso}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
-<title>Primorial Theory · v.0.1 · Before Euclid added one</title>
+<title>Primorial Theory · {version} · Before Euclid added one</title>
 <style>body{{margin:0;background:#fdfcf8;color:#172c3c}}{css}</style></head>
 <body><main>
-<div class="fw-mast"><strong>Primorial Theory</strong><span>v.0.1</span></div>
+<div class="fw-mast"><strong>Primorial Theory</strong><span>{version}</span></div>
 {fragment()}
-</main><footer class="fw-mast"><span>Primorial Theory · v.0.1</span><a href="#foreword">Back to the foreword ↑</a></footer>
+</main><footer class="fw-mast"><span>Primorial Theory · {version} · {stamp}</span><a href="#foreword">Back to the foreword ↑</a></footer>
 <script>{script}</script>
 </body></html>
 '''

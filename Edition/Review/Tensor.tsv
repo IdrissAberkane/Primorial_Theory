@@ -1,0 +1,582 @@
+key	decision	destination	evidence
+CRT.DEFINITION001	merge	TENSOR.THM001	Orthogonal idempotents invert the spectrum. Full-block uniformity follows from bijectivity.
+CRT.DEFINITION002	merge	TENSOR.THM001	Orthogonal idempotents invert the spectrum. Full-block uniformity follows from bijectivity.
+CRT.THEOREM001	merge	TENSOR.THM001	Orthogonal idempotents invert the spectrum. Full-block uniformity follows from bijectivity.
+CRT.COROLLARY001	merge	TENSOR.THM001	Orthogonal idempotents invert the spectrum. Full-block uniformity follows from bijectivity.
+CRT.DEFINITION003	correct	TENSOR.LEM001	Use zero for 0 and a nonzero leading digit for a positive input before padding. Without a leading-digit convention the expansion has many written forms.
+CRT.DEFINITION004	merge	TENSOR.LEM001	The full CRT address indexes the integer on its canonical block. At (n,p) the stored datum is the entire base-p numeral. DIGIT.LEM001 counts the completions when only a low prefix survives.
+CRT.DEFINITION005	merge	TENSOR.THM001	A specified prime sublist has D labels and N/D preimages per label on a complete block.
+CRT.DEFINITION006	merge	TENSOR.THM001	A specified prime sublist has D labels and N/D preimages per label on a complete block.
+CRT.WARNING001	merge	TENSOR.THM001	A specified prime sublist has D labels and N/D preimages per label on a complete block.
+CRT.THEOREM002	merge	TENSOR.THM001	A specified prime sublist has D labels and N/D preimages per label on a complete block.
+CRT.COROLLARY002	merge	TENSOR.THM001	A specified prime sublist has D labels and N/D preimages per label on a complete block.
+CRT.THEOREM003	merge	TENSOR.THM001	A specified prime sublist has D labels and N/D preimages per label on a complete block.
+CRT.DEFINITION007	merge	TENSOR.THM001	Squarefree divisibility is subset inclusion. Forgetting axes leaves every assignment to the omitted coordinates.
+CRT.DEFINITION008	merge	TENSOR.THM001	Squarefree divisibility is subset inclusion. Forgetting axes leaves every assignment to the omitted coordinates.
+CRT.DEFINITION009	merge	TENSOR.THM001	Squarefree divisibility is subset inclusion. Forgetting axes leaves every assignment to the omitted coordinates.
+CRT.DEFINITION010	merge	TENSOR.THM001	Squarefree divisibility is subset inclusion. Forgetting axes leaves every assignment to the omitted coordinates.
+CRT.THEOREM004	merge	TENSOR.THM001	Squarefree divisibility is subset inclusion. Forgetting axes leaves every assignment to the omitted coordinates.
+CRT.THEOREM005	merge	TENSOR.THM001	Over a fixed coarse label, each extra tuple has the same number of lifts. This conditional law uses the uniform block.
+CRT.COROLLARY003	merge	TENSOR.THM001	Over a fixed coarse label, each extra tuple has the same number of lifts. This conditional law uses the uniform block.
+CRT.THEOREM006	merge	TENSOR.THM001	Write each lift as a+jD. For a fresh prime the new readings are a permutation as j varies.
+CRT.THEOREM007	merge	TENSOR.THM001	Write each lift as a+jD. For a fresh prime the new readings are a permutation as j varies.
+CRT.DEFINITION011	merge	TENSOR.THM002	Divide L by D. Every full turn contributes one visit per cell and the remainder contributes at most one more.
+CRT.LEMMA001	merge	TENSOR.THM002	Divide L by D. Every full turn contributes one visit per cell and the remainder contributes at most one more.
+CRT.DEFINITION012	merge	TENSOR.THM002	Divide L by D. Every full turn contributes one visit per cell and the remainder contributes at most one more.
+CRT.THEOREM008	merge	TENSOR.THM002	Divide L by D. Every full turn contributes one visit per cell and the remainder contributes at most one more.
+CRT.COROLLARY004	merge	TENSOR.THM002	Divide L by D. Every full turn contributes one visit per cell and the remainder contributes at most one more.
+CRT.PROPOSITION001	strengthen	TENSOR.THM003	Normalize the positive error mass s(D-s)/D by L. D/L tending to zero suffices but full turns give zero at any size.
+CRT.COROLLARY005	strengthen	TENSOR.THM003	Normalize the positive error mass s(D-s)/D by L. D/L tending to zero suffices but full turns give zero at any size.
+CRT.WARNING002	retain	TENSOR.THM003	The joint period can be a product far larger than the largest axis. Marginal bounds do not establish joint uniformity.
+CRT.DEFINITION013	strengthen	TENSOR.THM002	Overlap of m chosen cells with the final s visits ranges from max(0,m+s-D) to min(m,s), giving sharp one-sided bounds.
+CRT.THEOREM009	strengthen	TENSOR.THM002	Overlap of m chosen cells with the final s visits ranges from max(0,m+s-D) to min(m,s), giving sharp one-sided bounds.
+CRT.COROLLARY006	strengthen	TENSOR.THM002	Overlap of m chosen cells with the final s visits ranges from max(0,m+s-D) to min(m,s), giving sharp one-sided bounds.
+CRT.COROLLARY007	merge	TENSOR.THM002	Count errors sum to zero. At a coarser scale, sum the refined errors above each cell.
+CRT.DEFINITION014	merge	TENSOR.THM002	Multiply the allowed local sizes by CRT as in TENSOR.THM001. The exact edge still depends on their placement.
+CRT.THEOREM010	merge	TENSOR.THM002	Multiply the allowed local sizes by CRT as in TENSOR.THM001. The exact edge still depends on their placement.
+CRT.DEFINITION015	merge	PARK.LEM001	A unit has nonzero residues on every axis. The inventory is a product and primality requires PARK.THM002.
+CRT.THEOREM011	merge	PARK.LEM001	A unit has nonzero residues on every axis. The inventory is a product and primality requires PARK.THM002.
+CRT.COROLLARY008	merge	PARK.LEM001	A unit has nonzero residues on every axis. The inventory is a product and primality requires PARK.THM002.
+CRT.WARNING003	merge	PARK.LEM001	A unit has nonzero residues on every axis. The inventory is a product and primality requires PARK.THM002.
+CRT.DEFINITION016	merge	PARK.PROP002	Forbid plus and minus one. The two forbidden classes coincide at 2. Positive centres are certified only with the stated endpoint restrictions.
+CRT.THEOREM012	merge	PARK.PROP002	Forbid plus and minus one. The two forbidden classes coincide at 2. Positive centres are certified only with the stated endpoint restrictions.
+CRT.WARNING004	merge	PARK.PROP002	Forbid plus and minus one. The two forbidden classes coincide at 2. Positive centres are certified only with the stated endpoint restrictions.
+CRT.THEOREM013	strengthen	TENSOR.THM002	The deficit is bounded by the lesser of s times density and (D-s) times complement density.
+CRT.DEFINITION017	merge	TENSOR.LEM002	Translation on the block acts on reduced residues by adding the corresponding displacement.
+CRT.DEFINITION018	merge	TENSOR.LEM002	Translation on the block acts on reduced residues by adding the corresponding displacement.
+CRT.DEFINITION019	merge	TENSOR.LEM002	Translation on the block acts on reduced residues by adding the corresponding displacement.
+CRT.THEOREM014	merge	TENSOR.LEM002	Translation on the block acts on reduced residues by adding the corresponding displacement.
+CRT.DEFINITION020	merge	TENSOR.LEM002	One idempotent singles out one coordinate. Summing all idempotents gives one modulo the product.
+CRT.DEFINITION021	merge	TENSOR.LEM002	One idempotent singles out one coordinate. Summing all idempotents gives one modulo the product.
+CRT.THEOREM015	merge	TENSOR.LEM002	One idempotent singles out one coordinate. Summing all idempotents gives one modulo the product.
+CRT.COROLLARY009	merge	TENSOR.LEM002	One idempotent singles out one coordinate. Summing all idempotents gives one modulo the product.
+CRT.DEFINITION022	merge	TENSOR.LEM002	First subtract the block wrap from the step. Euclidean division of the corrected step gives the high displacement and the remaining digit carry.
+CRT.DEFINITION023	merge	TENSOR.LEM002	First subtract the block wrap from the step. Euclidean division of the corrected step gives the high displacement and the remaining digit carry.
+CRT.DEFINITION024	merge	TENSOR.LEM002	First subtract the block wrap from the step. Euclidean division of the corrected step gives the high displacement and the remaining digit carry.
+CRT.THEOREM016	merge	TENSOR.LEM002	First subtract the block wrap from the step. Euclidean division of the corrected step gives the high displacement and the remaining digit carry.
+CRT.COROLLARY010	merge	TENSOR.LEM002	First subtract the block wrap from the step. Euclidean division of the corrected step gives the high displacement and the remaining digit carry.
+CRT.THEOREM017	merge	TENSOR.LEM002	First subtract the block wrap from the step. Euclidean division of the corrected step gives the high displacement and the remaining digit carry.
+CRT.THEOREM018	correct	TENSOR.LEM002	The base-axis displacement includes floor((r+s)/p). For N=6, n=1 and p=2, adding 3 changes the quotient by 2 modulo 3, not 1.
+CRT.DEFINITION025	merge	TENSOR.THM001	Lifts have the form a+jD, retaining old residues and filling the fresh axis exactly once.
+CRT.THEOREM019	merge	TENSOR.THM001	Lifts have the form a+jD, retaining old residues and filling the fresh axis exactly once.
+CRT.DEFINITION026	merge	TENSOR.LEM002	At depth D not dividing the block size the wrap affects low digits. On the 30-wheel, 29 moves to 0 and the mod-4 reading changes from 1 to 0.
+CRT.THEOREM020	merge	TENSOR.LEM002	At depth D not dividing the block size the wrap affects low digits. On the 30-wheel, 29 moves to 0 and the mod-4 reading changes from 1 to 0.
+CRT.WARNING005	merge	TENSOR.LEM002	At depth D not dividing the block size the wrap affects low digits. On the 30-wheel, 29 moves to 0 and the mod-4 reading changes from 1 to 0.
+CRT.PROPOSITION002	retain	TENSOR.THM002	A permutation inducing a bijection of observed labels just permutes the observed histogram. Projection compatibility matters.
+CRT.COROLLARY011	retain	TENSOR.THM002	A permutation inducing a bijection of observed labels just permutes the observed histogram. Projection compatibility matters.
+CRT.DEFINITION027	merge	TENSOR.LEM001	Reading k low digits amounts to reduction modulo the kth power. Combine distinct prime powers by TENSOR.THM001.
+CRT.DEFINITION028	merge	TENSOR.LEM001	Reading k low digits amounts to reduction modulo the kth power. Combine distinct prime powers by TENSOR.THM001.
+CRT.DEFINITION029	merge	TENSOR.LEM001	Reading k low digits amounts to reduction modulo the kth power. Combine distinct prime powers by TENSOR.THM001.
+CRT.THEOREM021	merge	TENSOR.LEM001	Reading k low digits amounts to reduction modulo the kth power. Combine distinct prime powers by TENSOR.THM001.
+CRT.DEFINITION030	merge	TENSOR.THM002	One depth-word per class of the product of prime powers. The upper count is the ceiling, equal to the floor when s=0.
+CRT.THEOREM022	merge	TENSOR.THM002	One depth-word per class of the product of prime powers. The upper count is the ceiling, equal to the floor when s=0.
+CRT.COROLLARY012	merge	TENSOR.THM003	Insert the depth modulus into the exact total variation formula.
+CRT.THEOREM023	retain	TENSOR.THM001	Uniformity on a consecutive block holds exactly when the depth modulus divides its length.
+CRT.EXAMPLE001	retain	TENSOR.THM002	For length 30 at depth two in base two the four counts from origin zero are 8, 8, 7, 7.
+CRT.PROPOSITION003	merge	TENSOR.LEM002	At genuine digit depth the wrap term need not vanish modulo the new modulus.
+CRT.WARNING006	merge	TENSOR.LEM002	At genuine digit depth the wrap term need not vanish modulo the new modulus.
+CRT.THEOREM024	merge	TENSOR.THM001	The depth cylinder is one class modulo the product of prime powers. TENSOR.THM002 gives its interval law.
+CRT.DEFINITION031	merge	PARK.LEM001	Unit negation has no fixed points for D>2. Representatives of each pair sum to D.
+CRT.DEFINITION032	merge	PARK.LEM001	Unit negation has no fixed points for D>2. Representatives of each pair sum to D.
+CRT.THEOREM025	merge	PARK.LEM001	Unit negation has no fixed points for D>2. Representatives of each pair sum to D.
+CRT.THEOREM026	merge	PARK.LEM001	Unit negation has no fixed points for D>2. Representatives of each pair sum to D.
+CRT.THEOREM027	merge	PARK.LEM001	Unit negation has no fixed points for D>2. Representatives of each pair sum to D.
+CRT.EXAMPLE002	merge	PARK.LEM001	Unit negation has no fixed points for D>2. Representatives of each pair sum to D.
+CRT.THEOREM028	merge	PARK.LEM001	Pairing gives mean angle one half for units. For coordinate conditioning use the equal unit fibre counts.
+CRT.THEOREM029	merge	PARK.LEM001	Pairing gives mean angle one half for units. For coordinate conditioning use the equal unit fibre counts.
+CRT.COROLLARY013	merge	PARK.LEM001	Pairing gives mean angle one half for units. For coordinate conditioning use the equal unit fibre counts.
+CRT.DEFINITION033	merge	PARK.LEM001	Negation commutes with reduction and preserves every coprimality condition.
+CRT.THEOREM030	merge	PARK.LEM001	Negation commutes with reduction and preserves every coprimality condition.
+CRT.THEOREM031	merge	PARK.LEM001	Only the local permissions are determined. Lifts of an old unit lose exactly one child to the fresh prime.
+CRT.WARNING007	merge	PARK.LEM001	Only the local permissions are determined. Lifts of an old unit lose exactly one child to the fresh prime.
+CRT.DEFINITION034	merge	PARK.LEM001	Only the local permissions are determined. Lifts of an old unit lose exactly one child to the fresh prime.
+CRT.DEFINITION035	merge	PARK.LEM001	Only the local permissions are determined. Lifts of an old unit lose exactly one child to the fresh prime.
+CRT.THEOREM032	merge	PARK.LEM001	Only the local permissions are determined. Lifts of an old unit lose exactly one child to the fresh prime.
+CRT.COROLLARY014	merge	PARK.LEM001	Only the local permissions are determined. Lifts of an old unit lose exactly one child to the fresh prime.
+CRT.COROLLARY015	merge	PARK.LEM001	Only the local permissions are determined. Lifts of an old unit lose exactly one child to the fresh prime.
+CRT.EXAMPLE003	retain	PARK.LEM001	Above classes 1 and 5 modulo 6 the deleted children are 25 and 5 respectively.
+CRT.THEOREM033	merge	PARK.LEM001	Independent fresh axes multiply lift counts. The ratio of totients is identical for a unit and its mirror.
+CRT.THEOREM034	merge	PARK.LEM001	Independent fresh axes multiply lift counts. The ratio of totients is identical for a unit and its mirror.
+CRT.COROLLARY016	merge	PARK.LEM001	Independent fresh axes multiply lift counts. The ratio of totients is identical for a unit and its mirror.
+CRT.THEOREM035	restrict	PARK.LEM001	Unit multiplication is a permutation, hence preserves Haar. No orbit mixing follows. Zero itself is fixed.
+CRT.COROLLARY017	restrict	PARK.LEM001	Unit multiplication is a permutation, hence preserves Haar. No orbit mixing follows. Zero itself is fixed.
+CRT.COROLLARY018	merge	PARK.LEM001	Multiples of a fresh prime encounter each old residue exactly once per turn of the index. This counts permissible classes only.
+CRT.THEOREM036	merge	PARK.LEM001	Multiples of a fresh prime encounter each old residue exactly once per turn of the index. This counts permissible classes only.
+CRT.WARNING008	merge	PARK.LEM001	Multiples of a fresh prime encounter each old residue exactly once per turn of the index. This counts permissible classes only.
+CRT.DEFINITION036	merge	PARK.THM001	Use consecutive periodic units, including the wrap gap. The mean is D divided by the unit inventory.
+CRT.DEFINITION037	merge	PARK.THM001	Use consecutive periodic units, including the wrap gap. The mean is D divided by the unit inventory.
+CRT.DEFINITION038	merge	PARK.THM001	Use consecutive periodic units, including the wrap gap. The mean is D divided by the unit inventory.
+CRT.THEOREM037	merge	PARK.THM001	For even D all units are odd. Reflection reverses the internal gap list and leaves the wrap gap of length two.
+CRT.THEOREM038	merge	PARK.THM001	For even D all units are odd. Reflection reverses the internal gap list and leaves the wrap gap of length two.
+CRT.THEOREM039	strengthen	PARK.THM001	At most two translated endpoint pairs are lost out of q copies. At least q-2 copies survive for every odd fresh prime.
+CRT.THEOREM040	strengthen	PARK.THM001	At most two translated endpoint pairs are lost out of q copies. At least q-2 copies survive for every odd fresh prime.
+CRT.COROLLARY019	strengthen	PARK.THM001	At most two translated endpoint pairs are lost out of q copies. At least q-2 copies survive for every odd fresh prime.
+CRT.CONJECTURE001	strengthen	PARK.THM001	Delete the left end of a copy of the largest gap. The enclosing surviving gap is strictly larger, while every old length persists.
+CRT.DEFINITION039	merge	PARK.LEM001	The local obstruction count is the number of distinct negated offsets. The allowed product gives the exact full-period inventory.
+CRT.DEFINITION040	merge	PARK.LEM001	The local obstruction count is the number of distinct negated offsets. The allowed product gives the exact full-period inventory.
+CRT.DEFINITION041	merge	PARK.LEM001	The local obstruction count is the number of distinct negated offsets. The allowed product gives the exact full-period inventory.
+CRT.THEOREM041	merge	PARK.LEM001	The local obstruction count is the number of distinct negated offsets. The allowed product gives the exact full-period inventory.
+CRT.EXAMPLE004	merge	PARK.LEM001	Singletons and twin offsets are product tests. The latter is developed at the certified phase in PARK.PROP002.
+CRT.EXAMPLE005	merge	PARK.LEM001	Singletons and twin offsets are product tests. The latter is developed at the certified phase in PARK.PROP002.
+CRT.WARNING009	merge	PARK.LEM001	Singletons and twin offsets are product tests. The latter is developed at the certified phase in PARK.PROP002.
+CRT.DEFINITION042	merge	PARK.THM002	With an initial prime menu, each factor of a survivor above one is at least the next prime q.
+CRT.THEOREM042	merge	PARK.THM002	With an initial prime menu, each factor of a survivor above one is at least the next prime q.
+CRT.DEFINITION043	retain	PARK.THM002	The first permitted composite is q squared. The certified count excludes one and primes at or below p.
+CRT.DEFINITION044	retain	PARK.THM002	The first permitted composite is q squared. The certified count excludes one and primes at or below p.
+CRT.THEOREM043	retain	PARK.THM002	The first permitted composite is q squared. The certified count excludes one and primes at or below p.
+CRT.THEOREM044	retain	PARK.THM002	The first permitted composite is q squared. The certified count excludes one and primes at or below p.
+CRT.COROLLARY020	retain	PARK.THM002	The first permitted composite is q squared. The certified count excludes one and primes at or below p.
+CRT.COROLLARY021	retain	PARK.THM002	The first permitted composite is q squared. The certified count excludes one and primes at or below p.
+CRT.COROLLARY022	merge	PARK.PROP001	Within the certified interval use the edge of the full certifying product. The error need not be small relative to the main term.
+CRT.WARNING010	merge	PARK.PROP001	Within the certified interval use the edge of the full certifying product. The error need not be small relative to the main term.
+CRT.THEOREM045	merge	PARK.PROP001	Reflection preserves coprimality. Reflected representatives can lie above the certification threshold.
+CRT.DEFINITION045	merge	PARK.PROP001	Reflection preserves coprimality. Reflected representatives can lie above the certification threshold.
+CRT.THEOREM046	merge	PARK.PROP001	Reflection preserves coprimality. Reflected representatives can lie above the certification threshold.
+CRT.COROLLARY023	merge	PARK.PROP001	Reflection preserves coprimality. Reflected representatives can lie above the certification threshold.
+CRT.FAILEDCLAIM001	refute	PARK.PROP001	Modulo 210 reflection sends 23 to 187 and 41 to 169, permitted composites in both instances.
+CRT.DEFINITION046	merge	PARK.THM002	Remove one and the surviving primes from the inclusion-exclusion count. Precision is defined for a positive denominator.
+CRT.DEFINITION047	merge	PARK.THM002	Remove one and the surviving primes from the inclusion-exclusion count. Precision is defined for a positive denominator.
+CRT.THEOREM047	merge	PARK.THM002	Remove one and the surviving primes from the inclusion-exclusion count. Precision is defined for a positive denominator.
+CRT.DEFINITION048	strengthen	PARK.THM002	Sort later-prime factors with repetition. The least-factor recursion counts each product exactly once. Three factors require at least q cubed.
+CRT.THEOREM048	strengthen	PARK.THM002	Sort later-prime factors with repetition. The least-factor recursion counts each product exactly once. Three factors require at least q cubed.
+CRT.THEOREM049	strengthen	PARK.THM002	Sort later-prime factors with repetition. The least-factor recursion counts each product exactly once. Three factors require at least q cubed.
+CRT.THEOREM050	strengthen	PARK.THM002	Sort later-prime factors with repetition. The least-factor recursion counts each product exactly once. Three factors require at least q cubed.
+CRT.COROLLARY024	strengthen	PARK.THM002	Sort later-prime factors with repetition. The least-factor recursion counts each product exactly once. Three factors require at least q cubed.
+CRT.DEFINITION049	merge	TENSOR.THM004	A complete residue prescription singles out one point per product period. The last address corresponds to all minus ones.
+CRT.DEFINITION050	merge	TENSOR.THM004	A complete residue prescription singles out one point per product period. The last address corresponds to all minus ones.
+CRT.DEFINITION051	merge	TENSOR.THM004	A complete residue prescription singles out one point per product period. The last address corresponds to all minus ones.
+CRT.DEFINITION052	merge	TENSOR.THM004	A complete residue prescription singles out one point per product period. The last address corresponds to all minus ones.
+CRT.THEOREM051	merge	TENSOR.THM004	A complete residue prescription singles out one point per product period. The last address corresponds to all minus ones.
+CRT.THEOREM052	merge	TENSOR.THM004	A nonzero address and its mirror sum to the period. Any proper divisor prescription repeats in an evenly spaced comb.
+CRT.COROLLARY025	merge	TENSOR.THM004	A nonzero address and its mirror sum to the period. Any proper divisor prescription repeats in an evenly spaced comb.
+CRT.THEOREM053	merge	TENSOR.THM004	A nonzero address and its mirror sum to the period. Any proper divisor prescription repeats in an evenly spaced comb.
+CRT.COROLLARY026	merge	TENSOR.THM004	A nonzero address and its mirror sum to the period. Any proper divisor prescription repeats in an evenly spaced comb.
+CRT.THEOREM054	merge	TENSOR.THM004	The next address after a cut has an exact modular waiting time. The selection cost log D concerns probability, not program length.
+CRT.COROLLARY027	merge	TENSOR.THM004	The next address after a cut has an exact modular waiting time. The selection cost log D concerns probability, not program length.
+CRT.THEOREM055	merge	TENSOR.THM004	The next address after a cut has an exact modular waiting time. The selection cost log D concerns probability, not program length.
+CRT.THEOREM056	merge	TENSOR.THM004	The next address after a cut has an exact modular waiting time. The selection cost log D concerns probability, not program length.
+CRT.DEFINITION053	merge	TENSOR.THM004	Averaging all residues gives (q-1)/(2q) per coordinate, averaging units gives one half and total variation bounds the interval error.
+CRT.DEFINITION054	merge	TENSOR.THM004	Averaging all residues gives (q-1)/(2q) per coordinate, averaging units gives one half and total variation bounds the interval error.
+CRT.THEOREM057	merge	TENSOR.THM004	Averaging all residues gives (q-1)/(2q) per coordinate, averaging units gives one half and total variation bounds the interval error.
+CRT.THEOREM058	merge	TENSOR.THM004	Averaging all residues gives (q-1)/(2q) per coordinate, averaging units gives one half and total variation bounds the interval error.
+CRT.THEOREM059	merge	TENSOR.THM004	Averaging all residues gives (q-1)/(2q) per coordinate, averaging units gives one half and total variation bounds the interval error.
+CRT.DEFINITION055	retain	TENSOR.THM004	Use exactly the primes q satisfying q squared strictly below n. The reference law changes with n.
+CRT.DEFINITION056	retain	TENSOR.THM004	Use exactly the primes q satisfying q squared strictly below n. The reference law changes with n.
+CRT.DEFINITION057	retain	TENSOR.THM004	Use exactly the primes q satisfying q squared strictly below n. The reference law changes with n.
+CRT.FAILEDCLAIM002	diagnose	TENSOR.THM004	At n=210 the average is 35/858. This defeats an exact half-law, but a finite deviation cannot refute an asymptotic half-law.
+CRT.DEFINITION058	merge	TENSOR.THM004	Split the moving list by intersection with the prescribed menu. Omit zero-weight terms when a sublist is empty.
+CRT.DEFINITION059	merge	TENSOR.THM004	Split the moving list by intersection with the prescribed menu. Omit zero-weight terms when a sublist is empty.
+CRT.DEFINITION060	merge	TENSOR.THM004	Split the moving list by intersection with the prescribed menu. Omit zero-weight terms when a sublist is empty.
+CRT.THEOREM060	merge	TENSOR.THM004	Split the moving list by intersection with the prescribed menu. Omit zero-weight terms when a sublist is empty.
+CRT.COROLLARY028	correct	TENSOR.THM004	The unconditional inequality uses at most lambda, with equality at zero controlled axes. The uncontrolled list must be nonempty.
+CRT.DEFINITION061	merge	TENSOR.THM004	Recompute the list using the square cutoff at the actual representative. Moving the address can introduce many new axes.
+CRT.THEOREM061	merge	TENSOR.THM004	Recompute the list using the square cutoff at the actual representative. Moving the address can introduce many new axes.
+CRT.THEOREM062	merge	TENSOR.THM004	The controlled average and complement contribute with weights given by their respective cardinalities.
+CRT.COROLLARY029	merge	TENSOR.THM004	The controlled average and complement contribute with weights given by their respective cardinalities.
+CRT.THEOREM063	merge	TENSOR.THM004	The full and unprescribed averages differ by at most lambda. Any estimate for one transfers to the other.
+CRT.CONJECTURE002	strengthen	TENSOR.THM004	Use CH05.THM002 as analytic input with n tending to infinity. The error after any deletion of fraction lambda is at most lambda plus O(n^(-1/24)).
+CRT.PROPOSITION004	restrict	TENSOR.THM004	A high prescribed address controls only axes also present in the moving list. No probabilistic independence is required or inferred.
+CRT.PROPOSITION005	restrict	TENSOR.THM004	A high prescribed address controls only axes also present in the moving list. No probabilistic independence is required or inferred.
+CRT.DEFINITION062	merge	TENSOR.THM003	With natural logarithms and zero masses omitted, divergence is log D minus entropy. Strict convexity characterises equality.
+CRT.DEFINITION063	merge	TENSOR.THM003	With natural logarithms and zero masses omitted, divergence is log D minus entropy. Strict convexity characterises equality.
+CRT.DEFINITION064	merge	TENSOR.THM003	With natural logarithms and zero masses omitted, divergence is log D minus entropy. Strict convexity characterises equality.
+CRT.DEFINITION065	merge	TENSOR.THM003	With natural logarithms and zero masses omitted, divergence is log D minus entropy. Strict convexity characterises equality.
+CRT.THEOREM064	merge	TENSOR.THM003	With natural logarithms and zero masses omitted, divergence is log D minus entropy. Strict convexity characterises equality.
+CRT.PRINCIPLE001	merge	TENSOR.THM003	Complete turns have uniform empirical law and maximise entropy at fixed resolution.
+CRT.THEOREM065	merge	TENSOR.THM003	Complete turns have uniform empirical law and maximise entropy at fixed resolution.
+CRT.THEOREM066	merge	TENSOR.THM003	Insert the two possible cell counts. Jensen bounds the defect using the sum of their squared errors.
+CRT.EXAMPLE006	merge	TENSOR.THM003	Insert the two possible cell counts. Jensen bounds the defect using the sum of their squared errors.
+CRT.THEOREM067	merge	TENSOR.THM003	Insert the two possible cell counts. Jensen bounds the defect using the sum of their squared errors.
+CRT.PRINCIPLE002	merge	TENSOR.THM003	Insert the two possible cell counts. Jensen bounds the defect using the sum of their squared errors.
+CRT.WARNING011	merge	TENSOR.THM003	Pool cells against their pooled reference masses. Jensen gives divergence monotonicity while uniform marginals can conceal dependence.
+CRT.DEFINITION066	merge	TENSOR.THM003	Pool cells against their pooled reference masses. Jensen gives divergence monotonicity while uniform marginals can conceal dependence.
+CRT.THEOREM068	correct	TENSOR.THM003	Retain the displayed divergence inequality. The title must refer to divergence against pooled Haar. A parity partition of six uniform cells has entropy log 2 despite zero full divergence.
+CRT.COROLLARY030	merge	TENSOR.THM003	Pool cells against their pooled reference masses. Jensen gives divergence monotonicity while uniform marginals can conceal dependence.
+CRT.THEOREM069	retain	TENSOR.THM003	A fresh independent uniform axis adds log q in entropy capacity. A particular empirical law need not attain that capacity.
+CRT.WARNING012	retain	TENSOR.THM003	A fresh independent uniform axis adds log q in entropy capacity. A particular empirical law need not attain that capacity.
+CRT.DEFINITION067	merge	TENSOR.THM003	Conditioning Haar on a positive-density subset costs minus log of its density. Independent selection costs add.
+CRT.DEFINITION068	merge	TENSOR.THM003	Conditioning Haar on a positive-density subset costs minus log of its density. Independent selection costs add.
+CRT.THEOREM070	strengthen	LAW.THM004	Conditioning on an event of original probability alpha costs minus log alpha relative to the original law. Further reweighting adds exactly the conditional divergence.
+CRT.COROLLARY031	merge	TENSOR.THM003	Conditioning Haar on a positive-density subset costs minus log of its density. Independent selection costs add.
+CRT.EXAMPLE007	merge	TENSOR.THM003	Conditioning Haar on a positive-density subset costs minus log of its density. Independent selection costs add.
+CRT.PRINCIPLE003	merge	TENSOR.THM003	Conditioning Haar on a positive-density subset costs minus log of its density. Independent selection costs add.
+CRT.DEFINITION069	merge	TENSOR.THM003	A singleton leaves zero entropy, a coarse peg leaves log of the fibre size. Neither is an empty conditioning event.
+CRT.DEFINITION070	merge	TENSOR.THM003	A singleton leaves zero entropy, a coarse peg leaves log of the fibre size. Neither is an empty conditioning event.
+CRT.THEOREM071	merge	TENSOR.THM003	A singleton leaves zero entropy, a coarse peg leaves log of the fibre size. Neither is an empty conditioning event.
+CRT.THEOREM072	merge	TENSOR.THM003	A singleton leaves zero entropy, a coarse peg leaves log of the fibre size. Neither is an empty conditioning event.
+CRT.COROLLARY032	merge	TENSOR.THM003	A singleton leaves zero entropy, a coarse peg leaves log of the fibre size. Neither is an empty conditioning event.
+CRT.COROLLARY033	merge	TENSOR.THM003	A singleton leaves zero entropy, a coarse peg leaves log of the fibre size. Neither is an empty conditioning event.
+CRT.PROPOSITION006	merge	TENSOR.THM003	Separate loss by conditioning from the defect forced by a missed event, which is at least minus log of its complement density.
+CRT.DEFINITION071	strengthen	TENSOR.THM002	For a fixed interval endpoint the incomplete turn supplies all count discrepancy. Free placement has sharp extremal overlaps.
+CRT.DEFINITION072	strengthen	TENSOR.THM002	For a fixed interval endpoint the incomplete turn supplies all count discrepancy. Free placement has sharp extremal overlaps.
+CRT.THEOREM073	strengthen	TENSOR.THM002	For a fixed interval endpoint the incomplete turn supplies all count discrepancy. Free placement has sharp extremal overlaps.
+CRT.COROLLARY034	strengthen	TENSOR.THM002	For a fixed interval endpoint the incomplete turn supplies all count discrepancy. Free placement has sharp extremal overlaps.
+CRT.COROLLARY035	strengthen	TENSOR.THM002	For a fixed interval endpoint the incomplete turn supplies all count discrepancy. Free placement has sharp extremal overlaps.
+CRT.DEFINITION073	merge	TENSOR.THM002	Signed discrepancies sum to zero on a partition and push forward by addition to every coarser label.
+CRT.THEOREM074	merge	TENSOR.THM002	Signed discrepancies sum to zero on a partition and push forward by addition to every coarser label.
+CRT.THEOREM075	merge	TENSOR.THM002	Signed discrepancies sum to zero on a partition and push forward by addition to every coarser label.
+CRT.THEOREM076	merge	TENSOR.THM002	Signed discrepancies sum to zero on a partition and push forward by addition to every coarser label.
+CRT.COROLLARY036	merge	TENSOR.THM002	Signed discrepancies sum to zero on a partition and push forward by addition to every coarser label.
+CRT.DEFINITION074	strengthen	TENSOR.THM002	An interval void at positive density requires a subperiod window and at least L forbidden sites. Arbitrary placements can attain this.
+CRT.THEOREM077	strengthen	TENSOR.THM002	An interval void at positive density requires a subperiod window and at least L forbidden sites. Arbitrary placements can attain this.
+CRT.DEFINITION075	merge	TENSOR.PROP002	Use an optimal universal prefix-free machine with the finite enumeration shared. Counting descriptions bounds the number of short lookup lists.
+CRT.DEFINITION076	merge	TENSOR.PROP002	Use an optimal universal prefix-free machine with the finite enumeration shared. Counting descriptions bounds the number of short lookup lists.
+CRT.DEFINITION077	merge	TENSOR.PROP002	Use an optimal universal prefix-free machine with the finite enumeration shared. Counting descriptions bounds the number of short lookup lists.
+CRT.THEOREM078	merge	TENSOR.PROP002	Use an optimal universal prefix-free machine with the finite enumeration shared. Counting descriptions bounds the number of short lookup lists.
+CRT.DEFINITION078	merge	TENSOR.PROP002	Use an optimal universal prefix-free machine with the finite enumeration shared. Counting descriptions bounds the number of short lookup lists.
+CRT.THEOREM079	merge	TENSOR.PROP002	Use an optimal universal prefix-free machine with the finite enumeration shared. Counting descriptions bounds the number of short lookup lists.
+CRT.DEFINITION079	merge	TENSOR.PROP002	Given the subset, a fixed-width index specifies one of its members. Low description cost does not imply small discrepancy.
+CRT.THEOREM080	merge	TENSOR.PROP002	Given the subset, a fixed-width index specifies one of its members. Low description cost does not imply small discrepancy.
+CRT.WARNING013	merge	TENSOR.PROP002	Given the subset, a fixed-width index specifies one of its members. Low description cost does not imply small discrepancy.
+CRT.THEOREM081	restrict	TENSOR.PROP002	Computation and inversion preserve description length up to the respective map costs with common auxiliary data.
+CRT.THEOREM082	correct	CODE.PROP001	Include the missing input space or charge its program given the output space. The common-label example in TENSOR.PROP002 shows why this term can be necessary.
+CRT.COROLLARY037	restrict	CODE.PROP001	Given both spaces one may invert a finite bijection by enumeration. Any unavailable conditioning string must itself be described.
+CRT.DEFINITION080	merge	TENSOR.PROP002	Shortness is relative to the background, including the start, route, bases and any parameters that are supplied.
+CRT.DEFINITION081	merge	TENSOR.PROP002	Shortness is relative to the background, including the start, route, bases and any parameters that are supplied.
+CRT.DEFINITION082	merge	TENSOR.PROP002	Shortness is relative to the background, including the start, route, bases and any parameters that are supplied.
+CRT.DEFINITION083	merge	TENSOR.PROP002	Shortness is relative to the background, including the start, route, bases and any parameters that are supplied.
+CRT.DEFINITION084	merge	TENSOR.PROP002	Shortness is relative to the background, including the start, route, bases and any parameters that are supplied.
+CRT.DEFINITION085	merge	TENSOR.PROP002	Shortness is relative to the background, including the start, route, bases and any parameters that are supplied.
+CRT.THEOREM083	merge	TENSOR.PROP002	CRT inversion, translation, negation and unit multiplication are computable and reversible given their parameters.
+CRT.THEOREM084	merge	TENSOR.PROP002	CRT inversion, translation, negation and unit multiplication are computable and reversible given their parameters.
+CRT.COROLLARY038	merge	TENSOR.PROP002	CRT inversion, translation, negation and unit multiplication are computable and reversible given their parameters.
+CRT.THEOREM085	merge	TENSOR.PROP002	CRT inversion, translation, negation and unit multiplication are computable and reversible given their parameters.
+CRT.THEOREM086	merge	TENSOR.PROP002	CRT inversion, translation, negation and unit multiplication are computable and reversible given their parameters.
+CRT.COROLLARY039	restrict	TENSOR.PROP002	Multiplication by a later prime is an inexpensive permutation with the parameter supplied. This is not a statistical mixing estimate.
+CRT.DEFINITION086	merge	TENSOR.PROP002	Package the forgotten coordinates with the image to recover invertibility. Projection alone can lose information.
+CRT.THEOREM087	merge	TENSOR.PROP002	Package the forgotten coordinates with the image to recover invertibility. Projection alone can lose information.
+CRT.COROLLARY040	merge	TENSOR.PROP002	Package the forgotten coordinates with the image to recover invertibility. Projection alone can lose information.
+CRT.THEOREM088	restrict	TENSOR.PROP002	A permutation preserves full entropy. Preserving a projected histogram requires an induced relabelling or a separate hypothesis.
+CRT.THEOREM089	restrict	TENSOR.PROP002	A permutation preserves full entropy. Preserving a projected histogram requires an induced relabelling or a separate hypothesis.
+CRT.THEOREM090	merge	TENSOR.PROP002	A fixed algorithm generates arbitrary finite output ranges from the list and endpoints. This does not bound runtime or storage.
+CRT.WARNING014	merge	TENSOR.PROP002	A fixed algorithm generates arbitrary finite output ranges from the list and endpoints. This does not bound runtime or storage.
+CRT.DEFINITION087	merge	TENSOR.PROP001	Count the shortest signed displacement on each axis. Their sum is a lower bound achieved by concatenating shortest arcs.
+CRT.DEFINITION088	merge	TENSOR.PROP001	Count the shortest signed displacement on each axis. Their sum is a lower bound achieved by concatenating shortest arcs.
+CRT.DEFINITION089	merge	TENSOR.PROP001	Count the shortest signed displacement on each axis. Their sum is a lower bound achieved by concatenating shortest arcs.
+CRT.THEOREM091	merge	TENSOR.PROP001	Count the shortest signed displacement on each axis. Their sum is a lower bound achieved by concatenating shortest arcs.
+CRT.DEFINITION090	merge	TENSOR.PROP001	Count the shortest signed displacement on each axis. Their sum is a lower bound achieved by concatenating shortest arcs.
+CRT.THEOREM092	merge	TENSOR.PROP001	Count the shortest signed displacement on each axis. Their sum is a lower bound achieved by concatenating shortest arcs.
+CRT.THEOREM093	merge	TENSOR.PROP001	Count the shortest signed displacement on each axis. Their sum is a lower bound achieved by concatenating shortest arcs.
+CRT.DEFINITION091	merge	TENSOR.PROP001	Coordinate translations commute. Paths with equal displacement have equal endpoints but can have different carry records.
+CRT.THEOREM094	merge	TENSOR.PROP001	Coordinate translations commute. Paths with equal displacement have equal endpoints but can have different carry records.
+CRT.THEOREM095	merge	TENSOR.PROP001	Coordinate translations commute. Paths with equal displacement have equal endpoints but can have different carry records.
+CRT.DEFINITION092	restrict	TENSOR.PROP002	The carry log is computable at fixed extra description cost only given the starting point, route and digit bases.
+CRT.THEOREM096	correct	CODE.PROP001	A prime list does not name one queried axis. The two-step closed path identifies that prime, costing up to log2 of the number of primes plus bounded overhead. Reporting all logs avoids the selection cost.
+CRT.THEOREM097	merge	TENSOR.PROP001	Use a finite displacement pairing and commuting translations. A Hamiltonian description would require additional structure.
+CRT.CONJECTURE003	defer	TENSOR.PROP002	The affine schema has a uniform normal form. General recursive smoothness needs a specified map class and cost model.
+CRT.DEFINITION093	merge	PARK.PROP001	Full turns balance mirror classes, the final arc changes the count difference by at most one, and lifts retain equal inventories.
+CRT.DEFINITION094	merge	PARK.PROP001	Full turns balance mirror classes, the final arc changes the count difference by at most one, and lifts retain equal inventories.
+CRT.THEOREM098	merge	PARK.PROP001	Full turns balance mirror classes, the final arc changes the count difference by at most one, and lifts retain equal inventories.
+CRT.THEOREM099	merge	PARK.PROP001	Full turns balance mirror classes, the final arc changes the count difference by at most one, and lifts retain equal inventories.
+CRT.THEOREM100	merge	PARK.PROP001	Full turns balance mirror classes, the final arc changes the count difference by at most one, and lifts retain equal inventories.
+CRT.DEFINITION095	merge	PARK.PROP001	Inside the sharp interval count only primes above p. The error for each coarse class uses the edge at the certifying modulus.
+CRT.THEOREM101	merge	PARK.PROP001	Inside the sharp interval count only primes above p. The error for each coarse class uses the edge at the certifying modulus.
+CRT.THEOREM102	merge	PARK.PROP001	Inside the sharp interval count only primes above p. The error for each coarse class uses the edge at the certifying modulus.
+CRT.FAILEDCLAIM003	correct	PARK.PROP001	In [2,121) with P=210, counts 12 and 14 exclude primes up to 7. Including 5 and 7 gives 13 and 15.
+CRT.DEFINITION096	merge	PARK.PROP001	Primes outside certification require separating permitted composite products from actual prime counts.
+CRT.DEFINITION097	merge	PARK.PROP001	Primes outside certification require separating permitted composite products from actual prime counts.
+CRT.CONJECTURE004	conditional	PARK.PROP001	A common main term transfers to moving intervals when endpoint errors are little-oh of the increment. Length alone is insufficient.
+CRT.DEFINITION098	merge	TENSOR.THM002	Count visits with multiplicity on the effective period. A unit step visits each cell once per turn.
+CRT.DEFINITION099	merge	TENSOR.THM002	Count visits with multiplicity on the effective period. A unit step visits each cell once per turn.
+CRT.DEFINITION100	merge	TENSOR.THM002	Count visits with multiplicity on the effective period. A unit step visits each cell once per turn.
+CRT.DEFINITION101	merge	TENSOR.THM002	Count visits with multiplicity on the effective period. A unit step visits each cell once per turn.
+CRT.DEFINITION102	merge	TENSOR.THM002	Count visits with multiplicity on the effective period. A unit step visits each cell once per turn.
+CRT.DEFINITION103	merge	TENSOR.THM002	Count visits with multiplicity on the effective period. A unit step visits each cell once per turn.
+CRT.DEFINITION104	merge	TENSOR.THM002	Count visits with multiplicity on the effective period. A unit step visits each cell once per turn.
+CRT.THEOREM103	merge	TENSOR.THM002	Count visits with multiplicity on the effective period. A unit step visits each cell once per turn.
+CRT.THEOREM104	merge	TENSOR.THM003	Normalize the edge count and use the exact one-period entropy estimate at each stated projection.
+CRT.THEOREM105	merge	TENSOR.THM003	Normalize the edge count and use the exact one-period entropy estimate at each stated projection.
+CRT.THEOREM106	merge	TENSOR.COR001	A single origin confines a nonunit progression to its accessible coset. STEP.THM001 determines exactly which pooled origin laws can erase this obstruction.
+CRT.DEFINITION105	merge	TENSOR.THM002	The positive error mass s(D-s)/D equals the absolute negative mass, attained on the final arc and its complement.
+CRT.DEFINITION106	merge	TENSOR.THM002	The positive error mass s(D-s)/D equals the absolute negative mass, attained on the final arc and its complement.
+CRT.THEOREM107	merge	TENSOR.THM002	The positive error mass s(D-s)/D equals the absolute negative mass, attained on the final arc and its complement.
+CRT.COROLLARY041	merge	TENSOR.THM002	The positive error mass s(D-s)/D equals the absolute negative mass, attained on the final arc and its complement.
+CRT.DEFINITION107	merge	TENSOR.THM002	The positive error mass s(D-s)/D equals the absolute negative mass, attained on the final arc and its complement.
+CRT.THEOREM108	merge	TENSOR.THM002	The positive error mass s(D-s)/D equals the absolute negative mass, attained on the final arc and its complement.
+CRT.DEFINITION108	merge	TENSOR.THM001	A zero intersection indexed by S is precisely the set of multiples of D_S. At 30030 the middle column vanishes on all odd axes.
+CRT.DEFINITION109	merge	TENSOR.THM001	A zero intersection indexed by S is precisely the set of multiples of D_S. At 30030 the middle column vanishes on all odd axes.
+CRT.THEOREM109	merge	TENSOR.THM001	A zero intersection indexed by S is precisely the set of multiples of D_S. At 30030 the middle column vanishes on all odd axes.
+CRT.EXAMPLE008	merge	TENSOR.THM001	A zero intersection indexed by S is precisely the set of multiples of D_S. At 30030 the middle column vanishes on all odd axes.
+CRT.DEFINITION110	merge	TENSOR.THM002	Each projected error equals the sum of refined errors above it. Nested resolutions cannot choose independent residual edges.
+CRT.THEOREM110	merge	TENSOR.THM002	Each projected error equals the sum of refined errors above it. Nested resolutions cannot choose independent residual edges.
+CRT.THEOREM111	merge	TENSOR.THM002	For 0<s<D the terminal arc has density s/D, attains the largest discrepancy s(D-s)/D and costs log(D/s) nats to select. For general capture fraction alpha and density rho the signed count is s(alpha−rho). See also TENSOR.THM003.
+CRT.DEFINITION111	restrict	TENSOR.THM003	Sum errors over concatenations counted with multiplicity, or disjoint pieces. Overlapping set unions require a new decomposition.
+CRT.THEOREM112	restrict	TENSOR.THM003	Sum errors over concatenations counted with multiplicity, or disjoint pieces. Overlapping set unions require a new decomposition.
+CRT.THEOREM113	restrict	TENSOR.THM002	The test labels must transform bijectively for their entire histogram to be transported.
+CRT.THEOREM114	restrict	TENSOR.THM002	The test labels must transform bijectively for their entire histogram to be transported.
+CRT.THEOREM115	strengthen	PARK.THM007	Neither q nor its square is divisible by an old prime. Counting nearby old axes in fixed radius gives a vanishing fraction.
+CRT.DEFINITION112	correct	TENSOR.THM003	For observed mass (c+o(1))d the binary defect equals d(c log c-c+1)+o(d). A ratio asymptotic to zero is undefined at c=1.
+CRT.DEFINITION113	correct	TENSOR.THM003	For observed mass (c+o(1))d the binary defect equals d(c log c-c+1)+o(d). A ratio asymptotic to zero is undefined at c=1.
+CRT.THEOREM116	correct	TENSOR.THM003	For observed mass (c+o(1))d the binary defect equals d(c log c-c+1)+o(d). A ratio asymptotic to zero is undefined at c=1.
+CRT.PROPOSITION007	conditional	TENSOR.THM003	The entropy expansion takes a relative frequency as input. For two shifts the asserted limiting frequency needs a prime-pair hypothesis, as in CH25.COR004.
+CRT.EXAMPLE009	conditional	TENSOR.THM003	The entropy expansion takes a relative frequency as input. For two shifts the asserted limiting frequency needs a prime-pair hypothesis, as in CH25.COR004.
+CRT.THEOREM117	restrict	TENSOR.THM002	A population cycle need not be compatible with every quotient. In the cycle 0,2,4,1,3,5 the first two cells coincide modulo two.
+CRT.THEOREM118	restrict	TENSOR.THM002	A population cycle need not be compatible with every quotient. In the cycle 0,2,4,1,3,5 the first two cells coincide modulo two.
+CRT.CONJECTURE005	strengthen	PARK.THM001	Every odd fresh prime strictly enlarges support by persistence and deletion at a largest gap. Eventual appearance of every even length also follows by CRT.
+CRT.CONJECTURE006	strengthen	LAYER.THM001	PARK.THM002 and PARK.THM006 settle factor support and fixed exponents. The uniform coefficient estimate covers every growing exponent with absolute error summed over layers. LAYER.COR001 and LAYER.THM002 give the false share and the corrected Poisson law. No relative accuracy is asserted at the entry of an individual layer.
+CRT.CONJECTURE007	strengthen	TENSOR.THM004	For n tending to infinity, CH05.THM002 and sparse deletion give centrality of the uncontrolled coordinates without a complexity hypothesis.
+CRT.CONJECTURE008	replace-part	CODE.THM001	A simultaneous alignment bound charges the conditional test and deficiency of the start. TENSOR.PROP002 still gives the sufficient all-start Fourier condition. Neither pays for a physically distinguished phase without further data.
+CRT.CONJECTURE009	defer	TENSOR.PROP002	Only the affine class has a specified normal form here. The unrestricted recursive description hierarchy is not defined precisely enough.
+CRT.CONJECTURE010	conditional	PARK.PROP001	Subtract two endpoint estimates sharing a common main term. Relative balance follows only when the error is negligible compared with the increment.
+CRT.CONJECTURE011	replace-part	LAW.PROP002	TENSOR.THM003 proves the product estimate for independent empirical laws. On distinct sides the sum of missing fractions must vanish. Variation can tend to one half for near-complete sides. LAW.COR002 gives the exact aggregate criterion with repeated turns and a counterexample even when every side makes many turns.
+CRT.CONJECTURE012	split	PARK.THM007	Every fixed divisor intersection recurs one step away along infinitely many prime stages. A positive fraction of old axes in fixed radius is impossible eventually.
+NPT.DEFINITION001	merge	TENSOR.THM001	Use distinct primes and half-open blocks beginning at zero. The full label space is a finite product of residue alphabets.
+NPT.DEFINITION002	merge	TENSOR.THM001	Use distinct primes and half-open blocks beginning at zero. The full label space is a finite product of residue alphabets.
+NPT.DEFINITION003	merge	TENSOR.THM001	Use distinct primes and half-open blocks beginning at zero. The full label space is a finite product of residue alphabets.
+NPT.DEFINITION004	merge	TENSOR.THM001	Use distinct primes and half-open blocks beginning at zero. The full label space is a finite product of residue alphabets.
+NPT.DEFINITION005	merge	TENSOR.THM001	A spectrum is an address. Projection forgets coordinates without identifying the discarded digits with additional observations.
+NPT.DEFINITION006	merge	TENSOR.THM001	A spectrum is an address. Projection forgets coordinates without identifying the discarded digits with additional observations.
+NPT.DEFINITION007	correct	TENSOR.LEM001	Label a column by the actual integer. Starting at 0 or 1 generally changes the observed matrix at its endpoints. DIGIT.LEM001 exhibits the ternary difference.
+NPT.DEFINITION008	correct	TENSOR.LEM001	A quotient and remainder determine the whole numeral by iteration. The primorial tensor stores that numeral. Its first low digit is the primorial matrix entry.
+NPT.DEFINITION009	merge	TENSOR.LEM001	Recurse on the actual quotient with the specified menu at each node. A low prefix of one path supplies a single residue modulo its product.
+NPT.DEFINITION010	merge	TENSOR.LEM001	Ordered prime choices may repeat. The recorded digits depend on order. The terminal quotient and combined remainder depend only on the product.
+NPT.DEFINITION011	merge	TENSOR.THM001	Substitution yields a mixed expansion. Digits span the full block and Euclidean division proves uniqueness.
+NPT.THEOREM001	merge	TENSOR.THM001	Substitution yields a mixed expansion. Digits span the full block and Euclidean division proves uniqueness.
+NPT.COROLLARY001	merge	TENSOR.THM001	Substitution yields a mixed expansion. Digits span the full block and Euclidean division proves uniqueness.
+NPT.THEOREM002	merge	TENSOR.THM001	The residue at position i is triangular in the first i digits. The leading new coefficient is invertible modulo p_i.
+NPT.THEOREM003	merge	TENSOR.THM001	The residue at position i is triangular in the first i digits. The leading new coefficient is invertible modulo p_i.
+NPT.COROLLARY002	merge	TENSOR.THM001	The residue at position i is triangular in the first i digits. The leading new coefficient is invertible modulo p_i.
+NPT.LEMMA001	merge	TENSOR.THM001	A row repeats modulo its prime and the full spectrum repeats exactly modulo the product by coprimality.
+NPT.THEOREM004	merge	TENSOR.THM001	A row repeats modulo its prime and the full spectrum repeats exactly modulo the product by coprimality.
+NPT.COROLLARY003	merge	TENSOR.THM001	A row repeats modulo its prime and the full spectrum repeats exactly modulo the product by coprimality.
+NPT.LEMMA002	merge	TENSOR.THM001	Equal spectra force divisibility by the product. Orthogonal coordinate idempotents give the explicit inverse.
+NPT.THEOREM005	merge	TENSOR.THM001	Equal spectra force divisibility by the product. Orthogonal coordinate idempotents give the explicit inverse.
+NPT.THEOREM006	merge	TENSOR.THM001	Equal spectra force divisibility by the product. Orthogonal coordinate idempotents give the explicit inverse.
+NPT.DEFINITION012	merge	TENSOR.THM001	A complete block visits each point exactly once. Every torus translation permutes those points.
+NPT.LEMMA003	merge	TENSOR.THM001	A complete block visits each point exactly once. Every torus translation permutes those points.
+NPT.DEFINITION013	merge	TENSOR.THM001	A complete block visits each point exactly once. Every torus translation permutes those points.
+NPT.THEOREM007	merge	TENSOR.THM001	A complete block visits each point exactly once. Every torus translation permutes those points.
+NPT.DEFINITION014	merge	TENSOR.THM001	For a subset with product D there are N/D lifts per label. In an interval of length D each label occurs once.
+NPT.THEOREM008	merge	TENSOR.THM001	For a subset with product D there are N/D lifts per label. In an interval of length D each label occurs once.
+NPT.THEOREM009	merge	TENSOR.THM001	For a subset with product D there are N/D lifts per label. In an interval of length D each label occurs once.
+NPT.DEFINITION015	merge	TENSOR.THM001	Squarefree divisors correspond to subsets. Their inclusion, intersection and union encode divisibility, gcd and lcm.
+NPT.THEOREM010	merge	TENSOR.THM001	Squarefree divisors correspond to subsets. Their inclusion, intersection and union encode divisibility, gcd and lcm.
+NPT.THEOREM011	merge	TENSOR.THM001	Squarefree divisors correspond to subsets. Their inclusion, intersection and union encode divisibility, gcd and lcm.
+NPT.THEOREM012	merge	TENSOR.THM001	Squarefree divisors correspond to subsets. Their inclusion, intersection and union encode divisibility, gcd and lcm.
+NPT.DEFINITION016	merge	TENSOR.THM001	Events seen by a projection are unions of equal-size fibres. Atoms are exactly the individual fibres.
+NPT.DEFINITION017	merge	TENSOR.THM001	Events seen by a projection are unions of equal-size fibres. Atoms are exactly the individual fibres.
+NPT.DEFINITION018	merge	TENSOR.THM001	Events seen by a projection are unions of equal-size fibres. Atoms are exactly the individual fibres.
+NPT.THEOREM013	merge	TENSOR.THM001	Events seen by a projection are unions of equal-size fibres. Atoms are exactly the individual fibres.
+NPT.THEOREM014	merge	TENSOR.THM001	Join fixes the union of coordinates. For the meet, join two compatible assignments through a common intermediate point.
+NPT.DEFINITION019	merge	TENSOR.THM001	Join fixes the union of coordinates. For the meet, join two compatible assignments through a common intermediate point.
+NPT.THEOREM015	merge	TENSOR.THM001	Join fixes the union of coordinates. For the meet, join two compatible assignments through a common intermediate point.
+NPT.THEOREM016	merge	TENSOR.THM001	The number of possible labels times the number of lifts per label equals N. Nested counts multiply.
+NPT.THEOREM017	merge	TENSOR.THM001	The number of possible labels times the number of lifts per label equals N. Nested counts multiply.
+NPT.COROLLARY004	merge	TENSOR.THM001	The number of possible labels times the number of lifts per label equals N. Nested counts multiply.
+NPT.DEFINITION020	merge	TENSOR.LEM002	The diagonal step has order N. Reduction projects it onto the corresponding step of every divisor period.
+NPT.DEFINITION021	merge	TENSOR.LEM002	The diagonal step has order N. Reduction projects it onto the corresponding step of every divisor period.
+NPT.THEOREM018	merge	TENSOR.LEM002	The diagonal step has order N. Reduction projects it onto the corresponding step of every divisor period.
+NPT.COROLLARY005	merge	TENSOR.LEM002	The diagonal step has order N. Reduction projects it onto the corresponding step of every divisor period.
+NPT.THEOREM019	merge	TENSOR.LEM002	The diagonal step has order N. Reduction projects it onto the corresponding step of every divisor period.
+NPT.DEFINITION022	merge	TENSOR.LEM002	Increment through maximal digits by Euclidean carry. At the maximal block word reset every digit to zero.
+NPT.THEOREM020	merge	TENSOR.LEM002	Increment through maximal digits by Euclidean carry. At the maximal block word reset every digit to zero.
+NPT.DEFINITION023	merge	TENSOR.LEM002	The CRT displacement splits as a sum of independent idempotent steps, giving compatible translations on sublists.
+NPT.THEOREM021	merge	TENSOR.LEM002	The CRT displacement splits as a sum of independent idempotent steps, giving compatible translations on sublists.
+NPT.THEOREM022	merge	TENSOR.LEM002	The CRT displacement splits as a sum of independent idempotent steps, giving compatible translations on sublists.
+NPT.COROLLARY006	merge	TENSOR.LEM002	The CRT displacement splits as a sum of independent idempotent steps, giving compatible translations on sublists.
+NPT.DEFINITION024	merge	TENSOR.THM001	Cylinder sizes follow by multiplying local sizes and free lift counts. Transporting both the labels and test preserves cardinality.
+NPT.THEOREM023	merge	TENSOR.THM001	Cylinder sizes follow by multiplying local sizes and free lift counts. Transporting both the labels and test preserves cardinality.
+NPT.DEFINITION025	merge	TENSOR.THM001	Cylinder sizes follow by multiplying local sizes and free lift counts. Transporting both the labels and test preserves cardinality.
+NPT.THEOREM024	merge	TENSOR.THM001	Cylinder sizes follow by multiplying local sizes and free lift counts. Transporting both the labels and test preserves cardinality.
+NPT.DEFINITION026	merge	TENSOR.THM001	Cylinder sizes follow by multiplying local sizes and free lift counts. Transporting both the labels and test preserves cardinality.
+NPT.THEOREM025	merge	TENSOR.THM001	Cylinder sizes follow by multiplying local sizes and free lift counts. Transporting both the labels and test preserves cardinality.
+NPT.THEOREM026	merge	TENSOR.THM001	Cylinder sizes follow by multiplying local sizes and free lift counts. Transporting both the labels and test preserves cardinality.
+NPT.DEFINITION027	merge	TENSOR.THM001	A change of prime order permutes spectral coordinates. Translation by the unique displacement between two points is simply transitive.
+NPT.THEOREM027	merge	TENSOR.THM001	A change of prime order permutes spectral coordinates. Translation by the unique displacement between two points is simply transitive.
+NPT.DEFINITION028	merge	TENSOR.THM001	A change of prime order permutes spectral coordinates. Translation by the unique displacement between two points is simply transitive.
+NPT.THEOREM028	merge	TENSOR.THM001	A change of prime order permutes spectral coordinates. Translation by the unique displacement between two points is simply transitive.
+NPT.DEFINITION029	merge	TENSOR.THM001	Distinguish at-least from exact divisibility. The latter requires a nonzero reading in every remaining coordinate.
+NPT.THEOREM029	merge	TENSOR.THM001	Distinguish at-least from exact divisibility. The latter requires a nonzero reading in every remaining coordinate.
+NPT.DEFINITION030	merge	TENSOR.THM001	Distinguish at-least from exact divisibility. The latter requires a nonzero reading in every remaining coordinate.
+NPT.THEOREM030	merge	TENSOR.THM001	Distinguish at-least from exact divisibility. The latter requires a nonzero reading in every remaining coordinate.
+NPT.DEFINITION031	merge	TENSOR.THM001	Distinguish at-least from exact divisibility. The latter requires a nonzero reading in every remaining coordinate.
+NPT.THEOREM031	merge	TENSOR.THM001	Distinguish at-least from exact divisibility. The latter requires a nonzero reading in every remaining coordinate.
+NPT.THEOREM032	merge	TENSOR.THM001	Distinguish at-least from exact divisibility. The latter requires a nonzero reading in every remaining coordinate.
+NPT.DEFINITION032	strengthen	TENSOR.LEM002	Divide the actual displacement after subtracting the global wrap. This includes ordinary noncyclic quotient carries as wrap zero.
+NPT.THEOREM033	strengthen	TENSOR.LEM002	Divide the actual displacement after subtracting the global wrap. This includes ordinary noncyclic quotient carries as wrap zero.
+NPT.THEOREM034	strengthen	TENSOR.LEM002	Divide the actual displacement after subtracting the global wrap. This includes ordinary noncyclic quotient carries as wrap zero.
+NPT.DEFINITION033	merge	TENSOR.LEM001	Successive substitution on a branch gives a remainder below the product. Quotients vanish once the product exceeds the input.
+NPT.THEOREM035	merge	TENSOR.LEM001	Successive substitution on a branch gives a remainder below the product. Quotients vanish once the product exceeds the input.
+NPT.THEOREM036	strengthen	DIGIT.LEM001	The terminal quotient closes the reconstruction identity. Without it several complete prefixes determine just one residue modulo their least common multiple, with an explicit compatibility test and exact interval counts.
+NPT.THEOREM037	merge	TENSOR.LEM001	Successive substitution on a branch gives a remainder below the product. Quotients vanish once the product exceeds the input.
+NPT.DEFINITION034	merge	TENSOR.LEM001	Each subtree is the same division process applied to its root quotient. Shared prefixes determine identical initial digits.
+NPT.THEOREM038	merge	TENSOR.LEM001	Each subtree is the same division process applied to its root quotient. Shared prefixes determine identical initial digits.
+NPT.THEOREM039	merge	TENSOR.LEM001	Shared initial divisions agree pathwise. Reading more prefixes chosen from the past leads to the leaf resolutions of DIGIT.THM001 without any independence of the full branches.
+NPT.DEFINITION035	merge	TENSOR.COR001	A final quotient is floor division by the branch product B. Its label modulo D pulls back to B adjacent classes modulo BD.
+NPT.LEMMA004	merge	TENSOR.COR001	A final quotient is floor division by the branch product B. Its label modulo D pulls back to B adjacent classes modulo BD.
+NPT.THEOREM040	merge	TENSOR.COR001	The quotient after a path of product B is floor division by B. Keep D consecutive quotient labels as B-wide blocks modulo BD. STEP.LEM001 conditions on the discarded remainder.
+NPT.THEOREM041	strengthen	TENSOR.COR001	Every length BD supplies B hits of each quotient residue regardless of alignment. DIGIT.THM002 and DIGIT.THM003 identify the extra requirements for several such readings to factor.
+NPT.COROLLARY007	strengthen	TENSOR.COR001	Any interval of length BD carries B visits per quotient label even without alignment. Use the full lifted edge law at other lengths.
+NPT.LEMMA005	strengthen	TENSOR.THM002	A complete turn gives one visit per cell and the remainder is a distinct arc. Exact extremal overlaps sharpen the generic error estimate.
+NPT.THEOREM042	strengthen	TENSOR.THM002	A complete turn gives one visit per cell and the remainder is a distinct arc. Exact extremal overlaps sharpen the generic error estimate.
+NPT.COROLLARY008	strengthen	TENSOR.THM002	A complete turn gives one visit per cell and the remainder is a distinct arc. Exact extremal overlaps sharpen the generic error estimate.
+NPT.THEOREM043	merge	TENSOR.COR001	For aligned blocks scale quotient counts by B. Otherwise work at the lifted modulus BD including partial endpoint fibres.
+NPT.DEFINITION036	restrict	TENSOR.PROP002	Use a prefix-free description model with input range, enumeration, menu and precision declared. Output size and program length differ.
+NPT.DEFINITION037	restrict	TENSOR.PROP002	Use a prefix-free description model with input range, enumeration, menu and precision declared. Output size and program length differ.
+NPT.DEFINITION038	restrict	TENSOR.PROP002	Use a prefix-free description model with input range, enumeration, menu and precision declared. Output size and program length differ.
+NPT.THEOREM044	merge	TENSOR.PROP002	One algorithm prints all finite tables from the parameters. Depth and any unshared bounds must be encoded.
+NPT.THEOREM045	merge	TENSOR.PROP002	One algorithm prints all finite tables from the parameters. Depth and any unshared bounds must be encoded.
+NPT.THEOREM046	merge	TENSOR.PROP002	One algorithm prints all finite tables from the parameters. Depth and any unshared bounds must be encoded.
+NPT.DEFINITION039	merge	TENSOR.PROP002	One algorithm prints all finite tables from the parameters. Depth and any unshared bounds must be encoded.
+NPT.THEOREM047	merge	TENSOR.PROP002	One algorithm prints all finite tables from the parameters. Depth and any unshared bounds must be encoded.
+NPT.DEFINITION040	merge	TENSOR.PROP002	A membership list supplies every subset. Boolean maps concatenate self-delimiting descriptions and add a fixed decoding cost.
+NPT.DEFINITION041	merge	TENSOR.PROP002	A membership list supplies every subset. Boolean maps concatenate self-delimiting descriptions and add a fixed decoding cost.
+NPT.DEFINITION042	merge	TENSOR.PROP002	A membership list supplies every subset. Boolean maps concatenate self-delimiting descriptions and add a fixed decoding cost.
+NPT.DEFINITION043	merge	TENSOR.PROP002	A membership list supplies every subset. Boolean maps concatenate self-delimiting descriptions and add a fixed decoding cost.
+NPT.THEOREM048	merge	TENSOR.PROP002	A membership list supplies every subset. Boolean maps concatenate self-delimiting descriptions and add a fixed decoding cost.
+NPT.THEOREM049	merge	TENSOR.PROP002	A membership list supplies every subset. Boolean maps concatenate self-delimiting descriptions and add a fixed decoding cost.
+NPT.THEOREM050	restrict	CODE.LEM001	A bound for pulling back a local rule requires a decoder that binds its alphabet. Provide the face and the projection as public data or charge the missing inputs.
+NPT.DEFINITION044	merge	TENSOR.THM001	On the uniform full block constraints on disjoint coordinates have product probability by counting fibres.
+NPT.THEOREM051	strengthen	LAW.PROP001	The uniform block gives a product law on disjoint factors. Under extra selection one must average over hidden digits and check the exact rank-one equations.
+NPT.THEOREM052	restrict	CODE.LEM001	Separate face descriptions give a joint upper bound under a common interpreter. A repeated membership word on disjoint axes disproves general additivity of shortest programs.
+NPT.DEFINITION045	merge	TENSOR.PROP002	Iterating a fixed quotient procedure needs the desired depth. The materialised tree can have many more edges than its program has bits.
+NPT.THEOREM053	restrict	CODE.LEM001	A raw depth field in the source grammar need not be self-delimiting. For a fully expanded tree and fixed nonempty background the largest prefix cost at width j is j minus one plus the prefix cost of j up to a constant.
+NPT.THEOREM054	merge	TENSOR.THM001	Uniform atom counts determine projection entropy and the fibre size. A short generating recipe is a separate assertion in TENSOR.PROP002.
+NPT.COROLLARY009	merge	TENSOR.THM001	Uniform atom counts determine projection entropy and the fibre size. A short generating recipe is a separate assertion in TENSOR.PROP002.
+NPT.THEOREM055	merge	TENSOR.PROP002	A finite collection of quotient layers can be generated with depth as additional data. Layer entropies need separate sampling laws.
+NPT.DEFINITION046	merge	TENSOR.THM001	Adding one prime refines every old fibre equally. Reduction of a longer initial spectrum gives the original shorter one.
+NPT.DEFINITION047	merge	TENSOR.THM001	Adding one prime refines every old fibre equally. Reduction of a longer initial spectrum gives the original shorter one.
+NPT.THEOREM056	merge	TENSOR.THM001	Adding one prime refines every old fibre equally. Reduction of a longer initial spectrum gives the original shorter one.
+NPT.THEOREM057	merge	TENSOR.THM001	Adding one prime refines every old fibre equally. Reduction of a longer initial spectrum gives the original shorter one.
+NPT.THEOREM058	merge	TENSOR.THM001	Adding one prime refines every old fibre equally. Reduction of a longer initial spectrum gives the original shorter one.
+NPT.DEFINITION048	merge	TENSOR.THM001	Reduction commutes with the spectrum. Pullback embeds the old observable events into the longer block.
+NPT.THEOREM059	merge	TENSOR.THM001	Reduction commutes with the spectrum. Pullback embeds the old observable events into the longer block.
+NPT.THEOREM060	merge	TENSOR.THM001	Reduction commutes with the spectrum. Pullback embeds the old observable events into the longer block.
+NPT.DEFINITION049	merge	TENSOR.THM001	Appending an axis appends the lift digit. Keeping the old prefix amounts to reducing modulo the old product.
+NPT.THEOREM061	merge	TENSOR.THM001	Appending an axis appends the lift digit. Keeping the old prefix amounts to reducing modulo the old product.
+NPT.THEOREM062	merge	TENSOR.THM001	Appending an axis appends the lift digit. Keeping the old prefix amounts to reducing modulo the old product.
+NPT.DEFINITION050	merge	TENSOR.THM001	CRT is a ring isomorphism. The one-coordinate idempotents are orthogonal and sum to one.
+NPT.THEOREM063	merge	TENSOR.THM001	CRT is a ring isomorphism. The one-coordinate idempotents are orthogonal and sum to one.
+NPT.DEFINITION051	merge	TENSOR.THM001	CRT is a ring isomorphism. The one-coordinate idempotents are orthogonal and sum to one.
+NPT.THEOREM064	merge	TENSOR.THM001	CRT is a ring isomorphism. The one-coordinate idempotents are orthogonal and sum to one.
+NPT.DEFINITION052	merge	TENSOR.THM001	Every idempotent is a zero-one coordinate choice. Products implement intersections and complements are obtained by subtracting from one.
+NPT.THEOREM065	merge	TENSOR.THM001	Every idempotent is a zero-one coordinate choice. Products implement intersections and complements are obtained by subtracting from one.
+NPT.DEFINITION053	merge	TENSOR.THM001	Evaluate, operate modulo the product, and uniquely re-expand to transport the ring operations to mixed digits.
+NPT.THEOREM066	merge	TENSOR.THM001	Evaluate, operate modulo the product, and uniquely re-expand to transport the ring operations to mixed digits.
+NPT.DEFINITION054	merge	TENSOR.THM001	Evaluate, operate modulo the product, and uniquely re-expand to transport the ring operations to mixed digits.
+NPT.THEOREM067	merge	TENSOR.THM001	Evaluate, operate modulo the product, and uniquely re-expand to transport the ring operations to mixed digits.
+NPT.THEOREM068	restrict	TENSOR.THM001	Reordering a mixed basis requires re-evaluation. At 17 the reversed prime order gives (2,0,1), not the reversed list of (1,2,2).
+NPT.THEOREM069	merge	TENSOR.THM001	The triangular changes of coordinates are bijections. Algebraic operations are those transported by evaluation.
+NPT.DEFINITION055	merge	TENSOR.LEM002	A unit step is a single cycle and hence visits every point once per period. Orbit averages over full turns equal Haar.
+NPT.DEFINITION056	merge	TENSOR.LEM002	A unit step is a single cycle and hence visits every point once per period. Orbit averages over full turns equal Haar.
+NPT.THEOREM070	merge	TENSOR.LEM002	A unit step is a single cycle and hence visits every point once per period. Orbit averages over full turns equal Haar.
+NPT.DEFINITION057	merge	TENSOR.LEM002	A unit step is a single cycle and hence visits every point once per period. Orbit averages over full turns equal Haar.
+NPT.THEOREM071	merge	TENSOR.LEM002	A unit step is a single cycle and hence visits every point once per period. Orbit averages over full turns equal Haar.
+NPT.THEOREM072	merge	TENSOR.LEM002	A unit step is a single cycle and hence visits every point once per period. Orbit averages over full turns equal Haar.
+NPT.DEFINITION058	restrict	TENSOR.PROP001	Use the alternating pairing on differences. Translations preserve displacement vectors and need not preserve a pairing of absolute points.
+NPT.DEFINITION059	restrict	TENSOR.PROP001	Use the alternating pairing on differences. Translations preserve displacement vectors and need not preserve a pairing of absolute points.
+NPT.DEFINITION060	restrict	TENSOR.PROP001	Use the alternating pairing on differences. Translations preserve displacement vectors and need not preserve a pairing of absolute points.
+NPT.THEOREM073	restrict	TENSOR.PROP001	Use the alternating pairing on differences. Translations preserve displacement vectors and need not preserve a pairing of absolute points.
+NPT.THEOREM074	restrict	TENSOR.PROP001	Use the alternating pairing on differences. Translations preserve displacement vectors and need not preserve a pairing of absolute points.
+NPT.DEFINITION061	merge	TENSOR.PROP001	A diagonal shear is invertible and the two extra terms in the displacement pairing cancel coordinate by coordinate.
+NPT.THEOREM075	merge	TENSOR.PROP001	A diagonal shear is invertible and the two extra terms in the displacement pairing cancel coordinate by coordinate.
+NPT.DEFINITION062	merge	TENSOR.THM001	The horizontal cycle, the divisor fibres and vertical mixed digits are three views of one block. Their transports require the stated maps.
+NPT.THEOREM076	merge	TENSOR.THM001	The horizontal cycle, the divisor fibres and vertical mixed digits are three views of one block. Their transports require the stated maps.
+NPT.THEOREM077	merge	TENSOR.THM001	The horizontal cycle, the divisor fibres and vertical mixed digits are three views of one block. Their transports require the stated maps.
+NPT.THEOREM078	merge	TENSOR.THM001	The horizontal cycle, the divisor fibres and vertical mixed digits are three views of one block. Their transports require the stated maps.
+NPT.THEOREM079	merge	TENSOR.THM001	The horizontal cycle, the divisor fibres and vertical mixed digits are three views of one block. Their transports require the stated maps.
+NPT.THEOREM080	merge	TENSOR.THM001	The horizontal cycle, the divisor fibres and vertical mixed digits are three views of one block. Their transports require the stated maps.
+NPT.DEFINITION063	merge	PARK.THM003	A global bijection can place all L labels outside a chosen test whenever the complement has at least L elements.
+NPT.DEFINITION064	merge	PARK.THM003	A global bijection can place all L labels outside a chosen test whenever the complement has at least L elements.
+NPT.DEFINITION065	merge	PARK.THM003	A global bijection can place all L labels outside a chosen test whenever the complement has at least L elements.
+NPT.THEOREM081	merge	PARK.THM003	A global bijection can place all L labels outside a chosen test whenever the complement has at least L elements.
+NPT.DEFINITION066	merge	PARK.THM003	The Peano condition fixes the whole arrangement after the initial label is known. Every starting phase remains available.
+NPT.THEOREM082	merge	PARK.THM003	The Peano condition fixes the whole arrangement after the initial label is known. Every starting phase remains available.
+NPT.DEFINITION067	restrict	PARK.THM003	Emptying a specified phase is possible at zero cost under a translation if an eligible void exists elsewhere.
+NPT.DEFINITION068	merge	TENSOR.THM002	A complete divisor tile contains each observed assignment once. The endpoint remainder can equal the full sample at hidden scales.
+NPT.THEOREM083	merge	TENSOR.THM002	A complete divisor tile contains each observed assignment once. The endpoint remainder can equal the full sample at hidden scales.
+NPT.DEFINITION069	merge	TENSOR.THM002	A complete divisor tile contains each observed assignment once. The endpoint remainder can equal the full sample at hidden scales.
+NPT.DEFINITION070	merge	TENSOR.THM002	A complete divisor tile contains each observed assignment once. The endpoint remainder can equal the full sample at hidden scales.
+NPT.THEOREM084	merge	TENSOR.THM002	A complete divisor tile contains each observed assignment once. The endpoint remainder can equal the full sample at hidden scales.
+NPT.COROLLARY010	strengthen	TENSOR.THM002	At fixed test cardinality the sharp count range comes from overlap with the last s sites. Both extremes are attained for free tests.
+NPT.THEOREM085	strengthen	TENSOR.THM002	At fixed test cardinality the sharp count range comes from overlap with the last s sites. Both extremes are attained for free tests.
+NPT.COROLLARY011	strengthen	TENSOR.THM002	At fixed test cardinality the sharp count range comes from overlap with the last s sites. Both extremes are attained for free tests.
+NPT.DEFINITION071	merge	PARK.THM003	Distinguish global permutations, coordinate permutations and diagonal translations. They impose different restrictions on evacuation.
+NPT.THEOREM086	merge	PARK.THM003	Distinguish global permutations, coordinate permutations and diagonal translations. They impose different restrictions on evacuation.
+NPT.DEFINITION072	merge	PARK.THM003	A product test sees one membership bit per axis. The reference number of successes on a complete tile is the product of local sizes.
+NPT.THEOREM087	merge	PARK.THM003	A product test sees one membership bit per axis. The reference number of successes on a complete tile is the product of local sizes.
+NPT.DEFINITION073	restrict	PARK.THM003	A Peano arrangement is a translate. A zero bill by itself still permits arbitrary local permutations and may change the observed interval.
+NPT.PROPOSITION001	restrict	PARK.THM003	A Peano arrangement is a translate. A zero bill by itself still permits arbitrary local permutations and may change the observed interval.
+NPT.DEFINITION074	merge	TENSOR.THM002	Any D successive sites, aligned or translated, contain all labels at that divisor scale under the canonical motion.
+NPT.DEFINITION075	merge	TENSOR.THM002	Any D successive sites, aligned or translated, contain all labels at that divisor scale under the canonical motion.
+NPT.THEOREM088	merge	TENSOR.THM002	Any D successive sites, aligned or translated, contain all labels at that divisor scale under the canonical motion.
+NPT.THEOREM089	correct	PARK.LEM002	Count marked cyclic starts. A full-period tile has N possible marks but only one underlying set.
+NPT.DEFINITION076	merge	PARK.THM004	The remainder at a coarse scale is the reduction of the finer remainder. The starts are linked by the same initial phase.
+NPT.THEOREM090	merge	PARK.THM004	The remainder at a coarse scale is the reduction of the finer remainder. The starts are linked by the same initial phase.
+NPT.DEFINITION077	restrict	PARK.PROP002	The nominal p-squared interval includes the dummy centre zero. For physical twins use [p+2,p²).
+NPT.THEOREM091	restrict	PARK.PROP002	The nominal p-squared interval includes the dummy centre zero. For physical twins use [p+2,p²).
+NPT.THEOREM092	restrict	PARK.LEM002	Raw per-site updates need not survive aggregation. A swap cancels exactly on tiles containing both affected sites.
+NPT.DEFINITION078	merge	PARK.THM003	Use marked starts and sum absolute deviations after combining the signed contributions on the tile.
+NPT.DEFINITION079	merge	PARK.THM003	Use marked starts and sum absolute deviations after combining the signed contributions on the tile.
+NPT.DEFINITION080	merge	PARK.THM003	Use marked starts and sum absolute deviations after combining the signed contributions on the tile.
+NPT.THEOREM093	merge	PARK.THM003	Use marked starts and sum absolute deviations after combining the signed contributions on the tile.
+NPT.DEFINITION081	strengthen	PARK.THM003	Subtract consecutive singleton counts to force periodicity and classify zero bills. The converse follows by CRT.
+NPT.THEOREM094	strengthen	PARK.THM003	Subtract consecutive singleton counts to force periodicity and classify zero bills. The converse follows by CRT.
+NPT.COROLLARY012	strengthen	PARK.THM003	Iteration of the Peano law alone forces a translate. Tile uniformity then follows.
+NPT.DEFINITION082	strengthen	PARK.LEM002	One replacement makes two updates on each affected marked tile. A canonical swap costs exactly four times the minimum of t,D,N-D on detecting scales.
+NPT.THEOREM095	strengthen	PARK.LEM002	One replacement makes two updates on each affected marked tile. A canonical swap costs exactly four times the minimum of t,D,N-D on detecting scales.
+NPT.DEFINITION083	replace-part	PARK.THM004	The stability inequality gives a quantitative bill relative to the best local relabelling. A nonzero bill by itself implies no program-length lower bound.
+NPT.THEOREM096	replace-part	PARK.THM004	The stability inequality gives a quantitative bill relative to the best local relabelling. A nonzero bill by itself implies no program-length lower bound.
+NPT.DEFINITION084	merge	PARK.PROP002	The first axes select 0 modulo 6 and later axes allow r-2 values each. Multiply sizes for the inventory.
+NPT.DEFINITION085	merge	PARK.PROP002	The first axes select 0 modulo 6 and later axes allow r-2 values each. Multiply sizes for the inventory.
+NPT.THEOREM097	retain	PARK.PROP002	Appending q multiplies the inventory by q-2 and the density by 1-2/q.
+NPT.THEOREM098	retain	PARK.PROP002	Appending q multiplies the inventory by q-2 and the density by 1-2/q.
+NPT.THEOREM099	restrict	PARK.PROP002	The translated mean p²d grows by q(q-2)/p². This ratio alone cannot force a hit at the physical phase.
+NPT.DEFINITION086	restrict	PARK.PROP002	The translated mean p²d grows by q(q-2)/p². This ratio alone cannot force a hit at the physical phase.
+NPT.EXAMPLE001	correct	PARK.PROP002	Exact rational evaluation at 13,17,19,23,29 gives means 8.357,12.610,14.093,18.856,27.910 to three decimals.
+NPT.THEOREM100	restrict	PARK.PROP002	The growth is multiplicative for the benchmark p²d. The certified origin and interval length are different data.
+NPT.DEFINITION087	merge	PARK.PROP002	A strict centre permits both neighbours on every prime axis. The permissible class count is a product with one choice at each of 2 and 3.
+NPT.DEFINITION088	merge	PARK.PROP002	A strict centre permits both neighbours on every prime axis. The permissible class count is a product with one choice at each of 2 and 3.
+NPT.THEOREM101	merge	PARK.PROP002	A strict centre permits both neighbours on every prime axis. The permissible class count is a product with one choice at each of 2 and 3.
+NPT.COROLLARY013	merge	PARK.PROP002	A strict centre permits both neighbours on every prime axis. The permissible class count is a product with one choice at each of 2 and 3.
+NPT.THEOREM102	strengthen	PARK.PROP002	The certificate for positive centres is valid. Remove zero and use [p+2,p²) to obtain the converse for pairs in (p,p²].
+NPT.DEFINITION089	merge	PARK.PROP002	For positive centres write c=6k. Forbid the two residues plus and minus the inverse of 6 in k modulo each remaining prime.
+NPT.THEOREM103	merge	PARK.PROP002	For positive centres write c=6k. Forbid the two residues plus and minus the inverse of 6 in k modulo each remaining prime.
+NPT.EXAMPLE002	retain	PARK.PROP002	At cutoff 13 the physical interval has length 154 with nine passing centres. Direct primality and mask counts agree.
+NPT.EXAMPLE003	retain	PARK.PROP002	At cutoff 13 the physical interval has length 154 with nine passing centres. Direct primality and mask counts agree.
+NPT.THEOREM104	merge	PARK.PROP002	The local rule c≠±1 modulo r is fixed given the menu. Description cost is separate from phase-specific discrepancy.
+NPT.DEFINITION090	merge	PARK.THM003	Project the local factors to the selected coordinates. The count on a canonical complete tile is exactly the product of their sizes.
+NPT.DEFINITION091	merge	PARK.THM003	Project the local factors to the selected coordinates. The count on a canonical complete tile is exactly the product of their sizes.
+NPT.DEFINITION092	merge	PARK.THM003	Project the local factors to the selected coordinates. The count on a canonical complete tile is exactly the product of their sizes.
+NPT.THEOREM105	merge	PARK.THM003	Project the local factors to the selected coordinates. The count on a canonical complete tile is exactly the product of their sizes.
+NPT.DEFINITION093	strengthen	PARK.THM003	A zero projected-membership bill determines periodic axis bits. It does not determine the full labels.
+NPT.DEFINITION094	strengthen	PARK.THM003	A zero projected-membership bill determines periodic axis bits. It does not determine the full labels.
+NPT.THEOREM106	strengthen	PARK.THM003	A zero projected-membership bill determines periodic axis bits. It does not determine the full labels.
+NPT.DEFINITION095	restrict	PARK.LEM002	A single loss of eligibility changes the raw product count once per detecting tile. Simultaneous gains can cancel.
+NPT.THEOREM107	restrict	PARK.LEM002	A single loss of eligibility changes the raw product count once per detecting tile. Simultaneous gains can cancel.
+NPT.DEFINITION096	restrict	PARK.PROP002	Fixing 2 and 3 leaves H_6 physical multiples. The conditional benchmark is 6H_6d, distinct from either all-phase benchmark.
+NPT.THEOREM108	restrict	PARK.PROP002	Fixing 2 and 3 leaves H_6 physical multiples. The conditional benchmark is 6H_6d, distinct from either all-phase benchmark.
+NPT.DEFINITION097	merge	PARK.THM003	A proper nonempty subset of a prime group has trivial translation stabilizer, and the product projects onto each factor.
+NPT.THEOREM109	merge	PARK.THM003	A proper nonempty subset of a prime group has trivial translation stabilizer, and the product projects onto each factor.
+NPT.THEOREM110	restrict	PARK.THM003	Only preserving each site's membership forces the zero translation. Equal inventories and zero tile bills alone allow other phases.
+NPT.DEFINITION098	replace-part	PARK.THM004	Compare any proposed evacuation with the minimum over coordinate relabellings. Its deficit is bounded by the weighted singleton bill.
+NPT.THEOREM111	replace-part	PARK.THM004	Compare any proposed evacuation with the minimum over coordinate relabellings. Its deficit is bounded by the weighted singleton bill.
+NPT.DEFINITION099	merge	PARK.THM004	The physical tail after complete tiles is exact. The sum of complete-tile deviations is bounded by the corresponding scale bill.
+NPT.DEFINITION100	merge	PARK.THM004	The physical tail after complete tiles is exact. The sum of complete-tile deviations is bounded by the corresponding scale bill.
+NPT.THEOREM112	merge	PARK.THM004	The physical tail after complete tiles is exact. The sum of complete-tile deviations is bounded by the corresponding scale bill.
+NPT.THEOREM113	merge	PARK.THM004	The physical tail after complete tiles is exact. The sum of complete-tile deviations is bounded by the corresponding scale bill.
+NPT.COROLLARY014	restrict	PARK.THM004	Complete-tile defects cannot be assigned to that decomposition's edge. If the period exceeds L the entire interval already belongs to the edge.
+NPT.DEFINITION101	restrict	PARK.THM004	Complete-tile defects cannot be assigned to that decomposition's edge. If the period exceeds L the entire interval already belongs to the edge.
+NPT.THEOREM114	restrict	PARK.THM004	Complete-tile defects cannot be assigned to that decomposition's edge. If the period exceeds L the entire interval already belongs to the edge.
+NPT.DEFINITION102	restrict	PARK.THM004	Complete-tile defects cannot be assigned to that decomposition's edge. If the period exceeds L the entire interval already belongs to the edge.
+NPT.THEOREM115	restrict	PARK.THM004	Complete-tile defects cannot be assigned to that decomposition's edge. If the period exceeds L the entire interval already belongs to the edge.
+NPT.THEOREM116	merge	PARK.THM004	Residual lengths and phases are compatible under reduction. Sum actual signed complete-tile deviations before applying absolute bounds.
+NPT.THEOREM117	merge	PARK.THM004	Residual lengths and phases are compatible under reduction. Sum actual signed complete-tile deviations before applying absolute bounds.
+NPT.DEFINITION103	merge	TENSOR.PROP001	Use forward coordinate differences on complex alternating coefficient arrays.
+NPT.DEFINITION104	merge	TENSOR.PROP001	Use forward coordinate differences on complex alternating coefficient arrays.
+NPT.DEFINITION105	merge	TENSOR.PROP001	Use forward coordinate differences on complex alternating coefficient arrays.
+NPT.DEFINITION106	merge	TENSOR.PROP001	Use forward coordinate differences on complex alternating coefficient arrays.
+NPT.DEFINITION107	strengthen	TENSOR.PROP001	Commuting differences give d²=0. On each nonconstant character the exterior product has an explicit contraction.
+NPT.DEFINITION108	strengthen	TENSOR.PROP001	Commuting differences give d²=0. On each nonconstant character the exterior product has an explicit contraction.
+NPT.THEOREM118	strengthen	TENSOR.PROP001	Commuting differences give d²=0. On each nonconstant character the exterior product has an explicit contraction.
+NPT.DEFINITION109	strengthen	TENSOR.PROP001	Only constant-coefficient forms contribute to cohomology. The dimension in degree k is binomial(m,k).
+NPT.DEFINITION110	strengthen	TENSOR.PROP001	Only constant-coefficient forms contribute to cohomology. The dimension in degree k is binomial(m,k).
+NPT.THEOREM119	strengthen	TENSOR.PROP001	Only constant-coefficient forms contribute to cohomology. The dimension in degree k is binomial(m,k).
+NPT.DEFINITION111	restrict	TENSOR.PROP001	An arbitrary function pulls back functions. Higher-degree pullbacks need face images compatible with boundaries.
+NPT.THEOREM120	merge	TENSOR.PROP001	An old coefficient pulled back along projection is constant on the new fibres. Differences in forgotten directions vanish.
+NPT.DEFINITION112	merge	TENSOR.THM001	Forgetting a fresh prime coordinate has equal-size fibres. This proves a finite set covering in the declared counting sense.
+NPT.THEOREM121	merge	TENSOR.THM001	Forgetting a fresh prime coordinate has equal-size fibres. This proves a finite set covering in the declared counting sense.
+NPT.DEFINITION113	restrict	TENSOR.PROP001	Use only explicit maps commuting with coordinate differences. Fibre cardinalities alone do not supply a higher-form pullback.
+NPT.THEOREM122	restrict	TENSOR.PROP001	Use only explicit maps commuting with coordinate differences. Fibre cardinalities alone do not supply a higher-form pullback.
+NPT.THEOREM123	merge	TENSOR.PROP001	Translations commute with each coordinate difference and act on the cochain complex.
+NPT.THEOREM124	strengthen	TENSOR.PROP001	The finite difference complex admits a direct Fourier computation. This does not identify a general cohomology of quotient trees.

@@ -1,0 +1,28 @@
+<figure id="lab" aria-labelledby="lab-name" data-find="Interactive twin mask · test a window">
+<div class="ax-kicker">A wheel of 210 · twin starts</div>
+<h3 id="lab-name">What changes when the window moves?</h3>
+<div id="lab-live" hidden>
+<div class="lab-controls">
+<label>First integer <output id="lab-n"></output><input type="range" min="0" max="209" value="72" id="lab-start"></label>
+<label>Window length <output id="lab-h"></output><input type="range" min="1" max="60" value="18" id="lab-length"></label>
+</div>
+<div class="lab-presets"><button type="button" data-start="72" data-h="18">An empty window</button><button type="button" data-start="73" data-h="18">Start at 73</button><button type="button" data-start="8" data-h="40">The prime test</button><button type="button" data-start="205" data-h="18">Cross the seam</button></div>
+<div class="lab-readouts" aria-live="polite">
+<span>Mean <b id="lab-mean"></b></span><span>Hits <b id="lab-count"></b></span><span>Signed error <b id="lab-def"></b></span><span>Empty starts <b id="lab-void"></b></span></div>
+<div class="lab-row"><strong id="lab-left"></strong><span id="lab-first"></span></div><div class="lab-strip" id="lab-s1"></div>
+<div class="lab-row"><strong id="lab-right"></strong><span id="lab-second"></span></div><div class="lab-strip" id="lab-s2"></div>
+<p class="lab-key">The tall teal marks pass both tests. Each short mark fails at least one test. Positions repeat every 210 steps.</p>
+<div class="lab-census">
+<strong>Follow the first window</strong>
+<p id="lab-overlap"></p>
+<p id="lab-trace"></p>
+<a href="#shuttles">How these counts constrain the demon ↓</a>
+</div>
+<details><summary>Follow the loss through six doublings</summary><div id="lab-steps"></div><p id="lab-note"></p></details>
+<details id="lab-faces"><summary>Which smaller test has the largest error?</summary>
+<p>Keep only the prime tests named on each line. Positive errors mean extra hits. The bars compare absolute errors within this window.</p>
+<div id="lab-max" aria-live="polite"></div><div id="lab-projections"></div>
+<p><a href="#FACE.THM003">Why arithmetic order raises the price</a></p></details>
+</div>
+<figcaption><strong>Figure 1 · Neighbouring windows.</strong> From 72 through 89 no pair passes. The next interval has starts at 101 and 107. Of 210 possible starting positions, 24 have no hits at length 18. The two samples share the same mask.</figcaption>
+</figure>

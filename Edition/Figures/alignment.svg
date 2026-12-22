@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="414" viewBox="0 0 912 414" role="img" aria-labelledby="title description">
+<title id="title">Three small strike tables</title>
+<desc id="description">Columns represent primes 11, 13 and 19. Rows represent centres 168, 318 and 360. At shifts zero and minus two all sites fail. At thirteen all columns fire, but 360 escapes.</desc>
+<style>text{font-family:system-ui,sans-serif;fill:#17384a;text-anchor:middle;font-size:17px;font-variant-numeric:tabular-nums}.title{font-weight:bold;font-size:21px}.note{font-weight:bold;font-size:16px;fill:#006b5b}.lab{font-size:15px;fill:#456174}</style>
+<rect width="912" height="414" rx="14" fill="#f3f5ef"/>
+<text x="456" y="33" class="lab">Prime tests run across the top. Each dot marks one strike.</text>
+<g transform="translate(12 54)">
+<rect width="288" height="340" rx="11" fill="white" stroke="#d4e0dc"/>
+<text class="title" x="144" y="37">Physical zero</text>
+<text class="lab" x="42" y="79">Site</text>
+<rect x="14" y="98" width="260" height="47" rx="5" fill="#eff5f5"/>
+<text x="42" y="127">168</text>
+<text x="107" y="79">11</text>
+<path d="M101 121h12" stroke="#9db6bd" stroke-width="2"/>
+<text x="173" y="79">13</text>
+<circle data-x="168" data-q="13" data-t="0" cx="173" cy="121" r="11" fill="#06776b"/>
+<text x="239" y="79">19</text>
+<path d="M233 121h12" stroke="#9db6bd" stroke-width="2"/>
+<rect x="14" y="154" width="260" height="47" rx="5" fill="#eff5f5"/>
+<text x="42" y="183">318</text>
+<circle data-x="318" data-q="11" data-t="0" cx="107" cy="177" r="11" fill="#06776b"/>
+<path d="M167 177h12" stroke="#9db6bd" stroke-width="2"/>
+<path d="M233 177h12" stroke="#9db6bd" stroke-width="2"/>
+<rect x="14" y="210" width="260" height="47" rx="5" fill="#eff5f5"/>
+<text x="42" y="239">360</text>
+<path d="M101 233h12" stroke="#9db6bd" stroke-width="2"/>
+<path d="M167 233h12" stroke="#9db6bd" stroke-width="2"/>
+<circle data-x="360" data-q="19" data-t="0" cx="239" cy="233" r="11" fill="#06776b"/>
+<text x="144" y="292" class="note">3 strikes · 3 sites</text>
+<text x="144" y="318" class="lab">Each site fails once</text></g>
+<g transform="translate(311 54)">
+<rect width="288" height="340" rx="11" fill="white" stroke="#d4e0dc"/>
+<text class="title" x="144" y="37">Shift by −2</text>
+<text class="lab" x="42" y="79">Site</text>
+<rect x="14" y="98" width="260" height="47" rx="5" fill="#eff5f5"/>
+<text x="42" y="127">168</text>
+<text x="107" y="79">11</text>
+<path d="M101 121h12" stroke="#9db6bd" stroke-width="2"/>
+<text x="173" y="79">13</text>
+<circle data-x="168" data-q="13" data-t="-2" cx="173" cy="121" r="11" fill="#06776b"/>
+<text x="239" y="79">19</text>
+<circle data-x="168" data-q="19" data-t="-2" cx="239" cy="121" r="11" fill="#06776b"/>
+<rect x="14" y="154" width="260" height="47" rx="5" fill="#eff5f5"/>
+<text x="42" y="183">318</text>
+<circle data-x="318" data-q="11" data-t="-2" cx="107" cy="177" r="11" fill="#06776b"/>
+<path d="M167 177h12" stroke="#9db6bd" stroke-width="2"/>
+<path d="M233 177h12" stroke="#9db6bd" stroke-width="2"/>
+<rect x="14" y="210" width="260" height="47" rx="5" fill="#eff5f5"/>
+<text x="42" y="239">360</text>
+<circle data-x="360" data-q="11" data-t="-2" cx="107" cy="233" r="11" fill="#06776b"/>
+<path d="M167 233h12" stroke="#9db6bd" stroke-width="2"/>
+<circle data-x="360" data-q="19" data-t="-2" cx="239" cy="233" r="11" fill="#06776b"/>
+<text x="144" y="292" class="note">5 strikes · 3 sites</text>
+<text x="144" y="318" class="lab">Two sites fail twice</text></g>
+<g transform="translate(610 54)">
+<rect width="288" height="340" rx="11" fill="white" stroke="#d4e0dc"/>
+<text class="title" x="144" y="37">Shift by 13</text>
+<text class="lab" x="42" y="79">Site</text>
+<rect x="14" y="98" width="260" height="47" rx="5" fill="#eff5f5"/>
+<text x="42" y="127">168</text>
+<text x="107" y="79">11</text>
+<circle data-x="168" data-q="11" data-t="13" cx="107" cy="121" r="11" fill="#06776b"/>
+<text x="173" y="79">13</text>
+<circle data-x="168" data-q="13" data-t="13" cx="173" cy="121" r="11" fill="#06776b"/>
+<text x="239" y="79">19</text>
+<path d="M233 121h12" stroke="#9db6bd" stroke-width="2"/>
+<rect x="14" y="154" width="260" height="47" rx="5" fill="#eff5f5"/>
+<text x="42" y="183">318</text>
+<path d="M101 177h12" stroke="#9db6bd" stroke-width="2"/>
+<path d="M167 177h12" stroke="#9db6bd" stroke-width="2"/>
+<circle data-x="318" data-q="19" data-t="13" cx="239" cy="177" r="11" fill="#06776b"/>
+<rect x="14" y="210" width="260" height="47" rx="5" fill="#ffeac9"/>
+<text x="42" y="239">360</text>
+<path d="M101 233h12" stroke="#ba6e24" stroke-width="2"/>
+<path d="M167 233h12" stroke="#ba6e24" stroke-width="2"/>
+<path d="M233 233h12" stroke="#ba6e24" stroke-width="2"/>
+<text x="144" y="292" class="note" style="fill:#95520a">3 strikes · 2 sites</text>
+<text x="144" y="318" class="lab">360 escapes</text></g>
+</svg>

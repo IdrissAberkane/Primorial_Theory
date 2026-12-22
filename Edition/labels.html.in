@@ -1,0 +1,27 @@
+<section hidden id="labels-lab" aria-labelledby="lb-name" data-find="Compare the pair probabilities and the full law under every permutation of four labels">
+<div class="ax-kicker">FINOGA · Fifteen even shifts</div>
+<h3 id="lb-name">Where does the pair {25, 7} go?</h3>
+<p>These two sites pass together on six shifts. Every other pair passes together on three. Try the three examples or choose any of the 24 permutations.</p>
+<div class="pv-buttons" role="group" aria-label="Three example permutations">
+<button type="button" data-lb="23,7,25,9">Reflect<span>9 ↔ 23 · 25 ↔ 7</span></button>
+<button type="button" data-lb="25,9,7,23">Swap two sites<span>9 ↔ 25</span></button>
+<button type="button" data-lb="7,23,9,25">Exchange signs<span>9 ↔ 7 · 25 ↔ 23</span></button>
+</div>
+<label for="lb-order">New names for 9, 25, 7, 23 in that order</label>
+<select id="lb-order"></select>
+<div aria-live="polite" aria-atomic="true">
+<p><b id="lb-image"></b> <span id="lb-overlap"></span></p>
+<div class="pv-summary">
+<span>Moved labels (k)<b id="lb-moved"></b></span>
+<span>Pair change<b id="lb-change"></b></span>
+<span>Total variation<b id="lb-tv"></b></span>
+</div>
+</div>
+<p class="pv-note">Each pair shows how often both sites pass in 15 shifts, before → after. The pair change is half the sum of the absolute changes in these six probabilities.</p>
+<div id="lb-pairs" role="list" aria-label="Joint passes out of 15 shifts"></div>
+<details>
+<summary>Compare all 16 possible survivor sets</summary>
+<p class="pv-note">Now count shifts where exactly the named sites pass. Total variation is half the sum of the absolute changes in these 16 probabilities.</p>
+<div id="lb-sets" role="list" aria-label="Exact survivor sets out of 15 shifts"></div>
+</details>
+</section>

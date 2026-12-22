@@ -1,0 +1,18 @@
+<section id="term-lab" hidden aria-labelledby="term-title">
+  <h4 id="term-title">Which shortage survives a choice?</h4>
+  <p>Keep all other payments fixed. Change a tied phase or try requiring all ties together. Only the rows reached by the cut can contribute a shortage.</p>
+  <div class="bg-controls">
+    <label>Window <select id="term-z">
+      <option>1000</option><option>5000</option><option>8192</option><option selected>131040</option>
+    </select></label>
+    <label>Places per centre <select id="term-k"><option>1</option><option>2</option></select></label>
+    <label><input id="term-all" type="checkbox" checked> Require all ties</label>
+  </div>
+  <div class="bg-controls" id="term-choices"></div>
+  <div class="bg-stats" aria-live="polite">
+    <div>Demand on the cut<b id="term-need"></b></div>
+    <div>Paid on the cut<b id="term-paid"></b></div>
+    <div>Unpaid in the whole window<b id="term-loss"></b></div>
+  </div>
+  <p id="term-detail" aria-live="polite"></p>
+</section>

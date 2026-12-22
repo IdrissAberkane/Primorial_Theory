@@ -1,0 +1,1016 @@
+claim	scope	conclusion	title
+ADDR.LEM001	family	identity	What one digit can predict at the wrap
+ADDR.THM001	general	criterion	The exact information price of a broken partial mirror
+ADDR.THM002	family	criterion	The optimal cost with one new trit per move
+ALIGN.LEM001	family	estimate	How many centres can carry the alignment?
+ALIGN.THM001	family	estimate	How many common addresses can remain?
+ALIGN.THM002	family	transfer	The void must recruit other primes on both sides
+ALIGN.THM003	family	criterion	A second family with only three possible displacements
+ANGLE.THM001	family	criterion	The strongest box and the largest empty box
+ANGLE.THM002	family	criterion	The sharp deletion threshold in both larger regions
+ANGLE.THM003	family	identity	The eventual sector distance between the moving and fixed lists
+ANGLE.THM004	family	estimate	The number of bins needed to see the discrepancy
+ATLAS.THM001	general	criterion	A loss must appear across adjacent windows
+ATLAS.THM002	general	identity	Exact cost of a physical void
+BAND.LEM001	general	estimate	Interpolating across a gap in the readings
+BAND.LEM002	family	estimate	The cost of a miscount
+BAND.THM001	family	transfer	Fourth powers retain both edges
+BAND.THM002	family	reduction	A strict test with errors on every square interval
+BAND.THM003	general	criterion	Sharp recovery with noisy or missing readings
+BAND.THM004	family	transfer	An uncertain starting point
+BIRTH.THM001	family	estimate	The first correction at the carrier threshold
+BIRTH.THM002	family	estimate	A rate above 2.914 with twenty positions
+BIRTH.THM003	family	estimate	Exponentially many missing lattice points
+BIRTH.THM004	family	estimate	Exponential multiplicity on the diagonal
+BLOCK.LEM001	family	identity	Every slab is a record
+BLOCK.THM001	family	identity	An interval of winning supports
+BLOCK.THM002	family	identity	Two binary searches per residual
+BOUND.LEM001	general	estimate	The price of simultaneous forbidden cylinders
+BOUND.THM001	general	criterion	Minimum boundary and energy for a prescribed void
+BOUND.THM002	family	criterion	The adaptive value on a prime-power clock
+BUDGET.LEM001	general	estimate	Adding local readings on the circle
+BUDGET.LEM002	general	estimate	Covering a finite set with slowly separating angles
+BUDGET.LEM003	family	estimate	The last turn spends positions near the first site
+BUDGET.LEM004	family	estimate	Finding a large prime divisor near the spacing
+BUDGET.LEM005	family	estimate	A primorial alignment of prime clocks
+BUDGET.THM001	family	criterion	The largest gap for specified local counts
+BUDGET.THM002	family	criterion	The sharp leading constant and the first change of exponent
+BUDGET.THM003	family	estimate	The fraction of sites that must be paid for individually
+BUDGET.THM004	family	identity	A one-variable formula for the dense regime
+BUDGET.THM005	family	transfer	Smoothing a complete void at the threshold
+BUDGET.THM006	family	estimate	The same leading price at all distant returns
+BUDGET.THM007	family	estimate	A strict saving at every fixed spacing ratio
+BUDGET.THM008	family	estimate	Separating the arcs before buying the remaining sites
+BUDGET.THM009	family	estimate	Charging both ends of a partial turn
+CELL.LEM001	general	estimate	The interval available to one answer
+CELL.THM001	family	estimate	A uniform bound after any order of strikes
+CH01.LEM001	general	criterion	Finite addresses and hereditary cylinders
+CH01.LEM002	general	identity	Independent coordinate symmetries
+CH01.LEM003	general	identity	Two ways to group the Fourier modes
+CH01.LEM004	general	estimate	Signed boundary charges and the cost of a broken symmetry
+CH01.LEM005	family	identity	A complete clock for the legal launch positions
+CH01.THM001	general	identity	The hereditary Primorial fractal theorem
+CH01.THM002	general	criterion	Mixed energy at every order and a sharp integer lower bound
+CH01.THM003	general	criterion	The two equality laws for energy and information
+CH01.THM004	general	identity	The affine Baker correspondence at every residual resolution
+CH02.LEM001	general	criterion	Faces, divisor intervals and true complements
+CH02.LEM002	general	criterion	When two mirror instructions share a digit
+CH02.LEM003	general	estimate	Conditional mirrors and the cost of seeing more digits
+CH02.LEM004	general	identity	Resolving a histogram by conductor and mirror parity
+CH02.LEM005	restricted	identity	Two physical paths from one ternary signature
+CH02.THM001	general	identity	The Primorial symmetry algebra and the Peano successor
+CH02.THM002	family	identity	The exact diamond count for an interval
+CH02.THM003	family	criterion	The two extremes of mirror loss
+CH02.THM004	family	identity	Total loss over all lengths
+CH02.THM005	family	identity	Exact equipartition among the even mirror parities
+CH02.THM006	family	criterion	The alternating palindrome at every depth
+CH03.LEM001	general	criterion	Integer domains of arbitrary affine words
+CH03.LEM002	restricted	identity	The two edges of the SG Pascal triangle
+CH03.LEM003	family	identity	Forced tails and the Mersenne ancestor
+CH03.LEM004	restricted	estimate	A bounded cost for continuing indefinitely
+CH03.THM001	general	criterion	Simultaneous constraints in the Diophantine atlas
+CH03.THM002	family	criterion	The ACV parent and the exact first-hit count
+CH03.THM003	restricted	obstruction	Opposite changes on the same pair of reached points
+CH03.THM004	family	obstruction	Relative arithmetic dimensionality and complexity inversion
+CH03.THM005	family	criterion	Reciprocal inversions in two fixed radix charts
+CH03.THM006	family	criterion	Every positive odd integer belongs to one pair of rails
+CH04.LEM001	general	identity	The signed step and the complete digit action
+CH04.LEM002	family	identity	Orientation by opposite pairs and quadratic reciprocity
+CH04.LEM003	general	identity	Weighted fibres and exact energy loss within a row
+CH04.LEM004	family	criterion	The largest branch reads the orientation
+CH04.LEM005	general	identity	A branch can be refined in any number of stages
+CH04.THM001	family	criterion	The orbit spectrum at arbitrary prime powers
+CH04.THM002	family	identity	Orientation at every precision
+CH04.THM003	family	identity	An exact period and the ternary digits retained by a numerical slice
+CH04.THM004	general	identity	Recursive spirality and spectral redistribution
+CH04.THM005	family	identity	The chord law and exact concentration
+CH04.THM006	family	identity	The orientation product with its boundary factor
+CH04.THM007	family	identity	Exact folding of the infinite spectrum
+CH04.THM008	family	estimate	The largest empty arc at almost all depths
+CH04.THM009	family	identity	Horizontal launches, vertical transfer and the two roots
+CH05.LEM001	general	transfer	From a row of angles to its centre and spin
+CH05.LEM002	general	estimate	A Fourier inequality with a uniform interval endpoint
+CH05.LEM003	general	estimate	Finite shifts and the derivative tests
+CH05.LEM004	general	identity	Resolving a prime sum into two geometries
+CH05.LEM005	family	estimate	A dual estimate for a reciprocal wave
+CH05.LEM006	family	estimate	Equal fractions and nearby fractions
+CH05.LEM007	family	estimate	Cancellation over a range of reciprocal powers
+CH05.THM001	family	estimate	A first uniform rate for the Chinese Central Theorem
+CH05.THM002	family	estimate	Pointwise relative spectral Haarness with an improved exponent
+CH05.THM003	family	estimate	A joint Chinese Central Theorem for moving prime cutoffs
+CH06.LEM001	general	criterion	Which independent directions cancel a character?
+CH06.LEM002	family	identity	Precision through a prescribed suffix
+CH06.LEM003	general	criterion	The sharp cost of a decreasing weight
+CH06.LEM004	family	estimate	The physical spread paid for by a legal reserve
+CH06.THM001	family	transfer	A legal exchange construction on any finite set of prime axes
+CH06.THM002	family	identity	Reproduction and gain of precision
+CH06.THM003	family	estimate	Physical cancellation for independent alphabets
+CH06.THM004	family	criterion	Five binary switches are necessary and sufficient on a complete cube
+CH06.THM005	family	identity	Physical orientation on every outer face
+CH06.THM006	family	identity	The positive remainder after every complete direction cancels
+CH06.THM007	restricted	estimate	Compounded physical cancellation at growing precision
+CH06.THM008	family	transfer	The Chinese Central Theorem on every divisor face
+CH07.LEM001	family	identity	The two strips and the exact local scale
+CH07.LEM002	family	identity	A moving launch and a fixed-budget launch
+CH07.LEM003	family	transfer	Stopping at a carrier resolution
+CH07.LEM004	general	criterion	The exact finite-window boundary
+CH07.LEM005	family	transfer	Permanent erasure on a shared inverse path
+CH07.THM001	family	identity	The hereditary Baker theorem for a chain of carriers
+CH07.THM002	family	identity	Independent residual digits at every intermediate stop
+CH07.THM003	family	criterion	First visits and the exact steering radius
+CH07.THM004	family	criterion	An exact coverage criterion for fixed-width codes
+CH07.THM005	general	transfer	Prepared Haar transport and its inverse
+CH07.THM006	family	criterion	The ACV window threshold at half the carrier precision
+CH07.THM007	family	identity	Exact periodic contraction of inverse distributions
+CH07.THM008	family	transfer	A single residue certifies an entire tree
+CH07.THM009	family	criterion	How long can the same exit repeat?
+CH07.THM010	family	identity	Aperiodic order and its exact diffraction
+CH08.LEM001	general	identity	Chronological transfer with a terminal condition
+CH08.LEM002	family	identity	The two budget sums and the diagonal refinement
+CH08.LEM003	family	estimate	A logarithmic bound for the affine height loss
+CH08.LEM004	general	identity	The rational series of a mixed arithmetic schedule
+CH08.LEM005	general	identity	A remainder polynomial for every endpoint fibre
+CH08.LEM006	family	identity	From letter counts to an exact run kernel
+CH08.LEM007	family	identity	The exact quotient of a legal ACV word
+CH08.THM001	general	identity	The multidimensional Pascal–Muhammad equation
+CH08.THM002	family	identity	The phase and cost polynomial
+CH08.THM003	family	identity	An exact one-V overlap law and a budget padding theorem
+CH08.THM004	family	identity	Reference weights, complete refinements and the two balances
+CH08.THM005	family	identity	Exact balance on complete budget blocks and periodic phase differences
+CH08.THM006	family	estimate	A finite comparison for every fixed direction pattern
+CH08.THM007	restricted	criterion	Exact multiplicities in a three-direction atlas
+CH08.THM008	restricted	identity	Exact periodic differences in physical binary bands
+CH08.THM009	family	estimate	Physical Hurwitz balance at every fixed depth
+CH08.THM010	family	reduction	What a colour bound buys at the working exponent
+CH08.THM011	family	obstruction	A Haar marginal with persistent information in the launch height
+CH08.THM012	family	obstruction	No eventual exact balance at fixed expenditure
+CH08.THM013	family	transfer	All-depth transfer between endpoints and fresh launches
+CH08.THM014	family	identity	Every phase vector at one physical height
+CH08.THM015	restricted	criterion	Sharp budgets for eight horizontal moves at a common height
+CH08.THM016	family	identity	Independent successive phases from every Muhammad row
+CH08.THM017	family	estimate	Whole populations at arbitrary joint budgets
+CH09.LEM001	family	identity	Muhammad–Mountain at fixed horizontal depth
+CH09.LEM002	general	identity	Clearing unequal waiting periods with positive coefficients
+CH09.LEM003	family	identity	Ordering the legal waits
+CH09.LEM004	family	identity	The least wait is a recoverable digit
+CH09.LEM005	family	estimate	Numerical capacity and the backward block decoder
+CH09.LEM006	general	transfer	A local inequality for a finite set of horizontal choices
+CH09.LEM007	family	estimate	How much budget reaches the last half?
+CH09.THM001	family	estimate	The Fibonacci–Muhammad lower bound
+CH09.THM002	family	estimate	Generalized Fibonacci–Muhammad growth and its inverse
+CH09.THM003	family	estimate	An ACV tribonacci bound with a horizontal cutoff
+CH09.THM004	family	criterion	The least universal budget for a single exchange
+CH09.THM005	family	criterion	The cost of independent observations
+CH09.THM006	family	criterion	The sharp price of gaining precision
+CH09.THM007	finite	criterion	The eight-V extremum and the first tied maximum
+CH09.THM008	family	estimate	A uniform reproduction factor of 29/10
+CH09.THM009	family	estimate	A uniform height radius of order $K\log^2 K$ at fixed accuracy
+CH09.THM010	family	identity	A variational formula for the universal rate
+CH09.THM011	finite	criterion	Sharp universal budgets for eight horizontal moves
+CH09.THM012	family	identity	One independent run coordinate per V
+CH09.THM013	restricted	identity	Pascal and Muhammad as confocal parabolas
+CH09.THM014	restricted	identity	Perpendicular V directions and the inherited face
+CH09.THM015	family	identity	Two births per phase from every point of a Muhammad row
+CH09.THM016	family	identity	The exact A and C fold
+CH09.THM017	family	estimate	The cost of reaching a matching pair
+CH09.THM018	finite	identity	Three lifts on the path through 31 to 27
+CH09.THM019	family	estimate	Iterated folds with any prescribed A and C pattern
+CH09.THM020	family	estimate	Complete phase coverage at one subpower V budget
+CH09.THM021	restricted	criterion	A bounded phase forces the exact Mersenne target
+CH09.THM022	family	transfer	What a complete V period embeds
+CH09.THM023	family	estimate	Exponentially many long flights at exact V expenditure
+CH09.THM024	family	estimate	Short flights form an exponentially small share
+CH10.LEM001	general	identity	Entropy of addresses, integers and observations
+CH10.LEM002	general	criterion	Entropy lost at the boundary of a segment
+CH10.LEM003	general	identity	What a transition forgets
+CH10.LEM004	general	identity	The gain from a direction depends on what is still observed
+CH10.LEM005	general	criterion	A balanced core can survive an entropy loss
+CH10.LEM006	family	identity	The input law seen by a transported address
+CH10.LEM007	family	identity	The complete layers and the residual count
+CH10.THM001	general	identity	The first principle of arithmodynamics
+CH10.THM002	general	identity	The exact cost of a new digit
+CH10.THM003	general	identity	The second principle on a fixed Primorial
+CH10.THM004	general	criterion	Which transitions obey the exact production law?
+CH10.THM005	general	criterion	Sharp control by the chance of missing one direction
+CH10.THM006	general	criterion	Sharp relative entropy bounds in both directions
+CH10.THM007	general	identity	Exact relative entropy balance for Baker regeneration
+CH10.THM008	family	identity	Joint distribution of inverse launch positions
+CH10.THM009	family	identity	The limiting occupancy law of a complete signed lap
+CH10.THM010	family	transfer	Transfer from horizontal launches to consecutive vertical positions
+CH11.LEM001	family	identity	The legal address ensemble
+CH11.LEM002	family	identity	The exact fixed-height section
+CH11.LEM003	family	identity	A distribution on words with three activities
+CH11.LEM004	family	identity	The exact vertical susceptibility of a pattern
+CH11.LEM005	family	identity	A physical cell is a mixture of geometric waits
+CH11.LEM006	family	identity	An exact increment at the next V
+CH11.LEM007	family	identity	Incoming mass on the entire reached set
+CH11.LEM008	family	transfer	A first crossing converts growth into distinct integers
+CH11.THM001	general	identity	The arithmodynamic equations of state
+CH11.THM002	family	estimate	Strict entropy response of a compensated exchange
+CH11.THM003	family	criterion	Inverting the equations of state and fixing either budget
+CH11.THM004	family	estimate	Every free wait suppresses phase error
+CH11.THM005	family	estimate	Increasing the price of one internal wait shortens every internal wait
+CH11.THM006	family	reduction	The first infinite row would have a simple pole
+CH11.THM007	family	identity	Exact response of the two occupation cuts
+CH11.THM008	family	estimate	A certified physical growth exponent above nine tenths
+CH11.THM009	family	transfer	What one generation inherits
+CH11.THM010	family	reduction	Haar balance forces doubling in consecutive physical bands
+CH12.LEM001	general	identity	Exact lifts of a prescribed spin path
+CH12.LEM002	general	estimate	The entropy cost of one displacement
+CH12.LEM003	general	identity	A chronological path kernel and its coverage defect
+CH12.LEM004	general	identity	The exact boundary correction and the bridge law
+CH12.LEM005	family	transfer	A common progression for every intermediate value
+CH12.LEM006	general	estimate	The entropy cost of recording a row
+CH12.LEM007	family	transfer	A common prime horizon for several affine observations
+CH12.LEM008	family	identity	The two costs that determine a spin correlation
+CH12.THM001	family	identity	Pascal bridges at prescribed prime cutoffs
+CH12.THM002	general	identity	Least action through checkpoints and the entropy of a bridge
+CH12.THM003	family	identity	Resolving the Pascal action into letters, short waits and full turns
+CH12.THM004	general	criterion	Which changes of action can bridges detect?
+CH12.THM005	family	identity	The joint path integral over arithmetic time and prime coordinates
+CH12.THM006	family	transfer	The Pascal–CCT path-integral theorem
+CH12.THM007	family	identity	A time history measured across primes at one input
+CH12.THM008	family	identity	The spin law at one binary expenditure
+CH13.LEM001	general	identity	The signed defect and its composition
+CH13.LEM002	general	identity	The orthogonal Noether–Hypercube decomposition
+CH13.LEM003	general	criterion	When does a change of coordinates transport the defect?
+CH13.LEM004	general	identity	The loss as the mirror moves
+CH13.LEM005	general	identity	A conservation identity at each residual conductor
+CH13.LEM006	family	identity	Reading both ends of a word from its remainder
+CH13.LEM007	family	identity	Charges at the last root trit
+CH13.LEM008	restricted	identity	A unit translation from seven legal edges
+CH13.THM001	general	criterion	The discrete arithmetic conservation theorem
+CH13.THM002	general	identity	Recovering every sector energy from mixed defects
+CH13.THM003	general	criterion	A single quadratic test for the full hierarchy
+CH13.THM004	family	criterion	The exact ambiguity of all squared mirror losses
+CH13.THM005	general	identity	Exact loss when overlapping Baker images are pooled
+CH13.THM006	family	identity	Simultaneous exchanges preserve every output gap
+CH13.THM007	family	identity	Exact growth of the contribution of each root trit
+CH13.THM008	family	criterion	Rigidity of continuous ACV invariants
+CH14.LEM001	family	criterion	Two primitives and an exact interval maximum
+CH14.LEM002	family	identity	The exact sector error of one run
+CH14.LEM003	general	transfer	A network for simultaneous run bounds
+CH14.LEM004	general	identity	The covariance of two translates
+CH14.LEM005	general	identity	Signed incidence in every dimension
+CH14.LEM006	general	identity	Line balance and signed corners
+CH14.LEM007	family	identity	Start and exit currents on the ternary clock
+CH14.LEM008	family	identity	A one-sided order hidden in the equal entrance counts
+CH14.THM001	general	identity	Arithmetic Gauss–Green theorem
+CH14.THM002	family	transfer	The CCT double-boundary theorem
+CH14.THM003	general	criterion	Sharp joint boundary bound by a minimum cut
+CH14.THM004	family	criterion	The complete law for one interval in each fixed-prime slice
+CH14.THM005	family	transfer	Two boundary estimates for an affine packet
+CH14.THM006	general	criterion	Sharp variation constants for an additive packet
+CH14.THM007	general	criterion	Sharp conversion of boundary imbalance into total variation
+CH14.THM008	family	identity	The missing population as an oriented boundary current
+CH15.LEM001	general	transfer	What a balanced mass carries through a transformation
+CH15.LEM002	family	identity	One trit per completed X and a binomial law per bit
+CH15.LEM003	family	criterion	The least single-A preparation for labelled regeneration
+CH15.LEM004	general	identity	The energy lost when a digit is discarded
+CH15.LEM005	family	estimate	A two-sided estimate for the height left to a suffix
+CH15.LEM006	family	estimate	Numerical capacity along synchronized lifts
+CH15.LEM007	family	transfer	The two phase tests for outstanding mass
+CH15.LEM008	family	criterion	A finite foundation with a sharp first-hit count
+CH15.THM001	general	criterion	The protected arithmetic mixing theorem
+CH15.THM002	family	identity	Exact loss of rank when the itinerary is hidden
+CH15.THM003	family	identity	Inherited contrast and the binary law of a changed exponent
+CH15.THM004	family	criterion	One arithmetic rule is optimal at every horizon and divisor
+CH15.THM005	family	criterion	Sharp rail density and the terminal waiting law
+CH15.THM006	family	estimate	A complete packet of bounded diameter from every reached start
+CH15.THM007	family	criterion	Exact worst case with conditional trit errors
+CH15.THM008	family	transfer	A lower bound on every missing number from its parity record
+CH16.LEM001	general	identity	The cost of forgetting addresses
+CH16.LEM002	general	identity	The effective quotient and the surviving conductors
+CH16.LEM003	general	identity	Removing a complete direction
+CH16.LEM004	general	identity	The holes left between consecutive starts
+CH16.LEM005	general	identity	A product before conditioning and a sum after it
+CH16.LEM006	general	identity	An exact histogram on each gcd stratum
+CH16.LEM007	family	criterion	The least input precision for a legal output
+CH16.LEM008	family	criterion	Counting through a sequence of legal prefixes
+CH16.THM001	general	identity	The complete occupancy table from bounded differences
+CH16.THM002	general	estimate	An exact product and a lower bound for each surviving frequency class
+CH16.THM003	general	criterion	The multidimensional arithmetic volume theorem
+CH16.THM004	general	identity	All multiplicities from the ordered gaps
+CH16.THM005	general	identity	The step of a constrained projection
+CH16.THM006	family	identity	The least multiplicity is already visible on the units
+CH16.THM007	general	criterion	Exact selection under lower and upper phase quotas
+CH16.THM008	general	criterion	Exact loss under local and global branch limits
+CH17.LEM001	general	estimate	How much imbalance can one refinement hide?
+CH17.LEM002	general	identity	Three signed contributions to one update
+CH17.LEM003	general	identity	Centre each signed contribution at the actual mass
+CH17.LEM004	general	identity	The energy left by a prescribed cube
+CH17.LEM005	general	identity	The cost of a mirror is a sum count
+CH17.LEM006	general	identity	The part of the error that no rotation can move
+CH17.LEM007	family	identity	Three first waits erase the last observed trit
+CH17.LEM008	general	identity	The energy available at the next digit
+CH17.THM001	general	identity	Exact orders of a single signed population
+CH17.THM002	general	transfer	Transport through a changing sequence of resolutions
+CH17.THM003	general	identity	Pair intersections determine the whole energy tensor
+CH17.THM004	general	criterion	The optimal choice after observing the boundary
+CH17.THM005	general	estimate	A single mirror with a saving along an entire chain
+CH17.THM006	general	criterion	Sharp energy loss for an incomplete turn
+CH17.THM007	family	transfer	Compounding the savings through all horizontal letters
+CH17.THM008	general	transfer	The compounded boundary-energy theorem
+CH18.LEM001	general	criterion	The exact cost of a circular test
+CH18.LEM002	general	identity	From a staircase to one common primitive
+CH18.LEM003	family	identity	An exact primitive for both square conventions
+CH18.LEM004	family	estimate	The loss incurred by a sector of positive length
+CH18.LEM005	general	identity	Removing the repeated prime coordinates
+CH18.LEM006	general	estimate	Variation of the inverse difference on a band
+CH18.LEM007	family	identity	The exact box error on a digit clock
+CH18.LEM008	general	ingredient	A finite list for all angular sectors
+CH18.THM001	general	transfer	Weighted integration with the grid bias kept signed
+CH18.THM002	general	criterion	Bidirectional arithmetic volume rigidity
+CH18.THM003	family	identity	A single signed profile for every test of bounded variation
+CH18.THM004	family	criterion	Exact sector discrepancy of a long moving window
+CH18.THM005	general	transfer	Two boundaries for a volume of prime tuples
+CH18.THM006	family	transfer	Multiplication of the wave savings
+CH18.THM007	family	criterion	A simultaneous extremum on the zero faces
+CH18.THM008	general	criterion	Sharp bidirectional rigidity with a shared phase in each column
+CH19.LEM001	general	identity	Counting each available vote once
+CH19.LEM002	family	identity	The exact location of a sibling fibre
+CH19.LEM003	family	identity	Disjoint exchanges and the order of the integers
+CH19.LEM004	general	transfer	Complementing the long sides of a prefix box
+CH19.LEM005	family	identity	The exact price of a repeated pattern at one clock
+CH19.LEM006	family	ingredient	Equalizing the costs of unequal suffixes
+CH19.LEM007	family	identity	The information in a block of new trits
+CH19.LEM008	family	estimate	Equal-cost switches on the other odd clocks
+CH19.THM001	general	criterion	The best certificate from a prescribed packet list
+CH19.THM002	family	identity	Packing the odds with an arbitrary inherited label
+CH19.THM003	family	estimate	An explicit packet boundary for every numerical cut
+CH19.THM004	family	transfer	A physical bound using only the shorter sides
+CH19.THM005	family	estimate	A cost independent of the number of repeated blocks
+CH19.THM006	family	identity	The exact number of complete packets
+CH19.THM007	family	transfer	Several disjoint blocks pay for the same final error
+CH19.THM008	family	estimate	Joint Haarness inside the actual ancestor fibres
+CH20.LEM001	general	identity	The two costs at any resolution
+CH20.LEM002	general	identity	An exact count at every interaction order
+CH20.LEM003	family	identity	The common mass is a rounded reciprocal
+CH20.LEM004	family	identity	The limiting row at a finite distance in units of p
+CH20.LEM005	family	estimate	A finite test for the joint angles
+CH20.LEM006	family	identity	Equal survival and unequal reference populations
+CH20.LEM007	family	identity	The three regions and their weights
+CH20.LEM008	family	estimate	A bound for simultaneous alignment on large denominators
+CH20.THM001	family	criterion	The limiting law and sharp extremes for a pair of primes
+CH20.THM002	family	criterion	The sharp worst mean square over exact supports
+CH20.THM003	family	identity	The law of the exceptional mirrors
+CH20.THM004	family	criterion	The exact band maximum at the edge
+CH20.THM005	family	estimate	Typical prime tuples at growing order
+CH20.THM006	family	estimate	The cost of the missing zeros
+CH20.THM007	family	identity	The signed density of the two boundaries
+CH20.THM008	family	criterion	The sharp grid loss and its unique limiting length
+CH21.LEM001	general	identity	The exact cost of a mask inside the accessible coset
+CH21.LEM002	general	transfer	Removing frozen primes and complete turns
+CH21.LEM003	family	estimate	The most visits a sector can collect
+CH21.LEM004	family	estimate	Counting nearby prime frequencies
+CH21.LEM005	general	identity	A finite expansion by the labels read together
+CH21.LEM006	family	identity	The expenditure threshold at every start
+CH21.LEM007	family	identity	The shape of the unfinished turns
+CH21.LEM008	family	estimate	One random start controls every sector
+CH21.THM001	family	criterion	A single prime exchange approaches the worst projection
+CH21.THM002	family	criterion	Sharp upper bound and rigidity of the maximizing supports
+CH21.THM003	family	criterion	An exact sector maximum uniform in the translate
+CH21.THM004	family	estimate	A uniform estimate for the exceptional rows
+CH21.THM005	general	estimate	A block estimate for the entire labelled law
+CH21.THM006	family	identity	Joint residues with the expenditure of each pair disclosed
+CH21.THM007	family	criterion	Every possible limiting profile of the grid error
+CH21.THM008	family	identity	The limiting fluctuations of an ordinary translated interval
+CH22.LEM001	general	identity	Which translates can survive together?
+CH22.LEM002	family	criterion	No missing frequencies on the active product
+CH22.LEM003	general	identity	A positive mixture of projection errors
+CH22.LEM004	general	estimate	Alternating bounds for several blocks at once
+CH22.LEM005	family	estimate	A harmonic count for the smaller product
+CH22.LEM006	general	transfer	When a clock can delete only one site
+CH22.LEM007	general	transfer	Turning missing intersections into a single sieve event
+CH22.LEM008	general	identity	The information in one translated test
+CH22.THM001	general	identity	The joint law of translated windows
+CH22.THM002	family	criterion	One complex third-order measurement per prime
+CH22.THM003	family	estimate	The variance profile at all lengths
+CH22.THM004	general	estimate	The uniform relative sieve estimate
+CH22.THM005	family	estimate	The zero-taboo law throughout a polynomial window
+CH22.THM006	family	estimate	Independent Poisson counts on disjoint intervals
+CH22.THM007	family	estimate	A uniform lower bound including the second logarithm
+CH22.THM008	family	criterion	The sharp cost of undoing the zero sieve
+CH23.LEM001	general	identity	Carrying a signed error through changing totals
+CH23.LEM002	general	criterion	Two intervals suffice for any prescribed score
+CH23.LEM003	general	identity	The smallest set of sides visible through an error
+CH23.LEM004	general	identity	The excess on an affine fibre
+CH23.LEM005	general	criterion	The first unequal moment
+CH23.LEM006	family	criterion	The least trit cost of each recorded history
+CH23.LEM007	family	criterion	The largest reported prime is sufficient
+CH23.LEM008	general	criterion	The least bound certified by a list of observations
+CH23.LEM009	general	criterion	The concealed integer is the mixing variable
+CH23.LEM010	family	obstruction	A fair history in a nearly absent volume
+CH23.LEM011	family	estimate	The energy of the ordinary prime clocks
+CH23.LEM012	general	estimate	A simultaneous bound on imbalances inside any history
+CH23.LEM013	general	identity	The price of moving within a divisor class
+CH23.LEM014	family	identity	The cost of a table and the length of a recipe
+CH23.THM001	general	criterion	Two pairs suffice to witness missing precision
+CH23.THM002	general	criterion	The sharp weighted progression envelope
+CH23.THM003	general	criterion	The exact order of loss under independent perturbations
+CH23.THM004	general	criterion	The sharp joint budget for all conditional errors
+CH23.THM005	family	criterion	The divisibility price of physical cancellation
+CH23.THM006	family	criterion	The exact error under cumulative trit ceilings
+CH23.THM007	family	identity	Exact separation from repeated readings of one survivor
+CH23.THM008	general	criterion	Sharp envelopes with a common expenditure budget
+CH23.THM009	general	criterion	Two majorities detect hidden disagreement at the sharp scale
+CH23.THM010	family	transfer	A predictive form of the Chinese Central Theorem
+CH23.THM011	family	transfer	Fixing the clocks once for every Legendre window
+CH23.THM012	general	criterion	Simultaneous entropy optimality under adaptive prime readings
+CH23.THM013	family	criterion	The optimal entropy range for the ordinary Legendre cut
+CH23.THM014	family	criterion	Exactly when the hidden row conceals the most entropy loss
+CH23.THM015	family	estimate	Public prime clocks recover the leading entropy of an interval
+CH23.THM016	family	estimate	One announcement before the Legendre cutoff is known
+CH23.THM017	family	obstruction	Learning almost all the bits while learning almost nothing about location
+CH23.THM018	general	estimate	A factorial obstruction to concentration on low-order spectra
+CH23.THM019	general	identity	What de Finetti charges once and what he charges repeatedly
+CH23.THM020	family	identity	A vertical price on the Pascal–Muhammad family of births
+CH23.THM021	family	criterion	The same integer as output address and future input
+CH23.THM022	family	transfer	When the parking and diagonal restrictions reinforce one another
+CH23.THM023	family	estimate	The encoded family tested on its own prime spectrum
+CH23.THM024	family	identity	Exact transport of the exponent clocks
+CH23.THM025	family	identity	Vertical transport and the overlap of prime powers
+CH23.THM026	family	estimate	Chinese overshoot for a factor and its cofactor
+CH23.THM027	family	identity	Three mirror trees and the number of early representatives
+CH23.THM028	family	criterion	The resolution at which the two windows diverge
+CH23.THM029	family	estimate	The angular spectrum of almost every trial after sieving
+CH23.THM030	family	estimate	A genuine factor pair can share very few transported axes
+CH23.THM031	general	criterion	An exact mixing test on every arithmetic volume
+CH23.THM032	general	criterion	Sharp conversion of boundary loss into predictive error
+CH23.THM033	general	transfer	From physical boundary to mixing on a lattice or a diagonal
+CH23.THM034	family	transfer	Joint phase mixing on mixed-radix polytopes
+CH23.THM035	general	identity	The exact conservation law on a diagonal with unequal precisions
+CH23.THM036	general	criterion	The exact cost of concentrating on surviving lifts
+CH23.THM037	general	identity	The first lift past a cut
+CH23.THM038	family	identity	The relative spectrum as a Peano integral
+CH23.THM039	family	identity	A last tick becomes a midpoint and a face toggle reverses the side
+CH23.THM040	family	criterion	Which Mersenne spectrum has centre one half?
+CH23.THM041	family	identity	The half-law one Peano integral later
+CH23.THM042	family	estimate	The assembled Mersenne angle fills the circle
+CH23.THM043	family	reduction	Covariance of two physical cuts and a recurrence criterion
+CH23.THM044	family	identity	Vertical lifts and the exact resonance of two clocks
+CH23.THM045	general	criterion	How much negentropy can cross a change of order?
+CH24.LEM001	general	criterion	The fewest sites that can escape detection
+CH24.LEM002	general	identity	The same prime list at both ends
+CH24.LEM003	general	identity	The two ends of the sieve count
+CH24.LEM004	family	identity	The binary block forced by one ternary turn
+CH24.LEM005	family	criterion	A complete test for stationary Haar
+CH24.LEM006	restricted	estimate	An upper bound for the number of continuations
+CH24.LEM007	family	identity	The signed reading and the mass still missing
+CH24.LEM008	general	identity	The exact mass concealed inside a residue
+CH24.THM001	general	criterion	Rigidity at the first invisible size
+CH24.THM002	general	transfer	From prime incidences to distinct integers
+CH24.THM003	general	criterion	Sharp relative accuracy at every starting integer
+CH24.THM004	family	identity	The exact generating function for two complexity measures
+CH24.THM005	family	identity	The exact split between two possible root counts
+CH24.THM006	family	estimate	One V per five bits leaves exponentially small density
+CH24.THM007	family	criterion	Exact equilibrium and two recurrent tests
+CH24.THM008	family	criterion	A single weighted residue recovers numerical coverage
+CH25.LEM001	general	identity	The price of a whole window
+CH25.LEM002	general	estimate	One prime can strike only a few of the early survivors
+CH25.LEM003	general	estimate	A weighted square gives a longer initial sieve
+CH25.LEM004	family	identity	The Goldbach core and its edges
+CH25.LEM005	family	obstruction	Equal density, different prices
+CH25.LEM006	family	ingredient	A progression reserved for consecutive gaps
+CH25.LEM007	family	identity	The two Legendre windows
+CH25.LEM008	family	identity	A block down the first column
+CH25.LEM009	general	criterion	Testing for a fixed divisor
+CH25.LEM010	general	transfer	From a smoothed count to the actual cutoff
+CH25.LEM011	family	reduction	Small divisors under the sieve weights
+CH25.LEM012	family	estimate	Averaging the unequal chances at the late primes
+CH25.LEM013	restricted	criterion	Six primes cover a complete exponent period
+CH25.LEM014	family	identity	The area between two logarithmic lines
+CH25.LEM015	family	identity	The cost of two sites sharing a strike
+CH25.LEM016	family	estimate	The sum over multiplicative orders
+CH25.LEM017	family	estimate	The order of a fixed taboo menu
+CH25.LEM018	family	criterion	Reading the last two denominators in a mirror
+CH25.LEM019	family	estimate	The first row restricts the prime input
+CH25.LEM020	general	estimate	A weighted prime estimate with an explicit modulus error
+CH25.LEM021	restricted	obstruction	The obstruction modulo nine
+CH25.LEM022	family	estimate	The size of a cubic surface
+CH25.LEM023	family	estimate	Two distinct translates meet in at most six times the prime
+CH25.LEM024	family	criterion	Which indices have to be tested?
+CH25.LEM025	family	identity	Both Fibonacci progressions
+CH25.LEM026	family	transfer	Extra congruences that preserve every physical hit
+CH25.LEM027	family	estimate	How little weight the early primes carry
+CH25.LEM028	family	estimate	Almost all the weight can be assigned to separate rows
+CH25.THM001	general	estimate	A second-moment bound at every length
+CH25.THM002	general	estimate	Exponential scarcity of nearly empty translates
+CH25.THM003	family	identity	The square of the Legendre ratio
+CH25.THM004	family	estimate	A price for the full Polignac window
+CH25.THM005	family	obstruction	A dense exceptional set of Haar measure zero
+CH25.THM006	family	estimate	The clipped loss and a stronger price
+CH25.THM007	family	estimate	The price at a square start
+CH25.THM008	family	estimate	The full Proth row
+CH25.THM009	family	identity	A limit for the actual Pierpont shells
+CH25.THM010	family	estimate	How much the late primes must pay
+CH25.THM011	general	estimate	The power law for moving constellations
+CH25.THM012	family	criterion	What order alone can determine
+CH25.THM013	family	criterion	One bit is the exact threshold
+CH25.THM014	family	criterion	Which mirror bits can be added?
+CH25.THM015	family	criterion	The sharp order of the number of independent signs
+CH25.THM016	family	estimate	Taboos on the input prime
+CH25.THM017	family	estimate	The price of missing a shell of cubes
+CH25.THM018	family	estimate	What changes with the resolution?
+CH25.THM019	family	obstruction	An ordinary address can be rarer than a void
+CH25.THM020	family	identity	The leading weight of each list
+CH25.THM021	family	estimate	The price of a matching
+CH25.THM022	family	criterion	The sharp price of a compulsory hit on every row
+CH25.THM023	family	identity	A Poisson law and the price of an empty block
+CH25.THM024	family	transfer	A single address across all heights
+CH25.THM025	family	obstruction	Arbitrary prime patterns at Mersenne growth
+CH26.LEM001	family	identity	Three logarithms and two size variables
+CH26.LEM002	finite	criterion	The two largest ratios below 10080
+CH26.LEM003	family	identity	The gain from the next digit
+CH26.LEM004	family	identity	The first nonzero coordinate
+CH26.LEM005	family	identity	A constant density on the occupied cells
+CH26.LEM006	family	estimate	Trading the largest prime for a smaller one
+CH26.LEM007	family	estimate	Trading a stack of digits for the next prime
+CH26.LEM008	family	transfer	From logarithms to harmonic length
+CH26.LEM009	family	estimate	Removing the upper limits on the exponents
+CH26.LEM010	family	estimate	The centered cut and the primes above the support
+CH26.LEM011	family	identity	Two charges against the same primorial
+CH26.LEM012	family	identity	From exponent vectors to prefixes
+CH26.LEM013	family	estimate	Certifying a minimum without assuming that all scores differ
+CH26.LEM014	family	estimate	The price of the omitted prime tail
+CH26.LEM015	family	identity	The size charge and its inverse
+CH26.LEM016	family	estimate	Why the second layer cannot disappear
+CH26.LEM017	finite	criterion	The five small supports
+CH26.LEM018	family	identity	The correct length to subtract
+CH26.LEM019	family	reduction	What the Nicolas estimates give at the primes
+CH26.LEM020	family	reduction	The common oscillation under RH
+CH26.THM001	family	transfer	The first failure would set a record
+CH26.THM002	family	criterion	The unique primorial layers and a finite search
+CH26.THM003	general	identity	An exact divisor law on a product of projective spaces
+CH26.THM004	general	identity	What survives when we erase digits?
+CH26.THM005	general	identity	Robin as the negentropy of an arithmetic volume
+CH26.THM006	family	criterion	An exact test for approaching the upper limit
+CH26.THM007	family	criterion	Robin’s test on a fixed half-window
+CH26.THM008	family	estimate	A uniform comparison by switching one prime at a time
+CH26.THM009	family	identity	A positive limiting distance at the scale of cells
+CH26.THM010	family	criterion	The largest discrepancy and its location
+CH26.THM011	family	estimate	The strict tangent test
+CH26.THM012	family	identity	All optimizing integers form a divisibility chain
+CH26.THM013	family	criterion	The optimal cost of breaking the primorial
+CH26.THM014	family	estimate	A cutoff for every fixed height
+CH26.THM015	family	identity	The sum of the digit prices and the correction for curvature
+CH26.THM016	family	criterion	The exact margin on a primorial
+CH26.THM017	family	estimate	Every optimizer sees the harmonic half-window
+CH26.THM018	family	criterion	Recovering the prime product by moving the lower endpoint
+CH26.THM019	family	reduction	The sharp Robin margin
+CH26.THM020	family	transfer	A local test using only counts in one band
+CH26.THM021	family	reduction	The spectrum from local counts alone
+CH27.LEM001	general	identity	The two costs of a predicate
+CH27.LEM002	general	transfer	Continuity on a common address
+CH27.LEM003	family	identity	The two stopping laws
+CH27.LEM004	family	estimate	The intervals that contain all codes
+CH27.LEM005	family	identity	A witness and a counterexample
+CH27.LEM006	general	identity	The exact probability error from truncating the lists
+CH27.LEM007	general	criterion	The exact test for a change of presentation
+CH27.LEM008	general	identity	The score forced by a cell
+CH27.LEM009	general	criterion	When every continuation agrees
+CH27.THM001	general	criterion	The least change of law that forces an answer
+CH27.THM002	general	criterion	Why the price is logarithmic
+CH27.THM003	family	identity	Two translated twin tests on one address
+CH27.THM004	general	criterion	The sharp change in cost under disagreement
+CH27.THM005	family	criterion	Every value is a first-zero mass
+CH27.THM006	family	criterion	Separating and decoding the first different bit
+CH27.THM007	family	identity	The unresolved variation equals the proportion of units
+CH27.THM008	family	identity	The divisor sum from the modulus
+CH27.THM009	general	criterion	Countable truth from ordered limits
+CH27.THM010	general	obstruction	One table gives two opposite answers
+CH27.THM011	family	identity	What the diagonal remembers about the primes
+CH27.THM012	general	criterion	The sharp price of independent repetition
+CH27.THM013	general	identity	The parent score is the average of its children
+CH27.THM014	general	estimate	Convergence of the scores
+CH27.THM015	general	obstruction	Identical scores and different waiting times
+CH27.THM016	general	criterion	The cheapest exact residue certificate
+CH27.THM017	general	criterion	Every possible waiting law at constant score one
+CHOICE.LEM001	family	transfer	A fixed margin survives a longer prefix
+CHOICE.THM001	general	identity	The exact price on any chosen readings
+CHOICE.THM002	family	estimate	Even after seeing every phase
+CHOICE.THM003	family	estimate	A low count forces broken exchanges along the history
+CHOICE.THM004	family	estimate	A prescribed beginning through six square roots
+CLOCK.THM001	family	estimate	Every start at the transition
+CLOCK.THM002	family	identity	Exact chance of missing one grouped cell
+CODE.LEM001	general	estimate	What one depth or two faces cost
+CODE.THM001	general	transfer	A simultaneous test for alignment
+CODE.THM002	general	estimate	Mean and worst prices of a successful motion
+COMPAT.LEM001	family	estimate	How much can the distant multipliers cost?
+COMPAT.THM001	family	estimate	Why compatible requests cost less
+COOP.THM001	general	criterion	The sharp information price of an empty event
+CURL.LEM001	family	criterion	Three distinct prices for an interval
+CURL.THM001	family	estimate	Energy saved on the prime rows
+CURL.THM002	family	criterion	The exact cost of keeping every length at one clock
+CURL.THM003	general	estimate	First crossings and the mesh error
+CUT.THM001	general	identity	Shared factors on a progression
+CUT.THM002	family	criterion	When two opposite progressions agree at every start
+CUT.THM003	general	estimate	What a partial observation can detect on a short interval
+CUT.THM004	family	criterion	The best radius in a one-sided centrality bound
+CUT.THM005	family	estimate	The largest count error for rapidly growing prime-index moduli
+DEFECT.LEM001	general	identity	How much cancellation occurs in composition?
+DEFECT.THM001	general	criterion	Delivery along directed paths
+DEFECT.THM002	family	identity	The exact adjacent contrast for one exclusion per prime
+DEFECT.THM003	family	transfer	A finite adjustment to the flux criterion
+DETECT.THM001	family	transfer	Two opposite colour tests for the actual tree
+DETECT.THM002	family	estimate	Cofactor readings at larger moduli
+DETECT.THM003	family	estimate	Larger packets at one V count
+DETECT.THM004	family	criterion	The exact deletion budget at a prescribed tolerance
+DETECT.THM005	family	criterion	The exact contraction of an arbitrary trit discrepancy
+DIGIT.LEM001	general	identity	The resolution of several paths
+DIGIT.LEM002	family	identity	The allowed spacings of a repeated word
+DIGIT.THM001	general	identity	Choosing the next division from the answers so far
+DIGIT.THM002	family	identity	Two last digits
+DIGIT.THM003	general	criterion	An exact test for independence under arbitrary offsets
+DIGIT.THM004	general	transfer	Recovering multiplicities from the differences
+DIGIT.THM005	family	obstruction	Increasing primes hide the largest possible loss
+DIGIT.THM006	family	identity	Recovering the repeat counts from the mean loss
+DIGIT.THM007	family	criterion	Sharp window budgets under perfect proper projections
+DISCLOSE.THM001	family	estimate	Energy on a full window and on a short cluster
+DISCLOSE.THM002	family	transfer	Visible loss when part of the row energy escapes
+DISCLOSE.THM003	family	criterion	The least ternary coefficient at every cancellation order
+DISCLOSE.THM004	family	criterion	The exact number of sectors for full separation
+DIV.THM001	family	identity	Equal votes and reciprocal weights on divisor intervals
+EARLY.THM001	general	estimate	A finite price from the largest possible strike
+EARLY.THM002	family	estimate	Almost every barycentre at an integer shift
+EARLY.THM003	family	reduction	Approaching the square from the root count alone
+EARLY.THM004	family	estimate	How many shifts can nearly preserve the prime list?
+EARLY.THM005	family	estimate	Averaging the denominator tests over a prime band
+EARLY.THM006	family	transfer	From the menu price to an ordinary count
+EXCH.LEM001	family	identity	Read the loss on a single prime cycle
+EXCH.THM001	family	criterion	Two-site probabilities recover the entire group
+EXCH.THM002	family	transfer	One population on which every remaining test is biased
+EXCHG.LEM001	family	estimate	An exchange with growing order
+EXCHG.LEM002	family	estimate	Uniform radii and separation
+EXCHG.LEM003	family	estimate	One layer of an inverse power sum
+EXCHG.THM001	family	estimate	An exponential bound in the square root of the log scale
+EXCHG.THM002	family	estimate	One floor per selected column on almost every support
+EXCHG.THM003	family	identity	A geometric distribution across heights
+EXCHG.THM004	family	identity	Hearing the changed columns
+FACE.THM001	general	criterion	The largest invisible deficit
+FACE.THM002	general	transfer	A test on three measured counts
+FACE.THM003	finite	criterion	The price of order on eighteen sites
+FACT.LEM001	general	criterion	Counting compatible triples of positions
+FACT.LEM002	general	criterion	The correction when three does not divide the length
+FACT.THM001	general	criterion	The distance to a longer exchangeable law
+FACT.THM002	general	criterion	The exact signed price for every length
+FACT.THM003	family	transfer	An exchange experiment that recovers the variance
+FINOGA.LEM001	family	criterion	What the units preserve
+FINOGA.THM001	general	criterion	Two different mirrors force the Haar law
+FINOGA.THM002	general	transfer	The cost of losing every twin
+FLOW.THM001	general	criterion	The two boundary prices of a void
+FLOW.THM002	general	criterion	The cheapest binary mask with a prescribed gap
+FTR.LEM001	general	identity	Coherent prices and a canonical signed law
+FTR.THM001	general	criterion	The exact cost of a complete row
+FTR.THM002	family	criterion	How many readings can look independent?
+FTR.THM003	family	estimate	What survives pooling over a menu
+FTR.THM004	general	identity	Adding a prime in either order
+GAP.THM001	family	criterion	The longest missing run invisible on every proper divisor
+GAP.THM002	family	identity	The exact energy forced onto smaller wheels
+HARM.LEM001	family	identity	Resolving the first missing multiples
+HARM.LEM002	general	criterion	The exact signed cost when two no answers are excluded
+HARM.THM001	family	identity	The law of a lost label
+HARM.THM002	family	estimate	The optimal interval grows past the first missing power
+HARM.THM003	family	estimate	An additive price for prescribed omissions
+HARM.THM004	family	criterion	The cheapest way to open the initial interval
+HARM.THM005	family	criterion	When does a fixed cut first lose mass?
+HARM.THM006	family	reduction	The transition governed by gaps between prime powers
+HARM.THM007	family	identity	Which prime reveals the exchange?
+HARM.THM008	family	transfer	Robin's sign after a fair shuffle
+HARM.THM009	family	criterion	Four positions recover the sign at every integer
+HEIGHT.LEM001	general	criterion	Two restrictions on the same list of degrees
+HEIGHT.THM001	family	transfer	An exceptional set of prime tests
+HORIZON.THM001	family	estimate	The cost of identical decisions on two prime lists
+HORIZON.THM002	family	estimate	Agreement can identify almost every bit of the phase
+INDEX.LEM001	general	criterion	Exchange one digit after asking for a matching
+LABEL.LEM001	general	estimate	The signed contribution of a single clock
+LABEL.LEM002	family	estimate	How often can one name share a strike?
+LABEL.THM001	family	estimate	Predicting an event from its pairs
+LABEL.THM002	family	estimate	The cost of every permutation
+LABEL.THM003	family	criterion	How many names must move?
+LATE.LEM001	family	estimate	The shortest relation on two exponent axes
+LATE.LEM002	general	estimate	A smaller average error over the characters
+LATE.THM001	family	estimate	The residual variance of a Pierpont shell
+LATE.THM002	family	estimate	Fluctuations on a thick shell and visits in thin bands
+LATE.THM003	family	estimate	An earlier prefix for the leading void price
+LATE.THM004	family	obstruction	A growing number of coordinates exposes the cutoff
+LATE.THM005	restricted	criterion	The least joint price of partially occupied sign pairs
+LATE.THM006	family	transfer	From the input menus to ordinary exceptional denominators
+LATE.THM007	family	identity	Screening at three changes the price with the same fresh primes
+LATE.THM008	family	estimate	Poisson accuracy and the cost of a fractional deficit
+LATE.THM009	family	estimate	The price of matching a prescribed fraction
+LATE.THM010	family	estimate	A multiplicative estimate for a full matching
+LATE.THM011	family	estimate	Fluctuations along a single address
+LATE.THM012	family	obstruction	Prescribing primality while matching the size at every index
+LAW.THM001	general	criterion	The largest variation with two uniform readings
+LAW.THM002	family	criterion	The exact information cost on an even squarefree wheel
+LAW.THM003	general	estimate	Two imperfect projections
+LAW.THM004	general	identity	The extra cost of changing weights inside a selection
+LAYER.LEM001	family	identity	Marking one factor by its logarithm
+LAYER.THM001	family	estimate	A single error bound for all the layers
+LAYER.THM002	family	identity	The first correction to a Poisson count
+LEG.THM001	family	estimate	A summable bound on the joint sign error
+LEG.THM002	family	estimate	Which rows account for the large moments?
+LEG.THM003	family	criterion	The complete threshold for losing information by counting
+LOGICFLOW.THM001	general	criterion	Moving a score by a prescribed amount
+LOGICFLOW.THM002	family	identity	The distribution of the saving over compatible shifts
+LOGICFLOW.THM003	family	estimate	How many prefixes give a prescribed mass?
+LOGICFLOW.THM004	family	criterion	The exact radius needed to change the answer
+LOGICFLOW.THM005	family	transfer	Which errors change the sentence?
+LOGICFLOW.THM006	general	obstruction	No single computable schedule suffices
+LOGICFLOW.THM007	family	criterion	Sharp price of a tie between unequal lists
+LOGICFLOW.THM008	general	criterion	The largest probability discrepancy under a price cap
+LOGICFLOW.THM009	general	criterion	When permutation symmetries force every weight
+LOGICFLOW.THM010	family	obstruction	How the exceptional set depends on the order
+LOGICFLOW.THM011	general	criterion	The optimal search under a mean budget
+LOGICFLOW.THM012	general	criterion	All certification patterns at fixed scores
+MASS.THM001	family	estimate	Separation visible at finite trit depth
+MASS.THM002	finite	identity	Certified totals and colour discrepancies for the first three orders
+MASS.THM003	family	estimate	Two measurable differences between parents and endpoints
+MASS.THM004	family	identity	Prescribing a suffix and a binary residue
+MASS.THM005	restricted	reduction	A finite trit obstruction to slower growth
+MASS.THM006	finite	identity	The fourteenth and fifteenth V rows
+MASS.THM007	family	criterion	The most informative cut between parents and endpoints
+MATCH.LEM001	general	transfer	Count each observed outcome once
+MATCH.LEM002	general	identity	The two costs on a simple graph
+MATCH.LEM003	family	estimate	Uniform estimates on the four arithmetic lists
+MATCH.LEM004	family	estimate	The local cost of a cycle
+MATCH.LEM005	general	transfer	A relative estimate when success is rare
+MATCH.THM001	family	estimate	The corrected price for all four lists
+MENU.THM001	family	criterion	The worst labelled law for growing menus
+MENU.THM002	family	criterion	The sharp rate when the number of labels grows
+MF.LEM001	family	identity	Splitting an index and measuring its cost
+MF.LEM002	family	identity	The exact law of a receiver column
+MF.LEM003	family	identity	The two local contributions
+MF.LEM004	family	transfer	Allocation by order and by weight
+MF.LEM005	family	estimate	A bound on simultaneous deep payments
+MF.LEM006	family	identity	An exchangeable disclosure of actual donor multiplicities
+MF.LEM007	family	estimate	How fast can a new factor enter?
+MF.LEM008	family	estimate	A capacity bound across different lengths
+MF.LEM009	general	identity	The sharp loss for nested reports
+MF.LEM010	family	estimate	Counting relevant divisors by their receivers
+MF.LEM011	family	estimate	Two ways of counting a receiving prime
+MF.THM001	family	identity	The first index and every return
+MF.THM002	family	estimate	How much of one residue class is compulsory?
+MF.THM003	family	transfer	An internal discrepancy blowout at fixed multiplicity
+MF.THM004	family	estimate	The discrepancy of a single witness
+MF.THM005	family	transfer	Retaining just the shape of the rows
+MF.THM006	family	transfer	The unit left after cancellation
+MF.THM007	family	estimate	Saving one divisor factor
+MF.THM008	restricted	criterion	Sharpness without the exceptional prime
+MF.THM009	family	estimate	A repeated length with exceptional donors
+MF.THM010	family	estimate	A necessary inequality for the actual orders
+MF.THM011	family	estimate	A necessary condition without a length cutoff
+MF.THM012	family	identity	Three nested divisor sets along a branch
+MF.THM013	family	identity	Exchangeable choices and visible colours
+MF.THM014	family	obstruction	Every fixed CRT reading can freeze while discrepancy grows
+MF.THM015	family	identity	Repeated anonymous questions about one CRT assignment
+MF.THM016	family	identity	Infinite anonymous readings of the growing forest
+MF.THM017	family	estimate	A repeated length without a size restriction
+MF.THM018	general	criterion	The exact optimum on the hidden board
+MF.THM019	family	estimate	Several donor lengths without a dominant one
+MF.THM020	general	identity	Asking again without the prime names
+MF.THM021	family	identity	What one residue of a divisor reveals
+MF.THM022	family	estimate	An explicit allowance for unrestricted lengths
+MF.THM023	family	estimate	Half the logarithm of the number of lengths
+MF.THM024	family	estimate	A bound from the diversity of the lengths
+MOMENT.LEM001	general	transfer	Count a strike with a positive random multiplicity
+MOMENT.THM001	family	estimate	An explicit test at every odd degree
+MOMENT.THM002	family	criterion	Adjacent integer roots and the limiting degree
+MOMENT.THM003	family	transfer	An extra strike at a root
+MOMENT.THM004	family	criterion	The shortest law uniform on every clock
+NOISE.LEM001	general	identity	The two quadratic readings
+NOISE.LEM002	family	estimate	No fixed band contains a positive fraction
+NOISE.THM001	family	estimate	The variance seen at almost every length
+NOISE.THM002	family	criterion	The extreme rates under a log budget
+OPT.LEM001	family	transfer	Removing the support condition
+OPT.THM001	family	criterion	A single interval for each optimum
+OPT.THM002	family	criterion	Two adjacent comparisons suffice for fractional tails
+OPT.THM003	family	estimate	The sum of changes on the old primes
+ORIENT.LEM001	general	transfer	A Poisson law from a generating function
+ORIENT.LEM002	family	estimate	How many independent reversals?
+ORIENT.LEM003	general	criterion	Which primes cannot be replaced?
+ORIENT.THM001	family	estimate	The law of all assignments on a successful address
+ORIENT.THM002	family	estimate	Unique assignments and the mean multiplicity
+ORIENT.THM003	family	estimate	The sum of the fresh exchange defects
+PACK.LEM001	general	estimate	Many observations with bounded cost
+PACK.THM001	general	estimate	Simultaneous balance for requests with boundedly many factors
+PACK.THM002	general	obstruction	Two prime axes already force logarithmic loss
+PAIR.LEM001	general	identity	A square priced by a sum of independent divisors
+PAIR.LEM002	general	transfer	Exchanging the upper and lower errors
+PAIR.THM001	family	estimate	What must the early columns leave?
+PARK.LEM001	family	identity	The unit mask and its children
+PARK.LEM002	general	identity	Raw changes and net cost
+PARK.THM001	family	estimate	Strict growth of the circular unit-gap support
+PARK.THM002	family	criterion	The exact point at which the mask starts accepting composites
+PARK.THM003	family	criterion	What a zero bill means
+PARK.THM004	family	estimate	A stability bound from singleton tiles
+PARK.THM005	family	identity	Computing the two zero-cost minima
+PARK.THM006	family	identity	A density law for the successive layers
+PARK.THM007	family	estimate	How close can the boundary return to a divisor intersection?
+PART.LEM001	general	transfer	The price and the law of repeated names
+PART.LEM002	family	estimate	Keeping both prime weights
+PART.THM001	family	transfer	When a large price prescribes the distribution of names
+PART.THM002	family	criterion	Switching partners almost completely changes the law
+PIVOT.LEM001	general	criterion	When average mirror loss equals distance from Haar
+PIVOT.THM001	general	criterion	The exact pivot after cutting a progression
+PIVOT.THM002	general	identity	Exactly how much the old residue classes cancel
+PLANE.LEM001	general	identity	Subspace counts and exact inversion
+PLANE.LEM002	family	transfer	Charging a negative answer
+PLANE.THM001	restricted	criterion	Exact amplification through five axes
+PLANE.THM002	family	estimate	The size of the hidden discrepancy
+PLANE.THM003	family	criterion	An exact answer for large projective planes
+POWER.THM001	family	criterion	The largest invisible gap
+POWER.THM002	family	transfer	A test before the winning exponents are known
+POWER.THM003	family	identity	An exact discrepancy price for all three terms
+POWER.THM004	family	criterion	Sharp cost of the repeated prime layers
+PREC.THM001	general	criterion	Integer multiplicities prevent cancellation
+PRICE.LEM001	family	estimate	A single late class and a whole band
+PRICE.THM001	general	estimate	Concentration after any early prescription
+PRICE.THM002	general	estimate	The extreme counts at a prescribed information budget
+PROBE.LEM001	general	identity	Which exchanges the observation hides
+PROBE.LEM002	general	criterion	Recovering a mask from labelled counts
+PROBE.LEM003	general	criterion	One placement optimal at all lengths
+PROBE.THM001	general	identity	An exchange defect equal to the surviving mass
+PROBE.THM002	family	obstruction	Large count errors at a length fixed in advance
+PROBE.THM003	general	criterion	The products at the one-site threshold
+PROFILE.THM001	family	identity	A profile across complete turns
+PROFILE.THM002	family	criterion	Sharp row scale on long windows
+PROFILE.THM003	family	identity	The continuous discrepancy of a typical translate
+PUBLIC.THM001	family	estimate	Fewer unused bits on one public list
+PUBLIC.THM002	family	criterion	Exact price of a prescribed interval count
+PUBLIC.THM003	family	identity	A movable interval on the execution wheel
+PUBLIC.THM004	family	estimate	The small overlap when the number of clocks grows
+PUBLIC.THM005	family	transfer	Angular balance after a rare selection
+PUBLIC.THM006	family	criterion	Exact support when every stage may be read twice
+PUBLIC.THM007	family	estimate	Typical raw sums on ordinary windows
+PUBLIC.THM008	family	estimate	The cost of the backward doubling orbit
+PUBLIC.THM009	family	estimate	Adjacent phases give a stronger covariance rate
+PUBLIC.THM010	family	estimate	A cumulative price for nested physical cuts
+RAIL.THM001	general	criterion	Several prescribed conditional laws at once
+RAIL.THM002	family	criterion	Least waits for a cover and for a cover of minimum size
+RATE.LEM001	family	estimate	One prime divisor selected at each prime index
+RATE.LEM002	family	estimate	The two sides of the error have different scales
+RATE.THM001	general	estimate	A uniform density floor for unrestricted steps
+RATE.THM002	family	criterion	The sharp number of survivors at linear length
+REACH.THM001	family	transfer	Discrepancy forced by a persistent omission
+REACH.THM002	family	estimate	How long can exact equality last?
+READ.LEM001	general	identity	What one exchange measures
+READ.LEM002	family	estimate	A variance bound for moving lists
+READ.THM001	family	estimate	A loss that hardly changes Haar
+RECORD.THM001	family	identity	The cost of the last fractional digit
+RECORD.THM002	family	identity	The expansion on every record
+RECORD.THM003	family	transfer	Inverting the local counts without a hypothesis on zeros
+RECORD.THM004	family	estimate	One scale for all prime columns
+RECORD.THM005	family	estimate	How often a column rounds down
+RECORD.THM006	family	estimate	The error after any number of terms in the geometric loss
+RESERVE.LEM001	family	ingredient	Saving unused seats
+RESERVE.THM001	general	criterion	Sharp normalized loss at a fixed incoming reserve
+RESERVE.THM002	general	criterion	The entropy price of a joint void with a fixed input law
+RESERVE.THM003	family	estimate	Complete packets at larger ternary moduli
+REUSE.LEM001	family	estimate	How far must the demon look for a new prime?
+REUSE.LEM002	family	transfer	Transporting the first two moments to the physical interval
+REUSE.THM001	family	estimate	The first physical divisor on intermediate scales
+REUSE.THM002	family	criterion	The exact fraction that can recycle
+REUSE.THM003	family	criterion	An exact order of cost for a limit on reuse
+REUSE.THM004	family	estimate	The same primes on consecutive scales
+REUSE.THM005	family	criterion	The remaining test at physical zero
+ROB.LEM001	family	transfer	The first failure would be a record
+ROB.LEM002	family	identity	The price of a digit
+ROB.LEM003	family	estimate	Two exchanges that bound every column
+ROB.THM001	family	estimate	Each fixed layer has a cutoff
+ROB.THM002	family	identity	Two equal costs on every record
+ROB.THM003	family	obstruction	Infinitely many rises and falls
+ROB.THM004	family	reduction	The scaled margin on records and optimal profiles
+ROB.THM005	family	transfer	A test using prime counts alone
+ROT.THM001	family	estimate	How the cost grows as a gap narrows
+ROTATE.LEM001	family	identity	Entry counts and the signed reading
+ROTATE.LEM002	family	estimate	A progression estimate for the factored arm
+ROTATE.THM001	family	estimate	A supply of sites with only one possible late prime
+ROTATE.THM002	family	estimate	Most orders and the endpoint floor
+ROTATE.THM003	family	transfer	An integer cut without a denominator floor
+ROUGH.THM001	family	criterion	The sharp sample threshold for two forbidden residues
+ROUGH.THM002	family	identity	The variance at a fixed fraction of the logarithmic period
+ROUGH.THM003	family	identity	Resolving a crossing of the limiting bias
+ROUGH.THM004	family	criterion	The frequency that controls both extremes
+ROUGH.THM005	family	criterion	The Poisson and gap estimates have sharp order
+ROUGH.THM006	family	estimate	Simultaneous missing counts in several prime bands
+ROUGH.THM007	restricted	criterion	The least squared signal of two or three empty addresses
+SCAN.LEM001	general	criterion	Which pair laws can continue?
+SCAN.LEM002	general	identity	How many bits does one prime supply?
+SCAN.THM001	general	estimate	A weighted survivor bound from the longest gap
+SCAN.THM002	general	identity	The correction for shared prime information
+SCAN.THM003	family	estimate	An extra band for two exclusions per prime
+SCOPE.THM001	family	estimate	When the same prime row nearly divides both boundaries
+SCOPE.THM002	general	identity	What a binary poll detects unconditionally
+SCOPE.THM003	family	transfer	Compensation survives a fixed part of the wheel
+SCOPE.THM004	family	criterion	The least change visible to a labelled twin test
+SEAT.THM001	family	estimate	More trits at one exact expenditure
+SECTOR.THM001	family	criterion	The order of the arbitrary deletion budget
+SELECT.THM001	family	estimate	How much may a selector learn about the input?
+SHIFT.LEM001	family	identity	Three prices and one address
+SHIFT.THM001	family	criterion	The strongest price from consecutive blocks
+SHIFT.THM002	family	estimate	Reading the physical price to vanishing additive error
+SHIFT.THM003	family	estimate	An absolute error even after stopping
+SHORT.THM001	family	obstruction	Why the last primes can crowd one arc
+SHORT.THM002	family	estimate	Angular cancellation within the span of a band
+SHORT.THM003	family	estimate	Shorter bands by polynomial approximation
+SIEVE.LEM001	general	estimate	A square with a bounded total rounding error
+SIEVE.LEM002	family	transfer	The two errors on one small wheel
+SIEVE.LEM003	family	estimate	Giving each intersection its own width
+SIEVE.THM001	family	estimate	The two sides of the linear sieve near a square
+SIEVE.THM002	family	estimate	Losing almost every site after a prescribed beginning
+SIEVE.THM003	family	estimate	An unconditional price for the two prime lists
+SIEVE.THM004	family	estimate	A positive count beyond the square root
+SIGN.THM001	family	identity	The two possible broken endpoints
+SIGN.THM002	general	estimate	Fluctuation next to a surviving endpoint
+SIGN.THM003	family	estimate	Hiding the last primes suppresses the exchange defect
+SIGN.THM004	family	estimate	The least leading coefficient on the full Proth shape
+SIGN.THM005	family	criterion	The share of the exchange visible through any late set of labels
+SPACING.LEM001	family	estimate	The deficit seen from a survivor
+SPACING.THM001	family	identity	The first correction to the whole count law
+STEP.LEM001	family	identity	Which starts enter an observed row?
+STEP.THM001	general	criterion	An exact test for erasure at every occupied row
+STEP.THM002	general	criterion	Sharp forward and reverse bounds for the surviving discrepancy
+STEP.THM003	family	criterion	All integral ways to pass the conditional test
+STOP.LEM001	family	estimate	Control of the initial segment
+STOP.LEM002	family	estimate	Counting possible last exits
+STOP.LEM003	family	identity	The last charge at a site
+STOP.THM001	family	identity	The signed cost up to the crossing
+STOP.THM002	family	identity	Two counts per part
+STOP.THM003	family	criterion	An equivalent product test
+STOP.THM004	family	transfer	A test before the last prime
+STOP.THM005	family	identity	Two calibrated sums on one history
+STOP.THM006	family	estimate	The physical half-exponent bound
+TARIFF.LEM001	general	identity	Which wheel does a progression see?
+TARIFF.LEM002	general	criterion	Four questions about a circle
+TARIFF.THM001	general	transfer	The two boundary paths
+TARIFF.THM002	general	estimate	How many forbidden classes does a void require?
+TARIFF.THM003	general	obstruction	An empty half-period with few taboos relative to its length
+TARIFF.THM004	family	obstruction	The obstruction persists with one taboo per prime
+TARIFF.THM005	family	identity	One hit per site or every occupied residue?
+TARIFF.THM006	family	estimate	Sparse prime indices give a uniform count
+TARIFF.THM007	family	identity	What changing the exponent adds to a footprint
+TARIFF.THM008	family	transfer	The remaining Lucas indices and the price of their witnesses
+TARIFF.THM009	family	estimate	The translated counts of Cullen and Woodall numbers
+TARIFF.THM010	general	criterion	A sharp void bound even with shared factors
+TENSOR.LEM001	general	identity	A digit, an angle and a quotient
+TENSOR.LEM002	general	identity	Carry transport, including the wrap
+TENSOR.THM001	general	identity	Three ways to read a complete block
+TENSOR.THM002	general	criterion	The exact range at one resolution
+TENSOR.THM003	general	identity	Entropy lost at the boundary
+TENSOR.THM004	family	transfer	Fixed angles and moving prime lists
+TERM.LEM001	family	identity	Departures and extra demand
+TERM.LEM002	family	estimate	Simultaneous limits on reuse and concentration
+TERM.THM001	general	criterion	Exact capacity and the price of waiting
+TERM.THM002	general	criterion	One cut and one assignment for every restriction
+TERM.THM003	family	criterion	An exact threshold with sublogarithmic capacity
+TERM.THM004	family	estimate	Height in the primorial matrix
+THIN.LEM001	general	criterion	The finite law left by a history
+THIN.LEM002	family	estimate	How a short index interval sees the small primes
+THIN.LEM003	family	estimate	Pairs that one prime can remove together
+THIN.THM001	general	estimate	From two strikes to the law of the whole survivor set
+THIN.THM002	family	estimate	Independent thinning after an arbitrary prefix
+THIN.THM003	family	criterion	The exact threshold for exchanging all the labels
+TILT.THM001	family	estimate	How often a cylinder must be crowded
+TIMING.THM001	family	estimate	One ternary timing for a strict colour cap
+TIMING.THM002	family	identity	Which cells carry the positive discrepancy?
+TURN.THM001	family	estimate	A short gap on most midpoint runs
+TURN.THM002	family	criterion	The next multiplier and the cost of leaving the top modes
+TURN.THM003	general	identity	An energy formula across all ratios of the two periods
+TURN.THM004	family	identity	The transition from one prescribed tick to a moving interval
+TURN.THM005	family	estimate	When the number of differences grows with the clock
+TURN.THM006	family	estimate	The old prime axes nearest a new prime square
+WEIGHT.LEM001	general	ingredient	Balancing two unions of intervals
+WEIGHT.LEM002	general	identity	Random exclusions and the cost of a weighted observation
+WEIGHT.THM001	general	criterion	Exact discrepancy at a height and variation budget
+WEIGHT.THM002	general	criterion	The fewest physical intervals realizing a histogram
+WEIGHT.THM003	general	obstruction	A single exclusion can move a sibling contrast without bound
+WEIGHT.THM004	general	estimate	All short windows and all initial ranges of starts
+WIDE.LEM001	general	estimate	A common ticket for any list of counts
+WIDE.LEM002	family	criterion	The possible fractions on a fixed list
+WIDE.THM001	general	estimate	Sparse counts can include distant outliers
+WIDE.THM002	family	estimate	No choice of weights makes the cost small
+WIT.LEM001	family	identity	A progression and a Gaussian norm
+WIT.LEM002	family	estimate	The cost of the norm restriction
+WIT.THM001	family	estimate	The joint cost of Fibonacci and Lucas witnesses
+WIT.THM002	family	estimate	Quadratic denominator growth with a bounded exceptional count
+WIT.THM003	family	estimate	Pricing three or four actual divisors
+ZERO.LEM001	family	estimate	How much mass can one factor carry?
+ZERO.LEM002	family	criterion	Certifying both endpoints by repeated squaring
+ZERO.THM001	family	identity	One conserved sum for the entire tree
+ZERO.THM002	general	criterion	Two rounds suffice even before filtering
+ZERO.THM003	family	identity	Two complementary histories at the cube root
+ZERO.THM004	family	estimate	The information the demon must keep
+ZERO.THM005	finite	estimate	Sixteen witnesses cover the range
+FINOGA.THM003	general	criterion	How many prime answers give a window away?
+FINOGA.THM004	family	criterion	Which nearby starts can imitate the physical one?
+LAUNCH.THM001	family	criterion	An exchange invisible until we keep the height
+GAIN.THM001	general	estimate	What one broken exchange costs in entropy
+FOLD.THM001	general	criterion	The two best mirrors for a prescribed strike
+FOLD.THM002	general	criterion	Can keeping a label make the mirror bound cheaper?
+ROLE.THM001	family	estimate	What swapping two draws reveals about missing mass
+COORD.THM001	family	estimate	How far can one move an ordinary address?
+ANSWER.THM001	general	estimate	Can the answer identify the digit that produced it?
+ANSWER.THM002	general	criterion	What can the marked address still answer?
+ANSWER.THM003	general	criterion	When do two directions of exchange determine every answer?

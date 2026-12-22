@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="587" viewBox="0 0 940 587" role="img" aria-labelledby="thinning-title thinning-desc">
+<title id="thinning-title">What survives the last prime?</title><desc id="thinning-desc">On the fifteen even shifts the four output sites have three equally likely histories through three. Modulo five each live site has one distinct strike. Count pairs can be exchanged freely but exchanging just the signs at each index has defect 7/15.</desc>
+<style>text{font-family:system-ui,sans-serif;fill:#17394b;font-size:19px;font-variant-numeric:tabular-nums}.head{font-size:27px;font-weight:720}.note{font-size:17px;fill:#3b5969}.caps{font-size:15px;font-weight:750;letter-spacing:1px;fill:#496474}.big{font-size:24px;font-weight:700}.green{fill:#06695e;font-weight:700}.white{fill:white;font-weight:700}.red{fill:#a83e1f;font-weight:700}.mid{font-weight:680}.small{font-size:16px}</style>
+<rect width="940" height="587" rx="16" fill="#f3f6f1"/>
+<text x="34" y="46" class="head" text-anchor="start">What survives the last prime?</text>
+<text x="34" y="79" class="note" text-anchor="start">Add the same even shift to 9, 25, 7 and 23. Read the primes in order.</text>
+<text x="36" y="123" class="caps" text-anchor="start">SHIFT MOD 6</text>
+<text x="219" y="123" class="caps" text-anchor="start">LEFT AFTER 3</text>
+<text x="495" y="123" class="caps" text-anchor="start">ONE LAST CHOICE MOD 5</text>
+<rect x="27" y="137" width="886" height="61" rx="8" fill="white"/>
+<text x="88" y="176" class="big" text-anchor="middle">0</text>
+<rect x="202" y="147" width="52" height="41" rx="8" fill="#edf2f2"/>
+<text x="228" y="175" class="note" text-anchor="middle">–</text>
+<rect x="263" y="147" width="52" height="41" rx="8" fill="#cfebe2"/>
+<text x="289" y="175" class="green" text-anchor="middle">25</text>
+<rect x="324" y="147" width="52" height="41" rx="8" fill="#f7ddcb"/>
+<text x="350" y="175" class="red" text-anchor="middle">7</text>
+<rect x="385" y="147" width="52" height="41" rx="8" fill="#f7ddcb"/>
+<text x="411" y="175" class="red" text-anchor="middle">23</text>
+<text x="526" y="159" class="small" text-anchor="middle">u ≡ 0</text>
+<text x="526" y="183" class="mid" text-anchor="middle">−25</text>
+<text x="609" y="159" class="small" text-anchor="middle">u ≡ 1</text>
+<text x="609" y="183" class="green" text-anchor="middle">keep</text>
+<text x="692" y="159" class="small" text-anchor="middle">u ≡ 2</text>
+<text x="692" y="183" class="mid" text-anchor="middle">−23</text>
+<text x="775" y="159" class="small" text-anchor="middle">u ≡ 3</text>
+<text x="775" y="183" class="mid" text-anchor="middle">−7</text>
+<text x="858" y="159" class="small" text-anchor="middle">u ≡ 4</text>
+<text x="858" y="183" class="green" text-anchor="middle">keep</text>
+<rect x="27" y="206" width="886" height="61" rx="8" fill="white"/>
+<text x="88" y="245" class="big" text-anchor="middle">2</text>
+<rect x="202" y="216" width="52" height="41" rx="8" fill="#cfebe2"/>
+<text x="228" y="244" class="green" text-anchor="middle">9</text>
+<rect x="263" y="216" width="52" height="41" rx="8" fill="#edf2f2"/>
+<text x="289" y="244" class="note" text-anchor="middle">–</text>
+<rect x="324" y="216" width="52" height="41" rx="8" fill="#edf2f2"/>
+<text x="350" y="244" class="note" text-anchor="middle">–</text>
+<rect x="385" y="216" width="52" height="41" rx="8" fill="#f7ddcb"/>
+<text x="411" y="244" class="red" text-anchor="middle">23</text>
+<text x="526" y="228" class="small" text-anchor="middle">u ≡ 0</text>
+<text x="526" y="252" class="green" text-anchor="middle">keep</text>
+<text x="609" y="228" class="small" text-anchor="middle">u ≡ 1</text>
+<text x="609" y="252" class="mid" text-anchor="middle">−9</text>
+<text x="692" y="228" class="small" text-anchor="middle">u ≡ 2</text>
+<text x="692" y="252" class="mid" text-anchor="middle">−23</text>
+<text x="775" y="228" class="small" text-anchor="middle">u ≡ 3</text>
+<text x="775" y="252" class="green" text-anchor="middle">keep</text>
+<text x="858" y="228" class="small" text-anchor="middle">u ≡ 4</text>
+<text x="858" y="252" class="green" text-anchor="middle">keep</text>
+<rect x="27" y="275" width="886" height="61" rx="8" fill="white"/>
+<text x="88" y="314" class="big" text-anchor="middle">4</text>
+<rect x="202" y="285" width="52" height="41" rx="8" fill="#cfebe2"/>
+<text x="228" y="313" class="green" text-anchor="middle">9</text>
+<rect x="263" y="285" width="52" height="41" rx="8" fill="#cfebe2"/>
+<text x="289" y="313" class="green" text-anchor="middle">25</text>
+<rect x="324" y="285" width="52" height="41" rx="8" fill="#f7ddcb"/>
+<text x="350" y="313" class="red" text-anchor="middle">7</text>
+<rect x="385" y="285" width="52" height="41" rx="8" fill="#edf2f2"/>
+<text x="411" y="313" class="note" text-anchor="middle">–</text>
+<text x="526" y="297" class="small" text-anchor="middle">u ≡ 0</text>
+<text x="526" y="321" class="mid" text-anchor="middle">−25</text>
+<text x="609" y="297" class="small" text-anchor="middle">u ≡ 1</text>
+<text x="609" y="321" class="mid" text-anchor="middle">−9</text>
+<text x="692" y="297" class="small" text-anchor="middle">u ≡ 2</text>
+<text x="692" y="321" class="green" text-anchor="middle">keep</text>
+<text x="775" y="297" class="small" text-anchor="middle">u ≡ 3</text>
+<text x="775" y="321" class="mid" text-anchor="middle">−7</text>
+<text x="858" y="297" class="small" text-anchor="middle">u ≡ 4</text>
+<text x="858" y="321" class="green" text-anchor="middle">keep</text>
+<text x="37" y="379" class="caps" text-anchor="start">THE SAME FIFTEEN SHIFTS, TWO OBSERVATIONS</text>
+<rect x="27" y="395" width="428" height="152" rx="10" fill="#d7ece3"/>
+<rect x="469" y="395" width="444" height="152" rx="10" fill="#f9e3d3"/>
+<text x="50" y="430" class="green" text-anchor="start">Exchange the counts</text>
+<text x="50" y="464" class="note" text-anchor="start">Every record finds a partner.</text>
+<text x="50" y="489" class="note" text-anchor="start">Reflection also reverses each row.</text>
+<text x="50" y="526" class="big" text-anchor="start">Defect   0 / 15</text>
+<text x="491" y="430" class="red" text-anchor="start">Exchange signs at each index</text>
+<text x="491" y="464" class="note" text-anchor="start">Pair 9 with 7 and 25 with 23.</text>
+<text x="491" y="489" class="note" text-anchor="start">Eight records find a partner.</text>
+<text x="491" y="526" class="big" text-anchor="start">Defect   7 / 15</text>
+<text x="35" y="575" class="note" text-anchor="start">Within any one row of the table, every live site has the same chance of being removed.</text>
+</svg>

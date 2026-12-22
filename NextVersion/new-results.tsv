@@ -1,0 +1,802 @@
+claim	chapter	line	title	direct_charts
+FINOGA.EX001	Finoga	7	How an empty interval keeps its mirror	finoga-mirror finoga-thirty
+FINOGA.LEM001	Finoga	23	What the units preserve	finoga-units
+FINOGA.THM001	Finoga	33	Two different mirrors force the Haar law	finoga-two finoga-price scan-mirror
+FINOGA.THM002	Finoga	69	The cost of losing every twin	finoga-telescope finoga-order finoga-origin pivot-arcs
+FINOGA.COR001	Finoga	106	Progressions, boundary flow and inherited cuts	finoga-ap finoga-flow pivot-step
+FINOGA.PROP001	Finoga	135	Actions, orbits and the limit	finoga-orbit finoga-limit
+FINOGA.PROP002	Finoga	154	A finite algebra at 210	finoga-algebra finoga-predict
+FINOGA.THM003	Finoga	173	How many prime answers give a window away?	finoga-visible finoga-first finoga-depth
+FINOGA.EX002	Finoga	201	A third answer at 210	finoga-envelopes finoga-forty finoga-lengths
+FINOGA.THM004	Finoga	227	Which nearby starts can imitate the physical one?	finoga-near
+FINOGA.EX003	Finoga	247	A finite test on the full primorial	finoga-finite finoga-recovery
+FTR.LEM001	Transport	11	Coherent prices and a canonical signed law	ftr-coherence ftr-mirror ftr-partial
+FTR.THM001	Transport	38	The exact cost of a complete row	ftr-mirror ftr-complete ftr-partial
+FTR.THM002	Transport	61	How many readings can look independent?	ftr-prefix ftr-word
+FTR.THM003	Transport	113	What survives pooling over a menu	ftr-pool ftr-cct ftr-fixed ftr-bottom ftr-pool-prefix wide-sparse
+FTR.THM004	Transport	146	Adding a prime in either order	ftr-insert ftr-append ftr-insert-short
+FTR.COR001	Transport	170	The compulsory cost of transport	ftr-extend ftr-transport
+FTR.PROP001	Transport	226	The old coordinates on the physical line	ftr-cylinder ftr-all-names
+FTR.EX001	Transport	245	The change at seven	ftr-seven ftr-vector ftr-growth
+FTR.PROP002	Transport	275	What a discrepancy bound still needs	ftr-hit ftr-mixed ftr-charge ftr-physical
+GIANT.PROP001	Giants	59	Two probabilities recover the empty fraction	empty-law finite-mixing
+GIANT.PROP002	Giants	155	How to measure a broken exchange	giant-defect giant-boundary
+GIANT.COR001	Giants	186	The exchange that seven breaks for good	giant-lift giant-seven giant-interval giant-translates
+ATLAS.THM001	Blowout	18	A loss must appear across adjacent windows	doubling
+ATLAS.THM002	Blowout	52	Exact cost of a physical void	phase face-ordered quiet-void fold-phase empty-law
+ATLAS.PROP001	Blowout	73	What one extra prohibition can buy	cover
+TENSOR.LEM001	Tensor	15	A digit, an angle and a quotient	smooth next-place depth-cut division-turn address-mixed digit-terminal
+TENSOR.THM001	Tensor	47	Three ways to read a complete block	tile-one euclid-list depth-cut axis-gain digit-thirty pivot-address tensor-2
+TENSOR.LEM002	Tensor	73	Carry transport, including the wrap	digit-wrap digit-wrap-decision digit-quotient-carry digit-distance pivot-address
+TENSOR.PROP001	Tensor	99	What commutes with the motion	digit-distance digit-phase digit-forms digit-form-gap
+TENSOR.THM002	Tensor	129	The exact range at one resolution	peano-order division-turn fold-horizontal noether-slide joint-cut digit-cylinder scope-cut tensor-cycle tensor-1
+TENSOR.COR001	Tensor	149	Restricted progressions and nested observations	fold-vertical pivot-coset tensor-3 tensor-4
+TENSOR.THM003	Tensor	161	Entropy lost at the boundary	box joint-cut scope-cut scope-local law-edge-box tensor-5 tensor-7 tensor-8
+TENSOR.PROP002	Tensor	209	Descriptions, symmetries and a measurable alignment condition	demon smooth tensor-recipe sorter-instance scope-recipe code-encoder tensor-6 tensor-9 tensor-10
+TENSOR.THM004	Tensor	249	Fixed angles and moving prime lists	pegging raw tensor-11 tensor-12
+DIGIT.LEM001	Digits	17	The resolution of several paths	digit-terminal digit-paths digit-edge
+DIGIT.THM001	Digits	37	Choosing the next division from the answers so far	digit-tree digit-worst
+DIGIT.PROP001	Digits	51	Paying only for the readings one needs	digit-worst digit-mean
+DIGIT.THM002	Digits	85	Two last digits	digit-pair digit-void digit-offset
+DIGIT.THM003	Digits	100	An exact test for independence under arbitrary offsets	digit-graph digit-loss
+DIGIT.COR001	Digits	143	Which offsets can be absorbed?	digit-absorb digit-delete
+DIGIT.THM004	Digits	166	Recovering multiplicities from the differences	digit-preimages digit-neighbours digit-collision digit-bits digit-thirty
+DIGIT.THM005	Digits	193	Increasing primes hide the largest possible loss	digit-max digit-thirty digit-order
+DIGIT.LEM002	Digits	236	The allowed spacings of a repeated word	digit-spacing digit-spectrum digit-inverse digit-reverse
+DIGIT.THM006	Digits	253	Recovering the repeat counts from the mean loss	digit-inverse digit-reverse
+DIGIT.THM007	Digits	273	Sharp window budgets under perfect proper projections	digit-first digit-long digit-mean-long
+STEP.LEM001	Stride	5	Which starts enter an observed row?	step-select step-rows weight-row pivot-forget
+STEP.THM001	Stride	34	An exact test for erasure at every occupied row	step-full step-fresh step-rows step-empty step-pool step-old-turn
+STEP.COR001	Stride	76	A low label fixed before the move	step-old step-old-turn power-fibre
+STEP.THM002	Stride	89	Sharp forward and reverse bounds for the surviving discrepancy	step-forward step-inverse-unit step-inverse step-direct
+STEP.COR003	Stride	133	Inverting the measured row discrepancy directly	step-direct
+STEP.THM003	Stride	155	All integral ways to pass the conditional test	step-packets step-count
+STEP.COR002	Stride	178	Three sharp budgets for the number of starts	step-count step-all step-two
+STEP.PROP001	Stride	201	Least possible loss under a fixed initial label	step-optimum
+LAW.PROP001	Law	13	Which selections preserve independence?	law-selector law-shared pivot-joint
+LAW.PROP002	Law	32	Many nearly complete sides	law-box law-unit-band
+LAW.COR002	Law	50	Long sides with repeated turns	law-edge-box law-turn-band
+LAW.THM001	Law	87	The largest variation with two uniform readings	law-two law-proper
+LAW.THM002	Law	103	The exact information cost on an even squarefree wheel	digit-max law-parity law-minimum law-maxima law-thirty
+LAW.COR001	Law	169	Selection through a hidden digit	law-select law-invert
+LAW.THM003	Law	203	Two imperfect projections	law-stability law-sparse
+LAW.THM004	Law	227	The extra cost of changing weights inside a selection	law-inside law-nonuniform
+CODE.LEM001	Encoding	7	What one depth or two faces cost	code-depth code-faces
+CODE.PROP001	Encoding	24	The price of a missing label	code-encoder code-carry code-axis
+CODE.THM001	Encoding	40	A simultaneous test for alignment	code-test code-alignment
+CODE.THM002	Encoding	68	Mean and worst prices of a successful motion	code-mean code-worst code-physical
+CODE.EX001	Encoding	106	Six motions suffice and five fail	code-six code-four
+CODE.COR001	Encoding	146	A choice between tile errors and description length	code-bill code-random code-physical scan-code choice-code
+PIVOT.EX001	Pivots	9	How the primes divide the work	pivot-address pivot-joint
+PIVOT.LEM001	Pivots	29	When average mirror loss equals distance from Haar	pivot-range
+PIVOT.THM001	Pivots	50	The exact pivot after cutting a progression	pivot-step pivot-coset pivot-filter
+PIVOT.THM002	Pivots	76	Exactly how much the old residue classes cancel	pivot-arcs pivot-stops
+PIVOT.EX002	Pivots	91	A quotient can put the mirror in the wrong place	pivot-forget pivot-physical
+WIDE.EX001	Wide	15	Three rows that cancel exactly	wide-ticket
+WIDE.LEM001	Wide	37	A common ticket for any list of counts	wide-common
+WIDE.THM001	Wide	82	Sparse counts can include distant outliers	wide-sparse
+WIDE.LEM002	Wide	94	The possible fractions on a fixed list	wide-range
+WIDE.THM002	Wide	126	No choice of weights makes the cost small	wide-any wide-point
+PREC.THM001	Precision	11	Integer multiplicities prevent cancellation	precision
+PREC.COR001	Precision	191	The uniform Legendre law	ftr-bottom precision-fair wide-point
+PREC.EX001	Precision	204	All 1,332 rows at thirty-seven	precision-37
+FACE.THM001	Faces	5	The largest invisible deficit	invisible hidden-energy
+FACE.COR001	Faces	44	The energy of a concealed change	hidden-energy
+FACE.THM002	Faces	56	A test on three measured counts	three-faces pivot-joint
+FACE.THM003	Faces	78	The price of order on eighteen sites	face-weights face-integral face-ordered quiet-void
+PARK.LEM001	Parking	19	The unit mask and its children	fold-vertical scope-lift scope-reflect pivot-depth parking-1
+PARK.THM001	Parking	38	Strict growth of the circular unit-gap support	gap-growth tensor-even parking-2 parking-3
+PARK.THM002	Parking	65	The exact point at which the mask starts accepting composites	decay cumulative-price euclid-list scope-mirrors parking-4
+PARK.THM006	Parking	103	A density law for the successive layers	decay later-layers growing-layers marked-layer parking-5
+PARK.PROP001	Parking	147	Three mirror tests	anti scope-reflect scope-mirrors parking-8 parking-9 parking-10
+PARK.THM007	Parking	162	How close can the boundary return to a divisor intersection?	locking turn-prime-global turn-prime-close scope-shared parking-6 parking-7
+PARK.THM003	Parking	204	What a zero bill means	scope-hamming code-axis parking-11
+PARK.LEM002	Parking	216	Raw changes and net cost	parking-12
+PARK.THM004	Parking	237	A stability bound from singleton tiles	tile-one peano-order scope-cut scope-evacuation parking-13
+PARK.PROP002	Parking	278	From a complete wheel to the physical interval	scope-benchmark scope-thirteen scope-quotient scope-frozen pivot-physical pivot-nominal parking-15
+PARK.THM005	Parking	335	Computing the two zero-cost minima	parking-14
+LAYER.LEM001	Layers	23	Marking one factor by its logarithm	marked-layer
+LAYER.THM001	Layers	46	A single error bound for all the layers	growing-layers
+LAYER.COR001	Layers	130	The precision of a mask at arbitrary depth	prime-fraction cumulative-price ch22-65
+LAYER.THM002	Layers	148	The first correction to a Poisson count	factor-shape factor-surplus
+SIEVE.EX001	Sieve	9	Ten sites and three ways to shift them	linear-ten linear-ten-square linear-ten-roots linear-ten-lock
+SIEVE.LEM001	Sieve	40	A square with a bounded total rounding error	linear-majorant linear-heavy square-terminal
+SIEVE.THM001	Sieve	83	The two sides of the linear sieve near a square	linear-profile
+SIEVE.COR001	Sieve	135	The cost of reaching a square	linear-early linear-gap
+SIEVE.PROP001	Sieve	155	Exchanging a window with a unit vote	linear-window-vote
+SIEVE.LEM002	Sieve	173	The two errors on one small wheel	linear-midpoint linear-strict
+SIEVE.LEM003	Sieve	223	Giving each intersection its own width	linear-widths linear-strict
+SIEVE.THM004	Sieve	273	A positive count beyond the square root	linear-constant linear-strict linear-at-square linear-over-square linear-unit-gap linear-late-single linear-allowance cell-single
+SIEVE.THM002	Sieve	316	Losing almost every site after a prescribed beginning	linear-heavy linear-exceptional linear-void linear-fraction linear-late-single choice-single
+SIEVE.COR002	Sieve	374	A single start, a square start and a quadratic test	legendre landau proth slice-plus slice-minus linear-legendre linear-square linear-proth linear-affine linear-landau linear-poly linear-late-single ch25-87 ch25-108 ch25-109
+SIEVE.THM003	Sieve	393	An unconditional price for the two prime lists	linear-agree linear-near linear-horizon linear-constant linear-unique linear-allowance linear-larger ch25-75
+PLANE.EX001	Stability	22	Which cell shows the loss?	plane-blind plane-line plane-four
+PLANE.THM001	Stability	37	Exact amplification through five axes	plane-blind plane-three plane-four plane-five
+PLANE.COR002	Stability	65	Buying the sixth and seventh answers	plane-six plane-seven
+PLANE.LEM001	Stability	98	Subspace counts and exact inversion	plane-inversion plane-asymptotic
+PLANE.LEM002	Stability	121	Charging a negative answer	plane-negative plane-asymptotic
+PLANE.THM002	Stability	133	The size of the hidden discrepancy	plane-contrast plane-asymptotic
+PLANE.COR001	Stability	197	A quadratic obstruction for cylinder stability	stability plane-power plane-quadratic
+PLANE.THM003	Stability	214	An exact answer for large projective planes	plane-sharp
+SIGN.EX001	Signs	7	Which label exposes the exchange?	sign-five
+SIGN.THM001	Signs	28	The two possible broken endpoints	sign-endpoints sign-label sign-prime sign-origin
+SIGN.THM002	Signs	76	Fluctuation next to a surviving endpoint	sign-divisor sign-limit sign-floor
+SIGN.COR001	Signs	143	A break that even the hidden counts must retain	sign-floor sign-size
+SIGN.THM003	Signs	162	Hiding the last primes suppresses the exchange defect	sign-hidden sign-size
+SIGN.EX002	Signs	172	A hidden choice at seventeen	sign-seventeen
+SIGN.THM005	Signs	197	The share of the exchange visible through any late set of labels	sign-hidden sign-size sign-peak sign-loss sign-many sign-band
+SIGN.THM004	Signs	318	The least leading coefficient on the full Proth shape	whole-proth sign-proth sign-edge
+THIN.EX001	Thinning	7	Four sites at five	thin-four label-five
+THIN.LEM001	Thinning	24	The finite law left by a history	thin-four thin-group thin-exchange label-five
+THIN.THM001	Thinning	61	From two strikes to the law of the whole survivor set	thin-pair thin-variance label-variance
+THIN.COR001	Thinning	91	A test using just the final variance	thin-variance
+THIN.LEM002	Thinning	113	How a short index interval sees the small primes	thin-index
+THIN.LEM003	Thinning	144	Pairs that one prime can remove together	thin-difference
+THIN.THM002	Thinning	154	Independent thinning after an arbitrary prefix	thin-full thin-counts thin-sharp
+THIN.COR002	Thinning	189	Counts after every short history	cullen woodall thin-counts thin-joint thin-cov thin-physical label-poisson
+THIN.THM003	Thinning	218	The exact threshold for exchanging all the labels	thin-exchange thin-sharp thin-physical label-full
+LABEL.EX001	Labels	5	One pair stands out at five	thin-four label-five
+LABEL.LEM001	Labels	25	The signed contribution of a single clock	label-third
+LABEL.LEM002	Labels	43	How often can one name share a strike?	label-degree label-gram
+LABEL.THM001	Labels	89	Predicting an event from its pairs	label-event label-local
+LABEL.COR001	Labels	162	The variance can lose the entire first-order signal	thin-variance label-variance label-absolute label-poisson label-void label-origin
+LABEL.THM002	Labels	187	The cost of every permutation	label-table label-swap
+LABEL.THM003	Labels	229	How many names must move?	thin-sharp label-absolute label-swap label-full label-share label-cycle
+CELL.EX001	Cells	7	Two ways out of the same question	cell-parity
+CELL.LEM001	Cells	23	The interval available to one answer	cell-length cell-micro
+CELL.THM001	Cells	39	A uniform bound after any order of strikes	cell-micro cell-tree cell-swap cell-first
+CELL.COR001	Cells	73	When there is one sieve dimension	cell-root cell-single
+SCAN.EX001	Scans	7	How the third window breaks the exchange	scan-void scan-origin choice-five
+SCAN.LEM001	Scans	28	Which pair laws can continue?	scan-extend scan-eight
+SCAN.PROP001	Scans	40	A possible continuation and the actual next scan	scan-three scan-eight
+SCAN.THM001	Scans	60	A weighted survivor bound from the longest gap	multi-void weight-classes scan-mass scan-mirror scan-classes
+SCAN.COR001	Scans	85	When every class buys its full doubling	scan-mass scan-dyadic
+SCAN.LEM002	Scans	97	How many bits does one prime supply?	scan-conditional choice-price
+SCAN.THM002	Scans	129	The correction for shared prime information	scan-overlap scan-twin choice-prior
+SCAN.PROP002	Scans	158	How close can the event price come?	scan-round scan-integer
+SCAN.THM003	Scans	176	An extra band for two exclusions per prime	twins sophie gap polignac tuples goldbach pair-budget pair-spacing strike-primes strike-gap scan-band scan-spacing scan-twin scan-code cell-first
+SCAN.COR002	Scans	212	Nearby cutoffs, shifted priors and the physical origin	pair-add scan-twin scan-prior scan-origin
+CHOICE.EX001	Choices	5	Two voids on the wheel through seven	choice-five choice-look choice-sharp
+CHOICE.THM001	Choices	23	The exact price on any chosen readings	choice-price choice-order choice-prior choice-project
+CHOICE.PROP001	Choices	50	How many prime answers must change?	choice-edits choice-look
+CHOICE.LEM001	Choices	70	A fixed margin survives a longer prefix	choice-prefix
+CHOICE.THM002	Choices	88	Even after seeing every phase	choice-repair choice-queries
+CHOICE.COR001	Choices	124	The cost on the primes the demon cannot choose	choice-project choice-code choice-root
+CHOICE.COR002	Choices	136	Removing the overlap before adding prices	choice-shared choice-middle
+CHOICE.THM003	Choices	147	A low count forces broken exchanges along the history	choice-mass choice-defect choice-sharp choice-middle
+CHOICE.THM004	Choices	206	A prescribed beginning through six square roots	choice-single choice-single-swap
+CHOICE.COR003	Choices	239	Keep the actual beginning of the Legendre window	choice-actual choice-zero
+PROBE.LEM001	Profiles	9	Which exchanges the observation hides	profile-crossings profile-labels
+PROBE.THM001	Profiles	45	An exchange defect equal to the surviving mass	profile-labels profile-class profile-zero profile-probes
+PROBE.EX001	Profiles	71	Watch the direction of the crossing	profile-example
+PROBE.LEM002	Profiles	87	Recovering a mask from labelled counts	profile-inverse profile-stable
+PROBE.PROP001	Profiles	102	Agreement between two local witnesses	profile-rectangles profile-pair profile-simulation
+PROBE.THM002	Profiles	126	Large count errors at a length fixed in advance	profile-fixed
+PROBE.LEM003	Profiles	170	One placement optimal at all lengths	profile-floor profile-capacity
+PROBE.THM003	Profiles	185	The products at the one-site threshold	profile-product
+TARIFF.LEM001	Tariffs	9	Which wheel does a progression see?	class-price mask-thirty effective-window all-translates cut-pullback primitive-lucas primitive-lehmer free-classes shared-length rate-cost rate-pull weight-ap power-stride
+TARIFF.THM001	Tariffs	33	The two boundary paths	tree effective-window multi-void weighted-void all-translates slice-plus slice-minus cut-support ch13-16 ch14-5
+TARIFF.THM002	Tariffs	77	How many forbidden classes does a void require?	class-price multi-void mask-mersenne mask-fibonacci mask-lucas mask-pell mask-sds mask-eds budget-sparse budget-low moment-one ch25-27
+TARIFF.PROP009	Tariffs	110	The exact minimum when whole clocks may be rejected	all-translates free-classes
+TARIFF.THM003	Tariffs	124	An empty half-period with few taboos relative to its length	tree unsupported half-concentration median-start weight-union weight-ap
+TARIFF.THM004	Tariffs	149	The obstruction persists with one taboo per prime	tree unsupported random-taboo legendre-count budget-square budget-cut cut-parity ch25-28
+TARIFF.PROP001	Tariffs	185	Certify both endpoints before charging the loss	twins sophie gap polignac goldbach ch25-48
+TARIFF.COR001	Tariffs	222	A second bill in actual classes	strike-primes strike-gap
+TARIFF.THM005	Tariffs	234	One hit per site or every occupied residue?	one-axis-cover all-axis-cover foot-sierpinski foot-proth foot-riesel foot-pierpont foot-cullen foot-woodall whole-sierpinski whole-riesel whole-proth pierpont-erase
+TARIFF.PROP002	Tariffs	256	Six arithmetic families	foot-sierpinski foot-proth foot-riesel foot-pierpont foot-cullen foot-woodall slice-plus slice-minus linear-affine
+TARIFF.THM007	Tariffs	282	What changing the exponent adds to a footprint	foot-sierpinski foot-proth foot-riesel foot-pierpont foot-cullen foot-woodall whole-sierpinski whole-riesel whole-proth pierpont-erase sign-proth
+TARIFF.THM009	Tariffs	348	The translated counts of Cullen and Woodall numbers	cullen woodall output-even
+TARIFF.THM006	Tariffs	417	Sparse prime indices give a uniform count	bounded-transform
+TARIFF.PROP003	Tariffs	430	Which transforms qualify?	eds bounded-transform mask-mersenne mask-fibonacci mask-lucas mask-pell mask-sds mask-eds cut-mersenne-period cut-normalise cut-mersenne cut-fibonacci cut-lucas cut-pell cut-elliptic rate-mersenne wit-normal
+TARIFF.COR002	Tariffs	460	The two costs at exponential scale	mask-mersenne mask-fibonacci mask-lucas mask-pell mask-sds mask-eds
+TARIFF.THM010	Tariffs	484	A sharp void bound even with shared factors	class-price bounded-transform cut-growth cut-elliptic shared-length cut-thin-floor cut-proper-growth rate-thin scan-classes
+TARIFF.PROP008	Tariffs	514	Charging an actual Lucas or Pell divisor	lucas pell galois-ratio lucas-primes rate-lucas rate-pell wit-endpoint
+TARIFF.THM008	Tariffs	543	The remaining Lucas indices and the price of their witnesses	lucas-index lucas-dyadic lucas-matching lucas-primes
+TARIFF.PROP004	Tariffs	618	Chains, folds and the lost multiplicity	opposite-ap partial-axis cut-shift cut-global cut-fourier chain-suffix chain-physical
+TARIFF.PROP005	Tariffs	643	Opposite angles and fresh tests	opposite-angle add-axis cut-pair-mean cut-divisor-radius cut-drift-block weight-delete chain-angle
+TARIFF.LEM002	Tariffs	679	Four questions about a circle	circle-one circle-meet circle-all singleton-delete cut-beal-floor cut-depress power-phase power-retune power-abc-cost
+TARIFF.PROP006	Tariffs	701	Beal and ABC as conditional observations	beal abc beal-orbit abc-count abc-aligned cut-beal-floor power-arms
+TARIFF.PROP007	Tariffs	730	A finite discrepancy test and the limits of counting	pnp singleton-delete joint-accept dyadic-fit profile-simulation
+RATE.PROP001	Progressions	15	Which reductions can a single step buy?	rate-cost rate-pull rate-floor noise-delete
+RATE.LEM001	Progressions	29	One prime divisor selected at each prime index	rate-rank rate-mersenne
+RATE.THM001	Progressions	53	A uniform density floor for unrestricted steps	mask-mersenne mask-fibonacci mask-lucas mask-pell rate-floor rate-unit rate-mersenne rate-fibonacci rate-lucas rate-pell rate-thin rate-long noise-density wit-tail
+RATE.LEM002	Progressions	101	The two sides of the error have different scales	rate-tail rate-long rate-linear noise-mersenne
+RATE.THM002	Progressions	117	The sharp number of survivors at linear length	rate-linear rate-gap
+RATE.COR001	Progressions	145	The exact linear price of an empty row	mask-mersenne mask-fibonacci mask-lucas mask-pell rate-gap rate-classes rate-five rate-jump wit-gap
+RATE.EX001	Progressions	159	A jump at two thirds	rate-five rate-four rate-jump
+NOISE.LEM001	Fluctuations	9	The two quadratic readings	noise-count noise-adjacent noise-21
+NOISE.PROP001	Fluctuations	47	A finite cutoff for the square means	noise-cut noise-event
+NOISE.LEM002	Fluctuations	90	No fixed band contains a positive fraction	noise-band noise-tail noise-typical
+NOISE.THM001	Fluctuations	129	The variance seen at almost every length	noise-typical noise-pair noise-mersenne noise-peak wit-squares
+NOISE.COR001	Fluctuations	148	When the coefficient is the original density	noise-density noise-mersenne
+NOISE.THM002	Fluctuations	171	The extreme rates under a log budget	noise-delete noise-min noise-max noise-powers noise-primes wit-step
+WIT.PROP001	Witness	11	Two coprime factors at a doubled prime index	wit-endpoint wit-mersenne wit-normal wit-order
+WIT.THM001	Witness	42	The joint cost of Fibonacci and Lucas witnesses	wit-paired wit-pell
+WIT.PROP002	Witness	74	Four coprime factors from one point	wit-four wit-not-signed
+WIT.THM002	Witness	128	Quadratic denominator growth with a bounded exceptional count	wit-growth wit-period wit-exception wit-average
+WIT.LEM001	Witness	179	A progression and a Gaussian norm	wit-norm
+WIT.LEM002	Witness	214	The cost of the norm restriction	wit-shell wit-tail wit-gap
+WIT.THM003	Witness	262	Pricing three or four actual divisors	eds wit-hits wit-price
+WIT.COR001	Witness	304	From an averaged height to a discrepancy chart	wit-gap wit-average wit-squares wit-peak wit-step
+WEIGHT.LEM001	Weights	9	Balancing two unions of intervals	weight-runs weight-cap
+WEIGHT.THM001	Weights	34	Exact discrepancy at a height and variation budget	weight-cap weight-mass
+WEIGHT.COR001	Weights	57	How much mass can vanish?	weight-gaps weight-dozen
+WEIGHT.THM002	Weights	79	The fewest physical intervals realizing a histogram	weight-lift weight-real weight-overlap weight-union weight-ap
+WEIGHT.PROP001	Weights	100	A literal class price that detects overlap	weight-ap weight-classes weight-nonunit
+WEIGHT.COR002	Weights	128	Weighting an initial low label before a progression	weight-row
+WEIGHT.PROP002	Weights	153	Mean, range and energy of a fresh deletion	weight-delete weight-energy weight-shape
+WEIGHT.THM003	Weights	171	A single exclusion can move a sibling contrast without bound	weight-sibling weight-root
+WEIGHT.LEM002	Weights	192	Random exclusions and the cost of a weighted observation	weight-random weight-cycle
+WEIGHT.THM004	Weights	229	All short windows and all initial ranges of starts	weight-prefix weight-square weight-old
+WEIGHT.COR003	Weights	305	The full-cycle threshold is three	weight-cycle weight-every weight-fresh
+POWER.THM001	Powers	9	The largest invisible gap	power-gap power-fibre power-halves power-stride
+POWER.THM002	Powers	40	A test before the winning exponents are known	power-joint power-arms power-unit
+POWER.COR001	Powers	79	The exact translated price of the two arms	power-double
+POWER.PROP001	Powers	98	The sign on the largest-prime window	power-sign power-valuation power-phase power-retune
+POWER.THM003	Powers	119	An exact discrepancy price for all three terms	power-box
+POWER.COR002	Powers	154	A chart equivalent to ABC	power-radical power-abc power-beal-box
+POWER.THM004	Powers	190	Sharp cost of the repeated prime layers	power-exact power-layers
+POWER.COR003	Powers	219	A radical restriction raises the degree	power-degree power-abc-cost
+MOMENT.LEM001	Moments	29	Count a strike with a positive random multiplicity	moment-one moment-cube moment-five moment-law moment-critical moment-finite
+MOMENT.THM001	Moments	74	An explicit test at every odd degree	moment-one moment-cube moment-law
+MOMENT.THM002	Moments	95	Adjacent integer roots and the limiting degree	mask-mersenne mask-fibonacci mask-lucas mask-pell mask-sds mask-eds budget-low moment-law moment-roots moment-joint
+MOMENT.PROP001	Moments	122	Certifying a boundary by a law supported away from zero	moment-two moment-five moment-roots
+MOMENT.THM003	Moments	158	An extra strike at a root	mask-mersenne mask-fibonacci mask-lucas mask-pell mask-sds mask-eds budget-low moment-edge moment-two moment-critical moment-roots
+MOMENT.THM004	Moments	185	The shortest law uniform on every clock	mask-mersenne moment-short moment-long
+MOMENT.COR002	Moments	204	Removing the rounding error in several moments	moment-joint
+MOMENT.COR001	Moments	214	Three exponential windows that cannot be emptied	mask-fibonacci mask-lucas mask-pell moment-long
+BUDGET.LEM001	Budget	34	Adding local readings on the circle	budget-sum budget-gap
+BUDGET.THM001	Budget	48	The largest gap for specified local counts	budget-gap budget-sparse budget-dense power-gap
+BUDGET.THM002	Budget	75	The sharp leading constant and the first change of exponent	budget-one budget-sparse budget-edge budget-shape budget-low
+BUDGET.COR001	Budget	113	The shape of a nearly cheapest menu	budget-shape
+BUDGET.THM004	Budget	127	A one-variable formula for the dense regime	budget-dense budget-rational budget-golden
+BUDGET.COR003	Budget	169	A rational floor and a quadratic floor	budget-rational budget-golden budget-oscillate
+BUDGET.PROP002	Budget	189	Oscillation of the quadratic price	budget-oscillate
+BUDGET.LEM002	Budget	221	Covering a finite set with slowly separating angles	budget-cover budget-linear budget-share
+BUDGET.THM003	Budget	241	The fraction of sites that must be paid for individually	budget-linear budget-critical budget-absolute budget-relative budget-correction budget-near budget-span
+BUDGET.LEM003	Budget	279	The last turn spends positions near the first site	budget-correction budget-first budget-ends
+BUDGET.COR002	Budget	306	A lower bound at equality and cheaper gaps below it	budget-critical budget-low budget-absolute budget-correction
+BUDGET.THM005	Budget	348	Smoothing a complete void at the threshold	budget-critical budget-smooth moment-edge
+BUDGET.LEM005	Budget	375	A primorial alignment of prime clocks	budget-align budget-separate budget-centered
+BUDGET.THM008	Budget	399	Separating the arcs before buying the remaining sites	budget-linear budget-critical budget-low budget-separate budget-centered budget-3072 budget-return-drift
+BUDGET.THM009	Budget	479	Charging both ends of a partial turn	budget-correction budget-ends
+BUDGET.PROP003	Budget	562	The cost of reaching a second interval	budget-near budget-near-exact budget-repeat budget-return-cost budget-prime-cost budget-return-drift
+BUDGET.THM006	Budget	586	The same leading price at all distant returns	budget-repeat budget-return-cost budget-prime-repeat budget-prime-cost budget-span
+BUDGET.LEM004	Budget	637	Finding a large prime divisor near the spacing	budget-divisor budget-prime-repeat
+BUDGET.COR004	Budget	659	Distant returns using only odd primes	budget-prime-repeat budget-prime-cost
+BUDGET.COR005	Budget	683	Longer range of the spacing correction	budget-return-cost budget-prime-cost budget-return-drift
+BUDGET.THM007	Budget	706	A strict saving at every fixed spacing ratio	budget-near-exact budget-share
+BUDGET.PROP001	Budget	765	Which square windows have a sharp logarithmic bound?	budget-square budget-cut weight-square
+PRICE.EX001	Prices	9	Sixty-five starts on the twin wheel	price-wheel price-lifts
+PRICE.LEM001	Prices	38	A single late class and a whole band	price-class price-band choice-prefix
+PRICE.THM001	Prices	64	Concentration after any early prescription	price-change
+PRICE.THM002	Prices	111	The extreme counts at a prescribed information budget	price-lo price-hi price-entropy price-inverse
+PAIR.THM001	Prices	148	What must the early columns leave?	pair-two pair-three pair-four pair-five pair-six strike-primes rotor-entry rotor-fixed
+PAIR.LEM001	Prices	175	A square priced by a sum of independent divisors	pair-square
+PAIR.LEM002	Prices	190	Exchanging the upper and lower errors	pair-iterate
+PAIR.PROP001	Prices	214	A rational certificate for the table	pair-two pair-three pair-four pair-five pair-six pair-numerical scan-code cell-micro
+PAIR.COR001	Prices	277	The two costs of losing the early count	pair-budget pair-spacing pair-quarter pair-half pair-tenth pair-excess strike-primes strike-gap strike-fraction
+PAIR.COR002	Prices	295	Prime pairs, consecutive gaps and tuples	twins sophie gap polignac tuples goldbach pair-gap-loss pair-add pair-general
+EXCH.THM001	Exchange	19	Two-site probabilities recover the entire group	wheel-group
+EXCH.PROP001	Exchange	60	What the physical marks leave fixed	wheel-root
+EXCH.LEM001	Exchange	82	Read the loss on a single prime cycle	edge-recovery
+EXCH.EX001	Exchange	112	A certificate in the window at seventeen	wheel-seventeen wheel-ratio
+EXCH.THM002	Exchange	140	One population on which every remaining test is biased	wheel-common wheel-moments wheel-ratio
+EXCH.COR001	Exchange	216	A necessary pattern on the actual Legendre window	wheel-sparse wheel-alignment
+EXCH.COR002	Exchange	262	How exceptional the physical midpoints must be	wheel-rare wheel-alignment
+STOP.LEM001	Static	43	Control of the initial segment	stop-early stop-cross stop-late
+STOP.THM001	Static	68	The signed cost up to the crossing	stop-cross stop-finish stop-quarter stop-half
+STOP.THM002	Static	100	Two counts per part	stop-population stop-product stop-scalar stop-quarter-product
+STOP.EX001	Static	147	How much the second count saves	stop-grid-1000 stop-grid-10000 stop-grid-30000 stop-grid-131040
+STOP.THM003	Static	175	An equivalent product test	stop-parts stop-late stop-quarter-product
+STOP.LEM002	Static	223	Counting possible last exits	stop-area stop-area-strong stop-prefix-loss
+STOP.LEM003	Static	264	The last charge at a site	stop-tail
+STOP.THM004	Static	280	A test before the last prime	stop-prefix stop-prefix-loss
+STOP.COR001	Static	315	A sufficient population for the strict quarter	stop-energy stop-terminal stop-reserve
+STOP.THM005	Static	355	Two calibrated sums on one history	stop-kernel stop-partner stop-common stop-kernel-quarter
+STOP.PROP001	Static	397	A least feasible sequence for both references	stop-joint
+STOP.THM006	Static	438	The physical half-exponent bound	stop-anchor stop-half choice-actual
+TERM.LEM001	Terminal	13	Departures and extra demand	term-base
+TERM.THM001	Terminal	36	Exact capacity and the price of waiting	term-capacity term-weight
+TERM.THM002	Terminal	54	One cut and one assignment for every restriction	term-cut term-least
+TERM.PROP001	Terminal	70	A simultaneous worst choice with unequal prices	term-worst term-best
+TERM.EX001	Terminal	100	Finite shortages on the original history	term-grid-43 term-grid-250 term-grid-1000 term-grid-5000 term-grid-8192 term-grid-100000 term-grid-131040
+TERM.THM003	Terminal	130	An exact threshold with sublogarithmic capacity	term-paid term-quarter term-credit
+TERM.EX002	Terminal	152	Three levels of information on the same seven grids	term-price-43 term-price-250 term-price-1000 term-price-5000 term-price-8192 term-price-100000 term-price-131040
+TERM.PROP002	Terminal	180	Separating local loss from reuse	term-reuse
+TERM.THM004	Terminal	202	Height in the primorial matrix	term-polynomial term-lift
+TERM.LEM002	Terminal	232	Simultaneous limits on reuse and concentration	term-rank term-integer
+TERM.COR001	Terminal	262	A trade between population and arithmetic height	term-trade term-small
+TERM.COR002	Terminal	275	A stronger obstruction for one fixed origin	term-half
+SHIFT.LEM001	Shifts	5	Three prices and one address	shift-zero shift-height shift-free
+SHIFT.THM001	Shifts	53	The strongest price from consecutive blocks	shift-dual shift-cells shift-round
+SHIFT.PROP001	Shifts	85	A second direction must miss some unique peaks	shift-gap
+SHIFT.THM002	Shifts	101	Reading the physical price to vanishing additive error	shift-physical shift-cross shift-finish
+SHIFT.COR001	Shifts	137	The penalty for incompatible directions adds to the bill	shift-round shift-last shift-quarter shift-asymptotic
+SHIFT.THM003	Shifts	154	An absolute error even after stopping	shift-complete shift-asymptotic
+SHIFT.EX001	Shifts	223	How much the range costs in five windows	shift-cells shift-grid
+READ.LEM001	Readings	7	What one exchange measures	read-event
+READ.LEM002	Readings	37	A variance bound for moving lists	read-variance
+READ.THM001	Readings	64	A loss that hardly changes Haar	read-tail read-weight read-zero
+READ.COR001	Readings	90	The cost along any order of disclosure	read-order
+PART.EX001	Partners	9	Two equally good choices at thirteen	part-tie
+PART.LEM001	Partners	34	The price and the law of repeated names	part-law
+PART.PROP001	Partners	70	A reflection invisible to the degree count	part-reflect
+PART.LEM002	Partners	80	Keeping both prime weights	part-pair part-affinity
+PART.THM001	Partners	118	When a large price prescribes the distribution of names	part-rigid
+PART.COR001	Partners	163	How many prime exchanges must break?	part-size part-haar part-path
+PART.THM002	Partners	187	Switching partners almost completely changes the law	part-swap part-info
+PART.COR002	Partners	233	The group of the observed pairs	part-group part-cycles
+HEIGHT.LEM001	Heights	11	Two restrictions on the same list of degrees	height-budget
+HEIGHT.THM001	Heights	56	An exceptional set of prime tests	height-full height-inverse
+HEIGHT.EX001	Heights	98	Below a quarter even with exceptions	height-quarter
+HEIGHT.COR001	Heights	112	Directions that change at every prime	height-select height-blocks
+HEIGHT.EX002	Heights	122	A mirror of 3,072 choices	height-mirror
+ROTATE.LEM001	Orders	18	Entry counts and the signed reading	rotor-entry rotor-intersection rotor-clipping rotor-stop
+ROTATE.PROP001	Orders	42	A loss charged exactly once	rotor-integral rotor-clipping rotor-endpoint rotor-quarter
+ROTATE.LEM002	Orders	64	A progression estimate for the factored arm	rotor-rectangle rotor-switch
+ROTATE.THM001	Orders	95	A supply of sites with only one possible late prime	rotor-switch rotor-forced
+ROTATE.THM002	Orders	159	Most orders and the endpoint floor	rotor-fixed rotor-permute rotor-endpoint rotor-average
+ROTATE.THM003	Orders	232	An integer cut without a denominator floor	rotor-fixed rotor-cut rotor-stop rotor-transfer
+ROTATE.COR001	Orders	281	The cost left in increasing order	rotor-transfer rotor-average rotor-quarter
+ROTATE.EX001	Orders	305	Separate maxima need incompatible departures	rotor-conflict rotor-jump
+ALIGN.LEM001	Alignment	41	How many centres can carry the alignment?	align-size align-mass
+ALIGN.PROP001	Alignment	73	What one loss can pay for	align-law align-capacity align-triples align-flux
+ALIGN.THM001	Alignment	99	How many common addresses can remain?	align-shifts align-total align-open
+ALIGN.THM002	Alignment	135	The void must recruit other primes on both sides	align-bad align-replace align-open
+ALIGN.THM003	Alignment	224	A second family with only three possible displacements	align-private align-roots align-open
+ALIGN.COR001	Alignment	258	The sites themselves must spread out	align-differences
+ALIGN.COR002	Alignment	274	A code that executes and a clock that recurs	align-words align-execution align-acv
+ALIGN.COR003	Alignment	291	What the two cutoffs force together	align-groups align-transfer
+ALIGN.EX001	Alignment	311	Three centres and two ways to lose them	align-three
+REUSE.LEM001	Reuse	38	How far must the demon look for a new prime?	reuse-inner reuse-stages
+REUSE.LEM002	Reuse	67	Transporting the first two moments to the physical interval	reuse-transport
+REUSE.THM001	Reuse	120	The first physical divisor on intermediate scales	reuse-first reuse-named
+REUSE.THM002	Reuse	159	The exact fraction that can recycle	reuse-fraction reuse-life
+REUSE.COR001	Reuse	203	How much reuse can be avoided?	reuse-avoid reuse-alternatives
+REUSE.THM003	Reuse	236	An exact order of cost for a limit on reuse	reuse-first-cap reuse-long-cap reuse-pairs
+REUSE.THM004	Reuse	293	The same primes on consecutive scales	reuse-run reuse-selection
+REUSE.THM005	Reuse	331	The remaining test at physical zero	reuse-degrees reuse-corrected reuse-atom reuse-zero
+REUSE.EX001	Reuse	378	A triple paid once	reuse-23
+REUSE.PROP001	Reuse	384	What the code remembers	reuse-code reuse-acv
+ZERO.THM001	Zero	21	One conserved sum for the entire tree	zero-sum zero-open profile-zero label-origin choice-zero
+ZERO.THM002	Zero	41	Two rounds suffice even before filtering	zero-depth zero-depth-one
+ZERO.EX001	Zero	82	One step across a physical boundary	zero-boundary
+ZERO.THM003	Zero	90	Two complementary histories at the cube root	zero-split zero-mesh zero-open
+ZERO.PROP001	Zero	126	What pairs can reconstruct	zero-residues zero-lift
+ZERO.LEM001	Zero	141	How much mass can one factor carry?	zero-mass zero-size
+ZERO.THM004	Zero	158	The information the demon must keep	zero-information
+ZERO.COR001	Zero	187	Where exchangeability breaks	zero-extension
+ZERO.PROP002	Zero	201	An exact parity test on long progressions	zero-parity zero-code zero-open
+ZERO.COR002	Zero	237	A fixed shell survives a long sequence of replacements	zero-shell
+ZERO.LEM002	Zero	257	Certifying both endpoints by repeated squaring	zero-order
+ZERO.THM005	Zero	274	Sixteen witnesses cover the range	zero-chain zero-open finoga-origin
+FACT.EX001	Factors	13	Five centres on the physical line	fact-five
+FACT.LEM001	Factors	32	Counting compatible triples of positions	fact-lists
+FACT.THM001	Factors	46	The distance to a longer exchangeable law	fact-tv
+FACT.PROP001	Factors	67	A pair can reveal the obstruction	fact-pairs
+FACT.LEM002	Factors	96	The correction when three does not divide the length	fact-round
+FACT.THM002	Factors	125	The exact signed price for every length	fact-signed
+FACT.THM003	Factors	184	An exchange experiment that recovers the variance	fact-variance
+FACT.COR001	Factors	211	Very little information suffices to keep the marks	fact-marks
+FACT.PROP002	Factors	234	Erasing a mark can save negative mass	fact-erase
+FACT.EX002	Factors	262	An invisible row changes the answer	fact-boundary
+INDEX.EX001	Indices	5	Four decisions at zero	index-rows
+INDEX.LEM001	Indices	22	Exchange one digit after asking for a matching	index-digit index-group
+INDEX.PROP001	Indices	45	A shared request and a repeated payment	index-double
+INDEX.EX002	Indices	57	Two ways of seeing 173	index-173
+MATCH.LEM001	Matching	7	Count each observed outcome once	match-record
+MATCH.LEM002	Matching	34	The two costs on a simple graph	match-polynomial
+MATCH.EX001	Matching	57	Three rows and a choice of orientation	match-triangle
+MATCH.LEM003	Matching	65	Uniform estimates on the four arithmetic lists	match-weight
+MATCH.LEM004	Matching	103	The local cost of a cycle	match-local
+MATCH.LEM005	Matching	139	A relative estimate when success is rare	match-avoid
+MATCH.THM001	Matching	164	The corrected price for all four lists	match-price
+MATCH.COR001	Matching	195	When does the last bit suffice?	match-bit
+ORIENT.LEM001	Orientations	7	A Poisson law from a generating function	orient-smooth
+ORIENT.LEM002	Orientations	26	How many independent reversals?	orient-reverse
+ORIENT.THM001	Orientations	60	The law of all assignments on a successful address	orient-all orient-bits
+ORIENT.THM002	Orientations	99	Unique assignments and the mean multiplicity	orient-unique orient-mean
+ORIENT.LEM003	Orientations	121	Which primes cannot be replaced?	orient-essential
+ORIENT.THM003	Orientations	131	The sum of the fresh exchange defects	orient-fresh orient-release
+ORIENT.COR001	Orientations	158	The set can be unique while its assignment is not	orient-set orient-owners
+COMPAT.LEM001	Compatibility	7	How much can the distant multipliers cost?	compat-count compat-tail
+COMPAT.COR001	Compatibility	51	A finite truncation even for a very rare event	compat-truncate compat-observe
+COMPAT.THM001	Compatibility	76	Why compatible requests cost less	compat-equal compat-cycles
+COMPAT.COR002	Compatibility	119	A fixed pair of multipliers	compat-extreme compat-open
+MF.THM001	Forest	30	The first index and every return	host-return forest-36
+MF.PROP001	Forest	66	Infinitely many children at every vertex	forest-37
+MF.LEM001	Forest	87	Splitting an index and measuring its cost	forest-1
+MF.PROP002	Forest	111	The valuation budget and the parity of the exponents	host-parity host-forty-five host-prefix-size forest-38
+MF.THM002	Forest	134	How much of one residue class is compulsory?	forest-2
+MF.LEM002	Forest	163	The exact law of a receiver column	host-column host-forty-five host-valuation-count host-prime-weight forest-39
+MF.THM003	Forest	191	An internal discrepancy blowout at fixed multiplicity	host-valuation-count host-prime-weight host-common-column forest-3 forest-4
+MF.EX002	Forest	288	A family that makes the valuation bound sharp	forest-9
+MF.OBS002	Forest	334	The endpoint for totals alone	forest-10
+MF.THM005	Forest	340	Retaining just the shape of the rows	forest-11
+MF.THM006	Forest	378	The unit left after cancellation	forest-12
+MF.EX004	Forest	451	Both tests on one tuple	forest-51 forest-52
+MF.LEM009	Forest	491	The sharp loss for nested reports	forest-53
+MF.PROP006	Forest	532	The factor three on arithmetic columns	forest-54
+MF.THM020	Forest	544	Asking again without the prime names	forest-55
+MF.LEM003	Forest	578	The two local contributions	host-exception-detector host-identity-three host-common-column forest-13
+MF.EX003	Forest	632	Unbounded loss on just two primes	forest-14
+MF.THM007	Forest	661	Saving one divisor factor	host-common-column forest-15
+MF.THM008	Forest	734	Sharpness without the exceptional prime	forest-16
+MF.COR003	Forest	782	A range with no divisor loss	forest-17
+MF.OBS003	Forest	795	The additive question on solutions	forest-18
+MF.LEM004	Forest	817	Allocation by order and by weight	host-exception-detector host-exception-weight host-return-flow forest-19
+MF.LEM005	Forest	848	A bound on simultaneous deep payments	host-exception-weight host-dependent-bases host-return-flow forest-20
+MF.THM009	Forest	872	A repeated length with exceptional donors	host-return-flow forest-21
+MF.THM010	Forest	1017	A necessary inequality for the actual orders	forest-22
+MF.COR004	Forest	1066	Comparable lengths with similar divisor counts	forest-23
+MF.COR005	Forest	1110	A larger range for the mean exponent	host-terminal-horizon forest-24
+MF.THM011	Forest	1136	A necessary condition without a length cutoff	forest-25
+MF.LEM007	Forest	1175	How fast can a new factor enter?	host-prefix-size host-exception-detector forest-41
+MF.THM017	Forest	1205	A repeated length without a size restriction	host-exception-detector host-exception-weight host-relative-length forest-42 forest-43
+MF.COR007	Forest	1350	A relative bound allows more exceptions	host-relative-length forest-44
+MF.THM004	Forest	1400	The discrepancy of a single witness	host-stop host-independent-divisor host-branch-cost forest-5
+MF.COR001	Forest	1441	How branching amplifies the discrepancy	host-stop host-physical-tail forest-6 forest-68
+MF.COR002	Forest	1492	Extra digits and the joint volume	forest-7
+MF.EX001	Forest	1514	Three filters one can count by hand	forest-40
+MF.PROP003	Forest	1540	Three bins and the joint spectrum	forest-26
+MF.THM012	Forest	1581	Three nested divisor sets along a branch	host-independent-divisor forest-27
+MF.LEM006	Forest	1640	An exchangeable disclosure of actual donor multiplicities	forest-28
+MF.THM013	Forest	1659	Exchangeable choices and visible colours	host-finite-colour forest-29
+MF.PROP004	Forest	1700	The residue walk and the spectrum it preserves	host-orbit-state forest-30
+MF.THM014	Forest	1715	Every fixed CRT reading can freeze while discrepancy grows	host-branch-cost forest-31
+MF.THM021	Forest	1763	What one residue of a divisor reveals	forest-56 forest-57
+MF.COR009	Forest	1799	Which prime labels come back in the limit	forest-58 forest-59
+MF.PROP005	Forest	1821	When the raw trajectory cannot be exchangeable	host-physical-tail forest-32
+MF.THM015	Forest	1842	Repeated anonymous questions about one CRT assignment	host-recovery host-terminal-horizon host-always-yes forest-33
+MF.COR006	Forest	1876	A finite exchangeable form of the additive question	host-terminal-horizon forest-34
+MF.THM016	Forest	1905	Infinite anonymous readings of the growing forest	host-always-yes forest-35
+MF.THM018	Forest	1949	The exact optimum on the hidden board	forest-45
+MF.LEM008	Forest	1978	A capacity bound across different lengths	forest-46
+MF.THM019	Forest	2023	Several donor lengths without a dominant one	forest-47
+MF.COR008	Forest	2139	A shorter horizon for the optimized moment	forest-48 forest-49 forest-50
+MF.LEM010	Forest	2224	Counting relevant divisors by their receivers	forest-60
+MF.THM022	Forest	2245	An explicit allowance for unrestricted lengths	forest-61 forest-62
+MF.LEM011	Forest	2322	Two ways of counting a receiving prime	forest-63
+MF.THM023	Forest	2376	Half the logarithm of the number of lengths	forest-64
+MF.THM024	Forest	2389	A bound from the diversity of the lengths	forest-65 forest-66
+MF.COR010	Forest	2437	From an allocation to an anonymous transcript	forest-67
+MF.OBS001	Forest	2522	Where the obstruction would have to enter	forest-8
+ROB.LEM001	Robin	30	The first failure would be a record	record-entrance record-prefix block-sign ch26-4
+ROB.LEM002	Robin	46	The price of a digit	ch26-8
+ROB.LEM003	Robin	79	Two exchanges that bound every column	ch26-39
+ROB.THM001	Robin	103	Each fixed layer has a cutoff	ch26-97 robin-9
+ROB.THM002	Robin	124	Two equal costs on every record	record-tail-sign record-lost-cost exchg-costs ch26-98 robin-1
+ROB.THM003	Robin	176	Infinitely many rises and falls	record-sharp record-step record-slopes exchg-pair ch26-99 ch26-100 robin-10
+ROB.PROP001	Robin	205	A finite recursion over primorial blocks	record-prefix ch26-12 ch26-13 robin-11
+ROB.PROP004	Robin	235	The arithmetic volume of a digit	ch26-25 robin-6
+ROB.COR001	Robin	253	Which sequences reach the upper limit?	ch26-31 robin-7
+ROB.PROP002	Robin	273	A fixed harmonic window	first-omission harm-ten ch26-42 robin-3
+ROB.COR002	Robin	297	The first missing label on a record	first-omission harm-square ch26-44 ch26-45 robin-12 robin-13
+ROB.PROP003	Robin	348	The least cost on one prime support	ch26-73 robin-2
+ROB.PROP005	Robin	386	Which optional digits belong to an optimum?	ch26-70 robin-8
+ROB.THM004	Robin	414	The scaled margin on records and optimal profiles	record-tail-sign band-sparse ch26-130 robin-4
+ROB.COR003	Robin	449	The entire scaled margin passes to the records	record-limit band-record ch26-110 robin-14
+ROB.THM005	Robin	463	A test using prime counts alone	record-tail-sign band-fourth ch26-135 robin-5
+EXCHG.LEM001	Exponents	27	An exchange with growing order	exchg-difference
+EXCHG.THM001	Exponents	57	An exponential bound in the square root of the log scale	exchg-rounding exchg-spacing
+EXCHG.COR001	Exponents	99	How close the next record must be	exchg-spacing exchg-count exchg-pair exchg-prices block-many
+EXCHG.THM002	Exponents	122	One floor per selected column on almost every support	exchg-floors exchg-band exchg-endpoints
+EXCHG.LEM002	Exponents	183	Uniform radii and separation	exchg-radii exchg-first
+EXCHG.LEM003	Exponents	224	One layer of an inverse power sum	exchg-layer exchg-single exchg-squares
+EXCHG.THM003	Exponents	246	A geometric distribution across heights	exchg-single exchg-moments exchg-squares exchg-transition exchg-many exchg-witness exchg-tail
+EXCHG.COR002	Exponents	300	The two costs separate above the second layer	exchg-logs exchg-costs
+EXCHG.COR003	Exponents	331	A repeated divisibility experiment	exchg-mark exchg-witness exchg-tail
+EXCHG.THM004	Exponents	361	Hearing the changed columns	exchg-hidden exchg-new opt-unlimited
+EXCHG.PROP001	Exponents	375	One interval detects the inversion	exchg-sort
+BLOCK.LEM001	Recursion	16	Every slab is a record	block-slab block-recur
+BLOCK.THM001	Recursion	33	An interval of winning supports	block-life opt-open block-endpoints
+BLOCK.COR001	Recursion	43	A short lifetime on the prime scale	block-many
+BLOCK.PROP001	Recursion	60	A finite ceiling for each row	block-caps
+BLOCK.THM002	Recursion	74	Two binary searches per residual	block-search
+BLOCK.EX001	Recursion	92	Holes in the other direction	block-hole block-endpoints
+BLOCK.PROP002	Recursion	106	Two finite censuses	block-plot block-sign block-jump
+OPT.LEM001	Optima	12	Removing the support condition	opt-free
+OPT.THM001	Optima	31	A single interval for each optimum	opt-return opt-value
+OPT.PROP001	Optima	47	A common finite list	opt-search
+OPT.EX001	Optima	59	Which optima set ordinary records?	opt-finite opt-price
+OPT.THM002	Optima	70	Two adjacent comparisons suffice for fractional tails	opt-adjacent opt-million
+OPT.EX002	Optima	91	A finite certificate through ten million	opt-open opt-million
+OPT.THM003	Optima	115	The sum of changes on the old primes	opt-inherited opt-unlimited
+HARM.PROP001	Harmonics	15	Conditioning the same geometric digits	harm-shared harm-caps harm-ten
+HARM.THM007	Harmonics	51	Which prime reveals the exchange?	harm-swap harm-flag
+HARM.COR002	Harmonics	85	A visible defect at a vanishing margin	harm-flag
+HARM.LEM002	Harmonics	95	The exact signed cost when two no answers are excluded	harm-shuffle
+HARM.THM008	Harmonics	113	Robin's sign after a fair shuffle	harm-precision
+HARM.THM009	Harmonics	137	Four positions recover the sign at every integer	harm-four harm-three
+HARM.EX001	Harmonics	165	A tie broken by one bit at 10080	harm-tie
+HARM.THM001	Harmonics	188	The law of a lost label	harm-loss harm-interval
+HARM.LEM001	Harmonics	223	Resolving the first missing multiples	harm-cofactor
+HARM.THM002	Harmonics	267	The optimal interval grows past the first missing power	harm-peak harm-square harm-height
+HARM.THM003	Harmonics	377	An additive price for prescribed omissions	harm-prescribed harm-one harm-budget
+HARM.THM004	Harmonics	421	The cheapest way to open the initial interval	harm-first harm-scale
+HARM.COR001	Harmonics	450	The guaranteed length for a near-record	harm-first
+HARM.THM005	Harmonics	468	When does a fixed cut first lose mass?	harm-fixed harm-unit harm-border harm-spacing harm-exact harm-boundary
+HARM.THM006	Harmonics	521	The transition governed by gaps between prime powers	harm-transition harm-second harm-universal harm-boundary
+BAND.LEM001	Bands	16	Interpolating across a gap in the readings	band-chord band-huxley
+BAND.THM001	Bands	47	Fourth powers retain both edges	band-moving band-fourth band-sparse band-exceptions
+BAND.THM004	Bands	90	An uncertain starting point	band-average
+BAND.EX001	Bands	130	One exchange reverses the reading	band-shuffle
+BAND.PROP001	Bands	140	Exact positive subdivision	band-nodes band-amplification
+BAND.LEM002	Bands	172	The cost of a miscount	band-single band-coherent band-large-error
+BAND.THM002	Bands	190	A strict test with errors on every square interval	band-thin band-unit band-critical
+BAND.COR001	Bands	236	A distinction at the critical leading constant	band-border
+BAND.THM003	Bands	276	Sharp recovery with noisy or missing readings	band-noise band-unequal band-missing band-sharp
+BAND.COR002	Bands	315	From fourth powers back to the records	band-record band-spectrum
+BAND.PROP002	Bands	343	When the two boundary phases are linked	band-linked band-sharp
+ADDR.LEM001	Inserts/CH01.LEM002	1	What one digit can predict at the wrap	digit-wrap digit-wrap-decision
+ADDR.PROP002	Inserts/CH01.LEM004	1	The two boundary prices of a forbidden digit pattern	digit-form-gap digit-run-boundary digit-run-square
+CUT.THM001	Inserts/CH01.PROP001	1	Shared factors on a progression	all-translates bounded-transform cut-shared cut-density cut-fail cut-compatible cut-variation cut-support weight-classes
+CUT.THM002	Inserts/CH01.PROP001	51	When two opposite progressions agree at every start	cut-shift cut-fold-all cut-mixed-fold
+ADDR.THM001	Inserts/CH02.LEM003	1	The exact information price of a broken partial mirror	digit-mirror-info digit-mirror-minimum digit-mirror-distinct digit-mirror-return
+ADDR.PROP001	Inserts/CH02.PROP001	1	Independent sides and cancellation of mirror losses	digit-side-loss digit-side-cancel
+ADDR.THM002	Inserts/CH03.THM004	1	The optimal cost with one new trit per move	address-optimal address-inversion address-ratio
+ROT.THM001	Inserts/CH04.THM008	1	How the cost grows as a gap narrows	turn-c-gaps turn-c-mean ch04-21 ch04-22
+TURN.THM001	Inserts/CH04.THM008	56	A short gap on most midpoint runs	turn-a-lifts turn-a-gaps turn-a-mean
+SCOPE.THM001	Inserts/CH05.PROP003	1	When the same prime row nearly divides both boundaries	scope-linear scope-joint scope-product scope-shared
+SHORT.THM001	Inserts/CH05.THM002	1	Why the last primes can crowd one arc	angular square-terminal turn-prime-scale
+SHORT.THM002	Inserts/CH05.THM002	41	Angular cancellation within the span of a band	angular short-span short-uniform budget-prime-cost band-huxley
+SHORT.THM003	Inserts/CH05.THM002	111	Shorter bands by polynomial approximation	angular short-polynomial
+TURN.THM004	Inserts/CH05.THM002	136	The transition from one prescribed tick to a moving interval	angle-tick-weight angle-tick-number angle-moving angle-transition angle-profile angle-shrink-number angle-shrink-weight
+TURN.THM006	Inserts/CH05.THM002	218	The old prime axes nearest a new prime square	turn-prime-global turn-prime-close turn-prime-scale
+CUT.THM004	Inserts/CH05.THM002	265	The best radius in a one-sided centrality bound	cut-divisor-radius cut-unique-radius cut-unsigned
+TIMING.THM001	Inserts/CH06.THM004	1	One ternary timing for a strict colour cap	ch06-13
+TIMING.THM002	Inserts/CH06.THM007	1	Which cells carry the positive discrepancy?	ch06-18
+CLOCK.THM001	Inserts/CH07.PROP003	1	Every start at the transition	carrier-allstarts ch07-21
+CLOCK.THM002	Inserts/CH07.PROP003	36	Exact chance of missing one grouped cell	carrier-labels carrier-gaussian ch07-17 ch07-18 ch07-19 ch07-20
+BIRTH.THM001	Inserts/CH07.THM006	1	The first correction at the carrier threshold	carrier-correction carrier-grouped carrier-deficiency
+REACH.THM001	Inserts/CH08.THM010	1	Discrepancy forced by a persistent omission	reach twocolour ch08-29 ch08-30
+LAUNCH.THM001	Inserts/CH08.THM011	1	An exchange invisible until we keep the height	launch-height launch-limit
+REACH.THM002	Inserts/CH08.THM012	1	How long can exact equality last?	ch08-34
+BIRTH.THM004	Inserts/CH09.COR004	1	Exponential multiplicity on the diagonal	birth-diagonal
+BIRTH.THM003	Inserts/CH09.PROP006	1	Exponentially many missing lattice points	birth-holes
+BIRTH.THM002	Inserts/CH09.THM010	1	A rate above 2.914 with twenty positions	birth-twenty birth-optimum birth-level27
+BIRTH.PROP001	Inserts/CH09.THM016	1	The cost distribution for adjacent launches	birth-fold-law birth-fold-quantile
+SEAT.THM001	Inserts/CH09.THM020	1	More trits at one exact expenditure	seat-phases seat-cancellation seat-distance seat-example seat-fixed seat-inverse seat-precision
+SEAT.COR001	Inserts/CH09.THM020	116	The precision below a prescribed reserve	seat-precision
+FLIGHT.COR001	Inserts/CH09.THM024	1	A larger uniform range for the phase precision	seat-inverse seat-precision ch09-23
+GAIN.THM001	Inserts/CH10.THM002	1	What one broken exchange costs in entropy	gain-exchange gain-series
+LAP.COR001	Inserts/CH10.THM010	1	A finite waiting budget for the signed lap	lap-triple ch10-32 ch10-33 ch10-34
+LAP.PROP001	Inserts/CH10.THM010	119	A finite interval for the first successful TV test	lap-triple lap-range ch10-35
+MASS.THM001	Inserts/CH11.COR003	1	Separation visible at finite trit depth	ch11-22 ch11-23
+MASS.THM002	Inserts/CH11.COR005	1	Certified totals and colour discrepancies for the first three orders	ch11-38
+MASS.THM006	Inserts/CH11.COR006	1	The fourteenth and fifteenth V rows	ch11-67 ch11-68
+MASS.EX001	Inserts/CH11.COR006	16	A switch between two consecutive activity bounds	ch11-44
+MASS.THM003	Inserts/CH11.COR007	1	Two measurable differences between parents and endpoints	flux-horizontal flux-price ch11-47 ch11-48
+MASS.THM007	Inserts/CH11.COR007	22	The most informative cut between parents and endpoints	flux-decision flux-price flux-vertical-word
+MASS.COR001	Inserts/CH11.COR007	58	Following an address back to its root	flux-ancestor flux-vertical-word flux-exchange
+MASS.PROP001	Inserts/CH11.COR007	75	Which ancestor can tell two identically distributed bits apart?	flux-exchange flux-two
+MASS.THM004	Inserts/CH11.COR008	1	Prescribing a suffix and a binary residue	ch11-53 ch11-54
+MASS.THM005	Inserts/CH11.THM010	1	A finite trit obstruction to slower growth	ch11-63 ch11-64 ch11-65 ch11-66
+VOTE.PROP001	Inserts/CH12.PROP008	1	Which permutations can the two rays hide?	vote-ray vote-primes
+SELECT.THM001	Inserts/CH12.THM005	1	How much may a selector learn about the input?	ch12-49 ch12-50 ch12-51
+DEFECT.THM002	Inserts/CH13.COR001	1	The exact adjacent contrast for one exclusion per prime	random-taboo add-axis noise-adjacent ch13-10 ch13-11 ch13-12 ch13-13 ch13-14 ch13-15
+DEFECT.COR001	Inserts/CH13.COR005	1	The largest energy gain when the selected share varies	ch13-36
+DEFECT.THM003	Inserts/CH13.COR007	1	A finite adjustment to the flux criterion	ch13-47 ch13-48
+DEFECT.LEM001	Inserts/CH13.LEM001	1	How much cancellation occurs in composition?	ch13-2 ch13-3
+CUT.THM003	Inserts/CH13.LEM002	1	What a partial observation can detect on a short interval	cut-global cut-fourier cut-observer cut-short cut-integral cut-row-weight cut-parity cut-weighted-transform
+CUT.COR002	Inserts/CH13.LEM002	61	Charging every added prime need not increase the error	cut-drift cut-drift-average cut-drift-block
+DEFECT.COR002	Inserts/CH13.PROP007	1	Every order of the physical difference	ch13-46
+DEFECT.THM001	Inserts/CH13.THM001	1	Delivery along directed paths	ch13-6
+CURL.THM001	Inserts/CH14.COR001	1	Energy saved on the prime rows	turn-field-growth turn-field-saving ch14-9 ch14-10
+TURN.THM003	Inserts/CH14.COR001	65	An energy formula across all ratios of the two periods	turn-field-saving turn-field-profile turn-field-initial
+CURL.COR001	Inserts/CH14.COR004	1	The order of the normal approximation	ch14-28
+CURL.COR002	Inserts/CH14.COR006	1	The second term at even order	turn-mixed-second ch14-40
+TURN.THM005	Inserts/CH14.COR006	26	When the number of differences grows with the clock	turn-mixed-order turn-mixed-transition
+CURL.COR003	Inserts/CH14.COR007	1	A two-sided price for completing a rail	ch14-47
+CURL.COR005	Inserts/CH14.COR008	1	The reached phase after truncation	ch14-55
+CURL.LEM001	Inserts/CH14.LEM001	1	Three distinct prices for an interval	peano-order ch14-2 ch14-3 ch14-4
+FLOW.THM001	Inserts/CH14.LEM001	29	The two boundary prices of a void	ch14-57 ch14-58 ch14-59
+FLOW.THM002	Inserts/CH14.LEM001	64	The cheapest binary mask with a prescribed gap	ch14-60
+FLOW.COR001	Inserts/CH14.LEM001	84	An exact sum for minimum work	ch14-61 ch14-62
+CURL.PROP001	Inserts/CH14.PROP002	1	How close can two clocks come to equality?	ch14-16
+CURL.THM002	Inserts/CH14.PROP003	1	The exact cost of keeping every length at one clock	ch14-21
+CURL.PROP002	Inserts/CH14.PROP005	1	Steps that visit only part of a clock	turn-short-orbit turn-unit-composite ch14-32 ch14-33
+CURL.THM003	Inserts/CH14.PROP008	1	First crossings and the mesh error	ch14-54
+FOLD.THM001	Inserts/CH14.THM001	1	The two best mirrors for a prescribed strike	fold-bound fold-shape fold-seven
+CURL.COR004	Inserts/CH14.THM008	1	Recovering the missing count from two boundaries	ch14-50
+TILT.THM001	Inserts/CH15.COR002	1	How often a cylinder must be crowded	regular ch15-79 ch15-80 ch15-81 ch15-82
+TILT.COR001	Inserts/CH15.COR002	46	A finite lower bound for the mean square	regular ch15-83
+RESERVE.THM002	Inserts/CH15.COR004	1	The entropy price of a joint void with a fixed input law	ch15-41 ch15-42 ch15-78
+RESERVE.COR001	Inserts/CH15.COR005	1	The remaining binary classes at a fixed ceiling	ch15-50
+RESERVE.THM003	Inserts/CH15.COR006	1	Complete packets at larger ternary moduli	seat-inverse packet-span seat-precision ch15-58
+RESERVE.THM001	Inserts/CH15.LEM001	1	Sharp normalized loss at a fixed incoming reserve	ch15-4 ch15-5
+VOTE.EX001	Inserts/CH15.LEM004	1	A fair choice that is no longer fair at seven	vote-bit vote-mirror vote-forty
+RESERVE.LEM001	Inserts/CH15.THM006	1	Saving unused seats	ch15-55
+RAIL.COR001	Inserts/CH16.COR005	1	A table with repeated coverage requirements	ch16-40
+DIV.THM001	Inserts/CH16.COR006	1	Equal votes and reciprocal weights on divisor intervals	ch16-46 ch16-48 ch16-49
+DIV.COR001	Inserts/CH16.COR006	68	The part of the reciprocal error forced by the gcd	ch16-67 ch16-68
+RAIL.THM002	Inserts/CH16.COR007	1	Least waits for a cover and for a cover of minimum size	ch16-57 ch16-58
+RAIL.PROP001	Inserts/CH16.PROP001	1	A sharp upper bound for several residual arcs	ch16-5 ch16-6 ch16-7 ch16-8 ch16-9
+RAIL.THM001	Inserts/CH16.THM005	1	Several prescribed conditional laws at once	ch16-37
+BOUND.COR002	Inserts/CH17.COR002	1	Empty classes invisible to the TV plateau	ch17-20
+BOUND.THM001	Inserts/CH17.COR003	1	Minimum boundary and energy for a prescribed void	weight-gaps ch17-32 ch17-33
+BOUND.PROP003	Inserts/CH17.COR007	1	Sharp edges even when counts are divisible by three	ch17-65
+PACK.COR001	Inserts/CH17.COR008	1	An exact alternative for parallel progressions	ch17-77
+BOUND.LEM001	Inserts/CH17.LEM001	1	The price of simultaneous forbidden cylinders	digit-split-information ch17-4 ch17-5
+BOUND.PROP001	Inserts/CH17.LEM003	1	Measure the actual cuts of a weighted rail	bound-spread ch17-21 ch17-22 ch17-24 ch17-25
+BOUND.COR001	Inserts/CH17.PROP002	1	The exact radius at which a stochastic output can disappear	ch17-17
+BOUND.THM002	Inserts/CH17.PROP004	1	The adaptive value on a prime-power clock	ch17-42
+PACK.THM001	Inserts/CH17.PROP008	1	Simultaneous balance for requests with boundedly many factors	packets ch17-73 ch17-83 ch17-84
+PACK.THM002	Inserts/CH17.PROP008	64	Two prime axes already force logarithmic loss	packets ch17-85 ch17-86 ch17-87 ch17-88
+GAP.THM001	Inserts/CH17.THM001	1	The longest missing run invisible on every proper divisor	invisible-run ch17-79 ch17-80
+GAP.THM002	Inserts/CH17.THM001	59	The exact energy forced onto smaller wheels	visible-cost visible-all ch17-81
+GAP.COR001	Inserts/CH17.THM001	117	The Euclidian layer separates repeated prime factors	visible-lift ch17-82
+BOUND.PROP002	Inserts/CH17.THM006	1	The sharp TV multiplier	turn-lap-tv step-forward ch17-53
+TURN.THM002	Inserts/CH17.THM006	12	The next multiplier and the cost of leaving the top modes	turn-lap-second turn-lap-stability turn-lap-edges
+PACK.LEM001	Inserts/CH17.THM008	1	Many observations with bounded cost	packets ch17-69 ch17-71 ch17-74
+SECTOR.PROP001	Inserts/CH18.COR001	1	The exact scalar cost of an empty sector	ch18-11 ch18-12
+SECTOR.COR001	Inserts/CH18.COR003	1	Spin under arbitrary fixed weights of bounded variation	ch18-35
+VOTE.COR001	Inserts/CH18.COR003	23	The cost of keeping the prime on a doubling window	spin-return spin-ratio
+SECTOR.THM001	Inserts/CH18.COR004	1	The order of the arbitrary deletion budget	ch18-46 ch18-47 ch18-48
+SECTOR.COR002	Inserts/CH18.COR004	105	Charging only cuts that can raise the zero-anchored excess	ch18-96 ch18-97 ch18-98 ch18-99
+SECTOR.PROP002	Inserts/CH18.COR006	1	Reading the rate from the Euclidian remainders	ch18-70 ch18-71
+VOTE.EX002	Inserts/CH18.THM002	1	Can we tell which way the clock was read?	spin-order spin-name
+SECTOR.PROP004	Inserts/CH18.THM005	1	Pricing an empty product of sectors	ch18-53
+SECTOR.PROP003	Inserts/CH18.THM007	1	Exact deletion test for the zero faces	ch18-76 ch18-77
+COOP.PROP001	Inserts/CH19.COR001	1	The same six divisors with two voting rules	ch19-10
+COOP.PROP003	Inserts/CH19.COR005	1	Exact joint tick budgets with the prime retained	ch19-36
+COOP.THM001	Inserts/CH19.COR008	1	The sharp information price of an empty event	ch19-55 ch19-56
+COOP.PROP002	Inserts/CH19.LEM005	1	A repeated product of local passing tests	ch19-32
+LEG.COR001	Inserts/CH20.COR001	1	The probability of recovering the original row	ch20-15
+LEG.THM001	Inserts/CH20.COR003	1	A summable bound on the joint sign error	ch20-36
+LEG.THM002	Inserts/CH20.COR004	1	Which rows account for the large moments?	ch20-46 ch20-47
+ANGLE.THM001	Inserts/CH20.COR005	1	The strongest box and the largest empty box	ch20-57 ch20-58
+LEG.THM003	Inserts/CH20.COR006	1	The complete threshold for losing information by counting	ch20-72 ch20-73
+ANGLE.THM003	Inserts/CH20.COR008	1	The eventual sector distance between the moving and fixed lists	ch20-98 ch20-99
+ANGLE.THM004	Inserts/CH20.COR008	46	The number of bins needed to see the discrepancy	ch20-101 ch20-102 ch20-103 ch20-104 ch20-105 ch20-106
+LEG.PROP001	Inserts/CH20.LEM001	1	An exact test with a prescribed number of addresses	ch20-3
+FOLD.EX001	Inserts/CH20.LEM001	12	How much survives two mirrors at every prime?	fold-order fold-origin
+HORIZON.THM001	Inserts/CH20.LEM006	1	The cost of identical decisions on two prime lists	horizon-near horizon-price horizon-variance linear-agree linear-unique ch22-42 ch25-71
+HORIZON.THM002	Inserts/CH20.LEM006	61	Agreement can identify almost every bit of the phase	horizon-empty horizon-bits linear-exceptional linear-constant price-band
+HORIZON.COR001	Inserts/CH20.LEM006	99	Few disagreements without a prescribed early count	horizon-few horizon-tail linear-horizon
+LEG.PROP002	Inserts/CH20.PROP002	1	How a short complementary period forces dependence	ch20-25
+ANGLE.PROP001	Inserts/CH20.PROP005	1	Empty boxes on the moving diagonal	ch20-55
+ANGLE.THM002	Inserts/CH20.PROP008	1	The sharp deletion threshold in both larger regions	ch20-91 ch20-92
+LEG.PROP003	Inserts/CH20.THM003	1	The fractional moments of a surviving mirror	ch20-32
+LEG.PROP004	Inserts/CH20.THM006	1	How much is lost when the row label is dropped?	ch20-68
+PROFILE.THM001	Inserts/CH21.COR001	1	A profile across complete turns	ch21-16 ch21-17
+PROFILE.PROP002	Inserts/CH21.COR002	1	Finite error in the conductor profile	ch21-26
+MENU.THM001	Inserts/CH21.COR005	1	The worst labelled law for growing menus	ch21-64 ch21-65 ch21-66 ch21-67
+MENU.THM002	Inserts/CH21.COR005	47	The sharp rate when the number of labels grows	ch21-111 ch21-112 ch21-113 ch21-114 ch21-115 ch21-116 ch21-117
+PROFILE.PROP005	Inserts/CH21.COR006	1	Limited availability of labelled launches	ch21-81
+PROFILE.PROP007	Inserts/CH21.COR008	1	Exact energy with overlapping directions	ch21-108
+MENU.PROP001	Inserts/CH21.LEM005	1	A signed obstruction to an empty menu	ch21-57
+PROFILE.PROP004	Inserts/CH21.LEM006	1	An exact translate average at the expenditure threshold	ch21-70
+PROFILE.PROP001	Inserts/CH21.PROP002	1	Size of the least auxiliary prime	ch21-25
+PROFILE.PROP006	Inserts/CH21.PROP008	1	A stride for every clipped column	ch21-102
+PROFILE.PROP003	Inserts/CH21.THM003	1	Counts of all near-optimal starts	ch21-36 ch21-37
+PROFILE.THM002	Inserts/CH21.THM004	1	Sharp row scale on long windows	ch21-47 ch21-48
+PROFILE.THM003	Inserts/CH21.THM008	1	The continuous discrepancy of a typical translate	ch21-97 ch21-98
+PROFILE.COR001	Inserts/CH21.THM008	58	The probability that the zero count wins	ch21-110
+ROUGH.THM001	Inserts/CH22.COR002	1	The sharp sample threshold for two forbidden residues	ch22-26 ch22-27
+ROUGH.THM004	Inserts/CH22.COR005	1	The frequency that controls both extremes	ch22-75
+ROUGH.THM005	Inserts/CH22.COR006	1	The Poisson and gap estimates have sharp order	ch22-85 ch22-86
+SPACING.LEM001	Inserts/CH22.COR006	44	The deficit seen from a survivor	ch22-122 ch22-123 ch22-124
+SPACING.THM001	Inserts/CH22.COR006	76	The first correction to the whole count law	ch22-125 ch22-126 ch22-127 ch22-128 ch22-129 ch22-134
+SPACING.COR001	Inserts/CH22.COR006	122	The largest errors in the exponential gap law	ch22-130 ch22-131 ch22-132 ch22-133
+ROUGH.PROP002	Inserts/CH22.LEM004	1	Charging only the unfinished turns	ch22-45 ch22-46 ch22-47
+ROUGH.THM007	Inserts/CH22.LEM008	1	The least squared signal of two or three empty addresses	ch22-106 ch22-107
+ROUGH.PROP001	Inserts/CH22.PROP001	1	Exactly how many deletions create a void?	ch22-11 ch22-12
+ROUGH.THM002	Inserts/CH22.PROP003	1	The variance at a fixed fraction of the logarithmic period	ch22-36 ch22-37 ch22-38
+ROUGH.THM003	Inserts/CH22.THM005	1	Resolving a crossing of the limiting bias	ch22-70 ch22-71
+ROUGH.THM006	Inserts/CH22.THM007	1	Simultaneous missing counts in several prime bands	ch22-93 ch22-94 ch22-95
+ROUGH.PROP003	Inserts/CH22.THM008	1	Empty-address costs in every power norm	ch22-110
+DISCLOSE.PROP004	Inserts/CH23.COR001	1	An exact pair calculation when the scores vary inside cells	ch23-15
+DISCLOSE.PROP003	Inserts/CH23.COR006	1	The last necessary wait under all intermediate ceilings	ch23-71
+DISCLOSE.THM004	Inserts/CH23.COR007	1	The exact number of sectors for full separation	ch23-83
+DISCLOSE.PROP001	Inserts/CH23.COR012	1	The value of choosing the next prime after seeing a residue	ch23-139 ch23-140
+DISCLOSE.THM001	Inserts/CH23.LEM011	1	Energy on a full window and on a short cluster	ch23-143 ch23-144
+DISCLOSE.COR001	Inserts/CH23.LEM011	48	Large row prices for arbitrary interval cuts	ch23-145
+DISCLOSE.PROP002	Inserts/CH23.PROP002	1	How much must be deleted after varying the weights?	ch23-22 ch23-23 ch23-24 ch23-25
+DISCLOSE.PROP005	Inserts/CH23.PROP004	1	Joint loss on a tree of conditional readings	ch23-49
+DISCLOSE.THM003	Inserts/CH23.PROP005	1	The least ternary coefficient at every cancellation order	ch23-58
+DISCLOSE.COR003	Inserts/CH23.PROP007	1	Keep the angular denominator local to the row	ch23-78 ch23-79
+DISCLOSE.COR002	Inserts/CH23.THM013	1	The leading cost is uniform over all interval cuts	ch23-151
+DISCLOSE.THM002	Inserts/CH23.THM014	1	Visible loss when part of the row energy escapes	ch23-155 ch23-156 ch23-157
+PUBLIC.THM001	Inserts/CH23.THM016	1	Fewer unused bits on one public list	ch23-170
+PUBLIC.PROP001	Inserts/CH23.THM017	1	A sharp floor on the location error	ch23-175
+PUBLIC.PROP002	Inserts/CH23.THM018	1	Inverting a spectral parking bound	ch23-186
+PUBLIC.THM002	Inserts/CH23.THM019	1	Exact price of a prescribed interval count	ch23-190
+PUBLIC.THM003	Inserts/CH23.THM022	1	A movable interval on the execution wheel	ch23-206
+PUBLIC.THM004	Inserts/CH23.THM028	1	The small overlap when the number of clocks grows	ch23-232
+PUBLIC.THM005	Inserts/CH23.THM029	1	Angular balance after a rare selection	ch23-235
+FOLD.THM002	Inserts/CH23.THM031	1	Can keeping a label make the mirror bound cheaper?	fold-split fold-whole
+FOLD.EX002	Inserts/CH23.THM031	33	A label at eleven saves two units on seventeen	fold-eleven
+FOLD.EX003	Inserts/CH23.THM031	59	Can a saving survive all the later primes?	fold-later
+PUBLIC.THM006	Inserts/CH23.THM035	1	Exact support when every stage may be read twice	ch23-262 ch23-263
+PUBLIC.PROP003	Inserts/CH23.THM036	1	Sharp prices from the two ranges of likelihoods	ch23-269 ch23-270
+PUBLIC.THM007	Inserts/CH23.THM040	1	Typical raw sums on ordinary windows	ch23-289
+PUBLIC.THM008	Inserts/CH23.THM042	1	The cost of the backward doubling orbit	ch23-302
+PUBLIC.THM009	Inserts/CH23.THM043	1	Adjacent phases give a stronger covariance rate	ch23-304
+PUBLIC.PROP004	Inserts/CH23.THM044	1	The exact cost of missing a vertical clock	ch23-309
+PUBLIC.THM010	Inserts/CH23.THM045	1	A cumulative price for nested physical cuts	ch23-315
+DETECT.PROP002	Inserts/CH24.CONJ001	1	Missing faces and adaptive groups	ch24-87 ch24-88
+DETECT.COR002	Inserts/CH24.CONJ002	1	A smaller endpoint for the series test	late ch24-92 ch24-93
+ROLE.COR001	Inserts/CH24.CONJ002	14	The exchange follows the late arrivals	role-arrivals
+DETECT.PROP006	Inserts/CH24.COR001	1	Exact noise amplification on a fixed support	ch24-9 ch24-10
+DETECT.PROP001	Inserts/CH24.COR002	1	A finite price for adaptive angular separation	ch24-20 ch24-21
+DETECT.THM004	Inserts/CH24.COR003	1	The exact deletion budget at a prescribed tolerance	ch24-30 ch24-31
+DETECT.PROP003	Inserts/CH24.COR004	1	Alternating expansions for both tails	ch24-38
+DETECT.THM003	Inserts/CH24.COR006	1	Larger packets at one V count	seat-inverse seat-precision seat-packets ch24-54 ch24-55
+DETECT.THM001	Inserts/CH24.COR007	1	Two opposite colour tests for the actual tree	colour ch24-67 ch24-68 ch24-69
+DETECT.COR001	Inserts/CH24.COR007	50	A finite mass envelope and a limiting colour bound	reach ch24-70 ch24-71
+DETECT.PROP005	Inserts/CH24.COR008	1	The rate at all physical exponents from one counting function	ch24-82
+DETECT.THM002	Inserts/CH24.LEM002	1	Cofactor readings at larger moduli	ch24-12
+ROLE.THM001	Inserts/CH24.LEM008	1	What swapping two draws reveals about missing mass	role-swap role-tail
+DETECT.THM005	Inserts/CH24.PROP005	1	The exact contraction of an arbitrary trit discrepancy	ch24-45
+DETECT.PROP004	Inserts/CH24.PROP008	1	A one-cell prefix certificate with measurement error	ch24-79
+LATE.PROP002	Inserts/CH25.COR006	1	Which of the individual cube classes lift?	ch25-202 ch25-203
+EARLY.PROP001	Inserts/CH25.LEM001	1	What one learns by keeping the mark	ch25-10 ch25-11
+SCOPE.THM002	Inserts/CH25.LEM002	1	What a binary poll detects unconditionally	scope-poll scope-local scope-sieve scope-many scope-void
+SCOPE.COR001	Inserts/CH25.LEM002	45	Many simultaneous offsets	scope-many
+EARLY.THM004	Inserts/CH25.LEM007	1	How many shifts can nearly preserve the prime list?	ch25-72 ch25-73 ch25-74
+LATE.LEM001	Inserts/CH25.LEM016	1	The shortest relation on two exponent axes	ch25-138
+LATE.LEM002	Inserts/CH25.LEM020	1	A smaller average error over the characters	ch25-181
+SCOPE.THM003	Inserts/CH25.PROP002	1	Compensation survives a fixed part of the wheel	scope-frozen scope-physical
+SCOPE.THM004	Inserts/CH25.PROP002	32	The least change visible to a labelled twin test	scope-hamming scope-evacuation scope-recipe
+SCOPE.PROP001	Inserts/CH25.PROP002	53	What a failure of physical growth would cost	scope-increment scope-strip scope-physical
+EARLY.PROP002	Inserts/CH25.PROP005	1	The first cost of an intervening survivor	polignac ch25-43
+EARLY.PROP004	Inserts/CH25.PROP006	1	Equal weight for each gap between squares	ch25-77 ch25-78
+EARLY.PROP003	Inserts/CH25.PROP010	1	The first index allowing a translated Legendre void	ch25-80 ch25-81
+EARLY.PROP005	Inserts/CH25.PROP011	1	The exact price of a six-prime cover	sierpinski riesel ch25-115 ch25-116 ch25-117
+LATE.PROP001	Inserts/CH25.PROP014	1	The first cost of insisting on consecutive primes	ch25-158
+EARLY.THM001	Inserts/CH25.THM002	1	A finite price from the largest possible strike	ch25-25 ch25-26
+EARLY.THM002	Inserts/CH25.THM005	1	Almost every barycentre at an integer shift	goldbach ch25-64 ch25-65 ch25-66
+COORD.THM001	Inserts/CH25.THM005	82	How far can one move an ordinary address?	coord-profile coord-bit
+EARLY.THM003	Inserts/CH25.THM006	1	Approaching the square from the root count alone	cell-root choice-root ch25-106 ch25-107
+EARLY.COR001	Inserts/CH25.THM007	1	Square shifts after a sparse prescription	ch25-83 ch25-84 ch25-86
+EARLY.COR002	Inserts/CH25.THM008	1	A full Proth row in units of its own fluctuation	proth ch25-122
+LATE.THM001	Inserts/CH25.THM009	1	The residual variance of a Pierpont shell	pierpont ch25-142
+LATE.THM002	Inserts/CH25.THM009	36	Fluctuations on a thick shell and visits in thin bands	pierpont ch25-143 ch25-144 ch25-145
+LATE.THM003	Inserts/CH25.THM010	1	An earlier prefix for the leading void price	pierpont ch25-149
+LATE.THM004	Inserts/CH25.THM011	1	A growing number of coordinates exposes the cutoff	ch25-153 ch25-154
+LATE.THM005	Inserts/CH25.THM014	1	The least joint price of partially occupied sign pairs	ch25-175 ch25-176
+LATE.THM006	Inserts/CH25.THM016	1	From the input menus to ordinary exceptional denominators	ch25-187 ch25-188
+EARLY.THM005	Inserts/CH25.THM016	70	Averaging the denominator tests over a prime band	erdos five ch25-189 ch25-190
+EARLY.THM006	Inserts/CH25.THM016	145	From the menu price to an ordinary count	erdos five ch25-191 ch25-192 ch25-193
+LATE.THM007	Inserts/CH25.THM018	1	Screening at three changes the price with the same fresh primes	ch25-211 ch25-212
+LATE.THM008	Inserts/CH25.THM018	25	Poisson accuracy and the cost of a fractional deficit	ch25-213 ch25-214
+CUT.THM005	Inserts/CH25.THM020	1	The largest count error for rapidly growing prime-index moduli	cut-count-exp cut-count-low cut-weighted-transform cut-visible-transform cut-growth cut-proper-growth wit-peak
+CUT.COR001	Inserts/CH25.THM020	44	The logarithmic order on exponential windows	cut-visible-transform cut-subsets cut-growth cut-sharp cut-mersenne cut-fibonacci cut-lucas cut-pell cut-elliptic cut-proper-growth noise-band noise-peak
+LATE.PROP003	Inserts/CH25.THM021	1	A product bound using the hit probabilities themselves	ch25-235
+LATE.THM009	Inserts/CH25.THM022	1	The price of matching a prescribed fraction	ch25-241
+LATE.THM010	Inserts/CH25.THM022	27	A multiplicative estimate for a full matching	mersenne fibonacci lucas pell ch25-242 ch25-243
+LATE.THM011	Inserts/CH25.THM024	1	Fluctuations along a single address	ch25-251
+LATE.COR001	Inserts/CH25.THM024	29	Lucas and Pell prime-index witnesses	lucas pell galois-ratio lucas-primes ch25-252 ch25-253 ch25-254 ch25-255
+LATE.THM012	Inserts/CH25.THM025	1	Prescribing primality while matching the size at every index	sds ch25-257
+RECORD.THM001	Inserts/CH26.COR010	1	The cost of the last fractional digit	exchg-rounding harm-prescribed ch26-101 ch26-102
+RECORD.COR001	Inserts/CH26.COR010	77	Spacing of the records and the price in every column	record-common record-scale-cost record-all-widths ch26-103 ch26-104 ch26-105 ch26-106
+RECORD.THM002	Inserts/CH26.COR010	112	The expansion on every record	ch26-107 ch26-108
+RECORD.COR003	Inserts/CH26.COR010	139	Where the first omitted power moves	record-floor record-series ch26-18 ch26-109
+RECORD.THM004	Inserts/CH26.COR010	176	One scale for all prime columns	record-common record-scale-cost record-floor record-endpoints record-sharp record-upper-edge record-range exchg-endpoints
+RECORD.THM005	Inserts/CH26.COR010	229	How often a column rounds down	record-exponent record-columns record-range record-all-widths record-prime-weight
+RECORD.THM006	Inserts/CH26.COR010	277	The error after any number of terms in the geometric loss	record-lost-cost record-remainder record-series record-log-orders record-single-square
+RECORD.PROP001	Inserts/CH26.COR010	324	Many rises and falls at specified records	record-prefix record-step record-slopes record-clusters
+RECORD.THM003	Inserts/CH26.THM020	1	Inverting the local counts without a hypothesis on zeros	ch26-137 ch26-138 ch26-139
+RECORD.COR002	Inserts/CH26.THM020	58	How large a count discrepancy would failure force?	record-persistence record-soft-ceiling band-sparse ch26-140 ch26-141 ch26-142
+RECORD.COR004	Inserts/CH26.THM020	96	How sparsely may the bands be read?	record-persistence record-subsample record-soft-ceiling record-window-average record-exceptions
+LOGICFLOW.THM009	Inserts/CH27.CONJ001	1	When permutation symmetries force every weight	ch27-84 ch27-85
+ANSWER.THM001	Inserts/CH27.COR011	1	Can the answer identify the digit that produced it?	answer-group answer-variance
+ANSWER.THM002	Inserts/CH27.COR011	26	What can the marked address still answer?	answer-marked answer-remainder
+ANSWER.EX001	Inserts/CH27.COR011	50	Back to the two envelopes	answer-envelope
+ANSWER.THM003	Inserts/CH27.COR011	71	When do two directions of exchange determine every answer?	answer-lines
+ANSWER.EX002	Inserts/CH27.COR011	87	Locating all twenty-four empty windows	answer-locations
+LOGICFLOW.THM011	Inserts/CH27.COR012	1	The optimal search under a mean budget	ch27-107 ch27-108
+LOGICFLOW.PROP002	Inserts/CH27.COR013	1	How much error erases a positive Robin margin?	ch27-117 ch27-118
+LOGICFLOW.THM003	Inserts/CH27.LEM004	1	How many prefixes give a prescribed mass?	ch27-31 ch27-32 ch27-33
+LOGICFLOW.THM002	Inserts/CH27.PROP002	1	The distribution of the saving over compatible shifts	ch27-14 ch27-15 ch27-16
+LOGICFLOW.THM004	Inserts/CH27.PROP005	1	The exact radius needed to change the answer	ch27-38 ch27-39
+LOGICFLOW.THM001	Inserts/CH27.THM001	1	Moving a score by a prescribed amount	ch27-4 ch27-5
+LOGICFLOW.THM005	Inserts/CH27.THM009	1	Which errors change the sentence?	ch27-51 ch27-52
+LOGICFLOW.THM006	Inserts/CH27.THM009	19	No single computable schedule suffices	ch27-53 ch27-54
+LOGICFLOW.THM007	Inserts/CH27.THM011	1	Sharp price of a tie between unequal lists	ch27-60 ch27-61
+LOGICFLOW.PROP001	Inserts/CH27.THM011	52	The two edges of the first nonzero diagonal	ch27-62 ch27-63
+LOGICFLOW.THM008	Inserts/CH27.THM012	1	The largest probability discrepancy under a price cap	ch27-70 ch27-71 ch27-72
+LOGICFLOW.THM010	Inserts/CH27.THM014	1	How the exceptional set depends on the order	ch27-93 ch27-94
+LOGICFLOW.THM012	Inserts/CH27.THM017	1	All certification patterns at fixed scores	ch27-111 ch27-112 ch27-113

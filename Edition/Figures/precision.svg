@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="527" viewBox="0 0 936 527" role="img" aria-labelledby="title description">
+<title id="title">An integer test on the full Legendre interval at 37</title>
+<desc id="description">Among 1,332 rows the seven counts at three to nine yeses are 40, 106, 205, 311, 270, 228 and 104. Applying integer coefficients 1, minus 3, 5, minus 6, 5, minus 3 and 1 yields minus 349.</desc>
+<style>text{font-family:system-ui,sans-serif;font-variant-numeric:tabular-nums;fill:#17394a;font-size:17px}.title{font-weight:680;font-size:26px}.lead{fill:#4a6170;font-size:17px}.plus{fill:#096a61}.minus{fill:#ac491d}.silent{fill:#92a7ae}.white{fill:white;font-weight:650;font-size:18px}.value{font-size:16px;font-weight:600}.tick{font-size:14px;fill:#516877}.strong{font-size:20px;font-weight:600}.answer{font-size:24px;font-weight:700;fill:#984112}.grid{stroke:#dbe5e4;stroke-width:1}.axis{stroke:#779197;stroke-width:1.5}</style>
+<rect width="936" height="527" rx="15" fill="#f3f6f1"/>
+<text x="30" y="41" class="title">What the integer counts reveal at 37</text>
+<text x="30" y="75" class="lead">For each of 1,332 integers n from 38 to 1,369, count the primes q ≤ 37 with 2(n mod q) &lt; q.</text>
+<rect x="17" y="96" width="902" height="331" rx="11" fill="white"/>
+<rect x="245" y="106" width="442" height="309" rx="9" fill="#f4f7f3"/>
+<path class="grid" d="M56 138H875 M56 202H875 M56 266H875"/>
+<g text-anchor="end">
+<text x="49" y="143" class="tick">300</text>
+<text x="49" y="207" class="tick">200</text>
+<text x="49" y="271" class="tick">100</text>
+<text x="49" y="335" class="tick">0</text>
+</g>
+<text x="68" y="125" class="tick">Number of rows</text>
+<path class="axis" d="M56 330H875"/>
+<text x="49" y="359" class="tick" text-anchor="end">h</text>
+<g text-anchor="middle">
+<g transform="translate(88 0)">
+<rect class="silent" x="-22" y="330.00" width="44" height="0.00" rx="0.00"/>
+<text y="320.00" class="value">0</text><text y="359">0</text>
+</g>
+<g transform="translate(151 0)">
+<rect class="silent" x="-22" y="330.00" width="44" height="0.00" rx="0.00"/>
+<text y="320.00" class="value">0</text><text y="359">1</text>
+</g>
+<g transform="translate(214 0)">
+<rect class="silent" x="-22" y="325.52" width="44" height="4.48" rx="2.24"/>
+<text y="315.52" class="value">7</text><text y="359">2</text>
+</g>
+<g transform="translate(277 0)">
+<rect class="plus" x="-22" y="304.40" width="44" height="25.60" rx="3.00"/>
+<text y="294.40" class="value">40</text><text y="359">3</text>
+<rect class="plus" x="-22" y="376" width="44" height="32" rx="6"/><text y="399" class="white">+1</text></g>
+<g transform="translate(340 0)">
+<rect class="minus" x="-22" y="262.16" width="44" height="67.84" rx="3.00"/>
+<text y="252.16" class="value">106</text><text y="359">4</text>
+<rect class="minus" x="-22" y="376" width="44" height="32" rx="6"/><text y="399" class="white">−3</text></g>
+<g transform="translate(403 0)">
+<rect class="plus" x="-22" y="198.80" width="44" height="131.20" rx="3.00"/>
+<text y="188.80" class="value">205</text><text y="359">5</text>
+<rect class="plus" x="-22" y="376" width="44" height="32" rx="6"/><text y="399" class="white">+5</text></g>
+<g transform="translate(466 0)">
+<rect class="minus" x="-22" y="130.96" width="44" height="199.04" rx="3.00"/>
+<text y="120.96" class="value">311</text><text y="359">6</text>
+<rect class="minus" x="-22" y="376" width="44" height="32" rx="6"/><text y="399" class="white">−6</text></g>
+<g transform="translate(529 0)">
+<rect class="plus" x="-22" y="157.20" width="44" height="172.80" rx="3.00"/>
+<text y="147.20" class="value">270</text><text y="359">7</text>
+<rect class="plus" x="-22" y="376" width="44" height="32" rx="6"/><text y="399" class="white">+5</text></g>
+<g transform="translate(592 0)">
+<rect class="minus" x="-22" y="184.08" width="44" height="145.92" rx="3.00"/>
+<text y="174.08" class="value">228</text><text y="359">8</text>
+<rect class="minus" x="-22" y="376" width="44" height="32" rx="6"/><text y="399" class="white">−3</text></g>
+<g transform="translate(655 0)">
+<rect class="plus" x="-22" y="263.44" width="44" height="66.56" rx="3.00"/>
+<text y="253.44" class="value">104</text><text y="359">9</text>
+<rect class="plus" x="-22" y="376" width="44" height="32" rx="6"/><text y="399" class="white">+1</text></g>
+<g transform="translate(718 0)">
+<rect class="silent" x="-22" y="298.64" width="44" height="31.36" rx="3.00"/>
+<text y="288.64" class="value">49</text><text y="359">10</text>
+</g>
+<g transform="translate(781 0)">
+<rect class="silent" x="-22" y="323.60" width="44" height="6.40" rx="3.00"/>
+<text y="313.60" class="value">10</text><text y="359">11</text>
+</g>
+<g transform="translate(844 0)">
+<rect class="silent" x="-22" y="328.72" width="44" height="1.28" rx="0.64"/>
+<text y="318.72" class="value">2</text><text y="359">12</text>
+</g>
+</g>
+<text x="105" y="399" class="lead">Coefficients</text>
+<text x="710" y="399" class="lead">Yes counts h = 3 to 9</text>
+<text x="30" y="460" class="strong">The seven weighted counts do not cancel.</text>
+<text x="30" y="499" class="strong">40 − 3 × 106 + 5 × 205 − 6 × 311 + 5 × 270 − 3 × 228 + 104</text>
+<text x="811" y="500" class="answer" text-anchor="middle">= −349</text>
+</svg>

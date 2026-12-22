@@ -1,0 +1,20 @@
+<section hidden id="profiles-lab" aria-labelledby="pv-name" data-find="Exchange two consecutive counts">
+<div class="ax-kicker">FINOGA · Exchange two counts</div>
+<h3 id="pv-name">Keep the observations. Reveal one label.</h3>
+<div class="pv-controls">
+<label>Launch sample<select id="pv-sample"><option value="210">All 210 centres</option><option value="18">Eighteen centres</option></select></label>
+<label>Primes tested<select id="pv-wheel"><option value="3">2 and 3</option><option value="5">Through five</option><option value="7" selected>Through seven</option></select></label>
+<label>Retained label<select id="pv-label"><option value="2">Modulo 2</option><option value="3">Modulo 3</option><option value="6" selected>Modulo 6</option><option value="30">Modulo 30</option><option value="210">Exact address</option></select></label>
+</div>
+<div class="pv-controls">
+<label>Probe length <output for="pv-h" id="pv-length"></output><input type="range" min="1" max="36" value="13" id="pv-h"></label>
+<label id="pv-origin" hidden>First centre <output for="pv-x" id="pv-first"></output><input type="range" min="0" max="209" value="73" id="pv-x"></label>
+</div>
+<div class="pv-buttons"><button type="button" data-pv="210,7,6,13">Full wheel</button><button type="button" data-pv="18,5,6,13">Before seven</button><button type="button" data-pv="18,7,6,13">After seven</button><button type="button" data-pv="18,5,6,18">Opposite crossings</button></div>
+<div class="pv-results" aria-live="polite">
+<div class="pv-summary"><span>Hidden<b id="pv-hidden"></b></span><span>Label retained<b id="pv-kept"></b></span><span>Multiples of six only<b id="pv-six"></b></span></div>
+<p id="pv-message"></p></div>
+<div id="pv-pairs"></div>
+<p class="pv-note">Each pair gives the counts at this centre and one place later. The first two defects use the entire sample. The third uses only multiples of six with the other labels hidden.</p>
+<a href="#PROBE.LEM001">See how the crossings are counted ↑</a>
+</section>

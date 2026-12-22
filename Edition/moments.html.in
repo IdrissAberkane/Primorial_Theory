@@ -1,0 +1,14 @@
+<section id="mom-lab" hidden aria-labelledby="mom-title">
+  <h4 id="mom-title">How far does the cubic guarantee reach?</h4>
+  <p>Keep at least exp(−3/2) of a period alive. Change the length or the number of forbidden classes. Every placement on pairwise coprime clocks has the guarantee shown below.</p>
+  <div class="bg-controls">
+    <label>Sites <input id="mom-l" type="number" step="1" min="1" max="1000000000000" value="10000000"></label>
+    <label>Classes <input id="mom-r" type="number" step="1" min="0" max="10000" value="130"></label>
+    <button id="mom-reset" type="button">Restore example</button>
+  </div>
+  <div class="bg-stats" aria-live="polite">
+    <div>Guaranteed survivors<b id="mom-safe"></b></div>
+    <div>First length with a guarantee<b id="mom-first"></b></div>
+  </div>
+  <p id="mom-detail" aria-live="polite"></p>
+</section>

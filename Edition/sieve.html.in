@@ -1,0 +1,32 @@
+<section id="sv-lab" hidden aria-labelledby="sv-title">
+<h4 id="sv-title">Which primes strike these ten rows?</h4>
+<div class="lab-presets" aria-label="Integer tested">
+<button type="button" data-sv="0">n + u</button>
+<button type="button" data-sv="1">n + u²</button>
+<button type="button" data-sv="2">(n + u)² + 1</button>
+</div>
+<div class="sv-tools">
+<div class="lab-controls">
+<label for="sv-phase">Shift u <output id="sv-shift" for="sv-phase"></output>
+<input id="sv-phase" type="range" min="0" max="2209" value="0" step="1"></label>
+</div>
+<label class="sv-lock"><input type="checkbox" id="sv-lock"> Fix u = 0 modulo 10</label>
+</div>
+<div class="sv-board">
+<div>
+<table id="sv-grid" aria-label="Primorial matrix of tested integers"></table>
+<p class="lab-key">Each entry is a residue. Dark zeros show the first strike. A row marked ✓ survives.</p>
+</div>
+<div>
+<div id="sv-prices" aria-live="polite">
+<span>Survivors here<b id="sv-count"></b></span>
+<span>Mean count<b id="sv-mean"></b></span>
+<span>Empty shifts<b id="sv-void"></b></span>
+<span>Void cost<b id="sv-cost"></b></span>
+</div>
+<p class="sv-help">Choose a survivor count to visit its first shift. Each bar shows the fraction of shifts giving that count.</p>
+<div id="sv-rows"></div>
+<div id="sv-caption"></div>
+</div>
+</div>
+</section>

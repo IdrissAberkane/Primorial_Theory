@@ -1,0 +1,52 @@
+key	decision	destination	evidence
+ROB.LEMMA001	merge	ROB.LEM002	The missing-prime case is the exponent exchange with a zero at the smaller prime.
+ROB.LEMMA002	reject	ROB.THM001	At fixed height j a record satisfies x_j^j ~ j p, ruling out even a fixed constant cap Y/p simultaneously at every height.
+ROB.LEMMA003	replace	ROB.THM002	The positive loss is asymptotic to sqrt(2)/(sqrt(p) log p). Single-exponent primes beyond the square cutoff supply its leading term.
+ROB.THEOREM001	correct	ROB.THM002	The exact identity and convergence survive, but the stated secondary term fails. ROB.THM004 gives the separate signed alternatives.
+ROB.THEOREM002	replace	ROB.PROP001	The first attempted case below p# is empty. Ordered exponent recursion and BLOCK.THM002 give complete finite searches without a logarithmic descent assumption.
+ROB.LEMMA004	restrict	ROB.THM003	The increment identity holds for adjoining an absent prime. A pure new-prime multiplication by a prime above two cannot link consecutive records.
+ROB.COROLLARY001	refute	ROB.THM003	Tied maximizers and Littlewood oscillations force both signs of consecutive score changes infinitely often.
+CH26.LEM001	merge	ROB.THM002	The logarithmic score and the distinction between theta(p) and log n are retained exactly.
+CH26.LEM002	merge-part	ROB.LEM001	The 5041 through 10079 maximum and 10080 record follow independently from a direct divisor sieve. The separate second-place classification stays in the source.
+CH26.THM001	merge	ROB.LEM001	The earliest maximizer transfers a failure. The exceptional endpoint is checked separately.
+CH26.LEM003	merge	ROB.LEM002	Complementary divisors and the local geometric progression give the gain on raising one exponent.
+CH26.PROP001	merge-part	ROB.LEM002	The exchange includes gaps and forces decreasing exponents. The separate squarefree optimization awaits the examples section.
+CH26.THM002	merge	ROB.PROP001	All positive ordered exponent prefixes occur once. Direct profiles reach 10^18. BLOCK.THM002 and BLOCK.PROP002 independently enumerate by layers through 10^10000.
+CH26.LEM005	merge	ROB.PROP002	Each occupied harmonic cell has density 1/R(n).
+CH26.LEM006	merge	ROB.LEM003	Trading one copy of the largest prime bounds every first absent prime power.
+CH26.LEM007	merge	ROB.LEM003	Switching a stack for the next prime bounds all present prime powers. The harmonic inequality is proved in ROB.PROP002.
+CH26.THM007	merge	ROB.PROP002	The entire half-window is within occupied cells, including the fractional terminal cell.
+CH26.LEM009	extend-part	ROB.THM002	The log-size correction and discarded smooth-label mass now have leading constants. The full uniform Dickman comparison remains separate.
+CH26.COR007	merge-part	ROB.PROP002	The sign survives division by the occupied half-cell density. The general family of smaller cuts is immediate by the same calculation.
+CH26.LEM011	merge	ROB.THM002	The two costs are positive truncation and nonnegative size. The prime-product residual is subtracted from them.
+CH26.PROP008	merge-part	ROB.PROP003	Attainment follows from the first layer and divergence of B. Independent cap and 220-profile enumeration at 13.
+CH26.LEM014	merge-part	ROB.THM002	Partial summation gives the omitted square tail with its leading constant.
+CH26.LEM015	merge	ROB.PROP003	Invert the size charge then use the derivative at theta(p) for bounded scaled cost.
+CH26.PROP010	replace-part	ROB.PROP003	A superabundant integer exists at every support via the common price construction. This gives another attaining asymptotic profile.
+CH26.LEM016	merge	ROB.PROP003	Both cutoffs are forced by bounded truncation and size costs.
+CH26.THM013	merge	ROB.PROP003	The square-gap identity forces the leading minimum. Combining both lower bounds gives equality in the split asymptotically.
+CH26.LEM017	merge	ROB.PROP003	Bound by 2310/480 above three million and check all 272 smaller ordered profiles in the required range.
+CH26.THM016	merge	ROB.PROP003	The sign on exact supports through every prime at least 13 is equivalent to Robin by the entrance argument.
+CH26.PROP012	merge	ROB.THM005	Stieltjes integration and the Mertens limit give the endpoint and omitted-tail signs.
+CH26.THM018	merge-part	ROB.THM005	The inequality at the movable endpoint transfers failure excursions. The two full variational identities remain in the source.
+CH26.COR012	merge-part	ROB.THM005	Moving to theta(p) gives the lower comparison and under RH the Taylor remainder vanishes after scaling.
+CH26.PROP013	merge-part	ROB.THM005	Square sampling costs o(1) at the working scale by the prime number theorem.
+CH26.PROP014	merge-part	ROB.THM005	Vinogradov equidistribution justifies centered replacement on the finite band. Off-center bias and the independent phase proof stay separate.
+CH26.LEM019	merge	ROB.THM004	Nicolas (1.4) under RH and (1.10) under failure have different hypotheses. Both transfer to prime arguments.
+CH26.THM019	extend-part	ROB.THM004	The same sharp lower scaled margin now applies to all records as well as support minima. The harmonic reading for optimizers is deferred.
+CH26.COR013	merge-part	ROB.THM005	Bounded upper differences force the desired upper bound by a geometric telescoping sum.
+CH26.THM020	merge	ROB.THM005	The exact integral weights cancel the initial deficit. The midpoint error is o(1) after normalization and odd indices are included.
+CH26.LEM020	merge-part	ROB.THM005	Only the amplitude bound is used. It follows directly from Nicolas (2.16) and the zero-coefficient mass.
+CH26.COR014	merge-part	ROB.THM005	The eventual local test below one and the conditional upper bound are retained. The full recurrence description is deferred.
+CH26.LEM004	merge	ROB.PROP004	Normalize at the first nonzero vector coordinate. Each free suffix gives one projective point.
+CH26.THM003	merge	ROB.PROP004	The geometric counts multiply and the CRT bijection is a bijection of sets.
+CH26.THM004	merge-part	ROB.PROP004	The projection exists exactly for D dividing m and has n/m preimages. The integer test and composition remain in the full chapter.
+CH26.THM005	merge	ROB.PROP004	The constant likelihood ratio gives entropy, uniqueness and the exact Robin threshold.
+CH26.THM006	merge	ROB.COR001	Missing primes through log n and insufficient powers at fixed primes are separate conditions. Larger factors give a vanishing uniform remainder.
+CH26.COR003	merge-part	ROB.COR001	The lcm and its binary enlargement separate long columns from saturation.
+CH26.PROP005	merge	ROB.PROP002	The first missing harmonic cell supplies the exact endpoint of the linear law.
+CH26.THM011	merge	ROB.PROP005	Strict concavity gives a necessary strict tangent test even with a tie in the original problem.
+CH26.LEM012	merge	ROB.PROP005	The first-layer cap and the digit gain bound leave finitely many candidate prefixes.
+CH26.THM012	merge	ROB.PROP005	The gcd and lcm preserve the product of ratios. Strict concavity rules out incomparable minimizers on nested supports.
+CH26.THM014	merge-part	ROB.PROP005	Use the exact tangent price for the minimizing profile. ROB.THM001 treats all records by a different argument.
+CH26.THM017	merge-part	ROB.PROP005	An absent power below the square root of the log size violates the tangent bound, giving the half-window identity for all optimizers.

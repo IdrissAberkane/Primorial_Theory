@@ -1,0 +1,22 @@
+<section id="finoga-lab" hidden aria-labelledby="fg-name" data-find="FINOGA experiment · two mirrors on a prime clock">
+<div class="ax-kicker">FINOGA · The wheel of 210</div>
+<h3 id="fg-name">Move the mirror. Keep the starts.</h3>
+<div class="fg-row">
+<label>First start <output id="fg-a-out" for="fg-start"></output><input type="range" min="0" max="209" value="72" id="fg-start"></label>
+<label>Number of starts <output id="fg-h-out" for="fg-length"></output><input type="range" min="6" max="210" value="18" id="fg-length"></label>
+</div>
+<div class="fg-controls"><button type="button" data-fg="72,18">Empty interval</button><button type="button" data-fg="72,30">Thirty starts</button><button type="button" data-fg="8,40">Legendre at 7</button><button type="button" data-fg="0,210">Whole wheel</button></div>
+<div class="fg-row"><label>After passing 2 and 3<select id="fg-order"><option value="5">Test 5 then 7</option><option value="7">Test 7 then 5</option></select></label>
+<label>Residues to inspect<select id="fg-stage"><option value="1">Before the last test</option><option value="0">Before the first test</option></select></label></div>
+<p id="fg-path"></p>
+<div id="fg-board">
+<div class="fg-row"><strong id="fg-q"></strong><label>Pivot <output id="fg-t-out" for="fg-pivot"></output><input id="fg-pivot" type="range" min="0" max="6" value="0"></label></div>
+<div id="fg-cols"></div>
+<div class="fg-keys"><span>Actual centres</span><span>Reflected centres</span></div>
+</div>
+<div id="fg-result" aria-live="polite">
+<div id="fg-score"><span>At this pivot<b id="fg-eta"></b></span><span>Mean over pivots<b id="fg-avg"></b></span><span>Final pairs<b id="fg-hits"></b></span></div>
+<p id="fg-message"></p></div>
+<details><summary>Check the two charges in the weighted sum</summary>
+<p id="fg-sum"></p><p id="fg-cost"></p><a href="#FINOGA.THM002">How to combine the costs ↓</a></details>
+</section>

@@ -2,21 +2,73 @@
 
 **Coprime arithmetics, hereditary symmetries and the quantitative Haarness of arithmetic volumes**
 
-By **Idriss J. Aberkane, Ph.D** · 16 December 2026
+By **Idriss J. Aberkane, Ph.D** · v0.2 · 22 December 2026
 
-> **The core goal of Primorial Theory is to obtain discrepancy blowout charts.** Every future version must include a chart for **every problem and conjecture mentioned**. See the [contributor guide and example chart](CONTRIBUTING.md).
+**[Download the book (HTML)](https://github.com/IdrissAberkane/Primorial_Theory/releases/download/v0.2/Primorial_Theory.html)** · **[Download all three readers (ZIP)](https://github.com/IdrissAberkane/Primorial_Theory/releases/download/v0.2/Primorial_Theory-v0.2.zip)** · [Release notes and source](https://github.com/IdrissAberkane/Primorial_Theory/releases/tag/v0.2)
 
-**[Next edition · Review and integration plan](NextVersion/README.md)** — Review and correct the five manuscripts alongside the existing book, then merge and reorganise them into one self-contained work. Keep the revision history in Git.
+Open `Primorial_Theory.html` in a current browser to read all nine books offline. For a shorter introduction or a guide to the proofs, extract the ZIP and open `FINOGA.html` or `Ranking.html`. Keep the three HTML files together so their links work. The ZIP includes [checksums for all three files](#delivery).
 
-**[Download the complete book (HTML, 40.7 MB)](https://github.com/IdrissAberkane/Primorial_Theory/releases/download/v0.1/Primorial_Theory.html)** · [Release v0.1](https://github.com/IdrissAberkane/Primorial_Theory/releases/tag/v0.1)
+**How much of a whole period can you see in a small piece of it?** Write down the remainders of an integer on division by 2, 3, 5 and 7. These four numbers form its address, or *spectrum*. In any 210 consecutive integers every possible address occurs exactly once. Choose an integer uniformly from that block and every address has probability $1/210$. This perfect balance is **Haar measure** on the finite product.
 
-Save `Primorial_Theory.html` and open it in a current browser. All nine books, including the mathematical figures and searchable index, work offline.
+Now fix a shorter interval, an arithmetic progression or a region with a boundary. Which addresses count as eligible depends on the question. Suppose Maxwell’s demon has parked every eligible address outside the region. Primorial Theory asks what that loss would force us to observe, and whether the arithmetic permits it.
+
+## FINOGA · de Finetti, Noether and Galois
+
+**Try it with twins.** A start $n$ passes a prime test if neither $n$ nor $n+2$ is divisible by that prime. Of the eighteen starts from 72 through 89, just 77 and 89 pass the tests at 2, 3 and 5. Their pair centres are 78 and 90. Modulo 7 those centres are $1$ and $-1$. The mirror about zero is perfect. Seven strikes both pairs, one at 77 and the other at 91.
+
+![Two centres on a seven-place clock before and after the pivot moves](Edition/Figures/finoga.svg)
+
+* **De Finetti** asks about **exchangeability**. Pick one of the two surviving centres with equal probability and report its residue and its reflection, in that order. At pivot zero, reversing the report leaves its law unchanged. Move the pivot one step and the two orders can be told apart.
+* **Noether** asks what stays constant. The number of old survivors equals the number struck plus the number retained.
+* **Galois** asks which permutations the arithmetic allows. Two different reflections generate every translation on an odd prime clock.
+
+[Try the argument on the wheel of 210](Edition/Chapters/Finoga.md) · [Follow the eighteen centres through division](Edition/Chapters/Pivots.md) · [Meet the Giants](Edition/Chapters/Giants.md) · [Follow the prime tests to the Legendre window](Edition/Chapters/Zero.md)
+
+**A case where this reaches every start.** Give the demon one forbidden residue per prime. On a wheel of 30,030 positions, exchange a window chosen uniformly with a window picked by a surviving unit. The [largest change of one pair probability](Edition/Chapters/Sieve.md#SIEVE.PROP001) measures the entire range of the counts. Applied to divisor intersections, those widths show that [every sufficiently long interval of length $x$ retains sites](Edition/Chapters/Sieve.md#SIEVE.THM004) even through $6\sqrt x$. For twins each odd prime can strike two classes. That case stays open.
+
+**What can two prime tests tell us?** At seven, consider the forty possible pair starts from 8 through 47. For each of the four primes record how many starts pass. Then record the six pair counts. Those ten numbers guarantee [at least three surviving pairs on any matching interval](Edition/Chapters/Finoga.md#FINOGA.EX002). Forty arbitrary sites can reproduce all ten numbers with no survivors. The [groups of indistinguishable windows](Edition/Chapters/Finoga.md#FINOGA.THM003) describe exactly what the observer has learned.
+
+**Can exchanges force actual twins?** Take pair starts from 24 through 527. At each new prime we can average the changes under all reflections, or inspect [the two mirrors just outside the forbidden pair](Edition/Inserts/CH14.THM001.md). The first method guarantees six pairs and the second seven. [Choosing the better estimate at each step](Edition/Inserts/CH20.LEM001.md#FOLD.EX001) guarantees nine in just one of the 5,040 orders. Direct counting finds 21 in every order. We still need estimates that work as the cutoff grows.
+
+**Can we find where the demon put the empty windows?** Suppose we know that 24 of the 210 launches give no eligible start in eighteen places. Keep every other digit fixed and vary the digit at two. Record whether the answer ever changes. Do the same at five. [Those two lists locate all 24 failures](Edition/Inserts/CH27.COR011.md#ANSWER.EX002), even though neither list tells us which member of a mixed group failed. Back on the [actual Legendre window at 41](Edition/Inserts/CH23.THM031.md#FOLD.EX003), allowing different parts of the same population to use different mirror estimates raises the guarantee from 23 pairs to 24.
+
+The arithmetic determines which moves are available. The sampling rule determines which exchanges preserve the law. FINOGA studies the difference at each new prime **on the population that actually survived the preceding tests**. For an arithmetic progression, first identify the classes the step can reach. For a Gauss–Green calculation on a lattice region, track which edges cross its boundary.
+
+**Micro-Haar** asks how closely a small volume reproduces the full-period frequencies for a chosen observation. The eighteen starts show why the observation and the scale both matter. The two surviving centres have perfect reflection symmetry and both fail the test at seven.
+
+[The nine books by question](NextVersion/Contents.md) · [Guide to the proofs](NextVersion/Ranking.md) · [All four rankings](NextVersion/Rankings.md)
+
+**[Start with the twin wheel](Edition/Chapters/Census.md)** · [Reading order and build instructions](Edition/README.md) · [Chapter routes](Edition/Routes.md) · [Chart index](NextVersion/chart-index.tsv) · [Review coverage](NextVersion/coverage.tsv)
 
 [Read the foreword](Foundations/FOREWORD.md) · [Try the opening problem](Foundations/FRONT_MATTER.md) · [Start Chapter 1](Chapters/CH01.md#manuscript) · [Build the offline book](#delivery)
 
 [Current state](STATE.md) · [Roadmap status](ROADMAP_STATUS.md) · [Master roadmap](ROADMAP.md) · [Recovery report](RECOVERY.md) · [Theorem ledger](THEOREM_LEDGER.md) · [Proof audit](PROOF_AUDIT.md)
 
-How much Haar equilibrium can a finite arithmetic population exhibit when its size is tiny compared with the ambient primorial? The approved programme studies this question for actual intervals, arithmetic progressions, additive volumes and legally transported populations. The Legendre window $(p,p^2]$ is a central test.
+## From perfect Haar to micro-Haar
+
+Choose a volume and an eligibility test. Assume the demon has crowded every eligible spectrum elsewhere. A deficit here forces a surplus somewhere else. A **shuttle lemma** carries that constraint to a different measurement on the same population. The challenge is to decide whether all the required measurements can coexist at the prescribed origin.
+
+For twins in the Legendre window $(p,p^2]$, both endpoints must pass the prime tests through $p$. In the [Mersenne and Fibonacci cases](Chapters/CH25.md) an eventual absence of primes forces a divisor hit at every late prime index.
+
+**Book IX, between Chapters 25 and 26.** The [Mersenne Forest](Edition/Chapters/Forest.md) is a **primorial adapter for $k$-multiperfect numbers**. [One list of prime tests](Edition/Chapters/Forest.md#L1464) decides existence up to any given bound. For the unbounded odd question, a single candidate must pass every test. Start at [117](Edition/Chapters/Forest.md#MF.EX004). Keep two answers together, then [hide the names of the primes](Edition/Chapters/Forest.md#MF.THM020). The answers can be exchangeable in time even when changing the prime labels changes their law.
+
+[Primorial Logic](Chapters/CH27.md) asks whether every mathematical question admits an intrinsic negentropic formulation on some arithmetic volume or filtration. That question is open.
+
+The [versioning guide](NextVersion/Versioning.md) connects these experiments to the layer census. Every future version must give [a discrepancy blowout chart](CONTRIBUTING.md) for every problem and conjecture mentioned. The [source review](NextVersion/README.md) traces the integration of five manuscripts into this edition.
+
+## What changes under an exchange?
+
+| What changes? | What we can learn |
+|---|---|
+| [Keep a launch label](Edition/Chapters/Profiles.md) | Two consecutive counts can be exchanged freely when we hide the start. Among the 35 multiples of six on the 210 wheel their defect is $15/35$. In the eighteen-centre window it falls to zero on the three possible centres. |
+| [Add a third observation](Edition/Chapters/Scans.md) | Slide the same window six places at a time and record a 1 for an empty window. The first two bits admit an infinite exchangeable continuation. The actual third bit breaks the symmetry. |
+| [Shift an index](Edition/Chapters/Signs.md) or [shift the outputs](Edition/Chapters/Thinning.md) | At five, exchanging the two coefficient counts changes their joint law. In the output experiment the counts exchange freely. Keep each name and the difference returns. [Try all 24 permutations](Edition/Chapters/Labels.md) and follow the one pair that passes twice as often as any other. |
+| [Ask the next prime](Edition/Chapters/Cells.md) | Draw one surviving site. Read five if it is even and seven if it is odd. The diagram shows which branches have too many sites and which have too few. |
+| [Give the demon a choice](Edition/Chapters/Choices.md) | On 210, choose two and three before seeing five and seven. The best chance of emptying both windows is $2/35$. Choosing last raises it to $7/35$. |
+| [Combine two bounds](Edition/Chapters/Transport.md#L275) | On six centres, each bound alone allows a void. Taking the stronger one at each prime forces survival. |
+| [Change the sampling weights](Edition/Chapters/Wide.md) | Choose any probability weights on the Legendre window. For large prime cutoffs the signed representation of the shuffled half-turn votes still has an exponential cost. |
+| [Keep one prime flag](Edition/Chapters/Harmonics.md#HARM.EX001) | At 10080, balance a test for odd factors against a divisor test. The two answers are exchangeable until we keep a bit from three. Then the displacement is $128/311$. |
+| [Shuffle the two reports](Edition/Chapters/Harmonics.md#HARM.THM009) | At the Robin rate a signed extension to four positions retains the strict comparison at every integer above 5040. Asking if it always comes out on the same side is equivalent to RH. |
 
 ![One progression at three resolutions](Figures/Original/CRT-progression.svg)
 
@@ -24,7 +76,7 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 ## Working manuscript
 
-[The first edition](Sessions/068.md) brings together the foreword, introduction and 27 chapters, including all 969 numbered entries. The [builder](Tools/edition_reader.py) places a searchable, self-contained book outside this repository. Open a result to follow links to its proof, examples, diagrams, cited results and partial Lean checks.
+[The first edition, v0.1](https://github.com/IdrissAberkane/Primorial_Theory/releases/tag/v0.1), brought together the foreword, introduction and 27 chapters with [969 numbered entries](Sessions/068.md). The [v0.2 edition](Edition/README.md) adds 801 supplementary results and 3,704 chart rows. Open a result to follow links to its proof, examples, diagrams, cited results and partial Lean checks.
 
 [Peano rigidity and the two parking problems](Sessions/066.1.md) connects the revised foreword to the proofs in Chapters 2 and 23. The [offline reader](Tools/proof_reader.py) accepts the flag `--foreword-first` to open with Euclid’s argument. Choose any of the three starts in the table to follow six consecutive marks around the wheel of thirty.
 
@@ -32,7 +84,7 @@ The same 18 observations give exact balance modulo 3 and a visible defect modulo
 
 [Six readings in arithmetic](Sessions/065.md) joins the foreword and selections from Chapters 1, 8, 11, 19, 23 and 27 in one offline HTML file. The [typesetting pass](Tools/edition_math.py) checks the source of every mathematical expression. The [reader](Tools/math_reader.py) brings the worked examples and diagrams together.
 
-[Before Euclid added one](Foundations/FOREWORD.md) opens the v.0.1 edition. [Session 064.2](Sessions/064.2.md) gives the build and tests for the standalone foreword, its tensor and matrix, and the block of 30,030 integers. The [edition history](CHANGELOG.md) records changes across releases.
+The foreword [Before Euclid added one](Foundations/FOREWORD.md) first appeared in v0.1. [Session 064.2](Sessions/064.2.md) gives the build and tests for the standalone foreword, its tensor and matrix, and the block of 30,030 integers. The [edition history](CHANGELOG.md) records changes across releases.
 
 [Session 064](Sessions/064.md) adds a standalone [navigation atlas](Tools/navigation_reader.py) with a worked route through Books VII–IX, introductions, result summaries, definitions, dependencies, equations, figures and formal checks. The [anchor register](Ledger/navigation.tsv) and [round trips](Ledger/navigation-links.tsv) are generated from the edition. The full chapter proofs remain in their editable files.
 
@@ -148,17 +200,17 @@ Each of the original 24 chapter files contains the assignment approved in the [c
 
 [Chapter 25 · Arithmetic volumes and the cost of a counterexample](Chapters/CH25.md) opens Book IX. Part I measures the deficit from a last twin prime pair. It bounds the share of empty translates and gives a condition for adding the information costs at different scales. [Part II](Chapters/CH25.md#paired-windows) covers Goldbach, Sophie Germain and consecutive gaps. In the Goldbach experiment, almost every profinite translation has row ratios tending to one. At each integer shift the ratio of sums tends to $e^{2\gamma}/4$. [Part III](Chapters/CH25.md#landau-windows) compares open square gaps with their first column $m^2+1$, derives the density for polynomial root menus with the stated inputs and treats the price of an empty row under a shift of the square root. [Part IV](Chapters/CH25.md#exponential-windows) gives a prime Sierpiński progression, contrasts full Proth rows with the Pierpont exponent lattice and proves the ratio $(e^\gamma/2)^k$ for full-dimensional averages of order $k$. The corresponding fixed-gap asymptotics remain open in general. [Part V](Chapters/CH25.md#mirrors-cubes) proves the one-bit test for Egyptian fractions, counts independent divisor reflections and compares the costs of absence and excess for three signed cubes. [Part VI](Chapters/CH25.md#prime-witnesses) closes Chapter 25 with Mersenne and Fibonacci trials. Requiring a distinct factor on every prime row in a dyadic block costs asymptotically $X/\log 2$ bits under a common shift. A construction with Mersenne growth shows that strong divisibility still permits arbitrary prime-index patterns. [Session 035](Sessions/035.md) records the checks and the closing comparison of prices.
 
-[Chapter 26 · Riemann, Robin and the layers of a primorial](Chapters/CH26.md) reduces Robin’s test to strict abundancy records starting at 10080. [Section II](Chapters/CH26.md#primorial-layers) gives the unique nested primorial form of these records and the first exception to a factorial description. [Section III](Chapters/CH26.md#projective-haar) counts a complete CRT period inside a product of projective spaces. Its share is exactly $n/\sigma(n)$. This gives a test for convergence to Euler’s constant and a separate strict inequality equivalent to the Riemann hypothesis. [Session 036](Sessions/036.md) records the checks.
+[Chapter 26 · Riemann, Robin and the layers of a primorial](Chapters/CH26.md) reduces Robin’s test to strict abundancy records starting at 10080. [Section II](Chapters/CH26.md#primorial-layers) gives the unique nested primorial form of these records and the first exception to a factorial description. [Section III](Chapters/CH26.md#projective-haar) counts a complete CRT period inside a product of projective spaces. Its share is exactly $n/\sigma(n)$. This gives a test for convergence to Euler’s constant and a separate strict inequality equivalent to the Riemann hypothesis (RH). [Levent Alpöge and Claude proved RH](https://alpo.ge/remark.pdf). The [Lean community describes the formal verification](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/). By Robin’s criterion, $\sigma(n)<e^\gamma n\log\log n$ for every integer $n>5040$. [Session 036](Sessions/036.md) records the checks.
 
-[Section IV](Chapters/CH26.md#harmonic-window) gives the fixed harmonic half-window. At every required record, Robin’s inequality holds precisely when the mass in that window exceeds $e^{-\gamma}/2$. [Section V](Chapters/CH26.md#dickman-window) gives the Dickman limit and locates the largest discrepancy near $1+\gamma/\log p$. The sign at one half remains open. [Session 037](Sessions/037.md) records the estimates and their checks.
+[Section IV](Chapters/CH26.md#harmonic-window) gives the fixed harmonic half-window. At every required record, Robin’s inequality holds precisely when the mass in that window exceeds $e^{-\gamma}/2$. [Section V](Chapters/CH26.md#dickman-window) gives the Dickman limit and locates the largest discrepancy near $1+\gamma/\log p$. Robin’s criterion gives the strict excess at one half for every such record. [Session 037](Sessions/037.md) records the estimates and their checks.
 
 [Section VI](Chapters/CH26.md#fixed-support) gives a finite search at each largest prime $p\ge13$. Every optimum divides every optimum at a larger prime. [Section VII](Chapters/CH26.md#optimal-layers) gives the sharp cost $C_p\sim 2\sqrt2/(\sqrt p\log p)$ and locates the last prime receiving a $j$th copy at $(jp)^{1/j}$ to leading order for each fixed $j\ge2$. [Session 038](Sessions/038.md) records the calculations.
 
-[Section VIII](Chapters/CH26.md#signed-margin) extends the half-window identity to every optimizing integer and computes the gap $C_p-E_p$. The same question can be asked using only the $3m$ prime counts between successive squares from $m^2$ to $16m^2$. [Section IX](Chapters/CH26.md#margin-spectrum) proves that RH is equivalent to the weighted sum $L_m$ in (248) being less than one for all sufficiently large $m$. That assertion remains open. Under RH the limiting Fourier coefficients of these counts recover the ordinates and multiplicities of the zeros. [Session 039](Sessions/039.md) records the inputs and checks.
+[Section VIII](Chapters/CH26.md#signed-margin) extends the half-window identity to every optimizing integer and computes the gap $C_p-E_p$. The same question can be asked using only the $3m$ prime counts between successive squares from $m^2$ to $16m^2$. [Section IX](Chapters/CH26.md#margin-spectrum) proves that RH is equivalent to the weighted sum $L_m$ in (248) being less than one for all sufficiently large $m$. The proof of RH therefore gives this eventual bound. The limiting Fourier coefficients of these counts recover the ordinates and multiplicities of the zeros. [Session 039](Sessions/039.md) records the inputs and checks.
 
 [Chapter 27 · The Primorial Conjecture and Primorial Logic](Chapters/CH27.md) opens with the least relative entropy required to force either answer. [Section II](Chapters/CH27.md#common-address) gives the exact prices for a second twin sieve on the same address. At every primorial starting at six, shift six gives the smallest positive overlap. Equations (34)–(38) bound the change in cost and recover the joint table from the masses and their disagreement. [Session 040](Sessions/040.md) records the checks.
 
-[Section III](Chapters/CH27.md#two-readings) reads the first zero and the first nonzero on the same odd prime coordinates. [Section IV](Chapters/CH27.md#interval-code) gives an interval of values in one reading and exact recovery of every membership bit in the other. [Section V](Chapters/CH27.md#code-modulus) computes the modulus of continuity of the conversion. At radius $1/M_k$ the modulus equals $\varphi(M_k)/M_k$. [Section VI](Chapters/CH27.md#robin-continuity) expresses Robin’s criterion as the strict bound (83), which remains open. [Session 041](Sessions/041.md) records the checks and the offline HTML reading copy.
+[Section III](Chapters/CH27.md#two-readings) reads the first zero and the first nonzero on the same odd prime coordinates. [Section IV](Chapters/CH27.md#interval-code) gives an interval of values in one reading and exact recovery of every membership bit in the other. [Section V](Chapters/CH27.md#code-modulus) computes the modulus of continuity of the conversion. At radius $1/M_k$ the modulus equals $\varphi(M_k)/M_k$. [Section VI](Chapters/CH27.md#robin-continuity) transfers Robin’s inequality to the strict bound (83) for every integer $n>5040$. [Session 041](Sessions/041.md) records the checks and the offline HTML reading copy.
 
 [Section VII](Chapters/CH27.md#ordered-trials) recovers countable quantifiers from ordered limits on one integer modulo $M_k^L$. [Section VIII](Chapters/CH27.md#order-of-limits) shows how the same finite comparison yields opposite truths. With equal list lengths the first nonzero probabilities have every subsequential limit from zero to one quarter, while the first zero probabilities tend to one half. [Section IX](Chapters/CH27.md#recoding) gives the sharp cost of independent repetition and states the open Primorial Conjecture. [Session 042](Sessions/042.md) records the checks and the expanded HTML reading copy.
 
@@ -231,12 +283,17 @@ The check compares each derived file against a fresh reconstruction in memory. I
 
 ## Delivery
 
-The [grand roadmap](GRAND_ROADMAP.md) records the source coverage audit, proposed ninth book, numbered work sequence and release checks. The [session record](Sessions/029.md) gives the reproducible inventory and verification scope.
+The [standalone book](https://github.com/IdrissAberkane/Primorial_Theory/releases/download/v0.2/Primorial_Theory.html) contains the figures, interactive experiments, searchable index and proof links. A browser with native MathML is enough. Following a link to an external paper requires an internet connection.
 
-The [assembly specification](Foundations/ASSEMBLY.md) calls for **one self-contained offline HTML file**. Rebuild the book with Python and Pandoc from the manuscript root. Node is used for the two optional event tests. The reader needs only a browser with native MathML.
+The [v0.2 reader bundle](https://github.com/IdrissAberkane/Primorial_Theory/releases/download/v0.2/Primorial_Theory-v0.2.zip) adds a seven-chapter FINOGA introduction and a searchable guide that ranks lemmas and theorems by use and power. To check the extracted files, run `shasum -a 256 -c SHA256SUMS` on macOS or `sha256sum -c SHA256SUMS` on Linux in the directory containing `SHA256SUMS`. Expect one `OK` for each of the three HTML files.
 
-~~~sh
-python3 -B Tools/edition_reader.py /tmp/Primorial_Theory.html
-node Tools/test_foreword.cjs /tmp/Primorial_Theory.html
-node Tools/test_lookup.cjs /tmp/Primorial_Theory.html
-~~~
+To rebuild from [the tagged source](https://github.com/IdrissAberkane/Primorial_Theory/tree/v0.2), install the [build dependencies](Edition/README.md#reproduce-the-book-locally) and run these commands from the repository root with a fresh `../Build/finoga-v02/readers` destination.
+
+```sh
+python3 -B Tools/project.py check --full --jobs 4
+python3 -B Edition/check.py
+python3 -B Edition/snapshot.py finoga-v02
+python3 -B Edition/snapshot.py finoga-v02 --check
+```
+
+The [snapshot utility](Edition/snapshot.py) copies the integrated book, builds its two companion readers and verifies the links between them. To check an existing snapshot, use only the last command. See the [edition guide](Edition/README.md#finoga-and-the-proof-guide) for the ranking and browser checks.

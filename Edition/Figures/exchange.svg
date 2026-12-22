@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" role="img" aria-labelledby="title description">
+<title id="title">The Legendre interval at seventeen</title>
+<desc id="description">Guaranteed survivors rise from zero to three to five. Across all completions the minimum is seven. The actual count is fifteen.</desc>
+<rect width="640" height="370" fill="#faf7ef" rx="8"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#183840">
+<text x="320" y="39" text-anchor="middle" fill="#183840" font-size="27" font-weight="700">Of the 27 centres left by five</text>
+<text x="325" y="82" text-anchor="middle" fill="#096352" font-size="21" font-weight="700">All phases</text>
+<text x="515" y="82" text-anchor="middle" fill="#873628" font-size="21" font-weight="700">Physical</text>
+<text x="115" y="127" text-anchor="middle" fill="#183840" font-size="21" font-weight="400">Any two bins</text>
+<text x="325" y="120" text-anchor="middle" fill="#096352" font-size="23" font-weight="700">0</text>
+<path d="M250 135h150" stroke="#deded7" stroke-width="8"/>
+<path d="M250 135h0" stroke="#096352" stroke-width="8"/>
+<text x="515" y="126" text-anchor="middle" fill="#183840" font-size="22" font-weight="400">—</text>
+<text x="115" y="185" text-anchor="middle" fill="#183840" font-size="21" font-weight="400">Keep the spacing</text>
+<text x="325" y="178" text-anchor="middle" fill="#096352" font-size="23" font-weight="700">3</text>
+<path d="M250 193h150" stroke="#deded7" stroke-width="8"/>
+<path d="M250 193h30" stroke="#096352" stroke-width="8"/>
+<text x="515" y="178" text-anchor="middle" fill="#873628" font-size="23" font-weight="700">9</text>
+<path d="M440 193h150" stroke="#deded7" stroke-width="8"/>
+<path d="M440 193h90" stroke="#873628" stroke-width="8"/>
+<text x="115" y="243" text-anchor="middle" fill="#183840" font-size="21" font-weight="400">Read seven first</text>
+<text x="325" y="236" text-anchor="middle" fill="#096352" font-size="23" font-weight="700">5</text>
+<path d="M250 251h150" stroke="#deded7" stroke-width="8"/>
+<path d="M250 251h50" stroke="#096352" stroke-width="8"/>
+<text x="515" y="236" text-anchor="middle" fill="#873628" font-size="23" font-weight="700">14</text>
+<path d="M440 251h150" stroke="#deded7" stroke-width="8"/>
+<path d="M440 251h140" stroke="#873628" stroke-width="8"/>
+<text x="115" y="301" text-anchor="middle" fill="#183840" font-size="21" font-weight="400">Complete count</text>
+<text x="325" y="294" text-anchor="middle" fill="#096352" font-size="23" font-weight="700">7</text>
+<path d="M250 309h150" stroke="#deded7" stroke-width="8"/>
+<path d="M250 309h70" stroke="#096352" stroke-width="8"/>
+<text x="515" y="294" text-anchor="middle" fill="#873628" font-size="23" font-weight="700">15</text>
+<path d="M440 309h150" stroke="#deded7" stroke-width="8"/>
+<path d="M440 309h150" stroke="#873628" stroke-width="8"/>
+<text x="320" y="347" text-anchor="middle" fill="#183840" font-size="20" font-weight="400">Last row shows the minimum and the actual count.</text>
+</g></svg>

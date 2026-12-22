@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="580" viewBox="0 0 1060 580" role="img" aria-labelledby="name description">
+<title id="name">Two orders at the same receiver</title>
+<desc id="description">At length nine the base-five repunit is 31 times 19 times 829. The base-seven repunit is 3 squared times 19 times 37 times 1063. One factor of 19 comes from the ninth cyclotomic polynomial at 5 and one from the third at 7. Each of the two layers at 7 also supplies one factor of 3.</desc>
+<rect width="1060" height="580" rx="14" fill="#faf9f2"/>
+<g fill="#163947" font-family="Helvetica,Arial,sans-serif">
+  <text x="32" y="39" font-size="16" font-weight="bold" letter-spacing="2" fill="#08695f">THE MERSENNE FOREST   /   REPUNITS OF LENGTH 9</text>
+  <text x="31" y="83" font-family="Georgia,serif" font-size="35">Two orders at the same receiver</text>
+  <text x="1028" y="82" font-family="Georgia,serif" font-size="26" text-anchor="end">R<tspan dy="6" font-size="17">b</tspan><tspan dy="-6">(9) = Φ₃(b) · Φ₉(b)</tspan></text>
+  <path d="M32 107H1028M32 462H1028" stroke="#adc6c0" stroke-width="1.5"/>
+  <g fill="#3c5965" font-size="15" font-weight="bold" letter-spacing="1.6">
+    <text x="33" y="140">DIVISOR SUM</text>
+    <text x="305" y="140">CYCLOTOMIC FACTORS</text>
+    <text x="696" y="140" text-anchor="middle">ORDER MOD 19</text>
+    <text x="922" y="140" text-anchor="middle">IN THE PRODUCT</text>
+  </g>
+  <path d="M32 305H600M259 168V441" stroke="#c6d6d1" stroke-width="1.5"/>
+  <g font-family="Georgia,serif">
+    <text x="32" y="224" font-size="33">R₅(9)</text>
+    <text x="32" y="265" font-size="24">= 31 · 19 · 829</text>
+    <text x="32" y="366" font-size="33">R₇(9)</text>
+    <text x="32" y="407" font-size="24">= 3² · 19 · 37 · 1063</text>
+  </g>
+  <g stroke="#85aba3" stroke-width="2.5" stroke-linecap="round" fill="none">
+    <path d="M297 196H290Q280 196 280 206V254Q280 264 290 264H297"/>
+    <path d="M297 346H290Q280 346 280 356V404Q280 414 290 414H297"/>
+  </g>
+  <g font-family="Georgia,serif" font-size="27">
+    <text x="310" y="205">Φ₃(5) = 31</text>
+    <text x="310" y="273" textLength="157" lengthAdjust="spacingAndGlyphs">Φ₉(5) = 829 ·</text>
+    <text x="310" y="355">Φ₃(7) =</text>
+    <text x="310" y="423">Φ₉(7) =</text>
+    <text x="457" y="355">·</text>
+    <text x="457" y="423">· 37 · 1063</text>
+  </g>
+  <g fill="#fbe8d9" stroke="#c08560" stroke-width="1.5">
+    <rect x="413" y="324" width="36" height="44" rx="8"/>
+    <rect x="413" y="392" width="36" height="44" rx="8"/>
+  </g>
+  <g fill="#95421f" text-anchor="middle" font-size="25" font-weight="bold">
+    <text x="431" y="355">3</text><text x="431" y="423">3</text>
+  </g>
+  <g fill="#dcefe9" stroke="#307e71" stroke-width="1.5">
+    <rect x="476" y="242" width="55" height="44" rx="8"/>
+    <rect x="476" y="324" width="55" height="44" rx="8"/>
+  </g>
+  <g text-anchor="middle" font-weight="bold" fill="#08695f">
+    <text x="503.5" y="273" font-size="25">19</text>
+    <text x="503.5" y="355" font-size="25">19</text>
+    <text x="686" y="238" font-size="21">5 has order 9</text>
+    <text x="686" y="388" font-size="21">7 has order 3</text>
+  </g>
+  <g fill="none" stroke="#147363" stroke-width="3" stroke-linecap="round">
+    <path d="M541 264H742C776 264 777 283 801 283"/>
+    <path d="M541 346H742C776 346 777 327 801 327"/>
+  </g>
+  <path d="M798 276L813 283 798 290ZM798 320L813 327 798 334Z" fill="#147363"/>
+  <rect x="819" y="216" width="206" height="178" rx="13" fill="#163947"/>
+  <g text-anchor="middle">
+    <text x="922" y="257" fill="#c6e7dc" font-size="19">19 · 19</text>
+    <text x="922" y="325" fill="#ffffff" font-family="Georgia,serif" font-size="61">19²</text>
+    <text x="922" y="366" fill="#d9efe8" font-size="18">One from each sum</text>
+  </g>
+  <path d="M34 490V551" stroke="#ae5833" stroke-width="4" stroke-linecap="round"/>
+  <text x="51" y="510" fill="#95421f" font-size="21" font-weight="bold">Why 3 occurs twice</text>
+  <text x="51" y="544" font-size="19">Since 7 ≡ 1 (mod 3), lifting the exponent gives one factor of 3 in each layer.</text>
+  <text x="1025" y="510" fill="#95421f" font-family="Georgia,serif" font-size="24" text-anchor="end">v₃(Φ₃(7)) = v₃(Φ₉(7)) = 1</text>
+</g>
+</svg>

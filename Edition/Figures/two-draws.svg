@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="828" height="555" viewBox="0 0 828 555" role="img" aria-labelledby="role-title role-desc">
+<title id="role-title">How much of a missing half can we see?</title>
+<desc id="role-desc">Keep 1 and 3 out of four equal votes at 1, 3, 5 and 7. The two tables show each ordered cell count minus its reversal in units of one eighth. Four positive counts fall to three on merging 1 and 7 modulo three. Only two remain after summing each row.</desc>
+<rect width="828" height="555" rx="14" fill="#f3f5ef"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#143543">
+<text x="32" y="38" text-anchor="start" fill="#056960" font-weight="bold" font-size="17" letter-spacing="1.8">FINOGA · THE TWO DRAWS</text>
+<text x="32" y="82" text-anchor="start" fill="#143543" font-weight="bold" font-size="35" font-family="Georgia, serif">How much of a missing half can we see?</text>
+<text x="32" y="118" text-anchor="start" fill="#143543" font-weight="normal" font-size="20" >Draw the row from {1, 3} and the column from {1, 3, 5, 7}, independently.</text>
+<text x="32" y="146" text-anchor="start" fill="#143543" font-weight="normal" font-size="20" >Subtract the reversed table. Each unit is one eighth of the probability.</text>
+<text x="45" y="196" text-anchor="start" fill="#143543" font-weight="bold" font-size="21" >1   Keep the integers</text>
+<text x="99" y="233" text-anchor="middle" fill="#143543" font-weight="bold" font-size="18" >1</text>
+<text x="49" y="273" text-anchor="middle" fill="#143543" font-weight="bold" font-size="18" >1</text>
+<rect x="73" y="247" width="52" height="40" rx="6" fill="#e2e8e4" data-value="0"/>
+<text x="99" y="274" text-anchor="middle" fill="#445954" font-weight="bold" font-size="20" >0</text>
+<rect x="133" y="247" width="52" height="40" rx="6" fill="#e2e8e4" data-value="0"/>
+<text x="159" y="274" text-anchor="middle" fill="#445954" font-weight="bold" font-size="20" >0</text>
+<rect x="193" y="247" width="52" height="40" rx="6" fill="#08645e" data-value="1"/>
+<text x="219" y="274" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >+1</text>
+<rect x="253" y="247" width="52" height="40" rx="6" fill="#08645e" data-value="1"/>
+<text x="279" y="274" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >+1</text>
+<text x="159" y="233" text-anchor="middle" fill="#143543" font-weight="bold" font-size="18" >3</text>
+<text x="49" y="319" text-anchor="middle" fill="#143543" font-weight="bold" font-size="18" >3</text>
+<rect x="73" y="293" width="52" height="40" rx="6" fill="#e2e8e4" data-value="0"/>
+<text x="99" y="320" text-anchor="middle" fill="#445954" font-weight="bold" font-size="20" >0</text>
+<rect x="133" y="293" width="52" height="40" rx="6" fill="#e2e8e4" data-value="0"/>
+<text x="159" y="320" text-anchor="middle" fill="#445954" font-weight="bold" font-size="20" >0</text>
+<rect x="193" y="293" width="52" height="40" rx="6" fill="#08645e" data-value="1"/>
+<text x="219" y="320" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >+1</text>
+<rect x="253" y="293" width="52" height="40" rx="6" fill="#08645e" data-value="1"/>
+<text x="279" y="320" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >+1</text>
+<text x="219" y="233" text-anchor="middle" fill="#143543" font-weight="bold" font-size="18" >5</text>
+<text x="49" y="365" text-anchor="middle" fill="#143543" font-weight="bold" font-size="18" >5</text>
+<rect x="73" y="339" width="52" height="40" rx="6" fill="#a14021" data-value="-1"/>
+<text x="99" y="366" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >−1</text>
+<rect x="133" y="339" width="52" height="40" rx="6" fill="#a14021" data-value="-1"/>
+<text x="159" y="366" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >−1</text>
+<rect x="193" y="339" width="52" height="40" rx="6" fill="#e2e8e4" data-value="0"/>
+<text x="219" y="366" text-anchor="middle" fill="#445954" font-weight="bold" font-size="20" >0</text>
+<rect x="253" y="339" width="52" height="40" rx="6" fill="#e2e8e4" data-value="0"/>
+<text x="279" y="366" text-anchor="middle" fill="#445954" font-weight="bold" font-size="20" >0</text>
+<text x="279" y="233" text-anchor="middle" fill="#143543" font-weight="bold" font-size="18" >7</text>
+<text x="49" y="411" text-anchor="middle" fill="#143543" font-weight="bold" font-size="18" >7</text>
+<rect x="73" y="385" width="52" height="40" rx="6" fill="#a14021" data-value="-1"/>
+<text x="99" y="412" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >−1</text>
+<rect x="133" y="385" width="52" height="40" rx="6" fill="#a14021" data-value="-1"/>
+<text x="159" y="412" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >−1</text>
+<rect x="193" y="385" width="52" height="40" rx="6" fill="#e2e8e4" data-value="0"/>
+<text x="219" y="412" text-anchor="middle" fill="#445954" font-weight="bold" font-size="20" >0</text>
+<rect x="253" y="385" width="52" height="40" rx="6" fill="#e2e8e4" data-value="0"/>
+<text x="279" y="412" text-anchor="middle" fill="#445954" font-weight="bold" font-size="20" >0</text>
+<text x="419" y="196" text-anchor="start" fill="#143543" font-weight="bold" font-size="21" >2   Merge 1 and 7 modulo three</text>
+<text x="473" y="233" text-anchor="middle" fill="#143543" font-weight="bold" font-size="18" >1</text>
+<text x="423" y="273" text-anchor="middle" fill="#143543" font-weight="bold" font-size="18" >1</text>
+<rect x="447" y="247" width="52" height="40" rx="6" fill="#e2e8e4" data-value="0"/>
+<text x="473" y="274" text-anchor="middle" fill="#445954" font-weight="bold" font-size="20" >0</text>
+<rect x="507" y="247" width="52" height="40" rx="6" fill="#a14021" data-value="-1"/>
+<text x="533" y="274" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >−1</text>
+<rect x="567" y="247" width="52" height="40" rx="6" fill="#08645e" data-value="1"/>
+<text x="593" y="274" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >+1</text>
+<rect x="660" y="247" width="52" height="40" rx="6" fill="#e2e8e4" data-value="0"/>
+<text x="686" y="274" text-anchor="middle" fill="#445954" font-weight="bold" font-size="20" >0</text>
+<text x="533" y="233" text-anchor="middle" fill="#143543" font-weight="bold" font-size="18" >0</text>
+<text x="423" y="319" text-anchor="middle" fill="#143543" font-weight="bold" font-size="18" >0</text>
+<rect x="447" y="293" width="52" height="40" rx="6" fill="#08645e" data-value="1"/>
+<text x="473" y="320" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >+1</text>
+<rect x="507" y="293" width="52" height="40" rx="6" fill="#e2e8e4" data-value="0"/>
+<text x="533" y="320" text-anchor="middle" fill="#445954" font-weight="bold" font-size="20" >0</text>
+<rect x="567" y="293" width="52" height="40" rx="6" fill="#08645e" data-value="1"/>
+<text x="593" y="320" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >+1</text>
+<rect x="660" y="293" width="52" height="40" rx="6" fill="#08645e" data-value="2"/>
+<text x="686" y="320" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >+2</text>
+<text x="593" y="233" text-anchor="middle" fill="#143543" font-weight="bold" font-size="18" >2</text>
+<text x="423" y="365" text-anchor="middle" fill="#143543" font-weight="bold" font-size="18" >2</text>
+<rect x="447" y="339" width="52" height="40" rx="6" fill="#a14021" data-value="-1"/>
+<text x="473" y="366" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >−1</text>
+<rect x="507" y="339" width="52" height="40" rx="6" fill="#a14021" data-value="-1"/>
+<text x="533" y="366" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >−1</text>
+<rect x="567" y="339" width="52" height="40" rx="6" fill="#e2e8e4" data-value="0"/>
+<text x="593" y="366" text-anchor="middle" fill="#445954" font-weight="bold" font-size="20" >0</text>
+<rect x="660" y="339" width="52" height="40" rx="6" fill="#a14021" data-value="-2"/>
+<text x="686" y="366" text-anchor="middle" fill="white" font-weight="bold" font-size="20" >−2</text>
+<line x1="642" y1="214" x2="642" y2="383" stroke="#799691" stroke-width="1.5"/>
+<text x="686" y="233" text-anchor="middle" fill="#143543" font-weight="bold" font-size="18" >Sum</text>
+<text x="419" y="415" text-anchor="start" fill="#143543" font-weight="bold" font-size="21" >3   Read the row sums alone</text>
+<line x1="32" y1="449" x2="796" y2="449" stroke="#799691" stroke-width="1.5"/>
+<text x="32" y="483" text-anchor="start" fill="#143543" font-weight="normal" font-size="20" >Add just the positive entries to obtain the exchange cost.</text>
+<text x="32" y="523" text-anchor="start" fill="#056960" font-weight="bold" font-size="23" >Integers   4/8</text>
+<text x="270" y="523" text-anchor="start" fill="#056960" font-weight="bold" font-size="23" >Residue pairs   3/8</text>
+<text x="554" y="523" text-anchor="start" fill="#056960" font-weight="bold" font-size="23" >First report   2/8</text>
+</g>
+</svg>

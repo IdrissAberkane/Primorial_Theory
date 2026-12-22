@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="501" viewBox="0 0 940 501" role="img" aria-labelledby="threshold-title threshold-desc">
+<title id="threshold-title">Two marks, two different limits</title><desc id="threshold-desc">On ten sites the unrestricted best spacing gives a peak error of four fifths. Requiring one parity and two consecutive residues modulo five gives gaps of four and six. The empty arc from five to nine is short by one.</desc>
+<style>text{font-family:system-ui,sans-serif;fill:#17394b;font-size:19px;font-variant-numeric:tabular-nums}.head{font-size:27px;font-weight:720}.note{font-size:17px;fill:#3b5969}.caps{font-size:15px;font-weight:750;letter-spacing:1px;fill:#496474}.big{font-size:24px;font-weight:700}.green{fill:#06695e;font-weight:700}.white{fill:white;font-weight:700}.red{fill:#a83e1f;font-weight:700}.mid{font-weight:680}.small{font-size:16px}</style>
+<rect width="940" height="501" rx="16" fill="#f3f6f1"/>
+<text x="28" y="44" class="head" text-anchor="start">How evenly can two marks be placed?</text>
+<text x="28" y="79" class="note" text-anchor="start">Ten sites on a circle   ·   Each five-site arc has expected count one.</text>
+<rect x="18" y="98" width="904" height="169" rx="8" fill="white"/>
+<text x="40" y="135" class="mid" text-anchor="start">Arbitrary placement</text>
+<text x="895" y="135" class="green" text-anchor="end">Peak error   4/5</text>
+<rect x="466" y="148" width="432" height="66" rx="8" fill="#cfe8df"/>
+<rect x="40" y="153" width="80" height="56" rx="8" fill="#075f57"/>
+<text x="80" y="188" class="white big" text-anchor="middle">0</text>
+<rect x="126" y="153" width="80" height="56" rx="8" fill="#edf2f2"/>
+<text x="166" y="188" class="note" text-anchor="middle">1</text>
+<rect x="212" y="153" width="80" height="56" rx="8" fill="#edf2f2"/>
+<text x="252" y="188" class="note" text-anchor="middle">2</text>
+<rect x="298" y="153" width="80" height="56" rx="8" fill="#edf2f2"/>
+<text x="338" y="188" class="note" text-anchor="middle">3</text>
+<rect x="384" y="153" width="80" height="56" rx="8" fill="#edf2f2"/>
+<text x="424" y="188" class="note" text-anchor="middle">4</text>
+<rect x="470" y="153" width="80" height="56" rx="8" fill="#075f57"/>
+<text x="510" y="188" class="white big" text-anchor="middle">5</text>
+<rect x="556" y="153" width="80" height="56" rx="8" fill="#f3fcf8"/>
+<text x="596" y="188" class="note" text-anchor="middle">6</text>
+<rect x="642" y="153" width="80" height="56" rx="8" fill="#f3fcf8"/>
+<text x="682" y="188" class="note" text-anchor="middle">7</text>
+<rect x="728" y="153" width="80" height="56" rx="8" fill="#f3fcf8"/>
+<text x="768" y="188" class="note" text-anchor="middle">8</text>
+<rect x="814" y="153" width="80" height="56" rx="8" fill="#f3fcf8"/>
+<text x="854" y="188" class="note" text-anchor="middle">9</text>
+<text x="40" y="246" class="note" text-anchor="start">Two gaps of five</text>
+<text x="891" y="246" class="green" text-anchor="end">Sites 5 to 9 contain one mark</text>
+<rect x="18" y="281" width="904" height="169" rx="8" fill="white"/>
+<text x="40" y="318" class="mid" text-anchor="start">One parity and two adjacent residues modulo five</text>
+<text x="895" y="318" class="red" text-anchor="end">Peak error   1</text>
+<rect x="466" y="331" width="432" height="66" rx="8" fill="#f8e0ce"/>
+<rect x="40" y="336" width="80" height="56" rx="8" fill="#075f57"/>
+<text x="80" y="371" class="white big" text-anchor="middle">0</text>
+<rect x="126" y="336" width="80" height="56" rx="8" fill="#edf2f2"/>
+<text x="166" y="371" class="note" text-anchor="middle">1</text>
+<rect x="212" y="336" width="80" height="56" rx="8" fill="#edf2f2"/>
+<text x="252" y="371" class="note" text-anchor="middle">2</text>
+<rect x="298" y="336" width="80" height="56" rx="8" fill="#edf2f2"/>
+<text x="338" y="371" class="note" text-anchor="middle">3</text>
+<rect x="384" y="336" width="80" height="56" rx="8" fill="#075f57"/>
+<text x="424" y="371" class="white big" text-anchor="middle">4</text>
+<rect x="470" y="336" width="80" height="56" rx="8" fill="#fff5ee"/>
+<text x="510" y="371" class="note" text-anchor="middle">5</text>
+<rect x="556" y="336" width="80" height="56" rx="8" fill="#fff5ee"/>
+<text x="596" y="371" class="note" text-anchor="middle">6</text>
+<rect x="642" y="336" width="80" height="56" rx="8" fill="#fff5ee"/>
+<text x="682" y="371" class="note" text-anchor="middle">7</text>
+<rect x="728" y="336" width="80" height="56" rx="8" fill="#fff5ee"/>
+<text x="768" y="371" class="note" text-anchor="middle">8</text>
+<rect x="814" y="336" width="80" height="56" rx="8" fill="#fff5ee"/>
+<text x="854" y="371" class="note" text-anchor="middle">9</text>
+<text x="40" y="429" class="note" text-anchor="start">Gaps of four and six</text>
+<text x="891" y="429" class="red" text-anchor="end">Sites 5 to 9 contain no mark</text>
+<text x="27" y="482" class="note" text-anchor="start">Dark cells pass. The shaded arc exposes the extra cost of keeping the prime tests separate.</text>
+</svg>

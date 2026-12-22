@@ -1,0 +1,513 @@
+reading	part	equation	occurrence	route	location	target_part	verdict	reason
+intro-CH02	section	CH02-eq-7	1	context	CH02.THM002	statement	preview	K in (7) counts ordered index pairs, whereas a visit contributes once to MirrorWindow even when L exceeds QR and the image has multiple lifts among visits.
+CH02.THM002	statement	CH02-eq-2	1	indirect	CH02.LEM002	statement	convention	The two congruences in (2) define the partial mirror. Here coprimality ensures global existence and uniqueness via the symmetry algebra.
+CH02.PROP001	proof	CH02-eq-2	1	indirect	CH02.LEM002	statement	identity	Each translated summand reverses on Q and stays fixed on R. Summing and adding the origin verifies both congruences of (2) with the joint centre.
+CH02.THM005	proof	CH02-eq-2	1	indirect	CH02.LEM002	statement	identity	Under x↦a+bx the reversed congruence in (2) takes centre 2a+b(L−1) and the held congruence stays fixed. The unit step makes this conjugacy invertible.
+CH02.PROP003	section	CH02-eq-7	1	context	CH02.THM002	statement	synthesis	Formula (7) measures the joint loss in visits. Divide by L for TV even when the reflected marginal is unchanged.
+CH02.PROP003	section	CH02-eq-15	1	context	CH02.THM005	statement	synthesis	Formula (15) assigns J₂(d)/(3·2^ω(d)) to each supported even parity for d>1 over a whole period, in counting norm.
+CH03.THM002	proof	CH03-eq-1	1	context	intro-CH03	section	convention	In (1) the first V run is positive. Restoring C(1)=1 permits treating it as a block CV^t₀ in the inverse trajectory.
+CH03.THM002	proof	CH03-eq-1	2	context	intro-CH03	section	convention	With that restored C, the k horizontal letters of (1) give k+1 full blocks. The deleted loop contributes two extra powers of two.
+CH03.THM003	proof	CH03-eq-1	1	context	intro-CH03	section	convention	The dimension in (1) counts V slots including zero later waits. Appending r legal A letters adds exactly r slots in the unique address.
+CH03.LEM004	plain	CH03-eq-2	1	indirect	CH03.LEM001	statement	notation	H in (2) is the stride M_w P/D_w of the output progression. The separate allowance function H(x) has no recurrence input from it.
+CH03.PROP004	statement	CH03-eq-12	1	outside	CH03.LEM004	statement	exclusion	The nine-step minimization keeps exponent and unit constraints but drops the potential inequality 2b+H(y)≤5+H(x) in (12).
+CH03.PROP004	section	CH03-eq-11	1	context	CH03.THM003	statement	synthesis	The initial-ray times in (11) are exactly those with 3^r dividing the launch half-coordinate, permitting a suffix of r consecutive A letters.
+CH03.PROP004	section	CH03-eq-14	1	context	CH03.THM004	statement	synthesis	In (14) the horizontal count and the binary bound refer to the same reached point x_n. This path comparison is separate from the nine-step table.
+CH03.PROP004	section	CH03-eq-15	1	context	CH03.THM005	statement	synthesis	Formula (15) compares binary and ternary costs at two witnesses linked by A^E. It supplies no step of the preceding dynamic program.
+intro-CH04	section	CH04-eq-9	1	context	CH04.THM003	section	preview	Formula (9) gives k=σ_D(Rh) and n=b+ℓ mod R, distinguishing the old frequency from the centred extension.
+CH04.LEM003	proof	CH04-eq-9	1	context	CH04.THM003	section	convention	The shift ℓ↦b+ℓ in (9) permutes all R labels, so Parseval over ℓ gives the energy sum over n. No slice theorem is needed.
+CH04.THM004	statement	CH04-eq-9	1	context	CH04.THM003	section	convention	The hypotheses D coprime to R and θ=k/D in (9) set the frequency of the interval kernel. They are shared section data.
+CH04.COR002	proof	CH04-eq-9	1	context	CH04.THM003	section	qualification	The length operator counts quotient classes for any factors. To identify its labels by (9) the total new modulus must be coprime to D.
+CH04.COR002	example	CH04-eq-10	1	indirect	CH04.LEM003	statement	example	In (10) the step-three progression occupies one fibre modulo 3 and h=0 aligns all phases, giving energy 3 without the unit-step interval assumption.
+CH04.LEM004	proof	CH04-eq-9	1	context	CH04.THM003	section	convention	With odd D and unit R the unique strongest weight is at n=0, hence signed k=σ_D(Rh) by (9). Observed rows also require nonextinction.
+CH04.THM007	section	CH04-eq-1	1	context	CH04.LEM001	statement	synthesis	Formula (1) selects centred signed residues of the additive step on the specified prime-power axes.
+CH04.THM007	section	CH04-eq-4	1	context	CH04.LEM002	statement	synthesis	Formula (4) relates the two permutation signs at coprime odd moduli by the parity of H_m H_n.
+CH04.THM007	section	CH04-eq-15	1	context	CH04.THM005	statement	synthesis	The chord moments (15) describe complete-block weights. Recovering a signed angle from the labelled weights requires R≥3.
+CH04.THM007	section	CH04-eq-19	1	context	CH04.THM006	statement	synthesis	The second line of (19) uses both fibre lengths M and M+1 in the orientation factor at an incomplete boundary.
+intro-CH05	intro	CH05-eq-19	1	context	CH05.THM002	statement	preview	In (19), X=√n gives n^(−7/164) with logarithmic exponent 175/82, smaller than 5/2 in (1).
+CH05.LEM006	proof	CH05-eq-14	1	outside	CH05.PROP002	statement	convention	The choice of coefficient phases agrees with the normalization in (14), including the arbitrary value at zero. The cell sum is expanded afresh.
+CH05.THM002	statement	CH05-eq-1	1	context	intro-CH05	intro	implication	The exponent of n is unchanged in passing from (19) to (1). The saving 7/164−1/24=1/984 absorbs the fixed logarithm.
+CH05.THM002	proof	CH05-eq-1	1	context	intro-CH05	intro	comparison	With γ=0 the equal-fraction term in (20) costs one power of the logarithm before taking square roots. The resulting exponent is 5/2 as in (1).
+CH05.THM002	example	CH05-eq-9	1	indirect	CH05.LEM003	statement	comparison	The first derivative-test term λ^(1/(2^d−2)) in (9) has λ of order M/W^(d−1) for the dual wave. This compares orders in the method only.
+CH05.THM003	proof	CH05-eq-14	1	outside	CH05.PROP002	statement	comparison	Cauchy is applied in the longer variable as in (14). The expansion now includes all pairs before separating nearby indices, so the earlier shifted estimate is not substituted.
+CH05.PROP003	plain	CH05-eq-1	1	context	intro-CH05	intro	qualification	The weaker sector estimate (1) follows from (19) with the elementary prime counts (5). The prime number theorem enters the separate critical-cutoff analysis.
+CH05.PROP003	plain	CH05-eq-19	1	indirect	CH05.THM002	statement	qualification	In (19), (5) controls small primes, higher powers and normalization by π(X). This note distinguishes those inputs from the critical-limit estimate.
+CH05.PROP003	plain	CH05-eq-21	1	outside	CH05.COR002	statement	qualification	The spin bound (21) divides the count discrepancy by the odd-prime row size comparable to π(X) using (5). No dependency back from the cutoff result follows.
+CH07.COR004	section	CH07-eq-39	1	context	CH07.PROP004	statement	preview	Formula (39) starts the range by specifying V and the two partial horizontal moves on which the later fork and tiling constructions operate.
+CH07.COR004	section	CH07-eq-56	1	context	CH07.COR006	example	preview	At the other endpoint (56) characterizes eventual periodicity of reached membership. The two-colour tiling is a separate construction within the range.
+CH08.COR005	plain	CH08-eq-52	1	outside	CH08.PROP005	statement	qualification	Both constants in (52) depend on fixed depth k. A height-band TV bound for that population gives no estimate uniform over unrestricted depths.
+intro-CH09	intro	CH09-eq-52	1	context	CH09.COR003	statement	preview	At v=29 the cut index is 21. The stronger coefficient and base following (52) yield 746704214 per phase, whereas (52) alone gives 743794287.
+CH09.COR003	example	CH09-eq-3	1	outside	CH09.THM001	statement	comparison	Formula (3) needs B=v−3^(r+1)≥0, so its original terminal search starts at 81 for r=3. This compares two selections.
+CH09.THM012	plain	CH11-eq-41	1	outside	CH11.LEM006	statement	comparison	Chapter 11 (41) weights all exact-V endpoints by t to the X depth and allows an infinite geometric segment for 0<t<1.
+CH09.THM012	plain	CH11-eq-44	1	outside	CH11.THM006	statement	comparison	Chapter 11 (44) bounds later weighted rows conditional on a first infinite row. It does not assert such a row or impose termination on the coordinate model.
+CH09.THM019	example	CH09-eq-98	1	outside	CH09.PROP008	statement	comparison	The minima (98) allow the letters to vary under an X ceiling for −1 modulo 243. They do not measure fixed CA at the larger precision 3^13.
+CH09.THM020	proof	CH09-eq-94	1	outside	CH09.THM018	proof	example	The bound beginning at (94) is needed only for the least representative in the numerical illustration. The carrier construction allows another representative.
+CH09.THM020	proof	CH09-eq-97	1	outside	CH09.THM018	example	example	The endpoint (97) finishes the reach verification for the example. Existence for the general construction is independent of that choice.
+CH09.COR007	example	CH09-eq-116	1	indirect	CH09.THM021	statement	qualification	Table (116) concerns phases reached under a cap of eight Vs without a fixed X count. It is a finite comparison, separate from the exact-count asymptotic construction.
+intro-CH10	intro	CH10-eq-12	1	context	CH10.COR001	statement	preview	Under coprime step and proper refinement, equality in (12) holds only for one observation or a whole number of fine periods.
+intro-CH10	intro	CH10-eq-18	1	context	CH10.THM004	statement	preview	Formula (18) states the universal relative-entropy identity for fixed transition and positive reference law, the hypothesis of the converse.
+intro-CH10	intro	CH10-eq-20	1	context	CH10.THM004	proof	preview	In (20) the normalized-column moments separate distinct slopes. Together with stationarity this recovers block resampling.
+intro-CH10	intro	CH10-eq-51	1	context	CH10.THM008	statement	preview	With a fixed sign and finitely many distinct triples, (51) gives the product law of inverse positions under uniform cell sampling, the input to the overlap limit.
+intro-CH10	intro	CH10-eq-59	1	context	CH10.THM010	statement	preview	Equation (59) identifies the common vanishing criterion (k−r)+T→∞ for energy, entropy deficit and TV under uniform consecutive independent waits.
+intro-CH11	intro	CH11-eq-45	1	context	CH11.PROP006	statement	preview	The strict inequality (45) holds for each nontrivial depth threshold, every positive horizontal weight and consecutive exact-V rows through thirteen at s=γ=0.
+intro-CH11	intro	CH11-eq-3	1	context	CH11.THM001	statement	preview	In (3) differentiating the log partition gives the mean with reversed sign, then the covariance matrix and the entropy differential.
+intro-CH11	intro	CH11-eq-4	1	context	CH11.THM001	statement	preview	Equation (4) separates the observable covariance of conditional means from the expected within-fibre covariance at fixed observation.
+intro-CH11	intro	CH11-eq-51	1	context	CH11.THM007	statement	preview	The mass identity (51) balances root injection and weighted V and X differences against the outgoing defect for the all-depth physical law.
+intro-CH11	intro	CH11-eq-56	1	context	CH11.COR007	statement	preview	In (56) the entropy loss on projecting to the parent equals a height covariance term plus the divergence of parent law from endpoint law.
+intro-CH11	intro	CH11-eq-59	1	context	CH11.THM008	statement	preview	The frontier count (59) supplies the growth exponent σ and constant 1/291 before the later phase-specific construction in binary bands.
+intro-CH11	intro	CH11-eq-64	1	context	CH11.COR008	statement	preview	Equation (64) sums the lower counts across bands into a phase-restricted tail at s>σ. The single-band count occurs inside the range.
+CH11.THM005	example	CH11-eq-40	1	outside	CH11.COR005	statement	example	Apply (40) to n₁, n₂ and n₁n₂ separately and subtract the product with opposite interval endpoints. Only the numerical covariance enclosure uses this later bound.
+intro-CH12	intro	CH12-eq-43	1	context	CH12.THM006	statement	preview	Formula (43) bounds action per active axis uniformly over partitions, with the quadratic improvement requiring a lower bound on every retained band size.
+intro-CH12	intro	CH12-eq-44	1	context	CH12.THM006	statement	preview	For b times the sector error tending to zero, (44) gives log W=K log 2−o(K) and the separate CRT lift factor. It explains the exponential rate of the example.
+intro-CH12	intro	CH12-eq-48a	1	context	CH12.COR006	proof	preview	Formula (48a) maximizes tilted distance polynomials under each band constraint and sums over both completed targets and the whole integer window.
+intro-CH12	intro	CH12-eq-53	1	context	CH12.PROP007	statement	preview	Disjoint binary slots give the empirical bound (53) for legal trajectories. Its additive error is at most a constant times 4^ℓΔ(√x).
+intro-CH12	intro	CH12-eq-56	1	context	CH12.COR007	statement	preview	In the relative-error range κ<7/328, (56) sums ordinary atom estimates against nonnegative payoffs. The intervening grouping by plus count yields the Pascal row.
+CH12.LEM006	statement	CH12-eq-43	1	outside	CH12.THM006	statement	notation	The reference reserves Δ for maximal subinterval displacement through (43). The later theorem applies (42), so this convention supplies no reverse proof input.
+CH12.COR006	section	CH12-eq-37	1	context	CH12.PROP005	statement	preview	The binary criterion (37) characterizes product-uniform observations for all shifts by disjoint valuation intervals. It precedes the transfer from continuous angles to primes.
+CH12.COR006	section	CH12-eq-33	1	context	CH12.LEM005	statement	convention	In (33) one legal affine graph shares the integer parameter t. Its horizon Q need not satisfy Q²=t when the observed prime list comes from one vertex.
+CH12.PROP007	proof	CH12-eq-49	1	direct	CH12.LEM007	statement	hypothesis	The grid-size bound 32·4^ℓ<Q^δ/2 gives Q²<C(t+1) and t≤Q², placing t in the range of (49) for large Q.
+CH12.PROP007	proof	CH12-eq-49	2	direct	CH12.LEM007	statement	input	Each contributing interval costs O(Δ(Q)) after normalizing (49) by K(Q). This direct use of CH12.LEM007 keeps the number of pieces of a single code.
+intro-CH13	intro	CH13-eq-23	1	context	CH13.COR003	statement	preview	For affine permutations generating all translations, (23) spans the real homogeneous quadratic invariants by frequency orbit energies including the zero orbit.
+intro-CH13	intro	CH13-eq-57	1	context	CH13.LEM008	statement	preview	The common start in (57) leads to endpoints differing by one. Their odd component runs through the whole odd quotient, initiating the rigidity argument.
+intro-CH13	intro	CH13-eq-64	1	context	CH13.COR008	proof	preview	The tent coefficients in (64) give defect O(1/log m) relative to norm on odd moduli. Together with the preceding upper bounds they establish sharp scale.
+intro-CH13	section	CH13-eq-1	1	context	CH13.LEM001	statement	synthesis	In (1) the pushforward defect paired with a test function is its integrated change. A unit shift of uniform interval mass leaves two signed endpoints divided by L.
+intro-CH13	section	CH13-eq-3	1	context	CH13.THM001	statement	synthesis	Formula (3) pairs a gradient with the boundary current. Zero total charge on each component characterizes attainable boundaries for legal walks.
+intro-CH13	section	CH13-eq-10	1	context	CH13.LEM002	statement	synthesis	The orthogonal decomposition (10) groups Fourier energy by exact coordinate support. Averaging one axis kills every term containing it.
+intro-CH13	section	CH13-eq-12	1	context	CH13.THM002	statement	synthesis	The upper-sum relation in (12) inverts by inclusion and exclusion, recovering each nonempty support energy from joint defects.
+intro-CH13	section	CH13-eq-18	1	context	CH13.LEM003	statement	synthesis	In (18) the orthogonal residual is within-fibre variation relative to the coarse conditional average. Entropy's chain rule is cited separately.
+intro-CH13	section	CH13-eq-17	1	context	CH13.LEM003	statement	synthesis	The point-mass differences in (17) test commutation on every site. A zero sum for one law alone would permit cancellation.
+intro-CH13	section	CH13-eq-23	1	context	CH13.COR003	statement	synthesis	Formula (23) uses slope orbits including sign and requires translations. For two systems use the group generated by both lists of slopes.
+intro-CH13	section	CH13-eq-25	1	context	CH13.LEM004	statement	synthesis	The one-half normalization in (25) leaves the variance after averaging over centres under normalized counting measure.
+intro-CH13	section	CH13-eq-26	1	context	CH13.LEM004	statement	synthesis	At nonzero k the Fourier coefficient of the loss in (26) is the negative complex square of the amplitude, leaving a sign ambiguity.
+intro-CH13	section	CH13-eq-27	1	context	CH13.THM004	statement	synthesis	Formula (27) allows one sign per exact conductor for rational densities, with nonnegativity still required of any reconstructed law.
+intro-CH13	section	CH13-eq-47	1	context	CH13.COR006	statement	synthesis	The wait budget (47) permits spacing clock indices by QL for N blocks. It is the construction threshold for the isometry in (48).
+intro-CH13	section	CH13-eq-48	1	context	CH13.COR006	statement	synthesis	Equation (48) preserves ternary difference valuations. A suffix with s divisions selects a progression of step 3^s and consumes its s forced trits.
+intro-CH13	section	CH13-eq-33	1	context	CH13.LEM005	statement	synthesis	Formula (33) starts the strip comparison with exact conductor energies after restriction. The integral transport within the range is (35).
+intro-CH13	section	CH13-eq-36	1	context	CH13.THM005	statement	synthesis	In (36) pooling discards a weighted pairwise disagreement integral where the images overlap. The mass identity uses J_w=P_w/H_w in (35).
+intro-CH13	section	CH13-eq-43	1	context	CH13.THM006	statement	synthesis	Equation (43) defines site-dependent input and output increments from prefix and suffix costs shared across the simultaneous exchanges.
+intro-CH13	section	CH13-eq-44	1	context	CH13.THM006	statement	synthesis	Equation (44) translates all corresponding outputs by the same sum of increments, preserving gaps for the specified common sites.
+intro-CH13	section	CH13-eq-54	1	context	CH13.PROP007	statement	qualification	Cancellation in (54) requires a complete additive ternary box in each direction and the given inverse-power weight. Arbitrary clipped windows need separate control.
+intro-CH13	section	CH13-eq-3	2	context	CH13.THM001	statement	synthesis	By linearity of the current in (3), a shared oriented edge counted once in each direction cancels. The prime-spin mean also uses the full mirror symmetry.
+CH13.COR004	plain	CH13-eq-25	1	outside	CH13.LEM004	statement	scope	Formula (25) begins the group of mirror and shifted-column calculations. The formal report explicitly separates checked finite identities from written Fourier and dimension proofs.
+intro-CH14	intro	CH14-eq-4	1	context	CH14.THM001	statement	preview	Formula (4) expresses the circulation as endpoint differences on maximal runs in either direction, including the extra runs around holes.
+intro-CH14	intro	CH14-eq-19	1	context	CH14.THM003	statement	preview	Equation (19) is the sharp maximum over arrays satisfying the stipulated local constraints. It need not equal the spin sum for a particular array.
+CH14.COR003	example	CH14-eq-17	1	indirect	CH14.LEM003	statement	example	Price one in (17) bounds every subinterval of the three selected prime spins (0,1,0) at 126. Adding the next prime would change the valid price.
+intro-CH15	intro	CH15-eq-69	1	context	CH15.COR008	plain	preview	Table (69) separates arbitrary complete-ray unions containing the covered root population from that population or its closure. Only the latter gets the 0.0039 bound at 391.
+CH15.COR006	proof	CH15-eq-44	1	indirect	CH15.THM006	statement	inherited	Equation (44) is included in the packets guaranteed by (46). Fixed template and q=o(log H) give T=o(log H), hence Δ=H^o(1), independently of excess waits.
+CH16.PROP002	statement	CH16-eq-9	1	indirect	CH16.LEM002	statement	definition	The unnormalized transform is the product of the box sums. Inverting it uses exactly one factor 1/m.
+CH16.COR005	statement	CH16-eq-33	1	indirect	CH16.LEM005	statement	input	Inversion in the label frequency recovers each fibre transform F_b, so the joint products determine the collision excess.
+CH16.PROP006	proof	CH16-eq-47	1	outside	CH16.COR006	statement	forward	The construction attaining (45) also realizes the later discrepancy minimum in (47). The comparison does not assume the minimum in the construction.
+CH17.COR008	proof	CH17-eq-57	1	indirect	CH17.LEM008	statement	input	Each rail contributes j_i(Q−j_i)/L_i² times its squared share to the stage variance sum.
+CH18.PROP002	proof	CH18-eq-4	1	indirect	CH18.THM001	statement	input	The signed grid term is bounded by V(f) times the sum of absolute column masses divided by q.
+CH18.PROP002	proof	CH18-eq-4	2	indirect	CH18.THM001	statement	input	The interior row estimate uses the first bound |S_f|≤V(f)A, a different component of the same display.
+CH18.COR002	proof	CH18-eq-4	1	indirect	CH18.THM001	statement	input	At V(f)≤1 the second inequality bounds the centered error |S_f−D_f| by B. The direction is important.
+CH18.COR003	section	CH18-eq-20	1	context	CH18.THM003	statement	transition	The continuous correction for an arc can reach T/8 in count units, raising the question of its interaction with the shared zero.
+CH18.PROP006	proof	CH18-eq-42	1	indirect	CH18.LEM006	statement	input	The improved variation estimate controls the rth power by (1+2r)A^r with A≤Q/(4|h|) on this band.
+CH18.COR008	plain	CH18-eq-32	1	outside	CH18.COR004	statement	comparison	After the common zero is removed, the asymptotic identity relates the scaled mean-angle bias to Γ(R), not an exact finite equality.
+CH19.COR002	example	CH19-eq-10	1	indirect	CH19.LEM002	statement	example	Distinct gap lists identify distinct starting classes and different copies have spacing 2^(e+1), preventing a repeated charge.
+CH19.COR002	example	CH19-eq-9	1	indirect	CH19.LEM002	statement	input	The formula for B_k uses only the partial expenditures e_{i−1}. Extreme feasible placements bound each geometric sum.
+CH19.COR002	example	CH19-eq-9	2	indirect	CH19.LEM002	statement	input	With the expenditure and successor fixed, the affine iterate identity determines the required offset class.
+CH19.COR002	example	CH19-eq-10	2	indirect	CH19.LEM002	statement	input	The successor parameter b+2·3^k j determines the copy index j once b is fixed.
+CH19.COR002	example	CH19-eq-7	1	indirect	CH19.COR001	statement	input	Each separate copy admits full uniform mass Q times its smallest class count. Summing gives the integer optimum.
+CH19.PROP003	proof	CH19-eq-18	1	indirect	CH19.LEM003	statement	input	Reserving k initial waits introduces the 4^(−k) factor in the affine loss, keeping the entire reserved section inside the annulus.
+CH19.LEM004	plain	CH19-eq-2a	1	outside	CH19.LEM001	plain	example	CVC and VAVA just before (2a) each spend six and have positive orientation. The display itself counts complete pairs and unmatched endpoints.
+CH19.PROP008	example	CH19-eq-64	1	outside	CH19.COR008	statement	forward	The smaller prime-divisor count allowance propagates through the final relative error bound. This pointer anticipates the later application.
+CH19.COR008	statement	CH19-eq-41	1	indirect	CH19.LEM006	statement	definition	The parent shell fixes d and e, which set the scale factor 2^e/3^d in its relative error.
+CH19.COR008	example	CH19-eq-54d	1	indirect	CH19.PROP007	example	example	The explicit entropy bound below 0.00537 is the input to the numerical matching-loss estimate.
+CH19.COR008	example	CH19-eq-56	1	indirect	CH19.COR007	statement	example	For q=3 the square-root conversion gives at most √(4Δ), consistent with the quoted loss below 0.147.
+CH20.PROP004	example	CH20-eq-25	1	outside	CH20.LEM004	statement	comparison	A finite n/p scale has a nonuniform limiting profile f_c, so the extra mesh term cannot uniformly decay there.
+CH20.PROP008	proof	CH20-eq-51	1	indirect	CH20.THM007	statement	input	Uniform integration against the bounded limiting density makes the grid correction o(A) for shrinking arcs.
+CH20.PROP008	proof	CH20-eq-51	2	indirect	CH20.THM007	statement	input	The half-variation convention includes both jumps of a closed arc, so the uniform expansion still applies.
+CH20.PROP008	proof	CH20-eq-51	3	indirect	CH20.THM007	statement	input	Integration of b_W=(1−f₁)/2 over the two extremal arcs gives the opposite signed G₁ corrections.
+CH20.COR008	proof	CH20-eq-1	1	indirect	CH20.LEM001	statement	summary	The integer conclusions begin with the exact quotient and remainder formulas for the one-modulus errors, under their own sampling law.
+intro-CH21	intro	CH21-eq-63	1	context	CH21.COR008	statement	overview	The final theorem aggregates the residue, exact-conductor, sector and marked-record regimes with their respective averaging laws.
+intro-CH21	intro	CH21-eq-64	1	context	CH21.COR008	statement	overview	The closing support-sum estimate bounds a test using its Fourier blocks and the box-specific boundary factors.
+intro-CH21	intro	CH21-eq-1	1	context	CH21.LEM001	statement	overview	The joint-residue section begins with the exact TV for an accessible coset and the separate full-clock comparison.
+intro-CH21	intro	CH21-eq-8	1	context	CH21.COR001	statement	overview	The large-L envelope and its 1/(4λ) asymptotic end the residue reading.
+intro-CH21	intro	CH21-eq-9	1	context	CH21.LEM002	statement	overview	The exact-support Fourier reading opens with Möbius inversion of the conductor energy U_D.
+intro-CH21	intro	CH21-eq-16	1	context	CH21.COR002	statement	overview	The endpoint gives explicit maximizing supports P, P/2 and P/3 at the two exceptional lengths.
+intro-CH21	intro	CH21-eq-17	1	context	CH21.LEM003	statement	overview	The sector section begins with the maximization over a starting tick and then an invertible step.
+intro-CH21	intro	CH21-eq-24	1	context	CH21.COR003	statement	overview	The cut-array estimate combines complete row and column charges with uncovered and doubly counted cells.
+intro-CH21	intro	CH21-eq-25	1	context	CH21.LEM004	statement	overview	The single-row section opens by bounding the fraction of exceptionally biased bands.
+intro-CH21	intro	CH21-eq-32	1	context	CH21.COR004	statement	overview	Its last result estimates the size of the averaged wave in L², uniformly optimized over starts and steps.
+intro-CH21	intro	CH21-eq-33	1	context	CH21.LEM005	statement	overview	Sparse marked labels are first decomposed into mixed differences of the test on subsets.
+intro-CH21	intro	CH21-eq-40	1	context	CH21.COR005	proof	overview	The final lower bounds use an elementary symmetric sum and a finite 1/P floor for the full marked record.
+intro-CH21	intro	CH21-eq-41	1	context	CH21.LEM006	statement	overview	The expenditure section begins with the binomial depth, peak mass and shortfall tail.
+intro-CH21	intro	CH21-eq-48	1	context	CH21.COR006	statement	overview	Repeated blocks give the path-disclosure product bound at the end of this part.
+intro-CH21	intro	CH21-eq-49	1	context	CH21.LEM007	statement	overview	The first continuous-angle comparison estimates H_L against the weighted parabola t(1−t)/2.
+intro-CH21	intro	CH21-eq-56	1	context	CH21.COR007	statement	overview	The endpoint separates the half-circle optimum from dominance by the common zero at the 1/8 scale.
+intro-CH21	intro	CH21-eq-57	1	context	CH21.LEM008	statement	overview	Typical starts enter via the difference between the sector supremum and the oscillation of G, with a tail estimate.
+intro-CH21	intro	CH21-eq-64	2	context	CH21.COR008	statement	overview	The final test bound uses the Fourier support decomposition after allowing the direction and window to vary.
+CH21.PROP005	proof	CH21-eq-39	1	outside	CH21.COR005	statement	comparison	The growing-menu upper estimate ends before the reference. The separate fixed-cap formula (39) describes a different regime.
+CH21.PROP006	proof	CH21-eq-42	1	indirect	CH21.LEM006	statement	input	The proof reuses the distinct residue-class coding for orientation lists. It does not substitute the numerical two-sided inequality.
+CH21.COR006	section	CH21-eq-22	1	context	CH21.PROP003	statement	notation	U was defined as the sum of primes immediately before (22). Here it is the sum of reciprocals. The display itself contains neither sum explicitly.
+CH21.COR007	section	CH21-eq-57	1	context	CH21.LEM008	statement	definition	The fresh section sets S and K to the active primes and their count for the starting-point bound and subsequent formulas.
+CH21.COR007	section	CH21-eq-62	1	context	CH21.PROP008	statement	definition	The same convention persists through the stride minimax bound, which distinguishes the grid from the continuous discrepancy.
+CH21.COR007	section	CH21-eq-21	1	context	CH21.PROP003	statement	definition	Grid centering subtracts the expected number of occupied ticks rather than the continuous arc area.
+CH21.PROP008	proof	CH21-eq-55	1	outside	CH21.COR007	statement	convention	Continuous centring takes the right limits used in (55). The score bound here follows independently from LU−LJ_p(t)+K in the two ranges of t.
+CH21.COR008	statement	CH21-eq-3	1	indirect	CH21.THM001	statement	application	In a nonunit direction the residue envelope must use the accessible factors. Frozen labels contribute no variation on that coset.
+CH21.COR008	proof	CH21-eq-18	1	indirect	CH21.LEM003	statement	input	A consecutive residual run has grid excess at most q/4. The tick-to-length correction adds at most N_q/q.
+intro-CH22	intro	CH22-eq-1	1	context	CH22.LEM001	statement	overview	The joint-survival reading starts by excluding the union of forbidden translates and fixing prescribed coordinates.
+intro-CH22	intro	CH22-eq-8	1	context	CH22.COR001	statement	overview	The numerical endpoint checks the first three count statistics and the specific start ratio for length 156.
+intro-CH22	intro	CH22-eq-9	1	context	CH22.LEM002	statement	overview	Menu recovery starts with nonvanishing and a quantitative lower bound for each nontrivial local Fourier coefficient.
+intro-CH22	intro	CH22-eq-16	1	context	CH22.COR002	statement	overview	The reconstruction section ends with a lower bound on the number of samples needed to distinguish the alternatives.
+intro-CH22	intro	CH22-eq-17	1	context	CH22.LEM003	statement	overview	The variance formula separates the balanced minimum from the integer excess in the projected populations.
+intro-CH22	intro	CH22-eq-24	1	context	CH22.COR003	statement	overview	The last variance comparison standardizes the physical Legendre deficit by its translation standard deviation.
+intro-CH22	intro	CH22-eq-25	1	context	CH22.LEM004	statement	overview	The all-start section introduces the block products, relative truncation charges and selection counts.
+intro-CH22	intro	CH22-eq-32	1	context	CH22.COR004	statement	overview	Its endpoint controls a conditional label law relative to the available mass with a Q/L boundary error.
+intro-CH22	intro	CH22-eq-33	1	context	CH22.LEM005	statement	overview	The specified-window analysis starts with reciprocal masses of products of rough primes and their integral limits.
+intro-CH22	intro	CH22-eq-40	1	context	CH22.COR005	proof	overview	The end of the bias section estimates the two transforms F_± from the same exponential integral.
+intro-CH22	intro	CH22-eq-41	1	context	CH22.LEM006	statement	overview	The local-window section opens with the error of allowing more than one hit on a prime coordinate.
+intro-CH22	intro	CH22-eq-48	1	context	CH22.COR006	statement	overview	Void differences determine the next-gap tail under the survivor law, with reciprocal mean spacing.
+intro-CH22	intro	CH22-eq-49	1	context	CH22.LEM007	statement	overview	The worst-case section starts by lower bounding total variation and the survivor deficit using the same tail weights.
+intro-CH22	intro	CH22-eq-56	1	context	CH22.COR007	statement	overview	Complementing the interval supplies the final exact reduction between lengths L and P−L.
+intro-CH22	intro	CH22-eq-57	1	context	CH22.LEM008	statement	overview	Reconstruction starts with Fourier multiplication for a moving sieve and the energy on the selected quotient.
+intro-CH22	intro	CH22-eq-64	1	context	CH22.COR008	statement	overview	The collective rigidity result ends with a variance criterion equating Lρv_p(L) to the rounding variance.
+CH22.COR007	proof	CH22-eq-49	1	indirect	CH22.LEM007	statement	input	The heavy-tail lower bounds at the start of the cited chain give necessity for the worst-start estimate and the labelled TV threshold.
+intro-CH23	intro	CH23-eq-63	1	context	CH23.COR008	statement	framing	The terminal error is the supremum of signed contributions pulled back to each stage, normalized once by surviving mass.
+intro-CH23	intro	CH23-eq-64	1	context	CH23.COR008	statement	framing	When only imbalance sizes are known, the contraction factors η_i bound each stage’s residual TV.
+intro-CH23	intro	CH23-eq-1	1	context	CH23.LEM001	statement	overview	Backward propagation starts from the terminal test g_n=f and the stagewise centered defects.
+intro-CH23	intro	CH23-eq-8	1	context	CH23.COR001	statement	overview	The endpoint computes the difference produced by a likelihood change on two support values.
+intro-CH23	intro	CH23-eq-9	1	context	CH23.LEM002	statement	overview	The weighted-window section begins with half-variation and the effective length W/D.
+intro-CH23	intro	CH23-eq-16	1	context	CH23.COR002	statement	overview	The maximum coset distance vanishes exactly when effective length dominates the largest accessible period.
+intro-CH23	intro	CH23-eq-17	1	context	CH23.LEM003	statement	overview	The cancellation problem begins by specifying the translated test family and its discrepancy seminorm.
+intro-CH23	intro	CH23-eq-24	1	context	CH23.COR003	statement	overview	The endpoint is a constrained minimum over side lengths providing the required number of cancellations per nontrivial support.
+intro-CH23	intro	CH23-eq-25	1	context	CH23.LEM004	statement	overview	The subgroup filtration opens by relating cell probabilities to image sizes.
+intro-CH23	intro	CH23-eq-32	1	context	CH23.COR004	statement	overview	Its final conditional minimax discrepancy is TV between the indicated product laws.
+intro-CH23	intro	CH23-eq-33	1	context	CH23.LEM005	statement	overview	Weighted cancellation starts from residue-class moments and the first order at which they are unequal.
+intro-CH23	intro	CH23-eq-40	1	context	CH23.COR005	statement	overview	The high-order bound uses one inverse-height factor from each independent cancellation direction.
+intro-CH23	intro	CH23-eq-41	1	context	CH23.LEM006	statement	overview	The path section begins by expressing legality and a requested output as one starting residue at lifted precision.
+intro-CH23	intro	CH23-eq-48	1	context	CH23.COR006	statement	overview	Peak error is compared with fixed and averaged offsets through the binomial mass and final modulus correction.
+intro-CH23	intro	CH23-eq-49	1	context	CH23.LEM007	statement	overview	The maximum of repeated prime-index samples has different distribution functions for a moving or fixed row length.
+intro-CH23	intro	CH23-eq-56	1	context	CH23.COR007	proof	overview	The noise calculation ends with the squared-density formula controlled by a weighted lcm sum.
+intro-CH23	intro	CH23-eq-57	1	context	CH23.LEM008	statement	overview	The simultaneous-constraint problem begins with bounds on signed test responses relative to a reference population.
+intro-CH23	intro	CH23-eq-64	2	context	CH23.COR008	statement	overview	The endpoint sums the propagated TV allowances using the stage contraction coefficients.
+intro-CH23	intro	CH23-eq-65	1	context	CH23.LEM009	statement	overview	Repeated draws from one latent row have an explicit mixture of product laws, the starting point for prediction.
+intro-CH23	intro	CH23-eq-84	1	context	CH23.COR011	statement	overview	The final predictive bound controls the chance of any deviation over all finite observation horizons.
+intro-CH23	intro	CH23-eq-85	1	context	CH23.THM012	statement	overview	A leaf of weight 1/Q_y has relative error controlled by Q_y/L, yielding an entropy bound for the observation rule.
+intro-CH23	intro	CH23-eq-96	1	context	CH23.THM014	statement	overview	The endpoint distinguishes the limiting accumulated cost c/2 from information (log(1+c))/2.
+intro-CH23	intro	CH23-eq-97	1	context	CH23.LEM012	statement	overview	The public-bit reading opens with a large-sieve second moment for linear combinations of the bit functions.
+intro-CH23	intro	CH23-eq-110	1	context	CH23.THM017	proof	overview	Its final bound controls mutual information with the disclosed side data by a vanishing divergence.
+intro-CH23	intro	CH23-eq-111	1	context	CH23.LEM013	statement	overview	Average TV over a subgroup of translations constrains the attainable mass of a spectral target interval.
+intro-CH23	intro	CH23-eq-122	1	context	CH23.THM020	statement	overview	The final simultaneous concentration estimate forces deletions and a conditional information gain in bits.
+intro-CH23	intro	CH23-eq-123	1	context	CH23.LEM014	statement	overview	The encoded recipe starts with a size bound and a congruence reading the terminal empty rows.
+intro-CH23	intro	CH23-eq-134	1	context	CH23.COR016	statement	overview	Repeated randomized recipe steps contract TV by a factor depending on the accumulated code lengths.
+intro-CH23	intro	CH23-eq-135	1	context	CH23.THM024	statement	overview	The Mersenne reduction identity transfers the normalized residue through a binary logarithm.
+intro-CH23	intro	CH23-eq-154	1	context	CH23.THM030	statement	overview	The cofactor endpoint imposes a divisibility condition together with a size bound and a sum-of-primes budget.
+intro-CH23	intro	CH23-eq-155	1	context	CH23.THM031	statement	overview	The joint-volume comparison begins with the affinity deficit and its upper and lower TV controls.
+intro-CH23	intro	CH23-eq-172	1	context	CH23.COR019	statement	overview	At a fixed-budget diagonal the closing statement prices total concentration through the average orbit cost.
+intro-CH23	intro	CH23-eq-173	1	context	CH23.THM037	statement	overview	The transported-modulus reading starts with the first solution and exact count in the half-open observation window.
+intro-CH23	intro	CH23-eq-194	1	context	CH23.THM045	statement	overview	The endpoint controls a second information deficit when the first nearly exhausts the joint budget.
+CH23.COR002	statement	CH23-eq-9	1	indirect	CH23.LEM002	statement	definition	The supremum runs over weights of bounded half-variation with total W and effective length x=W/D.
+CH23.COR002	proof	CH23-eq-9	1	indirect	CH23.LEM002	statement	input	Starting at zero, accumulated positive increments dominate any single weight, so w_i/W≤D/W=1/x.
+CH23.COR006	section	CH20-eq-63	1	context	CH20.COR008	statement	comparison	Chapter 20 (63) weights each cell identically, giving larger moving rows more votes. Here each row gets one vote.
+CH23.COR007	section	CH23-eq-1	1	context	CH23.LEM001	statement	framing	The terminal function g_n=f ensures every backward estimate addresses one and the same observation.
+CH23.COR008	section	CH23-eq-4	1	context	CH23.THM001	statement	summary	The attainable discrepancy under indistinguishable launches is a fractional extremum with at most two or three supported pairs.
+CH23.COR008	section	CH23-eq-6	1	context	CH23.PROP001	statement	summary	The lcm of the two periods is the precise zero-error launch precision under the stated assumptions.
+CH23.COR008	section	CH23-eq-11	1	context	CH23.THM002	statement	summary	The weighted run comparison starts from the largest h-cell count and its centering on the accessible coset.
+CH23.COR008	section	CH23-eq-16	1	context	CH23.COR002	statement	summary	The effective length relative to the largest accessible period controls the worst coset distance.
+CH23.COR008	section	CH23-eq-18	1	context	CH23.LEM003	statement	definition	The set C_D lists directions whose geometric character factor vanishes at conductor D.
+CH23.COR008	section	CH23-eq-20	1	context	CH23.THM003	statement	summary	Under independent changes the smallest total cost of destroying all zeros at one visible conductor fixes the leading power.
+CH23.COR008	section	CH23-eq-34	1	context	CH23.LEM005	statement	summary	The first unbalanced moment controls the asymptotic size of the discrepancy after physical reweighting.
+CH23.COR008	section	CH23-eq-37	1	context	CH23.PROP005	statement	summary	The end of the range gives the exact optimized first-order constant for the permitted offset family.
+CH23.COR008	section	CH23-eq-40	1	context	CH23.COR005	statement	qualification	The k-factor inverse-height bound uses a legal packet construction and its stated expenditure restrictions.
+CH23.COR008	section	CH23-eq-25	1	context	CH23.LEM004	statement	definition	The subgroup and image cardinalities determine the actual mass per occupied row cell.
+CH23.COR008	section	CH23-eq-30	1	context	CH23.PROP004	statement	summary	The count-constrained minimum includes the discrete optimization over the split k and its allowable integer counts.
+CH23.COR008	section	CH23-eq-32	1	context	CH23.COR004	statement	qualification	The minimax product-law distance requires the specified population of covering divisors.
+CH23.COR008	section	CH23-eq-43	1	context	CH23.THM006	statement	qualification	The binomial overshoot identity describes the prepared launch experiment and its prescribed disclosure rule.
+CH23.COR008	section	CH23-eq-47	1	context	CH23.COR006	statement	summary	The actual positive ray uses counts of feasible labels with cost T_h≤H and an explicit binomial upper bound.
+CH23.COR008	section	CH23-eq-48	1	context	CH23.COR006	statement	summary	Pointwise and offset-averaged errors have distinct allowances, including the 2^s/Q correction only for a fixed offset.
+CH23.COR008	section	CH23-eq-49	1	context	CH23.LEM007	statement	definition	The repeated prime-index comparison keeps one chosen survivor and uses the order statistic of the sampled labels.
+CH23.COR008	section	CH23-eq-54	1	context	CH23.PROP007	proof	summary	The Cauchy bound for the raw sector estimate retains the survivor-weighted second moment of K/J.
+CH23.COR008	section	CH23-eq-55	1	context	CH23.COR007	statement	qualification	The resolution threshold in this experiment assumes a fresh hidden multiplicative unit at every reading.
+CH23.COR008	section	CH23-eq-56	1	context	CH23.COR007	proof	summary	The squared smoothed density is controlled by a weighted lcm sum under that fresh-unit law.
+CH23.COR008	section	CH23-eq-81	1	context	CH23.COR010	statement	forward	The forthcoming complete-history TV limit explains why K draws can reveal reuse of a row.
+CH23.COR008	section	CH23-eq-84	1	context	CH23.COR011	statement	forward	The maximal predictor bound concerns the chance of any fixed-size conditional price shift, distinct from full-history TV.
+CH23.PROP010	section	CH23-eq-65	1	context	CH23.LEM009	statement	definition	One hidden row is kept while column labels are redrawn independently, implementing the product mixture.
+CH23.PROP010	section	CH23-eq-71	1	context	CH23.PROP009	statement	comparison	The previous band game counts only wrong nonzero calls. In the new binary rule zero is positive.
+CH23.PROP010	section	CH23-eq-74	1	context	CH23.COR009	statement	comparison	The endpoint of the earlier neutral-spin analysis is the limiting band payoff, under the preceding scoring rule.
+CH23.COR011	section	CH23-eq-73	1	context	CH23.COR009	statement	explanation	Finite cuts leave endpoint jumps in the two half-variation charges, unlike a complete reflected clock.
+CH23.COR011	section	CH23-eq-81	1	context	CH23.COR010	statement	comparison	At k/K=1 the fair central ticket probability exceeds the arithmetic one by F(1), about 0.166. The units are probability.
+CH23.COR011	section	CH23-eq-79	1	context	CH23.THM011	statement	hypothesis	That numerical limit assumes an orientation with a normal empirical row law. It is not asserted for all positive signs.
+CH23.COR012	section	CH23-eq-77	1	context	CH23.LEM010	statement	definition	The displayed mean-square estimate uses the same half-turn bit functions as the ensuing entropy calculation.
+CH23.THM014	section	CH23-eq-93	1	context	CH23.THM013	statement	summary	With prime names hidden the total entropy deficit vanishes exactly for k=o(K), despite a small per-answer loss.
+CH23.THM015	proof	CH23-eq-98	1	indirect	CH23.LEM012	statement	input	The dual large-sieve bound controls squared biases on each shorter interval where the preceding public word is fixed.
+CH23.COR013	proof	CH05-eq-5	1	indirect	CH05.PROP001	proof	attribution	The main length construction uses Chapter 5’s elementary Chebyshev estimates. The sharper numerical scale is a separate argument.
+CH23.THM017	section	CH23-eq-111	1	context	CH23.LEM013	statement	framing	The translation average B_d is a probability-distance obstruction to interval concentration.
+CH23.THM017	section	CH23-eq-117	1	context	CH23.THM019	statement	framing	The second tariff is a binary divergence on the remaining lifts. Its unit is bits, unlike B_d.
+CH23.LEM014	plain	CH23-eq-118a	1	outside	CH23.THM019	proof	comparison	The entropy cost of one sampled lift depends on residual translation imbalance and differs from recovering an entire table.
+CH23.COR016	plain	CH23-eq-126	1	indirect	CH23.THM021	statement	comparison	Legality of the individual iterated recipe is precisely a divisibility test on its own code.
+CH23.COR016	plain	CH23-eq-128	1	outside	CH23.THM022	statement	comparison	The ratio of compatible-lift probabilities measures a count constraint, distinct from the fixed-code legality condition.
+CH23.THM030	statement	CH23-eq-150	1	indirect	CH23.THM029	statement	qualification	The earlier mixture law is typical over rows. The new deterministic bound applies even to exceptional actual pairs.
+CH23.THM030	section	CH23-eq-155	1	context	CH23.THM031	statement	forward	The affinity deficit vanishes exactly with TV and supplies the general mixing criterion to be applied next.
+CH23.THM030	section	CH23-eq-157	1	context	CH23.THM032	statement	forward	The boundary method begins with a sharp cut ratio for local losses measured on the uniform group.
+CH23.THM030	section	CH23-eq-162	1	context	CH23.PROP017	example	forward	The sloping-edge count at the end of the range exhibits first-order joint error through a nonzero Fourier coefficient.
+CH23.THM030	section	CH23-eq-163	1	context	CH23.THM034	statement	forward	Mixed-radix box counts lie between the inner and outer tile counts, controlling TV and cellwise relative error.
+CH23.THM030	section	CH23-eq-166	1	context	CH23.THM035	statement	forward	The terminal report leaves only 1/h of the full product support and costs log₂ h before any within-support bias.
+CH23.THM030	section	CH23-eq-167	1	context	CH23.COR018	statement	forward	Additional public angular bin readings pay a TV term of order √m ab E[G^(−1/24)] beyond the phase error.
+CH23.THM030	section	CH23-eq-169	1	context	CH23.THM036	statement	forward	The inverse problem starts with optimal concentration on fixed fibres subject to one total relative-entropy budget.
+CH23.THM030	section	CH23-eq-172	1	context	CH23.COR019	statement	forward	Its last case bounds the reference mass of early representatives and the information needed to concentrate on them.
+CH23.THM030	section	CH23-eq-155	2	context	CH23.THM031	statement	summary	The orbit comparison starts with the square-root affinity loss and its conversion to TV.
+CH23.THM030	section	CH23-eq-156	1	context	CH23.THM031	statement	summary	On a uniform orbit the mean square difference determines the conditional affinity loss. The orbit masses must still be specified.
+CH23.THM030	section	CH23-eq-117	1	context	CH23.THM019	statement	summary	The remaining-lift gain is priced in bits by comparison to its conditional uniform reference.
+CH23.THM030	section	CH23-eq-156	2	context	CH23.THM031	statement	summary	The conditional divergence decomposition accounts for new information after disclosure of a code only once.
+CH23.THM030	section	CH23-eq-163	2	context	CH23.THM034	statement	summary	The mixed-radix box proof counts legal continuations for the fixed past. Complete boxes give each permitted phase once.
+CH23.THM030	section	CH23-eq-1	1	context	CH23.LEM001	statement	qualification	The centered source terms depend on the entering population and on later mass changes.
+CH23.THM030	section	CH23-eq-3	1	context	CH23.THM001	statement	qualification	The denominator b·μ weights the launch law by surviving descendant count, which can change the prior.
+CH23.THM030	section	CH23-eq-69	1	context	CH23.THM010	statement	summary	Repetition with replacement on one fixed row multiplies the one-draw affinities, controlling complete histories.
+CH23.THM030	section	CH23-eq-70	1	context	CH23.THM010	statement	summary	The angular discrepancy converts to a √k history bound under the stated bin conditions.
+CH23.THM030	section	CH23-eq-167	2	context	CH23.COR018	statement	summary	Fresh conditional draws from the prescribed prime groups add the angular term to the phase discrepancy.
+CH23.THM030	section	CH23-eq-157	2	context	CH23.THM032	statement	summary	The best local flux coefficient is the maximum of a loss-to-boundary ratio over nontrivial cuts.
+CH23.THM030	section	CH23-eq-158	1	context	CH23.THM032	statement	summary	Summing node losses requires actual history weights for TV and divergence, and geometric-mean weights for affinity.
+CH23.THM030	section	CH23-eq-118	1	context	CH23.THM019	statement	summary	The divisor identity charges a common disclosure through the gcd and isolates the conditional mutual information term.
+CH23.THM030	section	CH23-eq-156	3	context	CH23.THM031	statement	summary	A disclosure tree adds conditional log costs along its histories. Distinct faces need not have disjoint information.
+CH23.THM030	section	CH23-eq-169	2	context	CH23.THM036	statement	summary	The variational bound optimizes a common information allowance given each fibre’s surviving reference probability.
+CH23.THM030	section	CH23-eq-125	1	context	CH23.THM021	statement	summary	Simultaneous suffix and execution demands impose divisibility by the combined powers when the stated coprimality conditions hold.
+CH23.THM030	section	CH23-eq-130	1	context	CH23.PROP014	statement	summary	Each compatible new test adds only its modulus divided by the overlap with the accumulated lcm.
+CH23.THM030	section	CH23-eq-165	1	context	CH23.THM035	statement	summary	The terminal wait fixes the sum of clock changes modulo Q₀. Reported digits retain the reduction modulo h.
+CH23.THM030	section	CH23-eq-159	1	context	CH23.THM033	statement	summary	Equivariance identifies the translated output difference with the pushforward of the signed input boundary.
+CH23.THM030	section	CH23-eq-113	1	context	CH23.PROP013	statement	summary	Projected variance resolves into the exact-conductor energies dividing d and complements the symmetry loss.
+CH23.THM030	section	CH23-eq-161	1	context	CH23.PROP017	statement	summary	The commuting centering and averaging operators allocate high-order interactions by the first active axes.
+CH23.THM030	section	CH23-eq-171	1	context	CH23.COR019	statement	qualification	Agreement on a face of product at least N^(3/2) identifies an early row. On the full wheel the exception p=5 has two early units in one orbit.
+CH23.THM030	section	CH23-eq-171a	1	context	CH23.COR019	proof	qualification	The finite collision obstruction is necessary for two early rows to share labels. The small-prime checks retain the p=5 exception.
+CH23.THM030	section	CH23-eq-41	1	context	CH23.LEM006	statement	summary	The affine legality formula selects the launch congruence producing a prescribed output. The same word can have many legal launches.
+CH23.THM030	section	CH23-eq-167	3	context	CH23.COR018	statement	definition	The marked address G=A+β is defined immediately after (167). The display itself estimates the cost of the resulting angular history.
+CH23.THM030	section	CH23-eq-131	1	context	CH23.THM023	statement	summary	The row bound applies to each balanced prime-rank group and each angle bin for the same fixed code.
+CH23.THM030	section	CH23-eq-167	4	context	CH23.COR018	statement	summary	The joint estimate retains that code across draws while requiring fresh uniform prime selection within each chosen group.
+CH23.THM030	section	CH23-eq-2	1	context	CH23.LEM001	statement	summary	The signed stage identity pairs a boundary contribution with the terminal observation pulled back to that stage.
+CH23.THM030	section	CH23-eq-159	2	context	CH23.THM033	statement	qualification	The pushforward equals the translation defect under equivariance. Numerical adjacency need not follow from word adjacency.
+CH23.THM030	section	CH23-eq-129	1	context	CH23.PROP014	statement	summary	Pairwise agreement modulo gcds is exactly the consistency condition for overlapping congruences.
+CH23.THM030	section	CH23-eq-130	2	context	CH23.PROP014	statement	summary	Each prime contributes only the largest required depth to the joint period, as expressed by the lcm increment.
+CH23.THM030	section	CH23-eq-130	3	context	CH23.PROP014	statement	summary	The count of solutions in a window is the floor or ceiling of length over the combined period.
+CH23.THM030	section	CH23-eq-141	1	context	CH23.THM026	statement	summary	Shifting the residue into the interval starting at k selects the least admissible representative with that lower bound.
+CH23.THM030	section	CH23-eq-167	5	context	CH23.COR018	statement	summary	The joint phase and angular word estimate starts with the phase law’s own discrepancy η.
+CH23.THM030	section	CH23-eq-168	1	context	CH23.COR018	statement	summary	The marked-code moment depends on whether the terminal wait is retained. The support loss is separate.
+CH23.THM030	section	CH23-eq-163	3	context	CH23.THM034	statement	summary	Full tiles with equal weights cancel. The proof of (163) treats arbitrary weights by oscillation within each tile.
+CH23.THM030	section	CH23-eq-163	4	context	CH23.THM034	statement	summary	Chronological inversion on a complete tile realizes each legal transcript exactly once, subject to the compensation unit condition.
+CH23.THM030	section	CH23-eq-166	2	context	CH23.THM035	statement	qualification	Recording the terminal phase restricts the product alphabet to a fraction 1/h and adds a support defect.
+CH23.THM030	section	CH23-eq-135	1	context	CH23.THM024	statement	summary	Reducing a Mersenne number modulo a Mersenne axis and reading its log label recovers the exponent residue.
+CH23.THM030	section	CH23-eq-136	1	context	CH23.THM024	statement	qualification	Entropy and TV transfer to the compatible image. Passing to the full output ring changes the reference by 1−P/W.
+CH23.THM030	section	CH23-eq-161	2	context	CH23.PROP017	statement	summary	The first k active axes partition the high-order terms, so the mixed boundary estimate counts each interaction once.
+CH23.THM030	section	CH23-eq-162	2	context	CH23.PROP017	example	example	The sloping-edge example leaves a joint frequency of magnitude 1/(3n+2), demonstrating a first-order residual.
+CH23.THM030	section	CH23-eq-141	2	context	CH23.THM026	statement	definition	The least compatible index is ℓ_D in (141). The exact count in a final partial run is (141a).
+CH23.THM030	section	CH23-eq-141a	1	context	CH23.THM026	proof	input	The final partial run has max(0,1+floor((B_k−ℓ_D)/U)) admissible lifts. This count gives the surviving fraction used in the concentration bound.
+CH23.THM030	section	CH23-eq-169	3	context	CH23.THM036	statement	summary	Equation (169) optimizes concentration once the survival fractions are given. It does not determine the final representative count.
+CH23.THM030	section	CH23-eq-171	2	context	CH23.COR019	statement	summary	Matching unordered labels force a product dividing (y−x)(N−xy), strictly less than N^(3/2) for distinct early rows.
+CH23.THM030	section	CH23-eq-172	2	context	CH23.COR019	statement	qualification	The sharp orbit price uses the actual orbit weights with a uniform conditional reference. The full-wheel extension excludes p=5.
+CH23.THM033	example	CH23-eq-141	1	indirect	CH23.THM026	statement	definition	The trial progression has stride 2p and length floor((√N−1)/(2p)), as specified immediately before the least-lift formula.
+CH23.THM044	example	CH07-eq-9	1	direct	CH07.LEM002	statement	input	In the moving launch, successive indices differ by one. Chapter 7 (9) gives valuation zero, hence a unit first difference at each supported prime.
+CH23.THM045	section	CH23-eq-179	1	context	CH23.THM039	statement	application	The decoding word in the proof describes the transported grid up to reflection and the stated endpoint error.
+CH23.THM045	section	CH23-eq-165	1	context	CH23.THM035	statement	qualification	A fixed total can impose a surviving terminal congruence. Any joint comparison must retain that information.
+CH23.THM045	section	CH23-eq-141	1	context	CH23.THM026	statement	comparison	The multiplicative-partner test finds the first feasible cofactor in a congruence class above the lower cutoff.
+CH23.THM045	section	CH23-eq-144	1	context	CH23.COR017	statement	example	The two p=13 branches in the table overshoot the cofactor ceiling on the indicated face, illustrating the partner test.
+CH23.THM045	section	CH23-eq-189	1	context	CH23.THM043	statement	qualification	The covariance bound concerns the exponent and its assembled image under the given sampling, without conditioning on a factor search.
+CH23.THM045	section	CH23-eq-190	1	context	CH23.THM043	statement	qualification	The phase recurrence and nonzero value at one are additional structure. Strong divisibility alone supplies neither the recurrence nor the covariance estimate.
+intro-CH24	intro	CH24-eq-1	1	context	CH24.LEM001	statement	overview	The first invisible CRT perturbation requires at least 2^t sites of each sign, motivating sparse recovery.
+intro-CH24	intro	CH24-eq-8	1	context	CH24.COR001	statement	overview	The degree of the lcm of the observation polynomials counts distinct visible characters and bounds the requisite span.
+intro-CH24	intro	CH24-eq-9	1	context	CH24.LEM002	statement	overview	The prime-divisor section starts with a uniform arc estimate over a fixed relative prime band.
+intro-CH24	intro	CH24-eq-16	1	context	CH24.COR002	statement	overview	Exact fractional observations distinguish two candidates except on primes dividing their difference.
+intro-CH24	intro	CH24-eq-17	1	context	CH24.LEM003	statement	overview	The varying-weight sieve begins with the best cyclic interval sum for each partial period.
+intro-CH24	intro	CH24-eq-24	1	context	CH24.COR003	statement	overview	The deletion estimate ends the part by separating the baseline error from the cost of the missing fraction.
+intro-CH24	intro	CH24-eq-25	1	context	CH24.LEM004	statement	overview	The first representation comparison starts with the affine action of a complete repeated block.
+intro-CH24	intro	CH24-eq-32	1	context	CH24.COR004	statement	overview	The stochastic comparison ends with a perpetuity identity and the two moments of the scaled run fraction.
+intro-CH24	intro	CH24-eq-33	1	context	CH24.LEM005	statement	overview	The mixed-radix reader starts from the explicit forward branches and partial inverse formulas.
+intro-CH24	intro	CH24-eq-40	1	context	CH24.COR005	statement	overview	The last inverse-memory estimate has polynomial multiplicity t^k times the geometric factor (c/B)^t.
+intro-CH24	intro	CH24-eq-41	1	context	CH24.LEM006	statement	overview	Occupation in the ACV tree opens with the depth and phase dependent count bound.
+intro-CH24	intro	CH24-eq-48	1	context	CH24.COR006	statement	overview	The part ends by distinguishing exact projected uniformity from almost total separation of the full populations.
+intro-CH24	intro	CH24-eq-49	1	context	CH24.LEM007	statement	overview	The physical equilibrium section starts with an exact weighted balance retaining the error from omitted points.
+intro-CH24	intro	CH24-eq-56	1	context	CH24.COR007	statement	overview	The part ends with a one-colour criterion equivalent to full reach, leaving the actual histogram premise open.
+intro-CH24	intro	CH24-eq-57	1	context	CH24.LEM008	statement	overview	The projection section begins by identifying TV loss with cellwise cancellation of the omitted mass.
+intro-CH24	intro	CH24-eq-64	1	context	CH24.COR008	statement	overview	The last bound brackets the physical decay rate in terms of the step-growth parameter.
+CH24.COR002	statement	CH24-eq-13	1	outside	CH24.PROP002	statement	definition	Only the prime band αX<q≤βX is borrowed. The repeated observation argument uses fresh uniform draws, not the divisor count asymptotic.
+CH24.COR008	section	CH24-eq-60	1	context	CH24.THM008	statement	framing	The signed root-cell reading detects the missing fraction in the limit of increasing precision.
+CH24.COR008	section	CH24-eq-56	1	context	CH24.COR007	statement	comparison	A fixed resolution suffices for the one-colour test because the permanent complement must regenerate its weight.
+CH24.COR008	section	CH24-eq-1	1	context	CH24.LEM001	statement	summary	The two sign-support bounds quantify invisibility for incomplete reports.
+CH24.COR008	section	CH24-eq-8	1	context	CH24.COR001	statement	summary	The polynomial lcm counts the characters governing the minimum unrestricted span.
+CH24.COR008	section	CH24-eq-27	1	context	CH24.THM004	statement	summary	The generating series records the two costs of each horizontal pattern with the permitted repeated blocks.
+CH24.COR008	section	CH24-eq-28	1	context	CH24.THM004	statement	summary	The bounded deviations relate exact address costs to wait counts and weighted run lengths.
+CH24.COR008	section	CH24-eq-35	1	context	CH24.THM005	statement	summary	The table count exhibits identical inverse behavior with either of two distinct numerical root counts.
+CH24.COR008	section	CH24-eq-40	1	context	CH24.COR005	statement	summary	The last inverse-law estimate concerns the decay of memory and is compatible with distinct component counts.
+CH24.COR008	section	CH24-eq-57	1	context	CH24.LEM008	statement	summary	Conditioning on a subset costs its omitted fraction in TV. Folding modulo q loses exactly the within-cell cancellation.
+CH24.COR008	section	CH24-eq-60	2	context	CH24.THM008	statement	summary	A single signed cell recovers that fraction asymptotically under the prescribed growth of resolution.
+CH24.COR008	section	CH24-eq-13	1	context	CH24.PROP002	statement	application	For the same fixed relative prime band the stated short length suffices to obtain the asymptotic band divisor count.
+CH24.COR008	section	CH24-eq-19	1	context	CH24.THM003	statement	summary	The weighted worst-start error tends to zero exactly when the scale parameter u diverges.
+CH24.COR008	section	CH24-eq-21	1	context	CH24.PROP003	statement	comparison	The random-shift result gives a second moment through the tail function, distinct from the worst-case threshold.
+CH24.COR008	section	CH24-eq-29	1	context	CH24.PROP004	statement	summary	The coupling uses a uniform word at fixed V cost and bounds its deviation from the weighted simplex statistic.
+CH24.COR008	section	CH24-eq-32	1	context	CH24.COR004	statement	summary	Under the stated joint limit, the scaled fluctuation has mean 3/8 and variance 9/32 by the recursive law.
+CH24.COR008	section	CH24-eq-43	1	context	CH24.THM006	statement	summary	The numerical density of reached half-coordinates with at most H/5 waits is exponentially small.
+CH24.COR008	section	CH24-eq-48	1	context	CH24.COR006	statement	summary	Despite the small support, exact phase packets can give zero projected TV while the full measures stay far apart.
+CH24.COR008	section	CH24-eq-54	1	context	CH24.PROP007	statement	application	Equation (54) gives the general limiting class-mass bound. The three arrays in COR007 yield the particular constants for mass and colour.
+CH24.COR008	section	CH24-eq-65	1	context	CH24.CONJ001	scope	verification	Under the open heading, the binary m=t+1 bound and extremizer are proved by the missing-vertex walk. The finite check assumes no global stability.
+CH24.COR008	section	CH24-eq-68	1	context	CH24.CONJ002	proof	verification	The finite tail identity sums z^j−1 geometrically, independent of convergence. The conjecture concerns a finite exponential moment.
+CH24.COR008	section	CH24-eq-52	1	context	CH24.THM007	statement	conditional	Recurring successful tests imply geometric contraction along a subsequence. The recurrence itself is not proved.
+CH24.COR008	section	CH24-eq-56a	1	context	CH24.COR007	proof	conditional	The finite A-colour inequality forces a strict drop under its deficit threshold, with repeated success still an additional premise.
+CH24.COR008	section	CH24-eq-56	2	context	CH24.COR007	statement	conditional	Full reach is equivalent to attaining the benchmark A share. Attainment of the benchmark remains open.
+CH24.COR008	section	CH24-eq-60	3	context	CH24.THM008	statement	conditional	The root-cell limit vanishes if and only if every odd is reached. The vanishing premise remains undecided.
+CH24.COR008	section	CH24-eq-48	2	context	CH24.COR006	statement	comparison	The sparse counterexample realizes the observed phases without typical numerical occupancy, so counts alone cannot replace physical tests.
+CH24.CONJ002	plain	CH24-eq-56	1	outside	CH24.COR007	statement	explanation	The permanent-complement bound forces an A-colour deficit if any point is missed. This observation does not settle the late-mass conjecture.
+CH25.LEM002	proof	CH22-eq-26	1	direct	CH22.LEM004	statement	input	The two errors for the block truncation are those of Chapter 22 (26). The second counts nonempty selections and must be kept alongside the discarded tails.
+CH25.LEM002	proof	CH22-eq-26	2	direct	CH22.LEM004	statement	input	In the first error of Chapter 22 (26) every product excluding one block is at most exp(T). Summing the local remainders gives T exp(T) at most 1/4.
+CH25.COR001	proof	CH25-eq-13a	1	indirect	CH25.LEM003	proof	input	At cap 2 and t=10/3 the variance bound leaves 1−9/64 before the vanishing error, above 3/4.
+CH25.COR001	section	CH25-eq-19	1	context	CH25.PROP002	statement	definition	The section keeps the twin product and its constant 2C₂e^(−2γ) when comparing the next two-site count.
+CH25.COR002	proof	CH25-eq-13a	1	indirect	CH25.LEM003	proof	input	At cap 2 and t>5/2 the improved fraction is positive, leaving an initial count sufficient for every fixed L.
+CH25.THM005	proof	CH25-eq-9	1	indirect	CH25.LEM003	statement	input	Taking t large for a near-full initial fraction still allows a fixed positive δ below 1/(2t+1).
+CH25.THM005	section	CH25-eq-15a	1	context	CH25.THM002	proof	summary	The improved cap-two length exponent is below 1/6. A scan of quadratic length doubles that bound to 1/3.
+CH25.THM005	section	CH25-eq-15a	2	context	CH25.THM002	proof	summary	The core length is linear in b, so the enhanced cap-two range gives β<1/6 without doubling.
+CH25.PROP008	plain	CH25-eq-10	1	indirect	CH25.LEM003	statement	verification	At cap one and t=2 the preliminary population factor is 1−1/2, subject to the stated vanishing error.
+CH25.LEM011	inputs	CH25-eq-64	1	indirect	CH25.PROP009	statement	hypothesis	The bounded sequence is required to have unit logarithmic coefficient in the weighted root series. No deduction of the root law occurs here.
+CH25.LEM011	statement	CH25-eq-64	1	indirect	CH25.PROP009	statement	hypothesis	The asymptotic as the series parameter tends to zero fixes the prime inclusion law used to analyze the random divisor.
+CH25.THM006	statement	CH25-eq-64	1	indirect	CH25.PROP009	statement	hypothesis	Unit logarithmic coefficient and bounded proper menus are the assumptions for the uniform lower-tail theorem.
+CH25.THM006	plain	CH25-eq-62	1	indirect	CH25.PROP008	statement	application	The polynomial scan uses the residue roots and the square-root cutoff defined in (62).
+CH25.THM006	plain	CH25-eq-64	1	indirect	CH25.PROP009	statement	hypothesis	This application explicitly requires the weighted prime root law, stronger than the bound on menu sizes by degree.
+CH25.THM007	statement	CH25-eq-55	1	indirect	CH25.LEM007	statement	definition	The square-phase probability is tested against the ordinary translated mean 2mV₁(m), not its own conditional mean.
+CH25.THM007	example	CH25-eq-78	1	indirect	CH25.PROP010	statement	comparison	The exact minima 0 and 2 at m=43 are a finite result independent of the asymptotic probability estimate.
+CH25.COR003	proof	CH25-eq-14	1	indirect	CH25.THM002	statement	input	The two outside translated counts have cap two. Large t supplies the desired fixed-tolerance lower-tail estimate.
+CH25.COR003	proof	CH25-eq-8	1	indirect	CH25.LEM002	statement	input	The single-exposure bound HV_w/w controls the increments for the matching upper-tail argument.
+CH25.THM008	proof	CH25-eq-64	1	indirect	CH25.PROP009	statement	input	Deleting the prime 2 subtracts a summand with a finite limit, preserving the logarithmic coefficient of the menu law.
+CH25.THM008	proof	CH25-eq-14	1	indirect	CH25.THM002	statement	input	The lower-tail bound with large t and the corresponding upper bound are summable along exponential coefficient lengths.
+CH25.THM009	statement	CH25-eq-100	1	indirect	CH25.PROP012	statement	definition	All interior shell sites share one additive address in the exact random count S_X.
+CH25.THM010	statement	CH25-eq-100	1	indirect	CH25.PROP012	statement	definition	Exposing the shared prime coordinates through y restricts the count in (100) before the remaining coordinates are sampled.
+CH25.THM010	proof	CH25-eq-105	1	indirect	CH25.LEM016	statement	input	The summability of c_d/g_d controls the off-diagonal second moment left after exposing the first prime coordinates.
+CH25.THM010	plain	CH25-eq-108	1	indirect	CH25.PROP013	statement	input	Substitution log y=√L into the second-moment tail yields O(√L exp(−√L/2)), summable on the chosen grid.
+CH25.THM010	section	CH25-eq-31	1	context	CH25.THM003	statement	transition	The square (e^γ/2)² in the two-endpoint comparison motivates the later k-dimensional ratio.
+CH25.THM012	proof	CH25-eq-31	1	indirect	CH25.THM003	statement	input	Positivity and the strict square bound imply e^γ/2<1, distinguishing the translated limit from the physical ratio.
+CH25.LEM018	example	CH25-eq-136	1	context	CH25.THM012	section	example	The decomposition at 4/73 begins with denominator 20. The other two denominators are the t=1 witnesses in the displayed construction.
+CH25.THM016	plain	CH25-eq-158	1	outside	CH25.THM015	statement	comparison	The sign-comparison dimension at fixed input grows like p/log p. Input avoidance in THM016 samples a different population.
+CH25.THM017	proof	CH25-eq-164	1	indirect	CH25.LEM021	statement	input	The maximum cubic residue count is 189, giving the stated probability bound 7·189/2916=49/108.
+CH25.THM020	proof	CH25-eq-189	1	indirect	CH25.PROP018	statement	input	The single positive scan has floor((√N−1)/(2p)) possible indices before the additional filtering.
+CH25.THM020	proof	CH25-eq-192	1	indirect	CH25.LEM025	statement	input	The two signed scan lengths add to H. Substituting the corresponding sequence growth proves the size comparison.
+CH25.LEM028	plain	CH25-eq-228	1	outside	CH25.THM024	proof	verification	The later convergent collision sum uses the determinant identity for each prime pair. Only that identity is covered by the Lean check.
+CH25.THM022	proof	CH25-eq-198	1	indirect	CH25.PROP019	statement	input	The small-λ expansion converts private-set intensities to row probabilities before multiplying independent row events.
+CH25.THM022	plain	CH25-eq-195	1	indirect	CH25.LEM026	statement	explanation	Residue filtering leaves both lists with the same leading coefficient d=1/2, removing the basic one-bit-per-row difference.
+CH25.COR007	proof	CH25-eq-198	1	indirect	CH25.PROP019	statement	input	The row probability lower bound makes each required low-prime hit cost O(log r), summable to O(B) on the initial range.
+CH25.THM023	proof	CH25-eq-198	1	indirect	CH25.PROP019	statement	input	The quadratic error in each private-row hit probability is negligible uniformly, giving b_p∼λ_p before taking the product.
+CH25.THM025	statement	CH25-eq-196	1	indirect	CH25.LEM026	statement	definition	The two Mersenne class lists retain their respective residues and coefficients with the altered square-root endpoint.
+CH25.THM025	statement	CH25-eq-214	1	indirect	CH25.THM022	statement	transfer	The stated matching law on a dyadic prime block transfers under the unconditioned reference, using the corresponding Mersenne coefficient.
+CH25.THM025	statement	CH25-eq-224	1	indirect	CH25.THM023	statement	transfer	The Poisson count and matching equivalence transfer for the same unconditioned experiment with u=d log 2.
+CH25.THM025	proof	CH25-eq-202	1	indirect	CH25.LEM027	statement	input	The reciprocal-prime estimate depends on the progression classes and cutoff sizes, unchanged in the constructed lists.
+CH25.THM025	proof	CH25-eq-212	1	indirect	CH25.LEM028	proof	input	The intersection bounds at the end of the range use only the shared congruences, so they persist for the replacement sequence.
+CH25.THM025	proof	CH25-eq-213	1	indirect	CH25.LEM028	proof	input	A repeated hit forces divisibility of rV_p−pV_r. Eventual strict growth of V_p/p makes that determinant nonzero.
+CH25.COR008	section	CH25-eq-15a	1	context	CH25.THM002	proof	summary	Use the improved cap-k conditional tail for the joint bound at the specified length exponent.
+CH25.COR008	section	CH25-eq-132	1	context	CH25.COR004	proof	summary	The text following the k-fold ratio supplies the strengthened exponent via t>k+√(k/8). The ratio itself is a count comparison.
+CH25.COR008	section	CH25-eq-64	1	context	CH25.PROP009	statement	hypothesis	The one-taboo improvement extends to proper bounded menus satisfying the unit-logarithm root law.
+CH25.COR008	section	CH25-eq-76a	1	context	CH25.THM006	proof	summary	Positivity of the improved initial fraction requires t>exp(5/2)/16, yielding the wider ordinary length exponent.
+CH25.COR008	section	CH25-eq-84a	1	context	CH25.THM007	proof	summary	The square-phase conditional estimate supplies the corresponding enlarged range for that distinct sampling rule.
+CH25.COR008	section	CH25-eq-21	1	context	CH25.COR001	statement	summary	The twin row costs at least a constant times z^α per late empty scan, extended to α<1/3 by (15a).
+CH25.COR008	section	CH25-eq-34	1	context	CH25.PROP004	statement	summary	The link identifies the Sophie Germain mean H_S V₂. The void-price conclusion is in the text after (34), using (14) and (15a).
+CH25.COR008	section	CH25-eq-45	1	context	CH25.THM004	statement	summary	The translated fixed-gap lower tail applies to a void of the consecutive scan through the stated reduction and improved range.
+CH25.COR008	section	CH25-eq-15a	2	context	CH25.THM002	proof	application	For the three two-taboo scans (15a) permits length exponents δ<1/6. A scan of order z² converts this to z^α with 0<α=2δ<1/3.
+CH25.COR008	section	CH25-eq-131	1	context	CH25.COR004	statement	summary	For fixed admissible order k the cost is per late void. The paragraph following (132) extends the exponent in (131).
+CH25.COR008	section	CH25-eq-29	1	context	CH25.COR002	statement	summary	For L=0 the bound prices an empty Goldbach core. A positive fixed edge count makes the requested total void impossible.
+CH25.COR008	section	CH25-eq-73	1	context	CH25.THM006	statement	summary	The ordinary translation law prices an empty row of length 2m by its conditional lower-tail estimate.
+CH25.COR008	section	CH25-eq-84	1	context	CH25.THM007	statement	summary	The square-phase estimate is a separate lower-tail law on the same row length, with its own extension in (84a).
+CH25.COR008	section	CH25-eq-73	2	context	CH25.THM006	statement	summary	Proper bounded root menus with the specified asymptotic admit the stronger conditional polynomial-row estimate.
+CH25.COR008	section	CH25-eq-64	2	context	CH25.PROP009	statement	hypothesis	Equation (64) is the analytic condition needed to use the one-taboo range for the polynomial family.
+CH25.COR008	section	CH25-eq-63	1	context	CH25.PROP008	statement	summary	The elementary estimate uses the degree cap and costs H^δ for the indicated narrower range. It requires no root asymptotic.
+CH25.COR008	section	CH25-eq-97	1	context	CH25.THM008	statement	summary	The coefficient row has dyadic length, converting the empty-event price to order at least 2^(nδ).
+CH25.COR008	section	CH25-eq-124	1	context	CH25.THM011	statement	comparison	The k-fold normalization is proved for full-dimensional totals and is not a last-hit probability.
+CH25.COR008	section	CH25-eq-130	1	context	CH25.COR004	statement	summary	For a fixed admissible pattern, attaining that same ratio is equivalent to the corresponding prime-tuple asymptotic.
+CH25.COR008	section	CH25-eq-94	1	context	CH25.PROP011	statement	summary	The arithmetic progression specifies which prime coefficients inherit the Sierpiński obstruction.
+CH25.COR008	section	CH25-eq-92	1	context	CH25.LEM013	statement	summary	The six explicit covering residue classes already force each exponent to fail, leaving no additional conditional price.
+CH25.COR008	section	CH25-eq-111	1	context	CH25.THM009	statement	summary	The proof gives almost-sure convergence of void indicators to 1_{W=0}. Its probability is bounded but not evaluated.
+CH25.COR008	section	CH25-eq-117	1	context	CH25.THM010	statement	summary	The logarithmic single-shell price requires a prefix leaving a comparable number of sites to its reference mean.
+CH25.COR008	section	CH25-eq-121a	1	context	CH25.THM010	plain	forward	The longer-prefix formula gives relative void probability (1−v)^R times 1+o(1) under its own assumptions.
+CH25.COR008	section	CH25-eq-148	1	context	CH25.THM014	statement	summary	The comparison with the sign-averaged law costs exactly one bit per component at a fixed input.
+CH25.COR008	section	CH25-eq-158	1	context	CH25.THM015	statement	summary	The selected independent components at a least failure have cardinality comparable to p/log p.
+CH25.COR008	section	CH25-eq-162	1	context	CH25.THM016	statement	summary	Jointly avoiding the explicit input menus has a lower cost of order (log log z)² under a different law.
+CH25.COR008	section	CH25-eq-180	1	context	CH25.THM018	statement	summary	Independent fresh-prime shells give joint price comparable to the sum of 1/f_j. Constant widths give logarithmic growth in height.
+CH25.COR008	section	CH25-eq-214	1	context	CH25.THM022	statement	summary	The simultaneous distinct-witness demand on a dyadic prime block has cost asymptotic to X/log 2 in bits.
+CH25.COR008	section	CH25-eq-218	1	context	CH25.COR007	statement	summary	From a fixed lower endpoint through T the analogous joint price is asymptotic to T/log 2.
+CH25.COR008	section	CH25-eq-229	1	context	CH25.THM025	statement	summary	The strong-divisibility construction realizes any prescribed prime-index verdict set while matching the stated growth.
+CH25.COR008	section	CH25-eq-232a	1	context	CH25.THM025	proof	summary	Even the uniform two-sided size bound and limiting ratio at large least prime divisor preserve freedom of the verdict.
+CH25.COR008	section	CH25-eq-222	1	context	CH25.PROP021	statement	summary	The matching lower bound uses the individual trial intensities. It cannot be inferred solely from strong divisibility.
+CH25.COR008	section	CH25-eq-117	2	context	CH25.THM010	statement	qualification	The logarithmic conditional void price is only asserted on prefixes satisfying the two-sided survivor bound.
+CH25.COR008	section	CH25-eq-182	1	context	CH25.THM019	statement	summary	With all classes retained, eventual shell emptiness means finitely many integer solutions, allowing earlier solutions.
+CH26.LEM001	inputs	CH26-eq-1	1	context	intro-CH26	section	classical	Robin’s criterion is the section’s external equivalence. The score is a logarithmic rewriting of the strict inequality.
+CH26.LEM002	inputs	CH26-eq-1	1	context	intro-CH26	section	framing	The exclusion of 5040 motivates the finite comparison through the next record. Enumeration itself uses only arithmetic.
+CH26.THM001	statement	CH26-eq-1	1	context	intro-CH26	section	framing	The least failure refers to n>5040 in the initial criterion, before reduction to records.
+CH26.THM001	proof	CH26-eq-1	1	context	intro-CH26	section	input	The forward implication restricts the universal strict inequality to superabundant integers at least 10080.
+CH26.PROP003	plain	CH26-eq-12	1	indirect	CH26.LEM003	statement	explanation	The finite Euler factor stops after a_q copies because the all-zero residue string has been removed.
+CH26.THM005	proof	CH26-eq-12	1	indirect	CH26.LEM003	statement	input	The constant density ratio R(n) on the chart factors into local finite geometric sums.
+CH26.THM005	proof	CH26-eq-13	1	indirect	CH26.LEM003	statement	input	The log of each local factor telescopes into the successive digit gains g(q,j).
+CH26.THM005	proof	CH26-eq-1	1	context	intro-CH26	section	input	Taking reciprocals of Robin’s positive threshold changes the strict direction for the chart fraction.
+CH26.THM005	example	CH26-eq-1	1	context	intro-CH26	section	boundary	The failing comparison at 5040 lies outside the strict n>5040 range. The numerical example respects that endpoint.
+CH26.THM005	example	CH26-eq-1	2	context	intro-CH26	section	example	Since chart volume is 1/R(n), its relative excess is positive precisely when Robin’s upper test passes.
+CH26.COR003	proof	CH26-eq-28	1	indirect	CH26.THM003	statement	input	Unbounded strict record ratios force chart mass 1/R to zero. The cost identity then gives increasing log loss.
+CH26.COR003	plain	CH26-eq-28	1	indirect	CH26.THM003	statement	transition	The label weights 1/(dR(n)) motivate arranging the next experiment on harmonic cells.
+CH26.COR003	section	CH26-eq-28	1	context	CH26.THM003	statement	example	At 10080 the d=1 and d=2 labels carry 10/39 and 5/39, respectively.
+CH26.LEM005	statement	CH26-eq-31	1	outside	CH26.PROP003	statement	notation	The occupied harmonic set and the prime-power exclusion set both use A_n. Their definitions are explicitly separated.
+CH26.LEM006	proof	CH26-eq-60	1	outside	CH26.LEM007	statement	forward	After proving divisibility through (p+1)/2 the author keeps the shorter interval of the following lemma (60), enough for the half-window.
+CH26.COR004	section	CH26-eq-28	1	context	CH26.THM003	statement	comparison	The unconditional divisor-label distribution can vary the exponent of two. The variance divisor uses another support rule.
+CH26.THM009	section	CH26-eq-46	1	context	CH26.THM006	proof	notation	M(p) is the same inverse Mertens product used in the decomposition of the Robin score.
+CH26.LEM009	inputs	CH21-eq-54	1	outside	CH21.PROP007	statement	classical	Chapter 21 (54) gives the Li estimate at modulus one. Partial summation supplies the strong prime estimates without a zero hypothesis.
+CH26.LEM009	proof	CH26-eq-28	1	indirect	CH26.THM003	statement	input	Conditioning independent geometric exponents on the digit caps renormalizes their product to 1/(dR(n)).
+CH26.PROP007	example	CH26-eq-122	1	outside	CH26.COR007	example	forward	The Lean note points to three rational cut checks for the later table. Those finite checks do not enter the tilt construction.
+CH26.PROP007	plain	CH26-eq-28	1	indirect	CH26.THM003	statement	explanation	The arithmetic label distribution is prescribed by 1/(dR(n)) even though the abstract inequalities admit perturbations.
+CH26.COR007	proof	CH26-eq-28	1	indirect	CH26.THM003	statement	input	Dividing the corrected cut length by R(n) identifies the factor tτ_n/R(n) with tτ_n times chart mass.
+CH26.COR007	proof	CH26-eq-58	1	indirect	CH26.LEM006	statement	input	The omitted-power bound implies every integer through floor(p/2) is a divisor, so its harmonic cells are present.
+CH26.COR007	proof	CH26-eq-60	1	indirect	CH26.LEM007	statement	input	The logarithmic size bound puts the half-cut below H_floor(p/2), before the first missing cell.
+CH26.LEM011	statement	CH26-eq-96	1	outside	CH26.LEM010	statement	notation	Equation (96) defines the harmonic staircase. In later sections h instead denotes the double-logarithmic size charge.
+CH26.LEM012	plain	CH26-eq-18	1	outside	CH26.PROP002	statement	comparison	At fixed budget 210 greedy density reaches 120 while 180 wins. A tangent at the optimum solves a different optimization.
+CH26.LEM013	proof	CH26-eq-131	1	indirect	CH26.THM011	statement	input	The strict optional-digit threshold permits certified pruning. The exhaustive integer box remains valid without that pruning.
+CH26.LEM013	proof	CH26-eq-133	1	indirect	CH26.THM011	proof	comparison	Strict concavity gives a unique linearized minimizer at a tangent taken at a true optimum. It does not settle a tie between nonlinear scores.
+CH26.PROP009	proof	CH26-eq-15	1	indirect	CH26.PROP001	statement	input	Moving an inverted exponent to the smaller prime lowers the integer and raises the abundancy ratio, strictly reducing cost.
+CH26.COR008	proof	CH26-eq-126	1	indirect	CH26.LEM011	example	example	The cost table displays 1441440 behind 720720. The certified optimization in PROP009 supplies the rigorous strict separation.
+CH26.COR008	plain	CH26-eq-124	1	indirect	CH26.LEM011	statement	transition	T and B denote the truncation and extra-size charges whose individual asymptotic contributions are compared next.
+CH26.COR008	section	CH26-eq-16	1	context	CH26.THM002	statement	input	Deleting the mandatory first layer in the primorial representation gives L as the sum of θ over the remaining cutoffs.
+CH26.COR008	section	CH26-eq-94	1	context	CH26.LEM009	proof	forward	The section distinguishes first-order prime asymptotics from the stronger error term subsequently used.
+CH26.COR009	proof	CH26-eq-151	1	indirect	CH26.LEM015	statement	input	The size linearization applies as soon as L=O(√p), independently of any a priori bound on total cost.
+CH26.PROP011	inputs	CH21-eq-54	1	outside	CH21.PROP007	statement	classical	Chapter 21 (54) at modulus one is the source of the arbitrary fixed inverse-logarithmic precision in (94).
+CH26.COR010	plain	CH26-eq-125	1	indirect	CH26.LEM011	statement	identity	The decomposition F−γ=E_p−(T+B) separates the optimized cost from E_p, whose fluctuations do not enter that minimization.
+CH26.THM015	proof	CH26-eq-174	1	outside	CH26.PROP011	proof	comparison	For the linear profile the weak inequality D₀g(q,a_q+1)≤log q and the strict estimate (169) imply q^(−a_q−1)<2 log q/D₀ directly. The optimum at D_* is not an input.
+CH26.THM015	plain	CH26-eq-177	1	outside	CH26.COR010	statement	comparison	An inverse-logarithmic truncation error for the full cost is too coarse after isolating the third layer.
+CH26.COR011	proof	CH26-eq-131	1	indirect	CH26.THM011	statement	input	Since D_*≥D_0, every strict linear purchase clears the true optimum threshold 1/D_*.
+CH26.COR011	proof	CH26-eq-132	1	indirect	CH26.THM011	proof	input	The displayed derivatives of h bound the growth of the linearization error d on the interval up to L_*.
+CH26.COR011	proof	CH26-eq-94	1	indirect	CH26.LEM009	proof	input	The refined second-layer width uses the stronger prime error to replace the earlier parity argument.
+CH26.COR011	proof	CH26-eq-94	2	indirect	CH26.LEM009	proof	input	Approximating θ(p) by p with power-log accuracy controls the derivative log s+1 uniformly through the optimum.
+CH26.COR011	plain	CH26-eq-125	1	indirect	CH26.LEM011	statement	explanation	Minimizing T+B at fixed support in the signed identity gives the best margin C_p−E_p.
+CH26.THM016	inputs	CH26-eq-1	1	context	intro-CH26	section	classical	The section states Robin’s criterion with the strict threshold n>5040. It is the external input to the equivalence.
+CH26.THM016	statement	CH26-eq-134	1	indirect	CH26.LEM012	statement	notation	The earlier symbol denotes the finite list of candidate digits. The current symbol is a scaled real margin.
+CH26.THM016	proof	CH26-eq-2	1	indirect	CH26.LEM001	statement	input	The score equals log of the divisor ratio divided by log log n, so the log reciprocal threshold is γ−F.
+CH26.THM016	proof	CH26-eq-12	1	indirect	CH26.LEM003	statement	input	Multiplying the local geometric factors yields R=e^(−T)/V_p and fixes the sign in the reciprocal comparison.
+CH26.THM016	proof	CH26-eq-1	1	context	intro-CH26	section	input	The original strict upper test means that the threshold divided by the actual ratio exceeds one.
+CH26.PROP014	proof	CH26-eq-213	1	indirect	CH26.LEM018	proof	input	A tail error bounded by √t/log t integrates to little-oh of 1/K_y by the kernel mass asymptotic.
+CH26.THM019	proof	CH26-eq-200	1	indirect	CH26.LEM017	proof	input	The positive odd-power series with geometric tail allowance supplies rigorous log enclosures at increased precision.
+CH26.LEM020	proof	CH26-eq-218	1	indirect	CH26.THM018	statement	input	The nonnegative staircase integral gives one side of the bracket. The second comparison uses the neighboring θ locations.
+CH26.THM021	proof	CH26-eq-248	1	indirect	CH26.THM020	statement	input	Each dyadic count statistic is evaluated by the same weighted square-bin sum at the indicated floored index.
+CH26.COR014	section	CH26-eq-8	1	context	CH26.THM001	statement	attribution	The boundary argument for the superabundant reduction is internal, including the first admissible record after 5040.
+CH26.COR014	section	CH26-eq-238	1	context	CH26.LEM019	statement	attribution	The RH upper limit and the failure oscillations supply separate branches of the product dichotomy.
+CH26.COR014	section	CH26-eq-256	1	context	CH26.LEM020	statement	attribution	The conditional zero-frequency expansion starts with the multiplicity-dependent coefficients in (256).
+CH26.COR014	section	CH26-eq-265	1	context	CH26.THM021	proof	attribution	The end of the range is the pair of conditional expansions for X and Y, preserving the filtered coefficients.
+CH26.COR014	section	CH26-eq-133a	1	context	CH26.THM011	proof	verification	The check tests whether s log s lies strictly between the last bought and first omitted digit bounds.
+CH26.COR014	section	CH26-eq-203a	1	context	CH26.THM016	proof	verification	The independently checked reciprocal formula compares the exact threshold ratio with its two digit-cost factorizations.
+CH26.COR014	section	CH26-eq-248	1	context	CH26.THM020	statement	verification	The finite square-bin expression is compared against the integrated staircase as a numerical consistency check.
+CH26.COR014	section	CH26-eq-265c	1	context	CH26.THM021	proof	verification	The coefficient test concerns cancellation of the interior shifts and retention of two endpoint terms.
+CH26.COR014	section	CH26-eq-203	1	context	CH26.THM016	statement	summary	The signed gap equals the optimal margin plus a nonnegative premium, limiting affordable deviations for a failing integer.
+CH26.COR014	section	CH26-eq-248	2	context	CH26.THM020	statement	summary	Failure of RH forces arbitrarily large positive local sums by the prime-product oscillation result.
+CH26.COR014	section	CH26-eq-204	1	context	CH26.THM016	statement	summary	The verified RH theorem and the equivalence give strict positivity at every required prime.
+CH27.COR001	section	CH27-eq-1	1	context	CH27.LEM001	statement	framing	The section separates arithmetic weights from the negative binary logarithm used to price acceptance and rejection.
+CH27.PROP001	example	CH27-eq-11	1	outside	CH27.COR001	statement	example	The refinement keeps two of six surviving children, so the conditional factor is 1/3 and the extra price is log₂ 3.
+CH27.THM002	inputs	CH27-eq-1	1	outside	CH27.LEM001	statement	comparison	The product and order axioms derive the logarithmic price independently. Equation (1) names the formula to be recovered.
+CH27.THM005	proof	CH27-eq-49	1	context	CH27.PROP003	section	input	The identity v_j/V_j=1/(q_j−1)<1 ensures overlap of the two tail intervals. This is section arithmetic, independent of PROP003.
+CH27.THM006	inputs	CH27-eq-49	1	context	CH27.PROP003	section	input	The other ratio w_j/W_j=q_j−1 makes the first unequal digit dominate the remaining tail.
+CH27.PROP004	section	CH27-eq-54	1	context	CH27.THM006	statement	input	The lower bound (q_m−2)/M_m>0 gives injectivity of s, hence a single t-value for each point of K.
+CH27.PROP004	section	CH27-eq-50	1	context	CH27.THM005	statement	input	The full residual interval at the empty prefix gives every t in [0,1], proving the map is onto.
+CH27.LEM004	proof	CH27-eq-49	1	context	CH27.PROP003	section	input	The positive difference w_{k+1}−W_{k+1} separates the child intervals. The comparison is section data.
+CH27.COR006	section	CH27-eq-66	1	context	CH27.THM007	statement	framing	The plateau value φ(M_k)/M_k is the odd-prime Euler factor entering the coming abundancy identity.
+CH27.THM008	statement	CH27-eq-43	1	indirect	CH27.LEM003	statement	notation	The single-index v_j is a first-zero weight. The valuation v_q(n) has a different meaning.
+CH27.THM008	proof	CH27-eq-60	1	context	CH27.PROP004	section	notation	F is the code map s(A)↦t(A). It must be distinguished from the real-valued Robin score F_26.
+CH27.COR007	section	CH27-eq-78	1	context	CH27.COR006	statement	comparison	The asymptotic modulus uses prime estimates and cannot decide the strict side of each finite Robin threshold.
+CH27.COR007	section	CH27-eq-83	1	context	CH27.THM008	statement	attribution	Robin’s criterion supplies the equivalence in the displayed strict inequality for n>5040. This is a source note.
+CH27.THM010	example	CH27-eq-95	1	indirect	CH27.PROP006	example	example	With masses 11/15 and 4/15 the sole winning ordered pair has probability 44/225.
+CH27.LEM007	example	CH27-eq-104	1	outside	CH27.COR008	example	example	The red mass 14/15 versus 2/3 gives factor 7/5. Its blue complement falls by a factor five.
+CH27.CONJ001	section	CH27-eq-99	1	context	CH27.THM009	statement	transition	The nested independent-address limits introduce a contrast with conditioning on one fixed address.
+CH27.LEM008	proof	CH27-eq-135	1	context	CH27.CONJ001	section	input	Every finite cylinder has positive mass 1/m(S), permitting division. This is the section’s product law, independent of CONJ001.
+CH27.LEM008	example	CH27-eq-134	1	context	CH27.CONJ001	section	example	The explicit 7/15, 1/5, 1 scores give rejection masses 8/15, 4/5, 0. No conjecture is used.
+CH27.THM013	example	CH27-eq-134	1	context	CH27.CONJ001	section	example	The disjunction modulo 3 and 5 gives child scores 1, 1/5, 1/5 and illustrates conditional averaging.
+CH27.COR011	example	CH27-eq-134	1	context	CH27.CONJ001	section	example	The same disjunction yields disagreement 112/225 before observation and distinct residual disagreements for the two orders.
+CH27.LEM009	proof	CH27-eq-145	1	outside	CH27.COR011	statement	comparison	After the proof, the cell identity 2t(1−t)=1/2−2(t−1/2)² compares disagreement in (145) with noncertification.
+CH27.THM015	statement	CH27-eq-154	1	context	CH27.PROP009	section	definition	The two existential digit events are section definitions. Conditional probability one does not assert finite certification.
+CH27.COR012	section	CH27-eq-151	1	context	CH27.LEM009	statement	transition	The boundary identity makes finite settlement equivalent to eventual settlement in any exhaustive ordering.
+CH27.COR013	proof	CH27-eq-60	1	context	CH27.PROP004	section	notation	The map on the two digit codes is denoted F, motivating the separate symbol F_26 for the Robin score.
+CH27.COR013	proof	CH26-eq-1	1	context	intro-CH26	section	input	The displayed logarithmic margin is γ−F_26(n), positive precisely at the strict Robin inequality in Chapter 26 for n>5040.
+CH27.COR013	proof	CH27-eq-133b	1	outside	CH27.CONJ001	proof	example	Equation (133b) gives the initial-bit uncertainty width for the two-orbit example. Its finite product follows by projection without an arithmetic uniqueness conjecture.
+CH27.COR013	section	CH27-eq-167	1	context	CH27.THM017	statement	summary	The allowable unresolved counts obey N_k≤N_{k+1}≤q_{k+1}N_k even when each conditional score equals one.

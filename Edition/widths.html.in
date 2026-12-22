@@ -1,0 +1,21 @@
+<section hidden id="width-lab" aria-labelledby="wd-title" data-find="Compare the law of a random window to that of a window containing a random unit">
+<div class="ax-kicker">FINOGA · The same wheel read twice</div>
+<h3 id="wd-title">Which windows get more votes?</h3>
+<p>Choose a start and one of the two lengths uniformly. Then give each surviving site a vote for its window. Compare two independent draws, one from each law.</p>
+<div id="wd-input">
+<label>Wheel through<select id="wd-wheel"><option value="210">7 · 210 starts</option><option value="30030" selected>13 · 30,030 starts</option></select></label>
+<label>Real length <output for="wd-m" id="wd-length">14½</output>
+<input id="wd-m" type="range" min="0" max="511" value="14" step="1"></label>
+</div>
+<div class="pv-buttons" role="group" aria-label="Example lengths">
+<button type="button" data-wd="0">½</button><button type="button" data-wd="14">14½</button><button type="button" data-wd="20">20½</button><button type="button" data-wd="511">511½</button>
+</div>
+<div class="pv-summary" aria-live="polite" aria-atomic="true">
+<span>Unit counts<b id="wd-endpoints"></b></span>
+<span>Width<b id="wd-width"></b></span>
+<span>Swap defect<b id="wd-swap"></b></span>
+</div>
+<div id="wd-key"><b>Units</b><span>Uniform windows</span><span>By unit votes</span></div>
+<div id="wd-bars"></div>
+<p class="pv-note" id="wd-note"></p>
+</section>

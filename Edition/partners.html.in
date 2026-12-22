@@ -1,0 +1,27 @@
+<section hidden id="partner-lab" aria-labelledby="pa-title" data-find="Compare the joint laws of two prime readings before and after the partner exchange">
+<div class="ax-kicker">FINOGA · Two draws</div>
+<h3 id="pa-title">Can you tell who switched partners?</h3>
+<p>At 43, change the tie at thirteen. Watch which numbers move. Then read zero at every prime and try to draw two different groups at one centre.</p>
+<p class="pv-note">Only late readings count here. At 250 the first one is at 17. The full peak sum in the direction table also includes 11 and 13.</p>
+<div id="pa-input">
+<label>Cutoff<select id="pa-z"><option>43</option><option>97</option><option>250</option></select></label>
+<label>Residue to read<select id="pa-mode"><option value="low">Peak · first tie</option><option value="high">Peak · last tie</option><option value="0">Zero · actual strike</option><option>2</option><option value="-2">−2</option><option>1451</option></select></label>
+</div>
+<div class="pv-buttons" role="group" aria-label="Which two draws to compare">
+<button type="button" id="pa-within" aria-pressed="true">One centre</button>
+<button type="button" id="pa-across" aria-pressed="false">After the switch</button></div>
+<div aria-live="polite" aria-atomic="true">
+<p id="pa-groups"></p>
+<div class="pv-summary">
+<span>Centres paid<b id="pa-count"></b></span>
+<span>Clipped price<b id="pa-price"></b></span>
+<span>Agree before<b id="pa-same"></b></span>
+<span>Agree after<b id="pa-other"></b></span>
+</div>
+<table id="pa-joint"><caption id="pa-caption"></caption>
+<thead><tr><th scope="col">Draw 1 ↓</th><th scope="col">A</th><th scope="col">B</th></tr></thead>
+<tbody><tr><th scope="row">A</th><td id="pa-aa"></td><td id="pa-ab"></td></tr>
+<tr><th scope="row">B</th><td id="pa-ba"></td><td id="pa-bb"></td></tr></tbody></table>
+<p id="pa-result" class="pv-note"></p>
+</div>
+</section>

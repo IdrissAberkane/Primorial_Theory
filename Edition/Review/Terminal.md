@@ -1,0 +1,36 @@
+# Stopped twin windows · editorial decisions for SR1 and SR2
+
+[Reader chapter](../Chapters/Terminal.md) · [Intake](../../NextVersion/StaticReview.md) · [Evidence archive](../../NextVersion/StaticReview.md#provenance) · [Independent replay](../Checks/static_scan.py)
+
+The archive SHA-256 is 0f4a1799991876bd6c1cf9201f4c079a15701535c22a2855a478b4fb8d7cfc2f. The supplied Markdown, tables and proof text served as evidence. No program from the archive was run. The review concerns the six named candidates. The other papers in the packet are separate research leads.
+
+## Decisions
+
+| Evidence | Decision | Scope and location |
+|---|---|---|
+| SR1 · Options, §§1–3 | Include and extend | [TERM.THM001](../Chapters/Terminal.md#TERM.THM001) and [TERM.THM002](../Chapters/Terminal.md#TERM.THM002). The same cut solves every restriction, price suffix and tie choice. An optimal expanded assignment fixes all outside payments once. Its alternating search gives the least cut. |
+| SR1 · Options, verification | Revise | The supplied Lean argument concerns the deficit inequality. It does not construct an assignment. The new text proves the alternating-path and weighted statements directly. The [Lean file](../Checks/terminal.lean) checks local arithmetic steps only. |
+| SR1 · TerminalCases, §§1–4 | Include the two collision mechanisms and seven full grids | [TERM.EX001](../Chapters/Terminal.md#TERM.EX001). Every positive phase at a prime contributes an alternative. Requiring all of them at once gives a different deficit. The reader can change the admissible choices and site capacity for four examples. |
+| SR1 · Finite prices | Include with additional bounds | [TERM.EX002](../Chapters/Terminal.md#TERM.EX002). The capacity price recovers the three stated roundings. Retaining individual peak demands improves all seven. All individual costs are included. |
+| SR2 · Terminal, §§1–5 | Include with an explicit convention | [TERM.LEM001](../Chapters/Terminal.md#TERM.LEM001), [TERM.THM003](../Chapters/Terminal.md#TERM.THM003) and [TERM.PROP002](../Chapters/Terminal.md#TERM.PROP002). Use paired peaks, count units at most once per row and site, and include the first crossing. The terminal set need not consist of twins at an early crossing. |
+| SR2 · Height, §§1–3 | Include and extend | [TERM.THM004](../Chapters/Terminal.md#TERM.THM004) through [TERM.COR002](../Chapters/Terminal.md#TERM.COR002). Use the same phases for the local shortage and height. For the square bound, cover all excess hits immediately after their own test. This is stronger than describing just the terminal selection. |
+| An upper bound below the strict quarter along an unbounded sequence | Defer | One needs quantitative throughput on the original histories as well as a small priced deficit, or the simultaneous population and height bounds. A finite affirmative row supplies neither limiting hypothesis. |
+
+## Proof audit
+
+The site capacity for a row subset uses the smaller of the number of incident rows and the capacity. Multiplying the union size by capacity alone permits a single row to charge a site twice. Equality for a maximum cut forces equality at every site and all remaining rows paid in full. At sites with fewer cut rows than capacity, this leaves a prescribed number of slots free for the outside assignment even if the inside assignment changes. This proves extension for arbitrary deletions, smaller demands and higher capacities. The reverse bound follows by restriction.
+
+At any price level an adversary can choose the most expensive option in each group after fixing trial site prices. For a given selection the nested least cuts realize equality at all levels together. This gives [TERM.PROP001](../Chapters/Terminal.md#TERM.PROP001). Interchanging a minimum over selections and a maximum over prices loses one unit on the two crossing partitions. This is a finite set-system counterexample. No claim asserts its realization by two arithmetic columns.
+
+The [product estimate](../Chapters/Static.md#STOP.THM002) and the finite signed refinement both use the same decreasing reciprocal difference as a function of remaining pairs. Keeping the separate individual population is essential. On the true path it can fall by more than the decrement in the paired population. The logarithm of the physical loss remains even if every assignment is feasible. A bounded priced deficit cannot by itself rule out a last pair.
+
+The polynomial proof uses distinct prime divisors at a fixed integer argument, with integer roots paid separately. Under a square constraint each extra unit at a site costs the next odd number. The fractional rank bound differs by at most one split unit from an integer optimum with the same rank and square restrictions. Neither optimum enforces the original arithmetic incidence pattern. The physical improvement to $1/16$ in the quarter example uses [STOP.THM006](../Chapters/Static.md#STOP.THM006) at each fixed exponent below one half. No uniformity at one half is claimed.
+
+## Finite evidence
+
+1. [First departures](../Checks/static_counts.cpp) are found by marking the two progressions in descending prime order in blocks. Grouping by first failure permits independent residue histograms at every prime. The two orientations are combined on the index grid by the inverse of three. A direct replay found 23,733 prime tests and 24,688 maximizing rows including zero demands. All peak counts, first phases, ties and terminal sizes agree with the two source tables.
+2. [Terminal allocation](../Checks/static_assignment.cpp) sieves the final grid separately, generates every positive peak incidence using the inverse of six and checks every assigned edge, site limit and row total. The reached-cut price agrees with the full shortfall for capacities one and two. The [Python check](../Checks/static_scan.py) evaluates every subset of each reached cut, including the empty subset. Outside choices cancel from the frequencies. The largest completed grid had 79,683,887 candidate incidences in the expanded family, 4,511,183 requested places and 4,510,759 payments at capacity one.
+3. [The early histograms](../Checks/static_entry.cpp) count both arms and the pair independently through the entry cutoff. Each block has at most 32,768 sites. Three packed 16-bit counters are therefore disjoint. The paired counts and ties match the separate departure sieve. The price check uses rational maxima and logarithmic enclosures. At 131040 the normalized upper prices are 0.199587 with the capacity certificate, 0.124165 with the actual demands and 0.124062 with the individual peak sums. These bounds apply to this finite grid.
+4. [The small independent test](../Checks/terminal.py) checks 240 finite systems by direct assignment enumeration, arbitrary site capacities, the worst-choice formula, 260 square budgets by brute force, and the three specified physical collision centres. The larger arithmetic enumeration is computational evidence. The asymptotic statements have separate proofs and hypotheses.
+
+For the other candidates see [SR3 and SR4](Static.md), [SR5](Shifts.md) and [SR6](Orders.md). The common-direction test concerns signed or clipped peaks, which may have different maximizing residues from paired peaks. Changing their order changes the history and its denominator.

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="510" viewBox="0 0 940 510" role="img" aria-labelledby="tit des">
+<title id="tit">A tie at thirteen changes the pair law</title>
+<desc id="des">Two readings taken at one site are compared with two from independent sites. The paired agreement changes at a tied residue. The independent agreement stays fixed.</desc>
+<rect width="940" height="510" rx="18" fill="#f3f6f1"/>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="32" y="46" text-anchor="start" font-size="31" font-weight="700" fill="#12394a">Do the two prime readings fall in the same group?</text>
+<text x="32" y="83" text-anchor="start" font-size="23" font-weight="550" fill="#405f6c">At cutoff 43, separate 11 and 13 from the primes 17 through 43.</text>
+<rect x="26" y="113" width="438" height="340" rx="10" fill="#fff"/>
+<text x="245" y="151" text-anchor="middle" font-size="24" font-weight="700" fill="#08675b">Keep the original pairs</text>
+<path d="M146 195 C 231 195, 259 195, 344 195" stroke="#08675b" stroke-width="5" fill="none"/>
+<circle cx="121" cy="195" r="22" fill="#08675b"/>
+<text x="121" y="203" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">a</text>
+<circle cx="369" cy="195" r="22" fill="#08675b"/>
+<text x="369" y="203" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">b</text>
+<path d="M146 253 C 231 253, 259 253, 344 253" stroke="#08675b" stroke-width="5" fill="none"/>
+<circle cx="121" cy="253" r="22" fill="#a34320"/>
+<text x="121" y="261" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">c</text>
+<circle cx="369" cy="253" r="22" fill="#a34320"/>
+<text x="369" y="261" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">d</text>
+<text x="245" y="305" text-anchor="middle" font-size="20" font-weight="550" fill="#405f6c">One centre per pair</text>
+<text x="49" y="351" text-anchor="start" font-size="21" font-weight="550" fill="#12394a">Residue 8 at 13</text>
+<text x="434" y="351" text-anchor="end" font-size="27" font-weight="700" fill="#08675b">92.502%</text>
+<text x="49" y="405" text-anchor="start" font-size="21" font-weight="550" fill="#12394a">Residue 10 at 13</text>
+<text x="434" y="405" text-anchor="end" font-size="27" font-weight="700" fill="#08675b">92.543%</text>
+<rect x="476" y="113" width="438" height="340" rx="10" fill="#fff"/>
+<text x="695" y="151" text-anchor="middle" font-size="24" font-weight="700" fill="#a34320">Switch the second draws</text>
+<path d="M596 195 C 681 195, 709 253, 794 253" stroke="#a34320" stroke-width="5" fill="none"/>
+<circle cx="571" cy="195" r="22" fill="#08675b"/>
+<text x="571" y="203" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">a</text>
+<circle cx="819" cy="195" r="22" fill="#08675b"/>
+<text x="819" y="203" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">b</text>
+<path d="M596 253 C 681 253, 709 195, 794 195" stroke="#a34320" stroke-width="5" fill="none"/>
+<circle cx="571" cy="253" r="22" fill="#a34320"/>
+<text x="571" y="261" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">c</text>
+<circle cx="819" cy="253" r="22" fill="#a34320"/>
+<text x="819" y="261" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">d</text>
+<text x="695" y="305" text-anchor="middle" font-size="20" font-weight="550" fill="#405f6c">Independent centres in each pair</text>
+<text x="499" y="351" text-anchor="start" font-size="21" font-weight="550" fill="#12394a">Residue 8 at 13</text>
+<text x="884" y="351" text-anchor="end" font-size="27" font-weight="700" fill="#a34320">83.516%</text>
+<text x="499" y="405" text-anchor="start" font-size="21" font-weight="550" fill="#12394a">Residue 10 at 13</text>
+<text x="884" y="405" text-anchor="end" font-size="27" font-weight="700" fill="#a34320">83.516%</text>
+<text x="470" y="488" text-anchor="middle" font-size="20" font-weight="500" fill="#12394a">Changing the tied residue leaves the probability of each single prime unchanged.</text>
+</g>
+</svg>

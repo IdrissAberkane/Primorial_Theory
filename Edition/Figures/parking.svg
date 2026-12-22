@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="538" viewBox="0 0 1000 538" role="img" aria-labelledby="parking-title parking-desc">
+<title id="parking-title">Old gaps survive and the largest grows</title><desc id="parking-desc">Units modulo 30 occur at 1, 7, 11, 13, 17, 19, 23 and 29. Sieve by 7 to create the gap 1 to 11. The old gap length 6 survives from 23 to 29.</desc>
+<rect width="1000" height="538" rx="14" fill="#f8fafc"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="35" y="47" text-anchor="start" font-size="29" fill="#142f46" font-weight="700">A longer gap and an inherited gap</text>
+<text x="35" y="83" text-anchor="start" font-size="21" fill="#4f6479" font-weight="400">The first 31 sites of a periodic sieve</text>
+<text x="35" y="135" text-anchor="start" font-size="22" fill="#142f46" font-weight="700">Tests through 5</text>
+<path d="M49 180 L949 180" stroke="#4f6479" stroke-width="2" fill="none"/>
+<path d="M49 174 L49 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="49" cy="180" r="9" fill="#142f46"/>
+<text x="49" y="216" text-anchor="middle" font-size="21" fill="#142f46" font-weight="700">1</text>
+<path d="M79 174 L79 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M109 174 L109 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M139 174 L139 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M169 174 L169 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M199 174 L199 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M229 174 L229 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="229" cy="180" r="9" fill="#a43645"/>
+<text x="229" y="216" text-anchor="middle" font-size="21" fill="#a43645" font-weight="700">7</text>
+<path d="M259 174 L259 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M289 174 L289 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M319 174 L319 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M349 174 L349 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="349" cy="180" r="9" fill="#142f46"/>
+<text x="349" y="216" text-anchor="middle" font-size="21" fill="#142f46" font-weight="700">11</text>
+<path d="M379 174 L379 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M409 174 L409 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="409" cy="180" r="9" fill="#142f46"/>
+<text x="409" y="216" text-anchor="middle" font-size="21" fill="#142f46" font-weight="700">13</text>
+<path d="M439 174 L439 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M469 174 L469 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M499 174 L499 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M529 174 L529 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="529" cy="180" r="9" fill="#142f46"/>
+<text x="529" y="216" text-anchor="middle" font-size="21" fill="#142f46" font-weight="700">17</text>
+<path d="M559 174 L559 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M589 174 L589 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="589" cy="180" r="9" fill="#142f46"/>
+<text x="589" y="216" text-anchor="middle" font-size="21" fill="#142f46" font-weight="700">19</text>
+<path d="M619 174 L619 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M649 174 L649 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M679 174 L679 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M709 174 L709 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="709" cy="180" r="9" fill="#14685d"/>
+<text x="709" y="216" text-anchor="middle" font-size="21" fill="#14685d" font-weight="700">23</text>
+<path d="M739 174 L739 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M769 174 L769 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M799 174 L799 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M829 174 L829 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M859 174 L859 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M889 174 L889 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="889" cy="180" r="9" fill="#14685d"/>
+<text x="889" y="216" text-anchor="middle" font-size="21" fill="#14685d" font-weight="700">29</text>
+<path d="M919 174 L919 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M949 174 L949 186" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="949" cy="180" r="9" fill="#142f46"/>
+<text x="949" y="216" text-anchor="middle" font-size="21" fill="#142f46" font-weight="700">31</text>
+<path d="M49 235 L229 235" stroke="#914717" stroke-width="3" fill="none"/>
+<path d="M49 228 L49 242" stroke="#914717" stroke-width="2" fill="none"/>
+<path d="M229 228 L229 242" stroke="#914717" stroke-width="2" fill="none"/>
+<text x="139.0" y="264" text-anchor="middle" font-size="20" fill="#914717" font-weight="700">gap 6</text>
+<path d="M229 235 L349 235" stroke="#914717" stroke-width="3" fill="none"/>
+<path d="M229 228 L229 242" stroke="#914717" stroke-width="2" fill="none"/>
+<path d="M349 228 L349 242" stroke="#914717" stroke-width="2" fill="none"/>
+<text x="289.0" y="264" text-anchor="middle" font-size="20" fill="#914717" font-weight="700">gap 4</text>
+<path d="M709 235 L889 235" stroke="#14685d" stroke-width="3" fill="none"/>
+<path d="M709 228 L709 242" stroke="#14685d" stroke-width="2" fill="none"/>
+<path d="M889 228 L889 242" stroke="#14685d" stroke-width="2" fill="none"/>
+<text x="799.0" y="264" text-anchor="middle" font-size="20" fill="#14685d" font-weight="700">gap 6</text>
+<text x="35" y="321" text-anchor="start" font-size="22" fill="#142f46" font-weight="700">Tests through 7</text>
+<path d="M49 366 L949 366" stroke="#4f6479" stroke-width="2" fill="none"/>
+<path d="M49 360 L49 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="49" cy="366" r="9" fill="#142f46"/>
+<text x="49" y="402" text-anchor="middle" font-size="21" fill="#142f46" font-weight="700">1</text>
+<path d="M79 360 L79 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M109 360 L109 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M139 360 L139 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M169 360 L169 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M199 360 L199 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M229 360 L229 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M259 360 L259 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M289 360 L289 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M319 360 L319 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M349 360 L349 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="349" cy="366" r="9" fill="#142f46"/>
+<text x="349" y="402" text-anchor="middle" font-size="21" fill="#142f46" font-weight="700">11</text>
+<path d="M379 360 L379 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M409 360 L409 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="409" cy="366" r="9" fill="#142f46"/>
+<text x="409" y="402" text-anchor="middle" font-size="21" fill="#142f46" font-weight="700">13</text>
+<path d="M439 360 L439 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M469 360 L469 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M499 360 L499 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M529 360 L529 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="529" cy="366" r="9" fill="#142f46"/>
+<text x="529" y="402" text-anchor="middle" font-size="21" fill="#142f46" font-weight="700">17</text>
+<path d="M559 360 L559 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M589 360 L589 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="589" cy="366" r="9" fill="#142f46"/>
+<text x="589" y="402" text-anchor="middle" font-size="21" fill="#142f46" font-weight="700">19</text>
+<path d="M619 360 L619 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M649 360 L649 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M679 360 L679 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M709 360 L709 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="709" cy="366" r="9" fill="#14685d"/>
+<text x="709" y="402" text-anchor="middle" font-size="21" fill="#14685d" font-weight="700">23</text>
+<path d="M739 360 L739 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M769 360 L769 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M799 360 L799 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M829 360 L829 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M859 360 L859 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M889 360 L889 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="889" cy="366" r="9" fill="#14685d"/>
+<text x="889" y="402" text-anchor="middle" font-size="21" fill="#14685d" font-weight="700">29</text>
+<path d="M919 360 L919 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<path d="M949 360 L949 372" stroke="#97a8b7" stroke-width="1" fill="none"/>
+<circle cx="949" cy="366" r="9" fill="#142f46"/>
+<text x="949" y="402" text-anchor="middle" font-size="21" fill="#142f46" font-weight="700">31</text>
+<path d="M49 421 L349 421" stroke="#914717" stroke-width="3" fill="none"/>
+<path d="M49 414 L49 428" stroke="#914717" stroke-width="2" fill="none"/>
+<path d="M349 414 L349 428" stroke="#914717" stroke-width="2" fill="none"/>
+<text x="199.0" y="450" text-anchor="middle" font-size="20" fill="#914717" font-weight="700">gap 10</text>
+<path d="M709 421 L889 421" stroke="#14685d" stroke-width="3" fill="none"/>
+<path d="M709 414 L709 428" stroke="#14685d" stroke-width="2" fill="none"/>
+<path d="M889 414 L889 428" stroke="#14685d" stroke-width="2" fill="none"/>
+<text x="799.0" y="450" text-anchor="middle" font-size="20" fill="#14685d" font-weight="700">gap 6</text>
+<path d="M229 226 L229 343" stroke="#a43645" stroke-width="2" fill="none"/>
+<path d="M221 358 L237 374" stroke="#a43645" stroke-width="3" fill="none"/>
+<path d="M237 358 L221 374" stroke="#a43645" stroke-width="3" fill="none"/>
+<text x="500" y="505" text-anchor="middle" font-size="22" fill="#142f46" font-weight="400">The missing 7 joins the gaps of lengths 6 and 4. The step from 23 to 29 remains.</text>
+</g>
+</svg>

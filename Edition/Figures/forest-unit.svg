@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1026" height="416" viewBox="0 0 1026 416" role="img" aria-labelledby="name description">
+<title id="name">Why one more condition matters at the prime three</title>
+<desc id="description">Of the eighteen units modulo 27, only 8 and 17 give a valuation of two. Of their six lifts modulo 81, only 35 solves the full congruence, so the projected test accepts 8.</desc>
+<rect width="1026" height="416" rx="14" fill="#faf9f2"/>
+<g font-family="Helvetica,Arial,sans-serif" text-anchor="middle" fill="#163947">
+<text x="30" y="36" font-size="16" text-anchor="start" fill="#07695f" font-weight="bold" letter-spacing="2">N = 45   /   k = 2   /   RECEIVER 3</text>
+<text x="30" y="80" text-anchor="start" font-family="Georgia,serif" font-size="32">Which of the 18 units modulo 27 can pass?</text>
+<text x="995" y="75" text-anchor="end" font-size="19" font-weight="600">Valuation  2 / 18</text>
+<g transform="translate(54,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">1</text></g>
+<g transform="translate(108,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">2</text></g>
+<g transform="translate(162,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">4</text></g>
+<g transform="translate(216,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">5</text></g>
+<g transform="translate(270,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">7</text></g>
+<g transform="translate(324,136)"><circle r="22" fill="#09695f"/><text y="7" font-size="19" font-weight="600" fill="white">8</text></g>
+<g transform="translate(378,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">10</text></g>
+<g transform="translate(432,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">11</text></g>
+<g transform="translate(486,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">13</text></g>
+<g transform="translate(540,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">14</text></g>
+<g transform="translate(594,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">16</text></g>
+<g transform="translate(648,136)"><circle r="22" fill="#ac512c"/><text y="7" font-size="19" font-weight="600" fill="white">17</text></g>
+<g transform="translate(702,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">19</text></g>
+<g transform="translate(756,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">20</text></g>
+<g transform="translate(810,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">22</text></g>
+<g transform="translate(864,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">23</text></g>
+<g transform="translate(918,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">25</text></g>
+<g transform="translate(972,136)"><circle r="22" fill="#e4ecea"/><text y="7" font-size="19" font-weight="600" fill="#294752">26</text></g>
+<path d="M324 158 V178 H262 V202" stroke="#09695f" stroke-width="2.5" fill="none"/>
+<path d="M648 158 V178 H763 V202" stroke="#ac512c" stroke-width="2.5" fill="none"/>
+<rect x="28" y="202" width="468" height="131" rx="10" fill="#e1efe7" stroke="#95bdb2"/>
+<rect x="529" y="202" width="468" height="131" rx="10" fill="#fbeadd" stroke="#dcac91"/>
+<g font-size="20" font-weight="600"><text x="262" y="234" fill="#055c53">Lifts of 8 modulo 81</text><text x="763" y="234" fill="#8d4224">Lifts of 17 modulo 81</text></g>
+<rect x="226" y="246" width="72" height="44" rx="8" fill="#09695f"/>
+<g font-family="Georgia,serif" font-size="27"><text x="164" y="276">8</text><text x="262" y="276" fill="white">35</text><text x="360" y="276">62</text><text x="665" y="276">17</text><text x="763" y="276">44</text><text x="861" y="276">71</text></g>
+<g font-size="18"><text x="262" y="316" fill="#055c53">One lift works. Keep 8.</text><text x="763" y="316" fill="#8d4224">No lift works. Discard 17.</text></g>
+<path d="M28 354 H997" stroke="#bed0cd"/>
+<text x="30" y="389" font-size="21" text-anchor="start">Check 5X ≡ 13 (mod 81). Count the original residue once.</text>
+<text x="995" y="389" text-anchor="end" fill="#055c53" font-size="20" font-weight="bold">Unit test  1 / 18</text>
+</g></svg>

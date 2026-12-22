@@ -240,6 +240,8 @@ $$
  \frac{\sigma(n)}n<e^\gamma\log\log n\quad\text{for every integer }n>5040.
 $$
 
+We use the Riemann hypothesis as an external theorem. Levent Alpöge describes the proof he and Claude developed and formalized in Lean in his announcement of 20 November 2026. In their joint statement “Lean verification of the Riemann Hypothesis” on 21 November 2026, the Lean FRO and the Mathlib Initiative confirmed compilation, an exact match to Mathlib’s statement and independent verification of the proof. Robin’s implication from RH therefore gives the strict inequality above. The converse remains useful when assessing independent arguments.
+
 Here $\sigma(n)$ is the sum of positive divisors. CH26.LEM001 writes the natural logarithm of the right side divided by the left side as $\gamma-F(n)$. Zero fails the test. CH26.THM001 proves the reduction to records with the exceptional boundary included. CH26.THM016 carries the sign to a minimum on a fixed support, using CH26.LEM017 for the small supports. CH27.THM008 and CH27.COR013 express the same ratio in terms of an odd-prime waiting probability, restoring the factor for two.
 
 G. Robin, Grandes valeurs de la fonction somme des diviseurs et hypothèse de Riemann, Journal de Mathématiques Pures et Appliquées 63 (1984), 187–213. See also A. Akbary and Z. Friggstad, Superabundant Numbers and the Riemann Hypothesis, Theorems 2–3.

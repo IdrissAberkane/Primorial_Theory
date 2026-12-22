@@ -1,0 +1,49 @@
+<section id="dig-windows" hidden aria-labelledby="win-title">
+  <h4 id="win-title">How much does the order of the thirty visits matter?</h4>
+  <div class="bg-controls">
+    <label>Readings
+      <select id="win-mode">
+        <option value="cycle">Cycle 2 → 3 → 5</option>
+        <option value="reverse">Cycle 2 → 5 → 3</option>
+        <option value="paired">All doubles first</option>
+        <option value="matrix">Matrix in integer order</option>
+      </select>
+    </label>
+    <button id="win-reset" type="button">Reset</button>
+  </div>
+  <div class="win-ranges">
+    <label>Start <output id="win-a-val" for="win-a"></output>
+      <input id="win-a" type="range" min="0" max="29" value="0">
+    </label>
+    <label>Length <output id="win-l-val" for="win-l"></output>
+      <input id="win-l" type="range" min="1" max="90" value="8">
+    </label>
+  </div>
+  <div class="bg-stats" aria-live="polite">
+    <div>Count deficit<b id="win-now"></b></div>
+    <div>Mean over starts<b id="win-mean"></b></div>
+    <div>Sharp upper bound<b id="win-bound"></b></div>
+  </div>
+  <div class="win-legend"><span>Chosen start</span><span>Mean</span><span>Sharp bound</span></div>
+  <svg viewBox="0 0 540 248" role="img" aria-labelledby="win-plot-title win-plot-desc">
+    <title id="win-plot-title">Largest deficit over sets of output words</title>
+    <desc id="win-plot-desc"></desc>
+    <path d="M37 23H517M37 48H517M37 98H517M37 148H517M37 198H517M37 18V198M197 18V198M357 18V198M517 18V198" stroke="#bccbc9" fill="none"/>
+    <g fill="#385555" font-size="15" text-anchor="end">
+      <text x="29" y="28">35</text><text x="29" y="53">30</text><text x="29" y="103">20</text>
+      <text x="29" y="153">10</text><text x="29" y="203">0</text>
+    </g>
+    <g fill="#385555" font-size="15" text-anchor="middle">
+      <text x="37" y="218">0</text><text x="197" y="218">30</text>
+      <text x="357" y="218">60</text><text x="517" y="218">90</text>
+      <text x="277" y="240">Length of the window</text>
+    </g>
+    <path id="win-envelope" stroke="#a1b6bb" stroke-width="6" fill="none"/>
+    <path id="win-actual" stroke="#005c57" stroke-width="2.8" fill="none"/>
+    <path id="win-average" stroke="#ae4c10" stroke-width="2.5" stroke-dasharray="6 4" fill="none"/>
+    <path id="win-cursor" stroke="#354d5c" stroke-dasharray="2 2"/>
+    <circle id="win-point" r="5" stroke="white" fill="#005c57" stroke-width="1.5"/>
+  </svg>
+  <p id="win-detail"></p>
+  <a href="#chart-digit-mean-long">Open the chart for complete turns and an edge</a>
+</section>

@@ -8,6 +8,12 @@ In 25.(1)–25.(4) one choice of origin moves every position. Exactly fifteen po
 
 CH25.LEM003 and CH25.THM002 give a lower estimate after the small-prime phases have been fixed. The resulting price concerns the share of origins with an exceptional count. To exclude the particular origin representing the integers would require control there. When the population changes, check again which primes act, how the size of the interval is measured and which variables are shared.
 
+## The proof of the Riemann hypothesis
+
+On 20 November 2026 Levent Alpöge announced the proof of the Riemann hypothesis that he and Claude developed and formalized in Lean (https://alpo.ge/remark.pdf). On 21 November the Lean FRO and the Mathlib Initiative confirmed that the proof compiled, that its statement matched Mathlib’s exactly and that independent checkers verified it (https://leanprover-community.github.io/blog/posts/riemann-hypothesis/).
+
+Robin’s criterion turns this theorem into a strict inequality for every integer $n>5040$. Chapters 26 and 27 carry it to the harmonic window and the waiting time for the first zero.
+
 ## Sources for Robin’s criterion
 
 The equivalence used in 26.(1) is G. Robin, Grandes valeurs de la fonction somme des diviseurs et hypothèse de Riemann, Journal de Mathématiques Pures et Appliquées 63 (1984), 187–213. See also A. Akbary and Z. Friggstad, Superabundant Numbers and the Riemann Hypothesis, Theorems 2–3. CH26.THM001 verifies the passage to records with the exceptional boundary included. For exponent ordering see L. Alaoglu and P. Erdős, On highly composite and similar numbers, Transactions of the American Mathematical Society 56 (1944), 448–469, Theorem 1. The record calculations here use integer enumeration. The sequence comparisons in the chapter plan use OEIS A004394, A293635, A340014 and A307035.
